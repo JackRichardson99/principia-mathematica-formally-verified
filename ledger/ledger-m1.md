@@ -1,0 +1,162 @@
+# M1 Ledger Skeleton — *1 to *5 (Vol. I, Part I, Section A: The Theory of Deduction)
+
+Prepared 2026-12-16 while the Principia project proposal awaits approval.
+Machine-readable ledger: `ledger-m1.csv` (regenerate with `make_ledger_m1.py`).
+Source text checked: Wikisource transcription of Vol. I (1910), Part I Section A,
+plus Vol. I contents for chapter start pages. Per-proposition 1910 page numbers
+were pinned 2026-12-16 (see "Page pinning" below; backup of the pre-pin CSV is
+`ledger-m1-pre-pages.csv`).
+
+## Census
+
+206 numbered items total:
+
+| Chapter | Title | Start page | Items |
+|---|---|---|---|
+| *1 | Primitive Ideas and Propositions | 95 | 11 |
+| *2 | Immediate Consequences of the Primitive Propositions | 102 | 68 |
+| *3 | The Logical Product of two Propositions | 114 | 28 |
+| *4 | Equivalence and Formal Rules | 120 | 61 |
+| *5 | Miscellaneous Propositions | 128 | 38 |
+
+By kind: 7 definitions, 5 primitive propositions (*1.2–*1.6: Taut, Add, Perm,
+Assoc, Sum), 5 primitive rules (*1.1, *1.11, *1.7, *1.71, *1.72), 189 theorems
+(including *3.03, which is meta-rule in form).
+
+## Key scoping insight
+
+M1 does **not** need the ramified-type layer. *1–*5 concern only *elementary*
+propositions; p, q, r, s are just propositions. In Lean: `p q r s : Prop`,
+with PM's definitions kept literal — implication `p⊃q` defined as `¬p ∨ q`
+(*1.01), logical product `p.q` as `¬(¬p ∨ ¬q)` (*3.01), equivalence `p≡q` as
+`(p⊃q).(q⊃p)` (*4.01). The faithful-vs-modern decision only becomes real at
+*9 (apparent variables / propositional functions), i.e. M2. M1 can land
+immediately on approval without prejudging that choice.
+
+Faithfulness rule for M1 proofs: each theorem proved **from the primitive
+propositions and earlier ledger entries only**, following PM's own dependency
+citations (the `deps_pm` column, to be filled from each *Dem.*), not by
+`tauto`/`decide` — otherwise we verify the statements but not Russell &
+Whitehead's deduction. A modern bridge check (statement is a classical
+tautology) can run separately as a sanity cross-check on transcription.
+
+The 5 primitive rules and *3.03 are not `Prop` theorems: *1.1 is modus ponens,
+*1.11 is modus ponens for asserted propositional functions (identification of
+type), *1.7/*1.71/*1.72 are well-formedness/type rules, *3.03 is conjunction
+introduction for asserted functions. In Lean these are encoded as inference
+(function types / typing), documented in the ledger, not as axioms — adding
+them as axioms would break the sorry-free/standard-axioms standard.
+
+## Ledger schema (CSV columns)
+
+`pm_id, volume, part, section, chapter, chapter_title, chapter_start_page,
+page, page_pm_mats, kind, pm_name, statement_pm, lean_name, lean_statement,
+deps_pm, status, errata`
+
+- `lean_name`: `PM_1_01`, `PM_2_08`, … (star dropped, dot → underscore).
+- `status`: `todo` → `transcribed` → `stated` → `proved` → `landed`.
+- `deps_pm`: PM numbers cited in the original demonstration. **Filled
+  2026-12-16 from PM-MATS** (`fill_deps_pm_mats.py`; source
+  `pm-mats-repo/src/pmdata.json`, github.com/ui-libraries/principia):
+  all 189 theorems have deps (560 citation edges), the 17 definitions /
+  primitives / rules have none, no self- or forward-citations, no deps
+  outside *1–*5, and PM names match our transcription throughout.
+- `page`: 1910 printed page of the formal statement/definition/rule in the
+  body (not the chapter-summary listing), pinned 2026-12-16 — see below.
+- `page_pm_mats`: PM-MATS page numbers, which track the reset
+  (second-edition) pagination, **not** our 1910 base text — cross-reference
+  only.
+- `errata`: discrepancy notes; seeded items below.
+
+## Errata / discrepancy seeds — checked 2026-12-16
+
+Checked 2026-12-16 against the 1910 print itself: Wikisource djvu page
+images (printed page P = djvu page P+22) for every item, with Project
+Gutenberg #78050 as an independent transcription. Caution: Gutenberg
+silently applies the printed Errata (its transcriber's note says so) and
+gives intended readings elsewhere, so Gutenberg alone cannot distinguish
+a print error from a Wikisource slip — E-001/E-002 below were initially
+misread that way. The Wikisource scan copy also carries hand corrections
+(ink), noted where relevant. Page numbers below are 1910.
+
+- E-001 *2.06 summary: **genuine 1910 print error.** Summary p.103 prints
+  the conclusion `p⊃q` for `p⊃r` (not `p⊃qr` — the seed misread the
+  hand-corrected scan, where the printed `q` is inked out and `r` written
+  in). The printed Errata lists it: "p. 103, line 25, at end of line, for
+  q read r" (same page, line 7: "assumption" → "assertion", also
+  hand-corrected in the scan). Gutenberg applies the Errata and prints
+  `p⊃r`. Formal statement p.104 is correct.
+- E-002 *2.51/*2.52 identical: **genuine 1910 print error, ledger fixed.**
+  Print p.112 gives *2.52 the same statement as *2.51,
+  `∼(p⊃q) .⊃. p⊃∼q`; the intended `∼(p⊃q) .⊃. ∼p⊃∼q` is required by
+  the derivation from *2.49 (substituting ∼p for p) and by *2.521
+  (`[*2·52·17]` yielding `q⊃p`). In the scan the missing `∼` before `p`
+  is hand-inserted (squeezed over the dot); Gutenberg gives the intended
+  reading. Not in the printed Errata. Ledger statement for *2.52
+  corrected to the intended form 2026-12-16.
+- E-003 *3.03 Dem. cites `(*3·03)` for `(*3·01)`: **genuine 1910 print
+  error, confirmed on the page image** (p.116, Dem. step (3):
+  `⊢.(2).(*3·03).⊃…`; compare `(*3·01)` in *3.1/*3.11 on the same page).
+  PM-MATS deps correctly use *3.01. Not in the printed Errata. (Gutenberg's
+  Dem. additionally garbles φ/ψ to ψ throughout — its own slip.)
+- E-004 *3.34 bracket `Syll.Imp]`: **Wikisource transcription error.**
+  Print p.118 has `[Syll.Imp]`, as does *3.33; Gutenberg agrees.
+- E-005 *4 summary *4.01 `p⊃q⊃p`: **Wikisource transcription error.**
+  Summary p.120 prints `p≡q .=. p⊃q . q⊃p` with the dot; Gutenberg
+  agrees. Formal Df restated p.122 (the pinned page).
+- E-006 *4 summary *4.24/*4.25: **Wikisource transcription error.**
+  Summary p.121 prints *4.24 `p≡p.p` and *4.25 `p≡p∨p`; Wikisource
+  dropped the *4.25 line and attached its form to *4.24. Gutenberg
+  agrees with print.
+- E-007 *4.52 `∼(∼q∨q)`: **Wikisource transcription error.** Print p.125
+  has `∼(∼p∨q)`; Gutenberg agrees; ledger statement was already correct.
+- E-008 (new) *1.4 in Gutenberg: **Gutenberg transcription error.** Its
+  TeX prints `p∨q .⊃. p∨p`; print p.100 has `p∨q .⊃. q∨p`. Ledger
+  statement correct. Gutenberg also drops the star in the *1.5 heading
+  (`1·5.`, p.101) — print has `*1·5.`
+
+The 1910 front-matter ERRATA list also touches M1's neighbourhood
+(e.g. p.91 delete "and in *3·03"; p.14 after "*3·03" insert
+"*1·7, *1·71, and *1·72") — fold into the errata ledger.
+
+## Page pinning — done 2026-12-16
+
+`page` pinned for all 206 rows from Gutenberg #78050 `[Pg N]` markers,
+by two independent scripts that agree on every row: `pin_pages_1910.py`
+(last bold heading in pp.95–131) and `fill_pages_1910.py` (sequential
+ledger-order search from each chapter's formal-body start — *1 p.98,
+*2 after "We now proceed to formal deductions.", *3 p.116, *4 p.122,
+*5 p.129 — so chapter-summary listings and cross-references are never
+taken as the formal statement; *3.01/*3.02/*4.01 are pinned to their
+body restatement, not the summary). Body ranges: *1 pp.98–101,
+*2 pp.104–113, *3 pp.116–119, *4 pp.122–127, *5 pp.129–131
+(*9 begins p.132). Pages are non-decreasing in ledger order, with a
+consistent 4–6 page offset from PM-MATS (2nd-ed.) pagination.
+Cross-checked against Wikisource djvu page text (printed P = djvu P+22):
+188/206 proposition anchors sit on exactly the pinned page, 17 anchors
+exist only on the earlier summary page (duplicate-anchor suppression;
+body occurrence verified in text), *4.25 is in the body text on p.123
+without an anchor, and there are 0 mismatches. Errata pages were
+additionally checked on djvu page images.
+
+## Open decisions before M1 starts
+
+1. **Base edition — DECIDED 2026-12-16 (Jack)**: first-edition body with
+   1910 pagination, formalized as the historical object. The second
+   edition's new material (Introduction, Appendix A/*8, Appendix B/*89,
+   Appendix C) is treated as its own later milestone — *8 as an alternative
+   foundation, Appendix B as an errata case study — and 2nd-ed. corrections
+   are noted in the errata ledger.
+2. **Proof-fidelity standard**: PM-dependency proofs only (recommended above),
+   with tautology cross-check kept out of the landed files.
+3. ~~Per-proposition page pinning~~ — done 2026-12-16 (Gutenberg).
+
+## Next steps on approval
+
+1. ~~Pin `page`; resolve E-001–E-007~~ — done 2026-12-16 against the
+   1910 print (djvu page images) with Gutenberg #78050 as cross-check
+   (see above). Remaining errata-ledger work: fold in the printed
+   Errata items touching M1 and the E-008 Gutenberg slips.
+2. ~~Fill `deps_pm`~~ — done 2026-12-16 from PM-MATS (see schema notes).
+3. Land *1 (definitions + primitives as Lean theorems/rules) as the first
+   file; then *2 in ledger order — every proof is short and deps are local.

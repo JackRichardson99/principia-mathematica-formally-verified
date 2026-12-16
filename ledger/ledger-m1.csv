@@ -1,0 +1,207 @@
+pm_id,volume,part,section,chapter,chapter_title,chapter_start_page,page,page_pm_mats,kind,pm_name,statement_pm,lean_name,lean_statement,deps_pm,status,errata
+*1.01,I,I,A,*1,Primitive Ideas and Propositions,95,98,94,definition,,p⊃q .=. ∼p∨q,PM_1_01,,,todo,Df of implication
+*1.1,I,I,A,*1,Primitive Ideas and Propositions,95,98,94,primitive-rule,,Anything implied by a true elementary proposition is true,PM_1_1,,,todo,"Modus ponens; meta-rule, not a Prop theorem"
+*1.11,I,I,A,*1,Primitive Ideas and Propositions,95,99,95,primitive-rule,,If ⊢.φx and ⊢.φx⊃ψx (x real variable) then ⊢.ψx,PM_1_11,,,todo,Axiom of identification of type; meta-rule
+*1.2,I,I,A,*1,Primitive Ideas and Propositions,95,100,96,primitive,Taut,⊢: p∨p .⊃. p,PM_1_2,,,todo,
+*1.3,I,I,A,*1,Primitive Ideas and Propositions,95,100,96,primitive,Add,⊢: q .⊃. p∨q,PM_1_3,,,todo,
+*1.4,I,I,A,*1,Primitive Ideas and Propositions,95,100,96,primitive,Perm,⊢: p∨q .⊃. q∨p,PM_1_4,,,todo,"E-008 (new, Gutenberg only): Gutenberg data-tex prints p\lor q .\supset. p\lor p; 1910 print p.100 has q\lor p. Gutenberg transcription error; ledger statement correct."
+*1.5,I,I,A,*1,Primitive Ideas and Propositions,95,101,96,primitive,Assoc,⊢: p∨(q∨r) .⊃. q∨(p∨r),PM_1_5,,,todo,
+*1.6,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive,Sum,⊢:. q⊃r .⊃: p∨q .⊃. p∨r,PM_1_6,,,todo,
+*1.7,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive-rule,,p elementary ⇒ ∼p elementary,PM_1_7,,,todo,Well-formedness/type rule
+*1.71,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive-rule,,"p,q elementary ⇒ p∨q elementary",PM_1_71,,,todo,Well-formedness/type rule
+*1.72,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive-rule,,"φp, ψp elementary prop. functions of elementary props ⇒ φp∨ψp elementary prop. function",PM_1_72,,,todo,Axiom of identification of real variables
+*2.01,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Abs,⊢: p⊃∼p .⊃. ∼p,PM_2_01,,*1.01 *1.2,todo,
+*2.02,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Simp,⊢: q .⊃. p⊃q,PM_2_02,,*1.01 *1.3,todo,
+*2.03,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Transp,⊢: p⊃∼q .⊃. q⊃∼p,PM_2_03,,*1.01 *1.4,todo,
+*2.04,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Comm,⊢:. p .⊃. q⊃r :⊃: q .⊃. p⊃r,PM_2_04,,*1.01 *1.5,todo,
+*2.05,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Syll,⊢:. q⊃r .⊃: p⊃q .⊃. p⊃r,PM_2_05,,*1.01 *1.6,todo,
+*2.06,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Syll,⊢:. p⊃q .⊃: q⊃r .⊃. p⊃r,PM_2_06,,*1.11 *2.04 *2.05,todo,"E-001 RESOLVED, genuine 1910 print error in *2 summary p.103: conclusion printed p\supset q for p\supset r; listed in the printed Errata (p.103 line 25: for q read r), hand-corrected in the Wikisource scan, applied by Gutenberg. Formal statement p.104 correct."
+*2.07,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,105,101,theorem,,⊢: p .⊃. p∨p,PM_2_07,,*1.3,todo,
+*2.08,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,105,101,theorem,Id,⊢. p⊃p,PM_2_08,,*1.2 *1.11 *2.05 *2.07,todo,
+*2.1,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,105,101,theorem,,⊢. ∼p∨p,PM_2_1,,*1.01 *2.08,todo,
+*2.11,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,105,101,theorem,,⊢. p∨∼p,PM_2_11,,*1.4 *1.11 *2.1,todo,Excluded middle
+*2.12,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,105,101,theorem,,⊢. p⊃∼(∼p),PM_2_12,,*1.01 *2.11,todo,
+*2.13,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,106,101,theorem,,⊢. p∨∼{∼(∼p)},PM_2_13,,*1.6 *1.11 *2.11 *2.12,todo,Lemma for 2.14
+*2.14,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,106,102,theorem,,⊢. ∼(∼p)⊃p,PM_2_14,,*1.01 *1.4 *1.11 *2.13,todo,Double negation
+*2.15,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,106,102,theorem,Transp,⊢: ∼p⊃q .⊃. ∼q⊃p,PM_2_15,,*1.11 *2.03 *2.05 *2.12 *2.14,todo,
+*2.16,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,107,103,theorem,Transp,⊢: p⊃q .⊃. ∼q⊃∼p,PM_2_16,,*1.11 *2.03 *2.05 *2.12,todo,
+*2.17,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,108,103,theorem,Transp,⊢: ∼q⊃∼p .⊃. p⊃q,PM_2_17,,*1.11 *2.03 *2.05 *2.14,todo,
+*2.18,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,108,103,theorem,,⊢: ∼p⊃p .⊃. p,PM_2_18,,*2.01 *2.05 *2.12 *2.14,todo,
+*2.2,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,108,104,theorem,,⊢: p .⊃. p∨q,PM_2_2,,*1.3 *1.4 *2.05,todo,
+*2.21,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,108,104,theorem,,⊢: ∼p .⊃. p⊃q,PM_2_21,,*2.2,todo,
+*2.24,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,108,104,theorem,,⊢: p .⊃. ∼p⊃q,PM_2_24,,*2.04 *2.21,todo,
+*2.25,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,109,104,theorem,,⊢:. p :∨: p∨q .⊃. q,PM_2_25,,*1.5 *2.1,todo,
+*2.26,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,109,104,theorem,,⊢:. ∼p :∨: p⊃q .⊃. q,PM_2_26,,*2.25,todo,
+*2.27,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,109,104,theorem,,⊢:. p .⊃: p⊃q .⊃. q,PM_2_27,,*2.26,todo,
+*2.3,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,109,104,theorem,,⊢: p∨(q∨r) .⊃. p∨(r∨q),PM_2_3,,*1.4 *1.6,todo,
+*2.31,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,109,104,theorem,,⊢: p∨(q∨r) .⊃. (p∨q)∨r,PM_2_31,,*1.4 *1.5 *2.3,todo,Assoc law for ∨ with 2.32
+*2.32,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,110,105,theorem,,⊢: (p∨q)∨r .⊃. p∨(q∨r),PM_2_32,,*1.4 *1.5 *1.11 *2.3,todo,
+*2.33,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,110,105,definition,,p∨q∨r .=. (p∨q)∨r,PM_2_33,,,todo,Bracket-avoidance Df
+*2.36,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,110,105,theorem,,⊢:. q⊃r .⊃: p∨q .⊃. r∨p,PM_2_36,,*1.4 *1.6 *2.05,todo,
+*2.37,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,110,105,theorem,,⊢:. q⊃r .⊃: q∨p .⊃. p∨r,PM_2_37,,*1.4 *1.6 *2.05,todo,
+*2.38,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,110,105,theorem,,⊢:. q⊃r .⊃: q∨p .⊃. r∨p,PM_2_38,,*1.4 *1.6 *2.05,todo,
+*2.4,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,111,106,theorem,,⊢:. p .∨. p∨q :⊃. p∨q,PM_2_4,,*1.2 *1.11 *2.31 *2.38,todo,
+*2.41,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,111,106,theorem,,⊢:. q .∨. p∨q :⊃. p∨q,PM_2_41,,*1.2 *1.5 *1.6 *1.11,todo,
+*2.42,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,111,106,theorem,,⊢:. ∼p .∨. p⊃q :⊃. p⊃q,PM_2_42,,*2.4,todo,
+*2.43,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,111,106,theorem,,⊢:. p .⊃. p⊃q :⊃. p⊃q,PM_2_43,,*2.42,todo,
+*2.45,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,111,106,theorem,,⊢: ∼(p∨q) .⊃. ∼p,PM_2_45,,*2.2 *2.16,todo,
+*2.46,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,111,106,theorem,,⊢: ∼(p∨q) .⊃. ∼q,PM_2_46,,*1.3 *2.16,todo,
+*2.47,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢: ∼(p∨q) .⊃. ∼p∨q,PM_2_47,,*2.2 *2.05 *2.45,todo,
+*2.48,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢: ∼(p∨q) .⊃. p∨∼q,PM_2_48,,*1.3 *2.05 *2.46,todo,
+*2.49,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢: ∼(p∨q) .⊃. ∼p∨∼q,PM_2_49,,*2.2 *2.05 *2.45,todo,
+*2.5,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢: ∼(p⊃q) .⊃. ∼p⊃q,PM_2_5,,*2.47,todo,
+*2.51,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢: ∼(p⊃q) .⊃. p⊃∼q,PM_2_51,,*2.48,todo,
+*2.52,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢: ∼(p⊃q) .⊃. ∼p⊃∼q,PM_2_52,,*2.49,todo,"E-002 RESOLVED, genuine 1910 print error p.112: statement printed identical to *2.51 (p\supset\sim q); intended \sim p\supset\sim q (required by derivation from *2.49 and by *2.521), hand-inserted \sim in the Wikisource scan, given by Gutenberg; not in printed Errata. Ledger statement_pm corrected 2026-12-16 to the intended \sim(p\supset q) .\supset. \sim p\supset\sim q."
+*2.521,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢: ∼(p⊃q) .⊃. q⊃p,PM_2_521,,*2.17 *2.52,todo,
+*2.53,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢: p∨q .⊃. ∼p⊃q,PM_2_53,,*2.12 *2.38,todo,
+*2.54,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢: ∼p⊃q .⊃. p∨q,PM_2_54,,*2.14 *2.38,todo,
+*2.55,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢:. ∼p .⊃: p∨q .⊃. q,PM_2_55,,*2.04 *2.53,todo,
+*2.56,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢:. ∼q .⊃: p∨q .⊃. p,PM_2_56,,*1.4 *2.55,todo,
+*2.6,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢:. ∼p⊃q .⊃: p⊃q .⊃. q,PM_2_6,,*1.2 *2.05 *2.38,todo,
+*2.61,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢:. p⊃q .⊃: ∼p⊃q .⊃. q,PM_2_61,,*2.04 *2.6,todo,
+*2.62,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢:. p∨q .⊃: p⊃q .⊃. q,PM_2_62,,*2.05 *2.6 *2.53,todo,
+*2.621,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢:. p⊃q .⊃: p∨q .⊃. q,PM_2_621,,*2.04 *2.62,todo,
+*2.63,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢:. p∨q .⊃: ∼p∨q .⊃. q,PM_2_63,,*2.62,todo,
+*2.64,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢:. p∨q .⊃: p∨∼q .⊃. p,PM_2_64,,*1.4 *2.63,todo,
+*2.65,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢:. p⊃q .⊃: p⊃∼q .⊃. ∼p,PM_2_65,,*2.64,todo,
+*2.67,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢:. p∨q .⊃. q :⊃. p⊃q,PM_2_67,,*2.05 *2.24 *2.54,todo,
+*2.68,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p⊃q .⊃. q :⊃. p∨q,PM_2_68,,*2.54 *2.67,todo,
+*2.69,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p⊃q .⊃. q :⊃: q⊃p .⊃. p,PM_2_69,,*1.4 *2.62 *2.68,todo,
+*2.73,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p⊃q .⊃: p∨q∨r .⊃. q∨r,PM_2_73,,*2.38 *2.621,todo,
+*2.74,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. q⊃p .⊃: p∨q∨r .⊃. p∨r,PM_2_74,,*1.5 *2.05 *2.73,todo,
+*2.75,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:: p∨q .⊃:. p .∨. q⊃r :⊃. p∨r,PM_2_75,,*2.31 *2.53 *2.74,todo,
+*2.76,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p .∨. q⊃r :⊃: p∨q .⊃. p∨r,PM_2_76,,*2.04 *2.75,todo,
+*2.77,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p .⊃. q⊃r :⊃: p⊃q .⊃. p⊃r,PM_2_77,,*2.76,todo,
+*2.8,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. q∨r .⊃: ∼r∨s .⊃. q∨s,PM_2_8,,*1.4 *1.11 *2.53,todo,
+*2.81,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:: q .⊃. r⊃s :⊃:. p∨q .⊃: p∨r .⊃. p∨s,PM_2_81,,*1.6 *2.05 *2.76,todo,
+*2.82,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p∨q∨r .⊃: p∨∼r∨s .⊃. p∨q∨s,PM_2_82,,*2.8 *2.81,todo,
+*2.83,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:: p .⊃. q⊃r :⊃:. p .⊃. r⊃s :⊃: p .⊃. q⊃s,PM_2_83,,*2.82,todo,
+*2.85,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p∨q .⊃. p∨r :⊃: p .∨. q⊃r,PM_2_85,,*1.3 *2.04 *2.05 *2.54 *2.55 *2.83,todo,
+*2.86,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p⊃q .⊃. p⊃r :⊃: p .⊃. q⊃r,PM_2_86,,*2.85,todo,
+*3.01,I,I,A,*3,The Logical Product of two Propositions,114,116,111,definition,,p.q .=. ∼(∼p∨∼q),PM_3_01,,,todo,Df of logical product
+*3.02,I,I,A,*3,The Logical Product of two Propositions,114,116,111,definition,,p⊃q⊃r .=. p⊃q . q⊃r,PM_3_02,,,todo,Abbreviation Df
+*3.03,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢.φp and ⊢.ψp (elementary) ⇒ ⊢.φp.ψp,PM_3_03,,*1.01 *1.7 *1.11 *1.72 *2.11 *2.32 *3.01,todo,"Meta-rule form. E-003 RESOLVED, genuine 1910 print error p.116: Dem. line (3) cites (*3.03) for (*3.01) (self-citation; cf. (*3.01) in *3.1/*3.11 same page, and PM-MATS deps include *3.01, not *3.03); not in printed Errata. Gutenberg Dem. additionally garbles phi/psi to psi throughout (its own transcription error)."
+*3.1,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: p.q .⊃. ∼(∼p∨∼q),PM_3_1,,*2.08 *3.01,todo,
+*3.11,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼(∼p∨∼q) .⊃. p.q,PM_3_11,,*2.08 *3.01,todo,
+*3.12,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼p .∨. ∼q .∨. p.q,PM_3_12,,*2.11,todo,
+*3.13,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼(p.q) .⊃. ∼p∨∼q,PM_3_13,,*2.03 *3.11,todo,
+*3.14,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼p∨∼q .⊃. ∼(p.q),PM_3_14,,*2.03 *3.1,todo,
+*3.2,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢:. p .⊃: q .⊃. p.q,PM_3_2,,*3.12,todo,
+*3.21,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢:. q .⊃: p .⊃. p.q,PM_3_21,,*2.04 *3.2,todo,
+*3.22,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: p.q .⊃. q.p,PM_3_22,,*1.4 *1.11 *2.03 *3.13 *3.14,todo,
+*3.24,I,I,A,*3,The Logical Product of two Propositions,114,117,111,theorem,,⊢. ∼(p.∼p),PM_3_24,,*1.11 *2.11,todo,Law of contradiction
+*3.26,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Simp,⊢: p.q .⊃. p,PM_3_26,,*1.01 *1.11 *2.02 *2.31 *2.53 *3.01,todo,
+*3.27,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Simp,⊢: p.q .⊃. q,PM_3_27,,*1.11 *3.22 *3.26,todo,
+*3.3,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Exp,⊢:. p.q .⊃. r :⊃: p .⊃. q⊃r,PM_3_3,,*1.01 *1.11 *2.03 *2.04 *2.05 *2.08 *3.01,todo,Exportation
+*3.31,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Imp,⊢:. p .⊃. q⊃r :⊃: p.q .⊃. r,PM_3_31,,*1.01 *1.11 *2.08 *2.31 *2.53 *3.01,todo,Importation
+*3.33,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Syll,⊢: p⊃q . q⊃r .⊃. p⊃r,PM_3_33,,*2.05 *3.31,todo,
+*3.34,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Syll,⊢: q⊃r . p⊃q .⊃. p⊃r,PM_3_34,,*2.05 *3.31,todo,"E-004 RESOLVED, Wikisource transcription error: 1910 print p.118 has [Syll.Imp] with opening bracket (as *3.33); Gutenberg agrees."
+*3.35,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Ass,⊢: p . p⊃q .⊃. q,PM_3_35,,*2.27 *3.31,todo,Principle of assertion
+*3.37,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Transp,⊢:. p.q .⊃. r :⊃: p.∼r .⊃. ∼q,PM_3_37,,*1.11 *2.03 *2.05 *3.3 *3.31,todo,
+*3.4,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢: p.q .⊃. p⊃q,PM_3_4,,*1.01 *2.03 *2.51 *3.01,todo,
+*3.41,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. p⊃r .⊃: p.q .⊃. r,PM_3_41,,*2.05 *3.26,todo,
+*3.42,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. q⊃r .⊃: p.q .⊃. r,PM_3_42,,*2.05 *3.27,todo,
+*3.43,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,Comp,⊢:. p⊃q . p⊃r .⊃: p .⊃. q.r,PM_3_43,,*1.11 *2.05 *2.77 *3.2 *3.31,todo,Composition
+*3.44,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. q⊃p . r⊃p .⊃: q∨r .⊃. p,PM_3_44,,*1.11 *2.04 *2.05 *2.6 *2.53 *3.3 *3.31,todo,
+*3.45,I,I,A,*3,The Logical Product of two Propositions,114,119,113,theorem,Fact,⊢:. p⊃q .⊃: p.r .⊃. q.r,PM_3_45,,*1.01 *1.11 *2.03 *2.05 *2.08 *3.01,todo,Factor
+*3.47,I,I,A,*3,The Logical Product of two Propositions,114,119,113,theorem,,⊢:. p⊃r . q⊃s .⊃: p.q .⊃. r.s,PM_3_47,,*1.11 *2.83 *3.03 *3.22 *3.27 *3.45,todo,Praeclarum theorema
+*3.48,I,I,A,*3,The Logical Product of two Propositions,114,119,114,theorem,,⊢:. p⊃r . q⊃s .⊃: p∨q .⊃. r∨s,PM_3_48,,*1.4 *1.6 *1.11 *2.83 *3.26 *3.27,todo,
+*4.01,I,I,A,*4,Equivalence and Formal Rules,120,122,117,definition,,p≡q .=. p⊃q . q⊃p,PM_4_01,,,todo,"Df of equivalence. E-005 RESOLVED, Wikisource transcription error: summary p.120 prints p\equiv q .=. p\supset q . q\supset p with the dot; Gutenberg agrees. Formal Df restated p.122 (pinned page)."
+*4.02,I,I,A,*4,Equivalence and Formal Rules,120,122,117,definition,,p≡q≡r .=. p≡q . q≡r,PM_4_02,,,todo,Abbreviation Df
+*4.1,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,Transp,⊢: p⊃q .≡. ∼q⊃∼p,PM_4_1,,*2.16 *2.17,todo,
+*4.11,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,Transp,⊢: p≡q .≡. ∼p≡∼q,PM_4_11,,*2.16 *2.17 *3.22 *3.47,todo,
+*4.12,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢: p≡∼q .≡. q≡∼p,PM_4_12,,*2.03 *2.15,todo,
+*4.13,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢. p≡∼(∼p),PM_4_13,,*2.12 *2.14,todo,Double negation
+*4.14,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢:. p.q .⊃. r :≡: p.∼r .⊃. ∼q,PM_4_14,,*3.37 *4.13,todo,
+*4.15,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢:. p.q .⊃. ∼r :≡: q.r .⊃. ∼p,PM_4_15,,*3.22 *4.13 *4.14,todo,
+*4.2,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢. p≡p,PM_4_2,,*2.08 *3.2,todo,
+*4.21,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢: p≡q .≡. q≡p,PM_4_21,,*3.22,todo,
+*4.22,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢: p≡q . q≡r .⊃. p≡r,PM_4_22,,*1.11 *2.83 *3.26 *3.27 *3.43,todo,
+*4.24,I,I,A,*4,Equivalence and Formal Rules,120,123,117,theorem,,⊢: p .≡. p.p,PM_4_24,,*1.11 *2.43 *3.2 *3.26,todo,"E-006 RESOLVED, Wikisource transcription error: summary p.121 prints *4.24 as p\equiv p.p and *4.25 as p\equiv p\lor p; Wikisource dropped the *4.25 line and attached its form to *4.24. Gutenberg agrees with print."
+*4.25,I,I,A,*4,Equivalence and Formal Rules,120,123,117,theorem,,⊢: p .≡. p∨p,PM_4_25,,*1.2 *1.3,todo,
+*4.3,I,I,A,*4,Equivalence and Formal Rules,120,123,118,theorem,,⊢: p.q .≡. q.p,PM_4_3,,*3.22,todo,
+*4.31,I,I,A,*4,Equivalence and Formal Rules,120,123,118,theorem,,⊢: p∨q .≡. q∨p,PM_4_31,,*1.4,todo,
+*4.32,I,I,A,*4,Equivalence and Formal Rules,120,123,118,theorem,,⊢: (p.q).r .≡. p.(q.r),PM_4_32,,*1.01 *1.11 *3.01 *4.11 *4.12 *4.15 *4.22,todo,
+*4.33,I,I,A,*4,Equivalence and Formal Rules,120,123,118,theorem,,⊢: (p∨q)∨r .≡. p∨(q∨r),PM_4_33,,*2.31 *2.32,todo,
+*4.34,I,I,A,*4,Equivalence and Formal Rules,120,124,118,definition,,p.q.r .=. (p.q).r,PM_4_34,,,todo,Bracket-avoidance Df
+*4.36,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p≡q .⊃: p.r .≡. q.r,PM_4_36,,*3.45 *3.47,todo,
+*4.37,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p≡q .⊃: p∨r .≡. q∨r,PM_4_37,,*1.6 *3.47,todo,
+*4.38,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p≡r . q≡s .⊃: p.q .≡. r.s,PM_4_38,,*3.22 *3.47 *4.32,todo,
+*4.39,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p≡r . q≡s .⊃: p∨q .≡. r∨s,PM_4_39,,*3.22 *3.47 *3.48 *4.32,todo,
+*4.4,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p . q∨r .≡: p.q .∨. p.r,PM_4_4,,*1.11 *3.2 *3.26 *3.27 *3.31 *3.43 *3.44 *3.48,todo,Distributive
+*4.41,I,I,A,*4,Equivalence and Formal Rules,120,124,119,theorem,,⊢: p∨.q.r :≡. p∨q . p∨r,PM_4_41,,*1.6 *1.11 *2.53 *2.54 *3.26 *3.27 *3.43 *3.47,todo,Distributive
+*4.42,I,I,A,*4,Equivalence and Formal Rules,120,124,119,theorem,,⊢:. p .≡: p.q .∨. p.∼q,PM_4_42,,*1.11 *2.11 *3.21 *3.26 *4.4 *4.22,todo,
+*4.43,I,I,A,*4,Equivalence and Formal Rules,120,125,119,theorem,,⊢:. p .≡: p∨q . p∨∼q,PM_4_43,,*1.11 *2.2 *2.53 *2.65 *3.31 *3.43 *3.47,todo,
+*4.44,I,I,A,*4,Equivalence and Formal Rules,120,125,119,theorem,,⊢:. p .≡: p .∨. p.q,PM_4_44,,*1.11 *2.2 *2.08 *3.26 *3.44,todo,Absorption
+*4.45,I,I,A,*4,Equivalence and Formal Rules,120,125,119,theorem,,⊢: p .≡. p . p∨q,PM_4_45,,*2.2 *3.26,todo,Absorption
+*4.5,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: p.q .≡. ∼(∼p∨∼q),PM_4_5,,*3.01 *4.2,todo,De Morgan
+*4.51,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼(p.q) .≡. ∼p∨∼q,PM_4_51,,*4.5 *4.12,todo,De Morgan
+*4.52,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: p.∼q .≡. ∼(∼p∨q),PM_4_52,,*4.5 *4.13,todo,"E-007 RESOLVED, Wikisource transcription error: 1910 print p.125 has \sim(\sim p\lor q); Gutenberg agrees. Ledger statement correct."
+*4.53,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼(p.∼q) .≡. ∼p∨q,PM_4_53,,*4.12 *4.52,todo,
+*4.54,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼p.q .≡. ∼(p∨∼q),PM_4_54,,*4.5 *4.13,todo,
+*4.55,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼(∼p.q) .≡. p∨∼q,PM_4_55,,*4.12 *4.54,todo,
+*4.56,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼p.∼q .≡. ∼(p∨q),PM_4_56,,*4.13 *4.54,todo,
+*4.57,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼(∼p.∼q) .≡. p∨q,PM_4_57,,*4.12 *4.56,todo,
+*4.6,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: p⊃q .≡. ∼p∨q,PM_4_6,,*1.01 *4.2,todo,
+*4.61,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼(p⊃q) .≡. p.∼q,PM_4_61,,*4.6 *4.11 *4.52,todo,
+*4.62,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: p⊃∼q .≡. ∼p∨∼q,PM_4_62,,*4.6,todo,
+*4.63,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼(p⊃∼q) .≡. p.q,PM_4_63,,*4.5 *4.11 *4.62,todo,
+*4.64,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼p⊃q .≡. p∨q,PM_4_64,,*2.53 *2.54,todo,
+*4.65,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼(∼p⊃q) .≡. ∼p.∼q,PM_4_65,,*4.11 *4.56 *4.64,todo,
+*4.66,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼p⊃∼q .≡. p∨∼q,PM_4_66,,*4.64,todo,
+*4.67,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼(∼p⊃∼q) .≡. ∼p.q,PM_4_67,,*4.11 *4.54 *4.66,todo,
+*4.7,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢:. p⊃q .≡: p .⊃. p.q,PM_4_7,,*1.11 *2.05 *2.08 *3.3 *3.27 *3.43,todo,
+*4.71,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢:. p⊃q .≡: p .≡. p.q,PM_4_71,,*1.11 *3.21 *3.26 *4.7 *4.22,todo,
+*4.72,I,I,A,*4,Equivalence and Formal Rules,120,126,121,theorem,,⊢:. p⊃q .≡: q .≡. p∨q,PM_4_72,,*4.1 *4.12 *4.22 *4.31 *4.57 *4.71,todo,
+*4.73,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. q .⊃: p .≡. p.q,PM_4_73,,*3.31 *4.71,todo,
+*4.74,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. ∼p .⊃: q .≡. p∨q,PM_4_74,,*2.21 *4.72,todo,
+*4.76,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. p⊃q . p⊃r .≡: p .⊃. q.r,PM_4_76,,*1.01 *4.41,todo,
+*4.77,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. q⊃p . r⊃p .≡: q∨r .⊃. p,PM_4_77,,*1.3 *2.2 *3.44,todo,
+*4.78,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. p⊃q .∨. p⊃r :≡: p .⊃. q∨r,PM_4_78,,*1.01 *4.2 *4.22 *4.25 *4.31 *4.33 *4.37,todo,Class analogue false (PM's own note)
+*4.79,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. q⊃p .∨. r⊃p :≡: q.r .⊃. p,PM_4_79,,*2.15 *3.01 *4.1 *4.2 *4.22 *4.39 *4.78,todo,Class analogue false (PM's own note)
+*4.8,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢: p⊃∼p .≡. ∼p,PM_4_8,,*2.01 *2.02,todo,
+*4.81,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢: ∼p⊃p .≡. p,PM_4_81,,*2.02 *2.18,todo,
+*4.82,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢: p⊃q . p⊃∼q .≡. ∼p,PM_4_82,,*2.21 *2.65 *3.31 *3.43,todo,
+*4.83,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢: p⊃q . ∼p⊃q .≡. q,PM_4_83,,*2.02 *2.61 *3.31 *3.43,todo,
+*4.84,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢:. p≡q .⊃: p⊃r .≡. q⊃r,PM_4_84,,*2.06 *3.47,todo,
+*4.85,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢:. p≡q .⊃: r⊃p .≡. r⊃q,PM_4_85,,*2.05 *3.47,todo,
+*4.86,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢:. p≡q .⊃: p≡r .≡. q≡r,PM_4_86,,*4.21 *4.22,todo,
+*4.87,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢:. p.q .⊃. r :≡: p .⊃. q⊃r :≡: q .⊃. p⊃r :≡: q.p .⊃. r,PM_4_87,,*2.04 *3.3 *3.31,todo,Exp/Imp/Comm combined
+*5.1,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p.q .⊃. p≡q,PM_5_1,,*3.4 *3.22,todo,
+*5.11,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p⊃q .∨. ∼p⊃q,PM_5_11,,*2.5 *2.54,todo,
+*5.12,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p⊃q .∨. p⊃∼q,PM_5_12,,*2.51 *2.54,todo,
+*5.13,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p⊃q .∨. q⊃p,PM_5_13,,*2.521,todo,
+*5.14,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p⊃q .∨. q⊃r,PM_5_14,,*2.02 *2.03 *2.21,todo,
+*5.15,I,I,A,*5,Miscellaneous Propositions,128,129,124,theorem,,⊢: p≡q .∨. p≡∼q,PM_5_15,,*1.11 *2.54 *4.12 *4.41 *4.61 *5.1,todo,
+*5.16,I,I,A,*5,Miscellaneous Propositions,128,129,124,theorem,,⊢. ∼(p≡q . p≡∼q),PM_5_16,,*1.01 *1.11 *2.01 *2.04 *2.05 *2.08 *3.3 *3.26 *3.27 *4.01 *4.51 *4.65 *4.82,todo,
+*5.17,I,I,A,*5,Miscellaneous Propositions,128,129,124,theorem,,⊢: p∨q . ∼(p.q) .≡. p≡∼q,PM_5_17,,*2.03 *4.21 *4.38 *4.63 *4.64,todo,XOR form
+*5.18,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢: p≡q .≡. ∼(p≡∼q),PM_5_18,,*5.15 *5.16 *5.17,todo,
+*5.19,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢. ∼(p≡∼p),PM_5_19,,*4.2 *5.18,todo,
+*5.21,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢: ∼p . ∼q .⊃. p≡q,PM_5_21,,*4.11 *5.1,todo,
+*5.22,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢:. ∼(p≡q) .≡: p.∼q .∨. q.∼p,PM_5_22,,*4.39 *4.51 *4.61,todo,
+*5.23,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢:. p≡q .≡: p.q .∨. ∼p.∼q,PM_5_23,,*4.13 *4.36 *5.18 *5.22,todo,
+*5.24,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢:. ∼(p.q .∨. ∼p.∼q) .≡: p.∼q .∨. q.∼p,PM_5_24,,*5.22 *5.23,todo,
+*5.25,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢:. p∨q .≡: p⊃q .⊃. q,PM_5_25,,*2.62 *2.68,todo,
+*5.3,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p.q .⊃. r :≡: p.q .⊃. p.r,PM_5_3,,*2.02 *2.04 *2.05,todo,
+*5.31,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. r . p⊃q :⊃: p .⊃. q.r,PM_5_31,,*2.02 *2.04,todo,
+*5.32,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p .⊃. q≡r :≡: p.q .≡. p.r,PM_5_32,,*3.3 *3.31 *4.76 *5.3,todo,
+*5.33,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p . q⊃r .≡: p : p.q .⊃. r,PM_5_33,,*4.73 *4.84 *5.32,todo,
+*5.35,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p⊃q . p⊃r .⊃: p .⊃. q≡r,PM_5_35,,*2.04 *5.1,todo,
+*5.36,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢: p . p≡q .≡. q . p≡q,PM_5_36,,*3.35 *4.38,todo,
+*5.4,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p .⊃. p⊃q :≡. p⊃q,PM_5_4,,*2.02 *2.43,todo,
+*5.41,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p⊃q .⊃. p⊃r :≡: p .⊃. q⊃r,PM_5_41,,*2.77 *2.86,todo,
+*5.42,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:: p .⊃. q⊃r :≡:. p .⊃: q .⊃. p.r,PM_5_42,,*4.87 *5.3,todo,
+*5.44,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:: p⊃q .⊃:. p⊃r .≡: p .⊃. q.r,PM_5_44,,*4.76 *5.3 *5.32,todo,
+*5.5,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p .⊃: p⊃q .≡. q,PM_5_5,,*2.02 *3.3 *3.35,todo,
+*5.501,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p .⊃: q .≡. p≡q,PM_5_501,,*3.3 *3.35 *5.1,todo,Three-digit insertion number
+*5.53,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p∨q∨r .⊃. s :≡: p⊃s . q⊃s . r⊃s,PM_5_53,,*4.77,todo,
+*5.54,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p.q .≡. p :∨: p.q .≡. q,PM_5_54,,*2.03 *4.44 *4.73 *5.1,todo,
+*5.55,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p∨q .≡. p :∨: p∨q .≡. q,PM_5_55,,*1.3 *4.74 *5.1,todo,
+*5.6,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p.∼q .⊃. r :≡: p .⊃. q∨r,PM_5_6,,*4.64 *4.85 *4.87,todo,
+*5.61,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢: p∨q . ∼q .≡. p.∼q,PM_5_61,,*4.74 *5.32,todo,
+*5.62,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p.q .∨. ∼q :≡. p∨∼q,PM_5_62,,*4.7,todo,
+*5.63,I,I,A,*5,Miscellaneous Propositions,128,131,125,theorem,,⊢:. p∨q .≡: p .∨. ∼p.q,PM_5_63,,*5.62,todo,
+*5.7,I,I,A,*5,Miscellaneous Propositions,128,131,125,theorem,,⊢:. p∨r .≡. q∨r :≡: r .∨. p≡q,PM_5_7,,*1.3 *4.37 *4.74 *5.1,todo,
+*5.71,I,I,A,*5,Miscellaneous Propositions,128,131,125,theorem,,⊢:. q⊃∼r .⊃: p∨q . r .≡. p.r,PM_5_71,,*1.11 *4.4 *4.22 *4.51 *4.62 *4.74,todo,
+*5.74,I,I,A,*5,Miscellaneous Propositions,128,131,126,theorem,,⊢:. p .⊃. q≡r :≡: p⊃q .≡. p⊃r,PM_5_74,,*4.22 *4.38 *4.76 *5.41,todo,
+*5.75,I,I,A,*5,Miscellaneous Propositions,128,131,126,theorem,,⊢:. r⊃∼q : p .≡. q∨r :⊃: p.∼q .≡. r,PM_5_75,,*1.11 *2.04 *3.26 *3.27 *4.77 *5.6,todo,
