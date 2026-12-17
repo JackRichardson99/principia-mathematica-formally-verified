@@ -1,50 +1,88 @@
-# Principia Mathematica, Formally Verified
+<div align="center">
 
-A page-by-page Lean 4 formalization of Russell & Whitehead's
-*Principia Mathematica*, proposition by proposition, with every result
-mapped to its exact location in the original — volume, part, section,
-proposition number, and page — and every error, gap, or rejected
-assumption located precisely where it occurs.
+**1910 · 1912 · 1913**
 
-Project page: https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed
+# Principia Mathematica
+### Formally Verified
 
-## Base text
+*A critical edition of Alfred North Whitehead and Bertrand Russell’s* Principia Mathematica *in Lean 4*
 
-The first-edition body with 1910 pagination, formalized as the historical
-object. The second edition's new material (Introduction, Appendix A/*8,
-Appendix B/*89, Appendix C) will be treated as its own later milestone,
-with second-edition corrections noted in the errata ledger.
+[Research project](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed) &nbsp; · &nbsp; [Proposition ledger](ledger/ledger-m1.csv) &nbsp; · &nbsp; [Research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) &nbsp; · &nbsp; [Contribute](CONTRIBUTING.md)
 
-## Method
+</div>
 
-- **Source mapping.** Each proposition (*1.1, *2.08, *54.43, …) gets a
-  ledger entry: original statement, page reference, Lean statement,
-  proof status, and notes. Nothing is formalized without its page anchor.
-- **Proof fidelity.** Theorems are proved from the primitive propositions
-  and earlier ledger entries following *Principia*'s own citations, not
-  by automated tautology checking.
-- **Errata ledger.** A standing record of errors and discrepancies,
-  checked against the 1910 page images. Discrepancies are noted
-  explicitly, never silently repaired.
-- **Verification standard.** Every landed file compiles sorry-free with
-  standard axioms only (propext, Classical.choice, Quot.sound).
+---
 
-## Milestones
+**Can we reconstruct the arguments of *Principia Mathematica* using the rules Whitehead and Russell gave their readers?** This project follows the first edition page by page. For every numbered item, the aim is to connect the printed text to a precise statement, a record of its dependencies and a proof that another reader can check.
 
-| Milestone | Scope | Status |
-|---|---|---|
-| M1 | Ledger infrastructure + *1–*5 (theory of deduction), fully page-mapped | Ledger complete: 206 items, 1910 pages pinned, dependencies filled; Lean not yet landed |
-| M2 | *9–*25 (propositional functions, classes, relations basics) | Not started |
-| M3 | *26–*43 + first errata report | Not started |
-| M4 | *54–*73 (cardinal numbers) | Not started |
-| M5+ | Volumes II–III in order | Not started |
+> **Volume I  ·  The theory of deduction**  
+> 206 entries mapped to printed pages 95–131. The ledger records 189 theorems and 560 dependency references. All Lean statements and proofs remain open. *Formally Verified* names the goal of the edition.
 
-## Sources
+## One page, five lines
 
-- *Principia Mathematica* Vol. I (1910), Wikisource transcription and
-  Project Gutenberg #78050; statements checked against page images.
-- PM-MATS (University of Iowa / Western Kentucky University): citation
-  network of all 9,944 starred numbers, used for proof dependencies.
+Open Volume I at **page 105**. Proposition **∗2·08** says that every proposition implies itself. In modern Lean, a proof can be as short as `fun h => h`. The printed demonstration takes a detour through the disjunction of a proposition with itself. That detour is the argument we want to understand.
 
-AI assistance is used and disclosed per contribution: this repository is
-maintained by Jack Richardson with my assistant (Muse Spark 1.3).
+Let $A$ abbreviate $p \lor p$. The table replaces the authors’ scope dots with parentheses and retains their implication symbol.
+
+| Line | What follows | Where it comes from |
+| ---: | --- | --- |
+| 1 | $(A \supset p) \supset ((p \supset A) \supset (p \supset p))$ | Substitute $A$ for $q$ and $p$ for $r$ in ∗2·05 |
+| 2 | $A \supset p$ | ∗1·2, **Taut** |
+| 3 | $(p \supset A) \supset (p \supset p)$ | Apply ∗1·11 to lines 1 and 2 |
+| 4 | $p \supset A$ | ∗2·07, an instance of ∗1·3 |
+| 5 | $p \supset p$ | Apply ∗1·11 to lines 3 and 4 |
+
+The [Section A transcription](https://en.wikisource.org/wiki/Russell_%26_Whitehead%27s_Principia_Mathematica/Part_1/Section_A) explains why some later demonstrations omit the rule citation. Recognizing that convention helps distinguish a step a reader can supply from a gap that needs a new argument.
+
+**Try it.** Find `*2.08` in the [CSV](ledger/ledger-m1.csv). Its four direct dependencies match the four distinct citations above. Its proposed Lean name is `PM_2_08`. This is a worked reconstruction awaiting machine verification.
+
+## Three questions for every proof
+
+| Question | What we will publish |
+| --- | --- |
+| What did the authors print? | The edition, page, original notation, interpretation and any variants |
+| What did their rules establish? | A checked derivation, including substitutions, implicit steps and assumptions |
+| How does the result read today? | A modern counterpart and a proof of the connection wherever possible |
+
+The distinction matters most when the foundations change. A modern proof may use choice or an infinite domain without drawing attention to it. We will track the assumptions used in the historical derivation separately from the axioms Lean reports. Proving that an assumption is **necessary** requires an additional argument.
+
+## Inside the first milestone
+
+| Volume I | Printed pages | Entries |
+| --- | ---: | ---: |
+| ∗1 · Primitive ideas and propositions | 95–101 | 11 |
+| ∗2 · Immediate consequences | 102–113 | 68 |
+| ∗3 · Logical product | 114–119 | 28 |
+| ∗4 · Equivalence and formal rules | 120–127 | 61 |
+| ∗5 · Miscellaneous propositions | 128–131 | 38 |
+| **Total** | **95–131** | **206** |
+
+The [original source review](ledger/ledger-m1.md) records the page checks and earlier corrections. In the CSV, `page` gives the printed page and `page_pm_mats` preserves the index reference. Their difference varies. Some statements already incorporate corrections, so consult the accompanying notes before quoting a line as printed.
+
+## From deduction to arithmetic
+
+| Milestone | Text | Research focus |
+| --- | --- | --- |
+| **M1** | I · ∗1–∗5 | Reconstruct deduction through ∗2·08, then complete the section |
+| **M2** | I · ∗9–∗14, ∗20–∗25 | Orders, reducibility, descriptions, classes and relations |
+| **M3** | I · ∗30–∗38, ∗40–∗43 | Relational operations, products and sums |
+| **M4** | I · ∗50–∗56, ∗60–∗65, ∗70–∗74 | Couples, relative types and similarity |
+| **M5** | I · ∗80–∗85, ∗88 | Selections and the multiplicative axiom |
+| **M6** | I · ∗90–∗97 | Inductive relations and the Volume I report |
+| **M7–M8** | II and III | Reconstruct each volume in printed order |
+| **M9** | Second edition | Compare the new introduction, appendices and revisions |
+
+We follow the original numbering, including its gaps. Each section closes with a report listing checked results, repairs and unresolved questions. Later corrections remain visible beside the original readings.
+
+## How to participate
+
+- **Read a page.** Compare a scan with its [ledger entry](ledger/ledger-m1.csv). Start with ∗2·52 on p. 112, where the ledger records a correction.
+- **Check an argument.** Trace a substitution or explain an omitted step in the authors’ notation.
+- **Build the formalization.** Begin with the [verification standard](METHOD.md) and review the [current setup](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/forge).
+
+See [Contributing](CONTRIBUTING.md) for a submission template and [Research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) for the audit, open questions and source guide.
+
+---
+
+**Project lead** · [Jack Richardson](https://github.com/JackRichardson99)  
+**Editorial record** · The initial ledger and repository documentation credit Muse Spark 1.3. ChatGPT assisted with the December 2026 structural audit, worked example and revised documentation. AI contributions are disclosed individually.
