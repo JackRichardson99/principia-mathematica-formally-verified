@@ -17,4 +17,4 @@ One record per difficult route, linked from the relevant GitHub issue. Include n
 
 The [∗2 chapter report](../../CHAPTER-2.md) identifies ∗2·15 and ∗2·67 as alternative routes. It gives proposed printed-route reconstructions. These should be researched under [issue #3](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/3). This index makes no claim that either original route failed or is impossible.
 
-Begin the next new proof-attempt record with [∗3·03](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/4). Record all actual attempts; the planned route is not a verified proof.
+[∗3·03 logical-product pilot](../../CHAPTER-3-PILOT.md) — direct historical route, literal self-reference obstruction, and rejected modern shortcut; see [issue #4](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/4) and its pull request for machine evidence.
