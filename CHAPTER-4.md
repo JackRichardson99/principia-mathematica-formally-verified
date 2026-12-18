@@ -33,7 +33,7 @@ The categories are those of [CHAPTER-3.md](CHAPTER-3.md). In ∗4 a proof counts
 
 ## Proposition register
 
-Pages are 1910. *Lean references* include the numbered propositions behind each derived rule a proof uses. ∗1·01, ∗1·11 and ∗3·01 are left out of both reference columns.
+Pages are 1910. *Lean references* include the numbered propositions behind each derived rule a proof uses. ∗1·01, ∗1·11 and ∗3·01 are left out of both reference columns. The column is computed by `scripts/lean_refs.py`, and `Tests/test_lean_refs.py` fails if it drifts from the proofs.
 
 | Entry | Page | Name | Printed statement | Lean references | Printed citations (PM-MATS) | Classification |
 | --- | ---: | --- | --- | --- | --- | --- |
@@ -64,11 +64,11 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·45 | 125 |  | `⊢: p .≡. p . p∨q` | ∗2·08, ∗2·2, ∗3·03, ∗3·26, ∗3·43 | ∗2·2, ∗3·26 | Cited |
 | ∗4·5 | 125 |  | `⊢: p.q .≡. ∼(∼p∨∼q)` | ∗4·2 | ∗4·2 | Cited |
 | ∗4·51 | 125 |  | `⊢: ∼(p.q) .≡. ∼p∨∼q` | ∗3·26, ∗4·12, ∗4·21, ∗4·5 | ∗4·12, ∗4·5 | Cited |
-| ∗4·52 | 125 |  | `⊢: p.∼q .≡. ∼(∼p∨q)` | ∗1·6, ∗2·16, ∗2·38, ∗3·03, ∗3·26, ∗3·27, ∗4·13, ∗4·2, ∗4·21, ∗4·22, ∗4·5 | ∗4·13, ∗4·5 | Expanded (replacement of ∗4·13 inside the negated disjunction, spelled out) |
+| ∗4·52 | 125 |  | `⊢: p.∼q .≡. ∼(∼p∨q)` | ∗1·6, ∗2·05, ∗2·16, ∗2·38, ∗3·03, ∗3·26, ∗3·27, ∗4·13, ∗4·2, ∗4·21, ∗4·22, ∗4·5 | ∗4·13, ∗4·5 | Expanded (replacement of ∗4·13 inside the negated disjunction, spelled out) |
 | ∗4·53 | 125 |  | `⊢: ∼(p.∼q) .≡. ∼p∨q` | ∗3·26, ∗4·12, ∗4·21, ∗4·52 | ∗4·12, ∗4·52 | Cited |
-| ∗4·54 | 125 |  | `⊢: ∼p.q .≡. ∼(p∨∼q)` | ∗1·6, ∗2·16, ∗2·38, ∗3·03, ∗3·26, ∗3·27, ∗4·13, ∗4·2, ∗4·21, ∗4·22, ∗4·5 | ∗4·13, ∗4·5 | Expanded (replacement of ∗4·13 inside the negated disjunction, spelled out) |
+| ∗4·54 | 125 |  | `⊢: ∼p.q .≡. ∼(p∨∼q)` | ∗1·6, ∗2·05, ∗2·16, ∗2·38, ∗3·03, ∗3·26, ∗3·27, ∗4·13, ∗4·2, ∗4·21, ∗4·22, ∗4·5 | ∗4·13, ∗4·5 | Expanded (replacement of ∗4·13 inside the negated disjunction, spelled out) |
 | ∗4·55 | 125 |  | `⊢: ∼(∼p.q) .≡. p∨∼q` | ∗3·26, ∗4·12, ∗4·21, ∗4·54 | ∗4·12, ∗4·54 | Cited |
-| ∗4·56 | 125 |  | `⊢: ∼p.∼q .≡. ∼(p∨q)` | ∗1·6, ∗2·16, ∗2·38, ∗3·03, ∗3·26, ∗3·27, ∗4·13, ∗4·2, ∗4·21, ∗4·22, ∗4·54 | ∗4·13, ∗4·54 | Expanded (replacement of ∗4·13 inside the negated disjunction, spelled out) |
+| ∗4·56 | 125 |  | `⊢: ∼p.∼q .≡. ∼(p∨q)` | ∗1·6, ∗2·05, ∗2·16, ∗2·38, ∗3·03, ∗3·26, ∗3·27, ∗4·13, ∗4·2, ∗4·21, ∗4·22, ∗4·54 | ∗4·13, ∗4·54 | Expanded (replacement of ∗4·13 inside the negated disjunction, spelled out) |
 | ∗4·57 | 125 |  | `⊢: ∼(∼p.∼q) .≡. p∨q` | ∗3·26, ∗4·12, ∗4·21, ∗4·56 | ∗4·12, ∗4·56 | Cited |
 | ∗4·6 | 126 |  | `⊢: p⊃q .≡. ∼p∨q` | ∗4·2 | ∗4·2 | Cited |
 | ∗4·61 | 126 |  | `⊢: ∼(p⊃q) .≡. p.∼q` | ∗3·03, ∗3·26, ∗4·11, ∗4·21, ∗4·22, ∗4·52, ∗4·6 | ∗4·11, ∗4·52, ∗4·6 | Cited |

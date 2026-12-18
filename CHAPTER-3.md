@@ -19,7 +19,7 @@ All 26 theorem entries of ∗3 (pp. 116–119) now have Lean derivations in the 
 
 ## Proposition register
 
-Pages are 1910. *Lean references* are the distinct earlier propositions and primitive propositions used in the proof term, leaving out ∗1·01, ∗1·11 and ∗3·01, which enter through definitional unfolding and `Derives.mp`. *Printed citations* are the ledger's `deps_pm` with the same three left out.
+Pages are 1910. *Lean references* are the distinct earlier propositions and primitive propositions used in the proof term, leaving out ∗1·01, ∗1·11 and ∗3·01, which enter through definitional unfolding and `Derives.mp`. *Printed citations* are the ledger's `deps_pm` with the same three left out. The column is computed by `scripts/lean_refs.py`, and `Tests/test_lean_refs.py` fails if it drifts from the proofs.
 
 | Entry | Page | Name | Printed statement | Lean references | Printed citations (PM-MATS) | Classification |
 | --- | ---: | --- | --- | --- | --- | --- |

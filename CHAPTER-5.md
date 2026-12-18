@@ -32,7 +32,7 @@ The categories and the meaning of **cited** are those of [CHAPTER-4.md](CHAPTER-
 
 ## Proposition register
 
-Pages are 1910. *Lean references* include the numbered propositions behind each derived rule a proof uses. ∗1·01, ∗1·11, ∗3·01 and ∗4·01 are left out of both reference columns.
+Pages are 1910. *Lean references* include the numbered propositions behind each derived rule a proof uses. ∗1·01, ∗1·11, ∗3·01 and ∗4·01 are left out of both reference columns. The column is computed by `scripts/lean_refs.py`, and `Tests/test_lean_refs.py` fails if it drifts from the proofs.
 
 | Entry | Page | Name | Printed statement | Lean references | Printed citations (PM-MATS) | Classification |
 | --- | ---: | --- | --- | --- | --- | --- |

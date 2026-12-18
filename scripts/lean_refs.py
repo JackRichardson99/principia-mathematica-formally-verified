@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""List the numbered propositions each Lean proof in Solution.lean refers to.
+
+Usage: python3 scripts/lean_refs.py [--check] [CHAPTER-N.md ...]
+
+A reference is a PM_x_y theorem named in the proof term, a primitive constructor of
+Derives (Taut ∗1·2, Add ∗1·3, Perm ∗1·4, Assoc ∗1·5, Sum ∗1·6), or, for each derived
+rule of namespace Principia.Rule that the proof uses, the references of that rule,
+followed recursively. The definitions ∗1·01, ∗2·33, ∗3·01, ∗3·02, ∗4·01, ∗4·02 and
+∗4·34 and detachment (∗1·11) are left out, as in the chapter reports.
+
+With --check, compare the "Lean references" column of each chapter report given with
+this computation and exit non-zero on any difference.
+"""
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DEFINITIONS = {"3_01", "3_02", "4_01", "4_02", "4_34", "2_33"}
+PRIMITIVES = {"taut": "∗1·2", "add": "∗1·3", "perm": "∗1·4", "assoc": "∗1·5", "sum": "∗1·6"}
+
+
+def load(path=ROOT / "Solution.lean"):
+    src = path.read_text(encoding="utf-8")
+    src = re.sub(r"/-.*?-/", "", src, flags=re.S)
+    src = re.sub(r"^#print.*$", "", src, flags=re.M)
+    rules = set()
+    for block in re.findall(r"^namespace Principia\.Rule\n(.*?)^end Principia\.Rule", src, re.S | re.M):
+        rules |= set(re.findall(r"^theorem (\w+)", block, re.M))
+    bodies = {}
+    for chunk in re.split(r"\n(?=theorem |example |namespace |end |open )", src):
+        m = re.match(r"theorem (?:Principia\.)?(\S+)", chunk)
+        if m and ":=" in chunk:
+            bodies[m.group(1)] = chunk.split(":=", 1)[1]
+    return bodies, rules
+
+
+def references(name, bodies, rules, memo=None):
+    memo = {} if memo is None else memo
+    if name in memo:
+        return memo[name]
+    body = bodies[name]
+    out = {f"∗{a}·{b}" for a, b in re.findall(r"\bPM_(\d+)_(\d+)\b", body) if f"{a}_{b}" not in DEFINITIONS}
+    out |= {v for k, v in PRIMITIVES.items() if re.search(rf"\bDerives\.{k}\b", body)}
+    for rule in rules:
+        if rule != name and re.search(rf"(?<![\w.]){rule}\b", body):
+            out |= references(rule, bodies, rules, memo)
+    memo[name] = out
+    return out
+
+
+def order(ref):
+    chapter, number = ref[1:].split("·")
+    return int(chapter), float("0." + number)
+
+
+def fmt(refs):
+    return ", ".join(sorted(refs, key=order))
+
+
+def check(paths, bodies, rules):
+    bad = 0
+    for path in paths:
+        for line in Path(path).read_text(encoding="utf-8").splitlines():
+            m = re.match(r"^\| (∗\d+·\d+) \|", line)
+            if not m:
+                continue
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            name = "PM_" + m.group(1)[1:].replace("·", "_")
+            if name not in bodies:
+                continue
+            want = fmt(references(name, bodies, rules))
+            if cells[4] != want:
+                bad += 1
+                print(f"{path}: {m.group(1)}: report has [{cells[4]}], proof has [{want}]")
+    return bad
+
+
+def main(argv):
+    bodies, rules = load()
+    if argv and argv[0] == "--check":
+        bad = check(argv[1:], bodies, rules)
+        print(f"{bad} mismatch(es)")
+        return 1 if bad else 0
+    for name in argv or sorted(n for n in bodies if n.startswith("PM_")):
+        print(name, "|", fmt(references(name, bodies, rules)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
