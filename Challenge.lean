@@ -102,3 +102,29 @@ theorem Principia.PM_2_11 (p : Formula) : Derives (disj p (neg p)) :=
 /-- Vol. I, ∗2·12, p. 105. Instantiate ∗2·11 at ¬p and read the result via ∗1·01. -/
 theorem Principia.PM_2_12 (p : Formula) : Derives (imp p (neg (neg p))) :=
   PM_2_11 (neg p)
+
+/-- Vol. I, ∗2·13, p. 106. Lift ∗2·12 at ¬p by Sum and detach ∗2·11. -/
+theorem Principia.PM_2_13 (p : Formula) : Derives (disj p (neg (neg (neg p)))) :=
+  Derives.mp (Derives.mp (Derives.sum p (neg p) (neg (neg (neg p)))) (PM_2_12 (neg p))) (PM_2_11 p)
+
+/-- Vol. I, ∗2·14, p. 106. Permute ∗2·13 and unfold the implication. -/
+theorem Principia.PM_2_14 (p : Formula) : Derives (imp (neg (neg p)) p) :=
+  Derives.mp (Derives.perm p (neg (neg (neg p)))) (PM_2_13 p)
+
+/-- Vol. I, ∗2·16, p. 107. Compose double-negation introduction with ∗2·03 via ∗2·05. -/
+theorem Principia.PM_2_16 (p q : Formula) : Derives (imp (imp p q) (imp (neg q) (neg p))) :=
+  by
+    have h := Derives.mp (PM_2_05 p q (neg (neg q))) (PM_2_12 q)
+    exact Derives.mp (Derives.mp (PM_2_05 (imp p q) (imp p (neg (neg q))) (imp (neg q) (neg p))) (PM_2_03 p (neg q))) h
+
+/-- Vol. I, ∗2·17, p. 108. Permute via ∗2·03 then eliminate double negation by ∗2·14. -/
+theorem Principia.PM_2_17 (p q : Formula) : Derives (imp (imp (neg q) (neg p)) (imp p q)) :=
+  by
+    have h := Derives.mp (PM_2_05 p (neg (neg q)) q) (PM_2_14 q)
+    exact Derives.mp (Derives.mp (PM_2_05 (imp (neg q) (neg p)) (imp p (neg (neg q))) (imp p q)) h) (PM_2_03 (neg q) p)
+
+/-- Vol. I, ∗2·15, p. 106. Reconstruction factoring the introduction step through ∗2·16, then using ∗2·14. -/
+theorem Principia.PM_2_15 (p q : Formula) : Derives (imp (imp (neg p) q) (imp (neg q) p)) :=
+  by
+    have h := Derives.mp (PM_2_05 (neg q) (neg (neg p)) p) (PM_2_14 p)
+    exact Derives.mp (Derives.mp (PM_2_05 (imp (neg p) q) (imp (neg q) (neg (neg p))) (imp (neg q) p)) h) (PM_2_16 (neg p) q)

@@ -20,7 +20,7 @@ sources:
     author_endorsement: "n/a"
 related_formalizations: []
 status:
-  scope: "Modern detachment control and eleven numbered schemata and one editorial variant using Taut, Add, Perm, Assoc, Sum and schematic detachment."
+  scope: "Modern detachment control and sixteen numbered schemata and one editorial variant using Taut, Add, Perm, Assoc, Sum and schematic detachment."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [] # comparator targets only. Semantic comparison uses classical logic.
@@ -111,4 +111,29 @@ alignment:
       module: "Solution"
       status: "adapted"
       note: "Instantiate ∗2·11 at ¬p and read the result via ∗1·01."
+    - source: "Vol. I, ∗2·13, p. 106"
+      lean: "Principia.PM_2_13"
+      module: "Solution"
+      status: "adapted"
+      note: "Lift ∗2·12 at ¬p by Sum and detach ∗2·11."
+    - source: "Vol. I, ∗2·14, p. 106"
+      lean: "Principia.PM_2_14"
+      module: "Solution"
+      status: "adapted"
+      note: "Permute ∗2·13 and unfold the implication."
+    - source: "Vol. I, ∗2·16, p. 107"
+      lean: "Principia.PM_2_16"
+      module: "Solution"
+      status: "adapted"
+      note: "Compose double-negation introduction with ∗2·03 via ∗2·05."
+    - source: "Vol. I, ∗2·17, p. 108"
+      lean: "Principia.PM_2_17"
+      module: "Solution"
+      status: "adapted"
+      note: "Permute via ∗2·03 then eliminate double negation by ∗2·14."
+    - source: "Vol. I, ∗2·15, p. 106"
+      lean: "Principia.PM_2_15"
+      module: "Solution"
+      status: "adapted"
+      note: "Reconstruction factoring the introduction step through ∗2·16, then using ∗2·14."
 acknowledgements: "Lean, Principia and the Lean comparator developers."

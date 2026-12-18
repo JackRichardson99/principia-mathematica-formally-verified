@@ -10,6 +10,11 @@ On Linux with Git, elan, Python 3, bubblewrap and working user namespaces, run `
 | PM_2_1 | Unfold implication in identity ∗2·08. (p. 105) |
 | PM_2_11 | Apply Perm to ∗2·1 by schematic detachment. (p. 105) |
 | PM_2_12 | Instantiate ∗2·11 at ¬p and read the result via ∗1·01. (p. 105) |
+| PM_2_13 | Lift ∗2·12 at ¬p by Sum and detach ∗2·11. (p. 106) |
+| PM_2_14 | Permute ∗2·13 and unfold the implication. (p. 106) |
+| PM_2_16 | Compose double-negation introduction with ∗2·03 via ∗2·05. (p. 107) |
+| PM_2_17 | Permute via ∗2·03 then eliminate double negation by ∗2·14. (p. 108) |
+| PM_2_15 | Reconstruction factoring the introduction step through ∗2·16, then using ∗2·14. (p. 106) |
 | PM_2_03 | Perm applied to two negated expressions (p. 104) |
 | PM_2_04 | Exchange from Assoc |
 | PM_2_06 | Corrected syllogism |
