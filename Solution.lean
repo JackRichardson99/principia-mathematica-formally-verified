@@ -20,11 +20,12 @@ def substF (σ : Nat → Formula) : Formula → Formula
   | neg p => neg (substF σ p)
   | disj p q => disj (substF σ p) (substF σ q)
 
-/-- Elementary fragment for the identity and syllogism pilots. Each expression is a schema over
+/-- Elementary fragment with the five primitive proposition schemata. Each expression is a schema over
 one common environment. In mp, both occurrences of p must coincide. -/
 inductive Derives : Formula → Prop where
   | taut (p) : Derives (imp (disj p p) p) -- ∗1·2, p. 100
   | add (p q) : Derives (imp q (disj p q)) -- ∗1·3, p. 100
+  | perm (p q) : Derives (imp (disj p q) (disj q p)) -- ∗1·4, p. 100
   | assoc (p q r) : Derives (imp (disj p (disj q r)) (disj q (disj p r))) -- ∗1·5, p. 101
   | sum (p q r) : Derives (imp (imp q r) (imp (disj p q) (disj p r))) -- ∗1·6, p. 101
   | mp {p q} : Derives (imp p q) → Derives p → Derives q -- ∗1·11, pp. 99–100
@@ -55,6 +56,7 @@ theorem Principia.instantiate (σ : Nat → Formula) {a : Formula} (d : Derives 
   induction d with
   | taut p => exact Derives.taut (substF σ p)
   | add p q => exact Derives.add (substF σ p) (substF σ q)
+  | perm p q => exact Derives.perm (substF σ p) (substF σ q)
   | assoc p q r => exact Derives.assoc (substF σ p) (substF σ q) (substF σ r)
   | sum p q r => exact Derives.sum (substF σ p) (substF σ q) (substF σ r)
   | mp _ _ ih₁ ih₂ => exact Derives.mp ih₁ ih₂
@@ -109,6 +111,12 @@ theorem Principia.sound (v : Nat → Prop) {a : Formula} (d : Derives a) : holds
     apply (bridge v _ _).mpr
     intro h
     exact Or.inr h
+  | perm p q =>
+    apply (bridge v _ _).mpr
+    intro h
+    change holds v p ∨ holds v q at h
+    change holds v q ∨ holds v p
+    exact h.elim Or.inr Or.inl
   | assoc p q r =>
     apply (bridge v _ _).mpr
     intro h
@@ -163,3 +171,13 @@ theorem Principia.E001_printed (p q r : Formula) :
 #print axioms Principia.PM_2_04
 #print axioms Principia.PM_2_06
 #print axioms Principia.E001_printed
+
+/-- ∗2·03, Vol. I p. 104. Perm with ¬p and ¬q, read via ∗1·01. -/
+theorem Principia.PM_2_03 (p q : Formula) :
+    Derives (imp (imp p (neg q)) (imp q (neg p))) :=
+  by
+    let σ : Nat → Formula := fun i => if i = 0 then neg p else neg q
+    fail_if_success exact Derives.perm p q
+    exact instantiate σ (Derives.perm (var 0) (var 1))
+
+#print axioms Principia.PM_2_03

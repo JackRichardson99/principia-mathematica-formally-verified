@@ -20,7 +20,7 @@ sources:
     author_endorsement: "n/a"
 related_formalizations: []
 status:
-  scope: "Modern detachment control and five numbered schemata and one editorial variant using Taut, Add, Assoc, Sum and schematic detachment."
+  scope: "Modern detachment control and six numbered schemata and one editorial variant using Taut, Add, Perm, Assoc, Sum and schematic detachment."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [] # comparator targets only. Semantic comparison uses classical logic.
@@ -81,4 +81,9 @@ alignment:
       module: "Solution"
       status: "adapted"
       note: "See M1c.md for the separate textual witnesses and proof test."
+    - source: "Vol. I, ∗2·03, p. 104"
+      lean: "Principia.PM_2_03"
+      module: "Solution"
+      status: "adapted"
+      note: "Perm (∗1·4, p. 100) applied to two negations, using ∗1·01."
 acknowledgements: "Lean, Principia and the Lean comparator developers."
