@@ -57,6 +57,6 @@ The candidate adds one theorem target (the rule ∗3·03) and two definition tar
 - [ ] Independent review: examine the source image, E-003, ∗3·02's scope and the common-environment interpretation.
 - [ ] Visually collate second-edition p. 111; compare the printed citation.
 - [ ] Resolve broader ∗1 representation questions under issue #2 before generalizing the rule.
-- [ ] Continue ∗3·1 and later results under issue #5 only after the pilot clears its review gate.
+- [ ] Continue ∗3·1 and later results under issue #5 only after the pilot clears its review gate. *Update:* at the project lead's request, ∗3·1–∗3·48 were machine-checked on the PR #13 branch before that review; see [CHAPTER-3.md](CHAPTER-3.md). The review gate still applies before merging.
 
 Actual person-hours are not measured; the original estimate remains provisional.

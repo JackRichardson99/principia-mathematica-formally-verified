@@ -81,31 +81,31 @@ pm_id,volume,part,section,chapter,chapter_title,chapter_start_page,page,page_pm_
 *3.01,I,I,A,*3,The Logical Product of two Propositions,114,116,111,definition,,p.q .=. ∼(∼p∨∼q),PM_3_01,def Principia.PM_3_01 (p q : Formula) : Formula := neg (disj (neg p) (neg q)),,landed,Df of logical product; scan p. 116 checked
 *3.02,I,I,A,*3,The Logical Product of two Propositions,114,116,111,definition,,p⊃q⊃r .=. p⊃q . q⊃r,PM_3_02,def Principia.PM_3_02 (p q r : Formula) : Formula := PM_3_01 (imp p q) (imp q r),,landed,Abbreviation Df; paired implications not nesting
 *3.03,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢.φp and ⊢.ψp (elementary) ⇒ ⊢.φp.ψp,PM_3_03,"∀ p q : Formula, Derives p → Derives q → Derives (PM_3_01 p q)",*1.01 *1.7 *1.11 *1.72 *2.11 *2.32 *3.01,proved,"Meta-rule form. E-003 RESOLVED, genuine 1910 print error p.116: Dem. line (3) cites (*3.03) for (*3.01) (self-citation; cf. (*3.01) in *3.1/*3.11 same page, and PM-MATS deps include *3.01, not *3.03); not in printed Errata. Gutenberg Dem. additionally garbles phi/psi to psi throughout (its own transcription error)."
-*3.1,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: p.q .⊃. ∼(∼p∨∼q),PM_3_1,,*2.08 *3.01,todo,
-*3.11,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼(∼p∨∼q) .⊃. p.q,PM_3_11,,*2.08 *3.01,todo,
-*3.12,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼p .∨. ∼q .∨. p.q,PM_3_12,,*2.11,todo,
-*3.13,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼(p.q) .⊃. ∼p∨∼q,PM_3_13,,*2.03 *3.11,todo,
-*3.14,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼p∨∼q .⊃. ∼(p.q),PM_3_14,,*2.03 *3.1,todo,
-*3.2,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢:. p .⊃: q .⊃. p.q,PM_3_2,,*3.12,todo,
-*3.21,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢:. q .⊃: p .⊃. p.q,PM_3_21,,*2.04 *3.2,todo,
-*3.22,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: p.q .⊃. q.p,PM_3_22,,*1.4 *1.11 *2.03 *3.13 *3.14,todo,
-*3.24,I,I,A,*3,The Logical Product of two Propositions,114,117,111,theorem,,⊢. ∼(p.∼p),PM_3_24,,*1.11 *2.11,todo,Law of contradiction
-*3.26,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Simp,⊢: p.q .⊃. p,PM_3_26,,*1.01 *1.11 *2.02 *2.31 *2.53 *3.01,todo,
-*3.27,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Simp,⊢: p.q .⊃. q,PM_3_27,,*1.11 *3.22 *3.26,todo,
-*3.3,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Exp,⊢:. p.q .⊃. r :⊃: p .⊃. q⊃r,PM_3_3,,*1.01 *1.11 *2.03 *2.04 *2.05 *2.08 *3.01,todo,Exportation
-*3.31,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Imp,⊢:. p .⊃. q⊃r :⊃: p.q .⊃. r,PM_3_31,,*1.01 *1.11 *2.08 *2.31 *2.53 *3.01,todo,Importation
-*3.33,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Syll,⊢: p⊃q . q⊃r .⊃. p⊃r,PM_3_33,,*2.05 *3.31,todo,
-*3.34,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Syll,⊢: q⊃r . p⊃q .⊃. p⊃r,PM_3_34,,*2.05 *3.31,todo,"E-004 RESOLVED, Wikisource transcription error: 1910 print p.118 has [Syll.Imp] with opening bracket (as *3.33); Gutenberg agrees."
-*3.35,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Ass,⊢: p . p⊃q .⊃. q,PM_3_35,,*2.27 *3.31,todo,Principle of assertion
-*3.37,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Transp,⊢:. p.q .⊃. r :⊃: p.∼r .⊃. ∼q,PM_3_37,,*1.11 *2.03 *2.05 *3.3 *3.31,todo,
-*3.4,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢: p.q .⊃. p⊃q,PM_3_4,,*1.01 *2.03 *2.51 *3.01,todo,
-*3.41,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. p⊃r .⊃: p.q .⊃. r,PM_3_41,,*2.05 *3.26,todo,
-*3.42,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. q⊃r .⊃: p.q .⊃. r,PM_3_42,,*2.05 *3.27,todo,
-*3.43,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,Comp,⊢:. p⊃q . p⊃r .⊃: p .⊃. q.r,PM_3_43,,*1.11 *2.05 *2.77 *3.2 *3.31,todo,Composition
-*3.44,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. q⊃p . r⊃p .⊃: q∨r .⊃. p,PM_3_44,,*1.11 *2.04 *2.05 *2.6 *2.53 *3.3 *3.31,todo,
-*3.45,I,I,A,*3,The Logical Product of two Propositions,114,119,113,theorem,Fact,⊢:. p⊃q .⊃: p.r .⊃. q.r,PM_3_45,,*1.01 *1.11 *2.03 *2.05 *2.08 *3.01,todo,Factor
-*3.47,I,I,A,*3,The Logical Product of two Propositions,114,119,113,theorem,,⊢:. p⊃r . q⊃s .⊃: p.q .⊃. r.s,PM_3_47,,*1.11 *2.83 *3.03 *3.22 *3.27 *3.45,todo,Praeclarum theorema
-*3.48,I,I,A,*3,The Logical Product of two Propositions,114,119,114,theorem,,⊢:. p⊃r . q⊃s .⊃: p∨q .⊃. r∨s,PM_3_48,,*1.4 *1.6 *1.11 *2.83 *3.26 *3.27,todo,
+*3.1,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: p.q .⊃. ∼(∼p∨∼q),PM_3_1,"∀ p q : Formula, Derives (imp (PM_3_01 p q) (neg (disj (neg p) (neg q))))",*2.08 *3.01,proved,
+*3.11,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼(∼p∨∼q) .⊃. p.q,PM_3_11,"∀ p q : Formula, Derives (imp (neg (disj (neg p) (neg q))) (PM_3_01 p q))",*2.08 *3.01,proved,
+*3.12,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼p .∨. ∼q .∨. p.q,PM_3_12,"∀ p q : Formula, Derives (disj (disj (neg p) (neg q)) (PM_3_01 p q))",*2.11,proved,
+*3.13,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼(p.q) .⊃. ∼p∨∼q,PM_3_13,"∀ p q : Formula, Derives (imp (neg (PM_3_01 p q)) (disj (neg p) (neg q)))",*2.03 *3.11,proved,
+*3.14,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼p∨∼q .⊃. ∼(p.q),PM_3_14,"∀ p q : Formula, Derives (imp (disj (neg p) (neg q)) (neg (PM_3_01 p q)))",*2.03 *3.1,proved,
+*3.2,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢:. p .⊃: q .⊃. p.q,PM_3_2,"∀ p q : Formula, Derives (imp p (imp q (PM_3_01 p q)))",*3.12,proved,
+*3.21,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢:. q .⊃: p .⊃. p.q,PM_3_21,"∀ p q : Formula, Derives (imp q (imp p (PM_3_01 p q)))",*2.04 *3.2,proved,
+*3.22,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: p.q .⊃. q.p,PM_3_22,"∀ p q : Formula, Derives (imp (PM_3_01 p q) (PM_3_01 q p))",*1.4 *1.11 *2.03 *3.13 *3.14,proved,
+*3.24,I,I,A,*3,The Logical Product of two Propositions,114,117,111,theorem,,⊢. ∼(p.∼p),PM_3_24,"∀ p : Formula, Derives (neg (PM_3_01 p (neg p)))",*1.11 *2.11,proved,Law of contradiction
+*3.26,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Simp,⊢: p.q .⊃. p,PM_3_26,"∀ p q : Formula, Derives (imp (PM_3_01 p q) p)",*1.01 *1.11 *2.02 *2.31 *2.53 *3.01,proved,
+*3.27,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Simp,⊢: p.q .⊃. q,PM_3_27,"∀ p q : Formula, Derives (imp (PM_3_01 p q) q)",*1.11 *3.22 *3.26,proved,
+*3.3,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Exp,⊢:. p.q .⊃. r :⊃: p .⊃. q⊃r,PM_3_3,"∀ p q r : Formula, Derives (imp (imp (PM_3_01 p q) r) (imp p (imp q r)))",*1.01 *1.11 *2.03 *2.04 *2.05 *2.08 *3.01,proved,Exportation
+*3.31,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Imp,⊢:. p .⊃. q⊃r :⊃: p.q .⊃. r,PM_3_31,"∀ p q r : Formula, Derives (imp (imp p (imp q r)) (imp (PM_3_01 p q) r))",*1.01 *1.11 *2.08 *2.31 *2.53 *3.01,proved,Importation
+*3.33,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Syll,⊢: p⊃q . q⊃r .⊃. p⊃r,PM_3_33,"∀ p q r : Formula, Derives (imp (PM_3_01 (imp p q) (imp q r)) (imp p r))",*2.05 *3.31,proved,
+*3.34,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Syll,⊢: q⊃r . p⊃q .⊃. p⊃r,PM_3_34,"∀ p q r : Formula, Derives (imp (PM_3_01 (imp q r) (imp p q)) (imp p r))",*2.05 *3.31,proved,"E-004 RESOLVED, Wikisource transcription error: 1910 print p.118 has [Syll.Imp] with opening bracket (as *3.33); Gutenberg agrees."
+*3.35,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Ass,⊢: p . p⊃q .⊃. q,PM_3_35,"∀ p q : Formula, Derives (imp (PM_3_01 p (imp p q)) q)",*2.27 *3.31,proved,Principle of assertion
+*3.37,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Transp,⊢:. p.q .⊃. r :⊃: p.∼r .⊃. ∼q,PM_3_37,"∀ p q r : Formula, Derives (imp (imp (PM_3_01 p q) r) (imp (PM_3_01 p (neg r)) (neg q)))",*1.11 *2.03 *2.05 *3.3 *3.31,proved,
+*3.4,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢: p.q .⊃. p⊃q,PM_3_4,"∀ p q : Formula, Derives (imp (PM_3_01 p q) (imp p q))",*1.01 *2.03 *2.51 *3.01,proved,
+*3.41,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. p⊃r .⊃: p.q .⊃. r,PM_3_41,"∀ p q r : Formula, Derives (imp (imp p r) (imp (PM_3_01 p q) r))",*2.05 *3.26,proved,
+*3.42,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. q⊃r .⊃: p.q .⊃. r,PM_3_42,"∀ p q r : Formula, Derives (imp (imp q r) (imp (PM_3_01 p q) r))",*2.05 *3.27,proved,
+*3.43,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,Comp,⊢:. p⊃q . p⊃r .⊃: p .⊃. q.r,PM_3_43,"∀ p q r : Formula, Derives (imp (PM_3_01 (imp p q) (imp p r)) (imp p (PM_3_01 q r)))",*1.11 *2.05 *2.77 *3.2 *3.31,proved,Composition
+*3.44,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. q⊃p . r⊃p .⊃: q∨r .⊃. p,PM_3_44,"∀ p q r : Formula, Derives (imp (PM_3_01 (imp q p) (imp r p)) (imp (disj q r) p))",*1.11 *2.04 *2.05 *2.6 *2.53 *3.3 *3.31,proved,
+*3.45,I,I,A,*3,The Logical Product of two Propositions,114,119,113,theorem,Fact,⊢:. p⊃q .⊃: p.r .⊃. q.r,PM_3_45,"∀ p q r : Formula, Derives (imp (imp p q) (imp (PM_3_01 p r) (PM_3_01 q r)))",*1.01 *1.11 *2.03 *2.05 *2.08 *3.01,proved,Factor
+*3.47,I,I,A,*3,The Logical Product of two Propositions,114,119,113,theorem,,⊢:. p⊃r . q⊃s .⊃: p.q .⊃. r.s,PM_3_47,"∀ p q r s : Formula, Derives (imp (PM_3_01 (imp p r) (imp q s)) (imp (PM_3_01 p q) (PM_3_01 r s)))",*1.11 *2.83 *3.03 *3.22 *3.27 *3.45,proved,Praeclarum theorema
+*3.48,I,I,A,*3,The Logical Product of two Propositions,114,119,114,theorem,,⊢:. p⊃r . q⊃s .⊃: p∨q .⊃. r∨s,PM_3_48,"∀ p q r s : Formula, Derives (imp (PM_3_01 (imp p r) (imp q s)) (imp (disj p q) (disj r s)))",*1.4 *1.6 *1.11 *2.83 *3.26 *3.27,proved,
 *4.01,I,I,A,*4,Equivalence and Formal Rules,120,122,117,definition,,p≡q .=. p⊃q . q⊃p,PM_4_01,,,todo,"Df of equivalence. E-005 RESOLVED, Wikisource transcription error: summary p.120 prints p\equiv q .=. p\supset q . q\supset p with the dot; Gutenberg agrees. Formal Df restated p.122 (pinned page)."
 *4.02,I,I,A,*4,Equivalence and Formal Rules,120,122,117,definition,,p≡q≡r .=. p≡q . q≡r,PM_4_02,,,todo,Abbreviation Df
 *4.1,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,Transp,⊢: p⊃q .≡. ∼q⊃∼p,PM_4_1,,*2.16 *2.17,todo,
