@@ -16,17 +16,17 @@
 **Can we reconstruct the arguments of *Principia Mathematica* using the rules Whitehead and Russell gave their readers?** This project follows the first edition page by page. For every numbered item, the aim is to connect the printed text to a precise statement, a record of its dependencies and a proof that another reader can check.
 
 > **Volume I  ·  The theory of deduction**  
-> **64 of 189 Section A theorems verified in Lean 4 (33.86%).** The [ledger](ledger/ledger-m1.csv) maps 206 entries on pages 95–131 and records 560 dependency references. Of the 189 theorems, 125 remain open. The other 17 entries are definitions, primitive propositions and rules.
+> **67 of 189 Section A theorems verified in Lean 4 (35.45%).** The [ledger](ledger/ledger-m1.csv) maps 206 entries on pages 95–131 and records 560 dependency references. Of the 189 theorems, 122 remain open. The other 17 entries are definitions, primitive propositions and rules.
 
 ## Verification status · 18 December 2026
 
-The [passing comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50313994570) checked **66 theorem targets**. The count includes the 64 numbered theorems, a detachment control and a separate proof of the printed variant of ∗2·06. The [comparator configuration](comparator.json) lists the definition of ∗2·33 separately.
+The [passing comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50315010145) checked **69 theorem targets**. The count includes the 67 numbered theorems, a detachment control and a separate proof of the printed variant of ∗2·06. The [comparator configuration](comparator.json) lists the definition of ∗2·33 separately.
 
-The latest proofs, **∗2·8, ∗2·81 and ∗2·82** on page 113, show how to eliminate a proposition that occurs positively in one premise and negatively in another. In ∗2·82, both premises also contain a common disjunct. The Lean derivation makes the regrouping of all three disjunctions explicit. Lean, Nanoda and Con-Ron accepted the solution. Lean reported no axiom dependencies for these three proofs.
+**All 67 numbered theorems in ∗2 now have checked derivations.** The last three are ∗2·83, ∗2·85 and ∗2·86 on page 113. In ∗2·83, two implications under the same hypothesis compose. In ∗2·85, the reconstruction makes explicit how Add places the first line under the hypothesis ¬p. Substituting ¬p for p then yields ∗2·86. Lean, Nanoda and Con-Ron accepted the solution. Lean reported no axiom dependencies for these three proofs.
 
 To inspect a result, compare its statement in [Challenge.lean](Challenge.lean) with its derivation in [Solution.lean](Solution.lean). The [verification script](verify.sh) also tests that changing a conclusion causes comparison to fail. [GitHub Actions](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/workflows/comparator.yml) records subsequent runs.
 
-**Next on page 113** are ∗2·83, ∗2·85 and ∗2·86. Independent historical review continues. The ledger flags a missing citation to ∗2·38 in the index for ∗2·8, while the [research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) explain steps supplied in reconstruction.
+**Next in ∗3** are the definitions ∗3·01 and ∗3·02, followed by theorem ∗3·03. Independent historical review continues. The ledger flags a missing citation to ∗2·38 in the index for ∗2·8, while the [research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) explain steps supplied in reconstruction.
 
 ## One page, five lines
 
