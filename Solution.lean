@@ -247,3 +247,206 @@ theorem Principia.PM_2_15 (p q : Formula) : Derives (imp (imp (neg p) q) (imp (n
     exact Derives.mp (Derives.mp (PM_2_05 (imp (neg p) q) (imp (neg q) (neg (neg p))) (imp (neg q) p)) h) (PM_2_16 (neg p) q)
 
 #print axioms Principia.PM_2_15
+
+theorem Principia.PM_2_18 (p : Formula) :
+    Derives (imp (imp (neg p) p) p) := by
+  let a := imp (neg p) p
+  let b := imp (neg p) (neg (neg p))
+  have ab : Derives (imp a b) :=
+    Derives.mp (PM_2_05 (neg p) p (neg (neg p))) (PM_2_12 p)
+  have ann : Derives (imp a (neg (neg p))) :=
+    Derives.mp (Derives.mp (PM_2_05 a b (neg (neg p))) (PM_2_01 (neg p))) ab
+  exact Derives.mp (Derives.mp (PM_2_05 a (neg (neg p)) p) (PM_2_14 p)) ann
+
+
+theorem Principia.PM_2_2 (p q : Formula) : Derives (imp p (disj p q)) :=
+  Derives.mp (Derives.mp (PM_2_05 p (disj q p) (disj p q)) (Derives.perm q p)) (Derives.add q p)
+
+theorem Principia.PM_2_21 (p q : Formula) : Derives (imp (neg p) (imp p q)) :=
+  PM_2_2 (neg p) q
+
+theorem Principia.PM_2_24 (p q : Formula) : Derives (imp p (imp (neg p) q)) :=
+  Derives.mp (PM_2_04 (neg p) p q) (PM_2_21 p q)
+
+theorem Principia.PM_2_25 (p q : Formula) : Derives (disj p (imp (disj p q) q)) :=
+  Derives.mp (Derives.assoc (neg (disj p q)) p q) (PM_2_1 (disj p q))
+
+theorem Principia.PM_2_26 (p q : Formula) : Derives (disj (neg p) (imp (imp p q) q)) :=
+  PM_2_25 (neg p) q
+
+theorem Principia.PM_2_27 (p q : Formula) : Derives (imp p (imp (imp p q) q)) :=
+  PM_2_26 p q
+
+theorem Principia.PM_2_3 (p q r : Formula) : Derives (imp (disj p (disj q r)) (disj p (disj r q))) :=
+  Derives.mp (Derives.sum p (disj q r) (disj r q)) (Derives.perm q r)
+
+theorem Principia.PM_2_31 (p q r : Formula) :
+    Derives (imp (disj p (disj q r)) (disj (disj p q) r)) := by
+  have h := Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.assoc p r q)) (PM_2_3 p q r)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.perm r (disj p q))) h
+
+theorem Principia.PM_2_32 (p q r : Formula) :
+    Derives (imp (disj (disj p q) r) (disj p (disj q r))) := by
+  have h := Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.assoc r p q)) (Derives.perm (disj p q) r)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_3 p r q)) h
+
+#print axioms Principia.PM_2_18
+#print axioms Principia.PM_2_2
+#print axioms Principia.PM_2_21
+#print axioms Principia.PM_2_24
+#print axioms Principia.PM_2_25
+#print axioms Principia.PM_2_26
+#print axioms Principia.PM_2_27
+#print axioms Principia.PM_2_3
+#print axioms Principia.PM_2_31
+#print axioms Principia.PM_2_32
+
+def Principia.PM_2_33 (p q r : Formula) := disj (disj p q) r
+
+theorem Principia.PM_2_36 (p q r : Formula) :
+    Derives (imp (imp q r) (imp (disj p q) (disj r p))) := by
+  have h := Derives.mp (PM_2_05 (disj p q) _ _) (Derives.perm p r)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (Derives.sum p q r)
+
+theorem Principia.PM_2_37 (p q r : Formula) :
+    Derives (imp (imp q r) (imp (disj q p) (disj p r))) := by
+  have h := Derives.mp (PM_2_06 _ _ (disj p r)) (Derives.perm q p)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (Derives.sum p q r)
+
+theorem Principia.PM_2_38 (p q r : Formula) :
+    Derives (imp (imp q r) (imp (disj q p) (disj r p))) := by
+  have h := Derives.mp (PM_2_06 _ _ (disj r p)) (Derives.perm q p)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (PM_2_36 p q r)
+
+theorem Principia.PM_2_4 (p q : Formula) :
+    Derives (imp (disj p (disj p q)) (disj p q)) :=
+  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (PM_2_38 q _ _) (Derives.taut p))) (PM_2_31 p p q)
+
+theorem Principia.PM_2_41 (p q : Formula) :
+    Derives (imp (disj q (disj p q)) (disj p q)) :=
+  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (Derives.sum p _ _) (Derives.taut q))) (Derives.assoc q p q)
+
+theorem Principia.PM_2_42 (p q : Formula) :
+    Derives (imp (disj (neg p) (imp p q)) (imp p q)) := PM_2_4 (neg p) q
+
+theorem Principia.PM_2_43 (p q : Formula) :
+    Derives (imp (imp p (imp p q)) (imp p q)) := PM_2_42 p q
+
+theorem Principia.PM_2_45 (p q : Formula) :
+    Derives (imp (neg (disj p q)) (neg p)) :=
+  Derives.mp (PM_2_16 _ _) (PM_2_2 p q)
+
+theorem Principia.PM_2_46 (p q : Formula) :
+    Derives (imp (neg (disj p q)) (neg q)) :=
+  Derives.mp (PM_2_16 _ _) (Derives.add p q)
+
+theorem Principia.PM_2_47 (p q : Formula) :
+    Derives (imp (neg (disj p q)) (disj (neg p) q)) :=
+  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_2 (neg p) q)) (PM_2_45 p q)
+
+theorem Principia.PM_2_48 (p q : Formula) :
+    Derives (imp (neg (disj p q)) (disj p (neg q))) :=
+  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.add p (neg q))) (PM_2_46 p q)
+
+theorem Principia.PM_2_49 (p q : Formula) :
+    Derives (imp (neg (disj p q)) (disj (neg p) (neg q))) :=
+  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_2 (neg p) (neg q))) (PM_2_45 p q)
+
+theorem Principia.PM_2_5 (p q : Formula) :
+    Derives (imp (neg (imp p q)) (imp (neg p) q)) :=
+  PM_2_47 (neg p) q
+
+theorem Principia.PM_2_51 (p q : Formula) :
+    Derives (imp (neg (imp p q)) (imp p (neg q))) :=
+  PM_2_48 (neg p) q
+
+theorem Principia.PM_2_52 (p q : Formula) :
+    Derives (imp (neg (imp p q)) (imp (neg p) (neg q))) :=
+  PM_2_49 (neg p) q
+
+theorem Principia.PM_2_521 (p q : Formula) :
+    Derives (imp (neg (imp p q)) (imp q p)) :=
+  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_17 q p)) (PM_2_52 p q)
+
+theorem Principia.PM_2_53 (p q : Formula) : Derives (imp (disj p q) (imp (neg p) q)) :=
+  Derives.mp (PM_2_38 q _ _) (PM_2_12 p)
+
+theorem Principia.PM_2_54 (p q : Formula) : Derives (imp (imp (neg p) q) (disj p q)) :=
+  Derives.mp (PM_2_38 q _ _) (PM_2_14 p)
+
+theorem Principia.PM_2_55 (p q : Formula) : Derives (imp (neg p) (imp (disj p q) q)) :=
+  Derives.mp (PM_2_04 _ _ _) (PM_2_53 p q)
+
+theorem Principia.PM_2_56 (p q : Formula) : Derives (imp (neg q) (imp (disj p q) p)) :=
+  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (PM_2_06 _ _ p) (Derives.perm p q))) (PM_2_55 q p)
+
+theorem Principia.PM_2_6 (p q : Formula) :
+    Derives (imp (imp (neg p) q) (imp (imp p q) q)) :=
+  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (PM_2_05 (imp p q) _ _) (Derives.taut q))) (PM_2_38 q (neg p) q)
+
+theorem Principia.PM_2_61 (p q : Formula) :
+    Derives (imp (imp p q) (imp (imp (neg p) q) q)) :=
+  Derives.mp (PM_2_04 _ _ _) (PM_2_6 p q)
+
+theorem Principia.PM_2_62 (p q : Formula) :
+    Derives (imp (disj p q) (imp (imp p q) q)) :=
+  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_6 p q)) (PM_2_53 p q)
+
+theorem Principia.PM_2_621 (p q : Formula) :
+    Derives (imp (imp p q) (imp (disj p q) q)) :=
+  Derives.mp (PM_2_04 _ _ _) (PM_2_62 p q)
+
+theorem Principia.PM_2_63 (p q : Formula) :
+    Derives (imp (disj p q) (imp (disj (neg p) q) q)) :=
+  PM_2_62 p q
+
+theorem Principia.PM_2_64 (p q : Formula) :
+    Derives (imp (disj p q) (imp (disj p (neg q)) p)) :=
+  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (PM_2_06 _ _ p) (Derives.perm p (neg q)))) (Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_63 q p)) (Derives.perm p q))
+
+theorem Principia.PM_2_65 (p q : Formula) :
+    Derives (imp (imp p q) (imp (imp p (neg q)) (neg p))) :=
+  PM_2_64 (neg p) q
+
+theorem Principia.PM_2_67 (p q : Formula) :
+    Derives (imp (imp (disj p q) q) (imp p q)) :=
+  Derives.mp (PM_2_06 _ _ q) (PM_2_2 p q)
+
+theorem Principia.PM_2_68 (p q : Formula) :
+    Derives (imp (imp (imp p q) q) (disj p q)) :=
+  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_54 p q)) (PM_2_67 (neg p) q)
+
+theorem Principia.PM_2_69 (p q : Formula) :
+    Derives (imp (imp (imp p q) q) (imp (imp q p) p)) :=
+  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_62 q p)) (Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.perm p q)) (PM_2_68 p q))
+
+#print axioms Principia.PM_2_36
+#print axioms Principia.PM_2_37
+#print axioms Principia.PM_2_38
+#print axioms Principia.PM_2_4
+#print axioms Principia.PM_2_41
+#print axioms Principia.PM_2_42
+#print axioms Principia.PM_2_43
+#print axioms Principia.PM_2_45
+#print axioms Principia.PM_2_46
+#print axioms Principia.PM_2_47
+#print axioms Principia.PM_2_48
+#print axioms Principia.PM_2_49
+#print axioms Principia.PM_2_5
+#print axioms Principia.PM_2_51
+#print axioms Principia.PM_2_52
+#print axioms Principia.PM_2_521
+#print axioms Principia.PM_2_53
+#print axioms Principia.PM_2_54
+#print axioms Principia.PM_2_55
+#print axioms Principia.PM_2_56
+#print axioms Principia.PM_2_6
+#print axioms Principia.PM_2_61
+#print axioms Principia.PM_2_62
+#print axioms Principia.PM_2_621
+#print axioms Principia.PM_2_63
+#print axioms Principia.PM_2_64
+#print axioms Principia.PM_2_65
+#print axioms Principia.PM_2_67
+#print axioms Principia.PM_2_68
+#print axioms Principia.PM_2_69
