@@ -82,3 +82,23 @@ theorem Principia.E001_printed (p q r : Formula) :
 theorem Principia.PM_2_03 (p q : Formula) :
     Derives (imp (imp p (neg q)) (imp q (neg p))) :=
   Derives.perm (neg p) (neg q)
+
+/-- Vol. I, ∗2·01, p. 104. Taut with the repeated formula ¬p. -/
+theorem Principia.PM_2_01 (p : Formula) : Derives (imp (imp p (neg p)) (neg p)) :=
+  Derives.taut (neg p)
+
+/-- Vol. I, ∗2·02, p. 104. Add with ¬p as the new disjunct. -/
+theorem Principia.PM_2_02 (p q : Formula) : Derives (imp q (imp p q)) :=
+  Derives.add (neg p) q
+
+/-- Vol. I, ∗2·1, p. 105. Unfold implication in identity ∗2·08. -/
+theorem Principia.PM_2_1 (p : Formula) : Derives (disj (neg p) p) :=
+  PM_2_08 p
+
+/-- Vol. I, ∗2·11, p. 105. Apply Perm to ∗2·1 by schematic detachment. -/
+theorem Principia.PM_2_11 (p : Formula) : Derives (disj p (neg p)) :=
+  Derives.mp (Derives.perm (neg p) p) (PM_2_1 p)
+
+/-- Vol. I, ∗2·12, p. 105. Instantiate ∗2·11 at ¬p and read the result via ∗1·01. -/
+theorem Principia.PM_2_12 (p : Formula) : Derives (imp p (neg (neg p))) :=
+  PM_2_11 (neg p)

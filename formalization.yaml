@@ -20,7 +20,7 @@ sources:
     author_endorsement: "n/a"
 related_formalizations: []
 status:
-  scope: "Modern detachment control and six numbered schemata and one editorial variant using Taut, Add, Perm, Assoc, Sum and schematic detachment."
+  scope: "Modern detachment control and eleven numbered schemata and one editorial variant using Taut, Add, Perm, Assoc, Sum and schematic detachment."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [] # comparator targets only. Semantic comparison uses classical logic.
@@ -86,4 +86,29 @@ alignment:
       module: "Solution"
       status: "adapted"
       note: "Perm (∗1·4, p. 100) applied to two negations, using ∗1·01."
+    - source: "Vol. I, ∗2·01, p. 104"
+      lean: "Principia.PM_2_01"
+      module: "Solution"
+      status: "adapted"
+      note: "Taut with the repeated formula ¬p."
+    - source: "Vol. I, ∗2·02, p. 104"
+      lean: "Principia.PM_2_02"
+      module: "Solution"
+      status: "adapted"
+      note: "Add with ¬p as the new disjunct."
+    - source: "Vol. I, ∗2·1, p. 105"
+      lean: "Principia.PM_2_1"
+      module: "Solution"
+      status: "adapted"
+      note: "Unfold implication in identity ∗2·08."
+    - source: "Vol. I, ∗2·11, p. 105"
+      lean: "Principia.PM_2_11"
+      module: "Solution"
+      status: "adapted"
+      note: "Apply Perm to ∗2·1 by schematic detachment."
+    - source: "Vol. I, ∗2·12, p. 105"
+      lean: "Principia.PM_2_12"
+      module: "Solution"
+      status: "adapted"
+      note: "Instantiate ∗2·11 at ¬p and read the result via ∗1·01."
 acknowledgements: "Lean, Principia and the Lean comparator developers."

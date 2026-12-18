@@ -5,6 +5,11 @@ On Linux with Git, elan, Python 3, bubblewrap and working user namespaces, run `
 | Comparator target in Principia | Scope |
 |---|---|
 | detach | Modern detachment control from M1a |
+| PM_2_01 | Taut with the repeated formula ¬p. (p. 104) |
+| PM_2_02 | Add with ¬p as the new disjunct. (p. 104) |
+| PM_2_1 | Unfold implication in identity ∗2·08. (p. 105) |
+| PM_2_11 | Apply Perm to ∗2·1 by schematic detachment. (p. 105) |
+| PM_2_12 | Instantiate ∗2·11 at ¬p and read the result via ∗1·01. (p. 105) |
 | PM_2_03 | Perm applied to two negated expressions (p. 104) |
 | PM_2_04 | Exchange from Assoc |
 | PM_2_06 | Corrected syllogism |
