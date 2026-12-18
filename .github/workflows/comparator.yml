@@ -25,3 +25,11 @@ jobs:
           use-mathlib-cache: false
       - name: Verify detachment and reject a changed conclusion
         run: bash verify.sh
+      - name: Check the Bernays ∗1·5 research proof
+        run: |
+          lake build Calculus
+          audit=$(lake env lean Research/HistoricalComparisons/BernaysAssoc.lean)
+          echo "$audit"
+          for decl in DerivesR.syll DerivesR.assoc DerivesR.toDerives Derives.toDerivesR derivesR_iff; do
+            grep -F "'Principia.$decl' does not depend on any axioms" <<< "$audit"
+          done

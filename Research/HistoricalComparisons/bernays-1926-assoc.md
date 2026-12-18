@@ -37,8 +37,8 @@ Built on Dec 18, 2026 with the pinned toolchain `leanprover/lean4:v4.35.0-rc2`:
 The build reported no errors or warnings, and all five `#print axioms` lines
 (`DerivesR.syll`, `DerivesR.assoc`, `DerivesR.toDerives`, `Derives.toDerivesR`,
 `derivesR_iff`) report that they do not depend on any axioms. The file is not part of the
-default `lake build` targets or `verify.sh`. That build ran on the file at the repository
-root; it has since moved into this folder and gained a comment, with no change to the code.
+default `lake build` targets or `verify.sh`. A separate step in the Comparator workflow
+builds it and fails unless all five results report no axioms.
 
 ## Sources
 
