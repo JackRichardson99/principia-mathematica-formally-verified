@@ -1,0 +1,54 @@
+version: "v0.4"
+project:
+  name: "Principia Mathematica, Formally Verified"
+  description: "M1a tests the verification pipeline on propositional detachment."
+  authors: ["Jack Richardson (project lead, AI-assisted)"]
+  license: "MIT"
+  responsible_maintainers: ["Jack Richardson"]
+classification:
+  arxiv: ["math.LO"]
+  msc2020: ["03B35", "03B05"]
+sources:
+  - title: "Principia Mathematica, Volume I"
+    authors: ["Alfred North Whitehead", "Bertrand Russell"]
+    contributors: []
+    id: "Cambridge University Press, 1910, Volume I, ∗1·11"
+    type: "book"
+    location: "Part I, Section A, ∗1·11"
+    relationship: "background"
+    license: "unknown"
+    author_endorsement: "n/a"
+related_formalizations: []
+status:
+  scope: "Modern semantic control only. Historical syntax, substitution and the derivation of ∗2·08 remain outside M1a."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: "agent"
+      models: ["ChatGPT"]
+      framework: "Codex"
+      tool_setup: "Lean 4 core, Lake comparator and GitHub Actions"
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "GitHub-hosted runner"
+      prompting_notes: "Set up M1a and test a changed statement."
+  spend_usd: "not tracked"
+  notes: "ChatGPT drafted the control proofs, metadata and CI under the project owner's direction."
+fidelity:
+  divergences: "Lean propositions and disjunction model the premises directly. No historical proof calculus is asserted."
+review:
+  status: "awaiting independent review"
+  reviewers: ["none"]
+  notes: "Consult the Comparator run at the relevant commit for machine status."
+alignment:
+  namespace: "Principia"
+  statements:
+    - source: "Vol. I, ∗1·11"
+      lean: "Principia.detach"
+      module: "Solution"
+      status: "adapted"
+      note: "Infrastructure test only. No ledger credit."
+acknowledgements: "Lean, Principia and the Lean comparator developers."
