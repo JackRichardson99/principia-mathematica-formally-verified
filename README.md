@@ -22,6 +22,8 @@
 
 The [passing comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50315010145) checked **69 theorem targets**. The count includes the 67 numbered theorems, a detachment control and a separate proof of the printed variant of ∗2·06. The [comparator configuration](comparator.json) lists the definition of ∗2·33 separately.
 
+**How to read ∗2·33.** On [page 110 of the first edition](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/132) and page 105 of the second, the authors abbreviate $(p \lor q) \lor r$ as $p \lor q \lor r$. Both Lean modules encode that grouping as `disj (disj p q) r`. Changing the grouping takes a separate argument. Proposition ∗2·32 goes from left to right and ∗2·31 goes from right to left. The ledger records this definition separately from the 67 theorems.
+
 **All 67 numbered theorems in ∗2 now have checked derivations.** The last three are ∗2·83, ∗2·85 and ∗2·86 on page 113. In ∗2·83, two implications under the same hypothesis compose. In ∗2·85, the reconstruction makes explicit how Add places the first line under the hypothesis ¬p. Substituting ¬p for p then yields ∗2·86. Lean, Nanoda and Con-Ron accepted the solution. Lean reported no axiom dependencies for these three proofs.
 
 To inspect a result, compare its statement in [Challenge.lean](Challenge.lean) with its derivation in [Solution.lean](Solution.lean). The [verification script](verify.sh) also tests that changing a conclusion causes comparison to fail. [GitHub Actions](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/workflows/comparator.yml) records subsequent runs.
