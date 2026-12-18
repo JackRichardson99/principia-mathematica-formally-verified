@@ -304,3 +304,22 @@ theorem Principia.PM_2_74 (p q r : Formula) :
   have swap := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_31 q p r)) h
   have pre := Derives.mp (PM_2_06 _ _ (disj p r)) swap
   exact Derives.mp (Derives.mp (PM_2_05 (imp q p) _ _) pre) (PM_2_73 q p r)
+
+/-- Vol. I, ∗2·75, p. 113. To apply ∗2·53 at q,p, first exchange
+    the disjuncts. Regroup p ∨ (¬q ∨ r) by ∗2·31 before ∗2·74. -/
+theorem Principia.PM_2_75 (p q r : Formula) :
+    Derives (imp (disj p q) (imp (disj p (imp q r)) (disj p r))) := by
+  have h := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_53 q p)) (Derives.perm p q)
+  have k := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_74 p (neg q) r)) h
+  have pre := Derives.mp (PM_2_06 _ _ (disj p r)) (PM_2_31 p (neg q) r)
+  exact Derives.mp (Derives.mp (PM_2_05 (disj p q) _ _) pre) k
+
+/-- Vol. I, ∗2·76, p. 113. Comm (∗2·04) exchanges the hypotheses. -/
+theorem Principia.PM_2_76 (p q r : Formula) :
+    Derives (imp (disj p (imp q r)) (imp (disj p q) (disj p r))) :=
+  Derives.mp (PM_2_04 _ _ _) (PM_2_75 p q r)
+
+/-- Vol. I, ∗2·77, p. 113. Substitute ¬p for p and unfold implication. -/
+theorem Principia.PM_2_77 (p q r : Formula) :
+    Derives (imp (imp p (imp q r)) (imp (imp p q) (imp p r))) :=
+  PM_2_76 (neg p) q r
