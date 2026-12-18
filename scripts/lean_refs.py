@@ -29,7 +29,7 @@ def load(path=ROOT / "Solution.lean"):
     for block in re.findall(r"^namespace Principia\.Rule\n(.*?)^end Principia\.Rule", src, re.S | re.M):
         rules |= set(re.findall(r"^theorem (\w+)", block, re.M))
     bodies = {}
-    for chunk in re.split(r"\n(?=theorem |example |namespace |end |open )", src):
+    for chunk in re.split(r"\n(?=theorem |example |def |namespace |end |open )", src):
         m = re.match(r"theorem (?:Principia\.)?(\S+)", chunk)
         if m and ":=" in chunk:
             bodies[m.group(1)] = chunk.split(":=", 1)[1]
@@ -48,6 +48,34 @@ def references(name, bodies, rules, memo=None):
             out |= references(rule, bodies, rules, memo)
     memo[name] = out
     return out
+
+
+def direct_references(name, bodies):
+    """Direct references in the convention of the ∗2 report: ·N for ∗2·N, lowercase primitives."""
+    body = bodies[name]
+    out = {("·" + b if a == "2" else f"∗{a}·{b}") for a, b in re.findall(r"\bPM_(\d+)_(\d+)\b", body)
+           if f"{a}_{b}" not in DEFINITIONS}
+    out |= {k for k in PRIMITIVES if re.search(rf"\bDerives\.{k}\b", body)}
+    return out
+
+
+def check_direct(path, bodies):
+    """Compare the "Direct references" column of the ∗2 report, as sets, with the proofs."""
+    bad = 0
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^\| \[∗2·(\d+)\]", line)
+        if not m:
+            continue
+        name = "PM_2_" + m.group(1)
+        if name not in bodies:
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        report = {x.strip() for x in cells[3].split(",") if x.strip()}
+        proof = direct_references(name, bodies)
+        if report != proof:
+            bad += 1
+            print(f"{path}: ∗2·{m.group(1)}: report has {sorted(report)}, proof has {sorted(proof)}")
+    return bad
 
 
 def order(ref):

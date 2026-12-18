@@ -3,7 +3,7 @@ import contextlib
 import io
 import unittest
 
-from scripts.lean_refs import check, load, references
+from scripts.lean_refs import check, check_direct, load, references
 
 REPORTS = ["CHAPTER-3.md", "CHAPTER-4.md", "CHAPTER-5.md"]
 
@@ -16,6 +16,12 @@ class LeanReferenceTests(unittest.TestCase):
         out = io.StringIO()
         with contextlib.redirect_stdout(out):
             bad = check(REPORTS, self.bodies, self.rules)
+        self.assertEqual(bad, 0, out.getvalue())
+
+    def test_chapter_2_direct_references_match_proofs(self):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            bad = check_direct("CHAPTER-2.md", self.bodies)
         self.assertEqual(bad, 0, out.getvalue())
 
     def test_rules_are_followed(self):
