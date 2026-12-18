@@ -295,3 +295,12 @@ theorem Principia.PM_2_73 (p q r : Formula) :
     Derives (imp (imp p q) (imp (disj (disj p q) r) (disj q r))) := by
   have lift := PM_2_38 r (disj p q) q
   exact Derives.mp (Derives.mp (PM_2_05 (imp p q) _ _) lift) (PM_2_621 p q)
+
+/-- Vol. I, ∗2·74, p. 113. Swap p and q in ∗2·73. To use Assoc on
+    left-grouped disjunctions, first apply ∗2·32 and finish with ∗2·31. -/
+theorem Principia.PM_2_74 (p q r : Formula) :
+    Derives (imp (imp q p) (imp (disj (disj p q) r) (disj p r))) := by
+  have h := Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.assoc p q r)) (PM_2_32 p q r)
+  have swap := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_31 q p r)) h
+  have pre := Derives.mp (PM_2_06 _ _ (disj p r)) swap
+  exact Derives.mp (Derives.mp (PM_2_05 (imp q p) _ _) pre) (PM_2_73 q p r)
