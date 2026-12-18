@@ -7,7 +7,7 @@
 
 *A critical edition of Alfred North Whitehead and Bertrand Russell’s* Principia Mathematica *in Lean 4*
 
-[Research project](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed) &nbsp; · &nbsp; [Proposition ledger](ledger/ledger-m1.csv) &nbsp; · &nbsp; [Research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) &nbsp; · &nbsp; [Roadmap](ROADMAP.md) &nbsp; · &nbsp; [Contribute](CONTRIBUTING.md)
+[Research project](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed) &nbsp; · &nbsp; [Volume I tracker](VOLUME-I-TRACKER.md) &nbsp; · &nbsp; [Proposition ledger](ledger/ledger-m1.csv) &nbsp; · &nbsp; [Research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) &nbsp; · &nbsp; [Roadmap](ROADMAP.md) &nbsp; · &nbsp; [Contribute](CONTRIBUTING.md)
 
 </div>
 
