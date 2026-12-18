@@ -15,4 +15,4 @@ On Linux with Git, elan, Python 3, bubblewrap and working user namespaces, run `
 
 Record the commit, workflow URL, target, axiom report and negative result together. Recheck modifications to the challenge, script, workflow or configuration independently. A passing run covers the named statement at that revision only. It gives no credit toward the 189 historical theorems.
 
-The original code uses MIT. This external repository does not claim compliance with the official template's Apache-only metadata check. ChatGPT drafted the infrastructure and both control proofs at Jack Richardson's request.
+The original Lean code, verification scripts and their configuration are licensed under Apache-2.0. The grant excludes the book, scans, transcriptions, ledger, editorial materials and third-party works. ChatGPT drafted the infrastructure and both control proofs at Jack Richardson's request.

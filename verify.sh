@@ -34,5 +34,5 @@ if lake comparator --config "$tmp/check.json" > "$tmp/rejection" 2>&1; then
   exit 1
 fi
 cat "$tmp/rejection"
-grep -Ei 'mismatch|does not match|different type|not definitionally equal|not defeq|types differ' "$tmp/rejection"
+grep -F "Challenge and solution theorem statement do not match: 'Principia.detach'" "$tmp/rejection"
 echo 'Changed conclusion rejected.'

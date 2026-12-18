@@ -3,7 +3,7 @@ project:
   name: "Principia Mathematica, Formally Verified"
   description: "M1a tests the verification pipeline on propositional detachment."
   authors: ["Jack Richardson (project lead, AI-assisted)"]
-  license: "MIT"
+  license: "Apache-2.0"
   responsible_maintainers: ["Jack Richardson"]
 classification:
   arxiv: ["math.LO"]
