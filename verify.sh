@@ -4,14 +4,18 @@ set -euo pipefail
 cd "$(dirname "$0")"
 lean --version
 lake build
-lake env lean Solution.lean | tee /dev/stderr | grep -F "does not depend on any axioms" >/dev/null
+audit=$(lake env lean Solution.lean)
+echo "$audit"
+for decl in detach instantiate PM_2_05 PM_2_07 PM_2_08; do
+  grep -F "'Principia.$decl' does not depend on any axioms" <<< "$audit"
+done
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 python3 - "$(lean --print-prefix)" > "$tmp/check.json" <<'PY'
 import json, sys
 from pathlib import Path
 config = json.loads(Path('comparator.json').read_text())
-assert config['theorem_names'] == ['Principia.detach']
+assert config['theorem_names'] == ['Principia.detach', 'Principia.PM_2_05', 'Principia.PM_2_07', 'Principia.PM_2_08']
 assert config['permitted_axioms'] == ['propext', 'Classical.choice', 'Quot.sound']
 assert config['challenge_module'] == 'Challenge' and config['solution_module'] == 'Solution'
 tools = Path(sys.argv[1]) / 'bin'
@@ -21,13 +25,9 @@ PY
 lake comparator --config "$tmp/check.json"
 # A well-typed proof of a different conclusion must fail comparison.
 mkdir "$tmp/control"
-cp lean-toolchain lakefile.toml lake-manifest.json Challenge.lean "$tmp/control/"
+cp lean-toolchain lakefile.toml lake-manifest.json Calculus.lean Challenge.lean "$tmp/control/"
 cd "$tmp/control"
-cat > Solution.lean <<'LEAN'
-module
-public section
-theorem Principia.detach (p q : Prop) (_h : (¬ p) ∨ q) (hp : p) : p := hp
-LEAN
+sed 's/(hp : p) : q :=/(hp : p) : p :=/;s/  Or.elim h .*/  hp/' Challenge.lean > Solution.lean
 lake build
 if lake comparator --config "$tmp/check.json" > "$tmp/rejection" 2>&1; then
   echo 'Comparator accepted a changed conclusion' >&2

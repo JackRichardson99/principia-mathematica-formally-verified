@@ -1,18 +1,16 @@
-# Reproducing M1a
+# Reproducing the identity pilot
 
-The only target is `Principia.detach`. From ¬p ∨ q and p, infer q. In the left case p contradicts ¬p. In the right case q is given. This tests a modern interpretation of detachment. The historical rule ∗1·11 and the five-line argument for ∗2·08 still require separate source review and reconstruction.
+On Linux with Git, elan, Python 3, bubblewrap and working user namespaces, run `bash verify.sh` in a clean checkout. For compilation alone use `lake build`. Lake uses the pinned Lean release with no external Lean dependencies.
 
-## Run from a clean checkout
+| Comparator target in Principia | Scope |
+|---|---|
+| detach | Modern detachment control from M1a |
+| PM_2_05 | Syllogism from Sum |
+| PM_2_07 | Repeated disjunction from Add |
+| PM_2_08 | Identity in the elementary fragment |
 
-On Linux with Git, elan, Python 3, bubblewrap and working user namespaces, run `bash verify.sh`. Lake selects the Lean release in `lean-toolchain`. There are no third-party Lean packages. Run `lake build` alone for a compilation check on other platforms.
+Read [the source report](M1b.md) and audit [Calculus.lean](Calculus.lean) before comparing the reference terms in Challenge with Solution. The comparator checks the listed declarations. Substitution, the semantic bridge, soundness and the interpretation example receive build checks and axiom reports. Review the actual proof lines separately.
 
-1. Inspect the reference statement in [Challenge.lean](Challenge.lean) and the independent proof in [Solution.lean](Solution.lean). Each module builds separately under the same declaration name.
-2. Check the axiom report. This control should use no axioms. The comparator allows at most the three standard axioms in [comparator.json](comparator.json).
-3. Check the comparator output for the original proof and external kernel replays. A temporary configuration resolves the kernel paths from the pinned toolchain.
-4. Inspect the negative control. A fresh copy changes the conclusion to p. It must compile and fail comparison against q. The tracked files stay unchanged.
+The historical targets, substitution and the control must be axiom-free. The semantic comparison uses classical logic. The script resolves external kernel paths from Lean and runs the comparator. A temporary solution changes the control conclusion to p. It must compile and fail comparison for that declaration. Two Lean tests require rejection of a wrong instance and mismatched detachment.
 
-## Interpreting a run
-
-Record the commit, workflow URL, target, axiom report and negative result together. Recheck modifications to the challenge, script, workflow or configuration independently. A passing run covers the named statement at that revision only. It gives no credit toward the 189 historical theorems.
-
-The original Lean code, verification scripts and their configuration are licensed under Apache-2.0. The grant excludes the book, scans, transcriptions, ledger, editorial materials and third-party works. ChatGPT drafted the infrastructure and both control proofs at Jack Richardson's request.
+Record the commit, run URL and targets together. A passing run covers that revision only. Apache-2.0 applies to the original verification code as detailed in NOTICE. ChatGPT drafted this work at Jack Richardson’s request.

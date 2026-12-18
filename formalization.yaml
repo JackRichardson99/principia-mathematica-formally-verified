@@ -1,7 +1,7 @@
 version: "v0.4"
 project:
   name: "Principia Mathematica, Formally Verified"
-  description: "M1a tests the verification pipeline on propositional detachment."
+  description: "M1b reconstructs identity in an elementary fragment."
   authors: ["Jack Richardson (project lead, AI-assisted)"]
   license: "Apache-2.0"
   responsible_maintainers: ["Jack Richardson"]
@@ -12,18 +12,18 @@ sources:
   - title: "Principia Mathematica, Volume I"
     authors: ["Alfred North Whitehead", "Bertrand Russell"]
     contributors: []
-    id: "Cambridge University Press, 1910, Volume I, ∗1·11"
+    id: "Cambridge University Press, 1910, Volume I, pp. 95–105"
     type: "book"
-    location: "Part I, Section A, ∗1·11"
-    relationship: "background"
+    location: "Part I, Section A, ∗1–∗2·08"
+    relationship: "formalizes"
     license: "unknown"
     author_endorsement: "n/a"
 related_formalizations: []
 status:
-  scope: "Modern semantic control only. Historical syntax, substitution and the derivation of ∗2·08 remain outside M1a."
+  scope: "Modern detachment control and three historical schemata using Taut, Add, Sum and schematic detachment."
   sorry_count: 0
   sorry_in_definitions: 0
-  axioms: []
+  axioms: [] # comparator targets only. Semantic comparison uses classical logic.
 automation:
   methods:
     - method: "agent"
@@ -34,11 +34,11 @@ automation:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "GitHub-hosted runner"
-      prompting_notes: "Set up M1a and test a changed statement."
+      prompting_notes: "Reconstruct identity from the printed prerequisites and test incorrect instances."
   spend_usd: "not tracked"
-  notes: "ChatGPT drafted the control proofs, metadata and CI under the project owner's direction."
+  notes: "ChatGPT drafted the control and historical proofs, metadata and CI under the project owner's direction."
 fidelity:
-  divergences: "Lean propositions and disjunction model the premises directly. No historical proof calculus is asserted."
+  divergences: "A shared environment models elementary propositional functions. Substitution is a metatheorem. No general theory of types is claimed."
 review:
   status: "awaiting independent review"
   reviewers: ["none"]
@@ -51,4 +51,19 @@ alignment:
       module: "Solution"
       status: "adapted"
       note: "Infrastructure test only. No ledger credit."
+    - source: "Vol. I, ∗2·05, p. 104"
+      lean: "Principia.PM_2_05"
+      module: "Solution"
+      status: "adapted"
+      note: "See M1b.md for the printed justification and model limits."
+    - source: "Vol. I, ∗2·07, p. 105"
+      lean: "Principia.PM_2_07"
+      module: "Solution"
+      status: "adapted"
+      note: "See M1b.md for the printed justification and model limits."
+    - source: "Vol. I, ∗2·08, p. 105"
+      lean: "Principia.PM_2_08"
+      module: "Solution"
+      status: "adapted"
+      note: "See M1b.md for the printed justification and model limits."
 acknowledgements: "Lean, Principia and the Lean comparator developers."
