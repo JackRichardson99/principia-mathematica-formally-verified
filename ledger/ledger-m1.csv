@@ -4,7 +4,7 @@ pm_id,volume,part,section,chapter,chapter_title,chapter_start_page,page,page_pm_
 *1.11,I,I,A,*1,Primitive Ideas and Propositions,95,99,95,primitive-rule,,If ⊢.φx and ⊢.φx⊃ψx (x real variable) then ⊢.ψx,PM_1_11,,,todo,Axiom of identification of type; meta-rule
 *1.2,I,I,A,*1,Primitive Ideas and Propositions,95,100,96,primitive,Taut,⊢: p∨p .⊃. p,PM_1_2,,,todo,
 *1.3,I,I,A,*1,Primitive Ideas and Propositions,95,100,96,primitive,Add,⊢: q .⊃. p∨q,PM_1_3,,,todo,
-*1.4,I,I,A,*1,Primitive Ideas and Propositions,95,100,96,primitive,Perm,⊢: p∨q .⊃. q∨p,PM_1_4,,,todo,"E-008 (new, Gutenberg only): Gutenberg data-tex prints p\lor q .\supset. p\lor p; 1910 print p.100 has q\lor p. Gutenberg transcription error; ledger statement correct."
+*1.4,I,I,A,*1,Primitive Ideas and Propositions,95,100,96,primitive,Perm,⊢: p∨q .⊃. q∨p,PM_1_4,"∀ p q : Formula, Derives (imp (disj p q) (disj q p))",,stated,"E-008 (new, Gutenberg only): Gutenberg data-tex prints p\lor q .\supset. p\lor p; 1910 print p.100 has q\lor p. Gutenberg transcription error; ledger statement correct."
 *1.5,I,I,A,*1,Primitive Ideas and Propositions,95,101,96,primitive,Assoc,⊢: p∨(q∨r) .⊃. q∨(p∨r),PM_1_5,,,todo,
 *1.6,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive,Sum,⊢:. q⊃r .⊃: p∨q .⊃. p∨r,PM_1_6,,,todo,
 *1.7,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive-rule,,p elementary ⇒ ∼p elementary,PM_1_7,,,todo,Well-formedness/type rule
@@ -12,7 +12,7 @@ pm_id,volume,part,section,chapter,chapter_title,chapter_start_page,page,page_pm_
 *1.72,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive-rule,,"φp, ψp elementary prop. functions of elementary props ⇒ φp∨ψp elementary prop. function",PM_1_72,,,todo,Axiom of identification of real variables
 *2.01,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Abs,⊢: p⊃∼p .⊃. ∼p,PM_2_01,,*1.01 *1.2,todo,
 *2.02,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Simp,⊢: q .⊃. p⊃q,PM_2_02,,*1.01 *1.3,todo,
-*2.03,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Transp,⊢: p⊃∼q .⊃. q⊃∼p,PM_2_03,,*1.01 *1.4,todo,
+*2.03,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Transp,⊢: p⊃∼q .⊃. q⊃∼p,PM_2_03,"∀ p q : Formula, Derives (imp (imp p (neg q)) (imp q (neg p)))",*1.01 *1.4,proved,
 *2.04,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Comm,⊢:. p .⊃. q⊃r :⊃: q .⊃. p⊃r,PM_2_04,"∀ p q r : Formula, Derives (imp (imp p (imp q r)) (imp q (imp p r)))",*1.01 *1.5,proved,
 *2.05,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Syll,⊢:. q⊃r .⊃: p⊃q .⊃. p⊃r,PM_2_05,"∀ p q r : Formula, Derives (imp (imp q r) (imp (imp p q) (imp p r)))",*1.01 *1.6,proved,
 *2.06,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Syll,⊢:. p⊃q .⊃: q⊃r .⊃. p⊃r,PM_2_06,"∀ p q r : Formula, Derives (imp (imp p q) (imp (imp q r) (imp p r)))",*1.11 *2.04 *2.05,proved,"E-001 RESOLVED, genuine 1910 print error in *2 summary p.103: conclusion printed p\supset q for p\supset r; listed in the printed Errata (p.103 line 25: for q read r), hand-corrected in the Wikisource scan, applied by Gutenberg. Formal statement p.104 correct."
