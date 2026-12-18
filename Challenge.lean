@@ -381,3 +381,21 @@ theorem Principia.PM_2_85 (p q r : Formula) :
 theorem Principia.PM_2_86 (p q r : Formula) :
     Derives (imp (imp (imp p q) (imp p r)) (imp p (imp q r))) :=
   PM_2_85 (neg p) q r
+
+/-- Vol. I, ∗3·01, p. 116. Logical product is a defined formula,
+not a new connective of the elementary calculus. -/
+def Principia.PM_3_01 (p q : Formula) : Formula :=
+  neg (disj (neg p) (neg q))
+
+/-- Vol. I, ∗3·02, p. 116. Paired implications, not a nested implication. -/
+def Principia.PM_3_02 (p q r : Formula) : Formula :=
+  PM_3_01 (imp p q) (imp q r)
+
+/-- Vol. I, ∗3·03, p. 116. The two asserted elementary schemata
+share the same numbered-variable environment. This is a derived rule. -/
+theorem Principia.PM_3_03 (p q : Formula)
+    (hp : Derives p) (hq : Derives q) : Derives (PM_3_01 p q) :=
+  Derives.mp
+    (Derives.mp
+      (Derives.mp (PM_2_32 (neg p) (neg q) (PM_3_01 p q))
+        (PM_2_11 (disj (neg p) (neg q)))) hp) hq

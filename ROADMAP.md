@@ -19,6 +19,10 @@ At [c5a9c94](https://github.com/JackRichardson99/principia-mathematica-formally-
 
 The 189 theorem entries include ∗3·03, a meta-rule in form. All 67 ∗2 theorem entries are machine-checked, not independently adjudicated as historically faithful. See [CHAPTER-2.md](CHAPTER-2.md). Of 11 ∗1 entries, the historical ledger still records ten `todo`, one `stated`; the existing elementary calculus already represents several of these. Do not count them as new theorems.
 
+## Issue #4 pilot update — 18 December 2026
+
+At candidate commit [`353a3f7`](https://github.com/JackRichardson99/principia-mathematica-formally-verified/commit/353a3f71c3aad796499754be803ee2da8baf8c41), [Comparator run 50372030948](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50372030948) passed. The ∗3 pilot adds two compared definitions and one checked derived rule, bringing the candidate to 68/189 theorem entries (35.98%). See [PR #10](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/10) and [the pilot report](CHAPTER-3-PILOT.md). The baseline above remains a snapshot of the original main revision; integration and independent source review are still pending.
+
 ## M1 — Volume I, Section A (current)
 
 | Task | Issue | State at baseline | Remaining estimate | Dependency / exit condition |

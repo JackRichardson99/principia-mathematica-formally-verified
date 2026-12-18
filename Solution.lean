@@ -581,3 +581,34 @@ theorem Principia.PM_2_86 (p q r : Formula) :
 #print axioms Principia.PM_2_83
 #print axioms Principia.PM_2_85
 #print axioms Principia.PM_2_86
+
+/-- Vol. I, ∗3·01, p. 116. Logical product is a defined formula,
+not a new connective of the elementary calculus. -/
+def Principia.PM_3_01 (p q : Formula) : Formula :=
+  neg (disj (neg p) (neg q))
+
+/-- Vol. I, ∗3·02, p. 116. Paired implications, not a nested implication. -/
+def Principia.PM_3_02 (p q r : Formula) : Formula :=
+  PM_3_01 (imp p q) (imp q r)
+
+/-- Vol. I, ∗3·03, p. 116. Reconstruct the three printed lines,
+reading the self-citation in line (3) as ∗3·01 (E-003). The common
+elementary environment is built into Formula (∗1·7, ∗1·72); ∗1·11
+is the matching-premise rule Derives.mp, applied twice at the end.
+This does not formalize general propositional functions or types. -/
+theorem Principia.PM_3_03 (p q : Formula)
+    (hp : Derives p) (hq : Derives q) : Derives (PM_3_01 p q) := by
+  let a := disj (neg p) (neg q)
+  -- (1) ∗2·11, instantiated at the elementary formula a.
+  have line1 : Derives (disj a (neg a)) := PM_2_11 a
+  -- (2) ∗2·32 regroups the disjunction; ∗1·01 reads it as implications.
+  have line2 : Derives (imp p (imp q (neg a))) :=
+    Derives.mp (PM_2_32 (neg p) (neg q) (neg a)) line1
+  -- (3) ∗3·01 by definitional equality, not the result being proved.
+  have line3 : Derives (imp p (imp q (PM_3_01 p q))) := line2
+  have line4 : Derives (imp q (PM_3_01 p q)) := Derives.mp line3 hp
+  exact Derives.mp line4 hq
+
+#print axioms Principia.PM_3_01
+#print axioms Principia.PM_3_02
+#print axioms Principia.PM_3_03

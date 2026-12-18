@@ -16,11 +16,11 @@
 **Can we reconstruct the arguments of *Principia Mathematica* using the rules Whitehead and Russell gave their readers?** This project follows the first edition page by page. For every numbered item, the aim is to connect the printed text to a precise statement, a record of its dependencies and a proof that another reader can check.
 
 > **Volume I  ·  The theory of deduction**  
-> **67 of 189 Section A theorems verified in Lean 4 (35.45%).** The [ledger](ledger/ledger-m1.csv) maps 206 entries on pages 95–131 and records 560 dependency references. Of the 189 theorems, 122 remain open. The other 17 entries are definitions, primitive propositions and rules.
+> **68 of 189 Section A theorem entries verified in Lean 4 (35.98%) at the pilot revision.** The [ledger](ledger/ledger-m1.csv) maps 206 entries on pages 95–131 and records 560 dependency references. Of the 189 theorems, 121 remain without checked derivations. The other 17 entries are definitions, primitive propositions and rules.
 
 ## Verification status · 18 December 2026
 
-The [passing comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50397559691) checked **69 theorem targets**. The count includes the 67 numbered theorems, a detachment control and a separate proof of the printed variant of ∗2·06. The [comparator configuration](comparator.json) lists the definition of ∗2·33 separately.
+The [passing pilot comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50372030948) checked **70 theorem targets** at commit `353a3f7`: 67 numbered ∗2 theorems, the derived rule ∗3·03, a detachment control and a separate proof of the printed variant of ∗2·06. The [comparator configuration](comparator.json) separately compares the definitions ∗2·33, ∗3·01 and ∗3·02. Historical review remains independent of machine verification.
 
 **How to read ∗2·33.** On [page 110 of the first edition](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/132) and page 105 of the second, the authors abbreviate $(p \lor q) \lor r$ as $p \lor q \lor r$. Both Lean modules encode that grouping as `disj (disj p q) r`. Changing the grouping takes a separate argument. Proposition ∗2·32 goes from left to right and ∗2·31 goes from right to left. The ledger records this definition separately from the 67 theorems.
 
@@ -28,7 +28,7 @@ The [passing comparator run](https://github.com/JackRichardson99/principia-mathe
 
 To inspect a result, compare its statement in [Challenge.lean](Challenge.lean) with its derivation in [Solution.lean](Solution.lean). The [verification script](verify.sh) also tests that changing a conclusion causes comparison to fail. [GitHub Actions](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/workflows/comparator.yml) records subsequent runs.
 
-**Next in ∗3** are the definitions ∗3·01 and ∗3·02, followed by theorem ∗3·03. Independent historical review continues. The ledger flags a missing citation to ∗2·38 in the index for ∗2·8, while the [research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) explain steps supplied in reconstruction.
+**The ∗3 pilot:** definitions ∗3·01 and ∗3·02, followed by the derived rule ∗3·03, are reconstructed in the [pilot report](CHAPTER-3-PILOT.md). Lean, Nanoda and Con-Ron accepted the candidate proof. The new definitions and rule have no Lean axiom dependencies. Independent historical review remains open. Independent historical review continues. The ledger flags a missing citation to ∗2·38 in the index for ∗2·8, while the [research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) explain steps supplied in reconstruction.
 
 ## One page, five lines
 

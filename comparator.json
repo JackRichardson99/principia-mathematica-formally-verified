@@ -70,10 +70,13 @@
     "Principia.PM_2_82",
     "Principia.PM_2_83",
     "Principia.PM_2_85",
-    "Principia.PM_2_86"
+    "Principia.PM_2_86",
+    "Principia.PM_3_03"
   ],
   "definition_names": [
-    "Principia.PM_2_33"
+    "Principia.PM_2_33",
+    "Principia.PM_3_01",
+    "Principia.PM_3_02"
   ],
   "permitted_axioms": [
     "propext",
