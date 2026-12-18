@@ -6,7 +6,7 @@ This roadmap is a planning document, not a verification certificate. It preserve
 
 ## Baseline — 18 December 2026
 
-At [13e7c0a](https://github.com/JackRichardson99/principia-mathematica-formally-verified/commit/13e7c0aa829e3e78f77672b0aac8f8e2714b062f), the [Comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50325482786) is successful. The Section A CSV contains 206 entries and 560 historical dependency references. Its 67 `proved` theorem rows match precisely the 67 numbered theorem targets in `comparator.json`; the two other theorem targets are controls/editorial readings. The definition ∗2·33 is separately compared.
+At [c5a9c94](https://github.com/JackRichardson99/principia-mathematica-formally-verified/commit/c5a9c94), the [Comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50397559691) is successful. The Section A CSV contains 206 entries and 560 historical dependency references. Its 67 `proved` theorem rows match precisely the 67 numbered theorem targets in `comparator.json`; the two other theorem targets are controls/editorial readings. The definition ∗2·33 is separately compared.
 
 | Chapter | Numbered items | Theorem targets checked | Remaining theorem entries | Non-theorem entries |
 | --- | ---: | ---: | ---: | ---: |

@@ -36,7 +36,7 @@ The printed conclusion is **⊢. p ⊃ p**. Parentheses below replace scope dots
 
 ## What the encoding assumes
 
-[Calculus.lean](Calculus.lean) admits just three primitive proposition schemas and detachment. Both premises share one environment. This models the use of ∗1·11 here and leaves the general theory of real variables and ∗1·72 open.
+[Calculus.lean](Calculus.lean) admits the five primitive proposition schemata ∗1·2–∗1·6 and detachment. This proof of ∗2·08 uses only three of them: Taut, Add and Sum. (When this note was first written the calculus had only those three; Perm and Assoc were added later for the rest of ∗2.) Both premises share one environment. This models the use of ∗1·11 here and leaves the general theory of real variables and ∗1·72 open.
 
 [Solution.lean](Solution.lean) proves simultaneous substitution admissible by induction. The source variables p, q, r occupy slots 0, 1, 2. Only these three slots occur in line 1. Substituting the same formula for all three fails the expected type. A second test tries to detach Taut from itself, whose formula has the wrong shape for the required premise.
 

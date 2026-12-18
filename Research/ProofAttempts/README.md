@@ -15,6 +15,6 @@ One record per difficult route, linked from the relevant GitHub issue. Include n
 
 ## Existing documented alternatives (not newly attempted here)
 
-The [∗2 chapter report](../../CHAPTER-2.md) identifies ∗2·15 and ∗2·67 as alternative routes. It gives proposed printed-route reconstructions. These should be researched under [issue #3](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/3). This index makes no claim that either original route failed or is impossible.
+The [∗2 chapter report](../../CHAPTER-2.md) identified ∗2·15 and ∗2·67 as alternative routes. Both have since been reconstructed along the printed route at [ca248f3](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/ca248f326245794e07d19c1d118dac0336b34193/Solution.lean); neither printed route was blocked. Independent historical review of the revisions continues under [issue #3](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/3).
 
 Begin the next new proof-attempt record with [∗3·03](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/4). Record all actual attempts; the planned route is not a verified proof.

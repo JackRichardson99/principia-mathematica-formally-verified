@@ -1,5 +1,16 @@
 Copyright 2026 Jack Richardson
 
-Apache-2.0 applies to the original Lean code, verification scripts and their
-configuration. The book, scans, transcriptions, ledger, editorial materials
-and third-party works are excluded.
+Apache-2.0 (see LICENSE) applies to the original Lean code, verification
+scripts and their configuration.
+
+The project's original editorial material is licensed under the Creative
+Commons Attribution 4.0 International licence (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/. This covers the ledger as a
+compilation (its structure, normalized readings, dependency records and notes),
+the chapter reports, research notes and other documentation written for this
+project.
+
+Neither licence covers the text of Principia Mathematica itself, transcriptions
+of it, page scans, or third-party works and data quoted or linked here (for
+example Wikisource, Project Gutenberg and PM-MATS). These remain under their
+own terms.

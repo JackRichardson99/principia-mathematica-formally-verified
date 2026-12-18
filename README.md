@@ -20,7 +20,7 @@
 
 ## Verification status · 18 December 2026
 
-The [passing comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50315010145) checked **69 theorem targets**. The count includes the 67 numbered theorems, a detachment control and a separate proof of the printed variant of ∗2·06. The [comparator configuration](comparator.json) lists the definition of ∗2·33 separately.
+The [passing comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50397559691) checked **69 theorem targets**. The count includes the 67 numbered theorems, a detachment control and a separate proof of the printed variant of ∗2·06. The [comparator configuration](comparator.json) lists the definition of ∗2·33 separately.
 
 **How to read ∗2·33.** On [page 110 of the first edition](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/132) and page 105 of the second, the authors abbreviate $(p \lor q) \lor r$ as $p \lor q \lor r$. Both Lean modules encode that grouping as `disj (disj p q) r`. Changing the grouping takes a separate argument. Proposition ∗2·32 goes from left to right and ∗2·31 goes from right to left. The ledger records this definition separately from the 67 theorems.
 
@@ -92,6 +92,7 @@ We follow the original numbering, including its gaps. Each section closes with a
 - [Research governance](Research/README.md) — independent machine-verification and historical-review tracks, discrepancy and attempt registers, and release conventions.
 - [Formalization architecture](Principia/README.md) — one repository for all three volumes; root comparator modules remain unchanged for compatibility.
 - [Citation metadata](CITATION.cff) — cite a specific commit or release, not progress claims without evidence.
+- [Licensing](NOTICE) — Apache-2.0 for the Lean code and scripts; CC BY 4.0 for the project's own editorial material. The text of *Principia Mathematica*, scans and third-party works are excluded.
 
 ## How to participate
 

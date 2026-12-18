@@ -29,7 +29,7 @@ own logic.
 
 ## Verification
 
-Built on Dec 18, 2026 with the pinned toolchain `leanprover/lean4:v4.35.0-rc2`:
+Built on Dec 18, 2026 with the then-pinned toolchain `leanprover/lean4:v4.35.0-rc2`, and rebuilt with the stable `v4.35.0` when the pin moved:
 
     lake build Calculus
     lake env lean Research/HistoricalComparisons/BernaysAssoc.lean

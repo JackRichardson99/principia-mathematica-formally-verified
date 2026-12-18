@@ -2,7 +2,7 @@
 
 ## Current scope
 
-At the 18 December 2026 baseline, [the main-branch comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50325482786) succeeded at `13e7c0a`. The configuration includes 67 numbered ∗2 theorem targets plus two controls/editorial targets, and ∗2·33 as a separate definition. The [chapter report](CHAPTER-2.md) explains the historical review limits. The table below retains the early pilot targets as historical examples, not an exhaustive count; consult `comparator.json` for the full target list.
+At the 18 December 2026 baseline, [the main-branch comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50397559691) succeeded at `c5a9c94`. The configuration includes 67 numbered ∗2 theorem targets plus two controls/editorial targets, and ∗2·33 as a separate definition. The [chapter report](CHAPTER-2.md) explains the historical review limits. The table below retains the early pilot targets as historical examples, not an exhaustive count; consult `comparator.json` for the full target list.
 
 ## Local checks
 
@@ -20,7 +20,7 @@ On Linux with Git, elan, Python 3, bubblewrap and working user namespaces, run `
 | PM_2_14 | Permute ∗2·13 and unfold the implication. (p. 106) |
 | PM_2_16 | Compose double-negation introduction with ∗2·03 via ∗2·05. (p. 107) |
 | PM_2_17 | Permute via ∗2·03 then eliminate double negation by ∗2·14. (p. 108) |
-| PM_2_15 | Reconstruction factoring the introduction step through ∗2·16, then using ∗2·14. (p. 106) |
+| PM_2_15 | Print order: ∗2·12 and Syll, ∗2·03, then ∗2·14 and Syll. (p. 106) |
 | PM_2_03 | Perm applied to two negated expressions (p. 104) |
 | PM_2_04 | Exchange from Assoc |
 | PM_2_06 | Corrected syllogism |
@@ -37,6 +37,6 @@ Both modules are self-contained for Principia. The script compares their initial
 
 Read [the source report](M1b.md) and audit [Calculus.lean](Calculus.lean) before comparing the reference terms in Challenge with Solution. The comparator checks the listed declarations. Substitution, the semantic bridge, soundness and the interpretation example receive build checks and axiom reports. Review the actual proof lines separately.
 
-The five primitive schemata are constructors. Their presence alone does not settle ∗1·72 or the interpretation of real variables. The historical targets, substitution and the control must be axiom-free. The semantic comparison uses classical logic. The script resolves external kernel paths from Lean and runs the comparator. A temporary solution changes the control conclusion to p. It must compile and fail comparison for that declaration. Lean tests reject a wrong instance, mismatched detachment and use of the p. 104 proof for the p. 103 target.
+The five primitive schemata are constructors. Their presence alone does not settle ∗1·72 or the interpretation of real variables. The historical targets, substitution and the control must be axiom-free. The semantic comparison uses classical logic. The script resolves external kernel paths from Lean and runs the comparator. Two temporary solutions must each compile and fail comparison for the changed declaration: one changes the conclusion of the detachment control to p, the other restates ∗2·86 as p ⊃ p. The theorem targets are read from comparator.json, so the list is maintained in one place. Lean tests reject a wrong instance, mismatched detachment and use of the p. 104 proof for the p. 103 target.
 
-Record the commit, run URL and targets together. A passing run covers that revision only. Apache-2.0 applies to the original verification code as detailed in NOTICE. ChatGPT drafted this work at Jack Richardson’s request.
+Record the commit, run URL and targets together. A passing run covers that revision only. Apache-2.0 applies to the original verification code as detailed in NOTICE. ChatGPT drafted this work at Jack Richardson’s request. Claude later revised ∗2·15 and ∗2·67, added the second negative control and wrote the Bernays research proof.

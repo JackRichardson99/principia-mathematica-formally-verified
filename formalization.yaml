@@ -1,7 +1,7 @@
 version: "v0.4"
 project:
   name: "Principia Mathematica, Formally Verified"
-  description: "M1b and M1c reconstruct identity and both readings of syllogism in an elementary fragment."
+  description: "Reconstructs all 67 numbered theorems of Vol. I ∗2 in an elementary fragment with the five primitive propositions of ∗1 and schematic detachment."
   authors: ["Jack Richardson (project lead, AI-assisted)"]
   license: "Apache-2.0"
   responsible_maintainers: ["Jack Richardson"]
@@ -14,7 +14,7 @@ sources:
     contributors: []
     id: "Cambridge University Press, 1910, Volume I, pp. 95–113"
     type: "book"
-    location: "Part I, Section A, ∗1–∗2·69"
+    location: "Part I, Section A, ∗1–∗2·86"
     relationship: "formalizes"
     license: "unknown"
     author_endorsement: "n/a"
@@ -35,8 +35,17 @@ automation:
         spend_usd: "not tracked"
         hardware: "GitHub-hosted runner"
       prompting_notes: "Reconstruct identity from the printed prerequisites and test incorrect instances."
+    - method: "agent"
+      models: ["Claude"]
+      framework: "Claude Code"
+      tool_setup: "Lean 4 core, Lake comparator and GitHub Actions"
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "Cloud container and GitHub-hosted runner"
+      prompting_notes: "Bernays 1926 derivation of ∗1·5; repository audit; print-order revisions of ∗2·15 and ∗2·67; second negative control."
   spend_usd: "not tracked"
-  notes: "ChatGPT drafted the control and historical proofs, metadata and CI under the project owner's direction."
+  notes: "ChatGPT drafted the control and historical proofs, metadata and CI under the project owner's direction. Claude wrote the Bernays research proof, revised ∗2·15 and ∗2·67 to the printed route and extended verify.sh."
 fidelity:
   divergences: "A shared environment models elementary propositional functions. Substitution is a metatheorem. No general theory of types is claimed."
 review:
@@ -135,7 +144,7 @@ alignment:
       lean: "Principia.PM_2_15"
       module: "Solution"
       status: "adapted"
-      note: "Reconstruction factoring the introduction step through ∗2·16, then using ∗2·14."
+      note: "Print order: ∗2·12 and Syll, ∗2·03, then ∗2·14 and Syll. Does not use ∗2·16."
     - source: "Vol. I, ∗2·18"
       lean: "Principia.PM_2_18"
       module: "Solution"
@@ -325,7 +334,7 @@ alignment:
       lean: "Principia.PM_2_67"
       module: "Solution"
       status: "adapted"
-      note: "Uses ∗2·2 and ∗2·06 in place of the ledger route."
+      note: "Printed route: ∗2·54 and ∗2·24 with Syll."
     - source: "Vol. I, ∗2·68"
       lean: "Principia.PM_2_68"
       module: "Solution"
