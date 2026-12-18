@@ -40,7 +40,7 @@ Printed Dem. (3) cites `(*3·03)`, the very rule under proof. Preserve that read
 
 ## Fidelity and attempted routes
 
-- **A — direct historical reconstruction:** instantiated excluded middle, regrouping by ∗2·32, definitional conversion and two detachments. Implemented as above; the comparator at the candidate revision is the machine-verification gate.
+- **A — direct historical reconstruction:** instantiated excluded middle, regrouping by ∗2·32, definitional conversion and two detachments. Implemented as above and machine-checked in the comparator run linked below.
 - **B — literal self-citation:** inspected as printed. Its line (3) would require the conclusion-rule being defined; it is not a non-circular dependency. Definitional conversion via ∗3·01 supplies precisely what is needed. No failed Lean build is claimed for this source-level obstruction.
 - **C — modern conjunction introduction:** considered as a comparison, not used as a proof. `And.intro` operates on Lean propositions and yields `p ∧ q`; here premises and conclusion are indexed by `Formula` under `Derives`. It cannot be substituted for the required historical rule. The modern implication/conjunction interpretation is a separate task; no failed proof-search run is claimed.
 
@@ -48,9 +48,11 @@ The distinct schematic formulas `p` and `q` represent elementary functions of th
 
 **Classification:** direct route with editorial citation repair and explicit restricted schematic interpretation. Independent source/mathematical review requested.
 
-## Verification gate and follow-up
+## Verification evidence and follow-up
 
-The candidate adds one theorem target (the rule ∗3·03) and two definition targets to `comparator.json`. The audit requires axiom-free reports for the three additions; the unchanged control must still reject a changed theorem conclusion. At the base revision, 67/189 theorem entries and one definition are checked. A successful comparator at the candidate revision would yield 68/189 theorem entries (35.98%), 121 remaining, with 70 total theorem targets including the two controls, and three compared definitions. Do not claim these increased totals on main before CI succeeds. Consult the linked pull request and exact workflow run for machine evidence.
+Machine verification: [push Comparator run 50372030948](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50372030948) at [`353a3f7`](https://github.com/JackRichardson99/principia-mathematica-formally-verified/commit/353a3f71c3aad796499754be803ee2da8baf8c41) completed successfully. The log reports no axioms for `PM_3_01`, `PM_3_02` and `PM_3_03`; both Con-Ron and Nanoda accepted the solution and the changed-conclusion control was rejected. Local metadata checks and all eight regression tests passed. This is a checked candidate, not an independent historical review or a merge into main.
+
+The candidate adds one theorem target (the rule ∗3·03) and two definition targets to `comparator.json`. The audit requires axiom-free reports for the three additions; the unchanged control must still reject a changed theorem conclusion. At the base revision, 67/189 theorem entries and one definition are checked. The successful comparator at the candidate revision yields 68/189 theorem entries (35.98%), 121 remaining, with 70 total theorem targets including the two controls, and three compared definitions. These are branch-revision counts. Main continues at its prior checked count until integration; consult [PR #10](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/10) for review.
 
 - [ ] Independent review: examine the source image, E-003, ∗3·02's scope and the common-environment interpretation.
 - [ ] Visually collate second-edition p. 111; compare the printed citation.
