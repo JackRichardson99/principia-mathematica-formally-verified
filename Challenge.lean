@@ -350,3 +350,34 @@ theorem Principia.PM_2_82 (p q r s : Formula) :
   have d := Derives.mp (PM_2_05 (disj (disj p (neg r)) s) _ _) (PM_2_31 p q s)
   exact Derives.mp (Derives.mp (PM_2_05 _ _ _) d) c
 
+/-- Vol. I, ∗2·83, p. 113. Substitute ¬p, ¬q in ∗2·82 and convert
+    the grouping of ∗2·33 to nested implications. -/
+theorem Principia.PM_2_83 (p q r s : Formula) :
+    Derives (imp (imp p (imp q r)) (imp (imp p (imp r s)) (imp p (imp q s)))) := by
+  have h := PM_2_82 (neg p) (neg q) r s
+  have a := Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (PM_2_31 (neg p) (neg q) r)
+  have b := Derives.mp (PM_2_06 _ _ (disj (disj (neg p) (neg q)) s)) (PM_2_31 (neg p) (neg r) s)
+  have c := Derives.mp (Derives.mp (PM_2_05 _ _ _) b) a
+  have d := Derives.mp (PM_2_05 (imp p (imp r s)) _ _) (PM_2_32 (neg p) (neg q) s)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) d) c
+
+/-- Vol. I, ∗2·85, p. 113. Lift line (1) under ¬p by Add to supply
+    the second premise of ∗2·83. Comm and ∗2·54 finish the argument. -/
+theorem Principia.PM_2_85 (p q r : Formula) :
+    Derives (imp (imp (disj p q) (disj p r)) (disj p (imp q r))) := by
+  let a := imp (disj p q) (disj p r)
+  let b := imp (disj p q) r
+  have line1 : Derives (imp b (imp q r)) :=
+    Derives.mp (PM_2_06 q (disj p q) r) (Derives.add p q)
+  have h : Derives (imp (neg p) (imp a b)) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_05 (disj p q) (disj p r) r)) (PM_2_55 p r)
+  have k : Derives (imp (neg p) (imp b (imp q r))) :=
+    Derives.mp (Derives.add (neg (neg p)) (imp b (imp q r))) line1
+  have line2 := Derives.mp (Derives.mp (PM_2_83 (neg p) a b (imp q r)) h) k
+  have comm := Derives.mp (PM_2_04 _ _ _) line2
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_54 p (imp q r))) comm
+
+/-- Vol. I, ∗2·86, p. 113. Substitute ¬p for p in ∗2·85. -/
+theorem Principia.PM_2_86 (p q r : Formula) :
+    Derives (imp (imp (imp p q) (imp p r)) (imp p (imp q r))) :=
+  PM_2_85 (neg p) q r

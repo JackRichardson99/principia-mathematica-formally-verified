@@ -20,7 +20,7 @@ sources:
     author_endorsement: "n/a"
 related_formalizations: []
 status:
-  scope: "Modern detachment control and sixty-four numbered schemata, the left grouping of ∗2·33 and one editorial variant using Taut, Add, Perm, Assoc, Sum and schematic detachment."
+  scope: "Modern detachment control and sixty-seven numbered schemata, the left grouping of ∗2·33 and one editorial variant using Taut, Add, Perm, Assoc, Sum and schematic detachment."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [] # comparator targets only. Semantic comparison uses classical logic.
@@ -376,4 +376,19 @@ alignment:
       module: "Solution"
       status: "adapted"
       note: "Apply ∗2·81 to ∗2·8 and restore the grouping of ∗2·33 via ∗2·32 and ∗2·31."
+    - source: "Vol. I, ∗2·83, p. 113"
+      lean: "Principia.PM_2_83"
+      module: "Solution"
+      status: "adapted"
+      note: "Substitute in ∗2·82 and regroup via ∗2·31 and ∗2·32."
+    - source: "Vol. I, ∗2·85, p. 113"
+      lean: "Principia.PM_2_85"
+      module: "Solution"
+      status: "adapted"
+      note: "Use Add to carry line (1) under ¬p before applying ∗2·83."
+    - source: "Vol. I, ∗2·86, p. 113"
+      lean: "Principia.PM_2_86"
+      module: "Solution"
+      status: "adapted"
+      note: "Substitute ¬p for p in ∗2·85 using ∗1·01."
 acknowledgements: "Lean, Principia and the Lean comparator developers."
