@@ -35,7 +35,7 @@ On the branch of [PR #13](https://github.com/JackRichardson99/principia-mathemat
 | ∗3·01–03 pilot | [#4](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/4) | Checked on [PR #10](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/10); independent review pending | 3–6 h | Explicit definitions and rule, ∗3·03 derivation and E-003 report |
 | Remaining ∗3 | [#5](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/5) | All 25 machine-checked ([CHAPTER-3.md](CHAPTER-3.md)); collation against the scans pending | 12–24 h | Pilot and required ∗1–∗2 results |
 | ∗4 | [#6](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/6) | All 58 machine-checked ([CHAPTER-4.md](CHAPTER-4.md)); collation against the scans pending | 28–56 h | Relevant ∗3 and earlier dependencies |
-| ∗5 / Section A close | [#7](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/7) | All 38 machine-checked ([CHAPTER-5.md](CHAPTER-5.md)); collation and the 206-entry disposition pending | 20–40 h | Relevant ∗1–∗4 dependencies; 206-entry disposition |
+| ∗5 / Section A close | [#7](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/7) | All 38 machine-checked ([CHAPTER-5.md](CHAPTER-5.md)); close report in [SECTION-A.md](SECTION-A.md); collation pending | 20–40 h | Relevant ∗1–∗4 dependencies; 206-entry disposition |
 | **M1 subtotal** | | | **77–154 h** | Includes remaining infrastructure and editorial work |
 
 The estimates are planning assumptions, not promises. Re-estimate after the ∗3 pilot and record time actually spent in issue updates.

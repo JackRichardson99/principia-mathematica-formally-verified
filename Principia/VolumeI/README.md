@@ -10,6 +10,7 @@ Current scope: Part I, Section A (∗1–∗5). Formal source modules remain at 
 - [∗3 chapter report](../../CHAPTER-3.md)
 - [∗4 chapter report](../../CHAPTER-4.md)
 - [∗5 chapter report](../../CHAPTER-5.md)
+- [Section A close report](../../SECTION-A.md)
 - [M1b](../../M1b.md), [M1c](../../M1c.md)
 - [Volume I roadmap](../../ROADMAP.md)
 - [Section A close issue: ∗5](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/7)
