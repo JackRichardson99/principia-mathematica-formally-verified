@@ -240,11 +240,26 @@ theorem Principia.PM_2_17 (p q : Formula) : Derives (imp (imp (neg q) (neg p)) (
 
 #print axioms Principia.PM_2_17
 
-/-- Vol. I, ∗2·15, p. 106. Reconstruction factoring the introduction step through ∗2·16, then using ∗2·14. -/
+/-- Vol. I, ∗2·15, p. 106. Print order: ∗2·12 and Syll give ¬p ⊃ ¬¬q, ∗2·03 transposes it,
+    and ∗2·14 with Syll removes the double negation. ∗2·16 is not used. -/
 theorem Principia.PM_2_15 (p q : Formula) : Derives (imp (imp (neg p) q) (imp (neg q) p)) :=
   by
-    have h := Derives.mp (PM_2_05 (neg q) (neg (neg p)) p) (PM_2_14 p)
-    exact Derives.mp (Derives.mp (PM_2_05 (imp (neg p) q) (imp (neg q) (neg (neg p))) (imp (neg q) p)) h) (PM_2_16 (neg p) q)
+    -- (1) ∗2·12: q ⊃ ¬¬q
+    have l1 := PM_2_12 q
+    -- (2) (1), Syll: (¬p ⊃ q) ⊃ (¬p ⊃ ¬¬q)
+    have l2 := Derives.mp (PM_2_05 (neg p) q (neg (neg q))) l1
+    -- (3) ∗2·03 with ¬p, ¬q: (¬p ⊃ ¬¬q) ⊃ (¬q ⊃ ¬¬p)
+    have l3 := PM_2_03 (neg p) (neg q)
+    -- (4) (2), (3), Syll: (¬p ⊃ q) ⊃ (¬q ⊃ ¬¬p)
+    have l4 := Derives.mp (Derives.mp
+      (PM_2_05 (imp (neg p) q) (imp (neg p) (neg (neg q))) (imp (neg q) (neg (neg p)))) l3) l2
+    -- (5) ∗2·14: ¬¬p ⊃ p
+    have l5 := PM_2_14 p
+    -- (6) (5), Syll: (¬q ⊃ ¬¬p) ⊃ (¬q ⊃ p)
+    have l6 := Derives.mp (PM_2_05 (neg q) (neg (neg p)) p) l5
+    -- (7) (4), (6), Syll
+    exact Derives.mp (Derives.mp
+      (PM_2_05 (imp (neg p) q) (imp (neg q) (neg (neg p))) (imp (neg q) p)) l6) l4
 
 #print axioms Principia.PM_2_15
 
@@ -408,9 +423,16 @@ theorem Principia.PM_2_65 (p q : Formula) :
     Derives (imp (imp p q) (imp (imp p (neg q)) (neg p))) :=
   PM_2_64 (neg p) q
 
+/-- Vol. I, ∗2·67, p. 112. Print route: ∗2·54 and Syll pass from (p ∨ q) ⊃ q
+    to (¬p ⊃ q) ⊃ q, then ∗2·24 and Syll reach p ⊃ q. -/
 theorem Principia.PM_2_67 (p q : Formula) :
-    Derives (imp (imp (disj p q) q) (imp p q)) :=
-  Derives.mp (PM_2_06 _ _ q) (PM_2_2 p q)
+    Derives (imp (imp (disj p q) q) (imp p q)) := by
+  -- (1) ∗2·54, Syll: ((p ∨ q) ⊃ q) ⊃ ((¬p ⊃ q) ⊃ q)
+  have l1 := Derives.mp (PM_2_06 (imp (neg p) q) (disj p q) q) (PM_2_54 p q)
+  -- (2) ∗2·24, Syll: ((¬p ⊃ q) ⊃ q) ⊃ (p ⊃ q)
+  have l2 := Derives.mp (PM_2_06 p (imp (neg p) q) q) (PM_2_24 p q)
+  -- (3) (1), (2), Syll
+  exact Derives.mp (Derives.mp (PM_2_05 (imp (disj p q) q) _ _) l2) l1
 
 theorem Principia.PM_2_68 (p q : Formula) :
     Derives (imp (imp (imp p q) q) (disj p q)) :=

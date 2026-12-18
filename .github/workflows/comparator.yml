@@ -30,6 +30,9 @@ jobs:
           lake build Calculus
           audit=$(lake env lean Research/HistoricalComparisons/BernaysAssoc.lean)
           echo "$audit"
-          for decl in DerivesR.syll DerivesR.assoc DerivesR.toDerives Derives.toDerivesR derivesR_iff; do
-            grep -F "'Principia.$decl' does not depend on any axioms" <<< "$audit"
+          # Every `#print axioms` line in the file must report no axioms.
+          mapfile -t decls < <(sed -n 's/^#print axioms //p' Research/HistoricalComparisons/BernaysAssoc.lean)
+          test "${#decls[@]}" -ge 5
+          for decl in "${decls[@]}"; do
+            grep -F "'$decl' does not depend on any axioms" <<< "$audit"
           done
