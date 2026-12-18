@@ -4,6 +4,7 @@ Current scope: Part I, Section A (∗1–∗5). Formal source modules remain at 
 
 - [Machine-readable proposition ledger](../../ledger/ledger-m1.csv)
 - [Source review and discrepancy seeds](../../ledger/ledger-m1.md)
+- [∗1 representation audit](../../CHAPTER-1.md)
 - [∗2 chapter report](../../CHAPTER-2.md)
 - [∗3·01–03 pilot report](../../CHAPTER-3-PILOT.md)
 - [∗3 chapter report](../../CHAPTER-3.md)

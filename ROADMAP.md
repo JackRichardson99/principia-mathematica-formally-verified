@@ -17,7 +17,7 @@ At [c5a9c94](https://github.com/JackRichardson99/principia-mathematica-formally-
 | ∗5 — miscellaneous | 38 | 38 | 0 | 0 |
 | **Section A** | **206** | **189** | **0** | **17** |
 
-The 189 theorem entries include ∗3·03, a meta-rule in form. All 67 ∗2 theorem entries are machine-checked, not independently adjudicated as historically faithful. See [CHAPTER-2.md](CHAPTER-2.md). Of 11 ∗1 entries, the historical ledger still records ten `todo`, one `stated`; the existing elementary calculus already represents several of these. Do not count them as new theorems.
+The 189 theorem entries include ∗3·03, a meta-rule in form. All 67 ∗2 theorem entries are machine-checked, not independently adjudicated as historically faithful. See [CHAPTER-2.md](CHAPTER-2.md). Of 11 ∗1 entries, the ledger records ten `stated` and one `todo` (∗1·72, modeled without a declaration of its own); see the [∗1 representation audit](CHAPTER-1.md). Do not count them as new theorems.
 
 ## Issue #4 pilot update — 18 December 2026
 
@@ -30,7 +30,7 @@ On the branch of [PR #13](https://github.com/JackRichardson99/principia-mathemat
 | Task | Issue | State at baseline | Remaining estimate | Dependency / exit condition |
 | --- | --- | --- | ---: | --- |
 | M1a — harden reproducibility | [#1](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/1) | Working infrastructure; improvements proposed | 2–4 h | Green clean-checkout comparator and metadata validation; no changed coverage |
-| ∗1 — foundation review | [#2](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/2) | Partial representation; dispositions open | 4–8 h | Explain each primitive/rule and its limitations |
+| ∗1 — foundation review | [#2](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/2) | Dispositions proposed in [CHAPTER-1.md](CHAPTER-1.md); review pending | 4–8 h | Explain each primitive/rule and its limitations |
 | ∗2 — historical review | [#3](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/3) | Proofs checked; editorial review open | 8–16 h | Visual collation and direct/expanded/alternative audit |
 | ∗3·01–03 pilot | [#4](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/4) | Checked on [PR #10](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/10); independent review pending | 3–6 h | Explicit definitions and rule, ∗3·03 derivation and E-003 report |
 | Remaining ∗3 | [#5](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/5) | All 25 machine-checked ([CHAPTER-3.md](CHAPTER-3.md)); collation against the scans pending | 12–24 h | Pilot and required ∗1–∗2 results |

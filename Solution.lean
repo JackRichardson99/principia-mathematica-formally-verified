@@ -1687,3 +1687,22 @@ theorem Principia.PM_5_75 (p q r : Formula) :
 #print axioms Principia.PM_5_71
 #print axioms Principia.PM_5_74
 #print axioms Principia.PM_5_75
+
+/-! ## ∗1 audit evidence, issue #2
+
+These are not comparator targets and earn no ledger credit. With `Principia.sound` above they
+check two properties of the representation of ∗1: the calculus cannot derive a formula and its
+negation, and a bare variable is not derivable, so the five schemata and detachment do not
+assert everything. Both rest on soundness, which is proved in Lean's classical metatheory. The
+historical derivations use no axiom at all. -/
+
+/-- No formula is derivable together with its negation. Classical, through `sound`. -/
+theorem Principia.consistent (p : Formula) : ¬(Derives p ∧ Derives (neg p)) :=
+  fun ⟨h₁, h₂⟩ => Principia.sound (fun _ => True) h₂ (Principia.sound (fun _ => True) h₁)
+
+/-- A bare elementary proposition p is not asserted by the primitives. Classical, through `sound`. -/
+theorem Principia.not_derives_var (i : Nat) : ¬Derives (var i) :=
+  fun h => Principia.sound (fun _ => False) h
+
+#print axioms Principia.consistent
+#print axioms Principia.not_derives_var
