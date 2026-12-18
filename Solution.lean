@@ -20,11 +20,12 @@ def substF (σ : Nat → Formula) : Formula → Formula
   | neg p => neg (substF σ p)
   | disj p q => disj (substF σ p) (substF σ q)
 
-/-- Only the fragment used by ∗2·08. Each expression is a schema over
+/-- Elementary fragment for the identity and syllogism pilots. Each expression is a schema over
 one common environment. In mp, both occurrences of p must coincide. -/
 inductive Derives : Formula → Prop where
   | taut (p) : Derives (imp (disj p p) p) -- ∗1·2, p. 100
   | add (p q) : Derives (imp q (disj p q)) -- ∗1·3, p. 100
+  | assoc (p q r) : Derives (imp (disj p (disj q r)) (disj q (disj p r))) -- ∗1·5, p. 101
   | sum (p q r) : Derives (imp (imp q r) (imp (disj p q) (disj p r))) -- ∗1·6, p. 101
   | mp {p q} : Derives (imp p q) → Derives p → Derives q -- ∗1·11, pp. 99–100
 
@@ -54,6 +55,7 @@ theorem Principia.instantiate (σ : Nat → Formula) {a : Formula} (d : Derives 
   induction d with
   | taut p => exact Derives.taut (substF σ p)
   | add p q => exact Derives.add (substF σ p) (substF σ q)
+  | assoc p q r => exact Derives.assoc (substF σ p) (substF σ q) (substF σ r)
   | sum p q r => exact Derives.sum (substF σ p) (substF σ q) (substF σ r)
   | mp _ _ ih₁ ih₂ => exact Derives.mp ih₁ ih₂
 
@@ -107,6 +109,13 @@ theorem Principia.sound (v : Nat → Prop) {a : Formula} (d : Derives a) : holds
     apply (bridge v _ _).mpr
     intro h
     exact Or.inr h
+  | assoc p q r =>
+    apply (bridge v _ _).mpr
+    intro h
+    change holds v p ∨ (holds v q ∨ holds v r) at h
+    change holds v q ∨ (holds v p ∨ holds v r)
+    exact h.elim (fun hp => Or.inr (Or.inl hp))
+      (fun g => g.elim Or.inl (fun hr => Or.inr (Or.inr hr)))
   | sum p q r =>
     apply (bridge v _ _).mpr
     intro h
@@ -126,3 +135,31 @@ theorem Principia.identityInterpretation (v : Nat → Prop) (p : Formula) :
 #print axioms bridge
 #print axioms sound
 #print axioms identityInterpretation
+
+/-- ∗2·04 (Comm), p. 104. Assoc exchanges the first two alternatives. -/
+theorem Principia.PM_2_04 (p q r : Formula) :
+    Derives (imp (imp p (imp q r)) (imp q (imp p r))) :=
+  Derives.assoc (neg p) (neg q) r
+
+/-- ∗2·06, p. 104. The demonstration concludes with p implying r. -/
+theorem Principia.PM_2_06 (p q r : Formula) :
+    Derives (imp (imp p q) (imp (imp q r) (imp p r))) :=
+  by
+    have l1 := PM_2_04 (imp q r) (imp p q) (imp p r)
+    have l2 := PM_2_05 p q r
+    exact Derives.mp l1 l2
+
+/-- E-001. Reconstructed pre-correction summary, p. 103, line 25.
+The proof by Add is editorial and carries no additional ledger credit. -/
+theorem Principia.E001_printed (p q r : Formula) :
+    Derives (imp (imp p q) (imp (imp q r) (imp p q))) :=
+  by
+    have l1 := PM_2_04 (imp q r) (imp p q) (imp p r)
+    have l2 := PM_2_05 p q r
+    -- Same premises as above. The last inference cannot close this goal.
+    fail_if_success exact Derives.mp l1 l2
+    exact Derives.add (neg (imp q r)) (imp p q)
+
+#print axioms Principia.PM_2_04
+#print axioms Principia.PM_2_06
+#print axioms Principia.E001_printed

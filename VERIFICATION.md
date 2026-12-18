@@ -1,10 +1,13 @@
-# Reproducing the identity pilot
+# Reproducing the identity and syllogism pilots
 
 On Linux with Git, elan, Python 3, bubblewrap and working user namespaces, run `bash verify.sh` in a clean checkout. For compilation alone use `lake build`. Lake uses the pinned Lean release with no external Lean dependencies.
 
 | Comparator target in Principia | Scope |
 |---|---|
 | detach | Modern detachment control from M1a |
+| PM_2_04 | Exchange from Assoc |
+| PM_2_06 | Corrected syllogism |
+| E001_printed | Editorial proof of the summary variant, see [E-001](M1c.md) |
 | PM_2_05 | Syllogism from Sum |
 | PM_2_07 | Repeated disjunction from Add |
 | PM_2_08 | Identity in the elementary fragment |
@@ -13,6 +16,6 @@ Both modules are self-contained for Principia. The script compares their initial
 
 Read [the source report](M1b.md) and audit [Calculus.lean](Calculus.lean) before comparing the reference terms in Challenge with Solution. The comparator checks the listed declarations. Substitution, the semantic bridge, soundness and the interpretation example receive build checks and axiom reports. Review the actual proof lines separately.
 
-The historical targets, substitution and the control must be axiom-free. The semantic comparison uses classical logic. The script resolves external kernel paths from Lean and runs the comparator. A temporary solution changes the control conclusion to p. It must compile and fail comparison for that declaration. Two Lean tests require rejection of a wrong instance and mismatched detachment.
+The historical targets, substitution and the control must be axiom-free. The semantic comparison uses classical logic. The script resolves external kernel paths from Lean and runs the comparator. A temporary solution changes the control conclusion to p. It must compile and fail comparison for that declaration. Lean tests reject a wrong instance, mismatched detachment and use of the p. 104 proof for the p. 103 target.
 
 Record the commit, run URL and targets together. A passing run covers that revision only. Apache-2.0 applies to the original verification code as detailed in NOTICE. ChatGPT drafted this work at Jack Richardson’s request.

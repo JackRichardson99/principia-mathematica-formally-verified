@@ -1,7 +1,7 @@
 version: "v0.4"
 project:
   name: "Principia Mathematica, Formally Verified"
-  description: "M1b reconstructs identity in an elementary fragment."
+  description: "M1b and M1c reconstruct identity and both readings of syllogism in an elementary fragment."
   authors: ["Jack Richardson (project lead, AI-assisted)"]
   license: "Apache-2.0"
   responsible_maintainers: ["Jack Richardson"]
@@ -20,7 +20,7 @@ sources:
     author_endorsement: "n/a"
 related_formalizations: []
 status:
-  scope: "Modern detachment control and three historical schemata using Taut, Add, Sum and schematic detachment."
+  scope: "Modern detachment control and five numbered schemata and one editorial variant using Taut, Add, Assoc, Sum and schematic detachment."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [] # comparator targets only. Semantic comparison uses classical logic.
@@ -66,4 +66,19 @@ alignment:
       module: "Solution"
       status: "adapted"
       note: "See M1b.md for the printed justification and model limits."
+    - source: "Vol. I, ∗2·04, p. 104"
+      lean: "Principia.PM_2_04"
+      module: "Solution"
+      status: "adapted"
+      note: "See M1c.md for the separate textual witnesses and proof test."
+    - source: "Vol. I, ∗2·06, p. 104"
+      lean: "Principia.PM_2_06"
+      module: "Solution"
+      status: "adapted"
+      note: "See M1c.md for the separate textual witnesses and proof test."
+    - source: "Vol. I, E-001, p. 103, line 25 (editorial reconstruction)"
+      lean: "Principia.E001_printed"
+      module: "Solution"
+      status: "adapted"
+      note: "See M1c.md for the separate textual witnesses and proof test."
 acknowledgements: "Lean, Principia and the Lean comparator developers."

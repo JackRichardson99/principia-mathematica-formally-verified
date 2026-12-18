@@ -10,7 +10,7 @@ done
 lake build
 audit=$(lake env lean Solution.lean)
 echo "$audit"
-for decl in detach instantiate PM_2_05 PM_2_07 PM_2_08; do
+for decl in detach instantiate PM_2_05 PM_2_07 PM_2_08 PM_2_04 PM_2_06 E001_printed; do
   grep -F "'Principia.$decl' does not depend on any axioms" <<< "$audit"
 done
 tmp=$(mktemp -d)
@@ -19,7 +19,7 @@ python3 - "$(lean --print-prefix)" > "$tmp/check.json" <<'PY'
 import json, sys
 from pathlib import Path
 config = json.loads(Path('comparator.json').read_text())
-assert config['theorem_names'] == ['Principia.detach', 'Principia.PM_2_05', 'Principia.PM_2_07', 'Principia.PM_2_08']
+assert config['theorem_names'] == ['Principia.detach', 'Principia.PM_2_05', 'Principia.PM_2_07', 'Principia.PM_2_08', 'Principia.PM_2_04', 'Principia.PM_2_06', 'Principia.E001_printed']
 assert config['permitted_axioms'] == ['propext', 'Classical.choice', 'Quot.sound']
 assert config['challenge_module'] == 'Challenge' and config['solution_module'] == 'Solution'
 tools = Path(sys.argv[1]) / 'bin'

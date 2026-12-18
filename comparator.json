@@ -1,7 +1,19 @@
 {
   "challenge_module": "Challenge",
   "solution_module": "Solution",
-  "theorem_names": ["Principia.detach", "Principia.PM_2_05", "Principia.PM_2_07", "Principia.PM_2_08"],
+  "theorem_names": [
+    "Principia.detach",
+    "Principia.PM_2_05",
+    "Principia.PM_2_07",
+    "Principia.PM_2_08",
+    "Principia.PM_2_04",
+    "Principia.PM_2_06",
+    "Principia.E001_printed"
+  ],
   "definition_names": [],
-  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
 }
