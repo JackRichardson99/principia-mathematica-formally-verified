@@ -450,3 +450,12 @@ theorem Principia.PM_2_69 (p q : Formula) :
 #print axioms Principia.PM_2_67
 #print axioms Principia.PM_2_68
 #print axioms Principia.PM_2_69
+
+/-- Vol. I, p. 113. Apply ∗2·38 with r fixed to the conclusion of ∗2·621.
+    ∗2·05 supplies the implicit syllogism. The triple disjunction groups left. -/
+theorem Principia.PM_2_73 (p q r : Formula) :
+    Derives (imp (imp p q) (imp (disj (disj p q) r) (disj q r))) := by
+  have lift := PM_2_38 r (disj p q) q
+  exact Derives.mp (Derives.mp (PM_2_05 (imp p q) _ _) lift) (PM_2_621 p q)
+
+#print axioms Principia.PM_2_73

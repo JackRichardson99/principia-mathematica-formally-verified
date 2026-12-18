@@ -288,3 +288,10 @@ theorem Principia.PM_2_68 (p q : Formula) :
 theorem Principia.PM_2_69 (p q : Formula) :
     Derives (imp (imp (imp p q) q) (imp (imp q p) p)) :=
   Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_62 q p)) (Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.perm p q)) (PM_2_68 p q))
+
+/-- Vol. I, p. 113. Apply ∗2·38 with r fixed to the conclusion of ∗2·621.
+    ∗2·05 supplies the implicit syllogism. The triple disjunction groups left. -/
+theorem Principia.PM_2_73 (p q r : Formula) :
+    Derives (imp (imp p q) (imp (disj (disj p q) r) (disj q r))) := by
+  have lift := PM_2_38 r (disj p q) q
+  exact Derives.mp (Derives.mp (PM_2_05 (imp p q) _ _) lift) (PM_2_621 p q)
