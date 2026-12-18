@@ -2,7 +2,7 @@
 
 ## Current scope
 
-At the 18 December 2026 baseline, [the main-branch comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50397559691) succeeded at `c5a9c94`. The configuration includes 67 numbered ∗2 theorem targets plus two controls/editorial targets, and ∗2·33 as a separate definition. The [chapter report](CHAPTER-2.md) explains the historical review limits. The current configuration adds all 26 ∗3 theorem entries and the definitions ∗3·01 and ∗3·02, for 95 theorem targets and three definitions; see [CHAPTER-3-PILOT.md](CHAPTER-3-PILOT.md) and [CHAPTER-3.md](CHAPTER-3.md). The table below retains the early pilot targets as historical examples, not an exhaustive count; consult `comparator.json` for the full target list.
+At the 18 December 2026 baseline, [the main-branch comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50397559691) succeeded at `c5a9c94`. The configuration includes 67 numbered ∗2 theorem targets plus two controls/editorial targets, and ∗2·33 as a separate definition. The [chapter report](CHAPTER-2.md) explains the historical review limits. The current configuration adds all 26 ∗3 and all 58 ∗4 theorem entries and the definitions ∗3·01, ∗3·02, ∗4·01, ∗4·02 and ∗4·34, for 153 theorem targets and six definitions; see [CHAPTER-3-PILOT.md](CHAPTER-3-PILOT.md), [CHAPTER-3.md](CHAPTER-3.md) and [CHAPTER-4.md](CHAPTER-4.md). The derived rules in `Principia.Rule` are not targets; they are checked through the targets that use them. The table below retains the early pilot targets as historical examples, not an exhaustive count; consult `comparator.json` for the full target list.
 
 ## Local checks
 

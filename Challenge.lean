@@ -608,3 +608,447 @@ theorem Principia.PM_3_48 (p q r s : Formula) :
   have l2 := Derives.mp (Derives.mp (PM_2_05 h _ _) (Derives.sum r q s)) (PM_3_27 (imp p r) (imp q s))
   -- (3) ∗2·83
   exact Derives.mp (Derives.mp (PM_2_83 h (disj p q) (disj r q) (disj r s)) l1) l2
+
+/-! ## ∗4 · Equivalence and formal rules, pp. 120–127
+
+`PM_4_01 p q` is the printed p ≡ q, a product of two implications. -/
+
+/-- Vol. I, ∗4·01, p. 122. Equivalence is the product of two implications. -/
+def Principia.PM_4_01 (p q : Formula) : Formula :=
+  PM_3_01 (imp p q) (imp q p)
+
+/-- Vol. I, ∗4·02, p. 122. p ≡ q ≡ r abbreviates p ≡ q . q ≡ r. -/
+def Principia.PM_4_02 (p q r : Formula) : Formula :=
+  PM_3_01 (PM_4_01 p q) (PM_4_01 q r)
+
+/-! Derived rules used in ∗4. Each is a short derivation in the calculus, named here because
+PM applies it without a number: composition by Syll, ∗3·03 with ∗3·43 (Comp) or ∗3·47, and
+reading an asserted equivalence as either implication. They add no rule or axiom. -/
+
+namespace Principia.Rule
+
+/-- From ⊢ a ⊃ b and ⊢ b ⊃ c infer ⊢ a ⊃ c, by ∗2·05 and ∗1·11. -/
+theorem syll {a b c : Formula} (h₁ : Derives (imp a b)) (h₂ : Derives (imp b c)) :
+    Derives (imp a c) :=
+  Derives.mp (Derives.mp (PM_2_05 a b c) h₂) h₁
+
+/-- From ⊢ a infer ⊢ h ⊃ a, by ∗2·02. -/
+theorem lift {h a : Formula} (ha : Derives a) : Derives (imp h a) :=
+  Derives.mp (PM_2_02 h a) ha
+
+/-- From ⊢ h ⊃ a and ⊢ h ⊃ b infer ⊢ h ⊃ a.b, by ∗3·03 and ∗3·43 (Comp). -/
+theorem comp {h a b : Formula} (h₁ : Derives (imp h a)) (h₂ : Derives (imp h b)) :
+    Derives (imp h (PM_3_01 a b)) :=
+  Derives.mp (PM_3_43 h a b) (PM_3_03 _ _ h₁ h₂)
+
+/-- From ⊢ a ⊃ c and ⊢ b ⊃ d infer ⊢ a.b ⊃ c.d, by ∗3·03 and ∗3·47. -/
+theorem fact {a b c d : Formula} (h₁ : Derives (imp a c)) (h₂ : Derives (imp b d)) :
+    Derives (imp (PM_3_01 a b) (PM_3_01 c d)) :=
+  Derives.mp (PM_3_47 a b c d) (PM_3_03 _ _ h₁ h₂)
+
+/-- From ⊢ a ⊃ b and ⊢ b ⊃ a infer ⊢ a ≡ b, by ∗3·03 and ∗4·01. -/
+theorem eqv {a b : Formula} (h₁ : Derives (imp a b)) (h₂ : Derives (imp b a)) :
+    Derives (PM_4_01 a b) :=
+  PM_3_03 _ _ h₁ h₂
+
+/-- From ⊢ a ≡ b infer ⊢ a ⊃ b, by ∗3·26. -/
+theorem mp_of {a b : Formula} (h : Derives (PM_4_01 a b)) : Derives (imp a b) :=
+  Derives.mp (PM_3_26 _ _) h
+
+/-- From ⊢ a ≡ b infer ⊢ b ⊃ a, by ∗3·27. -/
+theorem mpr_of {a b : Formula} (h : Derives (PM_4_01 a b)) : Derives (imp b a) :=
+  Derives.mp (PM_3_27 _ _) h
+
+/-- From ⊢ a ≡ b and ⊢ a infer ⊢ b. -/
+theorem mpe {a b : Formula} (h : Derives (PM_4_01 a b)) (ha : Derives a) : Derives b :=
+  Derives.mp (mp_of h) ha
+
+/-- From ⊢ a′ ⊃ a and ⊢ b ⊃ b′ infer ⊢ (a ⊃ b) ⊃ (a′ ⊃ b′), by ∗2·06 and ∗2·05. -/
+theorem impCongr {a a' b b' : Formula} (ha : Derives (imp a' a)) (hb : Derives (imp b b')) :
+    Derives (imp (imp a b) (imp a' b')) :=
+  syll (Derives.mp (PM_2_06 a' a b) ha) (Derives.mp (PM_2_05 a' b b') hb)
+
+/-- From ⊢ a ⊃ a′ and ⊢ b ⊃ b′ infer ⊢ a ∨ b ⊃ a′ ∨ b′, by ∗2·38 and Sum. -/
+theorem disjCongr {a a' b b' : Formula} (ha : Derives (imp a a')) (hb : Derives (imp b b')) :
+    Derives (imp (disj a b) (disj a' b')) :=
+  syll (Derives.mp (PM_2_38 b a a') ha) (Derives.mp (Derives.sum a' b b') hb)
+
+/-- From ⊢ a ≡ a′ and ⊢ b ≡ b′ infer ⊢ ¬(a ∨ b) ≡ ¬(a′ ∨ b′): replacement of equivalents
+    inside a negated disjunction, by the two congruences and Transp (∗2·16). -/
+theorem negDisjCongr {a a' b b' : Formula} (ha : Derives (PM_4_01 a a')) (hb : Derives (PM_4_01 b b')) :
+    Derives (PM_4_01 (neg (disj a b)) (neg (disj a' b'))) :=
+  eqv (Derives.mp (PM_2_16 _ _) (disjCongr (mpr_of ha) (mpr_of hb)))
+    (Derives.mp (PM_2_16 _ _) (disjCongr (mp_of ha) (mp_of hb)))
+
+end Principia.Rule
+
+open Principia.Rule
+
+/-- Vol. I, ∗4·1 (Transp), p. 122. ∗2·16 and ∗2·17. -/
+theorem Principia.PM_4_1 (p q : Formula) :
+    Derives (PM_4_01 (imp p q) (imp (neg q) (neg p))) :=
+  eqv (PM_2_16 p q) (PM_2_17 p q)
+
+/-- Vol. I, ∗4·11 (Transp), p. 122. ∗2·16 and ∗2·17 on each factor by ∗3·47; ∗3·22 reorders. -/
+theorem Principia.PM_4_11 (p q : Formula) :
+    Derives (PM_4_01 (PM_4_01 p q) (PM_4_01 (neg p) (neg q))) :=
+  eqv (syll (fact (PM_2_16 p q) (PM_2_16 q p)) (PM_3_22 _ _))
+    (syll (fact (PM_2_17 q p) (PM_2_17 p q)) (PM_3_22 _ _))
+
+/-- Vol. I, ∗4·12, p. 122. ∗2·03 and ∗2·15 on each factor by ∗3·47. -/
+theorem Principia.PM_4_12 (p q : Formula) :
+    Derives (PM_4_01 (PM_4_01 p (neg q)) (PM_4_01 q (neg p))) :=
+  eqv (fact (PM_2_03 p q) (PM_2_15 q p)) (fact (PM_2_03 q p) (PM_2_15 p q))
+
+/-- Vol. I, ∗4·13, p. 122. Double negation: ∗2·12 and ∗2·14. -/
+theorem Principia.PM_4_13 (p : Formula) : Derives (PM_4_01 p (neg (neg p))) :=
+  eqv (PM_2_12 p) (PM_2_14 p)
+
+/-- Vol. I, ∗4·14, p. 122. ∗3·37 each way; ∗4·13 removes the double negations. -/
+theorem Principia.PM_4_14 (p q r : Formula) :
+    Derives (PM_4_01 (imp (PM_3_01 p q) r) (imp (PM_3_01 p (neg r)) (neg q))) :=
+  eqv (PM_3_37 p q r)
+    (syll (PM_3_37 p (neg r) (neg q))
+      (impCongr (fact (PM_2_08 p) (mp_of (PM_4_13 q))) (mpr_of (PM_4_13 r))))
+
+/-- Vol. I, ∗4·15, p. 122. ∗3·37 each way, with ∗3·22 and ∗4·13 adjusting the factors. -/
+theorem Principia.PM_4_15 (p q r : Formula) :
+    Derives (PM_4_01 (imp (PM_3_01 p q) (neg r)) (imp (PM_3_01 q r) (neg p))) :=
+  eqv
+    (syll (impCongr (PM_3_22 q p) (PM_2_08 (neg r)))
+      (syll (PM_3_37 q p (neg r))
+        (impCongr (fact (PM_2_08 q) (mp_of (PM_4_13 r))) (PM_2_08 (neg p)))))
+    (syll (PM_3_37 q r (neg p))
+      (impCongr (syll (PM_3_22 p q) (fact (PM_2_08 q) (mp_of (PM_4_13 p)))) (PM_2_08 (neg r))))
+
+/-- Vol. I, ∗4·2, p. 122. ∗2·08 twice, combined as in ∗3·2. -/
+theorem Principia.PM_4_2 (p : Formula) : Derives (PM_4_01 p p) :=
+  eqv (PM_2_08 p) (PM_2_08 p)
+
+/-- Vol. I, ∗4·21, p. 122. ∗3·22 each way. -/
+theorem Principia.PM_4_21 (p q : Formula) :
+    Derives (PM_4_01 (PM_4_01 p q) (PM_4_01 q p)) :=
+  eqv (PM_3_22 _ _) (PM_3_22 _ _)
+
+/-- Vol. I, ∗4·22, p. 122. ∗3·26 and ∗3·27 extract the four implications; ∗2·83 chains
+    them under the hypothesis; Comp (∗3·43) forms the product. -/
+theorem Principia.PM_4_22 (p q r : Formula) :
+    Derives (imp (PM_3_01 (PM_4_01 p q) (PM_4_01 q r)) (PM_4_01 p r)) := by
+  let h := PM_3_01 (PM_4_01 p q) (PM_4_01 q r)
+  have pq : Derives (imp h (imp p q)) := syll (PM_3_26 _ _) (PM_3_26 _ _)
+  have qp : Derives (imp h (imp q p)) := syll (PM_3_26 _ _) (PM_3_27 _ _)
+  have qr : Derives (imp h (imp q r)) := syll (PM_3_27 _ _) (PM_3_26 _ _)
+  have rq : Derives (imp h (imp r q)) := syll (PM_3_27 _ _) (PM_3_27 _ _)
+  have pr := Derives.mp (Derives.mp (PM_2_83 h p q r) pq) qr
+  have rp := Derives.mp (Derives.mp (PM_2_83 h r q p) rq) qp
+  exact comp pr rp
+
+/-- Vol. I, ∗4·24, p. 123. ∗3·2 and ∗2·43 one way, ∗3·26 the other. -/
+theorem Principia.PM_4_24 (p : Formula) : Derives (PM_4_01 p (PM_3_01 p p)) :=
+  eqv (Derives.mp (PM_2_43 p (PM_3_01 p p)) (PM_3_2 p p)) (PM_3_26 p p)
+
+/-- Vol. I, ∗4·25, p. 123. Add (∗1·3) and Taut (∗1·2). -/
+theorem Principia.PM_4_25 (p : Formula) : Derives (PM_4_01 p (disj p p)) :=
+  eqv (Derives.add p p) (Derives.taut p)
+
+/-- Vol. I, ∗4·3, p. 123. ∗3·22 each way. -/
+theorem Principia.PM_4_3 (p q : Formula) :
+    Derives (PM_4_01 (PM_3_01 p q) (PM_3_01 q p)) :=
+  eqv (PM_3_22 p q) (PM_3_22 q p)
+
+/-- Vol. I, ∗4·31, p. 123. Perm (∗1·4) each way. -/
+theorem Principia.PM_4_31 (p q : Formula) : Derives (PM_4_01 (disj p q) (disj q p)) :=
+  eqv (Derives.perm p q) (Derives.perm q p)
+
+/-- Vol. I, ∗4·32, p. 123. Reconstruction by Simp and Comp on each side, not by the printed
+    route through ∗4·11, ∗4·12, ∗4·15 and ∗4·22. -/
+theorem Principia.PM_4_32 (p q r : Formula) :
+    Derives (PM_4_01 (PM_3_01 (PM_3_01 p q) r) (PM_3_01 p (PM_3_01 q r))) :=
+  eqv
+    (comp (syll (PM_3_26 _ _) (PM_3_26 p q))
+      (comp (syll (PM_3_26 _ _) (PM_3_27 p q)) (PM_3_27 _ _)))
+    (comp (comp (PM_3_26 _ _) (syll (PM_3_27 _ _) (PM_3_26 q r)))
+      (syll (PM_3_27 _ _) (PM_3_27 q r)))
+
+/-- Vol. I, ∗4·33, p. 123. ∗2·32 and ∗2·31. -/
+theorem Principia.PM_4_33 (p q r : Formula) :
+    Derives (PM_4_01 (disj (disj p q) r) (disj p (disj q r))) :=
+  eqv (PM_2_32 p q r) (PM_2_31 p q r)
+
+/-- Vol. I, ∗4·34, p. 124. p.q.r abbreviates (p.q).r. -/
+def Principia.PM_4_34 (p q r : Formula) : Formula :=
+  PM_3_01 (PM_3_01 p q) r
+
+/-- Vol. I, ∗4·36, p. 124. ∗3·45 on each factor by ∗3·47. -/
+theorem Principia.PM_4_36 (p q r : Formula) :
+    Derives (imp (PM_4_01 p q) (PM_4_01 (PM_3_01 p r) (PM_3_01 q r))) :=
+  fact (PM_3_45 p q r) (PM_3_45 q p r)
+
+/-- Vol. I, ∗4·37, p. 124. Sum, in the form ∗2·38, on each factor by ∗3·47. -/
+theorem Principia.PM_4_37 (p q r : Formula) :
+    Derives (imp (PM_4_01 p q) (PM_4_01 (disj p r) (disj q r))) :=
+  fact (PM_2_38 r p q) (PM_2_38 r q p)
+
+/-- Vol. I, ∗4·38, p. 124. Reconstruction: Simp extracts the four implications, Comp pairs
+    them, ∗3·47 applies each pair, Comp forms the equivalence. -/
+theorem Principia.PM_4_38 (p q r s : Formula) :
+    Derives (imp (PM_3_01 (PM_4_01 p r) (PM_4_01 q s)) (PM_4_01 (PM_3_01 p q) (PM_3_01 r s))) := by
+  let h := PM_3_01 (PM_4_01 p r) (PM_4_01 q s)
+  have pr : Derives (imp h (imp p r)) := syll (PM_3_26 _ _) (PM_3_26 _ _)
+  have rp : Derives (imp h (imp r p)) := syll (PM_3_26 _ _) (PM_3_27 _ _)
+  have qs : Derives (imp h (imp q s)) := syll (PM_3_27 _ _) (PM_3_26 _ _)
+  have sq : Derives (imp h (imp s q)) := syll (PM_3_27 _ _) (PM_3_27 _ _)
+  exact comp (syll (comp pr qs) (PM_3_47 p q r s)) (syll (comp rp sq) (PM_3_47 r s p q))
+
+/-- Vol. I, ∗4·39, p. 124. As ∗4·38, with ∗3·48 in place of ∗3·47. -/
+theorem Principia.PM_4_39 (p q r s : Formula) :
+    Derives (imp (PM_3_01 (PM_4_01 p r) (PM_4_01 q s)) (PM_4_01 (disj p q) (disj r s))) := by
+  let h := PM_3_01 (PM_4_01 p r) (PM_4_01 q s)
+  have pr : Derives (imp h (imp p r)) := syll (PM_3_26 _ _) (PM_3_26 _ _)
+  have rp : Derives (imp h (imp r p)) := syll (PM_3_26 _ _) (PM_3_27 _ _)
+  have qs : Derives (imp h (imp q s)) := syll (PM_3_27 _ _) (PM_3_26 _ _)
+  have sq : Derives (imp h (imp s q)) := syll (PM_3_27 _ _) (PM_3_27 _ _)
+  exact comp (syll (comp pr qs) (PM_3_48 p q r s)) (syll (comp rp sq) (PM_3_48 r s p q))
+
+/-- Vol. I, ∗4·4, p. 124. Distribution. One way: ∗3·2 twice, Comp, ∗3·48 and Imp (∗3·31).
+    The other: Simp, Comp and ∗3·44. -/
+theorem Principia.PM_4_4 (p q r : Formula) :
+    Derives (PM_4_01 (PM_3_01 p (disj q r)) (disj (PM_3_01 p q) (PM_3_01 p r))) := by
+  have fwd := Derives.mp (PM_3_31 p (disj q r) _)
+    (syll (comp (PM_3_2 p q) (PM_3_2 p r)) (PM_3_48 q r (PM_3_01 p q) (PM_3_01 p r)))
+  have hq : Derives (imp (PM_3_01 p q) (PM_3_01 p (disj q r))) :=
+    comp (PM_3_26 p q) (syll (PM_3_27 p q) (PM_2_2 q r))
+  have hr : Derives (imp (PM_3_01 p r) (PM_3_01 p (disj q r))) :=
+    comp (PM_3_26 p r) (syll (PM_3_27 p r) (Derives.add q r))
+  exact eqv fwd (Derives.mp (PM_3_44 _ _ _) (PM_3_03 _ _ hq hr))
+
+/-- Vol. I, ∗4·41, p. 124. Distribution. One way: Sum with ∗3·26 and ∗3·27, then Comp.
+    The other: ∗2·53 on each factor by ∗3·47, Comp (∗3·43) and ∗2·54. -/
+theorem Principia.PM_4_41 (p q r : Formula) :
+    Derives (PM_4_01 (disj p (PM_3_01 q r)) (PM_3_01 (disj p q) (disj p r))) := by
+  have fwd := comp (Derives.mp (Derives.sum p (PM_3_01 q r) q) (PM_3_26 q r))
+    (Derives.mp (Derives.sum p (PM_3_01 q r) r) (PM_3_27 q r))
+  have bwd := syll (syll (fact (PM_2_53 p q) (PM_2_53 p r)) (PM_3_43 (neg p) q r))
+    (PM_2_54 p (PM_3_01 q r))
+  exact eqv fwd bwd
+
+/-- Vol. I, ∗4·42, p. 124. ∗2·11 and ∗3·21 give p ⊃ p.(q ∨ ¬q); ∗4·4 distributes.
+    ∗3·26 and ∗3·44 give the converse. -/
+theorem Principia.PM_4_42 (p q : Formula) :
+    Derives (PM_4_01 p (disj (PM_3_01 p q) (PM_3_01 p (neg q)))) := by
+  have l1 := Derives.mp (PM_3_21 p (disj q (neg q))) (PM_2_11 q)
+  have fwd := syll l1 (mp_of (PM_4_4 p q (neg q)))
+  exact eqv fwd (Derives.mp (PM_3_44 _ _ _) (PM_3_03 _ _ (PM_3_26 p q) (PM_3_26 p (neg q))))
+
+/-- Vol. I, ∗4·43, p. 125. ∗2·2 twice and Comp. For the converse, ∗2·53 on each factor by
+    ∗3·47, Imp (∗3·31) on ∗2·65 at ¬p, and ∗2·14 to remove the double negation. -/
+theorem Principia.PM_4_43 (p q : Formula) :
+    Derives (PM_4_01 p (PM_3_01 (disj p q) (disj p (neg q)))) :=
+  eqv (comp (PM_2_2 p q) (PM_2_2 p (neg q)))
+    (syll (syll (fact (PM_2_53 p q) (PM_2_53 p (neg q)))
+      (Derives.mp (PM_3_31 _ _ _) (PM_2_65 (neg p) q))) (PM_2_14 p))
+
+/-- Vol. I, ∗4·44 (Absorption), p. 125. ∗2·2; for the converse ∗2·08, ∗3·26 and ∗3·44. -/
+theorem Principia.PM_4_44 (p q : Formula) :
+    Derives (PM_4_01 p (disj p (PM_3_01 p q))) :=
+  eqv (PM_2_2 p (PM_3_01 p q))
+    (Derives.mp (PM_3_44 p p (PM_3_01 p q)) (PM_3_03 _ _ (PM_2_08 p) (PM_3_26 p q)))
+
+/-- Vol. I, ∗4·45 (Absorption), p. 125. ∗2·08 and ∗2·2 by Comp; ∗3·26. -/
+theorem Principia.PM_4_45 (p q : Formula) :
+    Derives (PM_4_01 p (PM_3_01 p (disj p q))) :=
+  eqv (comp (PM_2_08 p) (PM_2_2 p q)) (PM_3_26 p (disj p q))
+
+/-- Vol. I, ∗4·5 (De Morgan), p. 125. ∗4·2 read through ∗3·01. -/
+theorem Principia.PM_4_5 (p q : Formula) :
+    Derives (PM_4_01 (PM_3_01 p q) (neg (disj (neg p) (neg q)))) :=
+  PM_4_2 (neg (disj (neg p) (neg q)))
+
+/-- Vol. I, ∗4·51 (De Morgan), p. 125. ∗4·12 on ∗4·5; ∗4·21 turns the result round. -/
+theorem Principia.PM_4_51 (p q : Formula) :
+    Derives (PM_4_01 (neg (PM_3_01 p q)) (disj (neg p) (neg q))) :=
+  mpe (PM_4_21 _ _) (mpe (PM_4_12 (PM_3_01 p q) (disj (neg p) (neg q))) (PM_4_5 p q))
+
+/-- Vol. I, ∗4·52, p. 125. ∗4·5 with ¬q for q; ∗4·13 replaces ¬¬q by q; ∗4·22 chains. -/
+theorem Principia.PM_4_52 (p q : Formula) :
+    Derives (PM_4_01 (PM_3_01 p (neg q)) (neg (disj (neg p) q))) :=
+  Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (PM_4_5 p (neg q))
+    (negDisjCongr (PM_4_2 (neg p)) (mpe (PM_4_21 _ _) (PM_4_13 q))))
+
+/-- Vol. I, ∗4·53, p. 125. ∗4·12 on ∗4·52, then ∗4·21. -/
+theorem Principia.PM_4_53 (p q : Formula) :
+    Derives (PM_4_01 (neg (PM_3_01 p (neg q))) (disj (neg p) q)) :=
+  mpe (PM_4_21 _ _) (mpe (PM_4_12 (PM_3_01 p (neg q)) (disj (neg p) q)) (PM_4_52 p q))
+
+/-- Vol. I, ∗4·54, p. 125. ∗4·5 with ¬p for p; ∗4·13 replaces ¬¬p by p; ∗4·22 chains. -/
+theorem Principia.PM_4_54 (p q : Formula) :
+    Derives (PM_4_01 (PM_3_01 (neg p) q) (neg (disj p (neg q)))) :=
+  Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (PM_4_5 (neg p) q)
+    (negDisjCongr (mpe (PM_4_21 _ _) (PM_4_13 p)) (PM_4_2 (neg q))))
+
+/-- Vol. I, ∗4·55, p. 125. ∗4·12 on ∗4·54, then ∗4·21. -/
+theorem Principia.PM_4_55 (p q : Formula) :
+    Derives (PM_4_01 (neg (PM_3_01 (neg p) q)) (disj p (neg q))) :=
+  mpe (PM_4_21 _ _) (mpe (PM_4_12 (PM_3_01 (neg p) q) (disj p (neg q))) (PM_4_54 p q))
+
+/-- Vol. I, ∗4·56, p. 125. ∗4·54 with ¬q for q; ∗4·13 replaces ¬¬q by q; ∗4·22 chains. -/
+theorem Principia.PM_4_56 (p q : Formula) :
+    Derives (PM_4_01 (PM_3_01 (neg p) (neg q)) (neg (disj p q))) :=
+  Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (PM_4_54 p (neg q))
+    (negDisjCongr (PM_4_2 p) (mpe (PM_4_21 _ _) (PM_4_13 q))))
+
+/-- Vol. I, ∗4·57, p. 125. ∗4·12 on ∗4·56, then ∗4·21. -/
+theorem Principia.PM_4_57 (p q : Formula) :
+    Derives (PM_4_01 (neg (PM_3_01 (neg p) (neg q))) (disj p q)) :=
+  mpe (PM_4_21 _ _) (mpe (PM_4_12 (PM_3_01 (neg p) (neg q)) (disj p q)) (PM_4_56 p q))
+
+/-- Vol. I, ∗4·6, p. 126. ∗4·2 read through ∗1·01. -/
+theorem Principia.PM_4_6 (p q : Formula) :
+    Derives (PM_4_01 (imp p q) (disj (neg p) q)) :=
+  PM_4_2 (imp p q)
+
+/-- Vol. I, ∗4·61, p. 126. ∗4·6, ∗4·11 and ∗4·52: ∗4·11 negates both sides of the first, ∗4·21 turns the
+    second round, ∗4·22 chains. -/
+theorem Principia.PM_4_61 (p q : Formula) :
+    Derives (PM_4_01 (neg (imp p q)) (PM_3_01 p (neg q))) :=
+  Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (mpe (PM_4_11 _ _) (PM_4_6 p q)) (mpe (PM_4_21 _ _) (PM_4_52 p q)))
+
+/-- Vol. I, ∗4·62, p. 126. ∗4·6 with ¬q for q. -/
+theorem Principia.PM_4_62 (p q : Formula) :
+    Derives (PM_4_01 (imp p (neg q)) (disj (neg p) (neg q))) :=
+  PM_4_6 p (neg q)
+
+/-- Vol. I, ∗4·63, p. 126. ∗4·62, ∗4·11 and ∗4·5: ∗4·11 negates both sides of the first, ∗4·21 turns the
+    second round, ∗4·22 chains. -/
+theorem Principia.PM_4_63 (p q : Formula) :
+    Derives (PM_4_01 (neg (imp p (neg q))) (PM_3_01 p q)) :=
+  Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (mpe (PM_4_11 _ _) (PM_4_62 p q)) (mpe (PM_4_21 _ _) (PM_4_5 p q)))
+
+/-- Vol. I, ∗4·64, p. 126. ∗2·54 and ∗2·53. -/
+theorem Principia.PM_4_64 (p q : Formula) :
+    Derives (PM_4_01 (imp (neg p) q) (disj p q)) :=
+  eqv (PM_2_54 p q) (PM_2_53 p q)
+
+/-- Vol. I, ∗4·65, p. 126. ∗4·64, ∗4·11 and ∗4·56: ∗4·11 negates both sides of the first, ∗4·21 turns the
+    second round, ∗4·22 chains. -/
+theorem Principia.PM_4_65 (p q : Formula) :
+    Derives (PM_4_01 (neg (imp (neg p) q)) (PM_3_01 (neg p) (neg q))) :=
+  Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (mpe (PM_4_11 _ _) (PM_4_64 p q)) (mpe (PM_4_21 _ _) (PM_4_56 p q)))
+
+/-- Vol. I, ∗4·66, p. 126. ∗4·64 with ¬q for q. -/
+theorem Principia.PM_4_66 (p q : Formula) :
+    Derives (PM_4_01 (imp (neg p) (neg q)) (disj p (neg q))) :=
+  PM_4_64 p (neg q)
+
+/-- Vol. I, ∗4·67, p. 126. ∗4·66, ∗4·11 and ∗4·54: ∗4·11 negates both sides of the first, ∗4·21 turns the
+    second round, ∗4·22 chains. -/
+theorem Principia.PM_4_67 (p q : Formula) :
+    Derives (PM_4_01 (neg (imp (neg p) (neg q))) (PM_3_01 (neg p) q)) :=
+  Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (mpe (PM_4_11 _ _) (PM_4_66 p q)) (mpe (PM_4_21 _ _) (PM_4_54 p q)))
+
+/-- Vol. I, ∗4·7, p. 126. Comp (∗3·43) exported by ∗3·3 and detached with ∗2·08;
+    the converse by ∗3·27 and Syll (∗2·05). -/
+theorem Principia.PM_4_7 (p q : Formula) :
+    Derives (PM_4_01 (imp p q) (imp p (PM_3_01 p q))) :=
+  eqv (Derives.mp (Derives.mp (PM_3_3 (imp p p) (imp p q) (imp p (PM_3_01 p q))) (PM_3_43 p p q))
+      (PM_2_08 p))
+    (Derives.mp (PM_2_05 p (PM_3_01 p q) q) (PM_3_27 p q))
+
+/-- Vol. I, ∗4·71, p. 126. ∗3·21 on ∗3·26 gives (p ⊃ p.q) ≡ (p ≡ p.q); ∗4·22 chains it
+    with ∗4·7. -/
+theorem Principia.PM_4_71 (p q : Formula) :
+    Derives (PM_4_01 (imp p q) (PM_4_01 p (PM_3_01 p q))) :=
+  Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (PM_4_7 p q)
+    (eqv (Derives.mp (PM_3_21 _ _) (PM_3_26 p q)) (PM_3_26 _ _)))
+
+/-- Vol. I, ∗4·72, p. 126. Reconstruction: Add and ∗2·621 by Comp; ∗3·27 and ∗2·67. -/
+theorem Principia.PM_4_72 (p q : Formula) :
+    Derives (PM_4_01 (imp p q) (PM_4_01 q (disj p q))) :=
+  eqv (comp (lift (Derives.add p q)) (PM_2_621 p q))
+    (syll (PM_3_27 _ _) (PM_2_67 p q))
+
+/-- Vol. I, ∗4·73, p. 127. ∗2·02 and ∗4·71 by Syll. -/
+theorem Principia.PM_4_73 (p q : Formula) :
+    Derives (imp q (PM_4_01 p (PM_3_01 p q))) :=
+  syll (PM_2_02 p q) (mp_of (PM_4_71 p q))
+
+/-- Vol. I, ∗4·74, p. 127. ∗2·21 and ∗4·72 by Syll. -/
+theorem Principia.PM_4_74 (p q : Formula) :
+    Derives (imp (neg p) (PM_4_01 q (disj p q))) :=
+  syll (PM_2_21 p q) (mp_of (PM_4_72 p q))
+
+/-- Vol. I, ∗4·76, p. 127. ∗4·41 with ¬p for p, turned round by ∗4·21 and read through ∗1·01. -/
+theorem Principia.PM_4_76 (p q r : Formula) :
+    Derives (PM_4_01 (PM_3_01 (imp p q) (imp p r)) (imp p (PM_3_01 q r))) :=
+  mpe (PM_4_21 _ _) (PM_4_41 (neg p) q r)
+
+/-- Vol. I, ∗4·77, p. 127. ∗3·44; for the converse ∗2·2 and Add with Syll (∗2·06). -/
+theorem Principia.PM_4_77 (p q r : Formula) :
+    Derives (PM_4_01 (PM_3_01 (imp q p) (imp r p)) (imp (disj q r) p)) :=
+  eqv (PM_3_44 p q r)
+    (comp (Derives.mp (PM_2_06 q (disj q r) p) (PM_2_2 q r))
+      (Derives.mp (PM_2_06 r (disj q r) p) (Derives.add q r)))
+
+/-- Vol. I, ∗4·78, p. 127. Reconstruction: regroup by ∗2·32, Assoc and ∗2·4 one way;
+    ∗2·31 and Add the other. -/
+theorem Principia.PM_4_78 (p q r : Formula) :
+    Derives (PM_4_01 (disj (imp p q) (imp p r)) (imp p (disj q r))) := by
+  let a := neg p
+  have fwd := syll (syll (PM_2_32 a q (disj a r))
+      (Derives.mp (Derives.sum a _ _) (Derives.assoc q a r))) (PM_2_4 a (disj q r))
+  have bwd := syll (PM_2_31 a q r) (Derives.mp (Derives.sum (disj a q) r (disj a r)) (Derives.add a r))
+  exact eqv fwd bwd
+
+/-- Vol. I, ∗4·79, p. 127. Reconstruction: ∗3·41, ∗3·42 and ∗3·44 one way;
+    Exp (∗3·3), ∗2·2 and ∗2·38 the other. -/
+theorem Principia.PM_4_79 (p q r : Formula) :
+    Derives (PM_4_01 (disj (imp q p) (imp r p)) (imp (PM_3_01 q r) p)) :=
+  eqv (Derives.mp (PM_3_44 _ _ _) (PM_3_03 _ _ (PM_3_41 q r p) (PM_3_42 q r p)))
+    (syll (PM_3_3 q r p) (Derives.mp (PM_2_38 (disj (neg r) p) (neg q) (disj (neg q) p)) (PM_2_2 (neg q) p)))
+
+/-- Vol. I, ∗4·8, p. 127. ∗2·01 and ∗2·02. -/
+theorem Principia.PM_4_8 (p : Formula) : Derives (PM_4_01 (imp p (neg p)) (neg p)) :=
+  eqv (PM_2_01 p) (PM_2_02 p (neg p))
+
+/-- Vol. I, ∗4·81, p. 127. ∗2·18 and ∗2·02. -/
+theorem Principia.PM_4_81 (p : Formula) : Derives (PM_4_01 (imp (neg p) p) p) :=
+  eqv (PM_2_18 p) (PM_2_02 (neg p) p)
+
+/-- Vol. I, ∗4·82, p. 127. Imp (∗3·31) on ∗2·65; ∗2·21 twice and Comp (∗3·43). -/
+theorem Principia.PM_4_82 (p q : Formula) :
+    Derives (PM_4_01 (PM_3_01 (imp p q) (imp p (neg q))) (neg p)) :=
+  eqv (Derives.mp (PM_3_31 _ _ _) (PM_2_65 p q)) (comp (PM_2_21 p q) (PM_2_21 p (neg q)))
+
+/-- Vol. I, ∗4·83, p. 127. Imp (∗3·31) on ∗2·61; ∗2·02 twice and Comp (∗3·43). -/
+theorem Principia.PM_4_83 (p q : Formula) :
+    Derives (PM_4_01 (PM_3_01 (imp p q) (imp (neg p) q)) q) :=
+  eqv (Derives.mp (PM_3_31 _ _ _) (PM_2_61 p q)) (comp (PM_2_02 p q) (PM_2_02 (neg p) q))
+
+/-- Vol. I, ∗4·84, p. 127. ∗2·06 on each factor by ∗3·47, after ∗3·22 reorders. -/
+theorem Principia.PM_4_84 (p q r : Formula) :
+    Derives (imp (PM_4_01 p q) (PM_4_01 (imp p r) (imp q r))) :=
+  syll (PM_3_22 _ _) (fact (PM_2_06 q p r) (PM_2_06 p q r))
+
+/-- Vol. I, ∗4·85, p. 127. ∗2·05 on each factor by ∗3·47. -/
+theorem Principia.PM_4_85 (p q r : Formula) :
+    Derives (imp (PM_4_01 p q) (PM_4_01 (imp r p) (imp r q))) :=
+  fact (PM_2_05 r p q) (PM_2_05 r q p)
+
+/-- Vol. I, ∗4·86, p. 127. ∗4·22 exported (∗3·3) each way, ∗4·21 to reverse the hypothesis,
+    then Comp. -/
+theorem Principia.PM_4_86 (p q r : Formula) :
+    Derives (imp (PM_4_01 p q) (PM_4_01 (PM_4_01 p r) (PM_4_01 q r))) :=
+  comp (syll (mp_of (PM_4_21 p q)) (Derives.mp (PM_3_3 _ _ _) (PM_4_22 q p r)))
+    (Derives.mp (PM_3_3 _ _ _) (PM_4_22 p q r))
+
+/-- Vol. I, ∗4·87, p. 127. Exp, Imp and Comm combined. The four-term chain of equivalences
+    is read by ∗4·02 as three adjacent equivalences, grouped by ∗4·34. -/
+theorem Principia.PM_4_87 (p q r : Formula) :
+    Derives (PM_4_34
+      (PM_4_01 (imp (PM_3_01 p q) r) (imp p (imp q r)))
+      (PM_4_01 (imp p (imp q r)) (imp q (imp p r)))
+      (PM_4_01 (imp q (imp p r)) (imp (PM_3_01 q p) r))) :=
+  PM_3_03 _ _
+    (PM_3_03 _ _ (eqv (PM_3_3 p q r) (PM_3_31 p q r)) (eqv (PM_2_04 p q r) (PM_2_04 q p r)))
+    (eqv (PM_3_31 q p r) (PM_3_3 q p r))
+

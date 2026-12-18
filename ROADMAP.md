@@ -13,9 +13,9 @@ At [c5a9c94](https://github.com/JackRichardson99/principia-mathematica-formally-
 | ∗1 — primitive ideas | 11 | 0 | 0 | 11 |
 | ∗2 — immediate consequences | 68 | 67 | 0 | 1 |
 | ∗3 — logical product | 28 | 26 | 0 | 2 |
-| ∗4 — equivalence and formal rules | 61 | 0 | 58 | 3 |
+| ∗4 — equivalence and formal rules | 61 | 58 | 0 | 3 |
 | ∗5 — miscellaneous | 38 | 0 | 38 | 0 |
-| **Section A** | **206** | **93** | **96** | **17** |
+| **Section A** | **206** | **151** | **38** | **17** |
 
 The 189 theorem entries include ∗3·03, a meta-rule in form. All 67 ∗2 theorem entries are machine-checked, not independently adjudicated as historically faithful. See [CHAPTER-2.md](CHAPTER-2.md). Of 11 ∗1 entries, the historical ledger still records ten `todo`, one `stated`; the existing elementary calculus already represents several of these. Do not count them as new theorems.
 
@@ -23,7 +23,7 @@ The 189 theorem entries include ∗3·03, a meta-rule in form. All 67 ∗2 theor
 
 At candidate commit [`353a3f7`](https://github.com/JackRichardson99/principia-mathematica-formally-verified/commit/353a3f71c3aad796499754be803ee2da8baf8c41), [Comparator run 50372030948](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50372030948) passed. The ∗3 pilot adds two compared definitions and one checked derived rule, bringing the candidate to 68/189 theorem entries (35.98%). See [PR #10](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/10) and [the pilot report](CHAPTER-3-PILOT.md). The baseline above remains a snapshot of the original main revision; integration and independent source review are still pending.
 
-On the branch of [PR #13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13), the other 25 ∗3 theorems are machine-checked as well, so ∗3 is complete and Section A stands at 93/189 (49.21%). The table above counts that branch revision. See the [∗3 chapter report](CHAPTER-3.md): the 25 proofs have not yet been collated against the page images.
+On the branch of [PR #13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13), the other 25 ∗3 theorems and all 58 ∗4 theorems are machine-checked as well, so ∗3 and ∗4 are complete and Section A stands at 151/189 (79.89%). The table above counts that branch revision. See the [∗3](CHAPTER-3.md) and [∗4](CHAPTER-4.md) chapter reports: those proofs have not yet been collated against the page images.
 
 ## M1 — Volume I, Section A (current)
 
@@ -34,7 +34,7 @@ On the branch of [PR #13](https://github.com/JackRichardson99/principia-mathemat
 | ∗2 — historical review | [#3](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/3) | Proofs checked; editorial review open | 8–16 h | Visual collation and direct/expanded/alternative audit |
 | ∗3·01–03 pilot | [#4](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/4) | Checked on [PR #10](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/10); independent review pending | 3–6 h | Explicit definitions and rule, ∗3·03 derivation and E-003 report |
 | Remaining ∗3 | [#5](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/5) | All 25 machine-checked ([CHAPTER-3.md](CHAPTER-3.md)); collation against the scans pending | 12–24 h | Pilot and required ∗1–∗2 results |
-| ∗4 | [#6](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/6) | Planned | 28–56 h | Relevant ∗3 and earlier dependencies |
+| ∗4 | [#6](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/6) | All 58 machine-checked ([CHAPTER-4.md](CHAPTER-4.md)); collation against the scans pending | 28–56 h | Relevant ∗3 and earlier dependencies |
 | ∗5 / Section A close | [#7](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/7) | Planned | 20–40 h | Relevant ∗1–∗4 dependencies; 206-entry disposition |
 | **M1 subtotal** | | | **77–154 h** | Includes remaining infrastructure and editorial work |
 
