@@ -3,6 +3,10 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 lean --version
+# The hosted file slots require standalone modules. Reject any drift.
+for file in Challenge.lean Solution.lean; do
+  head -n "$(wc -l < Calculus.lean)" "$file" | cmp Calculus.lean -
+done
 lake build
 audit=$(lake env lean Solution.lean)
 echo "$audit"

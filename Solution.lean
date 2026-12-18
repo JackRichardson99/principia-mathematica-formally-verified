@@ -1,7 +1,40 @@
 module
-public import Calculus
 
-public section
+@[expose] public section
+namespace Principia
+
+/-- Elementary expressions with numbered schematic variables, Vol. I pp. 95–101. -/
+inductive Formula where
+  | var : Nat → Formula
+  | neg : Formula → Formula
+  | disj : Formula → Formula → Formula
+
+open Formula
+
+/-- ∗1·01, p. 98. Implication is an abbreviation. -/
+def imp (p q : Formula) : Formula := disj (neg p) q
+
+/-- Simultaneous replacement, p. 102. Do not substitute into replacements. -/
+def substF (σ : Nat → Formula) : Formula → Formula
+  | var i => σ i
+  | neg p => neg (substF σ p)
+  | disj p q => disj (substF σ p) (substF σ q)
+
+/-- Only the fragment used by ∗2·08. Each expression is a schema over
+one common environment. In mp, both occurrences of p must coincide. -/
+inductive Derives : Formula → Prop where
+  | taut (p) : Derives (imp (disj p p) p) -- ∗1·2, p. 100
+  | add (p q) : Derives (imp q (disj p q)) -- ∗1·3, p. 100
+  | sum (p q r) : Derives (imp (imp q r) (imp (disj p q) (disj p r))) -- ∗1·6, p. 101
+  | mp {p q} : Derives (imp p q) → Derives p → Derives q -- ∗1·11, pp. 99–100
+
+/-- A semantic interpretation for comparison only. -/
+def holds (v : Nat → Prop) : Formula → Prop
+  | var i => v i
+  | neg p => ¬ holds v p
+  | disj p q => holds v p ∨ holds v q
+
+end Principia
 
 /-- Detachment by cases on the material implication. -/
 theorem Principia.detach (p q : Prop) (h : (¬ p) ∨ q) (hp : p) : q := by
@@ -11,12 +44,12 @@ theorem Principia.detach (p q : Prop) (h : (¬ p) ∨ q) (hp : p) : q := by
 
 #print axioms Principia.detach
 
-namespace Principia
-open Formula
+open Principia
+open Principia.Formula
 
 /-- The instance convention on p. 102 is admissible by induction.
 No extra axiom or object-language substitution rule is assumed. -/
-theorem instantiate (σ : Nat → Formula) {a : Formula} (d : Derives a) :
+theorem Principia.instantiate (σ : Nat → Formula) {a : Formula} (d : Derives a) :
     Derives (substF σ a) := by
   induction d with
   | taut p => exact Derives.taut (substF σ p)
@@ -25,16 +58,16 @@ theorem instantiate (σ : Nat → Formula) {a : Formula} (d : Derives a) :
   | mp _ _ ih₁ ih₂ => exact Derives.mp ih₁ ih₂
 
 /-- ∗2·05, p. 104. Sum with ¬p in the first position, then ∗1·01. -/
-theorem PM_2_05 (p q r : Formula) :
+theorem Principia.PM_2_05 (p q r : Formula) :
     Derives (imp (imp q r) (imp (imp p q) (imp p r))) := by
   exact Derives.sum (neg p) q r
 
 /-- ∗2·07, p. 105. Add with p in place of q. -/
-theorem PM_2_07 (p : Formula) : Derives (imp p (disj p p)) := by
+theorem Principia.PM_2_07 (p : Formula) : Derives (imp p (disj p p)) := by
   exact Derives.add p p
 
 /-- ∗2·08, p. 105. The printed proof numbers only the first four lines. -/
-theorem PM_2_08 (p : Formula) : Derives (imp p p) := by
+theorem Principia.PM_2_08 (p : Formula) : Derives (imp p p) := by
   let a := disj p p
   let σ : Nat → Formula := fun i => if i = 1 then a else p
   have l1 : Derives (imp (imp a p) (imp (imp p a) (imp p p))) :=
@@ -55,7 +88,7 @@ example (p : Formula) : Derives (imp p p) := by
   exact PM_2_08 p
 
 /-- Classical material implication. Only the reverse direction uses cases on p. -/
-theorem bridge (v : Nat → Prop) (p q : Formula) :
+theorem Principia.bridge (v : Nat → Prop) (p q : Formula) :
     holds v (imp p q) ↔ (holds v p → holds v q) := by
   change (¬ holds v p ∨ holds v q) ↔ _
   constructor
@@ -64,7 +97,7 @@ theorem bridge (v : Nat → Prop) (p q : Formula) :
     exact (Classical.em (holds v p)).elim (fun hp => Or.inr (h hp)) Or.inl
 
 /-- Soundness of exactly the fragment in Calculus, under classical interpretation. -/
-theorem sound (v : Nat → Prop) {a : Formula} (d : Derives a) : holds v a := by
+theorem Principia.sound (v : Nat → Prop) {a : Formula} (d : Derives a) : holds v a := by
   induction d with
   | taut p =>
     apply (bridge v _ _).mpr
@@ -82,7 +115,7 @@ theorem sound (v : Nat → Prop) {a : Formula} (d : Derives a) : holds v a := by
     exact Or.elim g Or.inl (fun hq => Or.inr ((bridge v q r).mp h hq))
   | mp _ _ ih₁ ih₂ => exact (bridge v _ _).mp ih₁ ih₂
 
-theorem identityInterpretation (v : Nat → Prop) (p : Formula) :
+theorem Principia.identityInterpretation (v : Nat → Prop) (p : Formula) :
     holds v p → holds v p :=
   (bridge v p p).mp (sound v (PM_2_08 p))
 
@@ -93,4 +126,3 @@ theorem identityInterpretation (v : Nat → Prop) (p : Formula) :
 #print axioms bridge
 #print axioms sound
 #print axioms identityInterpretation
-end Principia

@@ -9,6 +9,8 @@ On Linux with Git, elan, Python 3, bubblewrap and working user namespaces, run `
 | PM_2_07 | Repeated disjunction from Add |
 | PM_2_08 | Identity in the elementary fragment |
 
+Both modules are self-contained for Principia. The script compares their initial definitions byte for byte with Calculus.lean before building.
+
 Read [the source report](M1b.md) and audit [Calculus.lean](Calculus.lean) before comparing the reference terms in Challenge with Solution. The comparator checks the listed declarations. Substitution, the semantic bridge, soundness and the interpretation example receive build checks and axiom reports. Review the actual proof lines separately.
 
 The historical targets, substitution and the control must be axiom-free. The semantic comparison uses classical logic. The script resolves external kernel paths from Lean and runs the comparator. A temporary solution changes the control conclusion to p. It must compile and fail comparison for that declaration. Two Lean tests require rejection of a wrong instance and mismatched detachment.

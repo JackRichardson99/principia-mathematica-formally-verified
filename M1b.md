@@ -40,6 +40,6 @@ The printed conclusion is **⊢. p ⊃ p**. Parentheses below replace scope dots
 
 [Solution.lean](Solution.lean) proves simultaneous substitution admissible by induction. The source variables p, q, r occupy slots 0, 1, 2. Only these three slots occur in line 1. Substituting the same formula for all three fails the expected type. A second test tries to detach Taut from itself, whose formula has the wrong shape for the required premise.
 
-The modern interpretation uses excluded middle to recover a disjunction from a function. No semantic theorem, classical principle or M1a control is used to derive identity. The comparator checks theorem types against [Challenge.lean](Challenge.lean). Both modules import the same calculus, so independent human scrutiny of that file remains essential.
+The modern interpretation uses excluded middle to recover a disjunction from a function. No semantic theorem, classical principle or M1a control is used to derive identity. The comparator checks theorem types against [Challenge.lean](Challenge.lean). Both standalone modules begin with the same calculus, checked against Calculus.lean by verify.sh, so independent human scrutiny of that file remains essential.
 
 **Review status** · AI-assisted reconstruction and targeted image inspection by ChatGPT at Jack Richardson’s direction. Independent source and encoding review pending. See the project research notes for run-specific evidence.
