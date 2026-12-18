@@ -2,7 +2,7 @@
 
 **Volume I, Section A · Chapter report · 18 December 2026 · Status: machine-checked, not yet historically collated**
 
-All 58 theorem entries of ∗4 (pp. 120–127) now have Lean derivations in the elementary calculus, and its three definitions, ∗4·01 (equivalence), ∗4·02 (p ≡ q ≡ r) and ∗4·34 (p.q.r), are compared as definitions. With ∗2 and ∗3, Section A stands at **151 of 189 theorem entries (79.89%)**. The 38 that remain are all in ∗5.
+All 58 theorem entries of ∗4 (pp. 120–127) now have Lean derivations in the elementary calculus, and its three definitions, ∗4·01 (equivalence), ∗4·02 (p ≡ q ≡ r) and ∗4·34 (p.q.r), are compared as definitions. With ∗2 and ∗3, Section A stands at **151 of 189 theorem entries (79.89%)**. The 38 that remained, all in ∗5, are covered in [CHAPTER-5.md](CHAPTER-5.md).
 
 ## What was and was not checked
 

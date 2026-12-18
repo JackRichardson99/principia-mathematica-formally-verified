@@ -1228,7 +1228,7 @@ theorem Principia.PM_5_41 (p q r : Formula) :
     Derives (PM_4_01 (imp (imp p q) (imp p r)) (imp p (imp q r))) :=
   eqv (PM_2_86 p q r) (PM_2_77 p q r)
 
-/-- Vol. I, ∗5·42, p. 130. Exp and Imp (∗4·87) and ∗5·3. -/
+/-- Vol. I, ∗5·42, p. 130. Exp and Imp (∗3·3, ∗3·31) in place of ∗4·87, and ∗5·3. -/
 theorem Principia.PM_5_42 (p q r : Formula) :
     Derives (PM_4_01 (imp p (imp q r)) (imp p (imp q (PM_3_01 p r)))) :=
   etrans (etrans (eqv (PM_3_31 p q r) (PM_3_3 p q r)) (PM_5_3 p q r))
@@ -1275,7 +1275,7 @@ theorem Principia.PM_5_55 (p q : Formula) :
   have b := syll (mp_of (PM_4_72 p q)) (mp_of (PM_4_21 q (disj p q)))
   exact Derives.mp (disjCongr a b) (PM_5_13 q p)
 
-/-- Vol. I, ∗5·6, p. 130. Exp and Imp (∗4·87), then ∗4·64 under p by ∗4·85. -/
+/-- Vol. I, ∗5·6, p. 130. Exp and Imp (∗3·3, ∗3·31) in place of ∗4·87, then ∗4·64 under p by ∗4·85. -/
 theorem Principia.PM_5_6 (p q r : Formula) :
     Derives (PM_4_01 (imp (PM_3_01 p (neg q)) r) (imp p (disj q r))) :=
   etrans (eqv (PM_3_3 p (neg q) r) (PM_3_31 p (neg q) r)) (Derives.mp (PM_4_85 _ _ p) (PM_4_64 q r))
