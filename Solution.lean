@@ -493,3 +493,33 @@ theorem Principia.PM_2_77 (p q r : Formula) :
 #print axioms Principia.PM_2_75
 #print axioms Principia.PM_2_76
 #print axioms Principia.PM_2_77
+
+/-- Vol. I, ∗2·8, p. 113. Perm and ∗2·53 give ¬r ⊃ q, then use ∗2·38. -/
+theorem Principia.PM_2_8 (q r s : Formula) :
+    Derives (imp (disj q r) (imp (disj (neg r) s) (disj q s))) := by
+  have h := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_53 r q)) (Derives.perm q r)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_38 s (neg r) q)) h
+
+/-- Vol. I, ∗2·81, p. 113. Sum gives line (1). Apply Syll to ∗2·76 for line (2). -/
+theorem Principia.PM_2_81 (p q r s : Formula) :
+    Derives (imp (imp q (imp r s))
+      (imp (disj p q) (imp (disj p r) (disj p s)))) := by
+  have h := Derives.sum p q (imp r s)
+  have k := Derives.mp (PM_2_05 (disj p q) _ _) (PM_2_76 p r s)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) k) h
+
+/-- Vol. I, ∗2·82, p. 113. The printed substitution gives right grouping.
+    Use ∗2·32 on both premises and ∗2·31 on the conclusion for ∗2·33. -/
+theorem Principia.PM_2_82 (p q r s : Formula) :
+    Derives (imp (disj (disj p q) r)
+      (imp (disj (disj p (neg r)) s) (disj (disj p q) s))) := by
+  have h := Derives.mp (PM_2_81 p (disj q r) (disj (neg r) s) (disj q s)) (PM_2_8 q r s)
+  have a := Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (PM_2_32 p q r)
+  have b := Derives.mp (PM_2_06 _ _ (disj p (disj q s))) (PM_2_32 p (neg r) s)
+  have c := Derives.mp (Derives.mp (PM_2_05 _ _ _) b) a
+  have d := Derives.mp (PM_2_05 (disj (disj p (neg r)) s) _ _) (PM_2_31 p q s)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) d) c
+
+#print axioms Principia.PM_2_8
+#print axioms Principia.PM_2_81
+#print axioms Principia.PM_2_82
