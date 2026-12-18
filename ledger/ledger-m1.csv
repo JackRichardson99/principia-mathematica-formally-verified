@@ -67,7 +67,7 @@ pm_id,volume,part,section,chapter,chapter_title,chapter_start_page,page,page_pm_
 *2.67,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,112,107,theorem,,⊢:. p∨q .⊃. q :⊃. p⊃q,PM_2_67,"∀ p q : Formula, Derives (imp (imp (disj p q) q) (imp p q))",*2.05 *2.24 *2.54,proved,
 *2.68,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p⊃q .⊃. q :⊃. p∨q,PM_2_68,"∀ p q : Formula, Derives (imp (imp (imp p q) q) (disj p q))",*2.54 *2.67,proved,
 *2.69,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p⊃q .⊃. q :⊃: q⊃p .⊃. p,PM_2_69,"∀ p q : Formula, Derives (imp (imp (imp p q) q) (imp (imp q p) p))",*1.4 *2.62 *2.68,proved,
-*2.73,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p⊃q .⊃: p∨q∨r .⊃. q∨r,PM_2_73,,*2.38 *2.621,todo,
+*2.73,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p⊃q .⊃: p∨q∨r .⊃. q∨r,PM_2_73,"∀ p q r : Formula, Derives (imp (imp p q) (imp (disj (disj p q) r) (disj q r)))",*2.38 *2.621,proved,
 *2.74,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. q⊃p .⊃: p∨q∨r .⊃. p∨r,PM_2_74,,*1.5 *2.05 *2.73,todo,
 *2.75,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:: p∨q .⊃:. p .∨. q⊃r :⊃. p∨r,PM_2_75,,*2.31 *2.53 *2.74,todo,
 *2.76,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p .∨. q⊃r :⊃: p∨q .⊃. p∨r,PM_2_76,,*2.04 *2.75,todo,
