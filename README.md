@@ -7,7 +7,7 @@
 
 *A critical edition of Alfred North Whitehead and Bertrand Russell’s* Principia Mathematica *in Lean 4*
 
-[Research project](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed) &nbsp; · &nbsp; [Proposition ledger](ledger/ledger-m1.csv) &nbsp; · &nbsp; [Research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) &nbsp; · &nbsp; [Contribute](CONTRIBUTING.md)
+[Research project](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed) &nbsp; · &nbsp; [Proposition ledger](ledger/ledger-m1.csv) &nbsp; · &nbsp; [Research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) &nbsp; · &nbsp; [Roadmap](ROADMAP.md) &nbsp; · &nbsp; [Contribute](CONTRIBUTING.md)
 
 </div>
 
@@ -85,6 +85,13 @@ The [original source review](ledger/ledger-m1.md) records the page checks and ea
 | **M9** | Second edition | Compare the new introduction, appendices and revisions |
 
 We follow the original numbering, including its gaps. Each section closes with a report listing checked results, repairs and unresolved questions. Later corrections remain visible beside the original readings.
+
+## Research infrastructure
+
+- [Milestone roadmap](ROADMAP.md) — baseline census, current issues, dependencies and provisional effort estimates.
+- [Research governance](Research/README.md) — independent machine-verification and historical-review tracks, discrepancy and attempt registers, and release conventions.
+- [Formalization architecture](Principia/README.md) — one repository for all three volumes; root comparator modules remain unchanged for compatibility.
+- [Citation metadata](CITATION.cff) — cite a specific commit or release, not progress claims without evidence.
 
 ## How to participate
 

@@ -1,4 +1,10 @@
-# Reproducing the identity and syllogism pilots
+# Reproducing the Lean verification
+
+## Current scope
+
+At the 18 December 2026 baseline, [the main-branch comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50325482786) succeeded at `13e7c0a`. The configuration includes 67 numbered ∗2 theorem targets plus two controls/editorial targets, and ∗2·33 as a separate definition. The [chapter report](CHAPTER-2.md) explains the historical review limits. The table below retains the early pilot targets as historical examples, not an exhaustive count; consult `comparator.json` for the full target list.
+
+## Local checks
 
 On Linux with Git, elan, Python 3, bubblewrap and working user namespaces, run `bash verify.sh` in a clean checkout. For compilation alone use `lake build`. Lake uses the pinned Lean release with no external Lean dependencies.
 
@@ -22,6 +28,10 @@ On Linux with Git, elan, Python 3, bubblewrap and working user namespaces, run `
 | PM_2_05 | Syllogism from Sum |
 | PM_2_07 | Repeated disjunction from Add |
 | PM_2_08 | Identity in the elementary fragment |
+
+## Ledger consistency
+
+Run `python3 scripts/check_ledger.py` and `python3 -m unittest discover -s Tests` to reconcile claimed numbered targets and definitions with the CSV, verify that historical dependency references exist, and exclude controls from theorem counts. These checks validate metadata, not proofs. The comparator and axiom reports remain mandatory.
 
 Both modules are self-contained for Principia. The script compares their initial definitions byte for byte with Calculus.lean before building.
 

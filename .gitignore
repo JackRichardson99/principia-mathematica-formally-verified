@@ -1,0 +1,7 @@
+# Generated Lean/Lake artifacts
+.lake/
+*.olean
+*.ilean
+# Python caches
+__pycache__/
+*.py[cod]
