@@ -39,8 +39,9 @@ PY
 lake comparator --config "$tmp/check.json"
 
 # A well-typed proof of a different conclusion must fail comparison.
-# Control 1 changes the modern detachment control. Control 2 restates ∗2·86, the
-# last object-language theorem, as p ⊃ p, so that nothing else needs to change.
+# Control 1 changes the modern detachment control. Control 2 restates the last
+# theorem of Challenge.lean as p ⊃ p, proved by ∗2·08. Nothing depends on the last
+# theorem, so nothing else needs to change as chapters are added.
 reject() {
   local name=$1 decl=$2 script=$3
   mkdir "$tmp/$name"
@@ -64,5 +65,10 @@ reject() {
 }
 reject detach Principia.detach \
   's/(hp : p) : q :=/(hp : p) : p :=/;s/  Or.elim h .*/  hp/'
-reject pm286 Principia.PM_2_86 \
-  '/^theorem Principia.PM_2_86 /,$ {s/^    Derives (imp (imp (imp p q) (imp p r)) (imp p (imp q r))) :=$/    Derives (imp p p) :=/;s/^  PM_2_85 (neg p) q r$/  PM_2_08 p/}'
+last=$(grep -E '^theorem Principia\.[A-Za-z0-9_]+ \([a-z ]+: Formula\) :$' Challenge.lean | tail -1 | cut -d' ' -f2)
+if [ -z "$last" ] || [ "$(grep -E '^theorem ' Challenge.lean | tail -1 | cut -d' ' -f2)" != "$last" ]; then
+  echo "The last theorem of Challenge.lean does not have the expected header" >&2
+  exit 1
+fi
+reject last "$last" \
+  "/^theorem ${last//./\\.} (/{p;s/.*/    Derives (imp p p) :=\\n  PM_2_08 p/;q}"
