@@ -1539,16 +1539,19 @@ theorem Principia.PM_5_44 (p q r : Formula) :
   comp (Derives.mp (PM_3_3 _ _ _) (PM_3_43 p q r))
     (lift (Derives.mp (PM_2_05 p _ r) (PM_3_27 q r)))
 
-/-- Vol. I, ∗5·5, p. 130. ∗2·27 and ∗2·02 by Comp. -/
+/-- Vol. I, ∗5·5, p. 130. Ass (∗3·35) exported by ∗3·3 gives p ⊃ ((p ⊃ q) ⊃ q); ∗2·02 gives
+    q ⊃ (p ⊃ q); Comp. -/
 theorem Principia.PM_5_5 (p q : Formula) :
     Derives (imp p (PM_4_01 (imp p q) q)) :=
-  comp (PM_2_27 p q) (lift (PM_2_02 p q))
+  comp (Derives.mp (PM_3_3 _ _ _) (PM_3_35 p q)) (lift (PM_2_02 p q))
 
-/-- Vol. I, ∗5·501, p. 130. ∗3·2 and ∗5·1 one way; ∗2·27 and ∗3·26 the other. -/
+/-- Vol. I, ∗5·501, p. 130. ∗5·1 exported by ∗3·3 gives p ⊃ (q ⊃ p ≡ q); Ass (∗3·35) after
+    Simp, exported, gives p ⊃ (p ≡ q ⊃ q); Comp. -/
 theorem Principia.PM_5_501 (p q : Formula) :
     Derives (imp p (PM_4_01 q (PM_4_01 p q))) :=
-  comp (syll (PM_3_2 p q) (Derives.mp (PM_2_05 q _ _) (PM_5_1 p q)))
-    (syll (PM_2_27 p q) (Derives.mp (PM_2_06 (PM_4_01 p q) (imp p q) q) (PM_3_26 _ _)))
+  comp (Derives.mp (PM_3_3 _ _ _) (PM_5_1 p q))
+    (Derives.mp (PM_3_3 _ _ _)
+      (syll (fact (PM_2_08 p) (PM_3_26 (imp p q) (imp q p))) (PM_3_35 p q)))
 
 /-- Vol. I, ∗5·53, p. 130. ∗4·77 twice. The triple disjunction groups left (∗2·33) and the
     triple product left (∗4·34). -/
@@ -1565,26 +1568,32 @@ theorem Principia.PM_5_54 (p q : Formula) :
   have b := syll (syll (mp_of (PM_4_71 q p)) (mp_of (PM_4_21 q (PM_3_01 q p)))) swap
   exact Derives.mp (disjCongr a b) (PM_5_13 p q)
 
-/-- Vol. I, ∗5·55, p. 130. Reconstruction: ∗5·13, with ∗4·72 taking each disjunct to an
-    equivalence, ∗4·21 and ∗4·31 reordering. -/
+/-- Vol. I, ∗5·55, p. 130. Under q, Add (∗1·3) and ∗5·1 give p ∨ q ≡ q. Under ∼q, ∗4·74 gives
+    p ≡ q ∨ p, turned by ∗4·21, ∗4·31 and ∗4·22 into p ∨ q ≡ p. ∗2·54 and Sum combine the cases. -/
 theorem Principia.PM_5_55 (p q : Formula) :
     Derives (disj (PM_4_01 (disj p q) p) (PM_4_01 (disj p q) q)) := by
-  have swap := Derives.mp (Derives.mp (PM_3_3 _ _ _) (PM_4_22 (disj p q) (disj q p) p)) (PM_4_31 p q)
-  have a := syll (syll (mp_of (PM_4_72 q p)) (mp_of (PM_4_21 p (disj q p)))) swap
-  have b := syll (mp_of (PM_4_72 p q)) (mp_of (PM_4_21 q (disj p q)))
-  exact Derives.mp (disjCongr a b) (PM_5_13 q p)
-
+  have hq : Derives (imp q (PM_4_01 (disj p q) q)) :=
+    syll (syll (comp (PM_2_08 q) (Derives.add p q)) (PM_5_1 q (disj p q)))
+      (mp_of (PM_4_21 q (disj p q)))
+  have adj : Derives (imp (PM_4_01 p (disj q p)) (PM_4_01 (disj p q) p)) :=
+    syll (comp (lift (PM_4_31 p q)) (mp_of (PM_4_21 p (disj q p))))
+      (PM_4_22 (disj p q) (disj q p) p)
+  have hnq := syll (PM_4_74 q p) adj
+  have split := Derives.mp (PM_2_54 q _) hnq
+  exact Derives.mp (Derives.perm _ _) (Derives.mp (disjCongr hq (PM_2_08 _)) split)
 /-- Vol. I, ∗5·6, p. 130. Exp and Imp (∗3·3, ∗3·31) in place of ∗4·87, then ∗4·64 under p by ∗4·85. -/
 theorem Principia.PM_5_6 (p q r : Formula) :
     Derives (PM_4_01 (imp (PM_3_01 p (neg q)) r) (imp p (disj q r))) :=
   etrans (eqv (PM_3_3 p (neg q) r) (PM_3_31 p (neg q) r)) (Derives.mp (PM_4_85 _ _ p) (PM_4_64 q r))
 
-/-- Vol. I, ∗5·61, p. 130. Under ¬q, p ∨ q ≡ p (∗2·56, ∗2·2); ∗5·32 and ∗4·3. -/
+/-- Vol. I, ∗5·61, p. 130. ∗4·74 gives ∼q ⊃ (p ≡ q ∨ p), adjusted by ∗4·31 and ∗4·22;
+    ∗5·32 turns it into ∼q.p ≡ ∼q.(p ∨ q), reordered by ∗4·3. -/
 theorem Principia.PM_5_61 (p q : Formula) :
     Derives (PM_4_01 (PM_3_01 (disj p q) (neg q)) (PM_3_01 p (neg q))) := by
-  have h := comp (PM_2_56 p q) (lift (PM_2_2 p q))
-  exact etrans (PM_4_3 _ _) (etrans (mpe (PM_5_32 _ _ _) h) (PM_4_3 _ _))
-
+  have adj : Derives (imp (PM_4_01 p (disj q p)) (PM_4_01 p (disj p q))) :=
+    syll (comp (PM_2_08 _) (lift (esymm (PM_4_31 p q)))) (PM_4_22 p (disj q p) (disj p q))
+  have h := mpe (PM_5_32 (neg q) p (disj p q)) (syll (PM_4_74 q p) adj)
+  exact etrans (PM_4_3 _ _) (etrans (esymm h) (PM_4_3 _ _))
 /-- Vol. I, ∗5·62, p. 130. Simp one way; Perm, ∗4·7 and ∗3·22 the other. -/
 theorem Principia.PM_5_62 (p q : Formula) :
     Derives (PM_4_01 (disj (PM_3_01 p q) (neg q)) (disj p (neg q))) :=
@@ -1592,11 +1601,18 @@ theorem Principia.PM_5_62 (p q : Formula) :
     (syll (syll (syll (Derives.perm p (neg q)) (mp_of (PM_4_7 q p)))
       (Derives.mp (PM_2_05 q _ _) (PM_3_22 q p))) (Derives.perm (neg q) (PM_3_01 p q)))
 
-/-- Vol. I, ∗5·63, p. 131. Reconstruction: ∗2·53, ∗4·7 and ∗2·54 one way; Sum with ∗3·27. -/
+/-- Vol. I, ∗5·63, p. 131. ∗5·62 with q for p and ∼p for q, then ∗4·13, ∗4·3 and ∗4·31
+    replace equivalents inside the disjunctions. -/
 theorem Principia.PM_5_63 (p q : Formula) :
-    Derives (PM_4_01 (disj p q) (disj p (PM_3_01 (neg p) q))) :=
-  eqv (syll (syll (PM_2_53 p q) (mp_of (PM_4_7 (neg p) q))) (PM_2_54 p (PM_3_01 (neg p) q)))
-    (Derives.mp (Derives.sum p _ q) (PM_3_27 (neg p) q))
+    Derives (PM_4_01 (disj p q) (disj p (PM_3_01 (neg p) q))) := by
+  have dcong : ∀ {a a' b b' : Formula}, Derives (PM_4_01 a a') → Derives (PM_4_01 b b') →
+      Derives (PM_4_01 (disj a b) (disj a' b')) := fun ha hb =>
+    eqv (disjCongr (mp_of ha) (mp_of hb)) (disjCongr (mpr_of ha) (mpr_of hb))
+  have e1 := PM_5_62 q (neg p)
+  have e2 : Derives (PM_4_01 (disj q p) (disj q (neg (neg p)))) := dcong (PM_4_2 q) (PM_4_13 p)
+  have e3 : Derives (PM_4_01 (disj (PM_3_01 q (neg p)) (neg (neg p))) (disj (PM_3_01 (neg p) q) p)) :=
+    dcong (PM_4_3 q (neg p)) (esymm (PM_4_13 p))
+  exact etrans (PM_4_31 p q) (etrans e2 (etrans (esymm e1) (etrans e3 (PM_4_31 _ _))))
 
 /-- Vol. I, ∗5·7, p. 131. Reconstruction. One way: under ¬r and the hypothesis, chain through
     p ∨ r and q ∨ r by ∗2·2, ∗2·56 and ∗2·83; Exp, Comm and ∗2·54. The other: cases on
