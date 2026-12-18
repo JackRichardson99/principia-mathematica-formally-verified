@@ -2,7 +2,7 @@
 
 [Project overview](README.md) · [Contribution template](CONTRIBUTING.md) · [Ledger](ledger/ledger-m1.csv)
 
-This document describes the standard for the edition. The repository is currently at the source-mapping stage.
+This document describes the standard for the edition. Source mapping is established for Section A, and the existing Lean comparator checks the numbered ∗2 theorems. See the [roadmap](ROADMAP.md) for the current evidence and [research governance](Research/Methodology/README.md) for review and release conventions.
 
 ## How to record a proposition
 

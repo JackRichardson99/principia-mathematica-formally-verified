@@ -31,3 +31,7 @@ Contributor, reviewer and AI assistance
 1. **∗2·08, p. 105.** Review the substitutions in the [five-line reconstruction](README.md#one-page-five-lines) against the printed demonstration.
 2. **∗2·52, p. 112.** Preserve both readings described by E-002 and distinguish the handwritten correction from the printed symbols.
 3. **∗1·4, p. 100.** Compare E-008 with the Gutenberg transcription and original scan. Identify the affected representation precisely.
+
+## Research workflow
+
+Use the [roadmap](ROADMAP.md) to select an issue and the [research governance](Research/Methodology/README.md) to record independent source-review, historical-fidelity and machine-verification statuses. Work on a branch and link the issue and exact comparator run in the pull request. Run `python3 scripts/check_ledger.py` and `python3 -m unittest discover -s Tests` as metadata checks; these do not replace `bash verify.sh`. Keep the existing root challenge/solution interface unchanged unless a separately reviewed migration maintains compatibility.

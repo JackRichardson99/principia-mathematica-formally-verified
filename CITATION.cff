@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use the formalization software, cite the exact release or commit and its verification report. Cite Whitehead and Russell's original work independently."
+title: "Principia Mathematica, Formally Verified"
+type: software
+authors:
+  - family-names: Richardson
+    given-names: Jack
+repository-code: "https://github.com/JackRichardson99/principia-mathematica-formally-verified"
+url: "https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed"
+abstract: "A critical, AI-assisted Lean 4 reconstruction of Whitehead and Russell's Principia Mathematica. Machine verification and historical fidelity are recorded separately. See NOTICE for the scope of the existing Apache-2.0 license; book, scans, transcriptions, ledger, editorial materials and third-party works are excluded."
+license: Apache-2.0
+keywords:
+  - formal verification
+  - Lean 4
+  - Principia Mathematica
+  - mathematical logic
+  - history of logic
