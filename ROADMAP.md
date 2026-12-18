@@ -44,7 +44,7 @@ The estimates are planning assumptions, not promises. Re-estimate after the ∗3
 
 | Milestone | First-edition scope | Gate | Planning estimate |
 | --- | --- | --- | --- |
-| M2 | I · ∗9–∗14, ∗20–∗25 | M1 report; explicit foundational encoding decision | 8–16 h design spike [#8](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/8); proof effort TBD after census |
+| M2 | I · ∗9–∗14, ∗20–∗25 | M1 report; explicit foundational encoding decision | 8–16 h design spike [#8](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/8), started in [Research/M2](Research/M2/README.md); proof effort TBD after census |
 | M3 | I · ∗30–∗38, ∗40–∗43 | Stable relation/class layer | TBD after source census |
 | M4 | I · ∗50–∗56, ∗60–∗65, ∗70–∗74 | Stable relational operations | TBD |
 | M5 | I · ∗80–∗85, ∗88 | Explicit multiplicative axiom; dependence vs necessity | TBD |
