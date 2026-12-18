@@ -28,7 +28,7 @@ The [passing comparator run](https://github.com/JackRichardson99/principia-mathe
 
 To inspect a result, compare its statement in [Challenge.lean](Challenge.lean) with its derivation in [Solution.lean](Solution.lean). The [verification script](verify.sh) also tests that changing a conclusion causes comparison to fail. [GitHub Actions](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/workflows/comparator.yml) records subsequent runs.
 
-**Next in ∗3** are the definitions ∗3·01 and ∗3·02, followed by theorem ∗3·03. Independent historical review continues. The ledger flags a missing citation to ∗2·38 in the index for ∗2·8, while the [research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) explain steps supplied in reconstruction.
+**The ∗3 pilot:** definitions ∗3·01 and ∗3·02, followed by the derived rule ∗3·03, are reconstructed in the [pilot report](CHAPTER-3-PILOT.md). The increased count is contingent on CI at the candidate revision and independent historical review remains open. Independent historical review continues. The ledger flags a missing citation to ∗2·38 in the index for ∗2·8, while the [research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) explain steps supplied in reconstruction.
 
 ## One page, five lines
 
