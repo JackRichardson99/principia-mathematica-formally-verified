@@ -42,7 +42,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·12 | 122 |  | `⊢: p≡∼q .≡. q≡∼p` | ∗2·03, ∗2·15, ∗3·03, ∗3·47 | ∗2·03, ∗2·15 | Cited |
 | ∗4·13 | 122 |  | `⊢. p≡∼(∼p)` | ∗2·12, ∗2·14, ∗3·03 | ∗2·12, ∗2·14 | Cited |
 | ∗4·14 | 122 |  | `⊢:. p.q .⊃. r :≡: p.∼r .⊃. ∼q` | ∗2·05, ∗2·06, ∗2·08, ∗3·03, ∗3·26, ∗3·27, ∗3·37, ∗3·47, ∗4·13 | ∗3·37, ∗4·13 | Expanded (∗4·13 replaced inside the product, spelled out) |
-| ∗4·15 | 122 |  | `⊢:. p.q .⊃. ∼r :≡: q.r .⊃. ∼p` | ∗2·05, ∗2·06, ∗2·08, ∗3·03, ∗3·22, ∗3·26, ∗3·37, ∗3·47, ∗4·13 | ∗3·22, ∗4·13, ∗4·14 | Reconstruction (repeats the ∗3·37 argument instead of citing ∗4·14) |
+| ∗4·15 | 122 |  | `⊢:. p.q .⊃. ∼r :≡: q.r .⊃. ∼p` | ∗2·05, ∗2·06, ∗2·08, ∗3·03, ∗3·22, ∗3·26, ∗3·27, ∗3·47, ∗4·13, ∗4·14 | ∗3·22, ∗4·13, ∗4·14 | Expanded (∗4·13 replaced inside the product, spelled out) |
 | ∗4·2 | 122 |  | `⊢. p≡p` | ∗2·08, ∗3·03 | ∗2·08, ∗3·2 | Cited |
 | ∗4·21 | 122 |  | `⊢: p≡q .≡. q≡p` | ∗3·03, ∗3·22 | ∗3·22 | Cited |
 | ∗4·22 | 122 |  | `⊢: p≡q . q≡r .⊃. p≡r` | ∗2·05, ∗2·83, ∗3·03, ∗3·26, ∗3·27, ∗3·43 | ∗2·83, ∗3·26, ∗3·27, ∗3·43 | Cited |
@@ -96,7 +96,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·86 | 127 |  | `⊢:. p≡q .⊃: p≡r .≡. q≡r` | ∗2·05, ∗3·03, ∗3·26, ∗3·3, ∗3·43, ∗4·21, ∗4·22 | ∗4·21, ∗4·22 | Cited |
 | ∗4·87 | 127 |  | `⊢:. p.q .⊃. r :≡: p .⊃. q⊃r :≡: q .⊃. p⊃r :≡: q.p .⊃. r` | ∗2·04, ∗3·03, ∗3·3, ∗3·31 | ∗2·04, ∗3·3, ∗3·31 | Cited |
 
-**Summary.** 42 cited, 7 expanded, 1 variant, 8 reconstruction.
+**Summary.** 42 cited, 8 expanded, 1 variant, 7 reconstruction.
 
 ## Notes on particular entries
 
@@ -106,7 +106,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 
 ## Follow-up
 
-- [ ] Collate pp. 122–127 of the 1910 edition and pp. 117–122 of the second edition, where the numbered entries stand, starting with the eight reconstructions.
+- [ ] Collate pp. 122–127 of the 1910 edition and pp. 117–122 of the second edition, where the numbered entries stand, starting with the seven reconstructions.
 - [ ] Reconstruct the printed chains of equivalences for ∗4·72, ∗4·78 and ∗4·79.
 - [ ] Independent review. The chapter is tracked in [issue #6](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/6).
 

@@ -949,15 +949,17 @@ theorem Principia.PM_4_14 (p q r : Formula) :
     (syll (PM_3_37 p (neg r) (neg q))
       (impCongr (fact (PM_2_08 p) (mp_of (PM_4_13 q))) (mpr_of (PM_4_13 r))))
 
-/-- Vol. I, ∗4·15, p. 122. ∗3·37 each way, with ∗3·22 and ∗4·13 adjusting the factors. -/
+/-- Vol. I, ∗4·15, p. 122. ∗4·14 with q, p and ∼r; ∗3·22 reorders the product and ∗4·13
+    replaces ∼(∼r) by r, each way. -/
 theorem Principia.PM_4_15 (p q r : Formula) :
     Derives (PM_4_01 (imp (PM_3_01 p q) (neg r)) (imp (PM_3_01 q r) (neg p))) :=
   eqv
     (syll (impCongr (PM_3_22 q p) (PM_2_08 (neg r)))
-      (syll (PM_3_37 q p (neg r))
+      (syll (mp_of (PM_4_14 q p (neg r)))
         (impCongr (fact (PM_2_08 q) (mp_of (PM_4_13 r))) (PM_2_08 (neg p)))))
-    (syll (PM_3_37 q r (neg p))
-      (impCongr (syll (PM_3_22 p q) (fact (PM_2_08 q) (mp_of (PM_4_13 p)))) (PM_2_08 (neg r))))
+    (syll (impCongr (fact (PM_2_08 q) (mpr_of (PM_4_13 r))) (PM_2_08 (neg p)))
+      (syll (mpr_of (PM_4_14 q p (neg r)))
+        (impCongr (PM_3_22 p q) (PM_2_08 (neg r)))))
 
 /-- Vol. I, ∗4·2, p. 122. ∗2·08 twice, combined as in ∗3·2. -/
 theorem Principia.PM_4_2 (p : Formula) : Derives (PM_4_01 p p) :=

@@ -41,10 +41,10 @@ A comparator pass shows that each derivation proves its challenge statement. It 
 | ∗2 | [CHAPTER-2.md](CHAPTER-2.md) | 60 | 7 | — | 0 |
 | ∗3·03 | [CHAPTER-3-PILOT.md](CHAPTER-3-PILOT.md) | — | — | — | — |
 | ∗3·1–∗3·48 | [CHAPTER-3.md](CHAPTER-3.md) | 11 | 3 | 7 | 4 |
-| ∗4 | [CHAPTER-4.md](CHAPTER-4.md) | 42 | 7 | 1 | 8 |
+| ∗4 | [CHAPTER-4.md](CHAPTER-4.md) | 42 | 8 | 1 | 7 |
 | ∗5 | [CHAPTER-5.md](CHAPTER-5.md) | 11 | 9 | 5 | 13 |
 
-The ∗2 report judges each local demonstration; see it for the sources it used. The pilot reconstructs the derived rule ∗3·03 and is not classified on this scale. **The ∗3–∗5 classifications compare the Lean references with the printed citation lists only. The page images were not consulted for them.** The 25 different routes in ∗3–∗5 are the first candidates for collation.
+The ∗2 report judges each local demonstration; see it for the sources it used. The pilot reconstructs the derived rule ∗3·03 and is not classified on this scale. **The ∗3–∗5 classifications compare the Lean references with the printed citation lists only. The page images were not consulted for them.** The 24 different routes in ∗3–∗5 are the first candidates for collation.
 
 ## Source questions
 
@@ -75,7 +75,7 @@ Still open:
 
 ## What remains for M1
 
-- [ ] Independent historical review of ∗3–∗5 against the 1910 scans, starting with the 25 different routes.
+- [ ] Independent historical review of ∗3–∗5 against the 1910 scans, starting with the 24 different routes.
 - [ ] Review the ∗1 dispositions ([issue #2](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/2)).
 - [ ] Resolve the ∗2·8 citation and confirm the scope-dot readings listed above.
 - [ ] Fold the printed Errata into the errata ledger.

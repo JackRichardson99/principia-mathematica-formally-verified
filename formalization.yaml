@@ -569,7 +569,7 @@ alignment:
       lean: "Principia.PM_4_15"
       module: "Solution"
       status: "adapted"
-      note: "Reconstruction (repeats the ∗3·37 argument instead of citing ∗4·14). See CHAPTER-4.md; not yet collated against the page image."
+      note: "Expanded (∗4·13 replaced inside the product, spelled out). See CHAPTER-4.md; not yet collated against the page image."
     - source: "Vol. I, ∗4·2, p. 122"
       lean: "Principia.PM_4_2"
       module: "Solution"
