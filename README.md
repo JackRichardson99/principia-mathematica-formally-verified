@@ -16,7 +16,17 @@
 **Can we reconstruct the arguments of *Principia Mathematica* using the rules Whitehead and Russell gave their readers?** This project follows the first edition page by page. For every numbered item, the aim is to connect the printed text to a precise statement, a record of its dependencies and a proof that another reader can check.
 
 > **Volume I  ·  The theory of deduction**  
-> 206 entries mapped to printed pages 95–131. The ledger records 189 theorems and 560 dependency references. All Lean statements and proofs remain open. *Formally Verified* names the goal of the edition.
+> **61 of 189 Section A theorems verified in Lean 4 (32.28%).** The [ledger](ledger/ledger-m1.csv) maps 206 entries on pages 95–131 and records 560 dependency references. Of the 189 theorems, 128 remain open. The other 17 entries are definitions, primitive propositions and rules.
+
+## Verification status · 18 December 2026
+
+The [passing comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50309357487) checked **63 theorem targets**. The count includes the 61 numbered theorems, a detachment control and a separate proof of the printed variant of ∗2·06. The [comparator configuration](comparator.json) lists the definition of ∗2·33 separately.
+
+The latest additions, **∗2·75–∗2·77** on page 113, culminate in a rule for reasoning under a shared hypothesis. If assuming $p$ gives us both $q \supset r$ and $q$, it also gives us $r$. Lean, Nanoda and Con-Ron accepted the solution. Lean reported no axiom dependencies for these three proofs.
+
+To inspect a result, compare its statement in [Challenge.lean](Challenge.lean) with its derivation in [Solution.lean](Solution.lean). The [verification script](verify.sh) also tests that changing a conclusion causes comparison to fail. [GitHub Actions](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/workflows/comparator.yml) records subsequent runs.
+
+**Next on page 113** are ∗2·8, ∗2·81 and ∗2·82. Independent historical review continues. The ledger preserves the authors’ citations, while the [research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) explain steps supplied in reconstruction.
 
 ## One page, five lines
 
@@ -34,7 +44,7 @@ Let $A$ abbreviate $p \lor p$. The table replaces the authors’ scope dots with
 
 The [Section A transcription](https://en.wikisource.org/wiki/Russell_%26_Whitehead%27s_Principia_Mathematica/Part_1/Section_A) explains why some later demonstrations omit the rule citation. Recognizing that convention helps distinguish a step a reader can supply from a gap that needs a new argument.
 
-**Try it.** Find `*2.08` in the [CSV](ledger/ledger-m1.csv). Its four direct dependencies match the four distinct citations above. Its proposed Lean name is `PM_2_08`. This is a worked reconstruction awaiting machine verification.
+**Try it.** Find `*2.08` in the [CSV](ledger/ledger-m1.csv). Its four direct dependencies match the four distinct citations above. Search [Solution.lean](Solution.lean) for `Principia.PM_2_08` to compare the machine-checked derivation with the five lines above.
 
 ## Three questions for every proof
 
@@ -63,7 +73,7 @@ The [original source review](ledger/ledger-m1.md) records the page checks and ea
 
 | Milestone | Text | Research focus |
 | --- | --- | --- |
-| **M1** | I · ∗1–∗5 | Reconstruct deduction through ∗2·08, then complete the section |
+| **M1** | I · ∗1–∗5 | Complete the remaining derivations and audit the printed dependencies across Section A |
 | **M2** | I · ∗9–∗14, ∗20–∗25 | Orders, reducibility, descriptions, classes and relations |
 | **M3** | I · ∗30–∗38, ∗40–∗43 | Relational operations, products and sums |
 | **M4** | I · ∗50–∗56, ∗60–∗65, ∗70–∗74 | Couples, relative types and similarity |
