@@ -85,4 +85,4 @@ See [Contributing](CONTRIBUTING.md) for a submission template and [Research note
 ---
 
 **Project lead** · [Jack Richardson](https://github.com/JackRichardson99)  
-**Editorial record** · The initial ledger and repository documentation credit Muse Spark 1.3. ChatGPT assisted with the December 2026 structural audit, worked example and revised documentation. AI contributions are disclosed individually.
+**Editorial record** · AI contributions are disclosed individually.
