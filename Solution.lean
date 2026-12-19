@@ -664,9 +664,9 @@ theorem Principia.PM_3_22 (p q : Formula) :
   -- (3) Transp
   exact Derives.mp (PM_2_17 (PM_3_01 p q) (PM_3_01 q p)) l2
 
-/-- Vol. I, ∗3·24, p. 117. Law of contradiction: ∗2·11 at ¬p, doubly negated by ∗2·12. -/
+/-- Vol. I, ∗3·24, p. 117. Law of contradiction: ∗2·11 at ¬p, then ∗3·14 with q := ¬p. -/
 theorem Principia.PM_3_24 (p : Formula) : Derives (neg (PM_3_01 p (neg p))) :=
-  Derives.mp (PM_2_12 (disj (neg p) (neg (neg p)))) (PM_2_11 (neg p))
+  Derives.mp (PM_3_14 p (neg p)) (PM_2_11 (neg p))
 
 /-- Vol. I, ∗3·26 (Simp), p. 117. ∗2·02, ∗2·31 and ∗2·53, then ∗3·01. -/
 theorem Principia.PM_3_26 (p q : Formula) : Derives (imp (PM_3_01 p q) p) := by
