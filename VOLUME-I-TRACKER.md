@@ -12,6 +12,8 @@ The denominator covers Section A alone. The other 17 of its 206 entries comprise
 
 ## M1-R · Review before merging
 
+**First reading complete for 121 classified routes plus the ∗3·03 pilot.** The [84-entry comparison](SECTION-A-COLLATION.md) complements the 37 priority readings below. The [second-edition record](SECTION-A-COLLATION.md#second-edition-collation-record) separates OCR evidence from unresolved visual checks. The first-edition proof of ∗3·24 cites ∗3·14 after ∗2·11. The revised Lean term now follows both substitutions.
+
 [Candidate close report](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/SECTION-A.md) · [Ledger](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/ledger/ledger-m1.csv) · [Solution](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Solution.lean) · [Challenge](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Challenge.lean)
 
 **Consistency checks.** At candidate revision `d08019c`, all 189 ledger theorem names occur in the comparator list. The 189 signatures agree with both Lean files after whitespace normalization and conversion of the ∗3·03 premises into named hypotheses. A separate two-valued check evaluated all 1,050 assignments across those entries, interpreting implication materially, product as conjunction and equivalence as equality of truth values. For ∗3·03 it checked preservation of truth from both premises. No counterexample appeared. This test cannot distinguish classically equivalent groupings or establish historical derivability.
@@ -47,7 +49,7 @@ These 24 reconstructions and 13 variants have priority. The other 64 cited and 2
 
 ### Chapters 4 and 5 facsimile review
 
-**37 of 37 priority routes have a first reading.** This AI-assisted comparison covers the 26 remaining flags at [d08019c](https://github.com/JackRichardson99/principia-mathematica-formally-verified/tree/d08019c3e9dc78db61451a17751dbabed97df8bb). It leaves the imported index intact. The proposals below await independent review. The other 84 routes in ∗3–∗5 still require systematic collation.
+**37 of 37 priority routes have a first reading.** This AI-assisted comparison covers the 26 remaining flags at [d08019c](https://github.com/JackRichardson99/principia-mathematica-formally-verified/tree/d08019c3e9dc78db61451a17751dbabed97df8bb). It leaves the imported index intact. The proposals below await independent review. The [other 84 routes](SECTION-A-COLLATION.md) now have a first-edition comparison.
 
 **Comp and Comm.** On [p. 103](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/125) the authors assign Comm to ∗2·04 and Simp to ∗2·02. On [p. 115](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/137) they assign Comp to ∗3·43. In ∗5·3, ∗5·31 and ∗5·35 the image reads Comp where the index lists ∗2·04. Treat the abbreviation and the inferred numerical dependency as separate fields. The printed shorthand alone does not determine every intermediate step.
 
@@ -80,7 +82,7 @@ These 24 reconstructions and 13 variants have priority. The other 64 cited and 2
 | [∗5·71](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Solution.lean#L1639) | [131](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/153) · Distribution by ∗4·4, then ∗4·62, ∗2·51, ∗4·74 and transitivity. | Uses transposition and ∗2·56. Reconstruction. |
 | [∗5·75](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Solution.lean#L1660) | [131](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/153) · Line (1) uses ∗5·6. Line (2) uses ∗3·27 and ∗4·77. Lines (3) and (4) use projection and composition. | Uses ∗2·53 and importation forward, addition and composition back. Reconstruction. |
 
-[Draft PR #14](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/14) tests revised proofs of ∗4·32, ∗5·31 and ∗5·75 on a branch based on #13. All 189 numbered theorem signatures agree with the base. [CI at 0e04a53](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50443978319) passed. The [proof run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50443891455) reports no Lean axiom dependencies for the three revised proofs, acceptance by both external kernels and rejection of both negative controls. The changes remain unmerged and add no theorem credit.
+[Draft PR #14](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/14) revises ∗3·24, ∗4·32, ∗5·31 and ∗5·75 on a branch based on #13. [CI for 8f683d4](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50444772478) passed with the original statements and coverage counts. Both pull requests remain subject to independent review.
 
 ### First-edition source checks
 
@@ -90,7 +92,8 @@ The page links include both the scan and the transcription. Checked items record
 - [x] [p. 127](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/149) · ∗4·87. The four expressions are separated by three equivalences. Exp, Comm and Imp support the adjacent-pair reading. [∗4·02 on p. 122](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/144) defines the three-term case. Applying it to a four-term chain is an editorial extension.
 - [x] [p. 130](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/152) · ∗5·53. The bracket cites ∗4·77. [∗2·33 on p. 110](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/132) and [∗4·34 on p. 124](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/146) explicitly group the triple disjunction and triple product to the left.
 - [x] [p. 131](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/153) · ∗5·75. The separate projections in lines (2) and (3) identify the common hypothesis as (r → ¬q) ∧ (p ↔ (q ∨ r)). Lines (1) and (4) establish the two directions of (p ∧ ¬q) ↔ r.
-- [ ] Resolve the ∗2·8 citation, review ∗2·15 and ∗2·67 in print order, confirm ∗2·33 and audit ∗1 dispositions.
+- [x] [1910 p. 113](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/135) confirms ∗2·38 in ∗2·8. The index omits the citation.
+- [ ] Review ∗2·15 and ∗2·67 in print order, confirm ∗2·33 and audit ∗1 dispositions.
 - [ ] Collate the second edition, including printed pp. 100, 102, 107 and 108, and reconcile the printed errata with the ledger.
 - [ ] Before promotion, record the reviewer’s decisions, reconcile the ledger and rerun CI on the final revision. Update public counts only after merge.
 
