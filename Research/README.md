@@ -4,6 +4,7 @@ This directory organises research documentation; it is not a second theorem ledg
 
 - [Methodology and programme governance](Methodology/README.md) — status gates, tracking conventions and releases.
 - [Historical comparisons](HistoricalComparisons/README.md) — original and modern statements, discrepancies and collation.
+- [M2 census and design questions](M2/README.md) — preliminary counts for ∗9–∗14 and ∗20–∗25 and the encoding decisions issue #8 needs.
 - [Proof attempts](ProofAttempts/README.md) — failed or alternate routes and precise unresolved obligations.
 - [Source references](../SourceReferences/README.md) — source and edition policy.
 - [Roadmap](../ROADMAP.md) — milestone and task estimates.

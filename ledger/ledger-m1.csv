@@ -1,14 +1,14 @@
 pm_id,volume,part,section,chapter,chapter_title,chapter_start_page,page,page_pm_mats,kind,pm_name,statement_pm,lean_name,lean_statement,deps_pm,status,errata
-*1.01,I,I,A,*1,Primitive Ideas and Propositions,95,98,94,definition,,p⊃q .=. ∼p∨q,PM_1_01,,,todo,Df of implication
-*1.1,I,I,A,*1,Primitive Ideas and Propositions,95,98,94,primitive-rule,,Anything implied by a true elementary proposition is true,PM_1_1,,,todo,"Modus ponens; meta-rule, not a Prop theorem"
-*1.11,I,I,A,*1,Primitive Ideas and Propositions,95,99,95,primitive-rule,,If ⊢.φx and ⊢.φx⊃ψx (x real variable) then ⊢.ψx,PM_1_11,,,todo,Axiom of identification of type; meta-rule
-*1.2,I,I,A,*1,Primitive Ideas and Propositions,95,100,96,primitive,Taut,⊢: p∨p .⊃. p,PM_1_2,,,todo,
-*1.3,I,I,A,*1,Primitive Ideas and Propositions,95,100,96,primitive,Add,⊢: q .⊃. p∨q,PM_1_3,,,todo,
+*1.01,I,I,A,*1,Primitive Ideas and Propositions,95,98,94,definition,,p⊃q .=. ∼p∨q,PM_1_01,def imp (p q : Formula) : Formula := disj (neg p) q,,stated,Df of implication
+*1.1,I,I,A,*1,Primitive Ideas and Propositions,95,98,94,primitive-rule,,Anything implied by a true elementary proposition is true,PM_1_1,Derives.mp : Derives (imp p q) → Derives p → Derives q,,stated,"Modus ponens; meta-rule, not a Prop theorem"
+*1.11,I,I,A,*1,Primitive Ideas and Propositions,95,99,95,primitive-rule,,If ⊢.φx and ⊢.φx⊃ψx (x real variable) then ⊢.ψx,PM_1_11,Derives.mp : Derives (imp p q) → Derives p → Derives q,,stated,Axiom of identification of type; meta-rule
+*1.2,I,I,A,*1,Primitive Ideas and Propositions,95,100,96,primitive,Taut,⊢: p∨p .⊃. p,PM_1_2,"∀ p : Formula, Derives (imp (disj p p) p)",,stated,
+*1.3,I,I,A,*1,Primitive Ideas and Propositions,95,100,96,primitive,Add,⊢: q .⊃. p∨q,PM_1_3,"∀ p q : Formula, Derives (imp q (disj p q))",,stated,
 *1.4,I,I,A,*1,Primitive Ideas and Propositions,95,100,96,primitive,Perm,⊢: p∨q .⊃. q∨p,PM_1_4,"∀ p q : Formula, Derives (imp (disj p q) (disj q p))",,stated,"E-008 (new, Gutenberg only): Gutenberg data-tex prints p\lor q .\supset. p\lor p; 1910 print p.100 has q\lor p. Gutenberg transcription error; ledger statement correct."
-*1.5,I,I,A,*1,Primitive Ideas and Propositions,95,101,96,primitive,Assoc,⊢: p∨(q∨r) .⊃. q∨(p∨r),PM_1_5,,,todo,
-*1.6,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive,Sum,⊢:. q⊃r .⊃: p∨q .⊃. p∨r,PM_1_6,,,todo,
-*1.7,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive-rule,,p elementary ⇒ ∼p elementary,PM_1_7,,,todo,Well-formedness/type rule
-*1.71,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive-rule,,"p,q elementary ⇒ p∨q elementary",PM_1_71,,,todo,Well-formedness/type rule
+*1.5,I,I,A,*1,Primitive Ideas and Propositions,95,101,96,primitive,Assoc,⊢: p∨(q∨r) .⊃. q∨(p∨r),PM_1_5,"∀ p q r : Formula, Derives (imp (disj p (disj q r)) (disj q (disj p r)))",,stated,
+*1.6,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive,Sum,⊢:. q⊃r .⊃: p∨q .⊃. p∨r,PM_1_6,"∀ p q r : Formula, Derives (imp (imp q r) (imp (disj p q) (disj p r)))",,stated,
+*1.7,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive-rule,,p elementary ⇒ ∼p elementary,PM_1_7,Formula.neg : Formula → Formula,,stated,Well-formedness/type rule
+*1.71,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive-rule,,"p,q elementary ⇒ p∨q elementary",PM_1_71,Formula.disj : Formula → Formula → Formula,,stated,Well-formedness/type rule
 *1.72,I,I,A,*1,Primitive Ideas and Propositions,95,101,97,primitive-rule,,"φp, ψp elementary prop. functions of elementary props ⇒ φp∨ψp elementary prop. function",PM_1_72,,,todo,Axiom of identification of real variables
 *2.01,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Abs,⊢: p⊃∼p .⊃. ∼p,PM_2_01,"∀ p : Formula, Derives (imp (imp p (neg p)) (neg p))",*1.01 *1.2,proved,
 *2.02,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,104,100,theorem,Simp,⊢: q .⊃. p⊃q,PM_2_02,"∀ p q : Formula, Derives (imp q (imp p q))",*1.01 *1.3,proved,
@@ -78,130 +78,130 @@ pm_id,volume,part,section,chapter,chapter_title,chapter_start_page,page,page_pm_
 *2.83,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:: p .⊃. q⊃r :⊃:. p .⊃. r⊃s :⊃: p .⊃. q⊃s,PM_2_83,"∀ p q r s : Formula, Derives (imp (imp p (imp q r)) (imp (imp p (imp r s)) (imp p (imp q s))))",*2.82,proved,
 *2.85,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p∨q .⊃. p∨r :⊃: p .∨. q⊃r,PM_2_85,"∀ p q r : Formula, Derives (imp (imp (disj p q) (disj p r)) (disj p (imp q r)))",*1.3 *2.04 *2.05 *2.54 *2.55 *2.83,proved,
 *2.86,I,I,A,*2,Immediate Consequences of the Primitive Propositions,102,113,108,theorem,,⊢:. p⊃q .⊃. p⊃r :⊃: p .⊃. q⊃r,PM_2_86,"∀ p q r : Formula, Derives (imp (imp (imp p q) (imp p r)) (imp p (imp q r)))",*2.85,proved,
-*3.01,I,I,A,*3,The Logical Product of two Propositions,114,116,111,definition,,p.q .=. ∼(∼p∨∼q),PM_3_01,,,todo,Df of logical product
-*3.02,I,I,A,*3,The Logical Product of two Propositions,114,116,111,definition,,p⊃q⊃r .=. p⊃q . q⊃r,PM_3_02,,,todo,Abbreviation Df
-*3.03,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢.φp and ⊢.ψp (elementary) ⇒ ⊢.φp.ψp,PM_3_03,,*1.01 *1.7 *1.11 *1.72 *2.11 *2.32 *3.01,todo,"Meta-rule form. E-003 RESOLVED, genuine 1910 print error p.116: Dem. line (3) cites (*3.03) for (*3.01) (self-citation; cf. (*3.01) in *3.1/*3.11 same page, and PM-MATS deps include *3.01, not *3.03); not in printed Errata. Gutenberg Dem. additionally garbles phi/psi to psi throughout (its own transcription error)."
-*3.1,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: p.q .⊃. ∼(∼p∨∼q),PM_3_1,,*2.08 *3.01,todo,
-*3.11,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼(∼p∨∼q) .⊃. p.q,PM_3_11,,*2.08 *3.01,todo,
-*3.12,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼p .∨. ∼q .∨. p.q,PM_3_12,,*2.11,todo,
-*3.13,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼(p.q) .⊃. ∼p∨∼q,PM_3_13,,*2.03 *3.11,todo,
-*3.14,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼p∨∼q .⊃. ∼(p.q),PM_3_14,,*2.03 *3.1,todo,
-*3.2,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢:. p .⊃: q .⊃. p.q,PM_3_2,,*3.12,todo,
-*3.21,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢:. q .⊃: p .⊃. p.q,PM_3_21,,*2.04 *3.2,todo,
-*3.22,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: p.q .⊃. q.p,PM_3_22,,*1.4 *1.11 *2.03 *3.13 *3.14,todo,
-*3.24,I,I,A,*3,The Logical Product of two Propositions,114,117,111,theorem,,⊢. ∼(p.∼p),PM_3_24,,*1.11 *2.11,todo,Law of contradiction
-*3.26,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Simp,⊢: p.q .⊃. p,PM_3_26,,*1.01 *1.11 *2.02 *2.31 *2.53 *3.01,todo,
-*3.27,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Simp,⊢: p.q .⊃. q,PM_3_27,,*1.11 *3.22 *3.26,todo,
-*3.3,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Exp,⊢:. p.q .⊃. r :⊃: p .⊃. q⊃r,PM_3_3,,*1.01 *1.11 *2.03 *2.04 *2.05 *2.08 *3.01,todo,Exportation
-*3.31,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Imp,⊢:. p .⊃. q⊃r :⊃: p.q .⊃. r,PM_3_31,,*1.01 *1.11 *2.08 *2.31 *2.53 *3.01,todo,Importation
-*3.33,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Syll,⊢: p⊃q . q⊃r .⊃. p⊃r,PM_3_33,,*2.05 *3.31,todo,
-*3.34,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Syll,⊢: q⊃r . p⊃q .⊃. p⊃r,PM_3_34,,*2.05 *3.31,todo,"E-004 RESOLVED, Wikisource transcription error: 1910 print p.118 has [Syll.Imp] with opening bracket (as *3.33); Gutenberg agrees."
-*3.35,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Ass,⊢: p . p⊃q .⊃. q,PM_3_35,,*2.27 *3.31,todo,Principle of assertion
-*3.37,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Transp,⊢:. p.q .⊃. r :⊃: p.∼r .⊃. ∼q,PM_3_37,,*1.11 *2.03 *2.05 *3.3 *3.31,todo,
-*3.4,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢: p.q .⊃. p⊃q,PM_3_4,,*1.01 *2.03 *2.51 *3.01,todo,
-*3.41,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. p⊃r .⊃: p.q .⊃. r,PM_3_41,,*2.05 *3.26,todo,
-*3.42,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. q⊃r .⊃: p.q .⊃. r,PM_3_42,,*2.05 *3.27,todo,
-*3.43,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,Comp,⊢:. p⊃q . p⊃r .⊃: p .⊃. q.r,PM_3_43,,*1.11 *2.05 *2.77 *3.2 *3.31,todo,Composition
-*3.44,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. q⊃p . r⊃p .⊃: q∨r .⊃. p,PM_3_44,,*1.11 *2.04 *2.05 *2.6 *2.53 *3.3 *3.31,todo,
-*3.45,I,I,A,*3,The Logical Product of two Propositions,114,119,113,theorem,Fact,⊢:. p⊃q .⊃: p.r .⊃. q.r,PM_3_45,,*1.01 *1.11 *2.03 *2.05 *2.08 *3.01,todo,Factor
-*3.47,I,I,A,*3,The Logical Product of two Propositions,114,119,113,theorem,,⊢:. p⊃r . q⊃s .⊃: p.q .⊃. r.s,PM_3_47,,*1.11 *2.83 *3.03 *3.22 *3.27 *3.45,todo,Praeclarum theorema
-*3.48,I,I,A,*3,The Logical Product of two Propositions,114,119,114,theorem,,⊢:. p⊃r . q⊃s .⊃: p∨q .⊃. r∨s,PM_3_48,,*1.4 *1.6 *1.11 *2.83 *3.26 *3.27,todo,
-*4.01,I,I,A,*4,Equivalence and Formal Rules,120,122,117,definition,,p≡q .=. p⊃q . q⊃p,PM_4_01,,,todo,"Df of equivalence. E-005 RESOLVED, Wikisource transcription error: summary p.120 prints p\equiv q .=. p\supset q . q\supset p with the dot; Gutenberg agrees. Formal Df restated p.122 (pinned page)."
-*4.02,I,I,A,*4,Equivalence and Formal Rules,120,122,117,definition,,p≡q≡r .=. p≡q . q≡r,PM_4_02,,,todo,Abbreviation Df
-*4.1,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,Transp,⊢: p⊃q .≡. ∼q⊃∼p,PM_4_1,,*2.16 *2.17,todo,
-*4.11,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,Transp,⊢: p≡q .≡. ∼p≡∼q,PM_4_11,,*2.16 *2.17 *3.22 *3.47,todo,
-*4.12,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢: p≡∼q .≡. q≡∼p,PM_4_12,,*2.03 *2.15,todo,
-*4.13,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢. p≡∼(∼p),PM_4_13,,*2.12 *2.14,todo,Double negation
-*4.14,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢:. p.q .⊃. r :≡: p.∼r .⊃. ∼q,PM_4_14,,*3.37 *4.13,todo,
-*4.15,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢:. p.q .⊃. ∼r :≡: q.r .⊃. ∼p,PM_4_15,,*3.22 *4.13 *4.14,todo,
-*4.2,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢. p≡p,PM_4_2,,*2.08 *3.2,todo,
-*4.21,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢: p≡q .≡. q≡p,PM_4_21,,*3.22,todo,
-*4.22,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢: p≡q . q≡r .⊃. p≡r,PM_4_22,,*1.11 *2.83 *3.26 *3.27 *3.43,todo,
-*4.24,I,I,A,*4,Equivalence and Formal Rules,120,123,117,theorem,,⊢: p .≡. p.p,PM_4_24,,*1.11 *2.43 *3.2 *3.26,todo,"E-006 RESOLVED, Wikisource transcription error: summary p.121 prints *4.24 as p\equiv p.p and *4.25 as p\equiv p\lor p; Wikisource dropped the *4.25 line and attached its form to *4.24. Gutenberg agrees with print."
-*4.25,I,I,A,*4,Equivalence and Formal Rules,120,123,117,theorem,,⊢: p .≡. p∨p,PM_4_25,,*1.2 *1.3,todo,
-*4.3,I,I,A,*4,Equivalence and Formal Rules,120,123,118,theorem,,⊢: p.q .≡. q.p,PM_4_3,,*3.22,todo,
-*4.31,I,I,A,*4,Equivalence and Formal Rules,120,123,118,theorem,,⊢: p∨q .≡. q∨p,PM_4_31,,*1.4,todo,
-*4.32,I,I,A,*4,Equivalence and Formal Rules,120,123,118,theorem,,⊢: (p.q).r .≡. p.(q.r),PM_4_32,,*1.01 *1.11 *3.01 *4.11 *4.12 *4.15 *4.22,todo,
-*4.33,I,I,A,*4,Equivalence and Formal Rules,120,123,118,theorem,,⊢: (p∨q)∨r .≡. p∨(q∨r),PM_4_33,,*2.31 *2.32,todo,
-*4.34,I,I,A,*4,Equivalence and Formal Rules,120,124,118,definition,,p.q.r .=. (p.q).r,PM_4_34,,,todo,Bracket-avoidance Df
-*4.36,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p≡q .⊃: p.r .≡. q.r,PM_4_36,,*3.45 *3.47,todo,
-*4.37,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p≡q .⊃: p∨r .≡. q∨r,PM_4_37,,*1.6 *3.47,todo,
-*4.38,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p≡r . q≡s .⊃: p.q .≡. r.s,PM_4_38,,*3.22 *3.47 *4.32,todo,
-*4.39,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p≡r . q≡s .⊃: p∨q .≡. r∨s,PM_4_39,,*3.22 *3.47 *3.48 *4.32,todo,
-*4.4,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p . q∨r .≡: p.q .∨. p.r,PM_4_4,,*1.11 *3.2 *3.26 *3.27 *3.31 *3.43 *3.44 *3.48,todo,Distributive
-*4.41,I,I,A,*4,Equivalence and Formal Rules,120,124,119,theorem,,⊢: p∨.q.r :≡. p∨q . p∨r,PM_4_41,,*1.6 *1.11 *2.53 *2.54 *3.26 *3.27 *3.43 *3.47,todo,Distributive
-*4.42,I,I,A,*4,Equivalence and Formal Rules,120,124,119,theorem,,⊢:. p .≡: p.q .∨. p.∼q,PM_4_42,,*1.11 *2.11 *3.21 *3.26 *4.4 *4.22,todo,
-*4.43,I,I,A,*4,Equivalence and Formal Rules,120,125,119,theorem,,⊢:. p .≡: p∨q . p∨∼q,PM_4_43,,*1.11 *2.2 *2.53 *2.65 *3.31 *3.43 *3.47,todo,
-*4.44,I,I,A,*4,Equivalence and Formal Rules,120,125,119,theorem,,⊢:. p .≡: p .∨. p.q,PM_4_44,,*1.11 *2.2 *2.08 *3.26 *3.44,todo,Absorption
-*4.45,I,I,A,*4,Equivalence and Formal Rules,120,125,119,theorem,,⊢: p .≡. p . p∨q,PM_4_45,,*2.2 *3.26,todo,Absorption
-*4.5,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: p.q .≡. ∼(∼p∨∼q),PM_4_5,,*3.01 *4.2,todo,De Morgan
-*4.51,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼(p.q) .≡. ∼p∨∼q,PM_4_51,,*4.5 *4.12,todo,De Morgan
-*4.52,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: p.∼q .≡. ∼(∼p∨q),PM_4_52,,*4.5 *4.13,todo,"E-007 RESOLVED, Wikisource transcription error: 1910 print p.125 has \sim(\sim p\lor q); Gutenberg agrees. Ledger statement correct."
-*4.53,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼(p.∼q) .≡. ∼p∨q,PM_4_53,,*4.12 *4.52,todo,
-*4.54,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼p.q .≡. ∼(p∨∼q),PM_4_54,,*4.5 *4.13,todo,
-*4.55,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼(∼p.q) .≡. p∨∼q,PM_4_55,,*4.12 *4.54,todo,
-*4.56,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼p.∼q .≡. ∼(p∨q),PM_4_56,,*4.13 *4.54,todo,
-*4.57,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼(∼p.∼q) .≡. p∨q,PM_4_57,,*4.12 *4.56,todo,
-*4.6,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: p⊃q .≡. ∼p∨q,PM_4_6,,*1.01 *4.2,todo,
-*4.61,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼(p⊃q) .≡. p.∼q,PM_4_61,,*4.6 *4.11 *4.52,todo,
-*4.62,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: p⊃∼q .≡. ∼p∨∼q,PM_4_62,,*4.6,todo,
-*4.63,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼(p⊃∼q) .≡. p.q,PM_4_63,,*4.5 *4.11 *4.62,todo,
-*4.64,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼p⊃q .≡. p∨q,PM_4_64,,*2.53 *2.54,todo,
-*4.65,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼(∼p⊃q) .≡. ∼p.∼q,PM_4_65,,*4.11 *4.56 *4.64,todo,
-*4.66,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼p⊃∼q .≡. p∨∼q,PM_4_66,,*4.64,todo,
-*4.67,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼(∼p⊃∼q) .≡. ∼p.q,PM_4_67,,*4.11 *4.54 *4.66,todo,
-*4.7,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢:. p⊃q .≡: p .⊃. p.q,PM_4_7,,*1.11 *2.05 *2.08 *3.3 *3.27 *3.43,todo,
-*4.71,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢:. p⊃q .≡: p .≡. p.q,PM_4_71,,*1.11 *3.21 *3.26 *4.7 *4.22,todo,
-*4.72,I,I,A,*4,Equivalence and Formal Rules,120,126,121,theorem,,⊢:. p⊃q .≡: q .≡. p∨q,PM_4_72,,*4.1 *4.12 *4.22 *4.31 *4.57 *4.71,todo,
-*4.73,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. q .⊃: p .≡. p.q,PM_4_73,,*3.31 *4.71,todo,
-*4.74,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. ∼p .⊃: q .≡. p∨q,PM_4_74,,*2.21 *4.72,todo,
-*4.76,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. p⊃q . p⊃r .≡: p .⊃. q.r,PM_4_76,,*1.01 *4.41,todo,
-*4.77,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. q⊃p . r⊃p .≡: q∨r .⊃. p,PM_4_77,,*1.3 *2.2 *3.44,todo,
-*4.78,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. p⊃q .∨. p⊃r :≡: p .⊃. q∨r,PM_4_78,,*1.01 *4.2 *4.22 *4.25 *4.31 *4.33 *4.37,todo,Class analogue false (PM's own note)
-*4.79,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. q⊃p .∨. r⊃p :≡: q.r .⊃. p,PM_4_79,,*2.15 *3.01 *4.1 *4.2 *4.22 *4.39 *4.78,todo,Class analogue false (PM's own note)
-*4.8,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢: p⊃∼p .≡. ∼p,PM_4_8,,*2.01 *2.02,todo,
-*4.81,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢: ∼p⊃p .≡. p,PM_4_81,,*2.02 *2.18,todo,
-*4.82,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢: p⊃q . p⊃∼q .≡. ∼p,PM_4_82,,*2.21 *2.65 *3.31 *3.43,todo,
-*4.83,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢: p⊃q . ∼p⊃q .≡. q,PM_4_83,,*2.02 *2.61 *3.31 *3.43,todo,
-*4.84,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢:. p≡q .⊃: p⊃r .≡. q⊃r,PM_4_84,,*2.06 *3.47,todo,
-*4.85,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢:. p≡q .⊃: r⊃p .≡. r⊃q,PM_4_85,,*2.05 *3.47,todo,
-*4.86,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢:. p≡q .⊃: p≡r .≡. q≡r,PM_4_86,,*4.21 *4.22,todo,
-*4.87,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢:. p.q .⊃. r :≡: p .⊃. q⊃r :≡: q .⊃. p⊃r :≡: q.p .⊃. r,PM_4_87,,*2.04 *3.3 *3.31,todo,Exp/Imp/Comm combined
-*5.1,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p.q .⊃. p≡q,PM_5_1,,*3.4 *3.22,todo,
-*5.11,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p⊃q .∨. ∼p⊃q,PM_5_11,,*2.5 *2.54,todo,
-*5.12,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p⊃q .∨. p⊃∼q,PM_5_12,,*2.51 *2.54,todo,
-*5.13,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p⊃q .∨. q⊃p,PM_5_13,,*2.521,todo,
-*5.14,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p⊃q .∨. q⊃r,PM_5_14,,*2.02 *2.03 *2.21,todo,
-*5.15,I,I,A,*5,Miscellaneous Propositions,128,129,124,theorem,,⊢: p≡q .∨. p≡∼q,PM_5_15,,*1.11 *2.54 *4.12 *4.41 *4.61 *5.1,todo,
-*5.16,I,I,A,*5,Miscellaneous Propositions,128,129,124,theorem,,⊢. ∼(p≡q . p≡∼q),PM_5_16,,*1.01 *1.11 *2.01 *2.04 *2.05 *2.08 *3.3 *3.26 *3.27 *4.01 *4.51 *4.65 *4.82,todo,
-*5.17,I,I,A,*5,Miscellaneous Propositions,128,129,124,theorem,,⊢: p∨q . ∼(p.q) .≡. p≡∼q,PM_5_17,,*2.03 *4.21 *4.38 *4.63 *4.64,todo,XOR form
-*5.18,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢: p≡q .≡. ∼(p≡∼q),PM_5_18,,*5.15 *5.16 *5.17,todo,
-*5.19,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢. ∼(p≡∼p),PM_5_19,,*4.2 *5.18,todo,
-*5.21,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢: ∼p . ∼q .⊃. p≡q,PM_5_21,,*4.11 *5.1,todo,
-*5.22,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢:. ∼(p≡q) .≡: p.∼q .∨. q.∼p,PM_5_22,,*4.39 *4.51 *4.61,todo,
-*5.23,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢:. p≡q .≡: p.q .∨. ∼p.∼q,PM_5_23,,*4.13 *4.36 *5.18 *5.22,todo,
-*5.24,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢:. ∼(p.q .∨. ∼p.∼q) .≡: p.∼q .∨. q.∼p,PM_5_24,,*5.22 *5.23,todo,
-*5.25,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢:. p∨q .≡: p⊃q .⊃. q,PM_5_25,,*2.62 *2.68,todo,
-*5.3,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p.q .⊃. r :≡: p.q .⊃. p.r,PM_5_3,,*2.02 *2.04 *2.05,todo,
-*5.31,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. r . p⊃q :⊃: p .⊃. q.r,PM_5_31,,*2.02 *2.04,todo,
-*5.32,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p .⊃. q≡r :≡: p.q .≡. p.r,PM_5_32,,*3.3 *3.31 *4.76 *5.3,todo,
-*5.33,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p . q⊃r .≡: p : p.q .⊃. r,PM_5_33,,*4.73 *4.84 *5.32,todo,
-*5.35,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p⊃q . p⊃r .⊃: p .⊃. q≡r,PM_5_35,,*2.04 *5.1,todo,
-*5.36,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢: p . p≡q .≡. q . p≡q,PM_5_36,,*3.35 *4.38,todo,
-*5.4,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p .⊃. p⊃q :≡. p⊃q,PM_5_4,,*2.02 *2.43,todo,
-*5.41,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p⊃q .⊃. p⊃r :≡: p .⊃. q⊃r,PM_5_41,,*2.77 *2.86,todo,
-*5.42,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:: p .⊃. q⊃r :≡:. p .⊃: q .⊃. p.r,PM_5_42,,*4.87 *5.3,todo,
-*5.44,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:: p⊃q .⊃:. p⊃r .≡: p .⊃. q.r,PM_5_44,,*4.76 *5.3 *5.32,todo,
-*5.5,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p .⊃: p⊃q .≡. q,PM_5_5,,*2.02 *3.3 *3.35,todo,
-*5.501,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p .⊃: q .≡. p≡q,PM_5_501,,*3.3 *3.35 *5.1,todo,Three-digit insertion number
-*5.53,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p∨q∨r .⊃. s :≡: p⊃s . q⊃s . r⊃s,PM_5_53,,*4.77,todo,
-*5.54,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p.q .≡. p :∨: p.q .≡. q,PM_5_54,,*2.03 *4.44 *4.73 *5.1,todo,
-*5.55,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p∨q .≡. p :∨: p∨q .≡. q,PM_5_55,,*1.3 *4.74 *5.1,todo,
-*5.6,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p.∼q .⊃. r :≡: p .⊃. q∨r,PM_5_6,,*4.64 *4.85 *4.87,todo,
-*5.61,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢: p∨q . ∼q .≡. p.∼q,PM_5_61,,*4.74 *5.32,todo,
-*5.62,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p.q .∨. ∼q :≡. p∨∼q,PM_5_62,,*4.7,todo,
-*5.63,I,I,A,*5,Miscellaneous Propositions,128,131,125,theorem,,⊢:. p∨q .≡: p .∨. ∼p.q,PM_5_63,,*5.62,todo,
-*5.7,I,I,A,*5,Miscellaneous Propositions,128,131,125,theorem,,⊢:. p∨r .≡. q∨r :≡: r .∨. p≡q,PM_5_7,,*1.3 *4.37 *4.74 *5.1,todo,
-*5.71,I,I,A,*5,Miscellaneous Propositions,128,131,125,theorem,,⊢:. q⊃∼r .⊃: p∨q . r .≡. p.r,PM_5_71,,*1.11 *4.4 *4.22 *4.51 *4.62 *4.74,todo,
-*5.74,I,I,A,*5,Miscellaneous Propositions,128,131,126,theorem,,⊢:. p .⊃. q≡r :≡: p⊃q .≡. p⊃r,PM_5_74,,*4.22 *4.38 *4.76 *5.41,todo,
-*5.75,I,I,A,*5,Miscellaneous Propositions,128,131,126,theorem,,⊢:. r⊃∼q : p .≡. q∨r :⊃: p.∼q .≡. r,PM_5_75,,*1.11 *2.04 *3.26 *3.27 *4.77 *5.6,todo,
+*3.01,I,I,A,*3,The Logical Product of two Propositions,114,116,111,definition,,p.q .=. ∼(∼p∨∼q),PM_3_01,def Principia.PM_3_01 (p q : Formula) : Formula := neg (disj (neg p) (neg q)),,landed,Df of logical product; scan p. 116 checked
+*3.02,I,I,A,*3,The Logical Product of two Propositions,114,116,111,definition,,p⊃q⊃r .=. p⊃q . q⊃r,PM_3_02,def Principia.PM_3_02 (p q r : Formula) : Formula := PM_3_01 (imp p q) (imp q r),,landed,Abbreviation Df; paired implications not nesting
+*3.03,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢.φp and ⊢.ψp (elementary) ⇒ ⊢.φp.ψp,PM_3_03,"∀ p q : Formula, Derives p → Derives q → Derives (PM_3_01 p q)",*1.01 *1.7 *1.11 *1.72 *2.11 *2.32 *3.01,proved,"Meta-rule form. E-003 RESOLVED, genuine 1910 print error p.116: Dem. line (3) cites (*3.03) for (*3.01) (self-citation; cf. (*3.01) in *3.1/*3.11 same page, and PM-MATS deps include *3.01, not *3.03); not in printed Errata. Gutenberg Dem. additionally garbles phi/psi to psi throughout (its own transcription error)."
+*3.1,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: p.q .⊃. ∼(∼p∨∼q),PM_3_1,"∀ p q : Formula, Derives (imp (PM_3_01 p q) (neg (disj (neg p) (neg q))))",*2.08 *3.01,proved,
+*3.11,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼(∼p∨∼q) .⊃. p.q,PM_3_11,"∀ p q : Formula, Derives (imp (neg (disj (neg p) (neg q))) (PM_3_01 p q))",*2.08 *3.01,proved,
+*3.12,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼p .∨. ∼q .∨. p.q,PM_3_12,"∀ p q : Formula, Derives (disj (disj (neg p) (neg q)) (PM_3_01 p q))",*2.11,proved,
+*3.13,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼(p.q) .⊃. ∼p∨∼q,PM_3_13,"∀ p q : Formula, Derives (imp (neg (PM_3_01 p q)) (disj (neg p) (neg q)))",*2.03 *3.11,proved,
+*3.14,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: ∼p∨∼q .⊃. ∼(p.q),PM_3_14,"∀ p q : Formula, Derives (imp (disj (neg p) (neg q)) (neg (PM_3_01 p q)))",*2.03 *3.1,proved,
+*3.2,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢:. p .⊃: q .⊃. p.q,PM_3_2,"∀ p q : Formula, Derives (imp p (imp q (PM_3_01 p q)))",*3.12,proved,
+*3.21,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢:. q .⊃: p .⊃. p.q,PM_3_21,"∀ p q : Formula, Derives (imp q (imp p (PM_3_01 p q)))",*2.04 *3.2,proved,
+*3.22,I,I,A,*3,The Logical Product of two Propositions,114,116,111,theorem,,⊢: p.q .⊃. q.p,PM_3_22,"∀ p q : Formula, Derives (imp (PM_3_01 p q) (PM_3_01 q p))",*1.4 *1.11 *2.03 *3.13 *3.14,proved,
+*3.24,I,I,A,*3,The Logical Product of two Propositions,114,117,111,theorem,,⊢. ∼(p.∼p),PM_3_24,"∀ p : Formula, Derives (neg (PM_3_01 p (neg p)))",*1.11 *2.11,proved,Law of contradiction
+*3.26,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Simp,⊢: p.q .⊃. p,PM_3_26,"∀ p q : Formula, Derives (imp (PM_3_01 p q) p)",*1.01 *1.11 *2.02 *2.31 *2.53 *3.01,proved,
+*3.27,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Simp,⊢: p.q .⊃. q,PM_3_27,"∀ p q : Formula, Derives (imp (PM_3_01 p q) q)",*1.11 *3.22 *3.26,proved,
+*3.3,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Exp,⊢:. p.q .⊃. r :⊃: p .⊃. q⊃r,PM_3_3,"∀ p q r : Formula, Derives (imp (imp (PM_3_01 p q) r) (imp p (imp q r)))",*1.01 *1.11 *2.03 *2.04 *2.05 *2.08 *3.01,proved,Exportation
+*3.31,I,I,A,*3,The Logical Product of two Propositions,114,117,112,theorem,Imp,⊢:. p .⊃. q⊃r :⊃: p.q .⊃. r,PM_3_31,"∀ p q r : Formula, Derives (imp (imp p (imp q r)) (imp (PM_3_01 p q) r))",*1.01 *1.11 *2.08 *2.31 *2.53 *3.01,proved,Importation
+*3.33,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Syll,⊢: p⊃q . q⊃r .⊃. p⊃r,PM_3_33,"∀ p q r : Formula, Derives (imp (PM_3_01 (imp p q) (imp q r)) (imp p r))",*2.05 *3.31,proved,
+*3.34,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Syll,⊢: q⊃r . p⊃q .⊃. p⊃r,PM_3_34,"∀ p q r : Formula, Derives (imp (PM_3_01 (imp q r) (imp p q)) (imp p r))",*2.05 *3.31,proved,"E-004 RESOLVED, Wikisource transcription error: 1910 print p.118 has [Syll.Imp] with opening bracket (as *3.33); Gutenberg agrees."
+*3.35,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Ass,⊢: p . p⊃q .⊃. q,PM_3_35,"∀ p q : Formula, Derives (imp (PM_3_01 p (imp p q)) q)",*2.27 *3.31,proved,Principle of assertion
+*3.37,I,I,A,*3,The Logical Product of two Propositions,114,118,112,theorem,Transp,⊢:. p.q .⊃. r :⊃: p.∼r .⊃. ∼q,PM_3_37,"∀ p q r : Formula, Derives (imp (imp (PM_3_01 p q) r) (imp (PM_3_01 p (neg r)) (neg q)))",*1.11 *2.03 *2.05 *3.3 *3.31,proved,
+*3.4,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢: p.q .⊃. p⊃q,PM_3_4,"∀ p q : Formula, Derives (imp (PM_3_01 p q) (imp p q))",*1.01 *2.03 *2.51 *3.01,proved,
+*3.41,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. p⊃r .⊃: p.q .⊃. r,PM_3_41,"∀ p q r : Formula, Derives (imp (imp p r) (imp (PM_3_01 p q) r))",*2.05 *3.26,proved,
+*3.42,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. q⊃r .⊃: p.q .⊃. r,PM_3_42,"∀ p q r : Formula, Derives (imp (imp q r) (imp (PM_3_01 p q) r))",*2.05 *3.27,proved,
+*3.43,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,Comp,⊢:. p⊃q . p⊃r .⊃: p .⊃. q.r,PM_3_43,"∀ p q r : Formula, Derives (imp (PM_3_01 (imp p q) (imp p r)) (imp p (PM_3_01 q r)))",*1.11 *2.05 *2.77 *3.2 *3.31,proved,Composition
+*3.44,I,I,A,*3,The Logical Product of two Propositions,114,118,113,theorem,,⊢:. q⊃p . r⊃p .⊃: q∨r .⊃. p,PM_3_44,"∀ p q r : Formula, Derives (imp (PM_3_01 (imp q p) (imp r p)) (imp (disj q r) p))",*1.11 *2.04 *2.05 *2.6 *2.53 *3.3 *3.31,proved,
+*3.45,I,I,A,*3,The Logical Product of two Propositions,114,119,113,theorem,Fact,⊢:. p⊃q .⊃: p.r .⊃. q.r,PM_3_45,"∀ p q r : Formula, Derives (imp (imp p q) (imp (PM_3_01 p r) (PM_3_01 q r)))",*1.01 *1.11 *2.03 *2.05 *2.08 *3.01,proved,Factor
+*3.47,I,I,A,*3,The Logical Product of two Propositions,114,119,113,theorem,,⊢:. p⊃r . q⊃s .⊃: p.q .⊃. r.s,PM_3_47,"∀ p q r s : Formula, Derives (imp (PM_3_01 (imp p r) (imp q s)) (imp (PM_3_01 p q) (PM_3_01 r s)))",*1.11 *2.83 *3.03 *3.22 *3.27 *3.45,proved,Praeclarum theorema
+*3.48,I,I,A,*3,The Logical Product of two Propositions,114,119,114,theorem,,⊢:. p⊃r . q⊃s .⊃: p∨q .⊃. r∨s,PM_3_48,"∀ p q r s : Formula, Derives (imp (PM_3_01 (imp p r) (imp q s)) (imp (disj p q) (disj r s)))",*1.4 *1.6 *1.11 *2.83 *3.26 *3.27,proved,
+*4.01,I,I,A,*4,Equivalence and Formal Rules,120,122,117,definition,,p≡q .=. p⊃q . q⊃p,PM_4_01,def Principia.PM_4_01 (p q : Formula) : Formula := PM_3_01 (imp p q) (imp q p),,landed,"Df of equivalence. E-005 RESOLVED, Wikisource transcription error: summary p.120 prints p\equiv q .=. p\supset q . q\supset p with the dot; Gutenberg agrees. Formal Df restated p.122 (pinned page)."
+*4.02,I,I,A,*4,Equivalence and Formal Rules,120,122,117,definition,,p≡q≡r .=. p≡q . q≡r,PM_4_02,def Principia.PM_4_02 (p q r : Formula) : Formula := PM_3_01 (PM_4_01 p q) (PM_4_01 q r),,landed,Abbreviation Df
+*4.1,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,Transp,⊢: p⊃q .≡. ∼q⊃∼p,PM_4_1,"∀ p q : Formula, Derives (PM_4_01 (imp p q) (imp (neg q) (neg p)))",*2.16 *2.17,proved,
+*4.11,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,Transp,⊢: p≡q .≡. ∼p≡∼q,PM_4_11,"∀ p q : Formula, Derives (PM_4_01 (PM_4_01 p q) (PM_4_01 (neg p) (neg q)))",*2.16 *2.17 *3.22 *3.47,proved,
+*4.12,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢: p≡∼q .≡. q≡∼p,PM_4_12,"∀ p q : Formula, Derives (PM_4_01 (PM_4_01 p (neg q)) (PM_4_01 q (neg p)))",*2.03 *2.15,proved,
+*4.13,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢. p≡∼(∼p),PM_4_13,"∀ p : Formula, Derives (PM_4_01 p (neg (neg p)))",*2.12 *2.14,proved,Double negation
+*4.14,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢:. p.q .⊃. r :≡: p.∼r .⊃. ∼q,PM_4_14,"∀ p q r : Formula, Derives (PM_4_01 (imp (PM_3_01 p q) r) (imp (PM_3_01 p (neg r)) (neg q)))",*3.37 *4.13,proved,
+*4.15,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢:. p.q .⊃. ∼r :≡: q.r .⊃. ∼p,PM_4_15,"∀ p q r : Formula, Derives (PM_4_01 (imp (PM_3_01 p q) (neg r)) (imp (PM_3_01 q r) (neg p)))",*3.22 *4.13 *4.14,proved,
+*4.2,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢. p≡p,PM_4_2,"∀ p : Formula, Derives (PM_4_01 p p)",*2.08 *3.2,proved,
+*4.21,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢: p≡q .≡. q≡p,PM_4_21,"∀ p q : Formula, Derives (PM_4_01 (PM_4_01 p q) (PM_4_01 q p))",*3.22,proved,
+*4.22,I,I,A,*4,Equivalence and Formal Rules,120,122,117,theorem,,⊢: p≡q . q≡r .⊃. p≡r,PM_4_22,"∀ p q r : Formula, Derives (imp (PM_3_01 (PM_4_01 p q) (PM_4_01 q r)) (PM_4_01 p r))",*1.11 *2.83 *3.26 *3.27 *3.43,proved,
+*4.24,I,I,A,*4,Equivalence and Formal Rules,120,123,117,theorem,,⊢: p .≡. p.p,PM_4_24,"∀ p : Formula, Derives (PM_4_01 p (PM_3_01 p p))",*1.11 *2.43 *3.2 *3.26,proved,"E-006 RESOLVED, Wikisource transcription error: summary p.121 prints *4.24 as p\equiv p.p and *4.25 as p\equiv p\lor p; Wikisource dropped the *4.25 line and attached its form to *4.24. Gutenberg agrees with print."
+*4.25,I,I,A,*4,Equivalence and Formal Rules,120,123,117,theorem,,⊢: p .≡. p∨p,PM_4_25,"∀ p : Formula, Derives (PM_4_01 p (disj p p))",*1.2 *1.3,proved,
+*4.3,I,I,A,*4,Equivalence and Formal Rules,120,123,118,theorem,,⊢: p.q .≡. q.p,PM_4_3,"∀ p q : Formula, Derives (PM_4_01 (PM_3_01 p q) (PM_3_01 q p))",*3.22,proved,
+*4.31,I,I,A,*4,Equivalence and Formal Rules,120,123,118,theorem,,⊢: p∨q .≡. q∨p,PM_4_31,"∀ p q : Formula, Derives (PM_4_01 (disj p q) (disj q p))",*1.4,proved,
+*4.32,I,I,A,*4,Equivalence and Formal Rules,120,123,118,theorem,,⊢: (p.q).r .≡. p.(q.r),PM_4_32,"∀ p q r : Formula, Derives (PM_4_01 (PM_3_01 (PM_3_01 p q) r) (PM_3_01 p (PM_3_01 q r)))",*1.01 *1.11 *3.01 *4.11 *4.12 *4.15 *4.22,proved,
+*4.33,I,I,A,*4,Equivalence and Formal Rules,120,123,118,theorem,,⊢: (p∨q)∨r .≡. p∨(q∨r),PM_4_33,"∀ p q r : Formula, Derives (PM_4_01 (disj (disj p q) r) (disj p (disj q r)))",*2.31 *2.32,proved,
+*4.34,I,I,A,*4,Equivalence and Formal Rules,120,124,118,definition,,p.q.r .=. (p.q).r,PM_4_34,def Principia.PM_4_34 (p q r : Formula) : Formula := PM_3_01 (PM_3_01 p q) r,,landed,Bracket-avoidance Df
+*4.36,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p≡q .⊃: p.r .≡. q.r,PM_4_36,"∀ p q r : Formula, Derives (imp (PM_4_01 p q) (PM_4_01 (PM_3_01 p r) (PM_3_01 q r)))",*3.45 *3.47,proved,
+*4.37,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p≡q .⊃: p∨r .≡. q∨r,PM_4_37,"∀ p q r : Formula, Derives (imp (PM_4_01 p q) (PM_4_01 (disj p r) (disj q r)))",*1.6 *3.47,proved,
+*4.38,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p≡r . q≡s .⊃: p.q .≡. r.s,PM_4_38,"∀ p q r s : Formula, Derives (imp (PM_3_01 (PM_4_01 p r) (PM_4_01 q s)) (PM_4_01 (PM_3_01 p q) (PM_3_01 r s)))",*3.22 *3.47 *4.32,proved,
+*4.39,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p≡r . q≡s .⊃: p∨q .≡. r∨s,PM_4_39,"∀ p q r s : Formula, Derives (imp (PM_3_01 (PM_4_01 p r) (PM_4_01 q s)) (PM_4_01 (disj p q) (disj r s)))",*3.22 *3.47 *3.48 *4.32,proved,
+*4.4,I,I,A,*4,Equivalence and Formal Rules,120,124,118,theorem,,⊢:. p . q∨r .≡: p.q .∨. p.r,PM_4_4,"∀ p q r : Formula, Derives (PM_4_01 (PM_3_01 p (disj q r)) (disj (PM_3_01 p q) (PM_3_01 p r)))",*1.11 *3.2 *3.26 *3.27 *3.31 *3.43 *3.44 *3.48,proved,Distributive
+*4.41,I,I,A,*4,Equivalence and Formal Rules,120,124,119,theorem,,⊢: p∨.q.r :≡. p∨q . p∨r,PM_4_41,"∀ p q r : Formula, Derives (PM_4_01 (disj p (PM_3_01 q r)) (PM_3_01 (disj p q) (disj p r)))",*1.6 *1.11 *2.53 *2.54 *3.26 *3.27 *3.43 *3.47,proved,Distributive
+*4.42,I,I,A,*4,Equivalence and Formal Rules,120,124,119,theorem,,⊢:. p .≡: p.q .∨. p.∼q,PM_4_42,"∀ p q : Formula, Derives (PM_4_01 p (disj (PM_3_01 p q) (PM_3_01 p (neg q))))",*1.11 *2.11 *3.21 *3.26 *4.4 *4.22,proved,
+*4.43,I,I,A,*4,Equivalence and Formal Rules,120,125,119,theorem,,⊢:. p .≡: p∨q . p∨∼q,PM_4_43,"∀ p q : Formula, Derives (PM_4_01 p (PM_3_01 (disj p q) (disj p (neg q))))",*1.11 *2.2 *2.53 *2.65 *3.31 *3.43 *3.47,proved,
+*4.44,I,I,A,*4,Equivalence and Formal Rules,120,125,119,theorem,,⊢:. p .≡: p .∨. p.q,PM_4_44,"∀ p q : Formula, Derives (PM_4_01 p (disj p (PM_3_01 p q)))",*1.11 *2.2 *2.08 *3.26 *3.44,proved,Absorption
+*4.45,I,I,A,*4,Equivalence and Formal Rules,120,125,119,theorem,,⊢: p .≡. p . p∨q,PM_4_45,"∀ p q : Formula, Derives (PM_4_01 p (PM_3_01 p (disj p q)))",*2.2 *3.26,proved,Absorption
+*4.5,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: p.q .≡. ∼(∼p∨∼q),PM_4_5,"∀ p q : Formula, Derives (PM_4_01 (PM_3_01 p q) (neg (disj (neg p) (neg q))))",*3.01 *4.2,proved,De Morgan
+*4.51,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼(p.q) .≡. ∼p∨∼q,PM_4_51,"∀ p q : Formula, Derives (PM_4_01 (neg (PM_3_01 p q)) (disj (neg p) (neg q)))",*4.5 *4.12,proved,De Morgan
+*4.52,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: p.∼q .≡. ∼(∼p∨q),PM_4_52,"∀ p q : Formula, Derives (PM_4_01 (PM_3_01 p (neg q)) (neg (disj (neg p) q)))",*4.5 *4.13,proved,"E-007 RESOLVED, Wikisource transcription error: 1910 print p.125 has \sim(\sim p\lor q); Gutenberg agrees. Ledger statement correct."
+*4.53,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼(p.∼q) .≡. ∼p∨q,PM_4_53,"∀ p q : Formula, Derives (PM_4_01 (neg (PM_3_01 p (neg q))) (disj (neg p) q))",*4.12 *4.52,proved,
+*4.54,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼p.q .≡. ∼(p∨∼q),PM_4_54,"∀ p q : Formula, Derives (PM_4_01 (PM_3_01 (neg p) q) (neg (disj p (neg q))))",*4.5 *4.13,proved,
+*4.55,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼(∼p.q) .≡. p∨∼q,PM_4_55,"∀ p q : Formula, Derives (PM_4_01 (neg (PM_3_01 (neg p) q)) (disj p (neg q)))",*4.12 *4.54,proved,
+*4.56,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼p.∼q .≡. ∼(p∨q),PM_4_56,"∀ p q : Formula, Derives (PM_4_01 (PM_3_01 (neg p) (neg q)) (neg (disj p q)))",*4.13 *4.54,proved,
+*4.57,I,I,A,*4,Equivalence and Formal Rules,120,125,120,theorem,,⊢: ∼(∼p.∼q) .≡. p∨q,PM_4_57,"∀ p q : Formula, Derives (PM_4_01 (neg (PM_3_01 (neg p) (neg q))) (disj p q))",*4.12 *4.56,proved,
+*4.6,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: p⊃q .≡. ∼p∨q,PM_4_6,"∀ p q : Formula, Derives (PM_4_01 (imp p q) (disj (neg p) q))",*1.01 *4.2,proved,
+*4.61,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼(p⊃q) .≡. p.∼q,PM_4_61,"∀ p q : Formula, Derives (PM_4_01 (neg (imp p q)) (PM_3_01 p (neg q)))",*4.6 *4.11 *4.52,proved,
+*4.62,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: p⊃∼q .≡. ∼p∨∼q,PM_4_62,"∀ p q : Formula, Derives (PM_4_01 (imp p (neg q)) (disj (neg p) (neg q)))",*4.6,proved,
+*4.63,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼(p⊃∼q) .≡. p.q,PM_4_63,"∀ p q : Formula, Derives (PM_4_01 (neg (imp p (neg q))) (PM_3_01 p q))",*4.5 *4.11 *4.62,proved,
+*4.64,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼p⊃q .≡. p∨q,PM_4_64,"∀ p q : Formula, Derives (PM_4_01 (imp (neg p) q) (disj p q))",*2.53 *2.54,proved,
+*4.65,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼(∼p⊃q) .≡. ∼p.∼q,PM_4_65,"∀ p q : Formula, Derives (PM_4_01 (neg (imp (neg p) q)) (PM_3_01 (neg p) (neg q)))",*4.11 *4.56 *4.64,proved,
+*4.66,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼p⊃∼q .≡. p∨∼q,PM_4_66,"∀ p q : Formula, Derives (PM_4_01 (imp (neg p) (neg q)) (disj p (neg q)))",*4.64,proved,
+*4.67,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢: ∼(∼p⊃∼q) .≡. ∼p.q,PM_4_67,"∀ p q : Formula, Derives (PM_4_01 (neg (imp (neg p) (neg q))) (PM_3_01 (neg p) q))",*4.11 *4.54 *4.66,proved,
+*4.7,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢:. p⊃q .≡: p .⊃. p.q,PM_4_7,"∀ p q : Formula, Derives (PM_4_01 (imp p q) (imp p (PM_3_01 p q)))",*1.11 *2.05 *2.08 *3.3 *3.27 *3.43,proved,
+*4.71,I,I,A,*4,Equivalence and Formal Rules,120,126,120,theorem,,⊢:. p⊃q .≡: p .≡. p.q,PM_4_71,"∀ p q : Formula, Derives (PM_4_01 (imp p q) (PM_4_01 p (PM_3_01 p q)))",*1.11 *3.21 *3.26 *4.7 *4.22,proved,
+*4.72,I,I,A,*4,Equivalence and Formal Rules,120,126,121,theorem,,⊢:. p⊃q .≡: q .≡. p∨q,PM_4_72,"∀ p q : Formula, Derives (PM_4_01 (imp p q) (PM_4_01 q (disj p q)))",*4.1 *4.12 *4.22 *4.31 *4.57 *4.71,proved,
+*4.73,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. q .⊃: p .≡. p.q,PM_4_73,"∀ p q : Formula, Derives (imp q (PM_4_01 p (PM_3_01 p q)))",*3.31 *4.71,proved,
+*4.74,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. ∼p .⊃: q .≡. p∨q,PM_4_74,"∀ p q : Formula, Derives (imp (neg p) (PM_4_01 q (disj p q)))",*2.21 *4.72,proved,
+*4.76,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. p⊃q . p⊃r .≡: p .⊃. q.r,PM_4_76,"∀ p q r : Formula, Derives (PM_4_01 (PM_3_01 (imp p q) (imp p r)) (imp p (PM_3_01 q r)))",*1.01 *4.41,proved,
+*4.77,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. q⊃p . r⊃p .≡: q∨r .⊃. p,PM_4_77,"∀ p q r : Formula, Derives (PM_4_01 (PM_3_01 (imp q p) (imp r p)) (imp (disj q r) p))",*1.3 *2.2 *3.44,proved,
+*4.78,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. p⊃q .∨. p⊃r :≡: p .⊃. q∨r,PM_4_78,"∀ p q r : Formula, Derives (PM_4_01 (disj (imp p q) (imp p r)) (imp p (disj q r)))",*1.01 *4.2 *4.22 *4.25 *4.31 *4.33 *4.37,proved,Class analogue false (PM's own note)
+*4.79,I,I,A,*4,Equivalence and Formal Rules,120,127,121,theorem,,⊢:. q⊃p .∨. r⊃p :≡: q.r .⊃. p,PM_4_79,"∀ p q r : Formula, Derives (PM_4_01 (disj (imp q p) (imp r p)) (imp (PM_3_01 q r) p))",*2.15 *3.01 *4.1 *4.2 *4.22 *4.39 *4.78,proved,Class analogue false (PM's own note)
+*4.8,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢: p⊃∼p .≡. ∼p,PM_4_8,"∀ p : Formula, Derives (PM_4_01 (imp p (neg p)) (neg p))",*2.01 *2.02,proved,
+*4.81,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢: ∼p⊃p .≡. p,PM_4_81,"∀ p : Formula, Derives (PM_4_01 (imp (neg p) p) p)",*2.02 *2.18,proved,
+*4.82,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢: p⊃q . p⊃∼q .≡. ∼p,PM_4_82,"∀ p q : Formula, Derives (PM_4_01 (PM_3_01 (imp p q) (imp p (neg q))) (neg p))",*2.21 *2.65 *3.31 *3.43,proved,
+*4.83,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢: p⊃q . ∼p⊃q .≡. q,PM_4_83,"∀ p q : Formula, Derives (PM_4_01 (PM_3_01 (imp p q) (imp (neg p) q)) q)",*2.02 *2.61 *3.31 *3.43,proved,
+*4.84,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢:. p≡q .⊃: p⊃r .≡. q⊃r,PM_4_84,"∀ p q r : Formula, Derives (imp (PM_4_01 p q) (PM_4_01 (imp p r) (imp q r)))",*2.06 *3.47,proved,
+*4.85,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢:. p≡q .⊃: r⊃p .≡. r⊃q,PM_4_85,"∀ p q r : Formula, Derives (imp (PM_4_01 p q) (PM_4_01 (imp r p) (imp r q)))",*2.05 *3.47,proved,
+*4.86,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢:. p≡q .⊃: p≡r .≡. q≡r,PM_4_86,"∀ p q r : Formula, Derives (imp (PM_4_01 p q) (PM_4_01 (PM_4_01 p r) (PM_4_01 q r)))",*4.21 *4.22,proved,
+*4.87,I,I,A,*4,Equivalence and Formal Rules,120,127,122,theorem,,⊢:. p.q .⊃. r :≡: p .⊃. q⊃r :≡: q .⊃. p⊃r :≡: q.p .⊃. r,PM_4_87,"∀ p q r : Formula, Derives (PM_4_34 (PM_4_01 (imp (PM_3_01 p q) r) (imp p (imp q r))) (PM_4_01 (imp p (imp q r)) (imp q (imp p r))) (PM_4_01 (imp q (imp p r)) (imp (PM_3_01 q p) r)))",*2.04 *3.3 *3.31,proved,Exp/Imp/Comm combined
+*5.1,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p.q .⊃. p≡q,PM_5_1,"∀ p q : Formula, Derives (imp (PM_3_01 p q) (PM_4_01 p q))",*3.4 *3.22,proved,
+*5.11,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p⊃q .∨. ∼p⊃q,PM_5_11,"∀ p q : Formula, Derives (disj (imp p q) (imp (neg p) q))",*2.5 *2.54,proved,
+*5.12,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p⊃q .∨. p⊃∼q,PM_5_12,"∀ p q : Formula, Derives (disj (imp p q) (imp p (neg q)))",*2.51 *2.54,proved,
+*5.13,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p⊃q .∨. q⊃p,PM_5_13,"∀ p q : Formula, Derives (disj (imp p q) (imp q p))",*2.521,proved,
+*5.14,I,I,A,*5,Miscellaneous Propositions,128,129,123,theorem,,⊢: p⊃q .∨. q⊃r,PM_5_14,"∀ p q r : Formula, Derives (disj (imp p q) (imp q r))",*2.02 *2.03 *2.21,proved,
+*5.15,I,I,A,*5,Miscellaneous Propositions,128,129,124,theorem,,⊢: p≡q .∨. p≡∼q,PM_5_15,"∀ p q : Formula, Derives (disj (PM_4_01 p q) (PM_4_01 p (neg q)))",*1.11 *2.54 *4.12 *4.41 *4.61 *5.1,proved,
+*5.16,I,I,A,*5,Miscellaneous Propositions,128,129,124,theorem,,⊢. ∼(p≡q . p≡∼q),PM_5_16,"∀ p q : Formula, Derives (neg (PM_3_01 (PM_4_01 p q) (PM_4_01 p (neg q))))",*1.01 *1.11 *2.01 *2.04 *2.05 *2.08 *3.3 *3.26 *3.27 *4.01 *4.51 *4.65 *4.82,proved,
+*5.17,I,I,A,*5,Miscellaneous Propositions,128,129,124,theorem,,⊢: p∨q . ∼(p.q) .≡. p≡∼q,PM_5_17,"∀ p q : Formula, Derives (PM_4_01 (PM_3_01 (disj p q) (neg (PM_3_01 p q))) (PM_4_01 p (neg q)))",*2.03 *4.21 *4.38 *4.63 *4.64,proved,XOR form
+*5.18,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢: p≡q .≡. ∼(p≡∼q),PM_5_18,"∀ p q : Formula, Derives (PM_4_01 (PM_4_01 p q) (neg (PM_4_01 p (neg q))))",*5.15 *5.16 *5.17,proved,
+*5.19,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢. ∼(p≡∼p),PM_5_19,"∀ p : Formula, Derives (neg (PM_4_01 p (neg p)))",*4.2 *5.18,proved,
+*5.21,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢: ∼p . ∼q .⊃. p≡q,PM_5_21,"∀ p q : Formula, Derives (imp (PM_3_01 (neg p) (neg q)) (PM_4_01 p q))",*4.11 *5.1,proved,
+*5.22,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢:. ∼(p≡q) .≡: p.∼q .∨. q.∼p,PM_5_22,"∀ p q : Formula, Derives (PM_4_01 (neg (PM_4_01 p q)) (disj (PM_3_01 p (neg q)) (PM_3_01 q (neg p))))",*4.39 *4.51 *4.61,proved,
+*5.23,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢:. p≡q .≡: p.q .∨. ∼p.∼q,PM_5_23,"∀ p q : Formula, Derives (PM_4_01 (PM_4_01 p q) (disj (PM_3_01 p q) (PM_3_01 (neg p) (neg q))))",*4.13 *4.36 *5.18 *5.22,proved,
+*5.24,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢:. ∼(p.q .∨. ∼p.∼q) .≡: p.∼q .∨. q.∼p,PM_5_24,"∀ p q : Formula, Derives (PM_4_01 (neg (disj (PM_3_01 p q) (PM_3_01 (neg p) (neg q)))) (disj (PM_3_01 p (neg q)) (PM_3_01 q (neg p))))",*5.22 *5.23,proved,
+*5.25,I,I,A,*5,Miscellaneous Propositions,128,130,124,theorem,,⊢:. p∨q .≡: p⊃q .⊃. q,PM_5_25,"∀ p q : Formula, Derives (PM_4_01 (disj p q) (imp (imp p q) q))",*2.62 *2.68,proved,
+*5.3,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p.q .⊃. r :≡: p.q .⊃. p.r,PM_5_3,"∀ p q r : Formula, Derives (PM_4_01 (imp (PM_3_01 p q) r) (imp (PM_3_01 p q) (PM_3_01 p r)))",*2.02 *2.04 *2.05,proved,
+*5.31,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. r . p⊃q :⊃: p .⊃. q.r,PM_5_31,"∀ p q r : Formula, Derives (imp (PM_3_01 r (imp p q)) (imp p (PM_3_01 q r)))",*2.02 *2.04,proved,
+*5.32,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p .⊃. q≡r :≡: p.q .≡. p.r,PM_5_32,"∀ p q r : Formula, Derives (PM_4_01 (imp p (PM_4_01 q r)) (PM_4_01 (PM_3_01 p q) (PM_3_01 p r)))",*3.3 *3.31 *4.76 *5.3,proved,
+*5.33,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p . q⊃r .≡: p : p.q .⊃. r,PM_5_33,"∀ p q r : Formula, Derives (PM_4_01 (PM_3_01 p (imp q r)) (PM_3_01 p (imp (PM_3_01 p q) r)))",*4.73 *4.84 *5.32,proved,
+*5.35,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p⊃q . p⊃r .⊃: p .⊃. q≡r,PM_5_35,"∀ p q r : Formula, Derives (imp (PM_3_01 (imp p q) (imp p r)) (imp p (PM_4_01 q r)))",*2.04 *5.1,proved,
+*5.36,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢: p . p≡q .≡. q . p≡q,PM_5_36,"∀ p q : Formula, Derives (PM_4_01 (PM_3_01 p (PM_4_01 p q)) (PM_3_01 q (PM_4_01 p q)))",*3.35 *4.38,proved,
+*5.4,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p .⊃. p⊃q :≡. p⊃q,PM_5_4,"∀ p q : Formula, Derives (PM_4_01 (imp p (imp p q)) (imp p q))",*2.02 *2.43,proved,
+*5.41,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p⊃q .⊃. p⊃r :≡: p .⊃. q⊃r,PM_5_41,"∀ p q r : Formula, Derives (PM_4_01 (imp (imp p q) (imp p r)) (imp p (imp q r)))",*2.77 *2.86,proved,
+*5.42,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:: p .⊃. q⊃r :≡:. p .⊃: q .⊃. p.r,PM_5_42,"∀ p q r : Formula, Derives (PM_4_01 (imp p (imp q r)) (imp p (imp q (PM_3_01 p r))))",*4.87 *5.3,proved,
+*5.44,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:: p⊃q .⊃:. p⊃r .≡: p .⊃. q.r,PM_5_44,"∀ p q r : Formula, Derives (imp (imp p q) (PM_4_01 (imp p r) (imp p (PM_3_01 q r))))",*4.76 *5.3 *5.32,proved,
+*5.5,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p .⊃: p⊃q .≡. q,PM_5_5,"∀ p q : Formula, Derives (imp p (PM_4_01 (imp p q) q))",*2.02 *3.3 *3.35,proved,
+*5.501,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p .⊃: q .≡. p≡q,PM_5_501,"∀ p q : Formula, Derives (imp p (PM_4_01 q (PM_4_01 p q)))",*3.3 *3.35 *5.1,proved,Three-digit insertion number
+*5.53,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p∨q∨r .⊃. s :≡: p⊃s . q⊃s . r⊃s,PM_5_53,"∀ p q r s : Formula, Derives (PM_4_01 (imp (disj (disj p q) r) s) (PM_4_34 (imp p s) (imp q s) (imp r s)))",*4.77,proved,
+*5.54,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p.q .≡. p :∨: p.q .≡. q,PM_5_54,"∀ p q : Formula, Derives (disj (PM_4_01 (PM_3_01 p q) p) (PM_4_01 (PM_3_01 p q) q))",*2.03 *4.44 *4.73 *5.1,proved,
+*5.55,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p∨q .≡. p :∨: p∨q .≡. q,PM_5_55,"∀ p q : Formula, Derives (disj (PM_4_01 (disj p q) p) (PM_4_01 (disj p q) q))",*1.3 *4.74 *5.1,proved,
+*5.6,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p.∼q .⊃. r :≡: p .⊃. q∨r,PM_5_6,"∀ p q r : Formula, Derives (PM_4_01 (imp (PM_3_01 p (neg q)) r) (imp p (disj q r)))",*4.64 *4.85 *4.87,proved,
+*5.61,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢: p∨q . ∼q .≡. p.∼q,PM_5_61,"∀ p q : Formula, Derives (PM_4_01 (PM_3_01 (disj p q) (neg q)) (PM_3_01 p (neg q)))",*4.74 *5.32,proved,
+*5.62,I,I,A,*5,Miscellaneous Propositions,128,130,125,theorem,,⊢:. p.q .∨. ∼q :≡. p∨∼q,PM_5_62,"∀ p q : Formula, Derives (PM_4_01 (disj (PM_3_01 p q) (neg q)) (disj p (neg q)))",*4.7,proved,
+*5.63,I,I,A,*5,Miscellaneous Propositions,128,131,125,theorem,,⊢:. p∨q .≡: p .∨. ∼p.q,PM_5_63,"∀ p q : Formula, Derives (PM_4_01 (disj p q) (disj p (PM_3_01 (neg p) q)))",*5.62,proved,
+*5.7,I,I,A,*5,Miscellaneous Propositions,128,131,125,theorem,,⊢:. p∨r .≡. q∨r :≡: r .∨. p≡q,PM_5_7,"∀ p q r : Formula, Derives (PM_4_01 (PM_4_01 (disj p r) (disj q r)) (disj r (PM_4_01 p q)))",*1.3 *4.37 *4.74 *5.1,proved,
+*5.71,I,I,A,*5,Miscellaneous Propositions,128,131,125,theorem,,⊢:. q⊃∼r .⊃: p∨q . r .≡. p.r,PM_5_71,"∀ p q r : Formula, Derives (imp (imp q (neg r)) (PM_4_01 (PM_3_01 (disj p q) r) (PM_3_01 p r)))",*1.11 *4.4 *4.22 *4.51 *4.62 *4.74,proved,
+*5.74,I,I,A,*5,Miscellaneous Propositions,128,131,126,theorem,,⊢:. p .⊃. q≡r :≡: p⊃q .≡. p⊃r,PM_5_74,"∀ p q r : Formula, Derives (PM_4_01 (imp p (PM_4_01 q r)) (PM_4_01 (imp p q) (imp p r)))",*4.22 *4.38 *4.76 *5.41,proved,
+*5.75,I,I,A,*5,Miscellaneous Propositions,128,131,126,theorem,,⊢:. r⊃∼q : p .≡. q∨r :⊃: p.∼q .≡. r,PM_5_75,"∀ p q r : Formula, Derives (imp (PM_3_01 (imp r (neg q)) (PM_4_01 p (disj q r))) (PM_4_01 (PM_3_01 p (neg q)) r))",*1.11 *2.04 *3.26 *3.27 *4.77 *5.6,proved,

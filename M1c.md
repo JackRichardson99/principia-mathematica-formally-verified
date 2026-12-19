@@ -21,4 +21,4 @@ Both whole formulas are valid. Their final consequents differ when p and r are t
 
 ## Audit
 
-Run bash verify.sh in a clean Linux checkout. The comparator covers seven declarations including the control and variant. Only five count toward the historical ledger. The syntax and proof constructors remain explicit. Substitution and classical soundness now cover Assoc. The identity proof still uses its original rules. Independent historical review is pending. ChatGPT assisted with reconstruction, code and documentation.
+Run bash verify.sh in a clean Linux checkout. When this note was written the comparator covered seven declarations, including the control and variant, of which five counted toward the historical ledger. It now covers 69 theorem targets and the definition ∗2·33; 67 of the targets count toward the ledger. See [comparator.json](comparator.json). The syntax and proof constructors remain explicit. Substitution and classical soundness now cover Assoc. The identity proof still uses its original rules. Independent historical review is pending. ChatGPT assisted with reconstruction, code and documentation.

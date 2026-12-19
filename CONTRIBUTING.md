@@ -24,7 +24,7 @@ Contributor, reviewer and AI assistance
 - Keep the original reading available when a correction changes the formula. Cite any earlier report and identify affected downstream proofs.
 - Use the [method](METHOD.md) to distinguish source review from proof verification. A transcription alone can be a complete contribution.
 - For Lean work, include the toolchain, exact check command, revision and axiom report. State which declarations were actually checked. Explain any modern proof that differs from the historical demonstration.
-- Disclose the role of AI tools. Include only material you have permission to contribute.
+- Disclose the role of AI tools. Include only material you have permission to contribute. By submitting, you agree that code is contributed under Apache-2.0 and editorial material under CC BY 4.0, as set out in [NOTICE](NOTICE).
 
 ## First open cases
 

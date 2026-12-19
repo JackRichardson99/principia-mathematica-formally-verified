@@ -1,0 +1,92 @@
+# ∗5 · Miscellaneous propositions
+
+**Volume I, Section A · Chapter report · 18 December 2026 · Status: machine-checked, not yet historically collated**
+
+All 38 theorem entries of ∗5 (pp. 128–131) now have Lean derivations in the elementary calculus. With ∗1–∗4, Section A, the theory of deduction, stands at **189 of 189 theorem entries (100%)**. ∗5 has no definitions of its own.
+
+## What was and was not checked
+
+- **Machine verification.** `bash verify.sh` passed locally on `leanprover/lean4:v4.35.0`. Lean, Nanoda and Con-Ron accepted all 191 theorem targets and six definitions, every ∗5 result reports no axioms, and both changed-conclusion controls were rejected. Consult the GitHub Actions run for this revision as the evidence of record.
+- **Statements.** Each statement is the ledger's `statement_pm` with scope dots replaced by grouping, as in ∗3 and ∗4. In ∗5·53 the triple disjunction is grouped to the left, following ∗2·33, and the triple product follows ∗4·34. The ledger's `lean_statement` column records each statement.
+- **Proofs.** The proofs were reconstructed from the printed statements and the PM-MATS citation lists in the ledger. **The page images of pp. 128–131 were not consulted.** Classifications compare the Lean references with the printed citations; they are not a line-by-line collation.
+
+## Change to the negative control
+
+`verify.sh` used to restate ∗2·86 as p ⊃ p and check that the comparator rejects it. ∗5·41 depends on ∗2·86, so that mutated solution no longer compiled. The control now restates whichever theorem is last in `Challenge.lean`, found when the script runs. Nothing can depend on the last theorem, so the control keeps working as chapters are added. For this revision it is ∗5·75.
+
+## Derived rules
+
+The rules of [CHAPTER-4.md](CHAPTER-4.md) are reused. ∗5 adds six, again proved and not assumed, none a comparator target.
+
+| Rule | What it does | Built from |
+| --- | --- | --- |
+| `etrans`, `esymm` | chain two equivalences; turn one round | ∗4·22, ∗4·21 |
+| `conjCongr` | replace both factors of a product by equivalents | ∗3·47 each way |
+| `cases` | from a ⊃ c and b ⊃ c, infer a ∨ b ⊃ c | ∗3·03 and ∗3·44 |
+| `chain` | Syll under a hypothesis | ∗2·83 |
+| `mpUnder` | detachment under a hypothesis | ∗2·77 |
+
+## How to read the classifications
+
+The categories and the meaning of **cited** are those of [CHAPTER-4.md](CHAPTER-4.md). **Variant** marks a proof that uses an equivalent form of a printed citation: in ∗5·42 and ∗5·6, Exp and Imp (∗3·3, ∗3·31) stand in for ∗4·87, which combines them. **Reconstruction** marks a different route. ∗5 has more of these than ∗4, 13 of 38. The printed proofs of ∗5 often cite a chain of ∗4 equivalences or an earlier ∗5 result, where the Lean proof argues under a hypothesis directly. These routes remain to be checked against the scans.
+
+## Proposition register
+
+Pages are 1910. *Lean references* include the numbered propositions behind each derived rule a proof uses. ∗1·01, ∗1·11, ∗3·01 and ∗4·01 are left out of both reference columns. The column is computed by `scripts/lean_refs.py`, and `Tests/test_lean_refs.py` fails if it drifts from the proofs.
+
+| Entry | Page | Name | Printed statement | Lean references | Printed citations (PM-MATS) | Classification |
+| --- | ---: | --- | --- | --- | --- | --- |
+| ∗5·1 | 129 |  | `⊢: p.q .⊃. p≡q` | ∗2·05, ∗3·03, ∗3·22, ∗3·4, ∗3·43 | ∗3·22, ∗3·4 | Cited |
+| ∗5·11 | 129 |  | `⊢: p⊃q .∨. ∼p⊃q` | ∗2·5, ∗2·54 | ∗2·5, ∗2·54 | Cited |
+| ∗5·12 | 129 |  | `⊢: p⊃q .∨. p⊃∼q` | ∗2·51, ∗2·54 | ∗2·51, ∗2·54 | Cited |
+| ∗5·13 | 129 |  | `⊢: p⊃q .∨. q⊃p` | ∗2·521, ∗2·54 | ∗2·521 | Expanded (∗2·54 turns ∗2·521 into the disjunction) |
+| ∗5·14 | 129 |  | `⊢: p⊃q .∨. q⊃r` | ∗2·02, ∗2·05, ∗2·16, ∗2·21, ∗2·54 | ∗2·02, ∗2·03, ∗2·21 | Variant (Transp in the form ∗2·16, not ∗2·03) |
+| ∗5·15 | 129 |  | `⊢: p≡q .∨. p≡∼q` | ∗1·6, ∗2·05, ∗2·38, ∗2·54, ∗3·03, ∗3·26, ∗3·27, ∗3·44, ∗4·12, ∗4·51, ∗4·61, ∗5·1 | ∗2·54, ∗4·12, ∗4·41, ∗4·61, ∗5·1 | Reconstruction (cases by ∗3·44, not distribution by ∗4·41) |
+| ∗5·16 | 129 |  | `⊢. ∼(p≡q . p≡∼q)` | ∗2·05, ∗2·65, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗4·82, ∗4·83 | ∗2·01, ∗2·04, ∗2·05, ∗2·08, ∗3·26, ∗3·27, ∗3·3, ∗4·51, ∗4·65, ∗4·82 | Reconstruction (∗4·82, ∗4·83 and ∗2·65, not ∗4·51 and ∗4·65) |
+| ∗5·17 | 129 |  | `⊢: p∨q . ∼(p.q) .≡. p≡∼q` | ∗1·4, ∗2·05, ∗2·53, ∗2·54, ∗3·03, ∗4·22, ∗4·3, ∗4·38, ∗4·51 | ∗2·03, ∗4·21, ∗4·38, ∗4·63, ∗4·64 | Reconstruction (∗4·51 and ∗2·53, not ∗4·63, ∗4·64 and ∗2·03) |
+| ∗5·18 | 130 |  | `⊢: p≡q .≡. ∼(p≡∼q)` | ∗1·4, ∗2·14, ∗2·53, ∗3·03, ∗5·15, ∗5·16 | ∗5·15, ∗5·16, ∗5·17 | Reconstruction (from ∗5·15 and ∗5·16 without ∗5·17) |
+| ∗5·19 | 130 |  | `⊢. ∼(p≡∼p)` | ∗3·26, ∗4·2, ∗5·18 | ∗4·2, ∗5·18 | Cited |
+| ∗5·21 | 130 |  | `⊢: ∼p . ∼q .⊃. p≡q` | ∗2·05, ∗3·27, ∗4·11, ∗5·1 | ∗4·11, ∗5·1 | Cited |
+| ∗5·22 | 130 |  | `⊢:. ∼(p≡q) .≡: p.∼q .∨. q.∼p` | ∗3·03, ∗4·22, ∗4·39, ∗4·51, ∗4·61 | ∗4·39, ∗4·51, ∗4·61 | Cited |
+| ∗5·23 | 130 |  | `⊢:. p≡q .≡: p.q .∨. ∼p.∼q` | ∗3·03, ∗3·26, ∗3·27, ∗3·47, ∗4·13, ∗4·2, ∗4·21, ∗4·22, ∗4·3, ∗4·39, ∗5·18, ∗5·22 | ∗4·13, ∗4·36, ∗5·18, ∗5·22 | Variant (∗4·13 and ∗4·3 with ∗4·39 in place of ∗4·36) |
+| ∗5·24 | 130 |  | `⊢:. ∼(p.q .∨. ∼p.∼q) .≡: p.∼q .∨. q.∼p` | ∗3·03, ∗3·26, ∗4·11, ∗4·21, ∗4·22, ∗5·22, ∗5·23 | ∗5·22, ∗5·23 | Expanded (∗4·11 negates both sides of ∗5·23) |
+| ∗5·25 | 130 |  | `⊢:. p∨q .≡: p⊃q .⊃. q` | ∗2·62, ∗2·68, ∗3·03 | ∗2·62, ∗2·68 | Cited |
+| ∗5·3 | 130 |  | `⊢:. p.q .⊃. r :≡: p.q .⊃. p.r` | ∗2·02, ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·27, ∗3·43 | ∗2·02, ∗2·04, ∗2·05 | Reconstruction (Comp and Simp, not ∗2·04) |
+| ∗5·31 | 130 |  | `⊢:. r . p⊃q :⊃: p .⊃. q.r` | ∗2·05, ∗3·21, ∗3·31 | ∗2·02, ∗2·04 | Reconstruction (∗3·21 and Imp, not ∗2·04) |
+| ∗5·32 | 130 |  | `⊢:. p .⊃. q≡r :≡: p.q .≡. p.r` | ∗3·03, ∗3·26, ∗3·3, ∗3·31, ∗4·21, ∗4·22, ∗4·38, ∗4·76, ∗5·3 | ∗3·3, ∗3·31, ∗4·76, ∗5·3 | Expanded (∗4·38 combines the two converted factors) |
+| ∗5·33 | 130 |  | `⊢:. p . q⊃r .≡: p : p.q .⊃. r` | ∗2·02, ∗2·05, ∗3·03, ∗3·2, ∗3·26, ∗3·27, ∗3·43, ∗4·84, ∗5·32 | ∗4·73, ∗4·84, ∗5·32 | Variant (q ≡ p.q under p from ∗3·2 and ∗3·27, not ∗4·73) |
+| ∗5·35 | 130 |  | `⊢:. p⊃q . p⊃r .⊃: p .⊃. q≡r` | ∗2·05, ∗3·43, ∗5·1 | ∗2·04, ∗5·1 | Reconstruction (Comp, not ∗2·04) |
+| ∗5·36 | 130 |  | `⊢: p . p≡q .≡. q . p≡q` | ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·27, ∗3·35, ∗3·43, ∗3·47 | ∗3·35, ∗4·38 | Reconstruction (Simp and Ass directly, not ∗4·38) |
+| ∗5·4 | 130 |  | `⊢:. p .⊃. p⊃q :≡. p⊃q` | ∗2·02, ∗2·43, ∗3·03 | ∗2·02, ∗2·43 | Cited |
+| ∗5·41 | 130 |  | `⊢:. p⊃q .⊃. p⊃r :≡: p .⊃. q⊃r` | ∗2·77, ∗2·86, ∗3·03 | ∗2·77, ∗2·86 | Cited |
+| ∗5·42 | 130 |  | `⊢:: p .⊃. q⊃r :≡:. p .⊃: q .⊃. p.r` | ∗3·03, ∗3·3, ∗3·31, ∗4·22, ∗5·3 | ∗4·87, ∗5·3 | Variant (∗3·3 and ∗3·31 in place of ∗4·87) |
+| ∗5·44 | 130 |  | `⊢:: p⊃q .⊃:. p⊃r .≡: p .⊃. q.r` | ∗2·02, ∗2·05, ∗3·03, ∗3·27, ∗3·3, ∗3·43 | ∗4·76, ∗5·3, ∗5·32 | Reconstruction (Comp and Exp directly, not ∗4·76, ∗5·3, ∗5·32) |
+| ∗5·5 | 130 |  | `⊢:. p .⊃: p⊃q .≡. q` | ∗2·02, ∗3·03, ∗3·3, ∗3·35, ∗3·43 | ∗2·02, ∗3·3, ∗3·35 | Cited |
+| ∗5·501 | 130 |  | `⊢:. p .⊃: q .≡. p≡q` | ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·3, ∗3·35, ∗3·43, ∗3·47, ∗5·1 | ∗3·3, ∗3·35, ∗5·1 | Expanded (Simp before ∗3·35) |
+| ∗5·53 | 130 |  | `⊢:. p∨q∨r .⊃. s :≡: p⊃s . q⊃s . r⊃s` | ∗3·03, ∗3·26, ∗3·27, ∗3·47, ∗4·2, ∗4·21, ∗4·22, ∗4·77 | ∗4·77 | Expanded (replacement inside the product spelled out) |
+| ∗5·54 | 130 |  | `⊢:. p.q .≡. p :∨: p.q .≡. q` | ∗1·6, ∗2·05, ∗2·38, ∗3·26, ∗3·3, ∗4·21, ∗4·22, ∗4·3, ∗4·71, ∗5·13 | ∗2·03, ∗4·44, ∗4·73, ∗5·1 | Reconstruction (∗5·13 and ∗4·71, not ∗4·73 and ∗4·44) |
+| ∗5·55 | 130 |  | `⊢:. p∨q .≡. p :∨: p∨q .≡. q` | ∗1·3, ∗1·4, ∗1·6, ∗2·02, ∗2·05, ∗2·08, ∗2·38, ∗2·54, ∗3·03, ∗3·26, ∗3·43, ∗4·21, ∗4·22, ∗4·31, ∗4·74, ∗5·1 | ∗1·3, ∗4·74, ∗5·1 | Expanded (∗2·54, ∗4·21, ∗4·22 and ∗4·31 adjust the cases) |
+| ∗5·6 | 130 |  | `⊢:. p.∼q .⊃. r :≡: p .⊃. q∨r` | ∗3·03, ∗3·3, ∗3·31, ∗4·22, ∗4·64, ∗4·85 | ∗4·64, ∗4·85, ∗4·87 | Variant (∗3·3 and ∗3·31 in place of ∗4·87) |
+| ∗5·61 | 130 |  | `⊢: p∨q . ∼q .≡. p.∼q` | ∗2·02, ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·43, ∗4·21, ∗4·22, ∗4·3, ∗4·31, ∗4·74, ∗5·32 | ∗4·74, ∗5·32 | Expanded (∗4·22, ∗4·31 and ∗4·3 adjust and reorder) |
+| ∗5·62 | 130 |  | `⊢:. p.q .∨. ∼q :≡. p∨∼q` | ∗1·4, ∗1·6, ∗2·05, ∗2·08, ∗2·38, ∗3·03, ∗3·22, ∗3·26, ∗4·7 | ∗4·7 | Expanded (Perm and ∗3·22 added for the converse) |
+| ∗5·63 | 131 |  | `⊢:. p∨q .≡: p .∨. ∼p.q` | ∗1·6, ∗2·05, ∗2·38, ∗3·03, ∗3·26, ∗3·27, ∗4·13, ∗4·2, ∗4·21, ∗4·22, ∗4·3, ∗4·31, ∗5·62 | ∗5·62 | Expanded (∗4·13, ∗4·3 and ∗4·31 replace equivalents) |
+| ∗5·7 | 131 |  | `⊢:. p∨r .≡. q∨r :≡: r .∨. p≡q` | ∗1·3, ∗2·02, ∗2·04, ∗2·05, ∗2·2, ∗2·54, ∗2·56, ∗2·83, ∗3·03, ∗3·26, ∗3·27, ∗3·3, ∗3·43, ∗3·44, ∗4·37, ∗5·1 | ∗1·3, ∗4·37, ∗4·74, ∗5·1 | Reconstruction (Syll under the hypothesis and ∗4·37, not ∗4·74) |
+| ∗5·71 | 131 |  | `⊢:. q⊃∼r .⊃: p∨q . r .≡. p.r` | ∗2·02, ∗2·03, ∗2·05, ∗2·08, ∗2·2, ∗2·56, ∗2·77, ∗3·03, ∗3·26, ∗3·27, ∗3·3, ∗3·43, ∗3·47 | ∗4·22, ∗4·4, ∗4·51, ∗4·62, ∗4·74 | Reconstruction (Transp and ∗2·56 under the hypothesis, not ∗4·4, ∗4·62 and ∗4·74) |
+| ∗5·74 | 131 |  | `⊢:. p .⊃. q≡r :≡: p⊃q .≡. p⊃r` | ∗3·03, ∗3·26, ∗4·21, ∗4·22, ∗4·38, ∗4·76, ∗5·41 | ∗4·22, ∗4·38, ∗4·76, ∗5·41 | Cited |
+| ∗5·75 | 131 |  | `⊢:. r⊃∼q : p .≡. q∨r :⊃: p.∼q .≡. r` | ∗1·3, ∗2·02, ∗2·05, ∗2·53, ∗2·83, ∗3·03, ∗3·26, ∗3·27, ∗3·31, ∗3·43 | ∗2·04, ∗3·26, ∗3·27, ∗4·77, ∗5·6 | Reconstruction (∗2·53, Imp, Add and Comp, not ∗4·77 and ∗5·6) |
+
+**Summary.** 11 cited, 9 expanded, 5 variant, 13 reconstruction.
+
+## Notes on particular entries
+
+- **∗5·16 and ∗5·19.** Both state an impossibility. ∗5·16 is proved by showing that its hypothesis implies both p and ∼p, then ∗2·65.
+- **∗5·53.** The printed `p∨q∨r` is read as (p ∨ q) ∨ r by ∗2·33, and `p⊃s . q⊃s . r⊃s` as the triple product of ∗4·34. A reviewer should confirm both readings against the scan.
+- **∗5·75.** Its statement has two scope levels (`:` and `:⊃:`). It is read as (r ⊃ ∼q) . (p ≡ q ∨ r), all implying p.∼q ≡ r.
+
+## Follow-up
+
+- [ ] Collate pp. 128–131 of the 1910 edition and the matching pages of the second edition, starting with the 13 reconstructions.
+- [ ] Reconstruct the printed routes, which run through ∗4·74, ∗4·77, ∗4·87 and earlier ∗5 results.
+- [ ] Independent review. The chapter is tracked in [issue #7](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/7).
+
+**AI assistance.** Claude (Claude Code) wrote the proofs, the derived rules and this report at Jack Richardson's request.

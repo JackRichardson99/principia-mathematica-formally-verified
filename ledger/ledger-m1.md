@@ -61,6 +61,13 @@ deps_pm, status, errata`
   all 189 theorems have deps (560 citation edges), the 17 definitions /
   primitives / rules have none, no self- or forward-citations, no deps
   outside *1–*5, and PM names match our transcription throughout.
+  **This column records the printed citations, not the Lean proof terms.**
+  The Lean derivations routinely use more: ∗2·05 or ∗2·06 wherever the
+  authors compose implications by an unnumbered Syll, ∗2·31 and ∗2·32 to
+  regroup the three-term disjunctions of ∗2·33, and sometimes Perm or an
+  intermediate lemma that a demonstration leaves implicit. The distinct
+  references actually used by each Lean proof are listed in the "Direct
+  references" column of the [∗2 chapter report](../CHAPTER-2.md).
 - `page`: 1910 printed page of the formal statement/definition/rule in the
   body (not the chapter-summary listing), pinned 2026-12-16 — see below.
 - `page_pm_mats`: PM-MATS page numbers, which track the reset
