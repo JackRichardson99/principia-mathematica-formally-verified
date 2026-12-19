@@ -52,7 +52,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗5·24 | 130 |  | `⊢:. ∼(p.q .∨. ∼p.∼q) .≡: p.∼q .∨. q.∼p` | ∗3·03, ∗3·26, ∗4·11, ∗4·21, ∗4·22, ∗5·22, ∗5·23 | ∗5·22, ∗5·23 | Expanded (∗4·11 negates both sides of ∗5·23) |
 | ∗5·25 | 130 |  | `⊢:. p∨q .≡: p⊃q .⊃. q` | ∗2·62, ∗2·68, ∗3·03 | ∗2·62, ∗2·68 | Cited |
 | ∗5·3 | 130 |  | `⊢:. p.q .⊃. r :≡: p.q .⊃. p.r` | ∗2·02, ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·27, ∗3·43 | ∗2·02, ∗2·04, ∗2·05 | Reconstruction (Comp and Simp, not ∗2·04) |
-| ∗5·31 | 130 |  | `⊢:. r . p⊃q :⊃: p .⊃. q.r` | ∗2·05, ∗3·21, ∗3·31 | ∗2·02, ∗2·04 | Reconstruction (∗3·21 and Imp, not ∗2·04) |
+| ∗5·31 | 130 |  | `⊢:. r . p⊃q :⊃: p .⊃. q.r` | ∗2·02, ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43 | ∗2·02, ∗2·04 | Reconstruction (Simp and Comp as on p. 130, using ∗3·43 for Comp where the index lists ∗2·04) |
 | ∗5·32 | 130 |  | `⊢:. p .⊃. q≡r :≡: p.q .≡. p.r` | ∗3·03, ∗3·26, ∗3·3, ∗3·31, ∗4·21, ∗4·22, ∗4·38, ∗4·76, ∗5·3 | ∗3·3, ∗3·31, ∗4·76, ∗5·3 | Expanded (∗4·38 combines the two converted factors) |
 | ∗5·33 | 130 |  | `⊢:. p . q⊃r .≡: p : p.q .⊃. r` | ∗2·02, ∗2·05, ∗3·03, ∗3·2, ∗3·26, ∗3·27, ∗3·43, ∗4·84, ∗5·32 | ∗4·73, ∗4·84, ∗5·32 | Variant (q ≡ p.q under p from ∗3·2 and ∗3·27, not ∗4·73) |
 | ∗5·35 | 130 |  | `⊢:. p⊃q . p⊃r .⊃: p .⊃. q≡r` | ∗2·05, ∗3·43, ∗5·1 | ∗2·04, ∗5·1 | Reconstruction (Comp, not ∗2·04) |
@@ -73,7 +73,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗5·7 | 131 |  | `⊢:. p∨r .≡. q∨r :≡: r .∨. p≡q` | ∗1·3, ∗2·02, ∗2·04, ∗2·05, ∗2·2, ∗2·54, ∗2·56, ∗2·83, ∗3·03, ∗3·26, ∗3·27, ∗3·3, ∗3·43, ∗3·44, ∗4·37, ∗5·1 | ∗1·3, ∗4·37, ∗4·74, ∗5·1 | Reconstruction (Syll under the hypothesis and ∗4·37, not ∗4·74) |
 | ∗5·71 | 131 |  | `⊢:. q⊃∼r .⊃: p∨q . r .≡. p.r` | ∗2·02, ∗2·03, ∗2·05, ∗2·08, ∗2·2, ∗2·56, ∗2·77, ∗3·03, ∗3·26, ∗3·27, ∗3·3, ∗3·43, ∗3·47 | ∗4·22, ∗4·4, ∗4·51, ∗4·62, ∗4·74 | Reconstruction (Transp and ∗2·56 under the hypothesis, not ∗4·4, ∗4·62 and ∗4·74) |
 | ∗5·74 | 131 |  | `⊢:. p .⊃. q≡r :≡: p⊃q .≡. p⊃r` | ∗3·03, ∗3·26, ∗4·21, ∗4·22, ∗4·38, ∗4·76, ∗5·41 | ∗4·22, ∗4·38, ∗4·76, ∗5·41 | Cited |
-| ∗5·75 | 131 |  | `⊢:. r⊃∼q : p .≡. q∨r :⊃: p.∼q .≡. r` | ∗1·3, ∗2·02, ∗2·05, ∗2·53, ∗2·83, ∗3·03, ∗3·26, ∗3·27, ∗3·31, ∗3·43 | ∗2·04, ∗3·26, ∗3·27, ∗4·77, ∗5·6 | Reconstruction (∗2·53, Imp, Add and Comp, not ∗4·77 and ∗5·6) |
+| ∗5·75 | 131 |  | `⊢:. r⊃∼q : p .≡. q∨r :⊃: p.∼q .≡. r` | ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗4·77, ∗5·6 | ∗2·04, ∗3·26, ∗3·27, ∗4·77, ∗5·6 | Reconstruction (four printed steps using ∗5·6 and ∗4·77, resolving Comp as ∗3·43 where the index lists ∗2·04) |
 
 **Summary.** 11 cited, 9 expanded, 5 variant, 13 reconstruction.
 
