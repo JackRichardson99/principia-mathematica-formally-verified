@@ -1,6 +1,6 @@
 # ∗5 · Miscellaneous propositions
 
-**Volume I, Section A · Chapter report · 18 December 2026 · Status: machine-checked, not yet historically collated**
+**Volume I, Section A · Chapter report · 18 December 2026 · Status: partial first-edition collation · independent review pending**
 
 All 38 theorem entries of ∗5 (pp. 128–131) now have Lean derivations in the elementary calculus. With ∗1–∗4, Section A, the theory of deduction, stands at **189 of 189 theorem entries (100%)**. ∗5 has no definitions of its own.
 
@@ -8,7 +8,7 @@ All 38 theorem entries of ∗5 (pp. 128–131) now have Lean derivations in the 
 
 - **Machine verification.** `bash verify.sh` passed locally on `leanprover/lean4:v4.35.0`. Lean, Nanoda and Con-Ron accepted all 191 theorem targets and six definitions, every ∗5 result reports no axioms, and both changed-conclusion controls were rejected. Consult the GitHub Actions run for this revision as the evidence of record.
 - **Statements.** Each statement is the ledger's `statement_pm` with scope dots replaced by grouping, as in ∗3 and ∗4. In ∗5·53 the triple disjunction is grouped to the left, following ∗2·33, and the triple product follows ∗4·34. The ledger's `lean_statement` column records each statement.
-- **Proofs.** The proofs were reconstructed from the printed statements and the PM-MATS citation lists in the ledger. **The page images of pp. 128–131 were not consulted.** Classifications compare the Lean references with the printed citations; they are not a line-by-line collation.
+- **Proofs.** The initial reconstruction used the ledger and PM-MATS index. The [subsequent facsimile review](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d9d47e5f597d5d269e31acf090415df140668f0c/VOLUME-I-TRACKER.md#chapters-4-and-5-facsimile-review) compared eighteen priority routes on pp. 129–131. The revised ∗5·31 and ∗5·75 read Comp as composition (∗3·43, p. 115). Comm denotes ∗2·04 on p. 103. The table retains the original index categories for comparison. Numerical disagreement with the index alone does not establish a departure from the printed proof.
 
 ## Change to the negative control
 
