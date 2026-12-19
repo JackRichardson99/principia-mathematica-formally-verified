@@ -12,7 +12,7 @@ The denominator covers Section A alone. The other 17 of its 206 entries comprise
 
 ## M1-R · Review before merging
 
-**First reading complete for 121 classified routes plus the ∗3·03 pilot.** The [84-entry comparison](SECTION-A-COLLATION.md) complements the 37 priority readings below. The [second-edition record](SECTION-A-COLLATION.md#second-edition-collation-record) separates OCR evidence from unresolved visual checks. The first-edition proof of ∗3·24 cites ∗3·14 after ∗2·11. The revised Lean term now follows both substitutions.
+**First reading complete for 121 classified routes plus the ∗3·03 pilot.** The [84-entry comparison](SECTION-A-COLLATION.md) complements the 37 priority readings below. The [second-edition record](SECTION-A-COLLATION.md#second-edition-collation-record) confirms E-001 through E-003 in the 1963 printing and preserves the earlier OCR notes. The first-edition proof of ∗3·24 cites ∗3·14 after ∗2·11. The revised Lean term now follows both substitutions.
 
 [Candidate close report](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/SECTION-A.md) · [Ledger](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/ledger/ledger-m1.csv) · [Solution](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Solution.lean) · [Challenge](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Challenge.lean)
 
@@ -86,7 +86,7 @@ These 24 reconstructions and 13 variants have priority. The other 64 cited and 2
 
 ### First-edition source checks
 
-The page links include both the scan and the transcription. Checked items record a first image comparison. Independent review and second-edition collation remain open.
+The page links include both the scan and the transcription. Checked items record a first image comparison. Independent review and full second-edition collation remain open.
 
 - [x] First-edition pilot image inspected. See the Chapter 3 facsimile review above for E-003 and the remaining scope question.
 - [x] [p. 127](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/149) · ∗4·87. The four expressions are separated by three equivalences. Exp, Comm and Imp support the adjacent-pair reading. [∗4·02 on p. 122](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/144) defines the three-term case. Applying it to a four-term chain is an editorial extension.
@@ -94,7 +94,7 @@ The page links include both the scan and the transcription. Checked items record
 - [x] [p. 131](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/153) · ∗5·75. The separate projections in lines (2) and (3) identify the common hypothesis as (r → ¬q) ∧ (p ↔ (q ∨ r)). Lines (1) and (4) establish the two directions of (p ∧ ¬q) ↔ r.
 - [x] [1910 p. 113](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/135) confirms ∗2·38 in ∗2·8. The index omits the citation.
 - [ ] Review ∗2·15 and ∗2·67 in print order, confirm ∗2·33 and audit ∗1 dispositions.
-- [ ] Collate the second edition, including printed pp. 100, 102, 107 and 108, and reconcile the printed errata with the ledger.
+- [ ] [Independent review] Recheck the selected 1963 readings on pp. 99–100, 102, 107–108 and 111 and reconcile the printed errata with the ledger.
 - [ ] Before promotion, record the reviewer’s decisions, reconcile the ledger and rerun CI on the final revision. Update public counts only after merge.
 
 ## What the evidence establishes
@@ -129,7 +129,7 @@ The [chapter register](https://github.com/JackRichardson99/principia-mathematica
 
 | Distinction | Editorial decision |
 |---|---|
-| 1910 text and later witnesses | Use the [first edition](https://hdl.handle.net/2027/mdp.39015002922881) as the historical target. Preserve printed symbols, OCR, normalized formula and second-edition reading separately. For ∗2·52, substitution in ∗2·49 supports ¬p ⊃ ¬q. The unclear glyph still needs visual confirmation. |
+| 1910 text and later witnesses | Use the [first edition](https://hdl.handle.net/2027/mdp.39015002922881) as the historical target. Preserve printed symbols, OCR, normalized formula and second-edition reading separately. For ∗2·52, substitution in ∗2·49 supports ¬p ⊃ ¬q. The 1963 second-edition image on p. 107 confirms the final ¬q. |
 | Assertion and truth | Formula represents syntax. Derives records which historical rules establish a formula. The separate holds interpretation evaluates it in Lean Prop. A semantic proof alone leaves the historical route open. |
 | Implication and grouping | PM defines p ⊃ q by ¬p ∨ q. Lean’s function arrow has a different role. Expand punctuation into an explicit syntax tree before comparing formulas. |
 | Types and assumptions | At ∗9 record admissible types and orders. At ∗12 expose reducibility explicitly. Track infinity and choice separately, including the formulations at ∗88. A proof using an assumption establishes sufficiency. Necessity needs a separate argument. |
