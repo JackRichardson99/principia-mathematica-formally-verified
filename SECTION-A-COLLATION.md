@@ -1,6 +1,6 @@
 # Volume I · A comparison of 84 demonstrations in ∗3–∗5
 
-**First-edition route review · second-edition OCR concordance · independent review open**
+**First-edition route review · selected second-edition image checks · independent review open**
 
 The question here is whether the candidate follows the authors’ stated route. The book often supplies only a bracket of citations. Agreement with that bracket does not establish a unique sequence of inferences.
 
@@ -21,7 +21,7 @@ This AI-assisted reading covers the 64 entries labelled *cited* and 20 labelled 
 
 ## Reading the tables
 
-Each proposition links to its declaration in [the candidate at 8f683d4](https://github.com/JackRichardson99/principia-mathematica-formally-verified/tree/8f683d4e52b237359f7680a09a2bae88f39e6e0a). The first page link opens the 1910 image and transcription. The middle column gives the second-edition printed page and the 1-based PDF page of `Principia_Mathematica_vol1.pdf`. These are **locators**. The second witness was available as OCR only. The cue column abbreviates the printed route, omitting substitutions and routine detachment where appropriate. The last column compares the corresponding Lean term. Original index classifications are retained for traceability.
+Each proposition links to its declaration in [the candidate at 8f683d4](https://github.com/JackRichardson99/principia-mathematica-formally-verified/tree/8f683d4e52b237359f7680a09a2bae88f39e6e0a). The first page link opens the 1910 image and transcription. The middle column gives the second-edition printed page and the 1-based PDF page of `Principia_Mathematica_vol1.pdf`. These are **locators**. For selected page images see the [second-edition record](#second-edition-collation-record). The cue column abbreviates the printed route, omitting substitutions and routine detachment where appropriate. The last column compares the corresponding Lean term. Original index classifications are retained for traceability.
 
 ## ∗3 · The Logical Product of two Propositions
 
@@ -124,6 +124,28 @@ Each proposition links to its declaration in [the candidate at 8f683d4](https://
 
 ## Second-edition collation record
 
+### Visual comparison of the 1963 printing
+
+The [title page](https://archive.org/details/alfred-north-whitehead-bertrand-russel-principia-mathematica.-1/Alfred%20North%20Whitehead%2C%20Bertrand%20Russel%20-%20Principia%20Mathematica.%201/page/n1/mode/2up) identifies Volume I, second edition, Cambridge University Press, 1963. This separate scan confirms the readings for E-001 through E-003 in that printing. It does not date the corrections or establish the identity of the uploaded PDF. Formulas below use modern notation.
+
+| Printed pages | Passage | Reading from the image |
+|---|---|---|
+| [99–100](https://archive.org/details/alfred-north-whitehead-bertrand-russel-principia-mathematica.-1/Alfred%20North%20Whitehead%2C%20Bertrand%20Russel%20-%20Principia%20Mathematica.%201/page/n143/mode/2up) | ∗2·06 · E-001 | Summary and demonstration agree on (p → q) → ((q → r) → (p → r)). |
+| [101–102](https://archive.org/details/alfred-north-whitehead-bertrand-russel-principia-mathematica.-1/Alfred%20North%20Whitehead%2C%20Bertrand%20Russel%20-%20Principia%20Mathematica.%201/page/n145/mode/2up) | ∗2·15 (p. 102) | The proof uses ∗2·05, ∗2·12, ∗2·03 and ∗2·14 to obtain (¬p → q) → (¬q → p). The final step uses (9) and (11). |
+| [105–106](https://archive.org/details/alfred-north-whitehead-bertrand-russel-principia-mathematica.-1/Alfred%20North%20Whitehead%2C%20Bertrand%20Russel%20-%20Principia%20Mathematica.%201/page/n149/mode/2up) | ∗2·33 | The definition groups the first two disjuncts, (p ∨ q) ∨ r. |
+| [107–108](https://archive.org/details/alfred-north-whitehead-bertrand-russel-principia-mathematica.-1/Alfred%20North%20Whitehead%2C%20Bertrand%20Russel%20-%20Principia%20Mathematica.%201/page/n151/mode/2up) | ∗2·52 · E-002 and ∗2·8 | The final q bears a negation in ¬(p → q) → (¬p → ¬q). The proof cites ∗2·49. On p. 108 ∗2·8 explicitly cites ∗2·38 after ∗2·53 and Perm. |
+| [111–112](https://archive.org/details/alfred-north-whitehead-bertrand-russel-principia-mathematica.-1/Alfred%20North%20Whitehead%2C%20Bertrand%20Russel%20-%20Principia%20Mathematica.%201/page/n155/mode/2up) | ∗3·03 · E-003 and ∗3·24 | Line (3) cites ∗3·01, resolving the 1910 self-reference. ∗3·24 uses ∗2·11 at ¬p and ∗3·14 with ¬p for q. |
+| [113–114](https://archive.org/details/alfred-north-whitehead-bertrand-russel-principia-mathematica.-1/Alfred%20North%20Whitehead%2C%20Bertrand%20Russel%20-%20Principia%20Mathematica.%201/page/n157/mode/2up) | ∗3·47–48 | ∗3·47 starts from ∗3·26, continues with ∗3·27 and closes with ∗3·03 and ∗2·83. In ∗3·48 the intermediate sums are r ∨ q and s ∨ r before permutation. |
+| [117–118](https://archive.org/details/alfred-north-whitehead-bertrand-russel-principia-mathematica.-1/Alfred%20North%20Whitehead%2C%20Bertrand%20Russel%20-%20Principia%20Mathematica.%201/page/n161/mode/2up) | ∗4·24 and ∗4·34 | ∗4·24 closes with ∗3·2. ∗4·34 explicitly groups (p · q) · r. |
+| [119–120](https://archive.org/details/alfred-north-whitehead-bertrand-russel-principia-mathematica.-1/Alfred%20North%20Whitehead%2C%20Bertrand%20Russel%20-%20Principia%20Mathematica.%201/page/n163/mode/2up) | ∗4·42 and ∗4·5–57 | ∗4·42 closes with ∗4·4. At ∗4·52, ∗4·54 and ∗4·56 the substitutions are respectively ¬q for q, ¬p for p and ¬q for q. |
+| [121–122](https://archive.org/details/alfred-north-whitehead-bertrand-russel-principia-mathematica.-1/Alfred%20North%20Whitehead%2C%20Bertrand%20Russel%20-%20Principia%20Mathematica.%201/page/n165/mode/2up) | ∗4·73 and ∗4·87 | ∗4·73 cites Simp and ∗4·71. ∗4·87 lists Exp, Comm and Imp in that order. |
+| [123–124](https://archive.org/details/alfred-north-whitehead-bertrand-russel-principia-mathematica.-1/Alfred%20North%20Whitehead%2C%20Bertrand%20Russel%20-%20Principia%20Mathematica.%201/page/n167/mode/2up) | ∗5·18 (p. 124) | The substitution under ∗5·17 replaces p with (p ≡ q) and q with (p ≡ ¬q). |
+| [125–126](https://archive.org/details/alfred-north-whitehead-bertrand-russel-principia-mathematica.-1/Alfred%20North%20Whitehead%2C%20Bertrand%20Russel%20-%20Principia%20Mathematica.%201/page/n169/mode/2up) | ∗5·3–35, ∗5·53 and ∗5·75 | ∗5·3, ∗5·31 and ∗5·35 each cite Comp. ∗5·53 cites ∗4·77. ∗5·75 uses Hp in both branches and closes with (1), (4) and Comp. |
+
+### Earlier OCR observations and original checks
+
+The table preserves the questions raised by the initial extraction. The visual readings above supersede those observations where they overlap.
+
 The saved 719-page Volume I file supplies a continuous text extraction for PDF pp. 143–171. The printed page is the PDF page less 45 in this interval. Page numbers in the tables follow the ledger, checked against the sequence of headings and page breaks. Formula positions below are provisional wherever lines were split. No difference in mathematical content is certified from OCR.
 
 | Printed / PDF | Evidence from the second witness | Decision or outstanding check |
@@ -143,4 +165,4 @@ The saved 719-page Volume I file supplies a continuous text extraction for PDF p
 | 125 / 170 | Comp is recognizable at ∗5·31 and ∗5·35. The text at ∗5·3 is noisier. ∗5·53 cites ∗4·77. | Check Comp versus Comm and the triple grouping. ∗5·7 and ∗5·71 have moved onto this page. |
 | 126 / 171 | ∗5·74 and ∗5·75 close the section. The numbered lines of ∗5·75 show ∗5·6, ∗3·27, ∗4·77 and ∗3·26. | Confirm the two hypotheses, the scope of equivalence and the last composition mark. |
 
-**Review boundary.** These notes distinguish text extraction, first-edition image comparison and machine verification. The second-edition scans must still be read visually. Independent reviewers should record the image, reading, and reason for any amendment. No unverified glyph has been used to alter a theorem statement.
+**Review boundary.** These notes distinguish text extraction, first-edition image comparison and machine verification. Independent review and full comparison of scope dots and proof lines remain open. Independent reviewers should record the image, reading, and reason for any amendment. No unverified glyph has been used to alter a theorem statement.
