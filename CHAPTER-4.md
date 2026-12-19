@@ -50,7 +50,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·25 | 123 |  | `⊢: p .≡. p∨p` | ∗1·2, ∗1·3, ∗3·03 | ∗1·2, ∗1·3 | Cited |
 | ∗4·3 | 123 |  | `⊢: p.q .≡. q.p` | ∗3·03, ∗3·22 | ∗3·22 | Cited |
 | ∗4·31 | 123 |  | `⊢: p∨q .≡. q∨p` | ∗1·4, ∗3·03 | ∗1·4 | Cited |
-| ∗4·32 | 123 |  | `⊢: (p.q).r .≡. p.(q.r)` | ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43 | ∗4·11, ∗4·12, ∗4·15, ∗4·22 | Reconstruction (Simp and Comp on each side, not ∗4·11, ∗4·12, ∗4·15) |
+| ∗4·32 | 123 |  | `⊢: (p.q).r .≡. p.(q.r)` | ∗2·03, ∗3·03, ∗3·26, ∗4·11, ∗4·15, ∗4·22 | ∗4·11, ∗4·12, ∗4·15, ∗4·22 | Reconstruction (∗4·15, tacit ∗4·22 and ∗4·11 in print order, with ∗4·12 expanded at implication level by ∗2·03 twice) |
 | ∗4·33 | 123 |  | `⊢: (p∨q)∨r .≡. p∨(q∨r)` | ∗2·31, ∗2·32, ∗3·03 | ∗2·31, ∗2·32 | Cited |
 | ∗4·36 | 124 |  | `⊢:. p≡q .⊃: p.r .≡. q.r` | ∗3·03, ∗3·45, ∗3·47 | ∗3·45, ∗3·47 | Cited |
 | ∗4·37 | 124 |  | `⊢:. p≡q .⊃: p∨r .≡. q∨r` | ∗2·38, ∗3·03, ∗3·47 | ∗1·6, ∗3·47 | Variant (Sum in the form ∗2·38) |
