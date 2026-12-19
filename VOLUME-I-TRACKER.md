@@ -1,23 +1,46 @@
 # Volume I Formalization Tracker
 
-**Section A · 67 of 189 theorems verified (35.45%) · 122 remaining**  
-Last reviewed 18 December 2026. All 67 are in ∗2. Its 68th entry, ∗2·33, is a definition. Volume I as a whole has no audited denominator here.
+**Section A · 18 December 2026**
 
-> **Review update · 18 December 2026** — [PR #10](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/10) reports successful comparator checks for the ∗3 pilot. Independent review remains pending. The figures below reflect the dated Section A snapshot.
+| Evidence | Coverage | Interpretation |
+|---|---:|---|
+| [Merged ledger](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/33ea37a378989e3760b49e7e4c0a46de6fe98949/ledger/ledger-m1.csv) | 67/189 (35.45%) | All 67 numbered theorems of ∗2. ∗2·33 is a definition. |
+| [PR #13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13) · [CI run 83](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50407403189) | 189/189 | The proposed merge passed CI. It adds 26 entries in ∗3, 58 in ∗4 and 38 in ∗5. ∗3·03 is a derived rule counted once. |
+| Independent historical review | Pending | The candidate includes the ∗3 pilot from #10. No separate credit is due for that pilot. |
 
-## Next session · M1f, logical products
+The denominator covers Section A alone. The other 17 of its 206 entries comprise seven definitions, five primitive propositions and five primitive rules. No percentage for Volume I follows from this count.
 
-- [ ] Compare ∗3·01 and ∗3·02 on [1910 printed p. 114](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/136) with the [Section A ledger](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/main/ledger/ledger-m1.csv). Record each entry’s kind, grouping and printed references.
+## M1-R · Review before merging
 
-- [ ] Encode both entries in the historical calculus. Keep formation rules and definitions outside the theorem count.
+[Candidate close report](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/SECTION-A.md) · [Ledger](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/ledger/ledger-m1.csv) · [Solution](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Solution.lean) · [Challenge](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Challenge.lean)
 
-- [ ] Reconstruct ∗3·03 from its printed premises. Record the first missing inference or the checked proof and its direct dependencies.
+**Consistency checks.** At candidate revision `d08019c`, all 189 ledger theorem names occur in the comparator list. The 189 signatures agree with both Lean files after whitespace normalization and conversion of the ∗3·03 premises into named hypotheses. A separate two-valued check evaluated all 1,050 assignments across those entries, interpreting implication materially, product as conjunction and equivalence as equality of truth values. For ∗3·03 it checked preservation of truth from both premises. No counterexample appeared. This test cannot distinguish classically equivalent groupings or establish historical derivability.
 
-- [ ] Run the comparator and negative control. Attach the revision, run link and axiom report before updating coverage.
+**CI evidence.** The [workflow log](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50407403189/job/155524990242) records 16 metadata tests, acceptance by Con-Ron and Nanoda, and rejection of altered conclusions for detachment and ∗5·75. The 191 theorem targets include two controls beyond the historical count. Six definitions are compared separately. This review used the hosted build. No local Lean rebuild was performed.
 
-- [ ] Review the second-edition scans on printed pp. 100, 102, 107 and 108, prioritizing ∗2·06 and ∗2·52.
+### Review queue
 
-**Session estimate · 4–6 hours** within M1. The first deliverable is a source-backed entry for each of the three ∗3 items, even if a proof remains open.
+For each item record the page image, exact grouping, printed citations, corresponding Lean steps, discrepancy and reviewer. Keep a different valid proof classified as a reconstruction unless the original route is established.
+
+| Report | Reconstructions to review first | Variants to review next |
+|---|---|---:|
+| [∗3](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/CHAPTER-3.md) | ∗3·3, ∗3·44, ∗3·45, ∗3·47 | 7 |
+| [∗4](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/CHAPTER-4.md) | ∗4·32, ∗4·38, ∗4·39, ∗4·72, ∗4·73, ∗4·78, ∗4·79 | 1 |
+| [∗5](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/CHAPTER-5.md) | ∗5·15, ∗5·16, ∗5·17, ∗5·18, ∗5·3, ∗5·31, ∗5·35, ∗5·36, ∗5·44, ∗5·54, ∗5·7, ∗5·71, ∗5·75 | 5 |
+
+These 24 reconstructions and 13 variants have priority. The other 64 cited and 20 expanded routes also need source checks. The ∗3·03 pilot is reviewed separately.
+
+### First-edition source checks
+
+The links below identify Wikisource transcriptions. They establish where to look. Independent inspection of the printed images and second-edition collation remain open.
+
+- [ ] [p. 116](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/138) · ∗3·01–03. Page 114 begins the chapter. Check the paired implications in ∗3·02 and the proposed E-003 correction against the image. The candidate applies ∗2·11 and ∗2·32, unfolds ∗3·01 and detaches twice in a shared elementary environment.
+- [ ] [p. 127](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/149) · ∗4·87. The transcription lists four expressions. Check the candidate’s product of the three adjacent equivalences.
+- [ ] [p. 130](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/152) · ∗5·53. Check left association on both sides and the reference to ∗4·77. Associativity makes the truth-table test inconclusive about grouping.
+- [ ] [p. 131](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/153) · ∗5·75. Check whether both antecedent conditions fall under the outer implication and whether the consequent equates the product of p and the negation of q with r.
+- [ ] Resolve the ∗2·8 citation, review ∗2·15 and ∗2·67 in print order, confirm ∗2·33 and audit ∗1 dispositions.
+- [ ] Collate the second edition, including printed pp. 100, 102, 107 and 108, and reconcile the printed errata with the ledger.
+- [ ] Before promotion, record the reviewer’s decisions, reconcile the ledger and rerun CI on the final revision. Update public counts only after merge.
 
 ## What the evidence establishes
 
@@ -27,7 +50,7 @@ Last reviewed 18 December 2026. All 67 are in ∗2. Its 68th entry, ∗2·33, is
 | M1b–c · Identity and E-001 | Verified within ∗2 | ∗2·08 and ∗2·06 are included in 67. The [separate reading of E-001](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50232095135) adds no numbered theorem. |
 | M1d · ∗1 | Calculus implemented | Calculus.lean contains the formula grammar, primitive schemata and detachment. Independent review of all 11 source entries remains unconfirmed. |
 | M1e · ∗2 | 67 proofs plus one audited definition | [Run 31](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50315010145) passed according to the project notes. The [∗2·33 ledger audit](https://github.com/JackRichardson99/principia-mathematica-formally-verified/commit/fc42916417e89e05354f749c6c45df37bc7b5bde) resolved the earlier pending entry. Independent historical review remains open. |
-| M1f–h · ∗3–∗5 | Planned | 28, 61 and 38 source entries respectively. The 127 entries include material other than the 122 remaining theorems. |
+| M1f–h · ∗3–∗5 | Candidate passed CI | 122 theorem entries across 127 source entries. Historical review pending. |
 
 **Verification boundary.** I matched all 69 comparator theorem names to declarations in the [Principia project](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed) on 18 December. Solution.lean contains 67 numbered ∗2 theorems and no visible sorry or admit. The two additional targets are detach and E001_printed. PM_2_33 appears in the definition list. The [research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) report acceptance by Lean, Nanoda and Con-Ron and rejection of the altered conclusion. This review inspected the files without rerunning the build.
 
@@ -58,6 +81,8 @@ The [chapter register](https://github.com/JackRichardson99/principia-mathematica
 
 ## Volume I roadmap and remaining effort
 
+The estimates below predate PR #13. Reassess M1 after review.
+
 The earlier proposal allowed about 50 working weeks. These **new planning estimates** assume 10–20 focused hours per week, including transcription, proof work and review. They exclude completed work. Re-estimate after ∗3 using actual hours and counts by entry type.
 
 | Phase | Source range and completion test | Weeks | Hours |
@@ -77,6 +102,7 @@ The earlier proposal allowed about 50 working weeks. These **new planning estima
 | Date | Evidence reviewed | Coverage change | Open handoff |
 |---|---|---|---|
 | 17 Dec 2026 | Initial ledger of 206 ∗1–∗5 entries | Inventory only | Establish a reproducible historical proof. |
+| 18 Dec 2026 | PR #13 and CI run 83 | 189 candidate signatures checked. Merged coverage unchanged. | Review the 24 reconstructions first. |
 | 18 Dec 2026 | Project notes, comparator configuration, Calculus.lean and Solution.lean | Baseline confirmed at 67/189. No new proofs in this review. | Begin ∗3·01–03. Keep scan review and alternative proofs open. |
 
 **Reusable theorem record** · PM number and page · entry kind · diplomatic reading and normalized formula · printed premises · Lean declaration and actual premises · strategy and first failed inference · verification run and axioms · fidelity · next action.
