@@ -13,12 +13,12 @@
 
 ---
 
+> **Review update · 18 December 2026** — [PR #13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13) includes the ∗3 pilot and all 122 entries beyond ∗2. The [candidate passed CI for 189/189](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50407403189). The [review queue](VOLUME-I-TRACKER.md#review-queue) lists 24 reconstructions and 13 variants. The progress and next steps below describe the merged branch.
+
 **Can we reconstruct the arguments of *Principia Mathematica* using the rules Whitehead and Russell gave their readers?** This project follows the first edition page by page. For every numbered item, the aim is to connect the printed text to a precise statement, a record of its dependencies and a proof that another reader can check.
 
 > **Volume I  ·  The theory of deduction**  
-> **67 of 189 Section A theorems verified in Lean 4 (35.45%).** The [ledger](ledger/ledger-m1.csv) maps 206 entries on pages 95–131 and records 560 dependency references. The remaining 122 have candidate derivations in [PR #13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13). The other 17 entries are definitions, primitive propositions and rules.
-
-> **Candidate · 189/189.** The [proposed merge passed CI](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50407403189). Independent historical review remains open. See the [review queue](VOLUME-I-TRACKER.md#review-queue) for the 24 reconstructed routes and 13 variants.
+> **67 of 189 Section A theorems verified in Lean 4 (35.45%).** The [ledger](ledger/ledger-m1.csv) maps 206 entries on pages 95–131 and records 560 dependency references. Of the 189 theorems, 122 remain open. The other 17 entries are definitions, primitive propositions and rules.
 
 ## Verification status · 18 December 2026
 
