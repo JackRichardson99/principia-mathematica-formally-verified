@@ -1,6 +1,6 @@
 # ∗3 · The logical product of two propositions
 
-**Volume I, Section A · Chapter report · 18 December 2026 · Status: machine-checked, not yet historically collated**
+**Volume I, Section A · Chapter report · 18 December 2026 · Status: first-edition comparison · independent review pending**
 
 All 26 theorem entries of ∗3 (pp. 116–119) now have Lean derivations in the elementary calculus, and the two definitions ∗3·01 and ∗3·02 are compared as definitions. The derived rule ∗3·03 and the definitions come from the [pilot](CHAPTER-3-PILOT.md). This report covers the other 25 theorems, ∗3·1–∗3·48. With them Section A stands at **93 of 189 theorem entries (49.21%)**, with 96 remaining in ∗4 and ∗5.
 
@@ -8,7 +8,7 @@ All 26 theorem entries of ∗3 (pp. 116–119) now have Lean derivations in the 
 
 - **Machine verification.** `bash verify.sh` passed locally on `leanprover/lean4:v4.35.0`. Lean, Nanoda and Con-Ron accepted all 95 theorem targets and three definitions, every ∗3 result reports no axioms, and both changed-conclusion controls were rejected. Consult the GitHub Actions run for this revision as the evidence of record.
 - **Statements.** Each statement is the ledger's `statement_pm` with scope dots replaced by grouping. Every statement uses `PM_3_01 p q` for p.q rather than its expansion, so the comparator checks the defined form. Where equal dots join three disjuncts (∗3·12), the grouping is left, following ∗2·33. The ledger's `lean_statement` column matches `Challenge.lean` for all 25.
-- **Proofs.** The proofs were reconstructed from the printed statements and the dependency lists that the ledger takes from PM-MATS. **The page images of pp. 116–119 were not consulted for this report.** The 1910 Wikisource scans were not reachable from the environment the proofs were written in, and PM-MATS records which propositions a demonstration cites but not the lines themselves. The classifications below therefore compare the Lean references with the printed citations only. They are not a line-by-line collation and need checking against the scans.
+- **Proofs.** The initial report used the PM-MATS index. The subsequent AI-assisted comparison with the 1910 page images (pp. 116–119) identified an omitted citation at ∗3·24. The table classifies references against the imported index, preserving that distinction.
 
 ## How to read the classifications
 
@@ -31,7 +31,7 @@ Pages are 1910. *Lean references* are the distinct earlier propositions and prim
 | ∗3·2 | 116 |  | `⊢:. p .⊃: q .⊃. p.q` | ∗2·32, ∗3·12 | ∗3·12 | Expanded (∗2·32 regroups) |
 | ∗3·21 | 116 |  | `⊢:. q .⊃: p .⊃. p.q` | ∗2·04, ∗3·2 | ∗2·04, ∗3·2 | Cited |
 | ∗3·22 | 116 |  | `⊢: p.q .⊃. q.p` | ∗1·4, ∗2·05, ∗2·17, ∗3·13, ∗3·14 | ∗1·4, ∗2·03, ∗3·13, ∗3·14 | Variant (Transp is ∗2·17) |
-| ∗3·24 | 117 |  | `⊢. ∼(p.∼p)` | ∗2·11, ∗2·12 | ∗2·11 | Expanded (∗2·12 adds the double negation) |
+| ∗3·24 | 117 |  | `⊢. ∼(p.∼p)` | ∗2·11, ∗3·14 | ∗2·11 | Expanded (print explicitly supplies ∗3·14, absent from the index) |
 | ∗3·26 | 117 | Simp | `⊢: p.q .⊃. p` | ∗2·02, ∗2·31, ∗2·53 | ∗2·02, ∗2·31, ∗2·53 | Cited |
 | ∗3·27 | 117 | Simp | `⊢: p.q .⊃. q` | ∗2·05, ∗3·22, ∗3·26 | ∗3·22, ∗3·26 | Cited |
 | ∗3·3 | 117 | Exp | `⊢:. p.q .⊃. r :⊃: p .⊃. q⊃r` | ∗2·04, ∗2·05, ∗2·15, ∗2·17 | ∗2·03, ∗2·04, ∗2·05, ∗2·08 | Reconstruction (no ∗2·08 line; Transp as ∗2·15, ∗2·17) |
@@ -55,7 +55,7 @@ Pages are 1910. *Lean references* are the distinct earlier propositions and prim
 
 - **∗3·1 and ∗3·11.** Once ∗3·01 is unfolded both are instances of identity, as the printed citation of ∗2·08 indicates. Comparing them is still worthwhile: the comparator checks the stated form with `PM_3_01`, and a wrong definition of ∗3·01 would break them.
 - **∗3·2.** The printed demonstration cites ∗3·12 alone. ∗3·12 groups its disjunction to the left by ∗2·33, while ∗3·2 unfolds to the right-nested ¬p ∨ (¬q ∨ p.q). ∗2·32 supplies the regrouping, as it does for the pilot ∗3·03.
-- **∗3·24.** ∗2·11 at ¬p gives ¬p ∨ ¬¬p, but ¬(p.¬p) unfolds to ¬¬(¬p ∨ ¬¬p). The extra double negation comes from ∗2·12. PM may treat this step as notational; the scan should settle it.
+- **∗3·24.** [The 1910 image on p. 117](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/139) gives two substitutions. ∗2·11 at ¬p yields ¬p ∨ ¬¬p. ∗3·14 with ¬p for q carries that disjunction to ¬(p.¬p). The earlier proof used ∗2·12 after unfolding the product. The new term follows both printed citations.
 - **∗3·47.** PM-MATS lists ∗3·03 among the printed citations, which suggests that the printed demonstration forms a logical product of two asserted lines. The Lean proof instead combines the two implications by ∗2·83 directly, with ∗3·26 and ∗3·27 extracting the factors. Whether the printed route also needs ∗3·26 is a question for the scan.
 - **∗3·48.** The printed citations ∗1·4 and ∗1·6 appear in the Lean proof as ∗2·38, which is Perm followed by Sum, and as Sum itself.
 
