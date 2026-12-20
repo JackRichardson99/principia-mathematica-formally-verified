@@ -28,7 +28,7 @@ The rules of [CHAPTER-4.md](CHAPTER-4.md) are reused. ∗5 adds six, again prove
 
 ## How to read the classifications
 
-The categories and the meaning of **cited** are those of [CHAPTER-4.md](CHAPTER-4.md). **Variant** marks a proof that uses an equivalent form of a printed citation: in ∗5·42 and ∗5·6, Exp and Imp (∗3·3, ∗3·31) stand in for ∗4·87, which combines them. **Reconstruction** marks a different route. ∗5 has more of these than ∗4, 5 of 38. The printed proofs of ∗5 often cite a chain of ∗4 equivalences or an earlier ∗5 result, where the Lean proof argues under a hypothesis directly. These routes remain to be checked against the scans.
+The categories and the meaning of **cited** are those of [CHAPTER-4.md](CHAPTER-4.md). **Variant** marks a proof that uses an equivalent form of a printed citation: in ∗5·42 and ∗5·6, Exp and Imp (∗3·3, ∗3·31) stand in for ∗4·87, which combines them. **Reconstruction** marks a different route. ∗5 has more of these than ∗4, 4 of 38. The printed proofs of ∗5 often cite a chain of ∗4 equivalences or an earlier ∗5 result, where the Lean proof argues under a hypothesis directly. These routes remain to be checked against the scans.
 
 ## Proposition register
 
@@ -56,7 +56,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗5·32 | 130 |  | `⊢:. p .⊃. q≡r :≡: p.q .≡. p.r` | ∗3·03, ∗3·26, ∗3·3, ∗3·31, ∗4·21, ∗4·22, ∗4·38, ∗4·76, ∗5·3 | ∗3·3, ∗3·31, ∗4·76, ∗5·3 | Expanded (∗4·38 combines the two converted factors) |
 | ∗5·33 | 130 |  | `⊢:. p . q⊃r .≡: p : p.q .⊃. r` | ∗2·02, ∗2·05, ∗3·03, ∗3·2, ∗3·26, ∗3·27, ∗3·43, ∗4·84, ∗5·32 | ∗4·73, ∗4·84, ∗5·32 | Variant (q ≡ p.q under p from ∗3·2 and ∗3·27, not ∗4·73) |
 | ∗5·35 | 130 |  | `⊢:. p⊃q . p⊃r .⊃: p .⊃. q≡r` | ∗2·05, ∗3·43, ∗5·1 | ∗2·04, ∗5·1 | Cited (Comp is ∗3·43) |
-| ∗5·36 | 130 |  | `⊢: p . p≡q .≡. q . p≡q` | ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·27, ∗3·35, ∗3·43, ∗3·47 | ∗3·35, ∗4·38 | Reconstruction (Simp and Ass directly, not ∗4·38) |
+| ∗5·36 | 130 |  | `⊢: p . p≡q .≡. q . p≡q` | ∗2·02, ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·27, ∗3·35, ∗3·43, ∗4·2, ∗4·38 | ∗3·35, ∗4·38 | Expanded (∗4·2 preserves the common factor under ∗4·38, Ass detaches both ways) |
 | ∗5·4 | 130 |  | `⊢:. p .⊃. p⊃q :≡. p⊃q` | ∗2·02, ∗2·43, ∗3·03 | ∗2·02, ∗2·43 | Cited |
 | ∗5·41 | 130 |  | `⊢:. p⊃q .⊃. p⊃r :≡: p .⊃. q⊃r` | ∗2·77, ∗2·86, ∗3·03 | ∗2·77, ∗2·86 | Cited |
 | ∗5·42 | 130 |  | `⊢:: p .⊃. q⊃r :≡:. p .⊃: q .⊃. p.r` | ∗3·03, ∗3·3, ∗3·31, ∗4·22, ∗5·3 | ∗4·87, ∗5·3 | Variant (∗3·3 and ∗3·31 in place of ∗4·87) |
@@ -75,7 +75,9 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗5·74 | 131 |  | `⊢:. p .⊃. q≡r :≡: p⊃q .≡. p⊃r` | ∗3·03, ∗3·26, ∗4·21, ∗4·22, ∗4·38, ∗4·76, ∗5·41 | ∗4·22, ∗4·38, ∗4·76, ∗5·41 | Cited |
 | ∗5·75 | 131 |  | `⊢:. r⊃∼q : p .≡. q∨r :⊃: p.∼q .≡. r` | ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗4·77, ∗5·6 | ∗2·04, ∗3·26, ∗3·27, ∗4·77, ∗5·6 | Expanded (explicit projections in lines 1 and 2, Comp as ∗3·43) |
 
-**Summary.** 13 cited, 15 expanded, 5 variant, 5 reconstruction.
+**Summary.** 13 cited, 16 expanded, 5 variant, 4 reconstruction.
+
+**∗5·36 on [p. 130](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/152).** The bracket gives Ass and ∗4·38. One possible expansion puts H = (p ≡ q), A = p.H and B = q.H. Under H, combine H with H ≡ H by ∗4·2 and Comp. Then ∗4·38 gives A ≡ B under H. Since A supplies H, it supplies A ⊃ B. Ass applied to A.(A ⊃ B) yields B. The reverse direction uses B to supply H. All intermediate steps are supplied for review.
 
 **∗5·75 on [p. 131](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/153).** Under Hp, line (1) extracts p ⊃ q∨r by ∗3·27 then ∗3·26 before applying ∗5·6 backwards. Line (2) extracts q∨r ⊃ p, uses ∗4·77 backwards and projects r ⊃ p. Line (3) is the left factor of Hp. For (4), Comp first pairs (2) and (3) under Hp, then combines their consequents under r. The final Comp pairs (1) and (4). These uses agree with the name on [p. 115](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/137). The extra projections explain the expanded classification. The comparison column preserves ∗2·04.
 
@@ -97,7 +99,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 
 ## Follow-up
 
-- [ ] Collate pp. 128–131 of the 1910 edition and the matching pages of the second edition, starting with the five reconstructions.
+- [ ] Collate pp. 128–131 of the 1910 edition and the matching pages of the second edition, starting with the four reconstructions.
 - [ ] Reconstruct the printed routes, which run through ∗4·74, ∗4·77, ∗4·87 and earlier ∗5 results.
 - [ ] Independent review. The chapter is tracked in [issue #7](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/7).
 
