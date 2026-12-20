@@ -82,7 +82,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·7 | 126 |  | `⊢:. p⊃q .≡: p .⊃. p.q` | ∗2·05, ∗2·08, ∗3·03, ∗3·27, ∗3·3, ∗3·43 | ∗2·05, ∗2·08, ∗3·27, ∗3·3, ∗3·43 | Cited |
 | ∗4·71 | 126 |  | `⊢:. p⊃q .≡: p .≡. p.q` | ∗3·03, ∗3·21, ∗3·26, ∗4·22, ∗4·7 | ∗3·21, ∗3·26, ∗4·22, ∗4·7 | Cited |
 | ∗4·72 | 126 |  | `⊢:. p⊃q .≡: q .≡. p∨q` | ∗2·05, ∗3·03, ∗3·21, ∗3·26, ∗4·1, ∗4·12, ∗4·21, ∗4·22, ∗4·31, ∗4·57, ∗4·71 | ∗4·1, ∗4·12, ∗4·22, ∗4·31, ∗4·57, ∗4·71 | Expanded (symmetry before ∗4·12 and replacement under q ≡ _) |
-| ∗4·73 | 127 |  | `⊢:. q .⊃: p .≡. p.q` | ∗2·02, ∗2·05, ∗3·26, ∗4·71 | ∗3·31, ∗4·71 | Reconstruction (∗2·02 in place of ∗3·31) |
+| ∗4·73 | 127 |  | `⊢:. q .⊃: p .≡. p.q` | ∗2·02, ∗2·05, ∗3·26, ∗4·71 | ∗3·31, ∗4·71 | Cited (Simp as ∗2·02, see below) |
 | ∗4·74 | 127 |  | `⊢:. ∼p .⊃: q .≡. p∨q` | ∗2·05, ∗2·21, ∗3·26, ∗4·72 | ∗2·21, ∗4·72 | Cited |
 | ∗4·76 | 127 |  | `⊢:. p⊃q . p⊃r .≡: p .⊃. q.r` | ∗3·26, ∗4·21, ∗4·41 | ∗4·41 | Cited |
 | ∗4·77 | 127 |  | `⊢:. q⊃p . r⊃p .≡: q∨r .⊃. p` | ∗1·3, ∗2·06, ∗2·2, ∗3·03, ∗3·43, ∗3·44 | ∗1·3, ∗2·2, ∗3·44 | Cited |
@@ -97,7 +97,9 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·86 | 127 |  | `⊢:. p≡q .⊃: p≡r .≡. q≡r` | ∗2·05, ∗3·03, ∗3·26, ∗3·3, ∗3·43, ∗4·21, ∗4·22 | ∗4·21, ∗4·22 | Cited |
 | ∗4·87 | 127 |  | `⊢:. p.q .⊃. r :≡: p .⊃. q⊃r :≡: q .⊃. p⊃r :≡: q.p .⊃. r` | ∗2·04, ∗3·03, ∗3·3, ∗3·31 | ∗2·04, ∗3·3, ∗3·31 | Cited |
 
-**Summary.** 43 cited, 12 expanded, 1 variant, 2 reconstructions.
+**Summary.** 44 cited, 12 expanded, 1 variant, 1 reconstruction.
+
+**∗4·73.** [Page 127](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/149) cites Simp and ∗4·71. [Page 103](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/125) names ∗2·02 Simp. It supplies exactly q ⊃ (p ⊃ q), followed by the forward implication of ∗4·71. The other simplifications on [p. 117](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/139) project from a product. The index entry ∗3·31 is retained for comparison because it expresses Importation. This classification concerns the 1910 text only.
 
 **∗4·38–39.** [Page 124](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/146) gives citation lists. The following grouping is a reconstruction of the omitted steps. Set a = p⊃r, b = r⊃p, c = q⊃s and d = s⊃q. Reassociate (a.b).(c.d) to ((a.b).c).d, exchange b and c inside the first triple, and reassociate to (a.c).(b.d). Id holds a and d fixed at different depths. The final application of `fact` combines two instances of ∗3·47 or two of ∗3·48. The latter also uses ∗3·47 through `fact`.
 
@@ -111,7 +113,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 
 ## Follow-up
 
-- [ ] Collate pp. 122–127 of the 1910 edition and pp. 117–122 of the second edition, where the numbered entries stand, starting with the two reconstructions.
+- [ ] Collate pp. 122–127 of the 1910 edition and pp. 117–122 of the second edition, where the numbered entries stand, starting with ∗4·32.
 - [ ] Independently check the [p. 127](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/149) grouping in ∗4·78 and the paired uses of ∗2·15 in ∗4·79. With a = ∼p, the middle interchange rewrites q∨(a∨r) as a∨(q∨r) inside a larger disjunction. Lean uses ∗4·33 in both directions and commutes the outer operands to apply ∗4·37 on the left. In ∗4·79, put d = ∼q∨∼r. The two instances of ∗2·15 give both implications between (∼p ⊃ d) and (∼d ⊃ p).
 - [ ] Independent review. The chapter is tracked in [issue #6](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/6).
 
