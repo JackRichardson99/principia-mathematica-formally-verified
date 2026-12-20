@@ -217,7 +217,7 @@ def Uses (y : Nat) : N → Prop
 
 def ceilingN (w : Nat → Nat) : N → Nat
   | .var y => w y
-  | .ap f a => max (ceilingN w f) (ceilingN w a)
+  | .ap f a => ceilingN w f + ceilingN w a
   | .quant _ _ s => ceilingN w s
 
 theorem ceiling_ge (w : Nat → Nat) (s : N) (y : Nat) (h : Uses y s) :
@@ -226,8 +226,8 @@ theorem ceiling_ge (w : Nat → Nat) (s : N) (y : Nat) (h : Uses y s) :
   | var z => exact Nat.le_of_eq (congrArg w (show z = y from h).symm)
   | ap f a ih jh =>
     cases h with
-    | inl p => exact Nat.le_trans (ih p) (Nat.le_max_left _ _)
-    | inr p => exact Nat.le_trans (jh p) (Nat.le_max_right _ _)
+    | inl p => exact Nat.le_trans (ih p) (Nat.le_add_right _ _)
+    | inr p => exact Nat.le_trans (jh p) (Nat.le_add_left _ _)
   | quant _ _ _ ih => exact ih h
 
 theorem resolve_ren (s : N) (e d : Env) (r : Nat → Nat)
@@ -292,30 +292,37 @@ theorem replace_correct (s : N) (σ : Nat → N) (e d : Env) (x : Nat) (v : T)
       exact (fresh_lift σ s i p d).trans
         ((congrArg liftT (h i p)).trans (ren_sub x v (e i) Nat.succ))
 
+/-- Scan the same nearest-first binder list as env. -/
+def shadow (x : Nat) : List Nat → Bool
+  | [] => false
+  | y :: ys => if x = y then true else shadow x ys
+
 def namedSub (scope : List Nat) (x : Nat) (v s : N) : N :=
-  if x ∈ scope then s else
+  if shadow x scope = true then s else
     replaceN (fun y => if y = x then v else .var y) s
 
 theorem env_lookup (scope : List Nat) (y : Nat) :
-    (y ∈ scope ∧ ∃ i, env scope y = bound i) ∨
-    (y ∉ scope ∧ env scope y = free y) := by
+    (shadow y scope = true ∧ ∃ i, env scope y = bound i) ∨
+    (shadow y scope ≠ true ∧ env scope y = free y) := by
   induction scope with
-  | nil => exact .inr ⟨List.not_mem_nil, rfl⟩
+  | nil => exact .inr ⟨Bool.false_ne_true, rfl⟩
   | cons z zs ih =>
+    rw [shadow, env, extend]
     by_cases h : y = z
-    · exact .inl ⟨List.mem_cons.mpr (.inl h), 0, ite_eq_left h⟩
-    rw [env, extend, ite_eq_right h]
+    · rw [ite_eq_left h, ite_eq_left h]
+      exact .inl ⟨rfl, 0, rfl⟩
+    rw [ite_eq_right h, ite_eq_right h]
     rcases ih with ⟨p, i, hi⟩ | ⟨p, hi⟩
     · rw [hi]
-      exact .inl ⟨List.mem_cons.mpr (.inr p), i+1, rfl⟩
+      exact .inl ⟨p, i+1, rfl⟩
     · rw [hi]
-      exact .inr ⟨fun q => (List.mem_cons.mp q).elim h p, rfl⟩
+      exact .inr ⟨p, rfl⟩
 
 theorem named_indexed_agreement (scope : List Nat) (x : Nat) (v s : N) :
     resolve (env scope) (namedSub scope x v s) =
       sub x (resolve (env scope) v) (resolve (env scope) s) := by
   rw [namedSub]
-  by_cases p : x ∈ scope
+  by_cases p : shadow x scope = true
   · rw [ite_eq_left p]
     have go (u : T) (e : Env) (h : ∀ y, sub x u (e y) = e y) :
         resolve e s = sub x u (resolve e s) := by
