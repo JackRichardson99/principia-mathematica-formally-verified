@@ -876,8 +876,8 @@ theorem nearest_binder_example (hx : G 0 = some Ty.ind)
   · intro bad
     cases bad with
     | var h =>
-      change some predTy = some Ty.ind at h
-      cases h
+      have impossible : Ty.arr Ty.ind Ty.prop = Ty.ind := Option.some.inj h
+      cases impossible
 
 end M2
 
