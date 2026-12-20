@@ -575,6 +575,34 @@ example (hr : G 0 = some (.arr .ind (.arr .ind .prop)))
   have impossible := (pm914_fixed hf sf (Has.var hp) True.intro).mp h
   cases impossible
 
+/-- Two local signatures suffice when they agree inside one larger
+    signature. No equality of context functions is needed. -/
+theorem common_signature {E : Ctx} {f : T} (ge : Extends G E) (de : Extends D E)
+    (ht : Has G emptyB t a) (hv : Has D emptyB v b)
+    (left : Ready G (.atom (app f t))) (right : Ready D (.atom (app f v))) : a = b :=
+  pm914_two (f := f) (extend_term ge ht) (extend_term de hv)
+    ⟨extend_typed ge left.1, left.2⟩ ⟨extend_typed de right.1, right.2⟩
+
+-- Incompatible readings of the same two symbols. This tests the
+-- fixed-signature proviso, not ramified orders or reducibility.
+def probeSig (k : Ty) : Ctx
+  | 0 => some (.arr k .prop)
+  | 1 => some k
+  | _ => none
+
+theorem same_symbols (a b : Ty) (diff : a ≠ b) :
+    Ready (probeSig a) (.atom (app (free 0) (free 1))) ∧
+    Ready (probeSig b) (.atom (app (free 0) (free 1))) ∧
+    ¬ ∃ E, Extends (probeSig a) E ∧ Extends (probeSig b) E := by
+  have ok (k : Ty) : Ready (probeSig k) (.atom (app (free 0) (free 1))) :=
+    ⟨Has.ap (a := k) (Has.var rfl) (Has.var rfl), True.intro, True.intro⟩
+  refine ⟨ok a, ok b, ?_⟩
+  rintro ⟨E, ge, de⟩
+  exact diff (common_signature (f := free 0) (t := free 1) (v := free 1)
+    ge de (Has.var rfl) (Has.var rfl) (ok a) (ok b))
+
+example := same_symbols (.arr .ind .prop) (.arr .prop .prop) (by intro e; cases e)
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -603,3 +631,6 @@ end M2.SectionB
 #print axioms M2.SectionB.pm914_fixed
 #print axioms M2.SectionB.pm914_two
 #print axioms M2.SectionB.pm914_hyp
+
+#print axioms M2.SectionB.common_signature
+#print axioms M2.SectionB.same_symbols
