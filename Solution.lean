@@ -1663,8 +1663,8 @@ theorem Principia.PM_5_54 (p q : Formula) :
   have qa : Derives (imp q a) := syll (PM_4_73 p q) (mp_of (PM_4_21 p m))
   have mq : Derives (imp m q) :=
     syll (PM_3_22 p q) (syll (Derives.add q (PM_3_01 q p)) (mpr_of (PM_4_44 q p)))
-  have nq := Derives.mp (PM_2_16 q a) qa
-  have nm := syll nq (Derives.mp (PM_2_16 m q) mq)
+  have nq : Derives (imp (neg a) (neg q)) := Derives.mp (PM_2_16 q a) qa
+  have nm : Derives (imp (neg a) (neg m)) := syll nq (Derives.mp (PM_2_16 m q) mq)
   have both := syll (comp nm nq) (PM_5_1 (neg m) (neg q))
   exact Derives.mp (PM_2_54 a (PM_4_01 m q)) (syll both (mpr_of (PM_4_11 m q)))
 
@@ -1678,7 +1678,7 @@ theorem Principia.PM_5_55 (p q : Formula) :
   have adj : Derives (imp (PM_4_01 p (disj q p)) (PM_4_01 (disj p q) p)) :=
     syll (comp (lift (PM_4_31 p q)) (mp_of (PM_4_21 p (disj q p))))
       (PM_4_22 (disj p q) (disj q p) p)
-  have hnq := syll (PM_4_74 q p) adj
+  have hnq : Derives (imp (neg q) (PM_4_01 (disj p q) p)) := syll (PM_4_74 q p) adj
   have split := Derives.mp (PM_2_54 q _) hnq
   exact Derives.mp (Derives.perm _ _) (Derives.mp (disjCongr hq (PM_2_08 _)) split)
 /-- Vol. I, ∗5·6, p. 130. ∗4·87 with ∼q, then ∗4·64 under p by ∗4·85. -/
@@ -1910,3 +1910,24 @@ theorem Principia.scope_575 (p q r : Formula) :
   exact comp forward (Derives.mp (PM_2_02 b (imp c a)) back)
 
 #print axioms Principia.scope_575
+
+/-- Modern cross-check for ∗5·54–55. The product's first alternative
+    corresponds to the sum's second, before taking the disjunction. -/
+theorem Principia.cross_554 (p q : Formula) :
+    Derives (PM_4_01 (PM_4_01 (PM_3_01 p q) p) (PM_4_01 (disj p q) q)) :=
+  etrans (PM_4_21 (PM_3_01 p q) p)
+    (etrans (esymm (PM_4_71 p q))
+      (etrans (PM_4_72 p q) (PM_4_21 q (disj p q))))
+
+/-- Recover the exact ∗5·55 target from ∗5·54 by the two crossed
+    correspondences. This is a test, not the proof credited to the book. -/
+theorem Principia.cross_555 (p q : Formula) :
+    Derives (disj (PM_4_01 (disj p q) p) (PM_4_01 (disj p q) q)) := by
+  have left := Derives.mp (PM_4_86 _ _ q) (eqv (PM_3_22 p q) (PM_3_22 q p))
+  have right := Derives.mp (PM_4_86 _ _ p) (PM_4_31 q p)
+  have other := etrans left (etrans (cross_554 q p) right)
+  have exchanged := Derives.mp (PM_4_39 _ _ _ _) (PM_3_03 _ _ (cross_554 p q) other)
+  exact Derives.mp (Derives.perm _ _) (mpe exchanged (PM_5_54 p q))
+
+#print axioms Principia.cross_554
+#print axioms Principia.cross_555
