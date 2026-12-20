@@ -753,6 +753,67 @@ theorem body_with_argument (hx : G x = some .ind) :
     ⟨extend_typed ext body_no_argument.1.1, body_no_argument.1.2⟩
   exact ⟨pm915_open ready (Has.var hx) True.intro, rfl⟩
 
+/-- The right disjunct of ∗9·05 stays outside the witness substitution. -/
+theorem open_shift (v : T) (u : F) : instantiateF v (shift u) = u := by
+  apply inverse_formula
+  exact ⟨fun _ => rfl, fun _ => rfl⟩
+
+abbrev impliesF (u w : F) := F.disj (.neg u) w
+
+inductive Method where
+  | original | alternative
+
+/-- A small proof trace for pp. 138 and 144. Each method admits only
+    the inputs needed for this comparison. No Lean axiom is introduced.
+    The implication is object syntax, separate from Assert. -/
+inductive Trace (G : Ctx) : Method → F → Prop where
+  | pm21 {u : F} : Plain u → Ready G u → Trace G .original (disj (.neg u) u)
+  | pm91 {u : F} {y : Nat} {k : Ty} : G y = some k → BodyAt G k u →
+      Trace G .original (impliesF (instantiateF (free y) u) (.bind exist k u))
+  | detach {u w : F} : Trace G .original u → Trace G .original (impliesF u w) →
+      Trace G .original w
+  | fold {u w : F} : Expands u w → Trace G .original w → Trace G .original u
+  | foldLeft {u w z : F} : Expands u w → Trace G .original (disj w z) →
+      Trace G .original (disj u z)
+  | pm101 {u : F} {y : Nat} {k : Ty} : G y = some k → BodyAt G k u →
+      Trace G .alternative (impliesF (.bind univ k u) (instantiateF (free y) u))
+
+theorem pm92_matrix (v : T) (u : F) :
+    instantiateF v (disj (.neg u) (shift (instantiateF v u))) =
+      disj (.neg (instantiateF v u)) (instantiateF v u) :=
+  congrArg (F.disj (.neg (instantiateF v u))) (open_shift v (instantiateF v u))
+
+/-- ∗9·2, p. 138. Apply ∗9·1 to the entire disjunction. Only the left
+    disjunct varies. Read ∗9·05 and then ∗9·01 backwards. -/
+theorem pm92_derived (hx : G x = some a) (hp : BodyAt G a p)
+    (plain : Plain (instantiateF (free x) p)) :
+    Trace G .original (impliesF (.bind univ a p) (instantiateF (free x) p)) := by
+  let z := instantiateF (free x) p
+  let m := disj (.neg p) (shift z)
+  have rz : Ready G z := pm915_open hp (Has.var hx) True.intro
+  have rm : BodyAt G a m :=
+    ⟨⟨hp.1, apply_ty (weak_maps G emptyB a) rz.1⟩,
+      ⟨hp.2, apply_scope (weak_fits 0) rz.2⟩⟩
+  have line1 := Trace.pm21 plain rz
+  have line2 := Trace.pm91 hx rm
+  change Trace G .original (impliesF (instantiateF (free x) (disj (.neg p) (shift z)))
+    (.bind exist a m)) at line2
+  rw [pm92_matrix (free x) p] at line2
+  have line3 := Trace.detach line1 line2
+  have line4 : Trace G .original (disj (.bind exist a (.neg p)) z) :=
+    Trace.fold (.d05 plain) line3
+  exact Trace.foldLeft .d01 line4
+
+theorem pm101_primitive (hx : G x = some a) (hp : BodyAt G a p) :
+    Trace G .alternative (impliesF (.bind univ a p) (instantiateF (free x) p)) := by
+  fail_if_success exact Trace.pm91 hx hp
+  exact Trace.pm101 hx hp
+
+theorem pm92_ready (hx : G x = some a) (hp : BodyAt G a p) :
+    Ready G (impliesF (.bind univ a p) (instantiateF (free x) p)) := by
+  have rz := pm915_open hp (Has.var hx) True.intro
+  exact ⟨⟨hp.1, rz.1⟩, ⟨hp.2, rz.2⟩⟩
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -797,3 +858,9 @@ end M2.SectionB
 #print axioms M2.SectionB.empty_term_type
 #print axioms M2.SectionB.body_no_argument
 #print axioms M2.SectionB.body_with_argument
+
+#print axioms M2.SectionB.open_shift
+#print axioms M2.SectionB.pm92_matrix
+#print axioms M2.SectionB.pm92_derived
+#print axioms M2.SectionB.pm101_primitive
+#print axioms M2.SectionB.pm92_ready
