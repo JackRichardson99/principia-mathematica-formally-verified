@@ -782,9 +782,15 @@ theorem free_decl_reject (ds : Lexical) :
   unfold readFree
   split
   · rename_i ok
-    exact ⟨fun h => by cases h, fun bad => False.elim (bad ok)⟩
+    exact ⟨(fun h => by cases h), fun bad => False.elim (bad ok)⟩
   · rename_i bad
     exact ⟨fun _ => bad, fun _ => rfl⟩
+
+private theorem name_of_entry {ds : Lexical} {x : Nat} {a : Ty}
+    (h : (x,a) ∈ ds) : x ∈ binderNames ds := by
+  induction h with
+  | head => exact .head _
+  | tail _ _ ih => exact .tail _ ih
 
 theorem free_decl_lookup {ds : Lexical} {g : Ctx} {x : Nat} {a : Ty}
     (ok : readFree ds = some g) : g x = some a ↔ (x,a) ∈ ds := by
@@ -794,25 +800,32 @@ theorem free_decl_lookup {ds : Lexical} {g : Ctx} {x : Nat} {a : Ty}
     cases ok
     change lookupName (fun _ => none) x ds = some a ↔ (x,a) ∈ ds
     induction ds with
-    | nil => exact ⟨fun h => by cases h, fun h => by cases h⟩
+    | nil => exact ⟨(fun h => by cases h), fun h => by cases h⟩
     | cons head rest ih =>
       obtain ⟨y,b⟩ := head
-      have hu := List.nodup_cons.mp unique
-      rw [lookupName, List.mem_cons]
-      split
-      · rename_i e
-        subst y
-        constructor
-        · intro h
-          cases h
-          exact Or.inl rfl
-        · rintro (h | h)
-          · cases h
-            rfl
-          · exact False.elim (hu.1 (List.mem_map.mpr ⟨(x,a), h, rfl⟩))
-      · rename_i ne
-        exact ⟨fun h => Or.inr ((ih hu.2).mp h),
-          fun h => (ih hu.2).mpr (h.resolve_left (fun e => ne (congrArg Prod.fst e)))⟩
+      change List.Pairwise (· ≠ ·) (y :: binderNames rest) at unique
+      cases unique with
+      | cons fresh tail =>
+        change (if x = y then some b else lookupName (fun _ => none) x rest) = some a ↔ _
+        split
+        · rename_i e
+          subst y
+          constructor
+          · intro h
+            cases h
+            exact .head _
+          · intro h
+            cases h with
+            | head => rfl
+            | tail _ hm => exact False.elim (fresh x (name_of_entry hm) rfl)
+        · rename_i ne
+          constructor
+          · intro h
+            exact .tail _ ((ih tail).mp h)
+          · intro h
+            cases h with
+            | head => exact False.elim (ne rfl)
+            | tail _ hm => exact (ih tail).mpr hm
   · cases ok
 
 theorem free_decl_examples :
