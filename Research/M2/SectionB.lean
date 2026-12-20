@@ -1316,6 +1316,31 @@ theorem both_from_shared (h : Trace G .original shared) :
   ⟨Trace.context common_expansion.1 h,
    Trace.context common_expansion.2.1 (Trace.fold common_expansion.2.2.1 h)⟩
 
+abbrev third := every (impliesF (ex (disj (predAt 1) (predAt 0))) existsP)
+
+-- Generalization must bind x outside y, leaving z local to the consequent.
+theorem third_line (hx : G 0 = some .ind) (h : Trace G .original second) :
+    Trace G .original third := by
+  have occ : Occurs 0 second := .inl (.inl (.inr rfl))
+  exact Trace.generalize hx occ h
+
+theorem check_scopes (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind) :
+    Ready G first ∧ Ready G second ∧ Ready G shared ∧ Ready G third := by
+  have v : BodyAt G .ind (predAt 0) :=
+    ⟨Has.ap (Has.var hp) (Has.idx rfl), True.intro, Nat.zero_lt_succ 0⟩
+  have x : BodyAt G .ind atomX :=
+    ⟨Has.ap (Has.var hp) (Has.var hx), True.intro, True.intro⟩
+  have a : Ready G first :=
+    ⟨⟨⟨x.1,v.1⟩, Has.ap (Has.var hp) (Has.idx rfl)⟩,
+      ⟨x.2,v.2⟩, True.intro, Nat.zero_lt_succ 1⟩
+  have b : Ready G second := ⟨⟨⟨x.1,v.1⟩,v.1⟩, ⟨x.2,v.2⟩,v.2⟩
+  have c : Ready G third :=
+    ⟨⟨⟨Has.ap (Has.var hp) (Has.idx rfl), Has.ap (Has.var hp) (Has.idx rfl)⟩,
+      Has.ap (Has.var hp) (Has.idx rfl)⟩,
+      ⟨⟨True.intro, Nat.lt_succ_self 1⟩, True.intro, Nat.zero_lt_succ 1⟩,
+      True.intro, Nat.zero_lt_succ 1⟩
+  exact ⟨a, b, step_ready common_expansion.1 a.1 a.2, c⟩
+
 end Scope931
 
 end M2.SectionB
@@ -1412,3 +1437,5 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope931.generalize_input
 #print axioms M2.SectionB.Scope931.common_expansion
 #print axioms M2.SectionB.Scope931.both_from_shared
+#print axioms M2.SectionB.Scope931.third_line
+#print axioms M2.SectionB.Scope931.check_scopes
