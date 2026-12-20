@@ -1447,14 +1447,20 @@ theorem Principia.PM_5_13 (p q : Formula) : Derives (disj (imp p q) (imp q p)) :
 theorem Principia.PM_5_14 (p q r : Formula) : Derives (disj (imp p q) (imp q r)) :=
   Derives.mp (PM_2_54 _ _) (syll (Derives.mp (PM_2_16 q (imp p q)) (PM_2_02 p q)) (PM_2_21 q r))
 
-/-- Vol. I, ∗5·15, p. 129. ∗4·51 and ∗4·61 expand ¬(p ≡ q) into p.¬q ∨ q.¬p; ∗5·1 and ∗4·12
-    take each case to p ≡ ¬q; ∗2·54. -/
+/-- Vol. I, ∗5·15, p. 129. Keep both numbered disjunctions in print order.
+    Perm aligns their common right disjunct with ∗4·41. -/
 theorem Principia.PM_5_15 (p q : Formula) :
     Derives (disj (PM_4_01 p q) (PM_4_01 p (neg q))) := by
-  have n1 := mp_of (PM_4_51 (imp p q) (imp q p))
-  have n2 := disjCongr (mp_of (PM_4_61 p q)) (mp_of (PM_4_61 q p))
-  have k := cases (PM_5_1 p (neg q)) (syll (PM_5_1 q (neg p)) (mpr_of (PM_4_12 p q)))
-  exact Derives.mp (PM_2_54 _ _) (syll (syll n1 n2) k)
+  let e := PM_4_01 p (neg q)
+  have line1 : Derives (disj (imp p q) e) :=
+    Derives.mp (PM_2_54 _ _) (syll (mp_of (PM_4_61 p q)) (PM_5_1 p (neg q)))
+  have line2 : Derives (disj (imp q p) e) :=
+    Derives.mp (PM_2_54 _ _) (syll (mp_of (PM_4_61 q p))
+      (syll (PM_5_1 q (neg p)) (mp_of (PM_4_12 q p))))
+  have pair := PM_3_03 _ _ (Derives.mp (Derives.perm _ _) line1)
+    (Derives.mp (Derives.perm _ _) line2)
+  have dist := Derives.mp (mpr_of (PM_4_41 e (imp p q) (imp q p))) pair
+  exact Derives.mp (Derives.perm e (PM_4_01 p q)) dist
 
 /-- Vol. I, ∗5·16, p. 129. Under the hypothesis, ∗4·82 gives ¬p and ∗4·83 gives p;
     ∗2·65 concludes. -/
