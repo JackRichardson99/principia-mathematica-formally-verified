@@ -814,6 +814,52 @@ theorem pm92_ready (hx : G x = some a) (hp : BodyAt G a p) :
   have rz := pm915_open hp (Has.var hx) True.intro
   exact ⟨⟨hp.1, rz.1⟩, ⟨hp.2, rz.2⟩⟩
 
+/-- At a universal right disjunct the ∗9·08 tree starts with ∀, so
+    no one-step expansion to the ∗9·05 tree is possible. -/
+theorem pm92_no_fold (a b : Ty) (u w z : F) :
+    ¬ Expands (disj (.bind exist a u) (.bind univ b w)) (.bind exist a z) := by
+  intro bad
+  have clash := expansion_unique bad Expands.d08
+  cases clash
+
+/-- The formula is still well formed and available via the alternative
+    postulate. Only the particular ∗9·05 step in the trace is excluded. -/
+theorem pm92_quantified (hx : G x = some .ind) :
+    let z := instantiateF (free x) testBody
+    let goal := impliesF (.bind univ .ind testBody) z
+    Ready G goal ∧ Trace G .alternative goal ∧
+    ¬ Expands (disj (.bind exist .ind (.neg testBody)) z)
+      (.bind exist .ind (disj (.neg testBody) (shift z))) := by
+  have ext : Extends emptyB G := by
+    intro y k h
+    cases h
+  have hp : BodyAt G .ind testBody :=
+    ⟨extend_typed ext body_no_argument.1.1, body_no_argument.1.2⟩
+  intro z goal
+  refine ⟨pm92_ready hx hp, pm101_primitive hx hp, ?_⟩
+  exact pm92_no_fold .ind (.arr .ind .prop) (.neg testBody)
+    (.atom (app (bound 0) (free x))) _
+
+/-- Both binders have the same type. Shifting both sides passes typing
+    and scope but wrongly binds both occurrences to the universal. -/
+theorem d08_capture_control :
+    let atom0 := F.atom (bound 0)
+    let atom1 := F.atom (bound 1)
+    let src := disj (.bind exist .prop atom0) (.bind univ .prop atom0)
+    let nest := fun u => F.bind univ .prop (.bind exist .prop u)
+    Expands src (nest (disj atom0 atom1)) ∧
+    Ready emptyB (nest (disj atom1 atom1)) ∧
+    ¬ Expands src (nest (disj atom1 atom1)) := by
+  intro atom0 atom1 src nest
+  have ok : Expands src (nest (disj atom0 atom1)) :=
+    Expands.d08 (p := atom0) (r := atom0)
+  refine ⟨ok, ⟨⟨Has.idx rfl, Has.idx rfl⟩, Nat.lt_succ_self 1, Nat.lt_succ_self 1⟩, ?_⟩
+  intro bad
+  have clash := expansion_unique ok bad
+  change F.bind univ .prop (.bind exist .prop (disj (.atom (bound 0)) (.atom (bound 1)))) =
+    F.bind univ .prop (.bind exist .prop (disj (.atom (bound 1)) (.atom (bound 1)))) at clash
+  cases clash
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -864,3 +910,7 @@ end M2.SectionB
 #print axioms M2.SectionB.pm92_derived
 #print axioms M2.SectionB.pm101_primitive
 #print axioms M2.SectionB.pm92_ready
+
+#print axioms M2.SectionB.pm92_no_fold
+#print axioms M2.SectionB.pm92_quantified
+#print axioms M2.SectionB.d08_capture_control
