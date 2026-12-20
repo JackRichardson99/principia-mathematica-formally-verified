@@ -952,16 +952,47 @@ theorem nearest_binder_example (hx : G 0 = some Ty.ind)
       have impossible : Ty.arr Ty.ind Ty.prop = Ty.ind := Option.some.inj h
       cases impossible
 
+-- Direct membership proofs keep the result independent of propext.
+private theorem entry_cons {a b : Nat × Ty} {l : Lexical} :
+    a ∈ b :: l ↔ a = b ∨ a ∈ l := by
+  constructor
+  · intro h
+    cases h with
+    | head => exact .inl rfl
+    | tail _ t => exact .inr t
+  · rintro (e | t)
+    · cases e
+      exact .head _
+    · exact .tail _ t
+
+private theorem perm_entry {ds es : Lexical} {a : Nat × Ty}
+    (p : ds.Perm es) : a ∈ ds ↔ a ∈ es := by
+  induction p with
+  | nil => exact Iff.rfl
+  | cons _ _ ih =>
+    exact entry_cons.trans ((or_congr Iff.rfl ih).trans entry_cons.symm)
+  | swap x y l =>
+    have exchange (u v : Nat × Ty) : a ∈ u :: v :: l → a ∈ v :: u :: l := by
+      intro h
+      rcases entry_cons.mp h with e | t
+      · exact .tail _ (entry_cons.mpr (.inl e))
+      · rcases entry_cons.mp t with e | r
+        · exact entry_cons.mpr (.inl e)
+        · exact .tail _ (.tail _ r)
+    exact ⟨exchange _ _, exchange _ _⟩
+  | trans _ _ ih jh => exact ih.trans jh
+
 /-- Only the free declarations may move. The binder stack is fixed. -/
 theorem perm_lookup {ds es : Lexical} {g h : Ctx}
     (p : ds.Perm es) (dg : readFree ds = some g) (eh : readFree es = some h)
     (l : Lexical) (x : Nat) (k : Ty) :
     lookupName g x l = some k ↔ lookupName h x l = some k := by
   induction l with
-  | nil => exact (free_decl_lookup dg).trans (p.mem_iff.trans (free_decl_lookup eh).symm)
+  | nil => exact (free_decl_lookup dg).trans ((perm_entry p).trans (free_decl_lookup eh).symm)
   | cons head rest ih =>
     obtain ⟨y,b⟩ := head
-    rw [lookupName, lookupName h]
+    change (if x = y then some b else lookupName g x rest) = some k ↔
+      (if x = y then some b else lookupName h x rest) = some k
     split
     · exact Iff.rfl
     · exact ih
