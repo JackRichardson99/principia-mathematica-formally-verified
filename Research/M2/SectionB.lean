@@ -860,7 +860,7 @@ theorem d08_capture_control :
     F.bind univ .prop (.bind exist .prop (disj (.atom (bound 1)) (.atom (bound 1)))) at clash
   cases clash
 
-/-- Scope audit for ∗9·21 (4)–(7), 1910 p. 139. The two predicate
+/- Scope audit for ∗9·21 (4)–(7), 1910 p. 139. The two predicate
     symbols take individuals. The integers below are binder indices. -/
 namespace Scope921
 
@@ -899,8 +899,8 @@ theorem ready4 (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .ind .
     Ready G line4 := by
   exact ⟨⟨⟨Has.ap (Has.var hf) (Has.idx rfl), Has.ap (Has.var hg) (Has.idx rfl)⟩,
       Has.ap (Has.var hf) (Has.idx rfl), Has.ap (Has.var hg) (Has.idx rfl)⟩,
-    ⟨⟨True.intro, by decide⟩, True.intro, by decide⟩,
-    ⟨True.intro, by decide⟩, True.intro, by decide⟩
+    ⟨⟨True.intro, (show 1 < 3 by decide)⟩, True.intro, (show 1 < 3 by decide)⟩,
+    ⟨True.intro, (show 0 < 3 by decide)⟩, True.intro, (show 2 < 3 by decide)⟩
 
 end Scope921
 
