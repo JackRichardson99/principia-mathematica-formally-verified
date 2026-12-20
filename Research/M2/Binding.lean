@@ -439,7 +439,65 @@ theorem composition_outputs_typed
   exact ⟨Has.quant (Has.ap (Has.ap rel (Has.var hx)) outer),
          Has.quant (Has.ap (Has.ap rel outer) outer)⟩
 
+/-- Transport indexed preservation to named substitution in a fixed scope. -/
+theorem named_preserves_typing {scope : List Nat} {s v : N}
+    (hs : Has G B (resolve (env scope) s) a) (hx : G x = some b)
+    (hv : Has G B (resolve (env scope) v) b) :
+    Has G B (resolve (env scope) (namedSub scope x v s)) a := by
+  rw [named_indexed_agreement]
+  exact subst_preserves_typing hs hx hv
+
+/-- Type preservation along both paths does not require the freshness
+    hypothesis needed to equate the endpoints. Include the updated argument. -/
+theorem composition_paths_typed {scope : List Nat} {s w v : N}
+    {y : Nat} {c : Ty}
+    (hs : Has G B (resolve (env scope) s) a)
+    (hx : G x = some b) (hw : Has G B (resolve (env scope) w) b)
+    (hy : G y = some c) (hv : Has G B (resolve (env scope) v) c) :
+    Has G B (resolve (env scope) (namedSub scope x w s)) a ∧
+    Has G B (resolve (env scope) (namedSub scope y v s)) a ∧
+    Has G B (resolve (env scope) (namedSub scope y v w)) b ∧
+    Has G B (resolve (env scope) (namedSub scope y v (namedSub scope x w s))) a ∧
+    Has G B (resolve (env scope) (namedSub scope x (namedSub scope y v w)
+      (namedSub scope y v s))) a := by
+  have left := named_preserves_typing hs hx hw
+  have right := named_preserves_typing hs hy hv
+  have arg := named_preserves_typing hw hy hv
+  exact ⟨left, right, arg, named_preserves_typing left hy hv,
+    named_preserves_typing right hx arg⟩
+
+/-- The partial-relation example starts well typed, stays well typed at
+    each step, and still ends with distinct resolved propositions. -/
+theorem composition_path_example
+    (hx : G 0 = some Ty.ind) (hp : G 1 = some (.arr .ind .prop))
+    (hr : G 3 = some (.arr .ind (.arr .ind .prop)))
+    (ha : B 0 = some Ty.ind) :
+    let t := N.quant 2 Ty.ind (.ap (.var 1) (.var 0))
+    let u := N.var 2
+    let v := N.ap (.var 3) (.var 0)
+    let e := env [2]
+    let l := namedSub [2] 1 v (namedSub [2] 0 u t)
+    let r := namedSub [2] 0 (namedSub [2] 1 v u) (namedSub [2] 1 v t)
+    Has G B (resolve e t) .prop ∧
+    Has G B (resolve e (namedSub [2] 0 u t)) .prop ∧
+    Has G B (resolve e (namedSub [2] 1 v t)) .prop ∧
+    Has G B (resolve e (namedSub [2] 1 v u)) .ind ∧
+    Has G B (resolve e l) .prop ∧ Has G B (resolve e r) .prop ∧
+    resolve e l ≠ resolve e r := by
+  intro t u v e l r
+  have ht : Has G B (resolve (env [2]) t) .prop :=
+    Has.quant (Has.ap (Has.var hp) (Has.var hx))
+  have hu : Has G B (resolve (env [2]) u) .ind := Has.idx ha
+  have hv : Has G B (resolve (env [2]) v) (.arr .ind .prop) :=
+    Has.ap (Has.var hr) (Has.var hx)
+  obtain ⟨h₁, h₂, h₃, h₄, h₅⟩ := composition_paths_typed ht hx hu hp hv
+  exact ⟨ht, h₁, h₂, h₃, h₄, h₅, named_composition_counterexample⟩
+
 end M2
+
+#print axioms M2.named_preserves_typing
+#print axioms M2.composition_paths_typed
+#print axioms M2.composition_path_example
 
 #print axioms M2.composition_outputs_typed
 
