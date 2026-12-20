@@ -695,7 +695,86 @@ theorem repeated_predicate_typed
   intro bad
   cases bad
 
+/-- An enclosing list of names suffices for index bounds. No typing
+    assumptions are needed, even if the list repeats a name. -/
+theorem resolve_scoped (scope : List Nat) (t : N) :
+    Scoped scope.length (resolve (env scope) t) := by
+  induction t generalizing scope with
+  | var z =>
+    change Scoped scope.length (env scope z)
+    induction scope with
+    | nil => exact True.intro
+    | cons y ys ih =>
+      rw [env, extend]
+      by_cases h : z = y
+      · rw [ite_eq_left h]
+        exact Nat.zero_lt_succ _
+      · rw [ite_eq_right h]
+        exact ren_scope ys.length (ys.length + 1) Nat.succ (env ys z)
+          (fun _ hi => Nat.succ_lt_succ hi) ih
+  | ap f a ih jh => exact ⟨ih scope, jh scope⟩
+  | quant y k t ih => exact ih (y :: scope)
+
+/-- A binder for the target shields its whole body. The named syntax may
+    change by alpha conversion, hence we compare resolved terms. -/
+theorem shadowed_quant (scope : List Nat) (x : Nat) (k : Ty) (v body : N) :
+    resolve (env scope) (namedSub scope x v (.quant x k body)) =
+      resolve (env scope) (.quant x k body) := by
+  rw [named_indexed_agreement]
+  change all k (sub x (liftT (resolve (env scope) v))
+    (resolve (env (x :: scope)) body)) = all k (resolve (env (x :: scope)) body)
+  apply congrArg (all k)
+  have noFree : ¬ FV x (resolve (env (x :: scope)) body) := by
+    have go (s : N) (e : Env) (he : ∀ z, ¬ FV x (e z)) : ¬ FV x (resolve e s) := by
+      induction s generalizing e with
+      | var z => exact he z
+      | ap f a ih jh => exact fun occ => Or.elim occ (ih e he) (jh e he)
+      | quant y a s ih =>
+        apply ih (extend e y)
+        intro z
+        rw [extend]
+        by_cases h : z = y
+        · rw [ite_eq_left h]
+          exact fun p => p
+        · rw [ite_eq_right h]
+          exact fun p => he z ((fv_ren x Nat.succ (e z)).mp p)
+    apply go body (env (x :: scope))
+    intro z
+    rcases env_lookup (x :: scope) z with ⟨_, i, hi⟩ | ⟨hs, hf⟩
+    · rw [hi]
+      exact fun p => p
+    · rw [hf]
+      intro h
+      change z = x at h
+      subst z
+      exact hs (by rw [shadow, ite_eq_left rfl])
+  exact subst_absent x _ _ noFree
+
+/-- Even two arbitrary replacements leave the bound predicate untouched.
+    Only the outer individual's type is used, with no free predicate entry. -/
+theorem shadowed_predicate_paths (u v : N) (ha : B 0 = some Ty.ind) :
+    let t := N.quant 1 (.arr .ind .prop) (.ap (.var 1) (.var 2))
+    let l := namedSub [2] 1 v (namedSub [2] 1 u t)
+    let r := namedSub [2] 1 (namedSub [2] 1 v u) (namedSub [2] 1 v t)
+    let result := all (.arr .ind .prop) (app (bound 0) (bound 1))
+    resolve (env [2]) l = result ∧ resolve (env [2]) r = result ∧
+      Scoped 1 result ∧ Has G B result .prop := by
+  intro t l r result
+  have fixed (w : N) : resolve (env [2]) (namedSub [2] 1 w t) = result :=
+    shadowed_quant [2] 1 (.arr .ind .prop) w (.ap (.var 1) (.var 2))
+  have twice (w z : N) :
+      resolve (env [2]) (namedSub [2] 1 z (namedSub [2] 1 w t)) = result := by
+    rw [named_indexed_agreement, fixed w]
+    rfl
+  have fn : Has G (push (.arr .ind .prop) B) (bound 0) (.arr .ind .prop) := Has.idx rfl
+  have arg : Has G (push (.arr .ind .prop) B) (bound 1) .ind := Has.idx ha
+  exact ⟨twice u v, twice v (namedSub [2] 1 v u), resolve_scoped [2] t, Has.quant (Has.ap fn arg)⟩
+
 end M2
+
+#print axioms M2.resolve_scoped
+#print axioms M2.shadowed_quant
+#print axioms M2.shadowed_predicate_paths
 
 #print axioms M2.repeated_predicate_typed
 
