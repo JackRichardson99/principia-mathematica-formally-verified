@@ -766,6 +766,7 @@ inductive Method where
 /-- One definition expanded in a specified formula context. -/
 inductive AtStep : F → F → Prop where
   | root {u w} : Expands u w → AtStep u w
+  | negative {u w} : AtStep u w → AtStep (.neg u) (.neg w)
   | left {u w z} : AtStep u w → AtStep (disj u z) (disj w z)
   | right {u w z} : AtStep u w → AtStep (disj z u) (disj z w)
   | binder {u w q k} : AtStep u w → AtStep (.bind q k u) (.bind q k w)
@@ -774,6 +775,7 @@ theorem step_ready (e : AtStep p r) (ht : Typed G B p) (hs : Scope n p) :
     Typed G B r ∧ Scope n r := by
   induction e generalizing B n with
   | root d => exact ⟨expand_ty d ht, expand_scope d hs⟩
+  | negative _ ih => exact ih ht hs
   | left _ ih =>
     obtain ⟨t', s'⟩ := ih ht.1 hs.1
     exact ⟨⟨t', ht.2⟩, s', hs.2⟩
@@ -786,6 +788,7 @@ theorem step_ready (e : AtStep p r) (ht : Typed G B p) (hs : Scope n p) :
     the inputs needed for this comparison. No Lean axiom is introduced.
     The implication is object syntax, separate from Assert. -/
 inductive Trace (G : Ctx) : Method → F → Prop where
+  | pm12 {u : F} : Plain u → Ready G u → Trace G .original (impliesF (disj u u) u)
   | pm21 {u : F} : Plain u → Ready G u → Trace G .original (disj (.neg u) u)
   | pm91 {u : F} {y : Nat} {k : Ty} : G y = some k → BodyAt G k u →
       Trace G .original (impliesF (instantiateF (free y) u) (.bind exist k u))
@@ -1176,6 +1179,61 @@ theorem pm925 (hp : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
 
 end Scope925
 
+namespace Scope93
+open Scope921
+
+-- ∗9·3, p. 140. Under ∃y, x is still free until line (3).
+abbrev atomX := fz 0
+abbrev predAt := phi 0
+abbrev universal := every (predAt 0)
+abbrev lineOne := impliesF (disj atomX atomX) atomX
+abbrev matrix := impliesF (disj atomX (predAt 0)) atomX
+abbrev lineTwo := ex matrix
+abbrev lineThree := every (ex (impliesF (disj (predAt 1) (predAt 0)) (predAt 1)))
+abbrev moved := every (disj (ex (.neg (disj (predAt 1) (predAt 0)))) (predAt 0))
+abbrev inside := every (impliesF (every (disj (predAt 1) (predAt 0))) (predAt 0))
+abbrev lineFour := every (impliesF (disj (predAt 0) universal) (predAt 0))
+
+theorem selective93 :
+    instantiateF (free 0) matrix = lineOne ∧ generalizeF 0 .ind lineTwo = lineThree ∧
+    abstractF 0 lineOne ≠ matrix := by
+  refine ⟨rfl, rfl, ?_⟩
+  intro e
+  have occ : Occurs 0 matrix := .inr (.inr rfl)
+  exact ((close_names 0 0 lineOne).mp (e.symm ▸ occ)).2 rfl
+
+theorem folds :
+    AtStep lineFour inside ∧ AtStep inside moved ∧ AtStep moved lineThree := by
+  have plain : Plain (predAt 0) := ⟨True.intro, True.intro⟩
+  have f4 : Expands (disj (predAt 0) universal) (every (disj (predAt 1) (predAt 0))) :=
+    Expands.d04 (p := predAt 0) plain
+  have f5 : Expands (disj (ex (.neg (disj (predAt 1) (predAt 0)))) (predAt 0))
+      (ex (impliesF (disj (predAt 1) (predAt 0)) (predAt 1))) :=
+    Expands.d05 (p := .neg (disj (predAt 1) (predAt 0))) plain
+  exact ⟨.binder (.left (.negative (.root f4))), .binder (.left (.root .d01)), .binder (.root f5)⟩
+
+theorem firstFour (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind) :
+    Ready G lineFour ∧ Trace G .original lineFour := by
+  have h0 : BodyAt G .ind (predAt 0) :=
+    ⟨Has.ap (Has.var hp) (Has.idx rfl), True.intro, Nat.zero_lt_succ 0⟩
+  have h4 : Ready G lineFour :=
+    ⟨⟨⟨h0.1, Has.ap (Has.var hp) (Has.idx rfl)⟩, h0.1⟩,
+      ⟨h0.2, True.intro, Nat.zero_lt_succ 1⟩, h0.2⟩
+  obtain ⟨a4,a1,a5⟩ := folds
+  have i := step_ready a4 h4.1 h4.2
+  have m := step_ready a1 i.1 i.2
+  have h3 := step_ready a5 m.1 m.2
+  have outerBody : BodyAt G .ind (ex (impliesF (disj (predAt 1) (predAt 0)) (predAt 1))) := h3
+  have slot : BodyAt G .ind matrix := pm915_open outerBody (Has.var hx) True.intro
+  have base : Ready G atomX := pm915_open h0 (Has.var hx) True.intro
+  have one : Trace G .original lineOne := Trace.pm12 ⟨True.intro, True.intro⟩ base
+  have two : Trace G .original lineTwo := Trace.detach one (Trace.pm91 hx slot)
+  have occ : Occurs 0 lineTwo := .inr (.inr rfl)
+  have three : Trace G .original lineThree := Trace.generalize hx occ two
+  exact ⟨h4, Trace.context a4 (Trace.context a1 (Trace.context a5 three))⟩
+
+end Scope93
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -1257,3 +1315,7 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope925.composite_steps
 #print axioms M2.SectionB.Scope925.composite_identity
 #print axioms M2.SectionB.Scope925.pm925
+
+#print axioms M2.SectionB.Scope93.selective93
+#print axioms M2.SectionB.Scope93.folds
+#print axioms M2.SectionB.Scope93.firstFour
