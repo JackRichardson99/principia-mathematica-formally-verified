@@ -1694,24 +1694,26 @@ theorem Principia.PM_5_61 (p q : Formula) :
     syll (comp (PM_2_08 _) (lift (esymm (PM_4_31 p q)))) (PM_4_22 p (disj q p) (disj p q))
   have h := mpe (PM_5_32 (neg q) p (disj p q)) (syll (PM_4_74 q p) adj)
   exact etrans (PM_4_3 _ _) (etrans (esymm h) (PM_4_3 _ _))
-/-- Vol. I, ∗5·62, p. 130. Simp one way; Perm, ∗4·7 and ∗3·22 the other. -/
+/-- Vol. I, ∗5·62, p. 130. Use the entire printed instance of ∗4·7
+    backwards. ∗4·85 transports the factor exchange beneath q ⊃. -/
 theorem Principia.PM_5_62 (p q : Formula) :
-    Derives (PM_4_01 (disj (PM_3_01 p q) (neg q)) (disj p (neg q))) :=
-  eqv (disjCongr (PM_3_26 p q) (PM_2_08 (neg q)))
-    (syll (syll (syll (Derives.perm p (neg q)) (mp_of (PM_4_7 q p)))
-      (Derives.mp (PM_2_05 q _ _) (PM_3_22 q p))) (Derives.perm (neg q) (PM_3_01 p q)))
+    Derives (PM_4_01 (disj (PM_3_01 p q) (neg q)) (disj p (neg q))) := by
+  have flip : Derives (PM_4_01 (imp q (PM_3_01 p q)) (imp q (PM_3_01 q p))) :=
+    Derives.mp (PM_4_85 _ _ q) (PM_4_3 p q)
+  have cited : Derives (PM_4_01 (imp q p) (imp q (PM_3_01 q p))) := PM_4_7 q p
+  exact etrans (PM_4_31 (PM_3_01 p q) (neg q))
+    (etrans flip (etrans (esymm cited) (PM_4_31 (neg q) p)))
 
 /-- Vol. I, ∗5·63, p. 131. ∗5·62 with q for p and ∼p for q, then ∗4·13, ∗4·3 and ∗4·31
     replace equivalents inside the disjunctions. -/
 theorem Principia.PM_5_63 (p q : Formula) :
     Derives (PM_4_01 (disj p q) (disj p (PM_3_01 (neg p) q))) := by
-  have dcong : ∀ {a a' b b' : Formula}, Derives (PM_4_01 a a') → Derives (PM_4_01 b b') →
-      Derives (PM_4_01 (disj a b) (disj a' b')) := fun ha hb =>
-    eqv (disjCongr (mp_of ha) (mp_of hb)) (disjCongr (mpr_of ha) (mpr_of hb))
-  have e1 := PM_5_62 q (neg p)
-  have e2 : Derives (PM_4_01 (disj q p) (disj q (neg (neg p)))) := dcong (PM_4_2 q) (PM_4_13 p)
+  have e1 : Derives (PM_4_01 (disj (PM_3_01 q (neg p)) (neg (neg p)))
+      (disj q (neg (neg p)))) := PM_5_62 q (neg p)
+  have e2 : Derives (PM_4_01 (disj q p) (disj q (neg (neg p)))) :=
+    Derives.mp (PM_4_39 _ _ _ _) (PM_3_03 _ _ (PM_4_2 q) (PM_4_13 p))
   have e3 : Derives (PM_4_01 (disj (PM_3_01 q (neg p)) (neg (neg p))) (disj (PM_3_01 (neg p) q) p)) :=
-    dcong (PM_4_3 q (neg p)) (esymm (PM_4_13 p))
+    Derives.mp (PM_4_39 _ _ _ _) (PM_3_03 _ _ (PM_4_3 q (neg p)) (esymm (PM_4_13 p)))
   exact etrans (PM_4_31 p q) (etrans e2 (etrans (esymm e1) (etrans e3 (PM_4_31 _ _))))
 
 /-- Vol. I, ∗5·7, p. 131. Under ¬r, ∗4·74 removes r on each side.
