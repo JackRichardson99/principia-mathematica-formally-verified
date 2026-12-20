@@ -1478,11 +1478,11 @@ theorem Principia.PM_5_17 (p q : Formula) :
   have e3 := Derives.mp (PM_4_38 _ _ _ _) (PM_3_03 _ _ e1 (PM_4_51 p q))
   exact etrans e3 (PM_4_3 _ _)
 
-/-- Vol. I, ∗5·18, p. 130. ∗5·16 read through ∗2·14 one way; ∗5·15, Perm and ∗2·53 the other. -/
+/-- Vol. I, ∗5·18, p. 130. Apply ∗5·17 to the disjunction of ∗5·15 and the exclusion of ∗5·16. -/
 theorem Principia.PM_5_18 (p q : Formula) :
     Derives (PM_4_01 (PM_4_01 p q) (neg (PM_4_01 p (neg q)))) :=
-  eqv (Derives.mp (PM_2_14 _) (PM_5_16 p q))
-    (Derives.mp (PM_2_53 _ _) (Derives.mp (Derives.perm _ _) (PM_5_15 p q)))
+  mpe (PM_5_17 (PM_4_01 p q) (PM_4_01 p (neg q)))
+    (PM_3_03 _ _ (PM_5_15 p q) (PM_5_16 p q))
 
 /-- Vol. I, ∗5·19, p. 130. ∗5·18 with p for q, detached with ∗4·2. -/
 theorem Principia.PM_5_19 (p : Formula) : Derives (neg (PM_4_01 p (neg p))) :=
