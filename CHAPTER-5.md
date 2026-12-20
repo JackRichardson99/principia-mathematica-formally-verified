@@ -68,8 +68,8 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗5·55 | 130 |  | `⊢:. p∨q .≡. p :∨: p∨q .≡. q` | ∗1·3, ∗1·4, ∗1·6, ∗2·02, ∗2·05, ∗2·08, ∗2·38, ∗2·54, ∗3·03, ∗3·26, ∗3·43, ∗4·21, ∗4·22, ∗4·31, ∗4·74, ∗5·1 | ∗1·3, ∗4·74, ∗5·1 | Expanded (∗2·54, ∗4·21, ∗4·22 and ∗4·31 adjust the cases) |
 | ∗5·6 | 130 |  | `⊢:. p.∼q .⊃. r :≡: p .⊃. q∨r` | ∗3·03, ∗3·26, ∗4·22, ∗4·64, ∗4·85, ∗4·87 | ∗4·64, ∗4·85, ∗4·87 | Expanded (project the first link of ∗4·87 twice by ∗3·26) |
 | ∗5·61 | 130 |  | `⊢: p∨q . ∼q .≡. p.∼q` | ∗2·02, ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·43, ∗4·21, ∗4·22, ∗4·3, ∗4·31, ∗4·74, ∗5·32 | ∗4·74, ∗5·32 | Expanded (∗4·22, ∗4·31 and ∗4·3 adjust and reorder) |
-| ∗5·62 | 130 |  | `⊢:. p.q .∨. ∼q :≡. p∨∼q` | ∗1·4, ∗1·6, ∗2·05, ∗2·08, ∗2·38, ∗3·03, ∗3·22, ∗3·26, ∗4·7 | ∗4·7 | Expanded (Perm and ∗3·22 added for the converse) |
-| ∗5·63 | 131 |  | `⊢:. p∨q .≡: p .∨. ∼p.q` | ∗1·6, ∗2·05, ∗2·38, ∗3·03, ∗3·26, ∗3·27, ∗4·13, ∗4·2, ∗4·21, ∗4·22, ∗4·3, ∗4·31, ∗5·62 | ∗5·62 | Expanded (∗4·13, ∗4·3 and ∗4·31 replace equivalents) |
+| ∗5·62 | 130 |  | `⊢:. p.q .∨. ∼q :≡. p∨∼q` | ∗3·03, ∗3·26, ∗4·21, ∗4·22, ∗4·3, ∗4·31, ∗4·7, ∗4·85 | ∗4·7 | Expanded (exchange factors under q ⊃ and commute the outer sums) |
+| ∗5·63 | 131 |  | `⊢:. p∨q .≡: p .∨. ∼p.q` | ∗3·03, ∗3·26, ∗4·13, ∗4·2, ∗4·21, ∗4·22, ∗4·3, ∗4·31, ∗4·39, ∗5·62 | ∗5·62 | Expanded (∗4·39 lifts product exchange and double negation) |
 | ∗5·7 | 131 |  | `⊢:. p∨r .≡. q∨r :≡: r .∨. p≡q` | ∗1·3, ∗2·02, ∗2·05, ∗2·54, ∗3·03, ∗3·26, ∗3·27, ∗3·3, ∗3·43, ∗3·44, ∗4·21, ∗4·22, ∗4·31, ∗4·37, ∗4·74, ∗5·1 | ∗1·3, ∗4·37, ∗4·74, ∗5·1 | Expanded (commute and chain under ∼r) |
 | ∗5·71 | 131 |  | `⊢:. q⊃∼r .⊃: p∨q . r .≡. p.r` | ∗2·02, ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗4·21, ∗4·22, ∗4·3, ∗4·31, ∗4·39, ∗4·4, ∗4·51, ∗4·62, ∗4·74 | ∗4·22, ∗4·4, ∗4·51, ∗4·62, ∗4·74 | Expanded (commute factors and sums to match the numbered lines) |
 | ∗5·74 | 131 |  | `⊢:. p .⊃. q≡r :≡: p⊃q .≡. p⊃r` | ∗3·03, ∗3·26, ∗4·21, ∗4·22, ∗4·38, ∗4·76, ∗5·41 | ∗4·22, ∗4·38, ∗4·76, ∗5·41 | Cited |
@@ -103,6 +103,8 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 [Page 115](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/137) names ∗3·43 Comp. In ∗5·35 this gives p ⊃ q.r and ∗5·1 carries q.r to q ≡ r. The ∗2·04 index references remain visible in the comparison column. The supplied Id in ∗5·3 and intermediate derivation of p ⊃ r in ∗5·31 are counted as expansions.
 
 ## Notes on particular entries
+
+- **∗5·62–63.** The [p. 130 bracket](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/152) swaps the arguments of ∗4·7. After commuting the outer sum, the left side of ∗5·62 is q ⊃ p.q. Exchange the factors under the implication, reverse the cited equivalence to reach q ⊃ p, then commute back. The [p. 131 bracket](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/153) replaces p by q and q by ∼p simultaneously. Both sums in this instance end in ∼∼p. Lean records the unaltered instance before ∗4·39 lifts the adjustments. The brackets omit the intervening steps, so both entries remain Expanded.
 
 - **∗5·54–55, modern check.** The [1910 brackets on p. 130](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/152) give different routes. Keep both numbered proofs. In `cross_554`, symmetry and ∗4·71–72 identify (p.q ≡ p) and (p∨q ≡ q) through the same implication p ⊃ q. Interchanging p and q and commuting both connectives gives the other pair. In `cross_555`, ∗4·39 transports the alternatives of ∗5·54, then Perm restores the order in ∗5·55. At p false and q true the product equals p and the sum equals q. Comparing first alternatives directly would fail although both whole disjunctions hold. This check adds no historical dependency or numbered result.
 
