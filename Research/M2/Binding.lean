@@ -631,7 +631,7 @@ theorem sub_twice (x : Nat) (u v t : T) :
   | free z =>
     by_cases e : z = x
     · subst z
-      rw [sub, ite_eq_left rfl, sub x (sub x v u) (free x), ite_eq_left rfl]
+      rw [sub, ite_eq_left rfl, sub, ite_eq_left rfl]
     · rw [sub, ite_eq_right e, sub, ite_eq_right e, sub, ite_eq_right e]
   | bound => rfl
   | app f a ih jh => exact congrArg₂ app (ih u v) (jh u v)
