@@ -670,7 +670,7 @@ theorem away_formula (h : Away x s d) (fresh : ¬ Occurs x p) :
   | atom t => exact congrArg F.atom (away_term h fresh)
   | neg _ ih => exact congrArg F.neg (ih h fresh)
   | disj _ _ ih jh =>
-    exact congrArg₂ F.disj (ih h (fun o => fresh (.inl o))) (jh h (fun o => fresh (.inr o)))
+    rw [applyF, applyF, ih h (fun o => fresh (.inl o)), jh h (fun o => fresh (.inr o))]
   | bind q k _ ih => exact congrArg (F.bind q k) (ih (away_under h) fresh)
 
 theorem close_open_fresh (fresh : ¬ Occurs x p) :
@@ -679,12 +679,16 @@ theorem close_open_fresh (fresh : ¬ Occurs x p) :
   constructor
   · intro y ne
     change (if y = x then bound 0 else free y) = free y
-    exact if_neg ne
+    split
+    · contradiction
+    · rfl
   · intro i
     cases i with
     | zero =>
       change (if x = x then bound 0 else free x) = bound 0
-      exact if_pos rfl
+      split
+      · rfl
+      · contradiction
     | succ j => rfl
 
 /-- Uniqueness concerns syntax at a specified fresh name, not extensional
