@@ -1261,14 +1261,17 @@ theorem Principia.PM_4_78 (p q r : Formula) :
       Derives (PM_4_01 y x) := mpe (PM_4_21 x y) xy
   let a := neg p
   have start := PM_4_2 (disj (imp p q) (imp p r))
-  have regroup := joinEquiv start (PM_4_33 a q (disj a r))
+  have regroup : Derives (PM_4_01 (disj (imp p q) (imp p r))
+      (disj a (disj q (disj a r)))) := joinEquiv start (PM_4_33 a q (disj a r))
   -- q ∨ (a ∨ r) ≡ a ∨ (q ∨ r)
   have swap := joinEquiv (revEquiv (PM_4_33 q a r))
     (joinEquiv (Derives.mp (PM_4_37 _ _ r) (PM_4_31 q a)) (PM_4_33 a q r))
   -- ∗4·37 changes the left operand, so commute the outer disjunction twice.
-  have middle := joinEquiv (PM_4_31 a (disj q (disj a r)))
+  have middle : Derives (PM_4_01 (disj a (disj q (disj a r)))
+      (disj a (disj a (disj q r)))) := joinEquiv (PM_4_31 a (disj q (disj a r)))
     (joinEquiv (Derives.mp (PM_4_37 _ _ a) swap) (PM_4_31 (disj a (disj q r)) a))
-  have adjacent := joinEquiv (joinEquiv regroup middle) (revEquiv (PM_4_33 a a (disj q r)))
+  have adjacent : Derives (PM_4_01 (disj (imp p q) (imp p r))
+      (disj (disj a a) (disj q r))) := joinEquiv (joinEquiv regroup middle) (revEquiv (PM_4_33 a a (disj q r)))
   have reduce := Derives.mp (PM_4_37 _ _ (disj q r)) (revEquiv (PM_4_25 a))
   exact joinEquiv (joinEquiv adjacent reduce) (PM_4_2 (imp p (disj q r)))
 
@@ -1280,8 +1283,9 @@ theorem Principia.PM_4_79 (p q r : Formula) :
   have first := Derives.mp (PM_4_39 _ _ _ _) (PM_3_03 _ _ (PM_4_1 q p) (PM_4_1 r p))
   have second := Derives.mp (PM_4_22 _ _ _)
     (PM_3_03 _ _ first (PM_4_78 (neg p) (neg q) (neg r)))
-  have third := Derives.mp (PM_4_22 _ _ _)
-    (PM_3_03 _ _ second (eqv (PM_2_15 p d) (PM_2_15 d p)))
+  have transpose : Derives (PM_4_01 (imp (neg p) d) (imp (neg d) p)) :=
+    eqv (PM_2_15 p d) (PM_2_15 d p)
+  have third := Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ second transpose)
   exact Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ third (PM_4_2 (imp (PM_3_01 q r) p)))
 
 /-- Vol. I, ∗4·8, p. 127. ∗2·01 and ∗2·02. -/
@@ -1841,3 +1845,36 @@ example (p q r : Formula) :
       (PM_4_01 p (neg (PM_3_01 q r)))) := PM_4_12 (PM_3_01 q r) p
   fail_if_success exact literal
   exact eqv (PM_2_03 (PM_3_01 q r) p) (PM_2_03 p (PM_3_01 q r))
+
+/-- Modern two-point witnesses for the warning after ∗4·79 (p. 127).
+    Read the inner implications as inclusion and the outer ∨ as
+    propositional disjunction. These are checks outside Derives. -/
+theorem Principia.class_limits :
+    let sub := fun (u v : Bool → Prop) => ∀ i, u i → v i
+    let q := fun i : Bool => i = false
+    let r := fun i : Bool => i = true
+    let top := fun _ : Bool => True
+    let bot := fun _ : Bool => False
+    (sub top (fun i => q i ∨ r i) ∧ ¬ (sub top q ∨ sub top r)) ∧
+    (sub (fun i => q i ∧ r i) bot ∧ ¬ (sub q bot ∨ sub r bot)) := by
+  intro sub q r top bot
+  constructor
+  · constructor
+    · intro i _
+      cases i
+      · exact Or.inl rfl
+      · exact Or.inr rfl
+    · rintro (h | h)
+      · have bad : true = false := h true trivial
+        cases bad
+      · have bad : false = true := h false trivial
+        cases bad
+  · constructor
+    · intro i both
+      have bad : false = true := Eq.trans (Eq.symm both.1) both.2
+      cases bad
+    · rintro (h | h)
+      · exact h false rfl
+      · exact h true rfl
+
+#print axioms Principia.class_limits
