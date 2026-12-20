@@ -28,7 +28,7 @@ The rules of [CHAPTER-4.md](CHAPTER-4.md) are reused. ∗5 adds six, again prove
 
 ## How to read the classifications
 
-The categories and the meaning of **cited** are those of [CHAPTER-4.md](CHAPTER-4.md). **Variant** marks a proof that uses an equivalent form of a printed citation: in ∗5·42 and ∗5·6, Exp and Imp (∗3·3, ∗3·31) stand in for ∗4·87, which combines them. **Reconstruction** marks a different route. ∗5 has more of these than ∗4, 13 of 38. The printed proofs of ∗5 often cite a chain of ∗4 equivalences or an earlier ∗5 result, where the Lean proof argues under a hypothesis directly. These routes remain to be checked against the scans.
+The categories and the meaning of **cited** are those of [CHAPTER-4.md](CHAPTER-4.md). **Variant** marks a proof that uses an equivalent form of a printed citation: in ∗5·42 and ∗5·6, Exp and Imp (∗3·3, ∗3·31) stand in for ∗4·87, which combines them. **Reconstruction** marks a different route. ∗5 has more of these than ∗4, 9 of 38. The printed proofs of ∗5 often cite a chain of ∗4 equivalences or an earlier ∗5 result, where the Lean proof argues under a hypothesis directly. These routes remain to be checked against the scans.
 
 ## Proposition register
 
@@ -44,18 +44,18 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗5·15 | 129 |  | `⊢: p≡q .∨. p≡∼q` | ∗1·6, ∗2·05, ∗2·38, ∗2·54, ∗3·03, ∗3·26, ∗3·27, ∗3·44, ∗4·12, ∗4·51, ∗4·61, ∗5·1 | ∗2·54, ∗4·12, ∗4·41, ∗4·61, ∗5·1 | Reconstruction (cases by ∗3·44, not distribution by ∗4·41) |
 | ∗5·16 | 129 |  | `⊢. ∼(p≡q . p≡∼q)` | ∗2·05, ∗2·65, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗4·82, ∗4·83 | ∗2·01, ∗2·04, ∗2·05, ∗2·08, ∗3·26, ∗3·27, ∗3·3, ∗4·51, ∗4·65, ∗4·82 | Reconstruction (∗4·82, ∗4·83 and ∗2·65, not ∗4·51 and ∗4·65) |
 | ∗5·17 | 129 |  | `⊢: p∨q . ∼(p.q) .≡. p≡∼q` | ∗1·4, ∗2·05, ∗2·53, ∗2·54, ∗3·03, ∗4·22, ∗4·3, ∗4·38, ∗4·51 | ∗2·03, ∗4·21, ∗4·38, ∗4·63, ∗4·64 | Reconstruction (∗4·51 and ∗2·53, not ∗4·63, ∗4·64 and ∗2·03) |
-| ∗5·18 | 130 |  | `⊢: p≡q .≡. ∼(p≡∼q)` | ∗1·4, ∗2·14, ∗2·53, ∗3·03, ∗5·15, ∗5·16 | ∗5·15, ∗5·16, ∗5·17 | Reconstruction (from ∗5·15 and ∗5·16 without ∗5·17) |
+| ∗5·18 | 130 |  | `⊢: p≡q .≡. ∼(p≡∼q)` | ∗3·03, ∗3·26, ∗5·15, ∗5·16, ∗5·17 | ∗5·15, ∗5·16, ∗5·17 | Cited |
 | ∗5·19 | 130 |  | `⊢. ∼(p≡∼p)` | ∗3·26, ∗4·2, ∗5·18 | ∗4·2, ∗5·18 | Cited |
 | ∗5·21 | 130 |  | `⊢: ∼p . ∼q .⊃. p≡q` | ∗2·05, ∗3·27, ∗4·11, ∗5·1 | ∗4·11, ∗5·1 | Cited |
 | ∗5·22 | 130 |  | `⊢:. ∼(p≡q) .≡: p.∼q .∨. q.∼p` | ∗3·03, ∗4·22, ∗4·39, ∗4·51, ∗4·61 | ∗4·39, ∗4·51, ∗4·61 | Cited |
 | ∗5·23 | 130 |  | `⊢:. p≡q .≡: p.q .∨. ∼p.∼q` | ∗3·03, ∗3·26, ∗3·27, ∗3·47, ∗4·13, ∗4·2, ∗4·21, ∗4·22, ∗4·3, ∗4·39, ∗5·18, ∗5·22 | ∗4·13, ∗4·36, ∗5·18, ∗5·22 | Variant (∗4·13 and ∗4·3 with ∗4·39 in place of ∗4·36) |
 | ∗5·24 | 130 |  | `⊢:. ∼(p.q .∨. ∼p.∼q) .≡: p.∼q .∨. q.∼p` | ∗3·03, ∗3·26, ∗4·11, ∗4·21, ∗4·22, ∗5·22, ∗5·23 | ∗5·22, ∗5·23 | Expanded (∗4·11 negates both sides of ∗5·23) |
 | ∗5·25 | 130 |  | `⊢:. p∨q .≡: p⊃q .⊃. q` | ∗2·62, ∗2·68, ∗3·03 | ∗2·62, ∗2·68 | Cited |
-| ∗5·3 | 130 |  | `⊢:. p.q .⊃. r :≡: p.q .⊃. p.r` | ∗2·02, ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·27, ∗3·43 | ∗2·02, ∗2·04, ∗2·05 | Reconstruction (Comp and Simp, not ∗2·04) |
-| ∗5·31 | 130 |  | `⊢:. r . p⊃q :⊃: p .⊃. q.r` | ∗2·02, ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43 | ∗2·02, ∗2·04 | Reconstruction (Simp and Comp as on p. 130, using ∗3·43 for Comp where the index lists ∗2·04) |
+| ∗5·3 | 130 |  | `⊢:. p.q .⊃. r :≡: p.q .⊃. p.r` | ∗2·02, ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·27, ∗3·43 | ∗2·02, ∗2·04, ∗2·05 | Expanded (Id holds the given implication fixed alongside Simp) |
+| ∗5·31 | 130 |  | `⊢:. r . p⊃q :⊃: p .⊃. q.r` | ∗2·02, ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43 | ∗2·02, ∗2·04 | Expanded (Simp projections and Syll supply both inputs to Comp) |
 | ∗5·32 | 130 |  | `⊢:. p .⊃. q≡r :≡: p.q .≡. p.r` | ∗3·03, ∗3·26, ∗3·3, ∗3·31, ∗4·21, ∗4·22, ∗4·38, ∗4·76, ∗5·3 | ∗3·3, ∗3·31, ∗4·76, ∗5·3 | Expanded (∗4·38 combines the two converted factors) |
 | ∗5·33 | 130 |  | `⊢:. p . q⊃r .≡: p : p.q .⊃. r` | ∗2·02, ∗2·05, ∗3·03, ∗3·2, ∗3·26, ∗3·27, ∗3·43, ∗4·84, ∗5·32 | ∗4·73, ∗4·84, ∗5·32 | Variant (q ≡ p.q under p from ∗3·2 and ∗3·27, not ∗4·73) |
-| ∗5·35 | 130 |  | `⊢:. p⊃q . p⊃r .⊃: p .⊃. q≡r` | ∗2·05, ∗3·43, ∗5·1 | ∗2·04, ∗5·1 | Reconstruction (Comp, not ∗2·04) |
+| ∗5·35 | 130 |  | `⊢:. p⊃q . p⊃r .⊃: p .⊃. q≡r` | ∗2·05, ∗3·43, ∗5·1 | ∗2·04, ∗5·1 | Cited (Comp is ∗3·43) |
 | ∗5·36 | 130 |  | `⊢: p . p≡q .≡. q . p≡q` | ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·27, ∗3·35, ∗3·43, ∗3·47 | ∗3·35, ∗4·38 | Reconstruction (Simp and Ass directly, not ∗4·38) |
 | ∗5·4 | 130 |  | `⊢:. p .⊃. p⊃q :≡. p⊃q` | ∗2·02, ∗2·43, ∗3·03 | ∗2·02, ∗2·43 | Cited |
 | ∗5·41 | 130 |  | `⊢:. p⊃q .⊃. p⊃r :≡: p .⊃. q⊃r` | ∗2·77, ∗2·86, ∗3·03 | ∗2·77, ∗2·86 | Cited |
@@ -75,7 +75,11 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗5·74 | 131 |  | `⊢:. p .⊃. q≡r :≡: p⊃q .≡. p⊃r` | ∗3·03, ∗3·26, ∗4·21, ∗4·22, ∗4·38, ∗4·76, ∗5·41 | ∗4·22, ∗4·38, ∗4·76, ∗5·41 | Cited |
 | ∗5·75 | 131 |  | `⊢:. r⊃∼q : p .≡. q∨r :⊃: p.∼q .≡. r` | ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗4·77, ∗5·6 | ∗2·04, ∗3·26, ∗3·27, ∗4·77, ∗5·6 | Reconstruction (four printed steps using ∗5·6 and ∗4·77, resolving Comp as ∗3·43 where the index lists ∗2·04) |
 
-**Summary.** 11 cited, 9 expanded, 5 variant, 13 reconstruction.
+**Summary.** 13 cited, 11 expanded, 5 variant, 9 reconstruction.
+
+**Reading [p. 130](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/152).** For ∗5·18 let A = (p ≡ q) and B = (p ≡ ∼q). The two preceding results ∗5·15 and ∗5·16 supply A∨B and ∼(A.B). Conjoin them by ∗3·03 and use the forward implication of ∗5·17 at A,B. This follows the printed substitution even though ∗5·17 itself still uses a different proof.
+
+[Page 115](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/137) names ∗3·43 Comp. In ∗5·35 this gives p ⊃ q.r and ∗5·1 carries q.r to q ≡ r. The ∗2·04 index references remain visible in the comparison column. The supplied Id in ∗5·3 and intermediate derivation of p ⊃ r in ∗5·31 are counted as expansions.
 
 ## Notes on particular entries
 
@@ -85,7 +89,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 
 ## Follow-up
 
-- [ ] Collate pp. 128–131 of the 1910 edition and the matching pages of the second edition, starting with the 13 reconstructions.
+- [ ] Collate pp. 128–131 of the 1910 edition and the matching pages of the second edition, starting with the nine reconstructions.
 - [ ] Reconstruct the printed routes, which run through ∗4·74, ∗4·77, ∗4·87 and earlier ∗5 results.
 - [ ] Independent review. The chapter is tracked in [issue #7](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/7).
 
