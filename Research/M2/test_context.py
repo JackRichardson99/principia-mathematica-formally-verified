@@ -1,5 +1,6 @@
 """Independent named typing probes for #8. No index conversion in validation."""
 import unittest
+from itertools import permutations
 
 from test_named import indexed, named_subst
 from test_substitution import IND, PRED, check, substitute
@@ -105,6 +106,17 @@ class ContextTests(unittest.TestCase):
         self.assertEqual(checked(term, "x", "y", FREE, scope), term)
         with self.assertRaises(TypeError):
             checked(term, "x", "P", FREE, scope)
+
+    def test_permute_free_keep_scope_order(self):
+        scope = (("z", IND), ("z", PRED))
+        term = ("all", "z", PRED, PX)
+        for free in permutations(FREE):
+            with self.subTest(free=free):
+                result = checked(term, "x", "z", free, scope)
+                self.assertEqual(indexed(result, ("z", "z")),
+                                 ("all", PRED, ("app", "P", 1)))
+                with self.assertRaisesRegex(TypeError, "invalid free substitution"):
+                    checked(term, "x", "z", free, scope[::-1])
 
     def test_nearest_binder_controls_replacement_type(self):
         scope = (("z", IND), ("z", PRED))
