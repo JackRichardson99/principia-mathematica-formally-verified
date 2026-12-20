@@ -60,7 +60,8 @@ jobs:
                       Scope93.final_scope Scope93.plain_boundary Scope93.ready_instance Scope93.finish_given_921 \
                       Scope931.generalize_input Scope931.common_expansion Scope931.both_from_shared \
                       Scope931.third_line Scope931.check_scopes \
-                      fits911_ready Scope931.start911 Scope931.wrong_predicate Scope931.wrong_slot Scope931.wrong_type; do
+                      fits911_ready Scope931.start911 Scope931.wrong_predicate Scope931.wrong_slot Scope931.wrong_type \
+                      Scope931.through_three Scope931.last_folds Scope931.finish_from_four; do
             grep -Fx "'M2.SectionB.$decl' does not depend on any axioms" "$RUNNER_TEMP/section-b.log"
           done
       - name: Verify detachment and reject a changed conclusion
