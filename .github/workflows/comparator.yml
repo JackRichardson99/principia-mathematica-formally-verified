@@ -51,7 +51,8 @@ jobs:
                       open_shift pm92_matrix pm92_derived pm101_primitive pm92_ready \
                       pm92_no_fold pm92_quantified d08_capture_control \
                       Scope921.fold06 Scope921.outer08 Scope921.inner08 Scope921.distinct_lines Scope921.ready4 \
-                      Scope921.selective Scope921.first_four; do
+                      Scope921.selective Scope921.first_four \
+                      step_ready Scope921.steps Scope921.traced Scope921.all_ready; do
             grep -Fx "'M2.SectionB.$decl' does not depend on any axioms" "$RUNNER_TEMP/section-b.log"
           done
       - name: Verify detachment and reject a changed conclusion

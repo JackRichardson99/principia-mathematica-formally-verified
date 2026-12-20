@@ -763,7 +763,26 @@ abbrev impliesF (u w : F) := F.disj (.neg u) w
 inductive Method where
   | original | alternative
 
-/-- A small proof trace for pp. 138 and 144. Each method admits only
+/-- One definition expanded in a specified formula context. -/
+inductive AtStep : F → F → Prop where
+  | root {u w} : Expands u w → AtStep u w
+  | left {u w z} : AtStep u w → AtStep (disj u z) (disj w z)
+  | right {u w z} : AtStep u w → AtStep (disj z u) (disj z w)
+  | binder {u w q k} : AtStep u w → AtStep (.bind q k u) (.bind q k w)
+
+theorem step_ready (e : AtStep p r) (ht : Typed G B p) (hs : Scope n p) :
+    Typed G B r ∧ Scope n r := by
+  induction e generalizing B n with
+  | root d => exact ⟨expand_ty d ht, expand_scope d hs⟩
+  | left _ ih =>
+    obtain ⟨t', s'⟩ := ih ht.1 hs.1
+    exact ⟨⟨t', ht.2⟩, s', hs.2⟩
+  | right _ ih =>
+    obtain ⟨t', s'⟩ := ih ht.2 hs.2
+    exact ⟨⟨ht.1, t'⟩, hs.1, s'⟩
+  | binder _ ih => exact ih ht hs
+
+/-- A small proof trace for pp. 138–139 and 144. Each method admits only
     the inputs needed for this comparison. No Lean axiom is introduced.
     The implication is object syntax, separate from Assert. -/
 inductive Trace (G : Ctx) : Method → F → Prop where
@@ -775,11 +794,7 @@ inductive Trace (G : Ctx) : Method → F → Prop where
   | fold {u w : F} : Expands u w → Trace G .original w → Trace G .original u
   | foldLeft {u w z : F} : Expands u w → Trace G .original (disj w z) →
       Trace G .original (disj u z)
-  | foldRight {u w z : F} : Expands u w → Trace G .original (disj z w) →
-      Trace G .original (disj z u)
-  | foldUnderTwo {u w : F} {q r : Q} {a b : Ty} : Expands u w →
-      Trace G .original (.bind q a (.bind r b w)) →
-      Trace G .original (.bind q a (.bind r b u))
+  | context {u w : F} : AtStep u w → Trace G .original w → Trace G .original u
   -- Trace has no open hypothesis constructor.
   | generalize {u : F} {y : Nat} {k : Ty} : G y = some k → Occurs y u →
       Trace G .original u → Trace G .original (generalizeF y k u)
@@ -949,6 +964,41 @@ theorem first_four (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .i
   have occ : Occurs 2 line3 := .inr (.inr (.inr rfl))
   exact Trace.generalize hz occ h3
 
+abbrev target := impliesF (every (impliesF (phi 0) (psi 0)))
+  (impliesF (every (phi 0)) (every (psi 0)))
+abbrev interim := disj (ex lhs) (impliesF (every (phi 0)) (every (psi 0)))
+
+theorem steps :
+    AtStep target interim ∧ AtStep interim line7 ∧ AtStep line7 line6 ∧
+    AtStep line6 line5 ∧ AtStep line5 line4 :=
+  ⟨.left (.root .d01), .right (.left (.root .d01)), .right (.root inner08),
+   .root outer08, .binder (.binder (.root fold06))⟩
+
+theorem traced (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .ind .prop))
+    (hz : G 2 = some .ind) : Trace G .original target := by
+  obtain ⟨outer, inner, s7, s6, s5⟩ := steps
+  have h5 := Trace.context s5 (first_four hf hg hz)
+  have h6 := Trace.context s6 h5
+  have h7 := Trace.context s7 h6
+  exact Trace.context outer (Trace.context inner h7)
+
+theorem all_ready (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .ind .prop)) :
+    Ready G target ∧ Ready G interim ∧ Ready G line7 ∧ Ready G line6 ∧
+    Ready G line5 ∧ Ready G line4 := by
+  have t : Ready G target := by
+    have f : Has G (push .ind emptyB) (app (free 0) (bound 0)) .prop :=
+      Has.ap (Has.var hf) (Has.idx rfl)
+    have g : Has G (push .ind emptyB) (app (free 1) (bound 0)) .prop :=
+      Has.ap (Has.var hg) (Has.idx rfl)
+    have sc : True ∧ 0 < 1 := ⟨True.intro, Nat.zero_lt_succ 0⟩
+    exact ⟨⟨⟨f,g⟩, f,g⟩, ⟨sc,sc⟩, sc,sc⟩
+  obtain ⟨outer, inner, s7, s6, s5⟩ := steps
+  have i := step_ready outer t.1 t.2
+  have r7 := step_ready inner i.1 i.2
+  have r6 := step_ready s7 r7.1 r7.2
+  have r5 := step_ready s6 r6.1 r6.2
+  exact ⟨t, i, r7, r6, r5, step_ready s5 r5.1 r5.2⟩
+
 end Scope921
 
 end M2.SectionB
@@ -1014,3 +1064,8 @@ end M2.SectionB
 
 #print axioms M2.SectionB.Scope921.selective
 #print axioms M2.SectionB.Scope921.first_four
+
+#print axioms M2.SectionB.step_ready
+#print axioms M2.SectionB.Scope921.steps
+#print axioms M2.SectionB.Scope921.traced
+#print axioms M2.SectionB.Scope921.all_ready
