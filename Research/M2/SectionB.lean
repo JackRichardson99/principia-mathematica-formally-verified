@@ -766,6 +766,11 @@ inductive Method where
 /-- One definition expanded in a specified formula context. -/
 inductive AtStep : F → F → Prop where
   | root {u w} : Expands u w → AtStep u w
+  -- ∗9·3 after (5) uses ∗9·03 with a universally quantified right
+  -- operand. Keep this additional case separate from elementary Expands.
+  | bothUniv {a b : Ty} {u w : F} :
+      AtStep (disj (.bind univ a u) (.bind univ b w))
+        (.bind univ a (disj u (shift (.bind univ b w))))
   | negative {u w} : AtStep u w → AtStep (.neg u) (.neg w)
   | left {u w z} : AtStep u w → AtStep (disj u z) (disj w z)
   | right {u w z} : AtStep u w → AtStep (disj z u) (disj z w)
@@ -775,6 +780,9 @@ theorem step_ready (e : AtStep p r) (ht : Typed G B p) (hs : Scope n p) :
     Typed G B r ∧ Scope n r := by
   induction e generalizing B n with
   | root d => exact ⟨expand_ty d ht, expand_scope d hs⟩
+  | bothUniv =>
+    exact ⟨⟨ht.1, apply_ty (weak_maps _ _ _) ht.2⟩,
+      hs.1, apply_scope (weak_fits _) hs.2⟩
   | negative _ ih => exact ih ht hs
   | left _ ih =>
     obtain ⟨t', s'⟩ := ih ht.1 hs.1
@@ -1232,6 +1240,42 @@ theorem firstFour (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind) :
   have three : Trace G .original lineThree := Trace.generalize hx occ two
   exact ⟨h4, Trace.context a4 (Trace.context a1 (Trace.context a5 three))⟩
 
+abbrev pair := disj universal universal
+abbrev expandedPair := every (disj (predAt 0) universal)
+abbrev lineFive := impliesF expandedPair universal
+abbrev goal93 := impliesF pair universal
+abbrev need921 := impliesF lineFour lineFive
+
+/-- The original plain-operand ∗9·03 cannot justify this fold. -/
+theorem final_scope :
+    (¬ Expands pair expandedPair) ∧ AtStep pair expandedPair ∧
+    AtStep goal93 lineFive := by
+  have d : AtStep pair expandedPair :=
+    AtStep.bothUniv (a := .ind) (b := .ind) (u := predAt 0) (w := predAt 0)
+  refine ⟨?_, d, .left (.negative d)⟩
+  intro bad
+  cases bad <;> rename_i h <;> exact h
+
+/-- ∗9·21 must be instantiated at a non-elementary antecedent.
+    The ordinary ∗2·08 input of the earlier template is not plain. -/
+theorem plain_boundary :
+    ¬ Plain (impliesF (disj atomX universal) atomX) := fun h => h.1.2
+
+theorem ready_instance (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind) :
+    Ready G need921 ∧ Ready G goal93 := by
+  have u : Ready G universal :=
+    ⟨Has.ap (Has.var hp) (Has.idx rfl), True.intro, Nat.zero_lt_succ 0⟩
+  have pairOk : Ready G pair := ⟨⟨u.1,u.1⟩,u.2,u.2⟩
+  have goal : Ready G goal93 := ⟨⟨pairOk.1,u.1⟩,pairOk.2,u.2⟩
+  have five := step_ready final_scope.2.2 goal.1 goal.2
+  have four := (firstFour hp hx).1
+  exact ⟨⟨⟨four.1,five.1⟩,four.2,five.2⟩,goal⟩
+
+/-- Conditional only. Do not silently admit the missing instance. -/
+theorem finish_given_921 (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind)
+    (mono : Trace G .original need921) : Trace G .original goal93 :=
+  Trace.context final_scope.2.2 (Trace.detach (firstFour hp hx).2 mono)
+
 end Scope93
 
 end M2.SectionB
@@ -1319,3 +1363,8 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope93.selective93
 #print axioms M2.SectionB.Scope93.folds
 #print axioms M2.SectionB.Scope93.firstFour
+
+#print axioms M2.SectionB.Scope93.final_scope
+#print axioms M2.SectionB.Scope93.plain_boundary
+#print axioms M2.SectionB.Scope93.ready_instance
+#print axioms M2.SectionB.Scope93.finish_given_921
