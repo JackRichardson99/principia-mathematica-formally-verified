@@ -1765,7 +1765,9 @@ theorem Principia.PM_5_75 (p q r : Formula) :
     syll (syll (syll (PM_3_27 _ _) (PM_3_27 _ _)) (mpr_of (PM_4_77 p q r)))
       (PM_3_27 (imp q p) (imp r p))
   have line3 : Derives (imp h (imp r (neg q))) := PM_3_26 _ _
-  have line4 := syll (comp line2 line3) (PM_3_43 r p (neg q))
+  have paired : Derives (imp h (PM_3_01 (imp r p) (imp r (neg q)))) := comp line2 line3
+  have line4 : Derives (imp h (imp r (PM_3_01 p (neg q)))) :=
+    syll paired (PM_3_43 r p (neg q))
   exact comp line1 line4
 
 #print axioms Principia.PM_5_1
@@ -1878,3 +1880,33 @@ theorem Principia.class_limits :
       · exact h true rfl
 
 #print axioms Principia.class_limits
+
+-- The two scope conventions in ∗5·53 are definitional. A right-nested
+-- tree needs an associativity proof and cannot pass this literal check.
+example (p q r s : Formula) :
+    Derives (PM_4_01 (imp (PM_2_33 p q r) s)
+      (PM_3_01 (PM_3_01 (imp p s) (imp q s)) (imp r s))) := by
+  have printed := PM_5_53 p q r s
+  fail_if_success
+    have wrong : Derives (PM_4_01 (imp (disj p (disj q r)) s)
+      (PM_4_34 (imp p s) (imp q s) (imp r s))) := printed
+  fail_if_success
+    have wrong : Derives (PM_4_01 (imp (PM_2_33 p q r) s)
+      (PM_3_01 (imp p s) (PM_3_01 (imp q s) (imp r s)))) := printed
+  exact printed
+
+/-- Modern scope check, not a numbered PM theorem. Holding p ≡ q∨r
+    fixed, the first assumption in ∗5·75 is necessary as well as sufficient. -/
+theorem Principia.scope_575 (p q r : Formula) :
+    Derives (imp (PM_4_01 p (disj q r))
+      (PM_4_01 (imp r (neg q)) (PM_4_01 (PM_3_01 p (neg q)) r))) := by
+  let a := imp r (neg q)
+  let b := PM_4_01 p (disj q r)
+  let c := PM_4_01 (PM_3_01 p (neg q)) r
+  have forward : Derives (imp b (imp a c)) :=
+    Derives.mp (mp_of (exportEquiv b a c)) (syll (PM_3_22 b a) (PM_5_75 p q r))
+  have back : Derives (imp c a) :=
+    syll (PM_3_27 _ _) (Derives.mp (PM_2_05 r (PM_3_01 p (neg q)) (neg q)) (PM_3_27 p (neg q)))
+  exact comp forward (Derives.mp (PM_2_02 b (imp c a)) back)
+
+#print axioms Principia.scope_575
