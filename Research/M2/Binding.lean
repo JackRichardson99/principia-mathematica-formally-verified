@@ -567,7 +567,21 @@ theorem composition_iff (x y : Nat) (u v t : T) (ne : x ≠ y) :
       exact congrArg (all k) (step.mpr (fun p q =>
         (lift_free_iff _ x).mpr (h p ((fv_ren x Nat.succ v).mp q))))
 
+/-- Exact composition criterion for names, with equality and occurrence
+    interpreted after resolving all binders in the same enclosing scope. -/
+theorem named_composition_iff (scope : List Nat) (x y : Nat) (u v t : N)
+    (ne : x ≠ y) :
+    resolve (env scope) (namedSub scope y v (namedSub scope x u t)) =
+      resolve (env scope) (namedSub scope x (namedSub scope y v u)
+        (namedSub scope y v t)) ↔
+    (FV y (resolve (env scope) t) → FV x (resolve (env scope) v) →
+      resolve (env scope) (namedSub scope y v u) = free x) := by
+  simp only [named_indexed_agreement]
+  exact composition_iff x y _ _ _ ne
+
 end M2
+
+#print axioms M2.named_composition_iff
 
 #print axioms M2.sub_fixed_iff
 #print axioms M2.composition_iff

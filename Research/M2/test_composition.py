@@ -34,6 +34,20 @@ class CompositionTests(unittest.TestCase):
         self.assertEqual(tuple(map(encode, orders(named, term, u, v, first, second))), expected)
         self.assertEqual(orders(indices, encode(term), encode(u), encode(v), first, second), expected)
 
+    def test_identity_exception_under_binder(self):
+        # y occurs in t and x occurs in v, but u[y := v] is exactly x.
+        term = ("all", "a", IND, ("app", ("app", "R", "y"), "x"))
+        result = ("all", IND, ("app", ("app", "R", "x"), "x"))
+        self.assert_orders(term, "y", "x", (result, result),
+                           (("a", IND),), "x", "y")
+
+    def test_bound_second_target_does_not_count(self):
+        # y is bound in t. Replacing x with outer a still requires lifting.
+        term = ("all", "y", IND, ("app", ("app", "R", "y"), "x"))
+        result = ("all", IND, ("app", ("app", "R", 0), 1))
+        self.assert_orders(term, "a", "x", (result, result),
+                           (("a", IND),), "x", "y")
+
     def test_reference_past_renamed_binder(self):
         expected = ("all", IND, ("app", ("app", "R", 1), 1))
         for binder in ("a", "i"):
