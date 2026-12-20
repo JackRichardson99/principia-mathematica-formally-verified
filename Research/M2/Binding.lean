@@ -917,6 +917,16 @@ theorem named_sub_typed {l : Lexical} {s v : N}
     (named_preserves_typing ((resolve_typing G l s a).mp hs) hx
       ((resolve_typing G l v b).mp hv))
 
+/-- The substitution target is checked in the accepted free declarations
+    even if a binder of another type shadows it in the term. -/
+theorem free_decl_sub {ds l : Lexical} {s v : N}
+    (ok : readFree ds = some G) (hs : NamedHas G l s a)
+    (entry : (x,b) ∈ ds) (hv : NamedHas G l v b) :
+    NamedHas G l (namedSub (binderNames l) x v s) a :=
+  named_sub_typed hs ((free_decl_lookup ok).mpr entry) hv
+
+#print axioms free_decl_sub
+
 /-- Match test_nearest_binder_controls_replacement_type. The nearest z
     has type individual. Reversing the two entries makes z a predicate.
     The quantifier inside t must not capture the replacement. -/
