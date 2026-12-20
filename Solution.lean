@@ -1030,26 +1030,33 @@ theorem Principia.PM_4_37 (p q r : Formula) :
     Derives (imp (PM_4_01 p q) (PM_4_01 (disj p r) (disj q r))) :=
   fact (PM_2_38 r p q) (PM_2_38 r q p)
 
-/-- Vol. I, ∗4·38, p. 124. Reconstruction: Simp extracts the four implications, Comp pairs
-    them, ∗3·47 applies each pair, Comp forms the equivalence. -/
-theorem Principia.PM_4_38 (p q r s : Formula) :
-    Derives (imp (PM_3_01 (PM_4_01 p r) (PM_4_01 q s)) (PM_4_01 (PM_3_01 p q) (PM_3_01 r s))) := by
-  let h := PM_3_01 (PM_4_01 p r) (PM_4_01 q s)
-  have pr : Derives (imp h (imp p r)) := syll (PM_3_26 _ _) (PM_3_26 _ _)
-  have rp : Derives (imp h (imp r p)) := syll (PM_3_26 _ _) (PM_3_27 _ _)
-  have qs : Derives (imp h (imp q s)) := syll (PM_3_27 _ _) (PM_3_26 _ _)
-  have sq : Derives (imp h (imp s q)) := syll (PM_3_27 _ _) (PM_3_27 _ _)
-  exact comp (syll (comp pr qs) (PM_3_47 p q r s)) (syll (comp rp sq) (PM_3_47 r s p q))
+namespace Principia.Rule
 
-/-- Vol. I, ∗4·39, p. 124. As ∗4·38, with ∗3·48 in place of ∗3·47. -/
+/-- Regroup (a.b).(c.d) into (a.c).(b.d) for the two citations on p. 124.
+    Only the middle factors change places. -/
+theorem middleFactors (a b c d : Formula) :
+    Derives (imp (PM_3_01 (PM_3_01 a b) (PM_3_01 c d))
+                 (PM_3_01 (PM_3_01 a c) (PM_3_01 b d))) := by
+  have swap := syll (mp_of (PM_4_32 a b c))
+    (syll (fact (PM_2_08 a) (PM_3_22 b c)) (mpr_of (PM_4_32 a c b)))
+  exact syll (mpr_of (PM_4_32 (PM_3_01 a b) c d))
+    (syll (fact swap (PM_2_08 d)) (mp_of (PM_4_32 (PM_3_01 a c) b d)))
+
+end Principia.Rule
+
+/-- Vol. I, ∗4·38, p. 124. Pair the two forward and two reverse implications
+    by ∗4·32 and ∗3·22, then use ∗3·47 in both directions. -/
+theorem Principia.PM_4_38 (p q r s : Formula) :
+    Derives (imp (PM_3_01 (PM_4_01 p r) (PM_4_01 q s)) (PM_4_01 (PM_3_01 p q) (PM_3_01 r s))) :=
+  syll (middleFactors (imp p r) (imp r p) (imp q s) (imp s q))
+    (fact (PM_3_47 p q r s) (PM_3_47 r s p q))
+
+/-- Vol. I, ∗4·39, p. 124. Pair the two forward and two reverse implications
+    by ∗4·32 and ∗3·22, then use ∗3·48 in both directions. -/
 theorem Principia.PM_4_39 (p q r s : Formula) :
-    Derives (imp (PM_3_01 (PM_4_01 p r) (PM_4_01 q s)) (PM_4_01 (disj p q) (disj r s))) := by
-  let h := PM_3_01 (PM_4_01 p r) (PM_4_01 q s)
-  have pr : Derives (imp h (imp p r)) := syll (PM_3_26 _ _) (PM_3_26 _ _)
-  have rp : Derives (imp h (imp r p)) := syll (PM_3_26 _ _) (PM_3_27 _ _)
-  have qs : Derives (imp h (imp q s)) := syll (PM_3_27 _ _) (PM_3_26 _ _)
-  have sq : Derives (imp h (imp s q)) := syll (PM_3_27 _ _) (PM_3_27 _ _)
-  exact comp (syll (comp pr qs) (PM_3_48 p q r s)) (syll (comp rp sq) (PM_3_48 r s p q))
+    Derives (imp (PM_3_01 (PM_4_01 p r) (PM_4_01 q s)) (PM_4_01 (disj p q) (disj r s))) :=
+  syll (middleFactors (imp p r) (imp r p) (imp q s) (imp s q))
+    (fact (PM_3_48 p q r s) (PM_3_48 r s p q))
 
 /-- Vol. I, ∗4·4, p. 124. Distribution. One way: ∗3·2 twice, Comp, ∗3·48 and Imp (∗3·31).
     The other: Simp, Comp and ∗3·44. -/
