@@ -1096,6 +1096,86 @@ theorem pm924 (i : Nat) (hf : G i.succ = some (.arr .ind .prop))
 
 end Identity
 
+namespace Scope925
+open Scope921
+
+/-- The generic final fold. The identity premise must concern the
+    entire quantified disjunction, not just its right operand. -/
+theorem fold_identity (plain : Plain p)
+    (idq : Trace G .original (impliesF (every (disj (shift p) r)) (every (disj (shift p) r)))) :
+    Trace G .original (impliesF (every (disj (shift p) r)) (disj p (every r))) :=
+  Trace.context (.right (.root (.d04 plain))) idq
+
+-- Concrete composite instance of ∗9·23: name 1 is p, name 2 is φ.
+-- Reuse the ∗9·21 proof pattern without granting a new identity rule.
+abbrev fixedP := F.atom (free 1)
+abbrev c (i : Nat) := disj fixedP (phi 1 i)
+abbrev cz := disj fixedP (fz 1)
+abbrev selfImp (u : F) := impliesF u u
+abbrev negAntecedent := F.neg (selfImp (c 0))
+abbrev ySlot := impliesF (selfImp cz) (impliesF (c 0) cz)
+abbrev xSlot := ex (impliesF (selfImp (c 1)) (impliesF (c 0) cz))
+abbrev fourth := every (ex (ex (disj (shift negAntecedent) (impliesF (c 0) (c 2)))))
+abbrev fifth := every (ex (disj negAntecedent (ex (impliesF (c 0) (c 2)))))
+abbrev sixth := disj (ex negAntecedent) (every (ex (impliesF (c 0) (c 1))))
+abbrev seventh := disj (ex negAntecedent) (disj (ex (.neg (c 0))) (every (c 0)))
+abbrev before := disj (ex negAntecedent) (selfImp (every (c 0)))
+abbrev mono := impliesF (every (selfImp (c 0))) (selfImp (every (c 0)))
+
+theorem composite_steps :
+    AtStep mono before ∧ AtStep before seventh ∧ AtStep seventh sixth ∧
+    AtStep sixth fifth ∧ AtStep fifth fourth := by
+  have plain : Plain (c 0) := ⟨True.intro, True.intro, True.intro⟩
+  have inner : Expands (disj (ex (.neg (c 0))) (every (c 0)))
+      (every (ex (impliesF (c 0) (c 1)))) :=
+    Expands.d08 (p := c 0) (r := .neg (c 0))
+  have outer : Expands sixth fifth :=
+    Expands.d08 (p := ex (impliesF (c 0) (c 1))) (r := negAntecedent)
+  have first : Expands (disj negAntecedent (ex (impliesF (c 0) (c 2))))
+      (ex (disj (shift negAntecedent) (impliesF (c 0) (c 2)))) :=
+    .d06 ⟨plain, plain⟩
+  exact ⟨.left (.root .d01), .right (.left (.root .d01)), .right (.root inner),
+    .root outer, .binder (.binder (.root first))⟩
+
+theorem composite_identity (hp : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
+    (hz : G 0 = some .ind) : Trace G .original (selfImp (every (c 0))) := by
+  have hc : BodyAt G .ind (c 0) :=
+    ⟨⟨Has.var hp, Has.ap (Has.var hf) (Has.idx rfl)⟩,
+      True.intro, True.intro, Nat.zero_lt_succ 0⟩
+  have t : Ready G mono :=
+    ⟨⟨⟨hc.1,hc.1⟩,hc.1,hc.1⟩, ⟨hc.2,hc.2⟩,hc.2,hc.2⟩
+  obtain ⟨d1,d2,d3,d4,d5⟩ := composite_steps
+  have i := step_ready d1 t.1 t.2
+  have h7 := step_ready d2 i.1 i.2
+  have h6 := step_ready d3 h7.1 h7.2
+  have h5 := step_ready d4 h6.1 h6.2
+  have h4 := step_ready d5 h5.1 h5.2
+  have body : BodyAt G .ind (ex (ex (disj (shift negAntecedent) (impliesF (c 0) (c 2))))) := h4
+  have bx : BodyAt G .ind xSlot := pm915_open body (Has.var hz) True.intro
+  have bys : BodyAt G .ind ySlot := pm915_open bx (Has.var hz) True.intro
+  have rc : Ready G cz := pm915_open hc (Has.var hz) True.intro
+  have pc : Plain cz := ⟨True.intro, True.intro, True.intro⟩
+  have idc : Trace G .original (selfImp cz) := Trace.pm21 pc rc
+  have one : Trace G .original (selfImp (selfImp cz)) :=
+    Trace.pm21 (u := selfImp cz) ⟨pc,pc⟩ ⟨⟨rc.1,rc.1⟩,rc.2,rc.2⟩
+  have two : Trace G .original (ex ySlot) := Trace.detach one (Trace.pm91 hz bys)
+  have three : Trace G .original (ex xSlot) := Trace.detach two (Trace.pm91 hz bx)
+  have occ : Occurs 0 cz := .inr (.inr rfl)
+  have four : Trace G .original fourth :=
+    Trace.generalize hz (u := ex xSlot) (.inr (.inr occ)) three
+  have m : Trace G .original mono := Trace.context d1 (Trace.context d2
+    (Trace.context d3 (Trace.context d4 (Trace.context d5 four))))
+  have point : Trace G .original (every (selfImp (c 0))) :=
+    Trace.generalize hz (u := selfImp cz) (.inl occ) idc
+  exact Trace.detach point m
+
+theorem pm925 (hp : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
+    (hz : G 0 = some .ind) :
+    Trace G .original (impliesF (every (c 0)) (disj fixedP (every (phi 1 0)))) :=
+  fold_identity (p := fixedP) (r := phi 1 0) True.intro (composite_identity hp hf hz)
+
+end Scope925
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -1172,3 +1252,8 @@ end M2.SectionB
 #print axioms M2.SectionB.Identity.pointwise
 #print axioms M2.SectionB.Identity.pm923
 #print axioms M2.SectionB.Identity.pm924
+
+#print axioms M2.SectionB.Scope925.fold_identity
+#print axioms M2.SectionB.Scope925.composite_steps
+#print axioms M2.SectionB.Scope925.composite_identity
+#print axioms M2.SectionB.Scope925.pm925
