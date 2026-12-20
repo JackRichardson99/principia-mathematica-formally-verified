@@ -579,7 +579,90 @@ theorem named_composition_iff (scope : List Nat) (x y : Nat) (u v t : N)
   simp only [named_indexed_agreement]
   exact composition_iff x y _ _ _ ne
 
+private theorem undo_ren (t : T) (r s : Nat → Nat) (h : ∀ i, r (s i) = i) :
+    ren r (ren s t) = t := by
+  induction t generalizing r s with
+  | free => rfl
+  | bound i => exact congrArg bound (h i)
+  | app f a ih jh => exact congrArg₂ app (ih r s h) (jh r s h)
+  | all k t ih =>
+    apply congrArg (all k)
+    apply ih (up r) (up s)
+    intro i
+    cases i with
+    | zero => rfl
+    | succ n => exact congrArg Nat.succ (h n)
+
+/-- Two values give the same substitution exactly when a free occurrence
+    of the target would force the values to coincide. -/
+theorem sub_values_iff (x : Nat) (u v t : T) :
+    sub x u t = sub x v t ↔ (FV x t → u = v) := by
+  induction t generalizing u v with
+  | free z =>
+    by_cases e : z = x
+    · subst z
+      rw [sub, sub, ite_eq_left rfl, ite_eq_left rfl]
+      exact ⟨fun h _ => h, fun h => h rfl⟩
+    · rw [sub, sub, ite_eq_right e, ite_eq_right e]
+      exact ⟨fun _ h => False.elim (e h), fun _ => rfl⟩
+  | bound => exact ⟨fun _ h => False.elim h, fun _ => rfl⟩
+  | app f a ih jh =>
+    constructor
+    · intro h occ
+      have pair := T.app.inj h
+      exact Or.elim occ ((ih u v).mp pair.1) ((jh u v).mp pair.2)
+    · intro h
+      exact congrArg₂ app ((ih u v).mpr (fun p => h (.inl p)))
+        ((jh u v).mpr (fun p => h (.inr p)))
+  | all k t ih =>
+    constructor
+    · intro h p
+      have e := (ih (liftT u) (liftT v)).mp (T.all.inj h).2 p
+      have undo (a : T) : ren Nat.pred (liftT a) = a :=
+        undo_ren a Nat.pred Nat.succ (fun _ => rfl)
+      exact (undo u).symm.trans ((congrArg (ren Nat.pred) e).trans (undo v))
+    · intro h
+      exact congrArg (all k) ((ih (liftT u) (liftT v)).mpr
+        (fun p => congrArg liftT (h p)))
+
+theorem sub_twice (x : Nat) (u v t : T) :
+    sub x v (sub x u t) = sub x (sub x v u) t := by
+  induction t generalizing u v with
+  | free z =>
+    by_cases e : z = x
+    · subst z
+      rw [sub, ite_eq_left rfl, sub, ite_eq_left rfl]
+    · rw [sub, ite_eq_right e, sub, ite_eq_right e, sub, ite_eq_right e]
+  | bound => rfl
+  | app f a ih jh => exact congrArg₂ app (ih u v) (jh u v)
+  | all k t ih =>
+    have e := ih (liftT u) (liftT v)
+    rw [← ren_sub x v u Nat.succ] at e
+    exact congrArg (all k) e
+
+/-- The repeated-target counterpart of composition_iff. -/
+theorem repeated_target_iff (x : Nat) (u v t : T) :
+    sub x v (sub x u t) = sub x (sub x v u) (sub x v t) ↔
+    (FV x t → sub x v u = sub x (sub x v u) v) := by
+  rw [sub_twice x u v t, sub_twice x v (sub x v u) t]
+  exact sub_values_iff x _ _ t
+
+theorem named_repeated_target_iff (scope : List Nat) (x : Nat) (u v t : N) :
+    resolve (env scope) (namedSub scope x v (namedSub scope x u t)) =
+      resolve (env scope) (namedSub scope x (namedSub scope x v u)
+        (namedSub scope x v t)) ↔
+    (FV x (resolve (env scope) t) →
+      resolve (env scope) (namedSub scope x v u) =
+      resolve (env scope) (namedSub scope x (namedSub scope x v u) v)) := by
+  simp only [named_indexed_agreement]
+  exact repeated_target_iff x _ _ _
+
 end M2
+
+#print axioms M2.sub_values_iff
+#print axioms M2.sub_twice
+#print axioms M2.repeated_target_iff
+#print axioms M2.named_repeated_target_iff
 
 #print axioms M2.named_composition_iff
 

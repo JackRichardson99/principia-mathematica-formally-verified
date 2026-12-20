@@ -7,7 +7,7 @@ from test_substitution import IND, PRED, substitute
 
 
 def orders(sub, t, u, v, x="x", y="y"):
-    # t[x:=u][y:=v] and t[y:=v][x:=u[y:=v]]. Require x not free in v.
+    # t[x:=u][y:=v] and t[y:=v][x:=u[y:=v]]. Compare both paths even when x = y.
     return (sub(sub(t, x, u), y, v),
             sub(sub(t, y, v), x, sub(u, y, v)))
 
@@ -33,6 +33,22 @@ class CompositionTests(unittest.TestCase):
 
         self.assertEqual(tuple(map(encode, orders(named, term, u, v, first, second))), expected)
         self.assertEqual(orders(indices, encode(term), encode(u), encode(v), first, second), expected)
+
+    def test_repeated_predicate(self):
+        term = ("all", "a", IND, ("app", "P", "a"))
+        u = ("app", "R", "a")
+        lifted = ("all", IND, ("app", ("app", "R", 1), 0))
+        other = ("all", IND, ("app", ("app", "R", "x"), 0))
+        for v, right in [(("app", "R", "x"), other), ("P", lifted), (u, lifted)]:
+            with self.subTest(v=v):
+                self.assert_orders(term, u, v, (lifted, right),
+                                   (("a", IND),), "P", "P")
+
+    def test_repeated_bound_predicate(self):
+        term = ("all", "P", PRED, ("app", "P", "a"))
+        same = ("all", PRED, ("app", 0, 1))
+        self.assert_orders(term, ("app", "R", "a"), ("app", "R", "x"),
+                           (same, same), (("a", IND),), "P", "P")
 
     def test_identity_exception_under_binder(self):
         # y occurs in t and x occurs in v, but u[y := v] is exactly x.
