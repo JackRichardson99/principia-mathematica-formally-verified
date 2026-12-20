@@ -38,7 +38,7 @@ jobs:
                       resolve_scoped shadowed_quant shadowed_predicate_paths \
                       lookup_resolution resolve_typing named_sub_typed nearest_binder_example \
                       free_decl_reject free_decl_lookup free_decl_examples free_decl_sub \
-                      perm_lookup perm_named perm_sub; do
+                      perm_lookup perm_named perm_sub perm_reject perm_sub_exists; do
             grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
           done
           lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
