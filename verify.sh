@@ -10,25 +10,29 @@ done
 lake build
 audit=$(lake env lean Solution.lean)
 echo "$audit"
-# comparator.json is the single list of theorem targets. Every target, and the
-# substitution metatheorem, must report no axioms.
+# The ledger tracks historical targets. Add modern controls only at verification time.
+strict=(Principia.instantiate Principia.grouping33 Principia.substIdentity Principia.substComposition Principia.substSwap Principia.groupingDistinct)
+semantic=(Principia.bridge Principia.sound Principia.identityInterpretation Principia.consistent Principia.not_derives_var)
 mapfile -t targets < <(python3 -c 'import json; print("\n".join(json.load(open("comparator.json"))["theorem_names"]))')
 if [ "${#targets[@]}" -eq 0 ]; then
   echo 'comparator.json lists no theorem targets' >&2
   exit 1
 fi
-for decl in "${targets[@]}" Principia.instantiate; do
-  grep -F "'$decl' does not depend on any axioms" <<< "$audit"
+for decl in "${targets[@]}" "${strict[@]}"; do
+  grep -Fx "'$decl' does not depend on any axioms" <<< "$audit"
 done
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
-python3 - "$(lean --print-prefix)" > "$tmp/check.json" <<'PY'
+python3 - "$(lean --print-prefix)" "${strict[@]}" "${semantic[@]}" > "$tmp/check.json" <<'PY'
 import json, sys
 from pathlib import Path
 config = json.loads(Path('comparator.json').read_text())
 # The axiom whitelist and module names are part of the trust boundary: never widen them silently.
 assert config['permitted_axioms'] == ['propext', 'Classical.choice', 'Quot.sound']
 assert config['challenge_module'] == 'Challenge' and config['solution_module'] == 'Solution'
+# The classical whitelist is an upper bound. The exact per-declaration
+# audit above enforces zero axioms outside the five semantic controls.
+config['theorem_names'].extend(sys.argv[2:])
 names = config['theorem_names'] + config['definition_names']
 assert len(names) == len(set(names)), 'duplicate comparator target'
 assert all(n.startswith('Principia.') for n in names)

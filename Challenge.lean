@@ -172,6 +172,94 @@ theorem Principia.PM_2_32 (p q r : Formula) :
 
 def Principia.PM_2_33 (p q r : Formula) := disj (disj p q) r
 
+-- Fixed reference statements for modern controls. No historical credit.
+theorem Principia.instantiate (σ : Nat → Formula) {a : Formula} (d : Derives a) :
+    Derives (substF σ a) := by
+  induction d with
+  | taut p => exact Derives.taut (substF σ p)
+  | add p q => exact Derives.add (substF σ p) (substF σ q)
+  | perm p q => exact Derives.perm (substF σ p) (substF σ q)
+  | assoc p q r => exact Derives.assoc (substF σ p) (substF σ q) (substF σ r)
+  | sum p q r => exact Derives.sum (substF σ p) (substF σ q) (substF σ r)
+  | mp _ _ ih₁ ih₂ => exact Derives.mp ih₁ ih₂
+
+theorem Principia.bridge (v : Nat → Prop) (p q : Formula) :
+    holds v (imp p q) ↔ (holds v p → holds v q) := by
+  change (¬ holds v p ∨ holds v q) ↔ _
+  constructor
+  · exact fun h hp => h.elim (fun hn => (hn hp).elim) id
+  · intro h
+    exact (Classical.em (holds v p)).elim (fun hp => Or.inr (h hp)) Or.inl
+
+/-- Soundness of exactly the fragment in Calculus, under classical interpretation. -/
+theorem Principia.sound (v : Nat → Prop) {a : Formula} (d : Derives a) : holds v a := by
+  induction d with
+  | taut p =>
+    apply (bridge v _ _).mpr
+    intro h
+    exact Or.elim h id id
+  | add p q =>
+    apply (bridge v _ _).mpr
+    intro h
+    exact Or.inr h
+  | perm p q =>
+    apply (bridge v _ _).mpr
+    intro h
+    change holds v p ∨ holds v q at h
+    change holds v q ∨ holds v p
+    exact h.elim Or.inr Or.inl
+  | assoc p q r =>
+    apply (bridge v _ _).mpr
+    intro h
+    change holds v p ∨ (holds v q ∨ holds v r) at h
+    change holds v q ∨ (holds v p ∨ holds v r)
+    exact h.elim (fun hp => Or.inr (Or.inl hp))
+      (fun g => g.elim Or.inl (fun hr => Or.inr (Or.inr hr)))
+  | sum p q r =>
+    apply (bridge v _ _).mpr
+    intro h
+    apply (bridge v _ _).mpr
+    intro g
+    exact Or.elim g Or.inl (fun hq => Or.inr ((bridge v q r).mp h hq))
+  | mp _ _ ih₁ ih₂ => exact (bridge v _ _).mp ih₁ ih₂
+
+theorem Principia.identityInterpretation (v : Nat → Prop) (p : Formula) :
+    holds v p → holds v p :=
+  (bridge v p p).mp (sound v (PM_2_08 p))
+
+theorem Principia.consistent (p : Formula) : ¬(Derives p ∧ Derives (neg p)) :=
+  fun ⟨h₁, h₂⟩ => Principia.sound (fun _ => True) h₂ (Principia.sound (fun _ => True) h₁)
+
+/-- A bare elementary proposition p is not asserted by the primitives. Classical, through `sound`. -/
+theorem Principia.not_derives_var (i : Nat) : ¬Derives (var i) :=
+  fun h => Principia.sound (fun _ => False) h
+
+theorem Principia.grouping33 (p q r : Formula) :
+    PM_2_33 p q r = disj (disj p q) r := rfl
+
+theorem Principia.substIdentity (a : Formula) : substF var a = a := by
+  induction a with
+  | var _ => rfl
+  | neg _ ih => exact congrArg neg ih
+  | disj _ _ hl hr => exact congrArg₂ disj hl hr
+
+theorem Principia.substComposition (σ τ : Nat → Formula) (a : Formula) :
+    substF τ (substF σ a) = substF (fun i => substF τ (σ i)) a := by
+  induction a with
+  | var _ => rfl
+  | neg _ ih => exact congrArg neg ih
+  | disj _ _ hl hr => exact congrArg₂ disj hl hr
+
+theorem Principia.substSwap :
+    substF (fun i => if i = 0 then var 1 else var 0)
+      (disj (var 0) (var 1)) = disj (var 1) (var 0) := rfl
+
+theorem Principia.groupingDistinct :
+    PM_2_33 (var 0) (var 1) (var 2) ≠ disj (var 0) (disj (var 1) (var 2)) := by
+  intro h
+  cases h
+
+
 theorem Principia.PM_2_36 (p q r : Formula) :
     Derives (imp (imp q r) (imp (disj p q) (disj r p))) := by
   have h := Derives.mp (PM_2_05 (disj p q) _ _) (Derives.perm p r)

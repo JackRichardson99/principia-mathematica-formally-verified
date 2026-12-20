@@ -318,6 +318,37 @@ theorem Principia.PM_2_32 (p q r : Formula) :
 
 def Principia.PM_2_33 (p q r : Formula) := disj (disj p q) r
 
+theorem Principia.grouping33 (p q r : Formula) :
+    PM_2_33 p q r = disj (disj p q) r := rfl
+
+theorem Principia.substIdentity (a : Formula) : substF var a = a := by
+  induction a with
+  | var _ => rfl
+  | neg _ ih => exact congrArg neg ih
+  | disj _ _ hl hr => exact congrArg₂ disj hl hr
+
+theorem Principia.substComposition (σ τ : Nat → Formula) (a : Formula) :
+    substF τ (substF σ a) = substF (fun i => substF τ (σ i)) a := by
+  induction a with
+  | var _ => rfl
+  | neg _ ih => exact congrArg neg ih
+  | disj _ _ hl hr => exact congrArg₂ disj hl hr
+
+theorem Principia.substSwap :
+    substF (fun i => if i = 0 then var 1 else var 0)
+      (disj (var 0) (var 1)) = disj (var 1) (var 0) := rfl
+
+theorem Principia.groupingDistinct :
+    PM_2_33 (var 0) (var 1) (var 2) ≠ disj (var 0) (disj (var 1) (var 2)) := by
+  intro h
+  cases h
+
+#print axioms Principia.grouping33
+#print axioms Principia.substIdentity
+#print axioms Principia.substComposition
+#print axioms Principia.substSwap
+#print axioms Principia.groupingDistinct
+
 theorem Principia.PM_2_36 (p q r : Formula) :
     Derives (imp (imp q r) (imp (disj p q) (disj r p))) := by
   have h := Derives.mp (PM_2_05 (disj p q) _ _) (Derives.perm p r)
