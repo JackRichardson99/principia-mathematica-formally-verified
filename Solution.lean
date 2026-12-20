@@ -1243,22 +1243,39 @@ theorem Principia.PM_4_77 (p q r : Formula) :
     (comp (Derives.mp (PM_2_06 q (disj q r) p) (PM_2_2 q r))
       (Derives.mp (PM_2_06 r (disj q r) p) (Derives.add q r)))
 
-/-- Vol. I, ∗4·78, p. 127. Reconstruction: regroup by ∗2·32, Assoc and ∗2·4 one way;
-    ∗2·31 and Add the other. -/
+/-- Vol. I, ∗4·78, p. 127. Expand the middle interchange by ∗4·33,
+    ∗4·31 and ∗4·37. The two uses of ∗1·01 are definitional. -/
 theorem Principia.PM_4_78 (p q r : Formula) :
     Derives (PM_4_01 (disj (imp p q) (imp p r)) (imp p (disj q r))) := by
+  have joinEquiv {x y z : Formula} (xy : Derives (PM_4_01 x y))
+      (yz : Derives (PM_4_01 y z)) : Derives (PM_4_01 x z) :=
+    Derives.mp (PM_4_22 x y z) (PM_3_03 _ _ xy yz)
+  have revEquiv {x y : Formula} (xy : Derives (PM_4_01 x y)) :
+      Derives (PM_4_01 y x) := mpe (PM_4_21 x y) xy
   let a := neg p
-  have fwd := syll (syll (PM_2_32 a q (disj a r))
-      (Derives.mp (Derives.sum a _ _) (Derives.assoc q a r))) (PM_2_4 a (disj q r))
-  have bwd := syll (PM_2_31 a q r) (Derives.mp (Derives.sum (disj a q) r (disj a r)) (Derives.add a r))
-  exact eqv fwd bwd
+  have start := PM_4_2 (disj (imp p q) (imp p r))
+  have regroup := joinEquiv start (PM_4_33 a q (disj a r))
+  -- q ∨ (a ∨ r) ≡ a ∨ (q ∨ r)
+  have swap := joinEquiv (revEquiv (PM_4_33 q a r))
+    (joinEquiv (Derives.mp (PM_4_37 _ _ r) (PM_4_31 q a)) (PM_4_33 a q r))
+  -- ∗4·37 changes the left operand, so commute the outer disjunction twice.
+  have middle := joinEquiv (PM_4_31 a (disj q (disj a r)))
+    (joinEquiv (Derives.mp (PM_4_37 _ _ a) swap) (PM_4_31 (disj a (disj q r)) a))
+  have adjacent := joinEquiv (joinEquiv regroup middle) (revEquiv (PM_4_33 a a (disj q r)))
+  have reduce := Derives.mp (PM_4_37 _ _ (disj q r)) (revEquiv (PM_4_25 a))
+  exact joinEquiv (joinEquiv adjacent reduce) (PM_4_2 (imp p (disj q r)))
 
-/-- Vol. I, ∗4·79, p. 127. Reconstruction: ∗3·41, ∗3·42 and ∗3·44 one way;
-    Exp (∗3·3), ∗2·2 and ∗2·38 the other. -/
+/-- Vol. I, ∗4·79, p. 127. Transpose both implications by ∗4·1 and ∗4·39,
+    apply ∗4·78 and read ∗2·15 in both orders. ∗3·01 is definitional. -/
 theorem Principia.PM_4_79 (p q r : Formula) :
-    Derives (PM_4_01 (disj (imp q p) (imp r p)) (imp (PM_3_01 q r) p)) :=
-  eqv (Derives.mp (PM_3_44 _ _ _) (PM_3_03 _ _ (PM_3_41 q r p) (PM_3_42 q r p)))
-    (syll (PM_3_3 q r p) (Derives.mp (PM_2_38 (disj (neg r) p) (neg q) (disj (neg q) p)) (PM_2_2 (neg q) p)))
+    Derives (PM_4_01 (disj (imp q p) (imp r p)) (imp (PM_3_01 q r) p)) := by
+  let d := disj (neg q) (neg r)
+  have first := Derives.mp (PM_4_39 _ _ _ _) (PM_3_03 _ _ (PM_4_1 q p) (PM_4_1 r p))
+  have second := Derives.mp (PM_4_22 _ _ _)
+    (PM_3_03 _ _ first (PM_4_78 (neg p) (neg q) (neg r)))
+  have third := Derives.mp (PM_4_22 _ _ _)
+    (PM_3_03 _ _ second (eqv (PM_2_15 p d) (PM_2_15 d p)))
+  exact Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ third (PM_4_2 (imp (PM_3_01 q r) p)))
 
 /-- Vol. I, ∗4·8, p. 127. ∗2·01 and ∗2·02. -/
 theorem Principia.PM_4_8 (p : Formula) : Derives (PM_4_01 (imp p (neg p)) (neg p)) :=
