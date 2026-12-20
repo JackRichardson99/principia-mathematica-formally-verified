@@ -725,29 +725,16 @@ theorem shadowed_quant (scope : List Nat) (x : Nat) (k : Ty) (v body : N) :
     (resolve (env (x :: scope)) body)) = all k (resolve (env (x :: scope)) body)
   apply congrArg (all k)
   have noFree : ¬ FV x (resolve (env (x :: scope)) body) := by
-    have go (s : N) (e : Env) (he : ∀ z, ¬ FV x (e z)) : ¬ FV x (resolve e s) := by
-      induction s generalizing e with
-      | var z => exact he z
-      | ap f a ih jh => exact fun occ => Or.elim occ (ih e he) (jh e he)
-      | quant y a s ih =>
-        apply ih (extend e y)
-        intro z
-        rw [extend]
-        by_cases h : z = y
-        · rw [ite_eq_left h]
-          exact fun p => p
-        · rw [ite_eq_right h]
-          exact fun p => he z ((fv_ren x Nat.succ (e z)).mp p)
-    apply go body (env (x :: scope))
-    intro z
-    rcases env_lookup (x :: scope) z with ⟨_, i, hi⟩ | ⟨hs, hf⟩
-    · rw [hi]
-      exact fun p => p
-    · rw [hf]
-      intro h
-      change z = x at h
-      subst z
-      exact hs (by rw [shadow, ite_eq_left rfl])
+    -- In the extended scope the name x resolves to index zero. Agreement
+    -- says replacing x by that index fixes the body, ruling out free x.
+    have same := named_indexed_agreement (x :: scope) x (.var x) body
+    have shield : shadow x (x :: scope) = true := by rw [shadow, ite_eq_left rfl]
+    have zero : resolve (env (x :: scope)) (.var x) = bound 0 := by
+      rw [resolve, env, extend, ite_eq_left rfl]
+    rw [namedSub, ite_eq_left shield, zero] at same
+    intro occ
+    have bad := (sub_fixed_iff x (bound 0) _).mp same.symm occ
+    cases bad
   exact subst_absent x _ _ noFree
 
 /-- Even two arbitrary replacements leave the bound predicate untouched.
