@@ -238,18 +238,31 @@ def weak : Action := ⟨free, fun i => bound (i+1)⟩
 abbrev shift := applyF weak
 abbrev insertOuter := applyF (under weak)
 
+-- Restrict the separate p in 03–06 to the elementary case. In particular
+-- a mixed pair must use 07 or 08, even if its existential occurs first.
+def PlainTerm : T → Prop
+  | free _ | bound _ => True
+  | app f t => PlainTerm f ∧ PlainTerm t
+  | all _ _ => False
+
+def Plain : F → Prop
+  | .atom t => PlainTerm t
+  | .neg p => Plain p
+  | .disj p r => Plain p ∧ Plain r
+  | .bind _ _ _ => False
+
 -- Left side retains printed grouping. Right side records one definitional step.
 -- In 07/08 insert the universal outside the existing existential, preserving #0.
 inductive Expands : F → F → Prop where
-  | d01 {a p} : Expands (F.neg (F.bind univ a p)) (F.bind exist a (F.neg p))
-  | d02 {a p} : Expands (F.neg (F.bind exist a p)) (F.bind univ a (F.neg p))
-  | d03 {a p r} : Expands (disj (F.bind univ a p) r) (F.bind univ a (disj p (shift r)))
-  | d04 {a p r} : Expands (disj r (F.bind univ a p)) (F.bind univ a (disj (shift r) p))
-  | d05 {a p r} : Expands (disj (F.bind exist a p) r) (F.bind exist a (disj p (shift r)))
-  | d06 {a p r} : Expands (disj r (F.bind exist a p)) (F.bind exist a (disj (shift r) p))
-  | d07 {a b p r} : Expands (disj (F.bind univ a p) (F.bind exist b r))
+  | d01 {a : Ty} {p : F} : Expands (F.neg (F.bind univ a p)) (F.bind exist a (F.neg p))
+  | d02 {a : Ty} {p : F} : Expands (F.neg (F.bind exist a p)) (F.bind univ a (F.neg p))
+  | d03 {a : Ty} {p r : F} : Plain r → Expands (disj (F.bind univ a p) r) (F.bind univ a (disj p (shift r)))
+  | d04 {a : Ty} {p r : F} : Plain r → Expands (disj r (F.bind univ a p)) (F.bind univ a (disj (shift r) p))
+  | d05 {a : Ty} {p r : F} : Plain r → Expands (disj (F.bind exist a p) r) (F.bind exist a (disj p (shift r)))
+  | d06 {a : Ty} {p r : F} : Plain r → Expands (disj r (F.bind exist a p)) (F.bind exist a (disj (shift r) p))
+  | d07 {a b : Ty} {p r : F} : Expands (disj (F.bind univ a p) (F.bind exist b r))
       (F.bind univ a (F.bind exist b (disj (shift p) (insertOuter r))))
-  | d08 {a b p r} : Expands (disj (F.bind exist b r) (F.bind univ a p))
+  | d08 {a b : Ty} {p r : F} : Expands (disj (F.bind exist b r) (F.bind univ a p))
       (F.bind univ a (F.bind exist b (disj (insertOuter r) (shift p))))
 
 theorem weak_maps (G B : Ctx) (k : Ty) : Maps weak G B (push k B) where
@@ -346,6 +359,83 @@ theorem expand_names (e : Expands p r) (y : Nat) : Occurs y r ↔ Occurs y p := 
   | d07 => exact or_congr (kept (weak_tracks y) _) (kept (tracks_under (weak_tracks y)) _)
   | d08 => exact or_congr (kept (tracks_under (weak_tracks y)) _) (kept (weak_tracks y) _)
 
+-- Assertion is a judgement, not another proposition in F.
+abbrev emptyB : Ctx := fun _ => none
+abbrev Hyp := F → Prop
+def Ready (G : Ctx) (p : F) := Typed G emptyB p ∧ Scope 0 p
+def Independent (H : Hyp) (x : Nat) := ∀ u, H u → ¬ Occurs x u
+abbrev generalizeF (x : Nat) (a : Ty) (p : F) :=
+  F.bind univ a (abstractF x p)
+
+-- Minimal test calculus. Left addition supplies a uniform example.
+-- The expansion relation is kept separate from these inference rules.
+inductive Assert (G : Ctx) (H : Hyp) : F → Prop where
+  | hyp {u : F} : H u → Ready G u → Assert G H u
+  | add {u w : F} : Ready G u → Assert G H w → Assert G H (.disj u w)
+  | pm913 {y : Nat} {k : Ty} {u : F} : G y = some k → Occurs y u → Independent H y →
+      Assert G H u → Assert G H (generalizeF y k u)
+
+variable {H : Hyp}
+
+theorem assertion_ready (h : Assert G H p) : Ready G p := by
+  induction h with
+  | hyp _ e => exact e
+  | add e _ ih => exact ⟨⟨e.1, ih.1⟩, ⟨e.2, ih.2⟩⟩
+  | pm913 e _ _ _ ih => exact ⟨close_ty e ih.1, close_scope _ ih.2⟩
+
+theorem pm913_uniform (hx : G x = some a) (hp : Ready G p) (hocc : Occurs x p)
+    (hi : Independent H x) (hr : Assert G H r) :
+    Assert G H (generalizeF x a (.disj p r)) :=
+  .pm913 hx (.inl hocc) hi (.add hp hr)
+
+theorem pm913_blocked (hp : H p) (ho : Occurs x p) : ¬ Independent H x :=
+  fun h => h p hp ho
+
+theorem typing_insufficient (hx : G x = some Ty.prop) :
+    Ready G (.atom (free x)) ∧ ¬ Assert G (fun _ => False) (.atom (free x)) := by
+  refine ⟨⟨Has.var hx, True.intro⟩, ?_⟩
+  intro h
+  cases h with
+  | hyp e _ => exact e
+
+-- Even a typed open assumption cannot license its own universal closure.
+theorem instance_only (hx : G x = some Ty.prop) :
+    Assert G (fun u => u = .atom (free x)) (.atom (free x)) ∧
+    ¬ Assert G (fun u => u = .atom (free x)) (generalizeF x Ty.prop (.atom (free x))) := by
+  have ha : Ready G (.atom (free x)) := ⟨Has.var hx, True.intro⟩
+  have noGen : ∀ u, Assert G (fun w => w = .atom (free x)) u → Occurs x u := by
+    intro u hu
+    induction hu with
+    | hyp e _ => change Occurs x _; cases e; exact rfl
+    | add _ _ ih => exact .inr ih
+    | @pm913 y k w _ _ hi _ ih =>
+      have ne : x ≠ y := by
+        intro e
+        subst y
+        exact hi (.atom (free x)) rfl rfl
+      exact (close_names x y w).mpr ⟨ih, ne⟩
+  refine ⟨.hyp rfl ha, ?_⟩
+  intro h
+  exact ((close_names x x (.atom (free x))).mp (noGen _ h)).2 rfl
+
+-- Executable-by-reduction regressions: #0 is local, #1 is ambient.
+example : abstractF 7 (.bind exist .ind (.atom (app (app (free 7) (bound 0)) (bound 1)))) =
+    .bind exist .ind (.atom (app (app (bound 1) (bound 0)) (bound 2))) := rfl
+
+example : Expands
+    (.disj (.bind exist .ind (.atom (app (bound 1) (bound 0))))
+           (.bind univ .ind (.atom (app (free 4) (bound 0)))))
+    (.bind univ .ind (.bind exist .ind
+      (.disj (.atom (app (bound 2) (bound 0))) (.atom (app (free 4) (bound 1)))))) :=
+  .d08
+
+example : Expands
+    (.disj (.bind univ .ind (.atom (app (free 4) (bound 0))))
+           (.bind exist .ind (.atom (app (bound 1) (bound 0)))))
+    (.bind univ .ind (.bind exist .ind
+      (.disj (.atom (app (free 4) (bound 1))) (.atom (app (bound 2) (bound 0)))))) :=
+  .d07
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -357,3 +447,8 @@ end M2.SectionB
 #print axioms M2.SectionB.expand_scope
 #print axioms M2.SectionB.expand_names
 #print axioms M2.SectionB.close_names
+#print axioms M2.SectionB.assertion_ready
+#print axioms M2.SectionB.pm913_uniform
+#print axioms M2.SectionB.pm913_blocked
+#print axioms M2.SectionB.typing_insufficient
+#print axioms M2.SectionB.instance_only

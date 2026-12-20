@@ -34,7 +34,7 @@ jobs:
             grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
           done
           lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
-          for decl in open_close close_ty open_ty close_scope open_scope expand_ty expand_scope expand_names close_names; do
+          for decl in open_close close_ty open_ty close_scope open_scope expand_ty expand_scope expand_names close_names assertion_ready pm913_uniform pm913_blocked typing_insufficient instance_only; do
             grep -Fx "'M2.SectionB.$decl' does not depend on any axioms" "$RUNNER_TEMP/section-b.log"
           done
       - name: Verify detachment and reject a changed conclusion
