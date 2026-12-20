@@ -1006,12 +1006,20 @@ private theorem perm_unique {xs ys : List Nat} (p : xs.Perm ys) :
         · exact List.Pairwise.cons (fun z h => fy z (.tail _ h)) tail
   | trans _ _ ih jh => exact fun ok => jh (ih ok)
 
+private theorem perm_names {ds es : Lexical} (p : ds.Perm es) :
+    (binderNames ds).Perm (binderNames es) ∧ (binderNames es).Perm (binderNames ds) := by
+  induction p with
+  | nil => exact ⟨.nil, .nil⟩
+  | cons z _ ih => exact ⟨.cons z.1 ih.1, .cons z.1 ih.2⟩
+  | swap u v l => exact ⟨.swap u.1 v.1 (binderNames l), .swap v.1 u.1 (binderNames l)⟩
+  | trans _ _ ih jh => exact ⟨.trans ih.1 jh.1, .trans jh.2 ih.2⟩
+
 /-- Reordering cannot hide a duplicate or invalidate an accepted input. -/
 theorem perm_reject {ds es : Lexical} (p : ds.Perm es) :
     readFree ds = none ↔ readFree es = none := by
-  have q : (binderNames ds).Perm (binderNames es) := p.map Prod.fst
+  obtain ⟨q, back⟩ := perm_names p
   refine (free_decl_reject ds).trans (Iff.trans ?_ (free_decl_reject es).symm)
-  exact ⟨fun bad ok => bad (perm_unique q.symm ok), fun bad ok => bad (perm_unique q ok)⟩
+  exact ⟨fun bad ok => bad (perm_unique back ok), fun bad ok => bad (perm_unique q ok)⟩
 
 /-- Only the free declarations may move. The binder stack is fixed. -/
 theorem perm_lookup {ds es : Lexical} {g h : Ctx}
