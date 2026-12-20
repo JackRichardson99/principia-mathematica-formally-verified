@@ -771,6 +771,10 @@ inductive AtStep : F → F → Prop where
   | bothUniv {a b : Ty} {u w : F} :
       AtStep (disj (.bind univ a u) (.bind univ b w))
         (.bind univ a (disj u (shift (.bind univ b w))))
+  -- ∗9·31 after (4) uses ∗9·05 with an existential on the right.
+  | bothExist {a b : Ty} {u w : F} :
+      AtStep (disj (.bind exist a u) (.bind exist b w))
+        (.bind exist a (disj u (shift (.bind exist b w))))
   | negative {u w} : AtStep u w → AtStep (.neg u) (.neg w)
   | left {u w z} : AtStep u w → AtStep (disj u z) (disj w z)
   | right {u w z} : AtStep u w → AtStep (disj z u) (disj z w)
@@ -781,6 +785,9 @@ theorem step_ready (e : AtStep p r) (ht : Typed G B p) (hs : Scope n p) :
   induction e generalizing B n with
   | root d => exact ⟨expand_ty d ht, expand_scope d hs⟩
   | bothUniv =>
+    exact ⟨⟨ht.1, apply_ty (weak_maps _ _ _) ht.2⟩,
+      hs.1, apply_scope (weak_fits _) hs.2⟩
+  | bothExist =>
     exact ⟨⟨ht.1, apply_ty (weak_maps _ _ _) ht.2⟩,
       hs.1, apply_scope (weak_fits _) hs.2⟩
   | negative _ ih => exact ih ht hs
@@ -824,6 +831,10 @@ inductive Trace (G : Ctx) : Method → F → Prop where
   | foldLeft {u w z : F} : Expands u w → Trace G .original (disj w z) →
       Trace G .original (disj u z)
   | context {u w : F} : AtStep u w → Trace G .original w → Trace G .original u
+  -- Expand a checked definition in an asserted formula. This direction
+  -- requires readiness of the source, inherited by the target via step_ready.
+  | unfoldDef {u w : F} : AtStep u w → Ready G u → Trace G .original u →
+      Trace G .original w
   -- Trace has no open hypothesis constructor.
   | generalize {u : F} {y : Nat} {k : Ty} : G y = some k → Occurs y u →
       Trace G .original u → Trace G .original (generalizeF y k u)
@@ -1327,8 +1338,7 @@ theorem common_expansion :
   have clash := expansion_unique bad direct
   cases clash
 
--- Folding back is available from the shared expansion. Trace does
--- not yet license expanding an asserted first line in this direction.
+-- Folding back is available from the shared expansion.
 theorem both_from_shared (h : Trace G .original shared) :
     Trace G .original first ∧ Trace G .original second :=
   ⟨Trace.context common_expansion.1 h,
@@ -1394,6 +1404,72 @@ theorem wrong_type (hy : G 2 = some .prop) :
   intro h
   have bad := hy.symm.trans h.rightTy
   cases bad
+
+theorem through_three (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind)
+    (hy : G 2 = some .ind) :
+    Trace G .original second ∧ Trace G .original third := by
+  have t := Trace.unfoldDef common_expansion.1 (check_scopes hp hx).1 (start911 hp hx hy).2.2
+  have b := (both_from_shared t).2
+  exact ⟨b, third_line hx b⟩
+
+abbrev nested := ex (disj (predAt 0) existsP)
+abbrev fourth := impliesF (ex (ex (disj (predAt 1) (predAt 0)))) existsP
+abbrev goal931 := impliesF (disj existsP existsP) existsP
+
+theorem last_folds : AtStep goal931 (impliesF nested existsP) ∧
+    AtStep (impliesF nested existsP) fourth := by
+  have d : Expands (disj (predAt 0) existsP) (ex (disj (predAt 1) (predAt 0))) :=
+    Expands.d06 (p := predAt 0) (r := predAt 0) ⟨True.intro, True.intro⟩
+  exact ⟨.left (.negative .bothExist), .left (.negative (.binder (.root d)))⟩
+
+theorem finish_from_four (t : Trace G .original fourth) : Trace G .original goal931 :=
+  Trace.context last_folds.1 (Trace.context last_folds.2 t)
+
+-- ∗9·31 (3) to (4). Normalizing ∗9·02 before the mixed
+-- disjunction exposes two different orders, even with correct lifting.
+abbrev negPair (i : Nat) := F.neg (disj (predAt i) (predAt 0))
+abbrev fromThree := every (every (ex
+  (disj (.neg (disj (predAt 2) (predAt 1))) (predAt 0))))
+abbrev fromFour := every (ex (every (disj (negPair 2) (predAt 1))))
+
+theorem compare_orders :
+    (∀ {G : Ctx}, Ready G third → Ready G fromThree) ∧
+    (∀ {G : Ctx}, Ready G fourth → Ready G fromFour) ∧
+    fromThree ≠ fromFour := by
+  have a : AtStep third (every (disj (every (negPair 1)) existsP)) :=
+    .binder (.left (.root .d02))
+  have b : AtStep (every (disj (every (negPair 1)) existsP)) fromThree :=
+    .binder (.root (.d07 (p := negPair 1) (r := predAt 0)))
+  have c : AtStep fourth (disj (every (.neg (ex (disj (predAt 1) (predAt 0))))) existsP) :=
+    .left (.root .d02)
+  have d : AtStep (disj (every (.neg (ex (disj (predAt 1) (predAt 0))))) existsP)
+      (every (ex (disj (.neg (ex (disj (predAt 2) (predAt 0)))) (predAt 0)))) :=
+    .root (.d07 (p := .neg (ex (disj (predAt 1) (predAt 0)))) (r := predAt 0))
+  have e : AtStep (every (ex (disj (.neg (ex (disj (predAt 2) (predAt 0)))) (predAt 0))))
+      (every (ex (disj (every (negPair 2)) (predAt 0)))) :=
+    .binder (.binder (.left (.root .d02)))
+  have f : AtStep (every (ex (disj (every (negPair 2)) (predAt 0)))) fromFour :=
+    .binder (.binder (.root (.d03 (p := negPair 2) (r := predAt 0) ⟨True.intro, True.intro⟩)))
+  refine ⟨?_, ?_, ?_⟩
+  · intro G h
+    have i := step_ready a h.1 h.2
+    exact step_ready b i.1 i.2
+  · intro G h
+    have i := step_ready c h.1 h.2
+    have j := step_ready d i.1 i.2
+    have k := step_ready e j.1 j.2
+    exact step_ready f k.1 k.2
+  · intro bad
+    cases bad
+
+theorem typed_orders (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind) :
+    Ready G fromThree ∧ Ready G fromFour := by
+  have v : Ready G existsP :=
+    ⟨Has.ap (Has.var hp) (Has.idx rfl), True.intro, Nat.zero_lt_succ 0⟩
+  have g : Ready G goal931 := ⟨⟨⟨v.1,v.1⟩,v.1⟩,⟨v.2,v.2⟩,v.2⟩
+  have i := step_ready last_folds.1 g.1 g.2
+  exact ⟨compare_orders.1 (check_scopes hp hx).2.2.2,
+    compare_orders.2.1 (step_ready last_folds.2 i.1 i.2)⟩
 
 end Scope931
 
@@ -1498,3 +1574,8 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope931.wrong_predicate
 #print axioms M2.SectionB.Scope931.wrong_slot
 #print axioms M2.SectionB.Scope931.wrong_type
+#print axioms M2.SectionB.Scope931.through_three
+#print axioms M2.SectionB.Scope931.last_folds
+#print axioms M2.SectionB.Scope931.finish_from_four
+#print axioms M2.SectionB.Scope931.compare_orders
+#print axioms M2.SectionB.Scope931.typed_orders
