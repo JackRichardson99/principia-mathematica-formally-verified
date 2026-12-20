@@ -1518,12 +1518,13 @@ theorem Principia.PM_5_22 (p q : Formula) :
   etrans (PM_4_51 (imp p q) (imp q p))
     (Derives.mp (PM_4_39 _ _ _ _) (PM_3_03 _ _ (PM_4_61 p q) (PM_4_61 q p)))
 
-/-- Vol. I, ∗5·23, p. 130. ∗5·18 and ∗5·22 with ¬q for q; ∗4·13 and ∗4·3 adjust the
-    disjuncts, combined by ∗4·39. -/
+/-- Vol. I, ∗5·23, p. 130. ∗5·18 and ∗5·22 with ¬q for q; use ∗4·36 with ∗4·13
+    on the first factor after commuting. ∗4·39 combines the adjusted products. -/
 theorem Principia.PM_5_23 (p q : Formula) :
     Derives (PM_4_01 (PM_4_01 p q)
       (disj (PM_3_01 p q) (PM_3_01 (neg p) (neg q)))) := by
-  have e3 := conjCongr (PM_4_2 p) (esymm (PM_4_13 q))
+  have replaceQ := Derives.mp (PM_4_36 (neg (neg q)) q p) (esymm (PM_4_13 q))
+  have e3 := etrans (PM_4_3 p (neg (neg q))) (etrans replaceQ (PM_4_3 q p))
   have e5 := Derives.mp (PM_4_39 _ _ _ _) (PM_3_03 _ _ e3 (PM_4_3 (neg q) (neg p)))
   exact etrans (PM_5_18 p q) (etrans (PM_5_22 p (neg q)) e5)
 
