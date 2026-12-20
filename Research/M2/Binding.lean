@@ -952,6 +952,35 @@ theorem nearest_binder_example (hx : G 0 = some Ty.ind)
       have impossible : Ty.arr Ty.ind Ty.prop = Ty.ind := Option.some.inj h
       cases impossible
 
+/-- Only the free declarations may move. The binder stack is fixed. -/
+theorem perm_lookup {ds es : Lexical} {g h : Ctx}
+    (p : ds.Perm es) (dg : readFree ds = some g) (eh : readFree es = some h)
+    (l : Lexical) (x : Nat) (k : Ty) :
+    lookupName g x l = some k ↔ lookupName h x l = some k := by
+  induction l with
+  | nil => exact (free_decl_lookup dg).trans (p.mem_iff.trans (free_decl_lookup eh).symm)
+  | cons head rest ih =>
+    obtain ⟨y,b⟩ := head
+    rw [lookupName, lookupName h]
+    split
+    · exact Iff.rfl
+    · exact ih
+
+theorem perm_named {ds es l : Lexical} {g h : Ctx} {s : N}
+    (p : ds.Perm es) (dg : readFree ds = some g) (eh : readFree es = some h)
+    (hs : NamedHas g l s a) : NamedHas h l s a := by
+  induction hs with
+  | var hv => exact .var ((perm_lookup p dg eh _ _ _).mp hv)
+  | ap _ _ hf ht => exact .ap hf ht
+  | quant _ ih => exact .quant ih
+
+/-- Check inputs in one signature and type the output in another. -/
+theorem perm_sub {ds es l : Lexical} {g h : Ctx} {s v : N}
+    (p : ds.Perm es) (dg : readFree ds = some g) (eh : readFree es = some h)
+    (hs : NamedHas g l s a) (entry : (x,b) ∈ ds) (hv : NamedHas g l v b) :
+    NamedHas h l (namedSub (binderNames l) x v s) a :=
+  perm_named p dg eh (free_decl_sub dg hs entry hv)
+
 end M2
 
 #print axioms M2.nearest_binder_example
@@ -1005,3 +1034,7 @@ end M2
 #print axioms M2.free_decl_reject
 #print axioms M2.free_decl_lookup
 #print axioms M2.free_decl_examples
+
+#print axioms M2.perm_lookup
+#print axioms M2.perm_named
+#print axioms M2.perm_sub
