@@ -232,6 +232,120 @@ theorem open_scope (hv : Scoped n v) (ht : Scope (n+1) p) :
     | zero => exact hv
     | succ j => exact Nat.lt_of_succ_lt_succ e
 
+open F Q
+
+def weak : Action := ⟨free, fun i => bound (i+1)⟩
+abbrev shift := applyF weak
+abbrev insertOuter := applyF (under weak)
+
+-- Left side retains printed grouping. Right side records one definitional step.
+-- In 07/08 insert the universal outside the existing existential, preserving #0.
+inductive Expands : F → F → Prop where
+  | d01 {a p} : Expands (F.neg (F.bind univ a p)) (F.bind exist a (F.neg p))
+  | d02 {a p} : Expands (F.neg (F.bind exist a p)) (F.bind univ a (F.neg p))
+  | d03 {a p r} : Expands (disj (F.bind univ a p) r) (F.bind univ a (disj p (shift r)))
+  | d04 {a p r} : Expands (disj r (F.bind univ a p)) (F.bind univ a (disj (shift r) p))
+  | d05 {a p r} : Expands (disj (F.bind exist a p) r) (F.bind exist a (disj p (shift r)))
+  | d06 {a p r} : Expands (disj r (F.bind exist a p)) (F.bind exist a (disj (shift r) p))
+  | d07 {a b p r} : Expands (disj (F.bind univ a p) (F.bind exist b r))
+      (F.bind univ a (F.bind exist b (disj (shift p) (insertOuter r))))
+  | d08 {a b p r} : Expands (disj (F.bind exist b r) (F.bind univ a p))
+      (F.bind univ a (F.bind exist b (disj (insertOuter r) (shift p))))
+
+theorem weak_maps (G B : Ctx) (k : Ty) : Maps weak G B (push k B) where
+  names _ _ h := .var h
+  indices _ _ h := .idx h
+
+theorem weak_fits (n : Nat) : Fits weak n (n+1) where
+  names _ := True.intro
+  indices _ h := Nat.succ_lt_succ h
+
+theorem expand_ty (e : Expands p r) (h : Typed G B p) : Typed G B r := by
+  cases e with
+  | d01 | d02 => exact h
+  | d03 | d05 => exact ⟨h.1, apply_ty (weak_maps _ _ _) h.2⟩
+  | d04 | d06 => exact ⟨apply_ty (weak_maps _ _ _) h.1, h.2⟩
+  | d07 => exact ⟨apply_ty (weak_maps _ _ _) h.1,
+                   apply_ty (maps_under (weak_maps _ _ _) _) h.2⟩
+  | d08 => exact ⟨apply_ty (maps_under (weak_maps _ _ _) _) h.1,
+                   apply_ty (weak_maps _ _ _) h.2⟩
+
+theorem expand_scope (e : Expands p r) (h : Scope n p) : Scope n r := by
+  cases e with
+  | d01 | d02 => exact h
+  | d03 | d05 => exact ⟨h.1, apply_scope (weak_fits n) h.2⟩
+  | d04 | d06 => exact ⟨apply_scope (weak_fits n) h.1, h.2⟩
+  | d07 => exact ⟨apply_scope (weak_fits (n+1)) h.1,
+                   apply_scope (fits_under (weak_fits n)) h.2⟩
+  | d08 => exact ⟨apply_scope (fits_under (weak_fits n)) h.1,
+                   apply_scope (weak_fits (n+1)) h.2⟩
+
+-- Characterize the names that survive an action.
+structure Tracks (s : Action) (y : Nat) (C : Prop) : Prop where
+  names : ∀ z, FV y (s.name z) ↔ z = y ∧ C
+  indices : ∀ i, ¬ FV y (s.idx i)
+
+variable {C : Prop}
+
+theorem tracks_under (h : Tracks s x C) : Tracks (under s) x C where
+  names z := (fv_ren x Nat.succ _).trans (h.names z)
+  indices i := by
+    cases i with
+    | zero => exact fun e => e
+    | succ j => exact fun e => h.indices j ((fv_ren x Nat.succ _).mp e)
+
+theorem distribute {A B C : Prop} :
+    ((A ∧ C) ∨ (B ∧ C)) ↔ ((A ∨ B) ∧ C) := by
+  constructor
+  · rintro (⟨p,q⟩ | ⟨p,q⟩)
+    · exact ⟨.inl p,q⟩
+    · exact ⟨.inr p,q⟩
+  · rintro ⟨p | p,q⟩
+    · exact .inl ⟨p,q⟩
+    · exact .inr ⟨p,q⟩
+
+theorem track_term (h : Tracks s x C) (u : T) :
+    FV x (act s u) ↔ FV x u ∧ C := by
+  induction u generalizing s with
+  | free y => exact h.names y
+  | bound i => exact ⟨fun e => False.elim (h.indices i e), fun e => False.elim e.1⟩
+  | app _ _ ih jh => exact (or_congr (ih h) (jh h)).trans distribute
+  | all _ _ ih => exact ih (tracks_under h)
+
+theorem track_formula (h : Tracks s x C) (u : F) :
+    Occurs x (applyF s u) ↔ Occurs x u ∧ C := by
+  induction u generalizing s with
+  | atom w => exact track_term h w
+  | neg _ ih => exact ih h
+  | disj _ _ ih jh => exact (or_congr (ih h) (jh h)).trans distribute
+  | bind _ _ _ ih => exact ih (tracks_under h)
+
+theorem close_names (y z : Nat) (u : F) :
+    Occurs y (abstractF z u) ↔ Occurs y u ∧ y ≠ z := by
+  apply track_formula
+  constructor
+  · intro i
+    change FV y (if i = z then bound 0 else free i) ↔ i = y ∧ y ≠ z
+    split
+    · next e => exact ⟨fun f => False.elim f, fun h => False.elim (h.2 (h.1.symm.trans e))⟩
+    · next e => exact ⟨fun f => ⟨f, fun k => e ((show i = y from f).trans k)⟩, fun h => h.1⟩
+  · intro i h; exact h
+
+theorem weak_tracks (y : Nat) : Tracks weak y True where
+  names _ := ⟨fun h => ⟨h, True.intro⟩, fun h => h.1⟩
+  indices _ h := h
+
+theorem kept (h : Tracks s x True) (u : F) : Occurs x (applyF s u) ↔ Occurs x u :=
+  (track_formula h u).trans ⟨fun k => k.1, fun k => ⟨k, True.intro⟩⟩
+
+theorem expand_names (e : Expands p r) (y : Nat) : Occurs y r ↔ Occurs y p := by
+  cases e with
+  | d01 | d02 => exact Iff.rfl
+  | d03 | d05 => exact or_congr Iff.rfl (kept (weak_tracks y) _)
+  | d04 | d06 => exact or_congr (kept (weak_tracks y) _) Iff.rfl
+  | d07 => exact or_congr (kept (weak_tracks y) _) (kept (tracks_under (weak_tracks y)) _)
+  | d08 => exact or_congr (kept (tracks_under (weak_tracks y)) _) (kept (weak_tracks y) _)
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -239,3 +353,7 @@ end M2.SectionB
 #print axioms M2.SectionB.open_ty
 #print axioms M2.SectionB.close_scope
 #print axioms M2.SectionB.open_scope
+#print axioms M2.SectionB.expand_ty
+#print axioms M2.SectionB.expand_scope
+#print axioms M2.SectionB.expand_names
+#print axioms M2.SectionB.close_names
