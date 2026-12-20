@@ -22,7 +22,7 @@ The comparison uses Whitehead and Russell, *Principia Mathematica*, I, [1910, pp
 | ∗2·33 | Both witnesses give (p ∨ q) ∨ r. Lean defines the expression with nested left disjunction. The conversions ∗2·31 and ∗2·32 require proofs, as the last part of the chapter illustrates. |
 | ∗2·36 | The Sum premise on pp. 110 / 105 is q → r. This gives (p ∨ q) → (p ∨ r), followed by permutation. |
 | ∗2·43 | The dots and the citation of ∗2·42 give (p → (p → q)) → (p → q). The antecedent unfolds to ¬p ∨ (p → q). |
-| ∗2·52 | The 1910 digital transcription drops the first negation in the consequent, duplicating ∗2·51. The facsimile has a mark before p. The second-edition extraction supports ¬p → ¬q. Substituting ¬p for p in ∗2·49 gives precisely this after expanding implication. ∗2·521 then applies ∗2·17. Record the transcription difference without assigning the mark to a particular hand or edition. |
+| ∗2·52 | The Wikisource transcription repeats ∗2·51. The [E-002 comparison](SourceReferences/E-002.md) records the mark before p in the 1910 scan and both signs in a 1925 copy, p. 107. Substituting ¬p for p in ∗2·49 supplies ¬p → ¬q, the premise used with ∗2·17 at ∗2·521. |
 | ∗2·8 | The second proof line cites ∗2·38 in both witnesses. Include that dependency alongside Perm and ∗2·53 in any shortened index. |
 | ∗2·82–83 | The three-term disjunctions in ∗2·82 use ∗2·33. Implication expansion in ∗2·83 produces right nesting. Lean converts the inputs and the result in opposite directions. |
 
