@@ -35,7 +35,8 @@ jobs:
                       named_preserves_typing composition_paths_typed composition_path_example \
                       sub_fixed_iff composition_iff named_composition_iff \
                       sub_values_iff sub_twice repeated_target_iff named_repeated_target_iff repeated_predicate_typed \
-                      resolve_scoped shadowed_quant shadowed_predicate_paths; do
+                      resolve_scoped shadowed_quant shadowed_predicate_paths \
+                      lookup_resolution resolve_typing named_sub_typed; do
             grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
           done
           lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
