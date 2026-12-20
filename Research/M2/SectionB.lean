@@ -1374,12 +1374,15 @@ theorem start911 (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind)
 theorem wrong_predicate (hq : G 3 = some (.arr .ind .prop)) (hy : G 2 = some .ind) :
     Ready G (.atom (app (free 3) (free 2))) ∧
     ¬ Fits911 G 0 2 .ind (predAt 0) atomX (.atom (app (free 3) (free 2))) := by
-  refine ⟨⟨Has.ap (Has.var hq) (Has.var hy), True.intro, True.intro⟩, ?_⟩
-  intro h
-  let atLeastTwo : F → Prop
-    | .atom (.app (.free (.succ (.succ _))) _) => True
-    | _ => False
-  exact Eq.mp (congrArg atLeastTwo h.rightEq) True.intro
+  let headName : F → Nat := fun z =>
+    F.casesOn (motive := fun _ => Nat) z
+      (fun t => T.casesOn (motive := fun _ => Nat) t (fun _ => 0) (fun _ => 0)
+        (fun f _ => T.casesOn (motive := fun _ => Nat) f (fun i => i)
+          (fun _ => 0) (fun _ _ => 0) (fun _ _ => 0)) (fun _ _ => 0))
+      (fun _ => 0) (fun _ _ => 0) (fun _ _ _ => 0)
+  have diff : (3 : Nat) ≠ 1 := fun e => Nat.noConfusion (Nat.succ.inj e)
+  exact ⟨⟨Has.ap (Has.var hq) (Has.var hy), True.intro, True.intro⟩,
+    fun h => diff (congrArg headName h.rightEq)⟩
 
 theorem wrong_slot : ¬ Fits911 G 0 2 .ind (predAt 0) atomX atomX := by
   intro h
