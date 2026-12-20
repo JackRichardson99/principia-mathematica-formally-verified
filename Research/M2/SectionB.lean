@@ -644,6 +644,72 @@ theorem pm915_constant {y : Nat} (hx : G x = some a) (hy : G y = some .prop)
   intro marked
   exact ne ((pm915_marked hx).mpr marked).2
 
+/-- The action pair only needs to invert names other than the witness. -/
+structure Away (x : Nat) (s d : Action) : Prop where
+  names : ∀ y, y ≠ x → act d (s.name y) = free y
+  indices : ∀ i, act d (s.idx i) = bound i
+
+theorem away_under (h : Away x s d) : Away x (under s) (under d) where
+  names y ne := (weaken_act d (s.name y)).trans (congrArg liftT (h.names y ne))
+  indices i := by
+    cases i with
+    | zero => rfl
+    | succ j => exact (weaken_act d (s.idx j)).trans (congrArg liftT (h.indices j))
+
+theorem away_term (h : Away x s d) (fresh : ¬ FV x t) : act d (act s t) = t := by
+  induction t generalizing s d with
+  | free y => exact h.names y fresh
+  | bound i => exact h.indices i
+  | app f u ih jh =>
+    exact congrArg₂ app (ih h (fun o => fresh (.inl o))) (jh h (fun o => fresh (.inr o)))
+  | all k _ ih => exact congrArg (all k) (ih (away_under h) fresh)
+
+theorem away_formula (h : Away x s d) (fresh : ¬ Occurs x p) :
+    applyF d (applyF s p) = p := by
+  induction p generalizing s d with
+  | atom t => exact congrArg F.atom (away_term h fresh)
+  | neg _ ih => exact congrArg F.neg (ih h fresh)
+  | disj _ _ ih jh =>
+    rw [applyF, applyF, ih h (fun o => fresh (.inl o)), jh h (fun o => fresh (.inr o))]
+  | bind q k _ ih => exact congrArg (F.bind q k) (ih (away_under h) fresh)
+
+theorem close_open_fresh (fresh : ¬ Occurs x p) :
+    abstractF x (instantiateF (free x) p) = p := by
+  refine away_formula (x := x) ?_ fresh
+  constructor
+  · intro y ne
+    change (if y = x then bound 0 else free y) = free y
+    split
+    · contradiction
+    · rfl
+  · intro i
+    cases i with
+    | zero =>
+      change (if x = x then bound 0 else free x) = bound 0
+      split
+      · rfl
+      · contradiction
+    | succ j => rfl
+
+/-- Uniqueness concerns syntax at a specified fresh name, not extensional
+    uniqueness of a function from one value. -/
+theorem fresh_body_unique (hp : ¬ Occurs x p) (hr : ¬ Occurs x r)
+    (same : instantiateF (free x) p = instantiateF (free x) r) : p = r :=
+  (close_open_fresh hp).symm.trans ((congrArg (abstractF x) same).trans (close_open_fresh hr))
+
+/-- Both bodies are typed and scoped. The second already contains the
+    witness free, so opening loses the difference between slot and name. -/
+theorem opening_collision (hx : G x = some .prop) :
+    let u := F.atom (bound 0)
+    let w := F.atom (free x)
+    BodyAt G .prop u ∧ BodyAt G .prop w ∧ u ≠ w ∧
+      instantiateF (free x) u = instantiateF (free x) w := by
+  intro u w
+  refine ⟨⟨Has.idx rfl, Nat.zero_lt_succ 0⟩, ⟨Has.var hx, True.intro⟩, ?_, rfl⟩
+  intro e
+  change F.atom (bound 0) = F.atom (free x) at e
+  cases e
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -680,3 +746,7 @@ end M2.SectionB
 #print axioms M2.SectionB.pm915_instance
 #print axioms M2.SectionB.pm915_marked
 #print axioms M2.SectionB.pm915_constant
+
+#print axioms M2.SectionB.close_open_fresh
+#print axioms M2.SectionB.fresh_body_unique
+#print axioms M2.SectionB.opening_collision
