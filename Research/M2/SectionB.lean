@@ -710,6 +710,49 @@ theorem opening_collision (hx : G x = some .prop) :
   change F.atom (bound 0) = F.atom (free x) at e
   cases e
 
+/-- In this grammar no constant supplies an individual in the empty
+    signature. A quantified term can still have propositional type. -/
+theorem empty_term_type (ht : Has emptyB emptyB t a) : a = .prop := by
+  have aux : ∀ {D : Ctx} {u : T} {k : Ty}, Has emptyB D u k → D = emptyB → k = .prop := by
+    intro D u k h
+    induction h with
+    | var hx => cases hx
+    | idx hi =>
+      intro e
+      rw [e] at hi
+      cases hi
+    | ap _ _ ih _ =>
+      intro e
+      have impossible := ih e
+      cases impossible
+    | quant _ _ => exact fun _ => rfl
+  exact aux ht rfl
+
+/-- A genuine slot under a predicate binder. In an empty signature
+    the body exists but no closed individual term can fill it. -/
+def testBody : F :=
+  .bind univ (.arr .ind .prop) (.atom (app (bound 0) (bound 1)))
+
+theorem body_no_argument :
+    BodyAt emptyB .ind testBody ∧ ¬ ∃ v, Has emptyB emptyB v .ind := by
+  constructor
+  · exact ⟨Has.ap (a := .ind) (Has.idx rfl) (Has.idx rfl),
+      Nat.zero_lt_succ 1, Nat.lt_succ_self 1⟩
+  · rintro ⟨v, hv⟩
+    have impossible := empty_term_type hv
+    cases impossible
+
+theorem body_with_argument (hx : G x = some .ind) :
+    Ready G (instantiateF (free x) testBody) ∧
+    instantiateF (free x) testBody =
+      .bind univ (.arr .ind .prop) (.atom (app (bound 0) (free x))) := by
+  have ext : Extends emptyB G := by
+    intro y k h
+    cases h
+  have ready : BodyAt G .ind testBody :=
+    ⟨extend_typed ext body_no_argument.1.1, body_no_argument.1.2⟩
+  exact ⟨pm915_open ready (Has.var hx) True.intro, rfl⟩
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -750,3 +793,7 @@ end M2.SectionB
 #print axioms M2.SectionB.close_open_fresh
 #print axioms M2.SectionB.fresh_body_unique
 #print axioms M2.SectionB.opening_collision
+
+#print axioms M2.SectionB.empty_term_type
+#print axioms M2.SectionB.body_no_argument
+#print axioms M2.SectionB.body_with_argument

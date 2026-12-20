@@ -46,7 +46,8 @@ jobs:
                       extend_term extend_typed extend_assert perm_assert \
                       simple_unique pm914_fixed pm914_two pm914_hyp common_signature same_symbols \
                       pm915_open pm915_instance pm915_marked pm915_constant \
-                      close_open_fresh fresh_body_unique opening_collision; do
+                      close_open_fresh fresh_body_unique opening_collision \
+                      empty_term_type body_no_argument body_with_argument; do
             grep -Fx "'M2.SectionB.$decl' does not depend on any axioms" "$RUNNER_TEMP/section-b.log"
           done
       - name: Verify detachment and reject a changed conclusion
