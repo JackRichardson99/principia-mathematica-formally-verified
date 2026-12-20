@@ -771,6 +771,56 @@ def boundTypes : Lexical → Ctx
 
 def binderNames (l : Lexical) := l.map Prod.fst
 
+/-- Validate the entire free signature before inspecting a term. The
+    lexical stack itself permits repeated names. -/
+def readFree (ds : Lexical) : Option Ctx :=
+  if (binderNames ds).Nodup then some (fun x => lookupName (fun _ => none) x ds)
+  else none
+
+theorem free_decl_reject (ds : Lexical) :
+    readFree ds = none ↔ ¬ (binderNames ds).Nodup := by
+  unfold readFree
+  split
+  · rename_i ok
+    exact ⟨fun h => by cases h, fun bad => False.elim (bad ok)⟩
+  · rename_i bad
+    exact ⟨fun _ => bad, fun _ => rfl⟩
+
+theorem free_decl_lookup {ds : Lexical} {g : Ctx} {x : Nat} {a : Ty}
+    (ok : readFree ds = some g) : g x = some a ↔ (x,a) ∈ ds := by
+  unfold readFree at ok
+  split at ok
+  · rename_i unique
+    cases ok
+    change lookupName (fun _ => none) x ds = some a ↔ (x,a) ∈ ds
+    induction ds with
+    | nil => exact ⟨fun h => by cases h, fun h => by cases h⟩
+    | cons head rest ih =>
+      obtain ⟨y,b⟩ := head
+      have hu := List.nodup_cons.mp unique
+      rw [lookupName, List.mem_cons]
+      split
+      · rename_i e
+        subst y
+        constructor
+        · intro h
+          cases h
+          exact Or.inl rfl
+        · rintro (h | h)
+          · cases h
+            rfl
+          · exact False.elim (hu.1 (List.mem_map.mpr ⟨(x,a), h, rfl⟩))
+      · rename_i ne
+        exact ⟨fun h => Or.inr ((ih hu.2).mp h),
+          fun h => (ih hu.2).mpr (h.resolve_left (fun e => ne (congrArg Prod.fst e)))⟩
+  · cases ok
+
+theorem free_decl_examples :
+    readFree [(0,.ind),(1,.prop),(0,.ind)] = none ∧
+    readFree [(0,.ind),(0,.prop)] = none ∧
+    lookupName (fun _ => none) 0 [(0,.ind),(0,.prop)] = some .ind :=
+  ⟨rfl, rfl, rfl⟩
+
 /-- Direct named typing. None of the constructors refers to indices. -/
 inductive NamedHas (g : Ctx) : Lexical → N → Ty → Prop where
   | var {l x a} : lookupName g x l = some a → NamedHas g l (.var x) a
@@ -928,3 +978,7 @@ end M2
 #print axioms M2.resolve_ren
 #print axioms M2.ceiling_ge
 #print axioms M2.fv_ren
+
+#print axioms M2.free_decl_reject
+#print axioms M2.free_decl_lookup
+#print axioms M2.free_decl_examples
