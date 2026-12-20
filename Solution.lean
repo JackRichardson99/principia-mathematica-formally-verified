@@ -1563,11 +1563,12 @@ theorem Principia.PM_5_32 (p q r : Formula) :
   exact etrans (esymm (PM_4_76 p (imp q r) (imp r q)))
     (Derives.mp (PM_4_38 _ _ _ _) (PM_3_03 _ _ a1 a2))
 
-/-- Vol. I, ∗5·33, p. 130. Under p, q ≡ p.q (∗3·2, ∗3·27); ∗4·84 and ∗5·32. -/
+/-- Vol. I, ∗5·33, p. 130. Under p, ∗4·73 gives q ≡ q.p. Commute before ∗4·84 and ∗5·32. -/
 theorem Principia.PM_5_33 (p q r : Formula) :
     Derives (PM_4_01 (PM_3_01 p (imp q r)) (PM_3_01 p (imp (PM_3_01 p q) r))) :=
   mpe (PM_5_32 _ _ _)
-    (syll (comp (PM_3_2 p q) (lift (PM_3_27 p q))) (PM_4_84 q (PM_3_01 p q) r))
+    (syll (syll (comp (PM_4_73 q p) (lift (PM_4_3 q p))) (PM_4_22 _ _ _))
+      (PM_4_84 q (PM_3_01 p q) r))
 
 /-- Vol. I, ∗5·35, p. 130. Comp (∗3·43) and ∗5·1 under p. -/
 theorem Principia.PM_5_35 (p q r : Formula) :
@@ -1600,11 +1601,20 @@ theorem Principia.PM_5_41 (p q r : Formula) :
     Derives (PM_4_01 (imp (imp p q) (imp p r)) (imp p (imp q r))) :=
   eqv (PM_2_86 p q r) (PM_2_77 p q r)
 
-/-- Vol. I, ∗5·42, p. 130. Exp and Imp (∗3·3, ∗3·31) in place of ∗4·87, and ∗5·3. -/
+namespace Principia.Rule
+
+/-- Select the first link of the left-associated product in ∗4·87. -/
+theorem exportEquiv (p q r : Formula) :
+    Derives (PM_4_01 (imp (PM_3_01 p q) r) (imp p (imp q r))) :=
+  Derives.mp (PM_3_26 _ _) (Derives.mp (PM_3_26 _ _) (PM_4_87 p q r))
+
+end Principia.Rule
+
+/-- Vol. I, ∗5·42, p. 130. Read ∗4·87 in opposite directions around ∗5·3. -/
 theorem Principia.PM_5_42 (p q r : Formula) :
     Derives (PM_4_01 (imp p (imp q r)) (imp p (imp q (PM_3_01 p r)))) :=
-  etrans (etrans (eqv (PM_3_31 p q r) (PM_3_3 p q r)) (PM_5_3 p q r))
-    (eqv (PM_3_3 p q (PM_3_01 p r)) (PM_3_31 p q (PM_3_01 p r)))
+  etrans (etrans (esymm (exportEquiv p q r)) (PM_5_3 p q r))
+    (exportEquiv p q (PM_3_01 p r))
 
 /-- Vol. I, ∗5·44, p. 130. ∗4·76 gives h.b ≡ c. Apply ∗5·3 to
     its forward direction and use ∗5·32 backwards to discharge h. -/
@@ -1666,10 +1676,10 @@ theorem Principia.PM_5_55 (p q : Formula) :
   have hnq := syll (PM_4_74 q p) adj
   have split := Derives.mp (PM_2_54 q _) hnq
   exact Derives.mp (Derives.perm _ _) (Derives.mp (disjCongr hq (PM_2_08 _)) split)
-/-- Vol. I, ∗5·6, p. 130. Exp and Imp (∗3·3, ∗3·31) in place of ∗4·87, then ∗4·64 under p by ∗4·85. -/
+/-- Vol. I, ∗5·6, p. 130. ∗4·87 with ∼q, then ∗4·64 under p by ∗4·85. -/
 theorem Principia.PM_5_6 (p q r : Formula) :
     Derives (PM_4_01 (imp (PM_3_01 p (neg q)) r) (imp p (disj q r))) :=
-  etrans (eqv (PM_3_3 p (neg q) r) (PM_3_31 p (neg q) r)) (Derives.mp (PM_4_85 _ _ p) (PM_4_64 q r))
+  etrans (exportEquiv p (neg q) r) (Derives.mp (PM_4_85 _ _ p) (PM_4_64 q r))
 
 /-- Vol. I, ∗5·61, p. 130. ∗4·74 gives ∼q ⊃ (p ≡ q ∨ p), adjusted by ∗4·31 and ∗4·22;
     ∗5·32 turns it into ∼q.p ≡ ∼q.(p ∨ q), reordered by ∗4·3. -/
