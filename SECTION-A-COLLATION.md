@@ -122,6 +122,44 @@ Each proposition links to its declaration in [the candidate at 8f683d4](https://
 | [∗5·63](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/8f683d4e52b237359f7680a09a2bae88f39e6e0a/Solution.lean#L1615) | [131](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/153) | 125 / 170 | ∗5·62 with a substitution | Lean explicitly replaces the double negation and reorders product and sum. |
 | [∗5·74](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/8f683d4e52b237359f7680a09a2bae88f39e6e0a/Solution.lean#L1659) | [131](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/153) | 126 / 171 | ∗5·41, ∗4·38, ∗4·76 | Combine the two orientations of ∗5·41 under the product and reverse the resulting chain. |
 
+## Scope of the printed formulas
+
+**19 December 2026 · AI-assisted review of the 1910 transcriptions and draft #14.** The formulas below use modern parentheses. The Boolean checks test the consequences of a reading. They cannot establish the authors’ intentions or replace a Lean proof.
+
+### ∗4·87 · How many equivalences?
+
+On [p. 127](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/149) the four expressions are A = (p ∧ q) → r, B = p → (q → r), C = q → (p → r) and D = (q ∧ p) → r. The citations Exp, Comm and Imp correspond in order to A ↔ B, B ↔ C and C ↔ D. [The proof in Lean](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/8f683d4e52b237359f7680a09a2bae88f39e6e0a/Solution.lean#L1288-L1295) joins these three results as
+
+`((A ↔ B) ∧ (B ↔ C)) ∧ (C ↔ D)`.
+
+[∗4·02 on p. 122](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/144) defines a chain of **three** expressions by two adjacent equivalences. Extending that convention to four is an editorial inference supported by the three citations. [∗4·34 on p. 124](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/146) fixes the grouping of the resulting product.
+
+For four independent Boolean inputs, the adjacent reading holds in 2 of 16 assignments. The nested reading `(((A ↔ B) ↔ C) ↔ D)` holds in 8. For example, A = B = false and C = D = true satisfies only the nested reading. With the actual formulas substituted, both hold for all eight assignments of p, q and r. A truth table for the theorem alone therefore cannot decide the editorial question.
+
+### ∗5·53 · How are the triples grouped?
+
+[Page 130](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/152) cites ∗4·77. Applying it first to (p ∨ q) and r, then to p and q, gives
+
+`(((p ∨ q) ∨ r) → s) ↔ (((p → s) ∧ (q → s)) ∧ (r → s))`.
+
+The [Lean term](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/8f683d4e52b237359f7680a09a2bae88f39e6e0a/Solution.lean#L1567-L1569) uses precisely those two instances, reversing each equivalence. [∗2·33](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/132) and [∗4·34](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/146) supply the left grouping on the two sides. All 16 assignments satisfy the formula. Associativity makes a Boolean check insensitive to the choice of brackets.
+
+### ∗5·75 · What does Hp include?
+
+In the [demonstration on p. 131](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/153), write H = (r → ¬q) ∧ (p ↔ (q ∨ r)) and X = p ∧ ¬q. The [revised proof](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/8f683d4e52b237359f7680a09a2bae88f39e6e0a/Solution.lean#L1666-L1676) derives **H → (X ↔ r)**.
+
+| Printed line | Consequence under H | Reconstruction |
+|---|---|---|
+| (1) | X → r | Take p → (q ∨ r) from the second conjunct and use ∗5·6 backwards. |
+| (2) | r → p | Take (q ∨ r) → p from the same conjunct and select the r branch of ∗4·77. |
+| (3) | r → ¬q | Project the first conjunct of H. |
+| (4) | r → X | Combine (2) and (3) by composition. |
+| Conclusion | X ↔ r | Combine (1) and (4) under the same hypothesis. |
+
+The proposed reading holds in 8 of 8 assignments. Moving the outer implication inside the equivalence gives `(H → X) ↔ r`, true in only 6. With p true and q and r false, H is false, so the misplaced equivalence compares true with false.
+
+**Review status.** These checks enumerate both truth values for every variable. Independent readers should check the punctuation against the facsimiles and assess the four-term extension at ∗4·87. No theorem counts changed.
+
 ## Second-edition collation record
 
 ### Visual comparison of the 1963 printing
