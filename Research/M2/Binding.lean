@@ -13,6 +13,9 @@ inductive T where
   | all (a : Ty) (body : T)
 open T
 
+theorem congrArg₂ (f : T → T → T) {a b c d : T} (h : a = b) (k : c = d) :
+    f a c = f b d := by cases h; cases k; rfl
+
 def up (r : Nat → Nat) : Nat → Nat
   | 0 => 0
   | i+1 => r i + 1
@@ -49,7 +52,10 @@ def sub (x : Nat) (u : T) : T → T
 theorem ren_sub (x : Nat) (u t : T) (r : Nat → Nat) :
     ren r (sub x u t) = sub x (ren r u) (ren r t) := by
   induction t generalizing r u with
-  | free y => by_cases h : y = x <;> simp [sub, ren, h]
+  | free y =>
+    by_cases h : y = x
+    · rw [sub, ite_eq_left h, ren r (free y), sub, ite_eq_left h]
+    · rw [sub, ite_eq_right h, ren, sub, ite_eq_right h]
   | bound => rfl
   | app f a ih jh => exact congrArg₂ app (ih u r) (jh u r)
   | all a t ih =>
@@ -72,7 +78,7 @@ theorem fv_ren (x : Nat) (r : Nat → Nat) (t : T) :
 
 theorem subst_absent (x : Nat) (u t : T) (h : ¬ FV x t) : sub x u t = t := by
   induction t generalizing u with
-  | free y => exact if_neg (show y ≠ x from h)
+  | free y => exact ite_eq_right (show y ≠ x from h)
   | bound => rfl
   | app f a ih jh =>
     exact congrArg₂ app (ih u (fun p => h (.inl p))) (jh u (fun p => h (.inr p)))
@@ -80,7 +86,10 @@ theorem subst_absent (x : Nat) (u t : T) (h : ¬ FV x t) : sub x u t = t := by
 
 theorem subst_identity (x : Nat) (t : T) : sub x (free x) t = t := by
   induction t with
-  | free y => by_cases h : y = x <;> simp [sub, h]
+  | free y =>
+    by_cases h : y = x
+    · rw [sub, ite_eq_left h, h]
+    · rw [sub, ite_eq_right h]
   | bound => rfl
   | app f a ih jh => exact congrArg₂ app ih jh
   | all a t ih => exact congrArg (all a) ih
@@ -91,11 +100,11 @@ theorem subst_composition (x y : Nat) (u v t : T) (ne : x ≠ y) (fresh : ¬ FV 
   | free z =>
     by_cases hx : z = x
     · subst z
-      simp [sub, ne]
+      rw [sub, ite_eq_left rfl, sub y v (free x), ite_eq_right ne, sub x _ (free x), ite_eq_left rfl]
     by_cases hy : z = y
-    · simp only [sub, if_neg hx, if_pos hy]
+    · rw [sub, ite_eq_right hx, sub y v (free z), ite_eq_left hy]
       exact (subst_absent x _ v fresh).symm
-    · simp [sub, hx, hy]
+    · rw [sub, ite_eq_right hx, sub y v (free z), ite_eq_right hy, sub, ite_eq_right hx]
   | bound => rfl
   | app f a ih jh => exact congrArg₂ app (ih u v fresh) (jh u v fresh)
   | all a t ih =>
@@ -134,13 +143,14 @@ theorem ren_ty (h : Has G B t a) (r : Nat → Nat) (D : Ctx)
 theorem subst_preserves_typing (h : Has G B t a) (hx : G x = some b)
     (hu : Has G B u b) : Has G B (sub x u t) a := by
   induction h generalizing u with
-  | @var y c p =>
+  | @var _ y c p =>
     by_cases e : y = x
     · subst y
       have eq := Option.some.inj (p.symm.trans hx)
       subst c
-      simpa only [sub, if_pos rfl] using hu
-    · rw [sub, if_neg e]
+      rw [sub, ite_eq_left rfl]
+      exact hu
+    · rw [sub, ite_eq_right e]
       exact .var p
   | idx p => exact .idx p
   | ap _ _ ih jh => exact .ap (ih hu) (jh hu)
@@ -179,6 +189,161 @@ theorem subst_preserves_scope (n x : Nat) (s v : T) (h : Scoped n s)
     exact ih (n+1) (liftT v) h (ren_scope n (n+1) Nat.succ v
       (fun _ hi => Nat.succ_lt_succ hi) hv)
 
+/- Independent named syntax. Resolve the nearest spelling first. -/
+inductive N where
+  | var (y : Nat)
+  | ap (f a : N)
+  | quant (y : Nat) (k : Ty) (s : N)
+
+abbrev Env := Nat → T
+
+def extend (e : Env) (y z : Nat) : T :=
+  if z = y then bound 0 else liftT (e z)
+
+def resolve (e : Env) : N → T
+  | .var y => e y
+  | .ap f a => app (resolve e f) (resolve e a)
+  | .quant y k s => all k (resolve (extend e y) s)
+
+def env : List Nat → Env
+  | [] => free
+  | y :: ys => extend (env ys) y
+
+def Uses (y : Nat) : N → Prop
+  | .var z => z = y
+  | .ap f a => Uses y f ∨ Uses y a
+  | .quant _ _ s => Uses y s
+
+def ceilingN (w : Nat → Nat) : N → Nat
+  | .var y => w y
+  | .ap f a => max (ceilingN w f) (ceilingN w a)
+  | .quant _ _ s => ceilingN w s
+
+theorem ceiling_ge (w : Nat → Nat) (s : N) (y : Nat) (h : Uses y s) :
+    w y ≤ ceilingN w s := by
+  induction s with
+  | var z => exact Nat.le_of_eq (congrArg w (show z = y from h).symm)
+  | ap f a ih jh =>
+    cases h with
+    | inl p => exact Nat.le_trans (ih p) (Nat.le_max_left _ _)
+    | inr p => exact Nat.le_trans (jh p) (Nat.le_max_right _ _)
+  | quant _ _ _ ih => exact ih h
+
+theorem resolve_ren (s : N) (e d : Env) (r : Nat → Nat)
+    (h : ∀ y, Uses y s → d y = ren r (e y)) :
+    resolve d s = ren r (resolve e s) := by
+  induction s generalizing e d r with
+  | var y => exact h y rfl
+  | ap f a ih jh =>
+    exact congrArg₂ app (ih e d r (fun y p => h y (.inl p)))
+      (jh e d r (fun y p => h y (.inr p)))
+  | quant z k s ih =>
+    apply congrArg (all k)
+    apply ih (extend e z) (extend d z) (up r)
+    intro y p
+    by_cases eq : y = z
+    · rw [extend, extend, ite_eq_left eq, ite_eq_left eq]
+      rfl
+    · rw [extend, extend, ite_eq_right eq, ite_eq_right eq, h y p]
+      exact square (e y) Nat.succ r (up r) Nat.succ (fun _ => rfl)
+
+def freshName (σ : Nat → N) (s : N) :=
+  ceilingN (fun y => ceilingN id (σ y)) s + 1
+
+theorem fresh_lift (σ : Nat → N) (s : N) (y : Nat) (h : Uses y s) (d : Env) :
+    resolve (extend d (freshName σ s)) (σ y) = liftT (resolve d (σ y)) := by
+  apply resolve_ren (σ y) d _ Nat.succ
+  intro z p
+  have hz : z < freshName σ s := Nat.lt_succ_of_le
+    (Nat.le_trans (ceiling_ge id (σ y) z p) (ceiling_ge (fun i => ceilingN id (σ i)) s y h))
+  exact ite_eq_right (Nat.ne_of_lt hz)
+
+/-- Simultaneous named replacement. Always alpha-rename, even if optional. -/
+def replaceN (σ : Nat → N) : N → N
+  | .var y => σ y
+  | .ap f a => .ap (replaceN σ f) (replaceN σ a)
+  | .quant y k s =>
+    let z := freshName σ s
+    .quant z k (replaceN (fun i => if i = y then .var z else σ i) s)
+
+theorem replace_correct (s : N) (σ : Nat → N) (e d : Env) (x : Nat) (v : T)
+    (h : ∀ y, Uses y s → resolve d (σ y) = sub x v (e y)) :
+    resolve d (replaceN σ s) = sub x v (resolve e s) := by
+  induction s generalizing σ e d v with
+  | var y => exact h y rfl
+  | ap f a ih jh =>
+    exact congrArg₂ app (ih σ e d v (fun y p => h y (.inl p)))
+      (jh σ e d v (fun y p => h y (.inr p)))
+  | quant y k s ih =>
+    let z := freshName σ s
+    apply congrArg (all k)
+    apply ih (fun i => if i = y then .var z else σ i) (extend e y) (extend d z) (liftT v)
+    intro i p
+    by_cases eq : i = y
+    · rw [ite_eq_left eq, extend e, ite_eq_left eq]
+      change (if z = z then bound 0 else liftT (d z)) = bound 0
+      exact ite_eq_left rfl
+    · rw [ite_eq_right eq, extend e, ite_eq_right eq]
+      exact (fresh_lift σ s i p d).trans
+        ((congrArg liftT (h i p)).trans (ren_sub x v (e i) Nat.succ))
+
+def namedSub (scope : List Nat) (x : Nat) (v s : N) : N :=
+  if x ∈ scope then s else
+    replaceN (fun y => if y = x then v else .var y) s
+
+theorem env_lookup (scope : List Nat) (y : Nat) :
+    (y ∈ scope ∧ ∃ i, env scope y = bound i) ∨
+    (y ∉ scope ∧ env scope y = free y) := by
+  induction scope with
+  | nil => exact .inr ⟨List.not_mem_nil, rfl⟩
+  | cons z zs ih =>
+    by_cases h : y = z
+    · exact .inl ⟨List.mem_cons.mpr (.inl h), 0, ite_eq_left h⟩
+    rw [env, extend, ite_eq_right h]
+    rcases ih with ⟨p, i, hi⟩ | ⟨p, hi⟩
+    · rw [hi]
+      exact .inl ⟨List.mem_cons.mpr (.inr p), i+1, rfl⟩
+    · rw [hi]
+      exact .inr ⟨fun q => (List.mem_cons.mp q).elim h p, rfl⟩
+
+theorem named_indexed_agreement (scope : List Nat) (x : Nat) (v s : N) :
+    resolve (env scope) (namedSub scope x v s) =
+      sub x (resolve (env scope) v) (resolve (env scope) s) := by
+  rw [namedSub]
+  by_cases p : x ∈ scope
+  · rw [ite_eq_left p]
+    have go (u : T) (e : Env) (h : ∀ y, sub x u (e y) = e y) :
+        resolve e s = sub x u (resolve e s) := by
+      induction s generalizing u e with
+      | var y => exact (h y).symm
+      | ap f a ih jh => exact congrArg₂ app (ih u e h) (jh u e h)
+      | quant z k s ih =>
+        apply congrArg (all k)
+        apply ih (liftT u) (extend e z)
+        intro y
+        rw [extend]
+        split
+        · rfl
+        · exact (ren_sub x u (e y) Nat.succ).symm.trans (congrArg liftT (h y))
+    apply go
+    intro y
+    rcases env_lookup scope y with ⟨_, i, hi⟩ | ⟨q, hi⟩
+    · rw [hi]; rfl
+    · have ne : y ≠ x := fun he => q (he.symm ▸ p)
+      rw [hi, sub, ite_eq_right ne]
+  · rw [ite_eq_right p]
+    apply replace_correct
+    intro y _
+    by_cases h : y = x
+    · subst y
+      rcases env_lookup scope x with ⟨q, _⟩ | ⟨_, hi⟩
+      · exact False.elim (p q)
+      · rw [ite_eq_left rfl, hi, sub, ite_eq_left rfl]
+    · rw [ite_eq_right h, resolve]
+      rcases env_lookup scope y with ⟨_, i, hi⟩ | ⟨_, hi⟩
+      · rw [hi]; rfl
+      · rw [hi, sub, ite_eq_right h]
+
 end M2
 
 #print axioms M2.subst_identity
@@ -186,3 +351,4 @@ end M2
 #print axioms M2.subst_composition
 #print axioms M2.subst_preserves_typing
 #print axioms M2.subst_preserves_scope
+#print axioms M2.named_indexed_agreement
