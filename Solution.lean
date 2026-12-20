@@ -1202,11 +1202,24 @@ theorem Principia.PM_4_71 (p q : Formula) :
   Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (PM_4_7 p q)
     (eqv (Derives.mp (PM_3_21 _ _) (PM_3_26 p q)) (PM_3_26 _ _)))
 
-/-- Vol. I, ∗4·72, p. 126. Reconstruction: Add and ∗2·621 by Comp; ∗3·27 and ∗2·67. -/
+/-- Vol. I, ∗4·72, p. 126. ∗4·1, ∗4·71, ∗4·12, ∗4·57 and ∗4·31.
+    Supply symmetry before reading ∗4·12 backwards and expand replacement under q ≡ _. -/
 theorem Principia.PM_4_72 (p q : Formula) :
     Derives (PM_4_01 (imp p q) (PM_4_01 q (disj p q))) :=
-  eqv (comp (lift (Derives.add p q)) (PM_2_621 p q))
-    (syll (PM_3_27 _ _) (PM_2_67 p q))
+  by
+    have chain {a b c : Formula} (ab : Derives (PM_4_01 a b))
+        (bc : Derives (PM_4_01 b c)) : Derives (PM_4_01 a c) :=
+      Derives.mp (PM_4_22 a b c) (PM_3_03 _ _ ab bc)
+    have underQ {a b : Formula} (ab : Derives (PM_4_01 a b)) :
+        Derives (PM_4_01 (PM_4_01 q a) (PM_4_01 q b)) :=
+      eqv (syll (Derives.mp (PM_3_21 _ _) ab) (PM_4_22 q a b))
+        (syll (Derives.mp (PM_3_21 _ _) (mpe (PM_4_21 a b) ab)) (PM_4_22 q b a))
+    let m := PM_3_01 (neg q) (neg p)
+    have first := chain (PM_4_1 p q) (PM_4_71 (neg q) (neg p))
+    have turn := chain (PM_4_21 (neg q) m) (mpe (PM_4_21 _ _) (PM_4_12 q m))
+    have third := chain first turn
+    have fourth := chain third (underQ (PM_4_57 q p))
+    exact chain fourth (underQ (PM_4_31 q p))
 
 /-- Vol. I, ∗4·73, p. 127. ∗2·02 and ∗4·71 by Syll. -/
 theorem Principia.PM_4_73 (p q : Formula) :
