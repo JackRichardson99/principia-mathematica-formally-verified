@@ -27,10 +27,15 @@ jobs:
         run: |
           python3 -m unittest discover -s Research/M2
           set -o pipefail
-          lake env lean Research/M2/Binding.lean | tee "$RUNNER_TEMP/m2.log"
+          mkdir -p .lake/build/lib/lean/Research/M2
+          lake env lean -o .lake/build/lib/lean/Research/M2/Binding.olean Research/M2/Binding.lean | tee "$RUNNER_TEMP/m2.log"
           for decl in subst_identity subst_absent subst_composition subst_preserves_typing \
                       subst_preserves_scope named_indexed_agreement fv_subst; do
             grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
+          done
+          lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
+          for decl in open_close close_ty open_ty close_scope open_scope; do
+            grep -Fx "'M2.SectionB.$decl' does not depend on any axioms" "$RUNNER_TEMP/section-b.log"
           done
       - name: Verify detachment and reject a changed conclusion
         run: bash verify.sh
