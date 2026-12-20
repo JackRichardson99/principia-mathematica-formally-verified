@@ -53,7 +53,8 @@ jobs:
                       Scope921.fold06 Scope921.outer08 Scope921.inner08 Scope921.distinct_lines Scope921.ready4 \
                       Scope921.selective Scope921.first_four \
                       step_ready Scope921.steps Scope921.traced Scope921.all_ready \
-                      Scope922.order_check Scope922.route Scope922.traced_result; do
+                      Scope922.order_check Scope922.route Scope922.traced_result \
+                      Identity.pointwise Identity.pm923 Identity.pm924; do
             grep -Fx "'M2.SectionB.$decl' does not depend on any axioms" "$RUNNER_TEMP/section-b.log"
           done
       - name: Verify detachment and reject a changed conclusion

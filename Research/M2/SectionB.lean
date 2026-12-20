@@ -887,112 +887,112 @@ theorem d08_capture_control :
     symbols take individuals. The integers below are binder indices. -/
 namespace Scope921
 
-abbrev phi (i : Nat) := F.atom (app (free 0) (bound i))
-abbrev psi (i : Nat) := F.atom (app (free 1) (bound i))
-abbrev lhs := F.neg (impliesF (phi 0) (psi 0))
+abbrev phi (uF : Nat) (i : Nat) := F.atom (app (free (uF.succ)) (bound i))
+abbrev psi (uG : Nat) (i : Nat) := F.atom (app (free (uG.succ)) (bound i))
+abbrev lhs (uF uG : Nat) := F.neg (impliesF ((phi uF) 0) ((psi uG) 0))
 abbrev ex (u : F) := F.bind exist .ind u
 abbrev every (u : F) := F.bind univ .ind u
 
 -- Innermost first at (4): y, x, z. The antecedent mentions only x.
-abbrev line4 := every (ex (ex (disj (shift lhs) (impliesF (phi 0) (psi 2)))))
-abbrev line5 := every (ex (disj lhs (ex (impliesF (phi 0) (psi 2)))))
-abbrev right6 := every (ex (impliesF (phi 0) (psi 1)))
-abbrev line6 := disj (ex lhs) right6
-abbrev right7 := disj (ex (.neg (phi 0))) (every (psi 0))
-abbrev line7 := disj (ex lhs) right7
+abbrev line4 (uF uG : Nat) := every (ex (ex (disj (shift (lhs uF uG)) (impliesF ((phi uF) 0) ((psi uG) 2)))))
+abbrev line5 (uF uG : Nat) := every (ex (disj (lhs uF uG) (ex (impliesF ((phi uF) 0) ((psi uG) 2)))))
+abbrev right6 (uF uG : Nat) := every (ex (impliesF ((phi uF) 0) ((psi uG) 1)))
+abbrev line6 (uF uG : Nat) := disj (ex (lhs uF uG)) (right6 uF uG)
+abbrev right7 (uF uG : Nat) := disj (ex (.neg ((phi uF) 0))) (every ((psi uG) 0))
+abbrev line7 (uF uG : Nat) := disj (ex (lhs uF uG)) (right7 uF uG)
 
 -- Expands checks a single redex. For (4)–(5) and (6)–(7) show
 -- exactly the enclosing context in which the fold is made.
-theorem fold06 :
-    Expands (disj lhs (ex (impliesF (phi 0) (psi 2))))
-      (ex (disj (.neg (impliesF (phi 1) (psi 1))) (impliesF (phi 0) (psi 2)))) :=
+theorem fold06 (uF uG : Nat) :
+    Expands (disj (lhs uF uG) (ex (impliesF ((phi uF) 0) ((psi uG) 2))))
+      (ex (disj (.neg (impliesF ((phi uF) 1) ((psi uG) 1))) (impliesF ((phi uF) 0) ((psi uG) 2)))) :=
   .d06 (by exact ⟨⟨True.intro, True.intro⟩, True.intro, True.intro⟩)
 
-theorem outer08 : Expands line6 line5 :=
-  Expands.d08 (p := ex (impliesF (phi 0) (psi 1))) (r := lhs)
+theorem outer08 (uF uG : Nat) : Expands (line6 uF uG) (line5 uF uG) :=
+  Expands.d08 (p := ex (impliesF ((phi uF) 0) ((psi uG) 1))) (r := (lhs uF uG))
 
-theorem inner08 : Expands right7 right6 :=
-  Expands.d08 (p := psi 0) (r := .neg (phi 0))
+theorem inner08 (uF uG : Nat) : Expands (right7 uF uG) (right6 uF uG) :=
+  Expands.d08 (p := (psi uG) 0) (r := .neg ((phi uF) 0))
 
-theorem distinct_lines : line6 ≠ line7 := by
+theorem distinct_lines (uF uG : Nat) : (line6 uF uG) ≠ (line7 uF uG) := by
   intro h
   cases h
 
-theorem ready4 (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .ind .prop)) :
-    Ready G line4 := by
+theorem ready4 (uF uG : Nat) (hf : G (uF.succ) = some (.arr .ind .prop)) (hg : G (uG.succ) = some (.arr .ind .prop)) :
+    Ready G (line4 uF uG) := by
   exact ⟨⟨⟨Has.ap (Has.var hf) (Has.idx rfl), Has.ap (Has.var hg) (Has.idx rfl)⟩,
       Has.ap (Has.var hf) (Has.idx rfl), Has.ap (Has.var hg) (Has.idx rfl)⟩,
     ⟨⟨True.intro, (show 1 < 3 by decide)⟩, True.intro, (show 1 < 3 by decide)⟩,
     ⟨True.intro, (show 0 < 3 by decide)⟩, True.intro, (show 2 < 3 by decide)⟩
 
--- Predicate names 0 and 1, individual name 2. Each ∗9·1 application
+-- Positive predicate names may coincide. Reserve 0 for the individual. Each ∗9·1 application
 -- opens a chosen slot at z. Other copies of z remain free.
-abbrev fz := F.atom (app (free 0) (free 2))
-abbrev gz := F.atom (app (free 1) (free 2))
-abbrev atZ := impliesF fz gz
-abbrev line1 := impliesF atZ atZ
-abbrev slotY := impliesF atZ (impliesF (phi 0) gz)
-abbrev line2 := ex slotY
-abbrev slotX := ex (impliesF (impliesF (phi 1) (psi 1)) (impliesF (phi 0) gz))
-abbrev line3 := ex slotX
+abbrev fz (uF : Nat) := F.atom (app (free (uF.succ)) (free 0))
+abbrev gz (uG : Nat) := F.atom (app (free (uG.succ)) (free 0))
+abbrev atZ (uF uG : Nat) := impliesF (fz uF) (gz uG)
+abbrev line1 (uF uG : Nat) := impliesF (atZ uF uG) (atZ uF uG)
+abbrev slotY (uF uG : Nat) := impliesF (atZ uF uG) (impliesF ((phi uF) 0) (gz uG))
+abbrev line2 (uF uG : Nat) := ex (slotY uF uG)
+abbrev slotX (uF uG : Nat) := ex (impliesF (impliesF ((phi uF) 1) ((psi uG) 1)) (impliesF ((phi uF) 0) (gz uG)))
+abbrev line3 (uF uG : Nat) := ex (slotX uF uG)
 
-theorem selective :
-    instantiateF (free 2) slotY = line1 ∧ instantiateF (free 2) slotX = line2 ∧
-    generalizeF 2 .ind line3 = line4 ∧ abstractF 2 line1 ≠ slotY ∧
-    abstractF 2 line2 ≠ slotX := by
+theorem selective (uF uG : Nat) :
+    instantiateF (free 0) (slotY uF uG) = (line1 uF uG) ∧ instantiateF (free 0) (slotX uF uG) = (line2 uF uG) ∧
+    generalizeF 0 .ind (line3 uF uG) = (line4 uF uG) ∧ abstractF 0 (line1 uF uG) ≠ (slotY uF uG) ∧
+    abstractF 0 (line2 uF uG) ≠ (slotX uF uG) := by
   refine ⟨rfl, rfl, rfl, ?_, ?_⟩
   · intro h
-    have occ : Occurs 2 slotY := .inl (.inl (.inr rfl))
-    exact ((close_names 2 2 line1).mp (h.symm ▸ occ)).2 rfl
+    have occ : Occurs 0 (slotY uF uG) := .inl (.inl (.inr rfl))
+    exact ((close_names 0 0 (line1 uF uG)).mp (h.symm ▸ occ)).2 rfl
   · intro h
-    have occ : Occurs 2 slotX := .inr (.inr (.inr rfl))
-    exact ((close_names 2 2 line2).mp (h.symm ▸ occ)).2 rfl
+    have occ : Occurs 0 (slotX uF uG) := .inr (.inr (.inr rfl))
+    exact ((close_names 0 0 (line2 uF uG)).mp (h.symm ▸ occ)).2 rfl
 
-theorem first_four (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .ind .prop))
-    (hz : G 2 = some .ind) : Trace G .original line4 := by
-  have body : BodyAt G .ind (ex (ex (disj (shift lhs) (impliesF (phi 0) (psi 2))))) :=
-    ready4 hf hg
-  have bx : BodyAt G .ind slotX := pm915_open body (Has.var hz) True.intro
-  have bySlot : BodyAt G .ind slotY := pm915_open bx (Has.var hz) True.intro
-  have start : Ready G line1 := pm915_open bySlot (Has.var hz) True.intro
+theorem first_four (uF uG : Nat) (hf : G (uF.succ) = some (.arr .ind .prop)) (hg : G (uG.succ) = some (.arr .ind .prop))
+    (hz : G 0 = some .ind) : Trace G .original (line4 uF uG) := by
+  have body : BodyAt G .ind (ex (ex (disj (shift (lhs uF uG)) (impliesF ((phi uF) 0) ((psi uG) 2))))) :=
+    (ready4 uF uG) hf hg
+  have bx : BodyAt G .ind (slotX uF uG) := pm915_open body (Has.var hz) True.intro
+  have bySlot : BodyAt G .ind (slotY uF uG) := pm915_open bx (Has.var hz) True.intro
+  have start : Ready G (line1 uF uG) := pm915_open bySlot (Has.var hz) True.intro
   -- ∗2·08 is ∗2·1 after unfolding implication.
-  have h1 : Trace G .original line1 :=
-    Trace.pm21 (u := atZ) ⟨⟨True.intro, True.intro⟩, True.intro, True.intro⟩
+  have h1 : Trace G .original (line1 uF uG) :=
+    Trace.pm21 (u := (atZ uF uG)) ⟨⟨True.intro, True.intro⟩, True.intro, True.intro⟩
       ⟨start.1.2, start.2.2⟩
-  have h2 : Trace G .original line2 := Trace.detach h1 (Trace.pm91 hz bySlot)
-  have h3 : Trace G .original line3 := Trace.detach h2 (Trace.pm91 hz bx)
-  have occ : Occurs 2 line3 := .inr (.inr (.inr rfl))
+  have h2 : Trace G .original (line2 uF uG) := Trace.detach h1 (Trace.pm91 hz bySlot)
+  have h3 : Trace G .original (line3 uF uG) := Trace.detach h2 (Trace.pm91 hz bx)
+  have occ : Occurs 0 (line3 uF uG) := .inr (.inr (.inr rfl))
   exact Trace.generalize hz occ h3
 
-abbrev target := impliesF (every (impliesF (phi 0) (psi 0)))
-  (impliesF (every (phi 0)) (every (psi 0)))
-abbrev interim := disj (ex lhs) (impliesF (every (phi 0)) (every (psi 0)))
+abbrev target (uF uG : Nat) := impliesF (every (impliesF ((phi uF) 0) ((psi uG) 0)))
+  (impliesF (every ((phi uF) 0)) (every ((psi uG) 0)))
+abbrev interim (uF uG : Nat) := disj (ex (lhs uF uG)) (impliesF (every ((phi uF) 0)) (every ((psi uG) 0)))
 
-theorem steps :
-    AtStep target interim ∧ AtStep interim line7 ∧ AtStep line7 line6 ∧
-    AtStep line6 line5 ∧ AtStep line5 line4 :=
-  ⟨.left (.root .d01), .right (.left (.root .d01)), .right (.root inner08),
-   .root outer08, .binder (.binder (.root fold06))⟩
+theorem steps (uF uG : Nat) :
+    AtStep (target uF uG) (interim uF uG) ∧ AtStep (interim uF uG) (line7 uF uG) ∧ AtStep (line7 uF uG) (line6 uF uG) ∧
+    AtStep (line6 uF uG) (line5 uF uG) ∧ AtStep (line5 uF uG) (line4 uF uG) :=
+  ⟨.left (.root .d01), .right (.left (.root .d01)), .right (.root (inner08 uF uG)),
+   .root (outer08 uF uG), .binder (.binder (.root (fold06 uF uG)))⟩
 
-theorem traced (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .ind .prop))
-    (hz : G 2 = some .ind) : Trace G .original target := by
-  obtain ⟨outer, inner, s7, s6, s5⟩ := steps
-  have h5 := Trace.context s5 (first_four hf hg hz)
+theorem traced (uF uG : Nat) (hf : G (uF.succ) = some (.arr .ind .prop)) (hg : G (uG.succ) = some (.arr .ind .prop))
+    (hz : G 0 = some .ind) : Trace G .original (target uF uG) := by
+  obtain ⟨outer, inner, s7, s6, s5⟩ := (steps uF uG)
+  have h5 := Trace.context s5 ((first_four uF uG) hf hg hz)
   have h6 := Trace.context s6 h5
   have h7 := Trace.context s7 h6
   exact Trace.context outer (Trace.context inner h7)
 
-theorem all_ready (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .ind .prop)) :
-    Ready G target ∧ Ready G interim ∧ Ready G line7 ∧ Ready G line6 ∧
-    Ready G line5 ∧ Ready G line4 := by
-  have t : Ready G target := by
-    have f : Has G (push .ind emptyB) (app (free 0) (bound 0)) .prop :=
+theorem all_ready (uF uG : Nat) (hf : G (uF.succ) = some (.arr .ind .prop)) (hg : G (uG.succ) = some (.arr .ind .prop)) :
+    Ready G (target uF uG) ∧ Ready G (interim uF uG) ∧ Ready G (line7 uF uG) ∧ Ready G (line6 uF uG) ∧
+    Ready G (line5 uF uG) ∧ Ready G (line4 uF uG) := by
+  have t : Ready G (target uF uG) := by
+    have f : Has G (push .ind emptyB) (app (free (uF.succ)) (bound 0)) .prop :=
       Has.ap (Has.var hf) (Has.idx rfl)
-    have g : Has G (push .ind emptyB) (app (free 1) (bound 0)) .prop :=
+    have g : Has G (push .ind emptyB) (app (free (uG.succ)) (bound 0)) .prop :=
       Has.ap (Has.var hg) (Has.idx rfl)
     have sc : True ∧ 0 < 1 := ⟨True.intro, Nat.zero_lt_succ 0⟩
     exact ⟨⟨⟨f,g⟩, f,g⟩, ⟨sc,sc⟩, sc,sc⟩
-  obtain ⟨outer, inner, s7, s6, s5⟩ := steps
+  obtain ⟨outer, inner, s7, s6, s5⟩ := (steps uF uG)
   have i := step_ready outer t.1 t.2
   have r7 := step_ready inner i.1 i.2
   have r6 := step_ready s7 r7.1 r7.2
@@ -1004,71 +1004,97 @@ end Scope921
 namespace Scope922
 open Scope921
 
--- At ∗9·22 the real name 2 plays the role of y. The first witness
+-- At ∗9·22 the real name 0 plays the role of y. The first witness
 -- replaces the final ψ argument, leaving φ(y) in the consequent.
-abbrev fy := F.atom (app (free 0) (free 2))
-abbrev gy := F.atom (app (free 1) (free 2))
-abbrev atY := impliesF fy gy
-abbrev bodyZ := impliesF atY (impliesF fy (psi 0))
-abbrev bodyX := ex (impliesF (impliesF (phi 1) (psi 1)) (impliesF fy (psi 0)))
-abbrev s4 := every (ex (ex (disj (shift lhs) (impliesF (phi 2) (psi 0)))))
-abbrev s5 := every (ex (disj lhs (ex (impliesF (phi 2) (psi 0)))))
-abbrev rhs6 := every (ex (impliesF (phi 1) (psi 0)))
-abbrev s6 := disj (ex lhs) rhs6
-abbrev rhs7 := disj (every (.neg (phi 0))) (ex (psi 0))
-abbrev s7 := disj (ex lhs) rhs7
-abbrev before7 := disj (ex lhs) (impliesF (ex (phi 0)) (ex (psi 0)))
-abbrev result := impliesF (every (impliesF (phi 0) (psi 0)))
-  (impliesF (ex (phi 0)) (ex (psi 0)))
+abbrev fy (uF : Nat) := F.atom (app (free (uF.succ)) (free 0))
+abbrev gy (uG : Nat) := F.atom (app (free (uG.succ)) (free 0))
+abbrev atY (uF uG : Nat) := impliesF (fy uF) (gy uG)
+abbrev bodyZ (uF uG : Nat) := impliesF (atY uF uG) (impliesF (fy uF) ((psi uG) 0))
+abbrev bodyX (uF uG : Nat) := ex (impliesF (impliesF ((phi uF) 1) ((psi uG) 1)) (impliesF (fy uF) ((psi uG) 0)))
+abbrev s4 (uF uG : Nat) := every (ex (ex (disj (shift (lhs uF uG)) (impliesF ((phi uF) 2) ((psi uG) 0)))))
+abbrev s5 (uF uG : Nat) := every (ex (disj (lhs uF uG) (ex (impliesF ((phi uF) 2) ((psi uG) 0)))))
+abbrev rhs6 (uF uG : Nat) := every (ex (impliesF ((phi uF) 1) ((psi uG) 0)))
+abbrev s6 (uF uG : Nat) := disj (ex (lhs uF uG)) (rhs6 uF uG)
+abbrev rhs7 (uF uG : Nat) := disj (every (.neg ((phi uF) 0))) (ex ((psi uG) 0))
+abbrev s7 (uF uG : Nat) := disj (ex (lhs uF uG)) (rhs7 uF uG)
+abbrev before7 (uF uG : Nat) := disj (ex (lhs uF uG)) (impliesF (ex ((phi uF) 0)) (ex ((psi uG) 0)))
+abbrev result (uF uG : Nat) := impliesF (every (impliesF ((phi uF) 0) ((psi uG) 0)))
+  (impliesF (ex ((phi uF) 0)) (ex ((psi uG) 0)))
 
-theorem order_check :
-    instantiateF (free 2) bodyZ = impliesF atY atY ∧
-    instantiateF (free 2) bodyX = ex bodyZ ∧
-    generalizeF 2 .ind (ex bodyX) = s4 ∧
-    Expands rhs7 rhs6 ∧ ¬ Expands rhs7 Scope921.right6 := by
-  have correct : Expands rhs7 rhs6 :=
-    Expands.d07 (p := .neg (phi 0)) (r := psi 0)
+theorem order_check (uF uG : Nat) :
+    instantiateF (free 0) (bodyZ uF uG) = impliesF (atY uF uG) (atY uF uG) ∧
+    instantiateF (free 0) (bodyX uF uG) = ex (bodyZ uF uG) ∧
+    generalizeF 0 .ind (ex (bodyX uF uG)) = (s4 uF uG) ∧
+    Expands (rhs7 uF uG) (rhs6 uF uG) ∧ ¬ Expands (rhs7 uF uG) (Scope921.right6 uF uG) := by
+  have correct : Expands (rhs7 uF uG) (rhs6 uF uG) :=
+    Expands.d07 (p := .neg ((phi uF) 0)) (r := (psi uG) 0)
   refine ⟨rfl, rfl, rfl, correct, ?_⟩
   intro bad
   have clash := expansion_unique correct bad
   cases clash
 
-theorem route :
-    AtStep result before7 ∧ AtStep before7 s7 ∧ AtStep s7 s6 ∧
-    AtStep s6 s5 ∧ AtStep s5 s4 := by
-  have outside : Expands s6 s5 :=
-    Expands.d08 (p := ex (impliesF (phi 1) (psi 0))) (r := lhs)
-  have inside : Expands (disj lhs (ex (impliesF (phi 2) (psi 0))))
-      (ex (disj (shift lhs) (impliesF (phi 2) (psi 0)))) :=
+theorem route (uF uG : Nat) :
+    AtStep (result uF uG) (before7 uF uG) ∧ AtStep (before7 uF uG) (s7 uF uG) ∧ AtStep (s7 uF uG) (s6 uF uG) ∧
+    AtStep (s6 uF uG) (s5 uF uG) ∧ AtStep (s5 uF uG) (s4 uF uG) := by
+  have outside : Expands (s6 uF uG) (s5 uF uG) :=
+    Expands.d08 (p := ex (impliesF ((phi uF) 1) ((psi uG) 0))) (r := (lhs uF uG))
+  have inside : Expands (disj (lhs uF uG) (ex (impliesF ((phi uF) 2) ((psi uG) 0))))
+      (ex (disj (shift (lhs uF uG)) (impliesF ((phi uF) 2) ((psi uG) 0)))) :=
     .d06 (by exact ⟨⟨True.intro, True.intro⟩, True.intro, True.intro⟩)
   exact ⟨.left (.root .d01), .right (.left (.root .d02)),
-    .right (.root order_check.2.2.2.1), .root outside, .binder (.binder (.root inside))⟩
+    .right (.root (order_check uF uG).2.2.2.1), .root outside, .binder (.binder (.root inside))⟩
 
-theorem traced_result (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .ind .prop))
-    (hy : G 2 = some .ind) : Ready G result ∧ Trace G .original result := by
+theorem traced_result (uF uG : Nat) (hf : G (uF.succ) = some (.arr .ind .prop)) (hg : G (uG.succ) = some (.arr .ind .prop))
+    (hy : G 0 = some .ind) : Ready G (result uF uG) ∧ Trace G .original (result uF uG) := by
   -- Quantifier choice changes syntax but not the simple typing or scope checks.
-  have t : Ready G result := (all_ready hf hg).1
-  obtain ⟨a1,a2,a3,a4,a5⟩ := route
+  have t : Ready G (result uF uG) := ((all_ready uF uG) hf hg).1
+  obtain ⟨a1,a2,a3,a4,a5⟩ := (route uF uG)
   have i := step_ready a1 t.1 t.2
   have r7 := step_ready a2 i.1 i.2
   have r6 := step_ready a3 r7.1 r7.2
   have r5 := step_ready a4 r6.1 r6.2
-  have r4 : Ready G s4 := step_ready a5 r5.1 r5.2
-  have body : BodyAt G .ind (ex (ex (disj (shift lhs) (impliesF (phi 2) (psi 0))))) := r4
-  have bx : BodyAt G .ind bodyX := pm915_open body (Has.var hy) True.intro
-  have bz : BodyAt G .ind bodyZ := pm915_open bx (Has.var hy) True.intro
-  have start : Ready G (impliesF atY atY) := pm915_open bz (Has.var hy) True.intro
-  have h1 : Trace G .original (impliesF atY atY) :=
-    Trace.pm21 (u := atY) ⟨⟨True.intro, True.intro⟩, True.intro, True.intro⟩
+  have r4 : Ready G (s4 uF uG) := step_ready a5 r5.1 r5.2
+  have body : BodyAt G .ind (ex (ex (disj (shift (lhs uF uG)) (impliesF ((phi uF) 2) ((psi uG) 0))))) := r4
+  have bx : BodyAt G .ind (bodyX uF uG) := pm915_open body (Has.var hy) True.intro
+  have bz : BodyAt G .ind (bodyZ uF uG) := pm915_open bx (Has.var hy) True.intro
+  have start : Ready G (impliesF (atY uF uG) (atY uF uG)) := pm915_open bz (Has.var hy) True.intro
+  have h1 : Trace G .original (impliesF (atY uF uG) (atY uF uG)) :=
+    Trace.pm21 (u := (atY uF uG)) ⟨⟨True.intro, True.intro⟩, True.intro, True.intro⟩
       ⟨start.1.2, start.2.2⟩
-  have h2 : Trace G .original (ex bodyZ) := Trace.detach h1 (Trace.pm91 hy bz)
-  have h3 : Trace G .original (ex bodyX) := Trace.detach h2 (Trace.pm91 hy bx)
-  have occ : Occurs 2 (ex bodyX) := .inr (.inl (.inr rfl))
-  have h4 : Trace G .original s4 := Trace.generalize hy occ h3
+  have h2 : Trace G .original (ex (bodyZ uF uG)) := Trace.detach h1 (Trace.pm91 hy bz)
+  have h3 : Trace G .original (ex (bodyX uF uG)) := Trace.detach h2 (Trace.pm91 hy bx)
+  have occ : Occurs 0 (ex (bodyX uF uG)) := .inr (.inl (.inr rfl))
+  have h4 : Trace G .original (s4 uF uG) := Trace.generalize hy occ h3
   exact ⟨t, Trace.context a1 (Trace.context a2 (Trace.context a3
     (Trace.context a4 (Trace.context a5 h4))))⟩
 
 end Scope922
+
+namespace Identity
+open Scope921
+
+/-- Pointwise identity uses only the elementary schema and ∗9·13.
+    Predicate names start at 1 so witness 0 cannot capture one. -/
+theorem pointwise (i : Nat) (hf : G i.succ = some (.arr .ind .prop))
+    (hz : G 0 = some .ind) :
+    Trace G .original (every (impliesF (phi i 0) (phi i 0))) := by
+  have ready : Ready G (fz i) := ⟨Has.ap (Has.var hf) (Has.var hz), True.intro, True.intro⟩
+  have base : Trace G .original (impliesF (fz i) (fz i)) :=
+    Trace.pm21 ⟨True.intro, True.intro⟩ ready
+  have occ : Occurs 0 (impliesF (fz i) (fz i)) := .inl (.inr rfl)
+  exact Trace.generalize hz occ base
+
+theorem pm923 (i : Nat) (hf : G i.succ = some (.arr .ind .prop))
+    (hz : G 0 = some .ind) :
+    Trace G .original (impliesF (every (phi i 0)) (every (phi i 0))) :=
+  Trace.detach (pointwise i hf hz) (traced i i hf hf hz)
+
+theorem pm924 (i : Nat) (hf : G i.succ = some (.arr .ind .prop))
+    (hz : G 0 = some .ind) :
+    Trace G .original (impliesF (ex (phi i 0)) (ex (phi i 0))) :=
+  Trace.detach (pointwise i hf hz) (Scope922.traced_result i i hf hf hz).2
+
+end Identity
 
 end M2.SectionB
 
@@ -1142,3 +1168,7 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope922.order_check
 #print axioms M2.SectionB.Scope922.route
 #print axioms M2.SectionB.Scope922.traced_result
+
+#print axioms M2.SectionB.Identity.pointwise
+#print axioms M2.SectionB.Identity.pm923
+#print axioms M2.SectionB.Identity.pm924
