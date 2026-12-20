@@ -1759,10 +1759,10 @@ theorem Principia.PM_5_74 (p q r : Formula) :
   have paired : Derives (PM_4_01 (PM_4_01 (imp p q) (imp p r))
       (PM_3_01 (imp p (imp q r)) (imp p (imp r q)))) :=
     Derives.mp (PM_4_38 _ _ _ _) line1
-  have chain : Derives (PM_4_01 (PM_4_01 (imp p q) (imp p r))
+  have printedDirection : Derives (PM_4_01 (PM_4_01 (imp p q) (imp p r))
       (imp p (PM_4_01 q r))) :=
     etrans paired (PM_4_76 p (imp q r) (imp r q))
-  exact esymm chain
+  exact esymm printedDirection
 
 /-- Vol. I, ∗5·75, p. 131. The four displayed steps under Hp. -/
 theorem Principia.PM_5_75 (p q r : Formula) :
