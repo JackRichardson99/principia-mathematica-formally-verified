@@ -1,6 +1,6 @@
 # Volume I Formalization Tracker
 
-**Section A · 18 December 2026**
+**Section A · 19 December 2026**
 
 | Evidence | Coverage | Interpretation |
 |---|---:|---|
@@ -93,9 +93,40 @@ The page links include both the scan and the transcription. Checked items record
 - [x] [p. 130](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/152) · ∗5·53. The bracket cites ∗4·77. [∗2·33 on p. 110](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/132) and [∗4·34 on p. 124](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/146) explicitly group the triple disjunction and triple product to the left.
 - [x] [p. 131](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/153) · ∗5·75. The separate projections in lines (2) and (3) identify the common hypothesis as (r → ¬q) ∧ (p ↔ (q ∨ r)). Lines (1) and (4) establish the two directions of (p ∧ ¬q) ↔ r.
 - [x] [1910 p. 113](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/135) confirms ∗2·38 in ∗2·8. The index omits the citation.
-- [ ] Review ∗2·15 and ∗2·67 in print order, confirm ∗2·33 and audit ∗1 dispositions.
+- [x] Compare ∗2·15, ∗2·67, ∗2·33 and all 11 ∗1 dispositions with the candidate in an AI-assisted review.
+- [ ] Independently assess the ∗2·15 step order, the Syll expansion at ∗2·67 and the scope of ∗1·72.
 - [ ] [Independent review] Recheck the selected 1963 readings on pp. 99–100, 102, 107–108 and 111 and reconcile the printed errata with the ledger.
 - [ ] Before promotion, record the reviewer’s decisions, reconcile the ledger and rerun CI on the final revision. Update public counts only after merge.
+
+### Review of the foundations and three ∗2 entries
+
+**19 December 2026 · AI-assisted source and code comparison** against [PR #13 at d08019c](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Solution.lean). The two derivations below use only earlier numbered results. “In print order” describes their position among theorems. For ∗2·15, the order of steps inside the proof differs.
+
+| [1910 p. 106](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/128) and [p. 107](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/129) · ∗2·15 | [Lean proof](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Solution.lean#L245) | Comparison |
+|---|---|---|
+| (1)–(3) | l1, l2 | l1 is printed (2). l2 instantiates ∗2·05 at ¬p, q, ¬¬q and detaches l1 to obtain (3). |
+| (4) | l3 | ∗2·03 at ¬p and ¬q gives the intermediate implication. |
+| (5)–(6) | l5, l6 | l5 supplies ∗2·14. l6 applies (5) to it. Lean postpones this branch until after (9). |
+| (7)–(9) | l4 | Nested detachment combines (4) and (3) by ∗2·05. |
+| (10)–(11) and conclusion | final expression | ∗2·05 takes l6 and then l4, yielding (¬p → q) → (¬q → p). |
+
+**[∗2·67, p. 112](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/134)** follows the three printed applications of Syll. [Lean](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Solution.lean#L428) uses ∗2·06 twice with ∗2·54 and ∗2·24 respectively, then ∗2·05 to compose the results. The common intermediate formula is (¬p → q) → q. The imported dependency list omits the direct Lean calls to ∗2·06. Preserve the printed shorthand and record the expansion separately.
+
+**[∗2·33, p. 110](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/132)** defines the triple disjunction as (p ∨ q) ∨ r. The [Lean definition](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Solution.lean#L319) and the [1963 image on p. 105](SECTION-A-COLLATION.md#second-edition-collation-record) agree. This entry contributes no theorem.
+
+#### How the 11 entries of ∗1 are represented
+
+Comparison of the [chapter report](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/CHAPTER-1.md), [calculus](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Calculus.lean) and [solution](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Solution.lean) gives the following dispositions.
+
+| Entries | Count | Representation and limits |
+|---|---:|---|
+| ∗1·01 | 1 | The definition of implication expands to ¬p ∨ q. |
+| ∗1·2–6 | 5 | Each primitive proposition has a corresponding constructor of Derives. In particular, Assoc exchanges p and q inside p ∨ (q ∨ r). |
+| ∗1·7, ∗1·71 | 2 | Negation and disjunction form new formulas directly in the syntax. |
+| ∗1·1, ∗1·11 | 2 | Both use Derives.mp. It matches the antecedent exactly. This rule alone cannot express the historical distinction between truth and assertion or enforce ramified types. |
+| ∗1·72 | 1 | Disjunction forms a schema from two open formulas. The separate instantiate theorem preserves derivability under substitution. This leaves the historical conditions on propositional functions for M2. |
+
+Independent review remains open. This comparison changes no proof or count and includes no fresh CI run.
 
 ## What the evidence establishes
 
