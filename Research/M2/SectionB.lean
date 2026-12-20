@@ -603,6 +603,47 @@ theorem same_symbols (a b : Ty) (diff : a ≠ b) :
 
 example := same_symbols (.arr .ind .prop) (.arr .prop .prop) (by intro e; cases e)
 
+/-- A simple, syntactic probe for ∗9·15 / ∗10·122. The proposed slot is
+    index zero. The free name witnessing an instance is supplied explicitly. -/
+def BodyAt (G : Ctx) (a : Ty) (u : F) :=
+  Typed G (push a emptyB) u ∧ Scope 1 u
+
+theorem pm915_open (hu : BodyAt G a p) (hv : Has G emptyB v a)
+    (sv : Scoped 0 v) : Ready G (instantiateF v p) :=
+  ⟨open_ty hv hu.1, open_scope sv hu.2⟩
+
+theorem pm915_instance (hx : G x = some a) :
+    Ready G p ↔ ∃ u, BodyAt G a u ∧ ¬ Occurs x u ∧ instantiateF (free x) u = p := by
+  constructor
+  · intro hp
+    refine ⟨abstractF x p, ⟨close_ty hx hp.1, close_scope x hp.2⟩, ?_, open_close x p⟩
+    intro occurs
+    exact ((close_names x x p).mp occurs).2 rfl
+  · rintro ⟨u, hu, _, e⟩
+    exact e ▸ pm915_open hu (Has.var hx) True.intro
+
+/-- Freshness keeps a free occurrence already in the body from passing
+    for an occurrence introduced by opening. Marking is an extra convention. -/
+def MarkedAt (G : Ctx) (a : Ty) (x : Nat) (u : F) :=
+  BodyAt G a u ∧ ¬ Occurs x u ∧ Occurs x (instantiateF (free x) u)
+
+theorem pm915_marked (hx : G x = some a) :
+    Ready G p ∧ Occurs x p ↔ ∃ u, MarkedAt G a x u ∧ instantiateF (free x) u = p := by
+  constructor
+  · rintro ⟨hp, occ⟩
+    obtain ⟨u, hu, fresh, e⟩ := (pm915_instance hx).mp hp
+    exact ⟨u, ⟨hu, fresh, e.symm ▸ occ⟩, e⟩
+  · rintro ⟨u, ⟨hu, fresh, occ⟩, e⟩
+    exact ⟨(pm915_instance hx).mpr ⟨u, hu, fresh, e⟩, e ▸ occ⟩
+
+theorem pm915_constant {y : Nat} (hx : G x = some a) (hy : G y = some .prop)
+    (ne : y ≠ x) :
+    (∃ u, BodyAt G a u ∧ ¬ Occurs x u ∧ instantiateF (free x) u = .atom (free y)) ∧
+    ¬ ∃ u, MarkedAt G a x u ∧ instantiateF (free x) u = .atom (free y) := by
+  refine ⟨(pm915_instance hx).mp ⟨Has.var hy, True.intro⟩, ?_⟩
+  intro marked
+  exact ne ((pm915_marked hx).mpr marked).2
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -634,3 +675,8 @@ end M2.SectionB
 
 #print axioms M2.SectionB.common_signature
 #print axioms M2.SectionB.same_symbols
+
+#print axioms M2.SectionB.pm915_open
+#print axioms M2.SectionB.pm915_instance
+#print axioms M2.SectionB.pm915_marked
+#print axioms M2.SectionB.pm915_constant
