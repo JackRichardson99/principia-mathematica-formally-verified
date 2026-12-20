@@ -31,7 +31,8 @@ jobs:
           lake env lean -o .lake/build/lib/lean/Research/M2/Binding.olean Research/M2/Binding.lean | tee "$RUNNER_TEMP/m2.log"
           for decl in subst_identity subst_absent subst_composition subst_preserves_typing \
                       subst_preserves_scope named_indexed_agreement fv_subst \
-                      named_composition named_composition_counterexample composition_outputs_typed; do
+                      named_composition named_composition_counterexample composition_outputs_typed \
+                      named_preserves_typing composition_paths_typed composition_path_example; do
             grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
           done
           lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
