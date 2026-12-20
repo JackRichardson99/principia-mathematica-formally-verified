@@ -462,6 +462,45 @@ example : abstractF 7 (.atom (resolve (env [9])
     (.ap (.var 7) (.quant 7 .ind (.ap (.var 7) (.var 9)))))) =
     .atom (app (bound 0) (all .ind (app (bound 0) (bound 2)))) := rfl
 
+/-- Preserve all old free assignments. The index stack and the hypothesis
+    predicate are separate parameters, held fixed throughout transport. -/
+def Extends (G D : Ctx) := ∀ y k, G y = some k → D y = some k
+
+theorem extend_term (ext : Extends G D) (ht : Has G B t a) : Has D B t a := by
+  induction ht with
+  | var hx => exact .var (ext _ _ hx)
+  | idx hi => exact .idx hi
+  | ap _ _ f u => exact .ap f u
+  | quant _ ih => exact .quant ih
+
+theorem extend_typed (ext : Extends G D) (ht : Typed G B p) : Typed D B p := by
+  induction p generalizing B with
+  | atom => exact extend_term ext ht
+  | neg _ ih => exact ih ht
+  | disj _ _ ih jh => exact ⟨ih ht.1, jh ht.2⟩
+  | bind _ _ _ ih => exact ih ht
+
+theorem extend_assert (ext : Extends G D) (h : Assert G H p) : Assert D H p := by
+  induction h with
+  | hyp hu ready => exact .hyp hu ⟨extend_typed ext ready.1, ready.2⟩
+  | add ready _ ih => exact .add ⟨extend_typed ext ready.1, ready.2⟩ ih
+  | pm913 hy occ indep _ ih => exact .pm913 (ext _ _ hy) occ indep ih
+
+/-- Reordering the signature preserves assertions, including generalization.
+    Adding hypotheses would require checking independence again. -/
+theorem perm_assert {ds es : Lexical} (order : ds.Perm es)
+    (ok : readFree ds = some G) (h : Assert G H p) :
+    ∃ d, readFree es = some d ∧ Assert d H p := by
+  cases hd : readFree es with
+  | none =>
+    have bad := (perm_reject order).mpr hd
+    rw [ok] at bad
+    cases bad
+  | some d =>
+    refine ⟨d, rfl, extend_assert ?_ h⟩
+    intro y k hy
+    exact (perm_lookup order ok hd [] y k).mp hy
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -480,3 +519,8 @@ end M2.SectionB
 #print axioms M2.SectionB.instance_only
 #print axioms M2.SectionB.expansion_unique
 #print axioms M2.SectionB.independent_example
+
+#print axioms M2.SectionB.extend_term
+#print axioms M2.SectionB.extend_typed
+#print axioms M2.SectionB.extend_assert
+#print axioms M2.SectionB.perm_assert
