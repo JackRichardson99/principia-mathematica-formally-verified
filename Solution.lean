@@ -780,35 +780,34 @@ theorem Principia.PM_3_44 (p q r : Formula) :
   -- (8) Imp
   exact Derives.mp (PM_3_31 (imp q p) (imp r p) (imp (disj q r) p)) l7
 
-/-- Vol. I, ∗3·45 (Fact), p. 119. Transp (∗2·16), ∗2·38 and Transp (∗2·16) composed by Syll. -/
+/-- Vol. I, ∗3·45 (Fact), p. 119. Syll at ¬r, Transp, then Id. -/
 theorem Principia.PM_3_45 (p q r : Formula) :
     Derives (imp (imp p q) (imp (PM_3_01 p r) (PM_3_01 q r))) := by
-  -- (1) (p ⊃ q) ⊃ (¬q ⊃ ¬p)
-  have l1 := PM_2_16 p q
-  -- (2) (¬q ⊃ ¬p) ⊃ (¬q ∨ ¬r ⊃ ¬p ∨ ¬r)
-  have l2 := PM_2_38 (neg r) (neg q) (neg p)
-  -- (3) (¬q ∨ ¬r ⊃ ¬p ∨ ¬r) ⊃ (¬(¬p ∨ ¬r) ⊃ ¬(¬q ∨ ¬r))
-  have l3 := PM_2_16 (disj (neg q) (neg r)) (disj (neg p) (neg r))
-  have l4 := Derives.mp (Derives.mp (PM_2_05 _ _ _) l2) l1
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) l3) l4
+  let a := imp p q
+  let b := imp (PM_3_01 p r) (PM_3_01 q r)
+  have l1 := PM_2_06 p q (neg r)
+  have l2 := PM_2_16 (imp q (neg r)) (imp p (neg r))
+  have l3 : Derives (imp a b) := Derives.mp (Derives.mp (PM_2_05 a _ _) l2) l1
+  -- The two definitions make the final rewrite an instance of identity.
+  exact Derives.mp (Derives.mp (PM_2_05 a b b) (PM_2_08 b)) l3
 
-/-- Vol. I, ∗3·47, p. 119. Praeclarum theorema: ∗3·26, ∗3·27 and ∗3·45 on each factor,
-    ∗3·22 to reorder, then ∗2·83. -/
+/-- Vol. I, ∗3·47, p. 119. Join lines (1) and (2) by ∗3·03.
+    Imp (∗3·31) adapts the curried ∗2·83 to the resulting product. -/
 theorem Principia.PM_3_47 (p q r s : Formula) :
     Derives (imp (PM_3_01 (imp p r) (imp q s)) (imp (PM_3_01 p q) (PM_3_01 r s))) := by
   let h := PM_3_01 (imp p r) (imp q s)
-  -- (1) h ⊃ (p.q ⊃ r.q)
-  have l1 := Derives.mp (Derives.mp (PM_2_05 h _ _) (PM_3_45 p r q)) (PM_3_26 (imp p r) (imp q s))
-  -- (2) h ⊃ (q.r ⊃ s.r)
-  have l2 := Derives.mp (Derives.mp (PM_2_05 h _ _) (PM_3_45 q s r)) (PM_3_27 (imp p r) (imp q s))
-  -- (3) ∗3·22 twice: (q.r ⊃ s.r) ⊃ (r.q ⊃ r.s)
-  have pre := Derives.mp (PM_2_06 (PM_3_01 r q) (PM_3_01 q r) (PM_3_01 s r)) (PM_3_22 r q)
-  have post := Derives.mp (PM_2_05 (PM_3_01 r q) _ _) (PM_3_22 s r)
-  have swap := Derives.mp (Derives.mp (PM_2_05 _ _ _) post) pre
-  -- (4) h ⊃ (r.q ⊃ r.s)
-  have l4 := Derives.mp (Derives.mp (PM_2_05 h _ _) swap) l2
-  -- (5) ∗2·83
-  exact Derives.mp (Derives.mp (PM_2_83 h (PM_3_01 p q) (PM_3_01 r q) (PM_3_01 r s)) l1) l4
+  let a := PM_3_01 p q
+  let b := PM_3_01 q r
+  let c := PM_3_01 r s
+  have left := Derives.mp (Derives.mp (PM_2_05 h _ _) (PM_3_45 p r q)) (PM_3_26 (imp p r) (imp q s))
+  have right := Derives.mp (Derives.mp (PM_2_05 h _ _) (PM_3_45 q s r)) (PM_3_27 (imp p r) (imp q s))
+  have l1 : Derives (imp h (imp a b)) :=
+    Derives.mp (Derives.mp (PM_2_05 h _ _) (Derives.mp (PM_2_05 a _ _) (PM_3_22 r q))) left
+  have l2 : Derives (imp h (imp b c)) :=
+    Derives.mp (Derives.mp (PM_2_05 h _ _) (Derives.mp (PM_2_05 b _ _) (PM_3_22 s r))) right
+  have both := PM_3_03 _ _ l1 l2
+  have join := Derives.mp (PM_3_31 _ _ _) (PM_2_83 h a b c)
+  exact Derives.mp join both
 
 /-- Vol. I, ∗3·48, p. 119. ∗3·26 and ∗3·27 on each factor; ∗2·38 (Perm and Sum) and
     Sum lift the two implications to disjunctions; ∗2·83 combines them. -/
