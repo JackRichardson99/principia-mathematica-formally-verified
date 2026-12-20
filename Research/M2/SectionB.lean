@@ -1001,6 +1001,75 @@ theorem all_ready (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .in
 
 end Scope921
 
+namespace Scope922
+open Scope921
+
+-- At ∗9·22 the real name 2 plays the role of y. The first witness
+-- replaces the final ψ argument, leaving φ(y) in the consequent.
+abbrev fy := F.atom (app (free 0) (free 2))
+abbrev gy := F.atom (app (free 1) (free 2))
+abbrev atY := impliesF fy gy
+abbrev bodyZ := impliesF atY (impliesF fy (psi 0))
+abbrev bodyX := ex (impliesF (impliesF (phi 1) (psi 1)) (impliesF fy (psi 0)))
+abbrev s4 := every (ex (ex (disj (shift lhs) (impliesF (phi 2) (psi 0)))))
+abbrev s5 := every (ex (disj lhs (ex (impliesF (phi 2) (psi 0)))))
+abbrev rhs6 := every (ex (impliesF (phi 1) (psi 0)))
+abbrev s6 := disj (ex lhs) rhs6
+abbrev rhs7 := disj (every (.neg (phi 0))) (ex (psi 0))
+abbrev s7 := disj (ex lhs) rhs7
+abbrev before7 := disj (ex lhs) (impliesF (ex (phi 0)) (ex (psi 0)))
+abbrev result := impliesF (every (impliesF (phi 0) (psi 0)))
+  (impliesF (ex (phi 0)) (ex (psi 0)))
+
+theorem order_check :
+    instantiateF (free 2) bodyZ = impliesF atY atY ∧
+    instantiateF (free 2) bodyX = ex bodyZ ∧
+    generalizeF 2 .ind (ex bodyX) = s4 ∧
+    Expands rhs7 rhs6 ∧ ¬ Expands rhs7 Scope921.right6 := by
+  have correct : Expands rhs7 rhs6 :=
+    Expands.d07 (p := .neg (phi 0)) (r := psi 0)
+  refine ⟨rfl, rfl, rfl, correct, ?_⟩
+  intro bad
+  have clash := expansion_unique correct bad
+  cases clash
+
+theorem route :
+    AtStep result before7 ∧ AtStep before7 s7 ∧ AtStep s7 s6 ∧
+    AtStep s6 s5 ∧ AtStep s5 s4 := by
+  have outside : Expands s6 s5 :=
+    Expands.d08 (p := ex (impliesF (phi 1) (psi 0))) (r := lhs)
+  have inside : Expands (disj lhs (ex (impliesF (phi 2) (psi 0))))
+      (ex (disj (shift lhs) (impliesF (phi 2) (psi 0)))) :=
+    .d06 (by exact ⟨⟨True.intro, True.intro⟩, True.intro, True.intro⟩)
+  exact ⟨.left (.root .d01), .right (.left (.root .d02)),
+    .right (.root order_check.2.2.2.1), .root outside, .binder (.binder (.root inside))⟩
+
+theorem traced_result (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .ind .prop))
+    (hy : G 2 = some .ind) : Ready G result ∧ Trace G .original result := by
+  -- Quantifier choice changes syntax but not the simple typing or scope checks.
+  have t : Ready G result := (all_ready hf hg).1
+  obtain ⟨a1,a2,a3,a4,a5⟩ := route
+  have i := step_ready a1 t.1 t.2
+  have r7 := step_ready a2 i.1 i.2
+  have r6 := step_ready a3 r7.1 r7.2
+  have r5 := step_ready a4 r6.1 r6.2
+  have r4 : Ready G s4 := step_ready a5 r5.1 r5.2
+  have body : BodyAt G .ind (ex (ex (disj (shift lhs) (impliesF (phi 2) (psi 0))))) := r4
+  have bx : BodyAt G .ind bodyX := pm915_open body (Has.var hy) True.intro
+  have bz : BodyAt G .ind bodyZ := pm915_open bx (Has.var hy) True.intro
+  have start : Ready G (impliesF atY atY) := pm915_open bz (Has.var hy) True.intro
+  have h1 : Trace G .original (impliesF atY atY) :=
+    Trace.pm21 (u := atY) ⟨⟨True.intro, True.intro⟩, True.intro, True.intro⟩
+      ⟨start.1.2, start.2.2⟩
+  have h2 : Trace G .original (ex bodyZ) := Trace.detach h1 (Trace.pm91 hy bz)
+  have h3 : Trace G .original (ex bodyX) := Trace.detach h2 (Trace.pm91 hy bx)
+  have occ : Occurs 2 (ex bodyX) := .inr (.inl (.inr rfl))
+  have h4 : Trace G .original s4 := Trace.generalize hy occ h3
+  exact ⟨t, Trace.context a1 (Trace.context a2 (Trace.context a3
+    (Trace.context a4 (Trace.context a5 h4))))⟩
+
+end Scope922
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -1069,3 +1138,7 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope921.steps
 #print axioms M2.SectionB.Scope921.traced
 #print axioms M2.SectionB.Scope921.all_ready
+
+#print axioms M2.SectionB.Scope922.order_check
+#print axioms M2.SectionB.Scope922.route
+#print axioms M2.SectionB.Scope922.traced_result
