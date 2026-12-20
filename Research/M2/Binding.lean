@@ -953,7 +953,7 @@ theorem nearest_binder_example (hx : G 0 = some Ty.ind)
       cases impossible
 
 -- Direct membership proofs keep the result independent of propext.
-private theorem entry_cons {a b : Nat × Ty} {l : Lexical} :
+private theorem entry_cons {α : Type} {a b : α} {l : List α} :
     a ∈ b :: l ↔ a = b ∨ a ∈ l := by
   constructor
   · intro h
@@ -965,14 +965,14 @@ private theorem entry_cons {a b : Nat × Ty} {l : Lexical} :
       exact .head _
     · exact .tail _ t
 
-private theorem perm_entry {ds es : Lexical} {a : Nat × Ty}
+private theorem perm_entry {α : Type} {ds es : List α} {a : α}
     (p : ds.Perm es) : a ∈ ds ↔ a ∈ es := by
   induction p with
   | nil => exact Iff.rfl
   | cons _ _ ih =>
     exact entry_cons.trans ((or_congr Iff.rfl ih).trans entry_cons.symm)
   | swap x y l =>
-    have exchange (u v : Nat × Ty) : a ∈ u :: v :: l → a ∈ v :: u :: l := by
+    have exchange (u v : α) : a ∈ u :: v :: l → a ∈ v :: u :: l := by
       intro h
       rcases entry_cons.mp h with e | t
       · exact .tail _ (entry_cons.mpr (.inl e))
@@ -981,6 +981,37 @@ private theorem perm_entry {ds es : Lexical} {a : Nat × Ty}
         · exact .tail _ (.tail _ r)
     exact ⟨exchange _ _, exchange _ _⟩
   | trans _ _ ih jh => exact ih.trans jh
+
+private theorem perm_unique {xs ys : List Nat} (p : xs.Perm ys) :
+    xs.Nodup → ys.Nodup := by
+  induction p with
+  | nil => exact id
+  | cons x p ih =>
+    intro ok
+    cases ok with
+    | cons fresh rest =>
+      exact List.Pairwise.cons (fun y hy => fresh y ((perm_entry p).mpr hy)) (ih rest)
+  | swap x y l =>
+    intro ok
+    cases ok with
+    | cons fy rest =>
+      cases rest with
+      | cons fx tail =>
+        constructor
+        · intro z hz
+          rcases entry_cons.mp hz with e | h
+          · subst z
+            exact fun eq => fy x (.head _) eq.symm
+          · exact fx z h
+        · exact List.Pairwise.cons (fun z h => fy z (.tail _ h)) tail
+  | trans _ _ ih jh => exact fun ok => jh (ih ok)
+
+/-- Reordering cannot hide a duplicate or invalidate an accepted input. -/
+theorem perm_reject {ds es : Lexical} (p : ds.Perm es) :
+    readFree ds = none ↔ readFree es = none := by
+  have q : (binderNames ds).Perm (binderNames es) := p.map Prod.fst
+  refine (free_decl_reject ds).trans (Iff.trans ?_ (free_decl_reject es).symm)
+  exact ⟨fun bad ok => bad (perm_unique q.symm ok), fun bad ok => bad (perm_unique q ok)⟩
 
 /-- Only the free declarations may move. The binder stack is fixed. -/
 theorem perm_lookup {ds es : Lexical} {g h : Ctx}
@@ -1011,6 +1042,17 @@ theorem perm_sub {ds es l : Lexical} {g h : Ctx} {s v : N}
     (hs : NamedHas g l s a) (entry : (x,b) ∈ ds) (hv : NamedHas g l v b) :
     NamedHas h l (namedSub (binderNames l) x v s) a :=
   perm_named p dg eh (free_decl_sub dg hs entry hv)
+
+theorem perm_sub_exists {ds es l : Lexical} {g : Ctx} {s v : N}
+    (p : ds.Perm es) (dg : readFree ds = some g)
+    (hs : NamedHas g l s a) (entry : (x,b) ∈ ds) (hv : NamedHas g l v b) :
+    ∃ h, readFree es = some h ∧ NamedHas h l (namedSub (binderNames l) x v s) a := by
+  cases eh : readFree es with
+  | none =>
+    have impossible := (perm_reject p).mpr eh
+    rw [dg] at impossible
+    cases impossible
+  | some h => exact ⟨h, rfl, perm_sub p dg eh hs entry hv⟩
 
 end M2
 
@@ -1069,3 +1111,6 @@ end M2
 #print axioms M2.perm_lookup
 #print axioms M2.perm_named
 #print axioms M2.perm_sub
+
+#print axioms M2.perm_reject
+#print axioms M2.perm_sub_exists
