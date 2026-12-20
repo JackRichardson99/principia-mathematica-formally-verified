@@ -501,6 +501,80 @@ theorem perm_assert {ds es : Lexical} (order : ds.Perm es)
     intro y k hy
     exact (perm_lookup order ok hd [] y k).mp hy
 
+/-- Uniqueness is relative to one fixed simple signature and index stack. -/
+theorem simple_unique (h : Has G B t a) (other : Has G B t b) : a = b := by
+  induction h generalizing b with
+  | var hx =>
+    cases other with
+    | var hy => exact Option.some.inj (hx.symm.trans hy)
+  | idx hx =>
+    cases other with
+    | idx hy => exact Option.some.inj (hx.symm.trans hy)
+  | ap _ _ ih _ =>
+    cases other with
+    | ap hf _ => exact (Ty.arr.inj (ih hf)).2
+  | quant _ _ =>
+    cases other
+    rfl
+
+/-- Simple-type probe for ∗9·14 and the note on ∗10·121. Significance
+    here means Ready. The function term stays fixed, even if partially applied. -/
+theorem pm914_fixed {f : T} (hf : Has G emptyB f (.arr a .prop))
+    (sf : Scoped 0 f) (hv : Has G emptyB v b) (sv : Scoped 0 v) :
+    Ready G (.atom (app f v)) ↔ a = b := by
+  constructor
+  · intro ready
+    have ht : Has G emptyB (app f v) .prop := ready.1
+    cases ht with
+    | ap fn arg => exact (Ty.arr.inj (simple_unique hf fn)).1.trans (simple_unique arg hv)
+  · intro e
+    cases e
+    exact ⟨Has.ap hf hv, sf, sv⟩
+
+theorem pm914_two {f : T} (ht : Has G emptyB t a) (hv : Has G emptyB v b)
+    (left : Ready G (.atom (app f t))) (right : Ready G (.atom (app f v))) : a = b := by
+  have hl : Has G emptyB (app f t) .prop := left.1
+  have hr : Has G emptyB (app f v) .prop := right.1
+  cases hl with
+  | ap fn arg =>
+    cases hr with
+    | ap gn arg' =>
+      exact (simple_unique ht arg).trans
+        ((Ty.arr.inj (simple_unique fn gn)).1.trans (simple_unique arg' hv))
+
+/-- A hypothesis asserting P(x) need not assert P(y) in this calculus.
+    Both instances are significant. Keep the hypothesis fixed. -/
+theorem pm914_hyp {y z : Nat} (hf : G z = some (.arr a .prop))
+    (hx : G x = some a) (hy : G y = some a) (ne : y ≠ x) :
+    let px := F.atom (app (free z) (free x))
+    let py := F.atom (app (free z) (free y))
+    Assert G (fun w => w = px) px ∧ Ready G py ∧ ¬ Assert G (fun w => w = px) py := by
+  intro px py
+  have rx : Ready G px := (pm914_fixed (Has.var hf) True.intro (Has.var hx) True.intro).mpr rfl
+  have ry : Ready G py := (pm914_fixed (Has.var hf) True.intro (Has.var hy) True.intro).mpr rfl
+  refine ⟨.hyp rfl rx, ry, ?_⟩
+  intro bad
+  change Assert G (fun w => w = px) (F.atom (app (free z) (free y))) at bad
+  cases bad with
+  | hyp e _ =>
+    change F.atom (app (free z) (free y)) = F.atom (app (free z) (free x)) at e
+    cases e
+    exact ne rfl
+
+-- After R takes one individual, its remaining argument must be an
+-- individual too. A propositional argument is already well typed on its own.
+example (hr : G 0 = some (.arr .ind (.arr .ind .prop)))
+    (hi : G 1 = some .ind) (hp : G 2 = some .prop) :
+    Ready G (.atom (app (app (free 0) (free 1)) (free 1))) ∧
+    ¬ Ready G (.atom (app (app (free 0) (free 1)) (free 2))) := by
+  have hf : Has G emptyB (app (free 0) (free 1)) (.arr .ind .prop) :=
+    Has.ap (Has.var hr) (Has.var hi)
+  have sf : Scoped 0 (app (free 0) (free 1)) := ⟨True.intro, True.intro⟩
+  refine ⟨(pm914_fixed hf sf (Has.var hi) True.intro).mpr rfl, ?_⟩
+  intro h
+  have impossible := (pm914_fixed hf sf (Has.var hp) True.intro).mp h
+  cases impossible
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -524,3 +598,8 @@ end M2.SectionB
 #print axioms M2.SectionB.extend_typed
 #print axioms M2.SectionB.extend_assert
 #print axioms M2.SectionB.perm_assert
+
+#print axioms M2.SectionB.simple_unique
+#print axioms M2.SectionB.pm914_fixed
+#print axioms M2.SectionB.pm914_two
+#print axioms M2.SectionB.pm914_hyp
