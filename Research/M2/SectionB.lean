@@ -554,11 +554,26 @@ theorem pm914_hyp {y z : Nat} (hf : G z = some (.arr a .prop))
   have ry : Ready G py := (pm914_fixed (Has.var hf) True.intro (Has.var hy) True.intro).mpr rfl
   refine ⟨.hyp rfl rx, ry, ?_⟩
   intro bad
+  change Assert G (fun w => w = px) (F.atom (app (free z) (free y))) at bad
   cases bad with
   | hyp e _ =>
     change F.atom (app (free z) (free y)) = F.atom (app (free z) (free x)) at e
     cases e
     exact ne rfl
+
+-- After R takes one individual, its remaining argument must be an
+-- individual too. A propositional argument is already well typed on its own.
+example (hr : G 0 = some (.arr .ind (.arr .ind .prop)))
+    (hi : G 1 = some .ind) (hp : G 2 = some .prop) :
+    Ready G (.atom (app (app (free 0) (free 1)) (free 1))) ∧
+    ¬ Ready G (.atom (app (app (free 0) (free 1)) (free 2))) := by
+  have hf : Has G emptyB (app (free 0) (free 1)) (.arr .ind .prop) :=
+    Has.ap (Has.var hr) (Has.var hi)
+  have sf : Scoped 0 (app (free 0) (free 1)) := ⟨True.intro, True.intro⟩
+  refine ⟨(pm914_fixed hf sf (Has.var hi) True.intro).mpr rfl, ?_⟩
+  intro h
+  have impossible := (pm914_fixed hf sf (Has.var hp) True.intro).mp h
+  cases impossible
 
 end M2.SectionB
 
