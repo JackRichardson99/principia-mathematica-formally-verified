@@ -792,10 +792,28 @@ theorem step_ready (e : AtStep p r) (ht : Typed G B p) (hs : Scope n p) :
     exact ⟨⟨ht.1, t'⟩, hs.1, s'⟩
   | binder _ ih => exact ih ht hs
 
-/-- A small proof trace for pp. 138–139 and 144. Each method admits only
+/-- ∗9·11 (1910 p. 136). Both instances must come from the very
+    body under the existential. Mere equality of types does not suffice. -/
+structure Fits911 (G : Ctx) (i j : Nat) (k : Ty) (u l r : F) : Prop where
+  leftTy : G i = some k
+  rightTy : G j = some k
+  elementary : Plain u
+  body : BodyAt G k u
+  leftEq : l = instantiateF (free i) u
+  rightEq : r = instantiateF (free j) u
+
+theorem fits911_ready {i j : Nat} {u l : F} (h : Fits911 G i j a u l r) :
+    Ready G (impliesF (disj l r) (.bind exist a u)) := by
+  have hl : Ready G l := h.leftEq.symm ▸ pm915_open h.body (Has.var h.leftTy) True.intro
+  have hr : Ready G r := h.rightEq.symm ▸ pm915_open h.body (Has.var h.rightTy) True.intro
+  exact ⟨⟨⟨hl.1, hr.1⟩, h.body.1⟩, ⟨hl.2, hr.2⟩, h.body.2⟩
+
+/-- A small proof trace for pp. 136–140 and 144. Each method admits only
     the inputs needed for this comparison. No Lean axiom is introduced.
     The implication is object syntax, separate from Assert. -/
 inductive Trace (G : Ctx) : Method → F → Prop where
+  | pm911 {i j : Nat} {k : Ty} {u l r : F} : Fits911 G i j k u l r →
+      Trace G .original (impliesF (disj l r) (.bind exist k u))
   | pm12 {u : F} : Plain u → Ready G u → Trace G .original (impliesF (disj u u) u)
   | pm21 {u : F} : Plain u → Ready G u → Trace G .original (disj (.neg u) u)
   | pm91 {u : F} {y : Nat} {k : Ty} : G y = some k → BodyAt G k u →
@@ -1341,6 +1359,42 @@ theorem check_scopes (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind) 
       True.intro, Nat.zero_lt_succ 1⟩
   exact ⟨a, b, step_ready common_expansion.1 a.1 a.2, c⟩
 
+abbrev atomY := F.atom (app (free 1) (free 2))
+
+theorem start911 (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind)
+    (hy : G 2 = some .ind) :
+    Ready G input931 ∧ Trace G .original input931 ∧ Trace G .original first := by
+  have fit : Fits911 G 0 2 .ind (predAt 0) atomX atomY :=
+    ⟨hx, hy, ⟨True.intro, True.intro⟩,
+      ⟨Has.ap (Has.var hp) (Has.idx rfl), True.intro, Nat.zero_lt_succ 0⟩, rfl, rfl⟩
+  have t : Trace G .original input931 := .pm911 fit
+  exact ⟨fits911_ready fit, t, generalize_input hy t⟩
+
+-- ψy is well typed, yet cannot replace φy in this primitive instance.
+theorem wrong_predicate (hq : G 3 = some (.arr .ind .prop)) (hy : G 2 = some .ind) :
+    Ready G (.atom (app (free 3) (free 2))) ∧
+    ¬ Fits911 G 0 2 .ind (predAt 0) atomX (.atom (app (free 3) (free 2))) := by
+  let headName : F → Nat := fun z =>
+    F.casesOn (motive := fun _ => Nat) z
+      (fun t => T.casesOn (motive := fun _ => Nat) t (fun _ => 0) (fun _ => 0)
+        (fun f _ => T.casesOn (motive := fun _ => Nat) f (fun i => i)
+          (fun _ => 0) (fun _ _ => 0) (fun _ _ => 0)) (fun _ _ => 0))
+      (fun _ => 0) (fun _ _ => 0) (fun _ _ _ => 0)
+  have diff : (3 : Nat) ≠ 1 := fun e => Nat.noConfusion (Nat.succ.inj e)
+  exact ⟨⟨Has.ap (Has.var hq) (Has.var hy), True.intro, True.intro⟩,
+    fun h => diff (congrArg headName h.rightEq)⟩
+
+theorem wrong_slot : ¬ Fits911 G 0 2 .ind (predAt 0) atomX atomX := by
+  intro h
+  have bad := h.rightEq
+  cases bad
+
+theorem wrong_type (hy : G 2 = some .prop) :
+    ¬ Fits911 G 0 2 .ind (predAt 0) atomX atomY := by
+  intro h
+  have bad := hy.symm.trans h.rightTy
+  cases bad
+
 end Scope931
 
 end M2.SectionB
@@ -1439,3 +1493,8 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope931.both_from_shared
 #print axioms M2.SectionB.Scope931.third_line
 #print axioms M2.SectionB.Scope931.check_scopes
+#print axioms M2.SectionB.fits911_ready
+#print axioms M2.SectionB.Scope931.start911
+#print axioms M2.SectionB.Scope931.wrong_predicate
+#print axioms M2.SectionB.Scope931.wrong_slot
+#print axioms M2.SectionB.Scope931.wrong_type
