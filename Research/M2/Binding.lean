@@ -757,7 +757,135 @@ theorem shadowed_predicate_paths (u v : N) (ha : B 0 = some Ty.ind) :
   have arg : Has G (push (.arr .ind .prop) B) (bound 1) .ind := Has.idx ha
   exact ⟨twice u v, twice v (namedSub [2] 1 v u), resolve_scoped [2] t, Has.quant (Has.ap fn arg)⟩
 
+/-- Nearest binder first. A free declaration is used only after the
+    entire lexical scope has been searched. -/
+abbrev Lexical := List (Nat × Ty)
+
+def lookupName (g : Ctx) (x : Nat) : Lexical → Option Ty
+  | [] => g x
+  | (y,k) :: rest => if x = y then some k else lookupName g x rest
+
+def boundTypes : Lexical → Ctx
+  | [] => fun _ => none
+  | (_,k) :: rest => push k (boundTypes rest)
+
+def binderNames (l : Lexical) := l.map Prod.fst
+
+/-- Direct named typing. None of the constructors refers to indices. -/
+inductive NamedHas (g : Ctx) : Lexical → N → Ty → Prop where
+  | var {l x a} : lookupName g x l = some a → NamedHas g l (.var x) a
+  | ap {l f s a b} : NamedHas g l f (.arr a b) → NamedHas g l s a →
+      NamedHas g l (.ap f s) b
+  | quant {l x k s} : NamedHas g ((x,k) :: l) s .prop →
+      NamedHas g l (.quant x k s) .prop
+
+theorem lookup_resolution (g : Ctx) (l : Lexical) (x : Nat) (k : Ty) :
+    lookupName g x l = some k ↔
+      Has g (boundTypes l) (env (binderNames l) x) k := by
+  induction l with
+  | nil =>
+    change g x = some k ↔ Has g (boundTypes []) (free x) k
+    constructor
+    · exact fun h => Has.var h
+    · intro h
+      cases h with
+      | var eqn => exact eqn
+  | cons pair rest ih =>
+    obtain ⟨y, a⟩ := pair
+    change (if x = y then some a else lookupName g x rest) = some k ↔
+      Has g (push a (boundTypes rest)) (extend (env (binderNames rest)) y x) k
+    rw [extend]
+    by_cases e : x = y
+    · rw [ite_eq_left e, ite_eq_left e]
+      constructor
+      · exact fun h => Has.idx h
+      · intro h
+        cases h with
+        | idx eqn => exact eqn
+    · rw [ite_eq_right e, ite_eq_right e]
+      constructor
+      · intro h
+        exact ren_ty (ih.mp h) Nat.succ (push a (boundTypes rest)) (fun _ => rfl)
+      · intro h
+        apply ih.mpr
+        rcases env_lookup (binderNames rest) x with ⟨_, i, hi⟩ | ⟨_, hi⟩
+        · rw [hi] at h ⊢
+          change Has g _ (bound (i+1)) k at h
+          cases h with
+          | idx eqn => exact Has.idx eqn
+        · rw [hi] at h ⊢
+          change Has g _ (free x) k at h
+          cases h with
+          | var eqn => exact Has.var eqn
+
+/-- Resolution both preserves and reflects the simple typing judgement. -/
+theorem resolve_typing (g : Ctx) (l : Lexical) (s : N) (k : Ty) :
+    NamedHas g l s k ↔ Has g (boundTypes l) (resolve (env (binderNames l)) s) k := by
+  induction s generalizing l k with
+  | var x =>
+    constructor
+    · intro h
+      cases h with
+      | var eqn => exact (lookup_resolution g l x k).mp eqn
+    · exact fun h => NamedHas.var ((lookup_resolution g l x k).mpr h)
+  | ap f s ih jh =>
+    rw [resolve]
+    constructor
+    · intro h
+      cases h with
+      | ap hf hs => exact Has.ap ((ih l _).mp hf) ((jh l _).mp hs)
+    · intro h
+      cases h with
+      | ap hf hs => exact NamedHas.ap ((ih l _).mpr hf) ((jh l _).mpr hs)
+  | quant x a body ih =>
+    rw [resolve]
+    constructor
+    · intro h
+      cases h with
+      | quant hb => exact Has.quant ((ih ((x,a) :: l) .prop).mp hb)
+    · intro h
+      cases h with
+      | quant hb => exact NamedHas.quant ((ih ((x,a) :: l) .prop).mpr hb)
+
+theorem named_sub_typed {l : Lexical} {s v : N}
+    (hs : NamedHas G l s a) (hx : G x = some b) (hv : NamedHas G l v b) :
+    NamedHas G l (namedSub (binderNames l) x v s) a :=
+  (resolve_typing G l _ a).mpr
+    (named_preserves_typing ((resolve_typing G l s a).mp hs) hx
+      ((resolve_typing G l v b).mp hv))
+
+/-- Match test_nearest_binder_controls_replacement_type. The nearest z
+    has type individual. Reversing the two entries makes z a predicate.
+    The quantifier inside t must not capture the replacement. -/
+theorem nearest_binder_example (hx : G 0 = some Ty.ind)
+    (hp : G 1 = some (.arr .ind .prop)) :
+    let predTy := Ty.arr .ind .prop
+    let l : Lexical := [(2, Ty.ind), (2, predTy)]
+    let rev : Lexical := [(2, predTy), (2, Ty.ind)]
+    let t := N.quant 2 predTy (.ap (.var 1) (.var 0))
+    let result := namedSub (binderNames l) 0 (.var 2) t
+    NamedHas G l result .prop ∧
+    resolve (env (binderNames l)) result = all predTy (app (free 1) (bound 1)) ∧
+    ¬ NamedHas G rev (.var 2) .ind := by
+  intro predTy l rev t result
+  have ht : NamedHas G l t .prop :=
+    NamedHas.quant (NamedHas.ap (NamedHas.var hp) (NamedHas.var hx))
+  have hv : NamedHas G l (.var 2) .ind := NamedHas.var rfl
+  refine ⟨named_sub_typed ht hx hv, ?_, ?_⟩
+  · exact named_indexed_agreement (binderNames l) 0 (.var 2) t
+  · intro bad
+    cases bad with
+    | var h =>
+      have impossible : Ty.arr Ty.ind Ty.prop = Ty.ind := Option.some.inj h
+      cases impossible
+
 end M2
+
+#print axioms M2.nearest_binder_example
+
+#print axioms M2.lookup_resolution
+#print axioms M2.resolve_typing
+#print axioms M2.named_sub_typed
 
 #print axioms M2.resolve_scoped
 #print axioms M2.shadowed_quant
