@@ -1376,8 +1376,10 @@ theorem wrong_predicate (hq : G 3 = some (.arr .ind .prop)) (hy : G 2 = some .in
     ¬ Fits911 G 0 2 .ind (predAt 0) atomX (.atom (app (free 3) (free 2))) := by
   refine ⟨⟨Has.ap (Has.var hq) (Has.var hy), True.intro, True.intro⟩, ?_⟩
   intro h
-  have bad := h.rightEq
-  cases bad
+  let hasThree : F → Prop
+    | .atom (.app (.free 3) _) => True
+    | _ => False
+  exact Eq.mp (congrArg hasThree h.rightEq) True.intro
 
 theorem wrong_slot : ¬ Fits911 G 0 2 .ind (predAt 0) atomX atomX := by
   intro h
