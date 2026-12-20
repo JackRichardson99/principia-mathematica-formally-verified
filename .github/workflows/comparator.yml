@@ -44,7 +44,8 @@ jobs:
           lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
           for decl in open_close close_ty open_ty close_scope open_scope expand_ty expand_scope expand_names close_names assertion_ready pm913_uniform pm913_blocked typing_insufficient instance_only expansion_unique independent_example \
                       extend_term extend_typed extend_assert perm_assert \
-                      simple_unique pm914_fixed pm914_two pm914_hyp common_signature same_symbols; do
+                      simple_unique pm914_fixed pm914_two pm914_hyp common_signature same_symbols \
+                      pm915_open pm915_instance pm915_marked pm915_constant; do
             grep -Fx "'M2.SectionB.$decl' does not depend on any axioms" "$RUNNER_TEMP/section-b.log"
           done
       - name: Verify detachment and reject a changed conclusion
