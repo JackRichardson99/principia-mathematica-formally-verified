@@ -860,6 +860,50 @@ theorem d08_capture_control :
     F.bind univ .prop (.bind exist .prop (disj (.atom (bound 1)) (.atom (bound 1)))) at clash
   cases clash
 
+/-- Scope audit for ∗9·21 (4)–(7), 1910 p. 139. The two predicate
+    symbols take individuals. The integers below are binder indices. -/
+namespace Scope921
+
+abbrev phi (i : Nat) := F.atom (app (free 0) (bound i))
+abbrev psi (i : Nat) := F.atom (app (free 1) (bound i))
+abbrev lhs := F.neg (impliesF (phi 0) (psi 0))
+abbrev ex (u : F) := F.bind exist .ind u
+abbrev every (u : F) := F.bind univ .ind u
+
+-- Innermost first at (4): y, x, z. The antecedent mentions only x.
+abbrev line4 := every (ex (ex (disj (shift lhs) (impliesF (phi 0) (psi 2)))))
+abbrev line5 := every (ex (disj lhs (ex (impliesF (phi 0) (psi 2)))))
+abbrev right6 := every (ex (impliesF (phi 0) (psi 1)))
+abbrev line6 := disj (ex lhs) right6
+abbrev right7 := disj (ex (.neg (phi 0))) (every (psi 0))
+abbrev line7 := disj (ex lhs) right7
+
+-- Expands checks a single redex. For (4)–(5) and (6)–(7) show
+-- exactly the enclosing context in which the fold is made.
+theorem fold06 :
+    Expands (disj lhs (ex (impliesF (phi 0) (psi 2))))
+      (ex (disj (.neg (impliesF (phi 1) (psi 1))) (impliesF (phi 0) (psi 2)))) :=
+  .d06 (by exact ⟨⟨True.intro, True.intro⟩, True.intro, True.intro⟩)
+
+theorem outer08 : Expands line6 line5 :=
+  Expands.d08 (p := ex (impliesF (phi 0) (psi 1))) (r := lhs)
+
+theorem inner08 : Expands right7 right6 :=
+  Expands.d08 (p := psi 0) (r := .neg (phi 0))
+
+theorem distinct_lines : line6 ≠ line7 := by
+  intro h
+  cases h
+
+theorem ready4 (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .ind .prop)) :
+    Ready G line4 := by
+  exact ⟨⟨⟨Has.ap (Has.var hf) (Has.idx rfl), Has.ap (Has.var hg) (Has.idx rfl)⟩,
+      Has.ap (Has.var hf) (Has.idx rfl), Has.ap (Has.var hg) (Has.idx rfl)⟩,
+    ⟨⟨True.intro, by decide⟩, True.intro, by decide⟩,
+    ⟨True.intro, by decide⟩, True.intro, by decide⟩
+
+end Scope921
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -914,3 +958,9 @@ end M2.SectionB
 #print axioms M2.SectionB.pm92_no_fold
 #print axioms M2.SectionB.pm92_quantified
 #print axioms M2.SectionB.d08_capture_control
+
+#print axioms M2.SectionB.Scope921.fold06
+#print axioms M2.SectionB.Scope921.outer08
+#print axioms M2.SectionB.Scope921.inner08
+#print axioms M2.SectionB.Scope921.distinct_lines
+#print axioms M2.SectionB.Scope921.ready4
