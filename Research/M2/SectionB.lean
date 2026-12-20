@@ -775,6 +775,14 @@ inductive Trace (G : Ctx) : Method → F → Prop where
   | fold {u w : F} : Expands u w → Trace G .original w → Trace G .original u
   | foldLeft {u w z : F} : Expands u w → Trace G .original (disj w z) →
       Trace G .original (disj u z)
+  | foldRight {u w z : F} : Expands u w → Trace G .original (disj z w) →
+      Trace G .original (disj z u)
+  | foldUnderTwo {u w : F} {q r : Q} {a b : Ty} : Expands u w →
+      Trace G .original (.bind q a (.bind r b w)) →
+      Trace G .original (.bind q a (.bind r b u))
+  -- Trace has no open hypothesis constructor.
+  | generalize {u : F} {y : Nat} {k : Ty} : G y = some k → Occurs y u →
+      Trace G .original u → Trace G .original (generalizeF y k u)
   | pm101 {u : F} {y : Nat} {k : Ty} : G y = some k → BodyAt G k u →
       Trace G .alternative (impliesF (.bind univ k u) (instantiateF (free y) u))
 
@@ -902,6 +910,45 @@ theorem ready4 (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .ind .
     ⟨⟨True.intro, (show 1 < 3 by decide)⟩, True.intro, (show 1 < 3 by decide)⟩,
     ⟨True.intro, (show 0 < 3 by decide)⟩, True.intro, (show 2 < 3 by decide)⟩
 
+-- Predicate names 0 and 1, individual name 2. Each ∗9·1 application
+-- opens a chosen slot at z. Other copies of z remain free.
+abbrev fz := F.atom (app (free 0) (free 2))
+abbrev gz := F.atom (app (free 1) (free 2))
+abbrev atZ := impliesF fz gz
+abbrev line1 := impliesF atZ atZ
+abbrev slotY := impliesF atZ (impliesF (phi 0) gz)
+abbrev line2 := ex slotY
+abbrev slotX := ex (impliesF (impliesF (phi 1) (psi 1)) (impliesF (phi 0) gz))
+abbrev line3 := ex slotX
+
+theorem selective :
+    instantiateF (free 2) slotY = line1 ∧ instantiateF (free 2) slotX = line2 ∧
+    generalizeF 2 .ind line3 = line4 ∧ abstractF 2 line1 ≠ slotY ∧
+    abstractF 2 line2 ≠ slotX := by
+  refine ⟨rfl, rfl, rfl, ?_, ?_⟩
+  · intro h
+    have occ : Occurs 2 slotY := .inl (.inl (.inr rfl))
+    exact ((close_names 2 2 line1).mp (h.symm ▸ occ)).2 rfl
+  · intro h
+    have occ : Occurs 2 slotX := .inr (.inr (.inr rfl))
+    exact ((close_names 2 2 line2).mp (h.symm ▸ occ)).2 rfl
+
+theorem first_four (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr .ind .prop))
+    (hz : G 2 = some .ind) : Trace G .original line4 := by
+  have body : BodyAt G .ind (ex (ex (disj (shift lhs) (impliesF (phi 0) (psi 2))))) :=
+    ready4 hf hg
+  have bx : BodyAt G .ind slotX := pm915_open body (Has.var hz) True.intro
+  have bySlot : BodyAt G .ind slotY := pm915_open bx (Has.var hz) True.intro
+  have start : Ready G line1 := pm915_open bySlot (Has.var hz) True.intro
+  -- ∗2·08 is ∗2·1 after unfolding implication.
+  have h1 : Trace G .original line1 :=
+    Trace.pm21 (u := atZ) ⟨⟨True.intro, True.intro⟩, True.intro, True.intro⟩
+      ⟨start.1.2, start.2.2⟩
+  have h2 : Trace G .original line2 := Trace.detach h1 (Trace.pm91 hz bySlot)
+  have h3 : Trace G .original line3 := Trace.detach h2 (Trace.pm91 hz bx)
+  have occ : Occurs 2 line3 := .inr (.inr (.inr rfl))
+  exact Trace.generalize hz occ h3
+
 end Scope921
 
 end M2.SectionB
@@ -964,3 +1011,6 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope921.inner08
 #print axioms M2.SectionB.Scope921.distinct_lines
 #print axioms M2.SectionB.Scope921.ready4
+
+#print axioms M2.SectionB.Scope921.selective
+#print axioms M2.SectionB.Scope921.first_four
