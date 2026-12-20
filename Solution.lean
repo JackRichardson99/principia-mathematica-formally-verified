@@ -1687,36 +1687,38 @@ theorem Principia.PM_5_63 (p q : Formula) :
     dcong (PM_4_3 q (neg p)) (esymm (PM_4_13 p))
   exact etrans (PM_4_31 p q) (etrans e2 (etrans (esymm e1) (etrans e3 (PM_4_31 _ _))))
 
-/-- Vol. I, ∗5·7, p. 131. Reconstruction. One way: under ¬r and the hypothesis, chain through
-    p ∨ r and q ∨ r by ∗2·2, ∗2·56 and ∗2·83; Exp, Comm and ∗2·54. The other: cases on
-    r ∨ (p ≡ q), by Add and ∗5·1, and by ∗4·37. -/
+/-- Vol. I, ∗5·7, p. 131. Under ¬r, ∗4·74 removes r on each side.
+    Supply commutativity to put r in the position required by ∗4·74. -/
 theorem Principia.PM_5_7 (p q r : Formula) :
     Derives (PM_4_01 (PM_4_01 (disj p r) (disj q r)) (disj r (PM_4_01 p q))) := by
   let x := PM_4_01 (disj p r) (disj q r)
-  let z := PM_3_01 (neg r) x
-  have zpq : Derives (imp z (imp p q)) :=
-    chain (chain (lift (PM_2_2 p r)) (syll (PM_3_27 (neg r) x) (PM_3_26 _ _)))
-      (syll (PM_3_26 (neg r) x) (PM_2_56 q r))
-  have zqp : Derives (imp z (imp q p)) :=
-    chain (chain (lift (PM_2_2 q r)) (syll (PM_3_27 (neg r) x) (PM_3_27 _ _)))
-      (syll (PM_3_26 (neg r) x) (PM_2_56 p r))
-  have fwd := syll (Derives.mp (PM_2_04 _ _ _) (Derives.mp (PM_3_3 _ _ _) (comp zpq zqp)))
+  let z := PM_3_01 x (neg r)
+  have joinE {a b c : Formula} (ab : Derives (imp z (PM_4_01 a b)))
+      (bc : Derives (imp z (PM_4_01 b c))) : Derives (imp z (PM_4_01 a c)) :=
+    syll (comp ab bc) (PM_4_22 a b c)
+  have keep (a : Formula) : Derives (imp z (PM_4_01 a (disj a r))) :=
+    joinE (syll (PM_3_27 x (neg r)) (PM_4_74 r a)) (lift (PM_4_31 r a))
+  have last := syll (keep q) (mp_of (PM_4_21 q (disj q r)))
+  have pq := joinE (joinE (keep p) (PM_3_26 x (neg r))) last
+  have fwd := syll (Derives.mp (PM_3_3 x (neg r) (PM_4_01 p q)) pq)
     (PM_2_54 r (PM_4_01 p q))
   have bwd := cases (syll (comp (Derives.add p r) (Derives.add q r)) (PM_5_1 _ _)) (PM_4_37 p q r)
   exact eqv fwd bwd
 
-/-- Vol. I, ∗5·71, p. 131. Reconstruction: under q ⊃ ¬r and (p ∨ q).r, Transp (∗2·03) gives ¬q
-    and ∗2·56 gives p; Exp; the converse by ∗2·2. -/
+/-- Vol. I, ∗5·71, p. 131. Align the products in (1) and the disjunction
+    in (2) by commutativity before using ∗4·22. -/
 theorem Principia.PM_5_71 (p q r : Formula) :
     Derives (imp (imp q (neg r)) (PM_4_01 (PM_3_01 (disj p q) r) (PM_3_01 p r))) := by
-  let h := imp q (neg r)
-  let z := PM_3_01 h (PM_3_01 (disj p q) r)
-  have zr : Derives (imp z r) := syll (PM_3_27 _ _) (PM_3_27 _ _)
-  have zpq : Derives (imp z (disj p q)) := syll (PM_3_27 _ _) (PM_3_26 _ _)
-  have znq : Derives (imp z (neg q)) := mpUnder (syll (PM_3_26 _ _) (PM_2_03 q r)) zr
-  have zp : Derives (imp z p) := mpUnder (syll znq (PM_2_56 p q)) zpq
-  have fwd := Derives.mp (PM_3_3 _ _ _) (comp zp zr)
-  exact comp fwd (lift (fact (PM_2_2 p q) (PM_2_08 r)))
+  let a := PM_3_01 p r
+  let b := PM_3_01 q r
+  have line1 : Derives (PM_4_01 (PM_3_01 (disj p q) r) (disj a b)) :=
+    etrans (PM_4_3 (disj p q) r) (etrans (PM_4_4 r p q)
+      (Derives.mp (PM_4_39 _ _ _ _) (PM_3_03 _ _ (PM_4_3 r p) (PM_4_3 r q))))
+  have absent := syll (mp_of (PM_4_62 q r)) (mpr_of (PM_4_51 q r))
+  have elimB := syll (syll absent (PM_4_74 b a)) (mp_of (PM_4_21 a (disj b a)))
+  have line2 : Derives (imp (imp q (neg r)) (PM_4_01 (disj a b) a)) :=
+    syll (comp (lift (PM_4_31 a b)) elimB) (PM_4_22 _ _ _)
+  exact syll (comp (lift line1) line2) (PM_4_22 _ _ _)
 
 /-- Vol. I, ∗5·74, p. 131. ∗4·76 splits the left side, ∗5·41 converts each factor, ∗4·38
     combines, ∗4·22 chains. -/
