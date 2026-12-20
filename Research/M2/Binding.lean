@@ -854,7 +854,34 @@ theorem named_sub_typed {l : Lexical} {s v : N}
     (named_preserves_typing ((resolve_typing G l s a).mp hs) hx
       ((resolve_typing G l v b).mp hv))
 
+/-- Match test_nearest_binder_controls_replacement_type. The nearest z
+    has type individual. Reversing the two entries makes z a predicate.
+    The quantifier inside t must not capture the replacement. -/
+theorem nearest_binder_example (hx : G 0 = some Ty.ind)
+    (hp : G 1 = some (.arr .ind .prop)) :
+    let predTy := Ty.arr .ind .prop
+    let l : Lexical := [(2, Ty.ind), (2, predTy)]
+    let rev : Lexical := [(2, predTy), (2, Ty.ind)]
+    let t := N.quant 2 predTy (.ap (.var 1) (.var 0))
+    let result := namedSub (binderNames l) 0 (.var 2) t
+    NamedHas G l result .prop ∧
+    resolve (env (binderNames l)) result = all predTy (app (free 1) (bound 1)) ∧
+    ¬ NamedHas G rev (.var 2) .ind := by
+  intro predTy l rev t result
+  have ht : NamedHas G l t .prop :=
+    NamedHas.quant (NamedHas.ap (NamedHas.var hp) (NamedHas.var hx))
+  have hv : NamedHas G l (.var 2) .ind := NamedHas.var rfl
+  refine ⟨named_sub_typed ht hx hv, ?_, ?_⟩
+  · exact named_indexed_agreement (binderNames l) 0 (.var 2) t
+  · intro bad
+    cases bad with
+    | var h =>
+      change some predTy = some Ty.ind at h
+      cases h
+
 end M2
+
+#print axioms M2.nearest_binder_example
 
 #print axioms M2.lookup_resolution
 #print axioms M2.resolve_typing
