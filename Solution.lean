@@ -681,18 +681,21 @@ theorem Principia.PM_3_26 (p q : Formula) : Derives (imp (PM_3_01 p q) p) := by
 theorem Principia.PM_3_27 (p q : Formula) : Derives (imp (PM_3_01 p q) q) :=
   Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_3_26 q p)) (PM_3_22 p q)
 
-/-- Vol. I, ∗3·3 (Exp), p. 117. Under the hypothesis p.q ⊃ r: Transp (∗2·15), ∗1·01,
-    Comm and Transp (∗2·17), each lifted by Syll. -/
+/-- Vol. I, ∗3·3 (Exp), p. 117. Keep both printed identity steps. -/
 theorem Principia.PM_3_3 (p q r : Formula) :
     Derives (imp (imp (PM_3_01 p q) r) (imp p (imp q r))) := by
   let h := imp (PM_3_01 p q) r
-  -- (1) Transp: h ⊃ (¬r ⊃ ¬p ∨ ¬q), that is h ⊃ (¬r ⊃ (p ⊃ ¬q))
-  have l1 : Derives (imp h (imp (neg r) (imp p (neg q)))) := PM_2_15 (disj (neg p) (neg q)) r
-  -- (2) Comm: h ⊃ (p ⊃ (¬r ⊃ ¬q))
-  have l2 := Derives.mp (Derives.mp (PM_2_05 h _ _) (PM_2_04 (neg r) p (neg q))) l1
-  -- (3) Transp under p: h ⊃ (p ⊃ (q ⊃ r))
+  let d := disj (neg p) (neg q)
+  -- Id with ∗3·01, then Transp
+  have start : Derives (imp h (imp (neg d) r)) := PM_2_08 h
+  have trans := Derives.mp (Derives.mp (PM_2_05 h _ _) (PM_2_15 d r)) start
+  -- Id with ∗1·01, then Comm
+  have rewriteImp : Derives (imp (imp (neg r) d) (imp (neg r) (imp p (neg q)))) :=
+    PM_2_08 (imp (neg r) d)
+  have mid := Derives.mp (Derives.mp (PM_2_05 h _ _) rewriteImp) trans
+  have comm := Derives.mp (Derives.mp (PM_2_05 h _ _) (PM_2_04 (neg r) p (neg q))) mid
   have t := Derives.mp (PM_2_05 p _ _) (PM_2_17 q r)
-  exact Derives.mp (Derives.mp (PM_2_05 h _ _) t) l2
+  exact Derives.mp (Derives.mp (PM_2_05 h _ _) t) comm
 
 /-- Vol. I, ∗3·31 (Imp), p. 117. ∗2·08, ∗2·31 and ∗2·53 under the hypothesis, then ∗3·01. -/
 theorem Principia.PM_3_31 (p q r : Formula) :
@@ -756,29 +759,26 @@ theorem Principia.PM_3_43 (p q r : Formula) :
   -- (4) Imp
   exact Derives.mp (PM_3_31 (imp p q) (imp p r) (imp p (PM_3_01 q r))) l3
 
-/-- Vol. I, ∗3·44, p. 118. Reconstruction: ∗2·05 and ∗2·6 give
-    (r ⊃ p) ⊃ ((¬q ⊃ r) ⊃ ((q ⊃ p) ⊃ p)); ∗2·53 replaces ¬q ⊃ r by q ∨ r;
-    Comm twice and Imp. -/
+/-- Vol. I, ∗3·44, p. 118. Preserve both numbered lines before ∗2·53. -/
 theorem Principia.PM_3_44 (p q r : Formula) :
     Derives (imp (PM_3_01 (imp q p) (imp r p)) (imp (disj q r) p)) := by
   let a := imp (neg q) r
-  let goal := imp (imp q p) p
-  -- (1) Syll: (r ⊃ p) ⊃ (a ⊃ (¬q ⊃ p))
-  have l1 := PM_2_05 (neg q) r p
-  -- (2) ∗2·6 under a: (a ⊃ (¬q ⊃ p)) ⊃ (a ⊃ goal)
-  have l2 := Derives.mp (PM_2_05 a _ _) (PM_2_6 q p)
-  -- (3) (r ⊃ p) ⊃ (a ⊃ goal)
-  have l3 := Derives.mp (Derives.mp (PM_2_05 _ _ _) l2) l1
-  -- (4) ∗2·53: (a ⊃ goal) ⊃ (q ∨ r ⊃ goal)
-  have l4 := Derives.mp (PM_2_06 (disj q r) a goal) (PM_2_53 q r)
-  -- (5) (r ⊃ p) ⊃ (q ∨ r ⊃ goal)
-  have l5 := Derives.mp (Derives.mp (PM_2_05 _ _ _) l4) l3
-  -- (6) Comm inside: (r ⊃ p) ⊃ ((q ⊃ p) ⊃ (q ∨ r ⊃ p))
-  have l6 := Derives.mp (Derives.mp (PM_2_05 (imp r p) _ _) (PM_2_04 (disj q r) (imp q p) p)) l5
-  -- (7) Comm: (q ⊃ p) ⊃ ((r ⊃ p) ⊃ (q ∨ r ⊃ p))
-  have l7 := Derives.mp (PM_2_04 _ _ _) l6
-  -- (8) Imp
-  exact Derives.mp (PM_3_31 (imp q p) (imp r p) (imp (disj q r) p)) l7
+  let b := imp r p
+  let c := imp q p
+  let h := PM_3_01 c b
+  -- Line (1): express Syll on a product, then ∗2·6.
+  have syllProd := Derives.mp (PM_3_31 a b (imp (neg q) p)) (PM_2_06 (neg q) r p)
+  have l1 : Derives (imp (PM_3_01 a b) (imp c p)) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_6 q p)) syllProd
+  -- Line (2): Exp, then Comm and Imp under a.
+  have expLine := Derives.mp (PM_3_3 a b (imp c p)) l1
+  have swap := Derives.mp (Derives.mp (PM_2_05 a _ _) (PM_2_04 b c p)) expLine
+  have l2 : Derives (imp a (imp h p)) :=
+    Derives.mp (Derives.mp (PM_2_05 a _ _) (PM_3_31 c b p)) swap
+  -- Comm, then precompose with ∗2·53.
+  have comm := Derives.mp (PM_2_04 a h p) l2
+  have pre := Derives.mp (PM_2_06 (disj q r) a p) (PM_2_53 q r)
+  exact Derives.mp (Derives.mp (PM_2_05 h _ _) pre) comm
 
 /-- Vol. I, ∗3·45 (Fact), p. 119. Syll at ¬r, Transp, then Id. -/
 theorem Principia.PM_3_45 (p q r : Formula) :
