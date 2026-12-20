@@ -493,7 +493,84 @@ theorem composition_path_example
   obtain ⟨h₁, h₂, h₃, h₄, h₅⟩ := composition_paths_typed ht hx hu hp hv
   exact ⟨ht, h₁, h₂, h₃, h₄, h₅, named_composition_counterexample⟩
 
+private theorem lift_free_iff (w : T) (x : Nat) :
+    liftT w = free x ↔ w = free x := by
+  constructor
+  · intro h
+    cases w with
+    | free => exact h
+    | bound | app | all => cases h
+  · intro h
+    cases h
+    rfl
+
+/-- A substitution fixes its input exactly when any occurrence of the
+    target forces its replacement to be the same free variable. -/
+theorem sub_fixed_iff (x : Nat) (w v : T) :
+    sub x w v = v ↔ (FV x v → w = free x) := by
+  induction v generalizing w with
+  | free z =>
+    by_cases e : z = x
+    · subst z
+      rw [sub, ite_eq_left rfl]
+      exact ⟨fun h _ => h, fun h => h rfl⟩
+    · rw [sub, ite_eq_right e]
+      exact ⟨fun _ h => False.elim (e h), fun _ => rfl⟩
+  | bound => exact ⟨fun _ h => False.elim h, fun _ => rfl⟩
+  | app f a ih jh =>
+    constructor
+    · intro h occ
+      have pair := T.app.inj h
+      exact Or.elim occ ((ih w).mp pair.1) ((jh w).mp pair.2)
+    · intro h
+      exact congrArg₂ app ((ih w).mpr (fun p => h (.inl p)))
+        ((jh w).mpr (fun p => h (.inr p)))
+  | all k t ih =>
+    exact ⟨fun h p => (lift_free_iff w x).mp ((ih (liftT w)).mp (T.all.inj h).2 p),
+      fun h => congrArg (all k) ((ih (liftT w)).mpr
+        (fun p => (lift_free_iff w x).mpr (h p)))⟩
+
+/-- For distinct targets, the only possible discrepancy is at a free y
+    in t, when the inserted v itself contains a free x. -/
+theorem composition_iff (x y : Nat) (u v t : T) (ne : x ≠ y) :
+    sub y v (sub x u t) = sub x (sub y v u) (sub y v t) ↔
+    (FV y t → FV x v → sub y v u = free x) := by
+  induction t generalizing u v with
+  | free z =>
+    by_cases hx : z = x
+    · subst z
+      rw [sub, ite_eq_left rfl, sub, ite_eq_right ne, sub, ite_eq_left rfl]
+      exact ⟨fun _ h => False.elim (ne h), fun _ => rfl⟩
+    by_cases hy : z = y
+    · subst z
+      rw [sub, ite_eq_right hx, sub, ite_eq_left rfl]
+      exact ⟨fun h _ => (sub_fixed_iff x _ v).mp h.symm,
+        fun h => ((sub_fixed_iff x _ v).mpr (h rfl)).symm⟩
+    · rw [sub, ite_eq_right hx, sub, ite_eq_right hy, sub, ite_eq_right hx]
+      exact ⟨fun _ h => False.elim (hy h), fun _ => rfl⟩
+  | bound => exact ⟨fun _ h => False.elim h, fun _ => rfl⟩
+  | app f a ih jh =>
+    constructor
+    · intro h occ
+      have pair := T.app.inj h
+      exact Or.elim occ ((ih u v).mp pair.1) ((jh u v).mp pair.2)
+    · intro h
+      exact congrArg₂ app ((ih u v).mpr (fun p => h (.inl p)))
+        ((jh u v).mpr (fun p => h (.inr p)))
+  | all k t ih =>
+    have step := ih (liftT u) (liftT v)
+    rw [← ren_sub y v u Nat.succ] at step
+    constructor
+    · intro h p q
+      exact (lift_free_iff _ x).mp (step.mp (T.all.inj h).2 p ((fv_ren x Nat.succ v).mpr q))
+    · intro h
+      exact congrArg (all k) (step.mpr (fun p q =>
+        (lift_free_iff _ x).mpr (h p ((fv_ren x Nat.succ v).mp q))))
+
 end M2
+
+#print axioms M2.sub_fixed_iff
+#print axioms M2.composition_iff
 
 #print axioms M2.named_preserves_typing
 #print axioms M2.composition_paths_typed
