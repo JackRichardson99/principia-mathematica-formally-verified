@@ -325,14 +325,14 @@ theorem Principia.substIdentity (a : Formula) : substF var a = a := by
   induction a with
   | var _ => rfl
   | neg _ ih => exact congrArg neg ih
-  | disj _ _ hl hr => exact congrArg₂ disj hl hr
+  | disj _ _ hl hr => exact (congrArg (fun x => disj x _) hl).trans (congrArg (disj _) hr)
 
 theorem Principia.substComposition (σ τ : Nat → Formula) (a : Formula) :
     substF τ (substF σ a) = substF (fun i => substF τ (σ i)) a := by
   induction a with
   | var _ => rfl
   | neg _ ih => exact congrArg neg ih
-  | disj _ _ hl hr => exact congrArg₂ disj hl hr
+  | disj _ _ hl hr => exact (congrArg (fun x => disj x _) hl).trans (congrArg (disj _) hr)
 
 theorem Principia.substSwap :
     substF (fun i => if i = 0 then var 1 else var 0)
