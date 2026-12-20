@@ -1630,8 +1630,9 @@ theorem Principia.PM_5_44 (p q r : Formula) :
   let c := imp p (PM_3_01 q r)
   have split := PM_4_76 p q r
   have fwd := mpe (PM_5_3 h b c) (mp_of split)
-  have cb : Derives (imp c b) := syll (mpr_of split) (PM_3_27 h b)
-  have back := fact (PM_2_08 h) cb
+  -- Project C first. The reverse of ∗4·76 already returns both factors.
+  have back : Derives (imp (PM_3_01 h c) (PM_3_01 h b)) :=
+    syll (PM_3_27 h c) (mpr_of split)
   exact Derives.mp (mpr_of (PM_5_32 h b c)) (eqv fwd back)
 
 /-- Vol. I, ∗5·5, p. 130. Ass (∗3·35) exported by ∗3·3 gives p ⊃ ((p ⊃ q) ⊃ q); ∗2·02 gives

@@ -60,7 +60,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗5·4 | 130 |  | `⊢:. p .⊃. p⊃q :≡. p⊃q` | ∗2·02, ∗2·43, ∗3·03 | ∗2·02, ∗2·43 | Cited |
 | ∗5·41 | 130 |  | `⊢:. p⊃q .⊃. p⊃r :≡: p .⊃. q⊃r` | ∗2·77, ∗2·86, ∗3·03 | ∗2·77, ∗2·86 | Cited |
 | ∗5·42 | 130 |  | `⊢:: p .⊃. q⊃r :≡:. p .⊃: q .⊃. p.r` | ∗3·03, ∗3·26, ∗4·21, ∗4·22, ∗4·87, ∗5·3 | ∗4·87, ∗5·3 | Expanded (project the first link of ∗4·87 twice by ∗3·26) |
-| ∗5·44 | 130 |  | `⊢:: p⊃q .⊃:. p⊃r .≡: p .⊃. q.r` | ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·27, ∗3·47, ∗4·76, ∗5·3, ∗5·32 | ∗4·76, ∗5·3, ∗5·32 | Expanded (projection and Fact for the converse) |
+| ∗5·44 | 130 |  | `⊢:: p⊃q .⊃:. p⊃r .≡: p .⊃. q.r` | ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗4·76, ∗5·3, ∗5·32 | ∗4·76, ∗5·3, ∗5·32 | Expanded (project C before reversing ∗4·76) |
 | ∗5·5 | 130 |  | `⊢:. p .⊃: p⊃q .≡. q` | ∗2·02, ∗3·03, ∗3·3, ∗3·35, ∗3·43 | ∗2·02, ∗3·3, ∗3·35 | Cited |
 | ∗5·501 | 130 |  | `⊢:. p .⊃: q .≡. p≡q` | ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·3, ∗3·35, ∗3·43, ∗3·47, ∗5·1 | ∗3·3, ∗3·35, ∗5·1 | Expanded (Simp before ∗3·35) |
 | ∗5·53 | 130 |  | `⊢:. p∨q∨r .⊃. s :≡: p⊃s . q⊃s . r⊃s` | ∗3·03, ∗3·26, ∗3·27, ∗3·47, ∗4·2, ∗4·21, ∗4·22, ∗4·77 | ∗4·77 | Expanded (replacement inside the product spelled out) |
@@ -83,7 +83,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 
 **∗5·44 and ∗5·54 on [p. 130](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/152).** Both brackets list citations without intermediate lines. These are proposed expansions.
 
-- For ∗5·44 let H = p ⊃ q, B = p ⊃ r and C = p ⊃ q.r. By ∗4·76, H.B ≡ C. Applying ∗5·3 to the forward direction gives H.B ⊃ H.C. The reverse direction of ∗4·76 followed by projection gives C ⊃ B. Fact with Id preserves H. Now ∗5·32 backwards gives H ⊃ (B ≡ C).
+- For ∗5·44 let H = p ⊃ q, B = p ⊃ r and C = p ⊃ q.r. By ∗4·76, H.B ≡ C. Applying ∗5·3 to the forward direction gives H.B ⊃ H.C. For the converse, ∗3·27 gives H.C ⊃ C and ∗4·76 backwards gives C ⊃ H.B. Syll composes these without a separate use of Fact or Id. Now ∗5·32 backwards gives H ⊃ (B ≡ C).
 - For ∗5·54 let M = p.q and A = (M ≡ p). Symmetry after ∗4·73 gives q ⊃ A. Commuting M, adding q and reversing ∗4·44 gives M ⊃ q. Transposing both implications gives ∼A ⊃ ∼q and ∼q ⊃ ∼M. Under ∼A use ∗5·1 on ∼M and ∼q, then ∗4·11 backwards to get M ≡ q. Finally ∗2·54 yields the disjunction. The index reference ∗2·03 is preserved separately. Lean uses ∗2·16 for ordinary contraposition.
 
 **∗5·36 on [p. 130](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/152).** The bracket gives Ass and ∗4·38. One possible expansion puts H = (p ≡ q), A = p.H and B = q.H. Under H, combine H with H ≡ H by ∗4·2 and Comp. Then ∗4·38 gives A ≡ B under H. Since A supplies H, it supplies A ⊃ B. Ass applied to A.(A ⊃ B) yields B. The reverse direction uses B to supply H. All intermediate steps are supplied for review.
