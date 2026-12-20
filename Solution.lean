@@ -1751,13 +1751,18 @@ theorem Principia.PM_5_71 (p q r : Formula) :
     syll (comp (lift (PM_4_31 a b)) elimB) (PM_4_22 _ _ _)
   exact syll (comp (lift line1) line2) (PM_4_22 _ _ _)
 
-/-- Vol. I, ∗5·74, p. 131. ∗4·76 splits the left side, ∗5·41 converts each factor, ∗4·38
-    combines, ∗4·22 chains. -/
+/-- Vol. I, ∗5·74, p. 131. Read (1) in the printed direction, combine
+    by ∗4·38 and chain with ∗4·76. Turn the complete chain once. -/
 theorem Principia.PM_5_74 (p q r : Formula) :
-    Derives (PM_4_01 (imp p (PM_4_01 q r)) (PM_4_01 (imp p q) (imp p r))) :=
-  etrans (esymm (PM_4_76 p (imp q r) (imp r q)))
-    (Derives.mp (PM_4_38 _ _ _ _)
-      (PM_3_03 _ _ (esymm (PM_5_41 p q r)) (esymm (PM_5_41 p r q))))
+    Derives (PM_4_01 (imp p (PM_4_01 q r)) (PM_4_01 (imp p q) (imp p r))) := by
+  have line1 := PM_3_03 _ _ (PM_5_41 p q r) (PM_5_41 p r q)
+  have paired : Derives (PM_4_01 (PM_4_01 (imp p q) (imp p r))
+      (PM_3_01 (imp p (imp q r)) (imp p (imp r q)))) :=
+    Derives.mp (PM_4_38 _ _ _ _) line1
+  have printedDirection : Derives (PM_4_01 (PM_4_01 (imp p q) (imp p r))
+      (imp p (PM_4_01 q r))) :=
+    etrans paired (PM_4_76 p (imp q r) (imp r q))
+  exact esymm printedDirection
 
 /-- Vol. I, ∗5·75, p. 131. The four displayed steps under Hp. -/
 theorem Principia.PM_5_75 (p q r : Formula) :
