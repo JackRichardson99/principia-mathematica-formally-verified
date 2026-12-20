@@ -771,6 +771,69 @@ def boundTypes : Lexical → Ctx
 
 def binderNames (l : Lexical) := l.map Prod.fst
 
+/-- Validate the entire free signature before inspecting a term. The
+    lexical stack itself permits repeated names. -/
+def readFree (ds : Lexical) : Option Ctx :=
+  if (binderNames ds).Nodup then some (fun x => lookupName (fun _ => none) x ds)
+  else none
+
+theorem free_decl_reject (ds : Lexical) :
+    readFree ds = none ↔ ¬ (binderNames ds).Nodup := by
+  unfold readFree
+  split
+  · rename_i ok
+    exact ⟨(fun h => by cases h), fun bad => False.elim (bad ok)⟩
+  · rename_i bad
+    exact ⟨fun _ => bad, fun _ => rfl⟩
+
+private theorem name_of_entry {ds : Lexical} {x : Nat} {a : Ty}
+    (h : (x,a) ∈ ds) : x ∈ binderNames ds := by
+  induction h with
+  | head => exact .head _
+  | tail _ _ ih => exact .tail _ ih
+
+theorem free_decl_lookup {ds : Lexical} {g : Ctx} {x : Nat} {a : Ty}
+    (ok : readFree ds = some g) : g x = some a ↔ (x,a) ∈ ds := by
+  unfold readFree at ok
+  split at ok
+  · rename_i unique
+    cases ok
+    change lookupName (fun _ => none) x ds = some a ↔ (x,a) ∈ ds
+    induction ds with
+    | nil => exact ⟨(fun h => by cases h), fun h => by cases h⟩
+    | cons head rest ih =>
+      obtain ⟨y,b⟩ := head
+      change List.Pairwise (· ≠ ·) (y :: binderNames rest) at unique
+      cases unique with
+      | cons fresh tail =>
+        change (if x = y then some b else lookupName (fun _ => none) x rest) = some a ↔ _
+        split
+        · rename_i e
+          subst y
+          constructor
+          · intro h
+            cases h
+            exact .head _
+          · intro h
+            cases h with
+            | head => rfl
+            | tail _ hm => exact False.elim (fresh x (name_of_entry hm) rfl)
+        · rename_i ne
+          constructor
+          · intro h
+            exact .tail _ ((ih tail).mp h)
+          · intro h
+            cases h with
+            | head => exact False.elim (ne rfl)
+            | tail _ hm => exact (ih tail).mpr hm
+  · cases ok
+
+theorem free_decl_examples :
+    readFree [(0,.ind),(1,.prop),(0,.ind)] = none ∧
+    readFree [(0,.ind),(0,.prop)] = none ∧
+    lookupName (fun _ => none) 0 [(0,.ind),(0,.prop)] = some .ind :=
+  ⟨rfl, rfl, rfl⟩
+
 /-- Direct named typing. None of the constructors refers to indices. -/
 inductive NamedHas (g : Ctx) : Lexical → N → Ty → Prop where
   | var {l x a} : lookupName g x l = some a → NamedHas g l (.var x) a
@@ -854,6 +917,16 @@ theorem named_sub_typed {l : Lexical} {s v : N}
     (named_preserves_typing ((resolve_typing G l s a).mp hs) hx
       ((resolve_typing G l v b).mp hv))
 
+/-- The substitution target is checked in the accepted free declarations
+    even if a binder of another type shadows it in the term. -/
+theorem free_decl_sub {ds l : Lexical} {s v : N}
+    (ok : readFree ds = some G) (hs : NamedHas G l s a)
+    (entry : (x,b) ∈ ds) (hv : NamedHas G l v b) :
+    NamedHas G l (namedSub (binderNames l) x v s) a :=
+  named_sub_typed hs ((free_decl_lookup ok).mpr entry) hv
+
+#print axioms free_decl_sub
+
 /-- Match test_nearest_binder_controls_replacement_type. The nearest z
     has type individual. Reversing the two entries makes z a predicate.
     The quantifier inside t must not capture the replacement. -/
@@ -928,3 +1001,7 @@ end M2
 #print axioms M2.resolve_ren
 #print axioms M2.ceiling_ge
 #print axioms M2.fv_ren
+
+#print axioms M2.free_decl_reject
+#print axioms M2.free_decl_lookup
+#print axioms M2.free_decl_examples

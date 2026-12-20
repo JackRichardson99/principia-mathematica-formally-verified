@@ -75,6 +75,17 @@ class ContextTests(unittest.TestCase):
             with self.subTest(free=free, scope=scope), self.assertRaises(TypeError):
                 checked(PX, "x", "y", free, scope)
 
+    def test_unused_duplicate_before_shadowing(self):
+        # z occurs in neither P(x) nor y. The repeated lexical declaration
+        # is legal even when there is a free z of a different type.
+        scope = (("z", IND), ("z", PRED))
+        free = (("z", PRED),) + FREE
+        self.assertEqual(checked(PX, "x", "y", free, scope), ("app", "P", "y"))
+        for ty in (PRED, IND):
+            with self.subTest(ty=ty), self.assertRaisesRegex(
+                    TypeError, "duplicate free declaration"):
+                checked(PX, "x", "y", free + (("z", ty),), scope)
+
     def test_invalid_terms_and_replacements(self):
         for term, target, value in [
                 (PX, "z", "x"), (PX, "x", "z"), (PX, "x", "P"),
