@@ -97,6 +97,11 @@ misread that way. The Wikisource scan copy also carries hand corrections
 - E-003 *3.03 Dem. cites `(*3·03)` for `(*3·01)`: **genuine 1910 print
   error, confirmed on the page image** (p.116, Dem. step (3):
   `⊢.(2).(*3·03).⊃…`; compare `(*3·01)` in *3.1/*3.11 on the same page).
+  **Second-edition correction confirmed.** Volume I, printed p. 111
+  (PDF p. 156 in the project copy), Dem. (3), reads `⊢.(2).(*3·01).⊃…`.
+  The page image supplied by the project lead confirms that line (3)
+  abbreviates the negated disjunction in (2) by the logical product.
+  Retain the 1910 reading in transcription and use ∗3·01 in the proof.
   PM-MATS deps correctly use *3.01. Not in the printed Errata. (Gutenberg's
   Dem. additionally garbles φ/ψ to ψ throughout — its own slip.)
 - E-004 *3.34 bracket `Syll.Imp]`: **Wikisource transcription error.**
