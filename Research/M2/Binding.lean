@@ -657,7 +657,47 @@ theorem named_repeated_target_iff (scope : List Nat) (x : Nat) (u v t : N) :
   simp only [named_indexed_agreement]
   exact repeated_target_iff x _ _ _
 
+/-- Two partial applications of the same binary relation have the
+    predicate type expected by P. Repeating P as target still allows
+    different results, even under a well-typed shadowing quantifier.
+    Names: x = 0, P = 1, a = 2, R = 3. -/
+theorem repeated_predicate_typed
+    (hx : G 0 = some Ty.ind) (hp : G 1 = some (.arr .ind .prop))
+    (hr : G 3 = some (.arr .ind (.arr .ind .prop)))
+    (ha : B 0 = some Ty.ind) :
+    let t := N.quant 2 Ty.ind (.ap (.var 1) (.var 2))
+    let u := N.ap (.var 3) (.var 2)
+    let v := N.ap (.var 3) (.var 0)
+    let e := env [2]
+    let l := namedSub [2] 1 v (namedSub [2] 1 u t)
+    let r := namedSub [2] 1 (namedSub [2] 1 v u) (namedSub [2] 1 v t)
+    Has G B (resolve e t) .prop ∧
+    Has G B (resolve e u) (.arr .ind .prop) ∧
+    Has G B (resolve e v) (.arr .ind .prop) ∧
+    Has G B (resolve e l) .prop ∧ Has G B (resolve e r) .prop ∧
+    resolve e l ≠ resolve e r := by
+  intro t u v e l r
+  have localA : Has G (push Ty.ind B) (bound 0) Ty.ind := Has.idx rfl
+  have outerA : Has G B (bound 0) Ty.ind := Has.idx ha
+  have ht : Has G B (resolve (env [2]) t) .prop :=
+    Has.quant (Has.ap (Has.var hp) localA)
+  have hu : Has G B (resolve (env [2]) u) (.arr .ind .prop) :=
+    Has.ap (Has.var hr) outerA
+  have hv : Has G B (resolve (env [2]) v) (.arr .ind .prop) :=
+    Has.ap (Has.var hr) (Has.var hx)
+  obtain ⟨_, _, _, hl, hr'⟩ := composition_paths_typed ht hp hu hp hv
+  refine ⟨ht, hu, hv, hl, hr', ?_⟩
+  change resolve (env [2]) (namedSub [2] 1 v (namedSub [2] 1 u t)) ≠
+    resolve (env [2]) (namedSub [2] 1 (namedSub [2] 1 v u) (namedSub [2] 1 v t))
+  simp only [named_indexed_agreement]
+  change T.all Ty.ind (app (app (free 3) (bound 1)) (bound 0)) ≠
+    T.all Ty.ind (app (app (free 3) (free 0)) (bound 0))
+  intro bad
+  cases bad
+
 end M2
+
+#print axioms M2.repeated_predicate_typed
 
 #print axioms M2.sub_values_iff
 #print axioms M2.sub_twice
