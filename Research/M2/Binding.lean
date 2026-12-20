@@ -393,7 +393,58 @@ theorem fv_subst (x y : Nat) (u t : T) :
   | all a t ih =>
     exact (ih (liftT u)).trans (or_congr Iff.rfl (and_congr Iff.rfl (fv_ren y Nat.succ u)))
 
+/-- Composition up to equality after resolving binders. Freshness concerns
+    free occurrences in the enclosing scope, not every written name. -/
+theorem named_composition (scope : List Nat) (x y : Nat) (u v t : N)
+    (ne : x ≠ y) (fresh : ¬ FV x (resolve (env scope) v)) :
+    resolve (env scope) (namedSub scope y v (namedSub scope x u t)) =
+    resolve (env scope) (namedSub scope x (namedSub scope y v u)
+      (namedSub scope y v t)) := by
+  simp only [named_indexed_agreement]
+  exact subst_composition x y _ _ _ ne fresh
+
+/-- The partial-relation counterexample in test_composition.py.
+    x = 0, P = 1, enclosing a = 2, R = 3. The inner a shadows the outer a.
+    Reversing the order also replaces the x introduced by R x. -/
+theorem named_composition_counterexample :
+    let t := N.quant 2 Ty.ind (.ap (.var 1) (.var 0))
+    let u := N.var 2
+    let v := N.ap (.var 3) (.var 0)
+    resolve (env [2]) (namedSub [2] 1 v (namedSub [2] 0 u t)) ≠
+    resolve (env [2]) (namedSub [2] 0 (namedSub [2] 1 v u)
+      (namedSub [2] 1 v t)) := by
+  dsimp only
+  simp only [named_indexed_agreement]
+  change T.all Ty.ind (app (app (free 3) (free 0)) (bound 1)) ≠
+    T.all Ty.ind (app (app (free 3) (bound 1)) (bound 1))
+  intro h
+  cases h
+
+/-- Both unequal outputs are propositions in the same contexts. The outer
+    individual is at index zero before crossing the inner quantifier. -/
+theorem composition_outputs_typed
+    (hx : G 0 = some Ty.ind)
+    (hr : G 3 = some (.arr .ind (.arr .ind .prop)))
+    (ha : B 0 = some Ty.ind) :
+    let t := N.quant 2 Ty.ind (.ap (.var 1) (.var 0))
+    let u := N.var 2
+    let v := N.ap (.var 3) (.var 0)
+    Has G B (resolve (env [2]) (namedSub [2] 1 v (namedSub [2] 0 u t))) .prop ∧
+    Has G B (resolve (env [2]) (namedSub [2] 0 (namedSub [2] 1 v u)
+      (namedSub [2] 1 v t))) .prop := by
+  dsimp only
+  simp only [named_indexed_agreement]
+  have outer : Has G (push Ty.ind B) (bound 1) Ty.ind := Has.idx ha
+  have rel : Has G (push Ty.ind B) (free 3) (.arr .ind (.arr .ind .prop)) := Has.var hr
+  exact ⟨Has.quant (Has.ap (Has.ap rel (Has.var hx)) outer),
+         Has.quant (Has.ap (Has.ap rel outer) outer)⟩
+
 end M2
+
+#print axioms M2.composition_outputs_typed
+
+#print axioms M2.named_composition
+#print axioms M2.named_composition_counterexample
 
 #print axioms M2.subst_identity
 #print axioms M2.subst_absent
