@@ -11,13 +11,19 @@ PRED = (IND, "prop")
 ENV = {"x": IND, "y": IND, "P": PRED, "R": (IND, PRED)}
 
 
+def valid_type(ty):
+    return (ty in (IND, "prop") or
+            (isinstance(ty, tuple) and len(ty) == 2 and
+             all(valid_type(part) for part in ty)))
+
+
 def check(term, stack=()):
     match term:
         case str(name):
             return ENV[name]
-        case int(i) if 0 <= i < len(stack):
+        case int(i) if type(i) is int and 0 <= i < len(stack):
             return stack[i]
-        case ("all", ty, body) if check(body, (ty,) + stack) == "prop":
+        case ("all", ty, body) if valid_type(ty) and check(body, (ty,) + stack) == "prop":
             return "prop"
         case ("app", f, arg):
             fn = check(f, stack)
@@ -46,7 +52,7 @@ def substitute(term, name, replacement, stack=()):
             return atom
 
         def lift(a, cutoff):
-            return a + depth if isinstance(a, int) and a >= cutoff else a
+            return a + depth if type(a) is int and a >= cutoff else a
 
         return walk(replacement, 0, lift)
 
@@ -81,6 +87,14 @@ class Substitution(unittest.TestCase):
                                 ("x", "x", -1)]:
             with self.subTest(arg=arg), self.assertRaises(TypeError):
                 substitute(term, name, arg)
+
+    def test_reject_invalid_binder_types_and_boolean_indices(self):
+        for ty in ["bogus", (IND,), (IND, "bogus")]:
+            with self.subTest(ty=ty), self.assertRaises(TypeError):
+                check(("all", ty, ("app", "P", "x")))
+        for index in [False, True]:
+            with self.subTest(index=index), self.assertRaises(TypeError):
+                check(index, (IND, IND))
 
     def test_reject_bad_scope_and_application(self):
         for term in [("all", IND, 0), ("all", IND, ("app", "P", 1)),

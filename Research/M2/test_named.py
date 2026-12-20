@@ -31,7 +31,14 @@ def names(t):
     raise ValueError(t)
 
 
-def named_subst(t, target, value):
+def named_subst(t, target, value, *, scope):
+    """Substitute a free name relative to the enclosing lexical scope."""
+    if target in scope:
+        return t
+    return _subst(t, target, value)
+
+
+def _subst(t, target, value):
     match t:
         case ("all", var, ty, body):
             if var == target:
@@ -42,12 +49,12 @@ def named_subst(t, target, value):
                 fresh = var + "'"
                 while fresh in used:
                     fresh += "'"
-                body = named_subst(body, var, fresh)
+                body = _subst(body, var, fresh)
                 var = fresh
-            return ("all", var, ty, named_subst(body, target, value))
+            return ("all", var, ty, _subst(body, target, value))
         case ("app", f, a):
-            return ("app", named_subst(f, target, value),
-                    named_subst(a, target, value))
+            return ("app", _subst(f, target, value),
+                    _subst(a, target, value))
         case str():
             return value if t == target else t
     raise ValueError(t)
@@ -58,9 +65,14 @@ class NamedComparison(unittest.TestCase):
         stack = (IND,) * len(scope)
         expected = substitute(indexed(term, scope), target,
                               indexed(value, scope), stack)
-        actual = indexed(named_subst(term, target, value), scope)
+        actual = indexed(named_subst(term, target, value, scope=scope), scope)
         self.assertEqual(actual, expected)
         self.assertEqual(check(actual, stack), "prop")
+
+    def test_target_bound_outside_fragment(self):
+        term = ("app", "P", "x")
+        self.compare(term, "x", "y", ("x",))
+        self.assertEqual(named_subst(term, "x", "y", scope=("x",)), term)
 
     def test_free_and_enclosing_y(self):
         for scope in [(), ("y",)]:
@@ -76,12 +88,16 @@ class NamedComparison(unittest.TestCase):
         self.compare(("all", "y", IND, body), "x", "y", ("y'",))
 
     def test_shadowing_and_freshness(self):
-        for outer, inner, arg, scope in product(
-                ("x", "y", "y'"), ("x", "y", "y'"), ("x", "y"), ((), ("y",))):
-            with self.subTest(outer=outer, inner=inner, arg=arg, scope=scope):
-                body = ("app", ("app", "R", "x"), arg)
-                self.compare(("all", outer, IND, ("all", inner, IND, body)),
-                             "x", "y", scope)
+        scopes = [(), ("x",), ("y",), ("x", "y"), ("y", "x"),
+                  ("x", "x"), ("y'", "x"), ("y'", "y")]
+        binders = ("x", "y", "y'")
+        variables = ("x", "y")
+        for scope, outer, inner, left, right, target, value in product(
+                scopes, binders, binders, variables, variables, variables, variables):
+            body = ("app", ("app", "R", left), right)
+            term = ("all", outer, IND, ("all", inner, IND, body))
+            with self.subTest(term=term, target=target, value=value, scope=scope):
+                self.compare(term, target, value, scope)
 
 
 if __name__ == "__main__":
