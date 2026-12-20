@@ -26,7 +26,12 @@ jobs:
       - name: Check M2 substitution
         run: |
           python3 -m unittest discover -s Research/M2
-          lake env lean Research/M2/Binding.lean
+          set -o pipefail
+          lake env lean Research/M2/Binding.lean | tee "$RUNNER_TEMP/m2.log"
+          for decl in subst_identity subst_absent subst_composition subst_preserves_typing \
+                      subst_preserves_scope named_indexed_agreement fv_subst; do
+            grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
+          done
       - name: Verify detachment and reject a changed conclusion
         run: bash verify.sh
       - name: Check the Bernays ∗1·5 research proof

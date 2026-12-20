@@ -54,14 +54,15 @@ theorem ren_sub (x : Nat) (u t : T) (r : Nat → Nat) :
   induction t generalizing r u with
   | free y =>
     by_cases h : y = x
-    · rw [sub, ite_eq_left h, ren r (free y), sub, ite_eq_left h]
+    · rw [sub, ite_eq_left h, ren, sub, ite_eq_left h]
     · rw [sub, ite_eq_right h, ren, sub, ite_eq_right h]
   | bound => rfl
   | app f a ih jh => exact congrArg₂ app (ih u r) (jh u r)
   | all a t ih =>
     have e : ren (up r) (liftT u) = liftT (ren r u) :=
       square u (up r) Nat.succ Nat.succ r (fun _ => rfl)
-    simp only [sub, ren, ih, e]
+    apply congrArg (all a)
+    exact (ih (liftT u) (up r)).trans (congrArg (fun w => sub x w (ren (up r) t)) e)
 
 def FV (x : Nat) : T → Prop
   | free y => y = x
@@ -100,11 +101,11 @@ theorem subst_composition (x y : Nat) (u v t : T) (ne : x ≠ y) (fresh : ¬ FV 
   | free z =>
     by_cases hx : z = x
     · subst z
-      rw [sub, ite_eq_left rfl, sub y v (free x), ite_eq_right ne, sub x _ (free x), ite_eq_left rfl]
+      rw [sub, ite_eq_left rfl, sub, ite_eq_right ne, sub, ite_eq_left rfl]
     by_cases hy : z = y
-    · rw [sub, ite_eq_right hx, sub y v (free z), ite_eq_left hy]
+    · rw [sub, ite_eq_right hx, sub, ite_eq_left hy]
       exact (subst_absent x _ v fresh).symm
-    · rw [sub, ite_eq_right hx, sub y v (free z), ite_eq_right hy, sub, ite_eq_right hx]
+    · rw [sub, ite_eq_right hx, sub, ite_eq_right hy, sub, ite_eq_right hx]
   | bound => rfl
   | app f a ih jh => exact congrArg₂ app (ih u v fresh) (jh u v fresh)
   | all a t ih =>
@@ -280,10 +281,14 @@ theorem replace_correct (s : N) (σ : Nat → N) (e d : Env) (x : Nat) (v : T)
     apply ih (fun i => if i = y then .var z else σ i) (extend e y) (extend d z) (liftT v)
     intro i p
     by_cases eq : i = y
-    · rw [ite_eq_left eq, extend e, ite_eq_left eq]
+    · rw [ite_eq_left eq]
+      change extend d z z = sub x (liftT v) (extend e y i)
+      have hi : extend e y i = bound 0 := ite_eq_left eq
+      rw [hi]
       change (if z = z then bound 0 else liftT (d z)) = bound 0
       exact ite_eq_left rfl
-    · rw [ite_eq_right eq, extend e, ite_eq_right eq]
+    · have hi : extend e y i = liftT (e i) := ite_eq_right eq
+      rw [ite_eq_right eq, hi]
       exact (fresh_lift σ s i p d).trans
         ((congrArg liftT (h i p)).trans (ren_sub x v (e i) Nat.succ))
 
@@ -344,6 +349,43 @@ theorem named_indexed_agreement (scope : List Nat) (x : Nat) (v s : N) :
       · rw [hi]; rfl
       · rw [hi, sub, ite_eq_right h]
 
+/-- Exact free-name accounting, including replacements that mention x. -/
+theorem fv_subst (x y : Nat) (u t : T) :
+    FV y (sub x u t) ↔ (FV y t ∧ y ≠ x) ∨ (FV x t ∧ FV y u) := by
+  induction t generalizing u with
+  | free z =>
+    by_cases h : z = x
+    · subst z
+      rw [sub, ite_eq_left rfl]
+      constructor
+      · exact fun p => .inr ⟨rfl, p⟩
+      · rintro (⟨e, ne⟩ | ⟨_, p⟩)
+        · exact False.elim (ne (Eq.symm (show x = y from e)))
+        · exact p
+    · rw [sub, ite_eq_right h]
+      constructor
+      · exact fun e => .inl ⟨e, fun k => h ((show z = y from e).trans k)⟩
+      · rintro (⟨e, _⟩ | ⟨e, _⟩)
+        · exact e
+        · exact False.elim (h e)
+  | bound i =>
+    constructor
+    · exact fun h => False.elim h
+    · exact fun h => h.elim And.left And.left
+  | app f a ih jh =>
+    refine (or_congr (ih u) (jh u)).trans ?_
+    constructor
+    · rintro ((⟨p, k⟩ | ⟨p, k⟩) | (⟨p, k⟩ | ⟨p, k⟩))
+      · exact .inl ⟨.inl p, k⟩
+      · exact .inr ⟨.inl p, k⟩
+      · exact .inl ⟨.inr p, k⟩
+      · exact .inr ⟨.inr p, k⟩
+    · rintro (⟨p, k⟩ | ⟨p, k⟩)
+      · exact Or.elim p (fun q => .inl (.inl ⟨q, k⟩)) (fun q => .inr (.inl ⟨q, k⟩))
+      · exact Or.elim p (fun q => .inl (.inr ⟨q, k⟩)) (fun q => .inr (.inr ⟨q, k⟩))
+  | all a t ih =>
+    exact (ih (liftT u)).trans (or_congr Iff.rfl (and_congr Iff.rfl (fv_ren y Nat.succ u)))
+
 end M2
 
 #print axioms M2.subst_identity
@@ -352,3 +394,13 @@ end M2
 #print axioms M2.subst_preserves_typing
 #print axioms M2.subst_preserves_scope
 #print axioms M2.named_indexed_agreement
+#print axioms M2.fv_subst
+#print axioms M2.ren_sub
+#print axioms M2.square
+#print axioms M2.env_lookup
+#print axioms M2.fresh_lift
+#print axioms M2.replace_correct
+#print axioms M2.namedSub
+#print axioms M2.resolve_ren
+#print axioms M2.ceiling_ge
+#print axioms M2.fv_ren
