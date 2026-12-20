@@ -1053,8 +1053,8 @@ theorem traced_result (hf : G 0 = some (.arr .ind .prop)) (hg : G 1 = some (.arr
   have r7 := step_ready a2 i.1 i.2
   have r6 := step_ready a3 r7.1 r7.2
   have r5 := step_ready a4 r6.1 r6.2
-  have body : BodyAt G .ind (ex (ex (disj (shift lhs) (impliesF (phi 2) (psi 0))))) :=
-    step_ready a5 r5.1 r5.2
+  have r4 : Ready G s4 := step_ready a5 r5.1 r5.2
+  have body : BodyAt G .ind (ex (ex (disj (shift lhs) (impliesF (phi 2) (psi 0))))) := r4
   have bx : BodyAt G .ind bodyX := pm915_open body (Has.var hy) True.intro
   have bz : BodyAt G .ind bodyZ := pm915_open bx (Has.var hy) True.intro
   have start : Ready G (impliesF atY atY) := pm915_open bz (Has.var hy) True.intro
