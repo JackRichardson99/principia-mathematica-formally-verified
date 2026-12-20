@@ -47,7 +47,7 @@ The context condition is an implementation proposal for the arbitrariness requir
 - **Proof level.** On [p. 135](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/157) the authors distinguish iterating a step for any assigned number of apparent variables from appealing to induction at that stage. Lean's structural induction establishes facts about our syntax. It earns no numbered PM theorem credit.
 - **Implementation.** [The checked revision](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50579046420) proves agreement of two Lean operations for arbitrary finite scopes. The named Lean operation systematically freshens binders during replacement. The Python experiment freshens selectively. Its tests are separate evidence. The agreement theorem assumes a resolved lexical structure and does not verify an edition parser.
 
-## 4. Next proof obligations and review criteria
+## 4. Scope of the reconstruction and review criteria
 
 1. **Closing and opening.** Define abstraction of a free identifier under existing binders and instantiation of the new binder. Prove typing, scope preservation and an opening-after-closing law. Include a test with an enclosing reference, an intervening binder and a shadowed spelling.
 2. **Expansion.** Represent both quantifiers and the connectives of ∗9·01–08. Check the two disjunction orders above, retention of independent parameters and correct shifts under nested binders. Keep a source locator for each expansion.
@@ -55,3 +55,21 @@ The context condition is an implementation proposal for the arbitrariness requir
 4. **Independent review.** Recheck dots and binder order against the page images on pp. 135–136 and the rule wording on pp. 137–138. Compare the proposed restrictions with ∗10 and the subsequent account of orders before extending the representation to ramified functions.
 
 **Disposition.** The binding experiment supports a lexical account of resolved occurrences. Historical adequacy remains conditional on expansion, significance and assertion. No merge, final encoding choice or change to the Section A ledger follows from this assessment.
+
+## 5. Lean implementation and limits
+
+[SectionB.lean](SectionB.lean) imports [Binding.lean](Binding.lean). The earlier M2c assessment describes the starting point. The new layer `F` adds negation, disjunction and two distinct quantifiers over embedded terms. It assumes grouping and reference resolution are already supplied. All results concern syntax in a simple type system.
+
+| Source or obligation | Implementation | Check |
+|---|---|---|
+| Binding under arbitrary nesting | `abstractF` closes a free name and shifts older references. `instantiateF` replaces index zero and lowers older references. | `open_close` recovers the original formula when reopened with the same name. `close_names` removes exactly that parameter. Both actions preserve typing and scope with the appropriate change of context. |
+| [∗9·01–02, p. 135](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/157) | `d01`, `d02` exchange the quantifiers under negation. | ∗9·011 and ∗9·021 are spelling conventions for the same input trees. |
+| [∗9·03–06, p. 135](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/157) | `d03`–`d06` shift the companion under the binder while retaining operand order. | The companion is restricted to binder-free syntax, including its embedded terms. This conservative restriction implements the elementary case. |
+| [∗9·07–08, p. 135](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/157) and [continuation, p. 136](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/158) | `d07`, `d08` put the universal outside the existential. | The universal reference moves to index 1. The existential reference stays at 0. Previously enclosing references shift over the inserted binder. Both orders have concrete regression examples. |
+| [∗9·13, pp. 137](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/159)–[138](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/160) | `Assert.pm913` requires a derivation, declared type, real occurrence and independence from all open hypotheses. | `assertion_ready` proves every assertion is typed and scoped. `typing_insufficient` rules out the converse in this fragment. `instance_only` blocks universal closure of the selected instance. `independent_example` demonstrates an admissible uniform inference. |
+
+`Expands` records one directed step. `expansion_unique` proves that two steps from the same input have the same output. `expand_ty`, `expand_scope` and `expand_names` prove preservation of typing, scope and the exact set of free names. This is a partial relation. It does not normalize arbitrary formulas or assert semantic equivalence in every domain.
+
+`Assert` has only hypothesis, left addition and the proposed generalization rule. Left addition supplies an example with an independent assumption. The judgement does not establish the full transfer of Section A to higher types. The stronger non-derivability examples are relative to these constructors. The independence guard on ∗9·13 applies to the entire supplied context, even unused assumptions. Narrow the context explicitly before invoking the rule if necessary.
+
+CI compiles both modules, runs the Python regressions and requires axiom-free reports for the named results. This establishes syntactic obligations. The historical rule is a constructor, not a theorem derived from substitution. Semantic soundness, independent image collation, ramification and comparison with ∗10 remain separate questions. No numbered theorem credit is assigned.

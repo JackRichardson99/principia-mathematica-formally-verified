@@ -416,7 +416,7 @@ theorem instance_only (hx : G x = some Ty.prop) :
       exact (close_names x y w).mpr ⟨ih, ne⟩
   refine ⟨.hyp rfl ha, ?_⟩
   intro h
-  exact ((close_names x x (.atom (free x))).mp (noGen _ h)).2 rfl
+  exact ((close_names x x (.atom (free x))).mp (noGen (generalizeF x Ty.prop (.atom (free x))) h)).2 rfl
 
 -- Executable-by-reduction regressions: #0 is local, #1 is ambient.
 example : abstractF 7 (.bind exist .ind (.atom (app (app (free 7) (bound 0)) (bound 1)))) =
@@ -436,6 +436,32 @@ example : Expands
       (.disj (.atom (app (free 4) (bound 1))) (.atom (app (bound 2) (bound 0)))))) :=
   .d07
 
+theorem expansion_unique {u : F} (e : Expands p r) (f : Expands p u) : r = u := by
+  cases e <;> cases f <;> first | rfl | (simp only [Plain] at *)
+
+-- From an independent assumption q obtain ∀x. x ∨ q for x of simple type prop.
+theorem independent_example (hx : G x = some Ty.prop) {y : Nat}
+    (hy : G y = some Ty.prop) (hne : y ≠ x) :
+    Assert G (fun u => u = .atom (free y))
+      (generalizeF x Ty.prop (.disj (.atom (free x)) (.atom (free y)))) := by
+  refine pm913_uniform (p := .atom (free x)) (r := .atom (free y)) hx ⟨Has.var hx, True.intro⟩ rfl ?_ ?_
+  · intro u hu
+    change u = F.atom (free y) at hu
+    subst u
+    exact hne
+  · exact .hyp rfl ⟨Has.var hy, True.intro⟩
+
+example : Expands (.disj (.bind univ .ind (.atom (app (free 4) (bound 0))))
+    (.atom (app (free 5) (free 7))))
+    (.bind univ .ind (.disj (.atom (app (free 4) (bound 0)))
+      (.atom (app (free 5) (free 7))))) :=
+  .d03 ⟨True.intro, True.intro⟩
+
+-- Resolve a spelling shadowed by an inner binder before closing the outer name.
+example : abstractF 7 (.atom (resolve (env [9])
+    (.ap (.var 7) (.quant 7 .ind (.ap (.var 7) (.var 9)))))) =
+    .atom (app (bound 0) (all .ind (app (bound 0) (bound 2)))) := rfl
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -452,3 +478,5 @@ end M2.SectionB
 #print axioms M2.SectionB.pm913_blocked
 #print axioms M2.SectionB.typing_insufficient
 #print axioms M2.SectionB.instance_only
+#print axioms M2.SectionB.expansion_unique
+#print axioms M2.SectionB.independent_example
