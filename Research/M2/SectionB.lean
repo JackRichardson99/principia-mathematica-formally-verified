@@ -1425,6 +1425,52 @@ theorem last_folds : AtStep goal931 (impliesF nested existsP) ∧
 theorem finish_from_four (t : Trace G .original fourth) : Trace G .original goal931 :=
   Trace.context last_folds.1 (Trace.context last_folds.2 t)
 
+-- ∗9·31 (3) to (4). Normalizing ∗9·02 before the mixed
+-- disjunction exposes two different orders, even with correct lifting.
+abbrev negPair (i : Nat) := F.neg (disj (predAt i) (predAt 0))
+abbrev fromThree := every (every (ex
+  (disj (.neg (disj (predAt 2) (predAt 1))) (predAt 0))))
+abbrev fromFour := every (ex (every (disj (negPair 2) (predAt 1))))
+
+theorem compare_orders :
+    (∀ {G : Ctx}, Ready G third → Ready G fromThree) ∧
+    (∀ {G : Ctx}, Ready G fourth → Ready G fromFour) ∧
+    fromThree ≠ fromFour := by
+  have a : AtStep third (every (disj (every (negPair 1)) existsP)) :=
+    .binder (.left (.root .d02))
+  have b : AtStep (every (disj (every (negPair 1)) existsP)) fromThree :=
+    .binder (.root (.d07 (p := negPair 1) (r := predAt 0)))
+  have c : AtStep fourth (disj (every (.neg (ex (disj (predAt 1) (predAt 0))))) existsP) :=
+    .left (.root .d02)
+  have d : AtStep (disj (every (.neg (ex (disj (predAt 1) (predAt 0))))) existsP)
+      (every (ex (disj (.neg (ex (disj (predAt 2) (predAt 0)))) (predAt 0)))) :=
+    .root (.d07 (p := .neg (ex (disj (predAt 1) (predAt 0)))) (r := predAt 0))
+  have e : AtStep (every (ex (disj (.neg (ex (disj (predAt 2) (predAt 0)))) (predAt 0))))
+      (every (ex (disj (every (negPair 2)) (predAt 0)))) :=
+    .binder (.binder (.left (.root .d02)))
+  have f : AtStep (every (ex (disj (every (negPair 2)) (predAt 0)))) fromFour :=
+    .binder (.binder (.root (.d03 (p := negPair 2) (r := predAt 0) ⟨True.intro, True.intro⟩)))
+  refine ⟨?_, ?_, ?_⟩
+  · intro G h
+    have i := step_ready a h.1 h.2
+    exact step_ready b i.1 i.2
+  · intro G h
+    have i := step_ready c h.1 h.2
+    have j := step_ready d i.1 i.2
+    have k := step_ready e j.1 j.2
+    exact step_ready f k.1 k.2
+  · intro bad
+    cases bad
+
+theorem typed_orders (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind) :
+    Ready G fromThree ∧ Ready G fromFour := by
+  have v : Ready G existsP :=
+    ⟨Has.ap (Has.var hp) (Has.idx rfl), True.intro, Nat.zero_lt_succ 0⟩
+  have g : Ready G goal931 := ⟨⟨⟨v.1,v.1⟩,v.1⟩,⟨v.2,v.2⟩,v.2⟩
+  have i := step_ready last_folds.1 g.1 g.2
+  exact ⟨compare_orders.1 (check_scopes hp hx).2.2.2,
+    compare_orders.2.1 (step_ready last_folds.2 i.1 i.2)⟩
+
 end Scope931
 
 end M2.SectionB
@@ -1531,3 +1577,5 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope931.through_three
 #print axioms M2.SectionB.Scope931.last_folds
 #print axioms M2.SectionB.Scope931.finish_from_four
+#print axioms M2.SectionB.Scope931.compare_orders
+#print axioms M2.SectionB.Scope931.typed_orders
