@@ -1278,6 +1278,71 @@ theorem finish_given_921 (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .i
 
 end Scope93
 
+namespace Scope931
+open Scope921 Scope93
+
+-- ∗9·31, p. 140. Free x = 0, predicate = 1, free y = 2.
+abbrev existsP := ex (predAt 0)
+abbrev input931 := impliesF (disj atomX (F.atom (app (free 1) (free 2)))) existsP
+abbrev u931 := F.neg (disj atomX (predAt 0))
+abbrev first := every (disj u931 existsP)
+abbrev middle := disj (every u931) existsP
+abbrev second := impliesF (ex (disj atomX (predAt 0))) existsP
+abbrev shared := every (ex (disj (shift u931) (predAt 0)))
+
+-- Take the ∗9·11 instance as an explicit obligation.
+theorem generalize_input (hy : G 2 = some .ind) (h : Trace G .original input931) :
+    Trace G .original first := by
+  have occ : Occurs 2 input931 := .inl (.inr (.inr rfl))
+  exact Trace.generalize hy occ h
+
+-- ∗9·03 cannot act directly here. Under ∗9·06 the y index
+-- moves to 1, leaving 0 for z, exactly as in ∗9·07.
+theorem common_expansion :
+    AtStep first shared ∧ AtStep second middle ∧ Expands middle shared ∧
+    ¬ Expands middle first := by
+  have direct : Expands middle shared := Expands.d07 (p := u931) (r := predAt 0)
+  have inner : Expands (disj u931 existsP) (ex (disj (shift u931) (predAt 0))) :=
+    Expands.d06 (p := predAt 0) (r := u931) ⟨⟨True.intro, True.intro⟩, True.intro, True.intro⟩
+  refine ⟨.binder (.root inner), .left (.root .d02), direct, ?_⟩
+  intro bad
+  have clash := expansion_unique bad direct
+  cases clash
+
+-- Folding back is available from the shared expansion. Trace does
+-- not yet license expanding an asserted first line in this direction.
+theorem both_from_shared (h : Trace G .original shared) :
+    Trace G .original first ∧ Trace G .original second :=
+  ⟨Trace.context common_expansion.1 h,
+   Trace.context common_expansion.2.1 (Trace.fold common_expansion.2.2.1 h)⟩
+
+abbrev third := every (impliesF (ex (disj (predAt 1) (predAt 0))) existsP)
+
+-- Generalization must bind x outside y, leaving z local to the consequent.
+theorem third_line (hx : G 0 = some .ind) (h : Trace G .original second) :
+    Trace G .original third := by
+  have occ : Occurs 0 second := .inl (.inl (.inr rfl))
+  exact Trace.generalize hx occ h
+
+theorem check_scopes (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind) :
+    Ready G first ∧ Ready G second ∧ Ready G shared ∧ Ready G third := by
+  have v : BodyAt G .ind (predAt 0) :=
+    ⟨Has.ap (Has.var hp) (Has.idx rfl), True.intro, Nat.zero_lt_succ 0⟩
+  have x : BodyAt G .ind atomX :=
+    ⟨Has.ap (Has.var hp) (Has.var hx), True.intro, True.intro⟩
+  have a : Ready G first :=
+    ⟨⟨⟨x.1,v.1⟩, Has.ap (Has.var hp) (Has.idx rfl)⟩,
+      ⟨x.2,v.2⟩, True.intro, Nat.zero_lt_succ 1⟩
+  have b : Ready G second := ⟨⟨⟨x.1,v.1⟩,v.1⟩, ⟨x.2,v.2⟩,v.2⟩
+  have c : Ready G third :=
+    ⟨⟨⟨Has.ap (Has.var hp) (Has.idx rfl), Has.ap (Has.var hp) (Has.idx rfl)⟩,
+      Has.ap (Has.var hp) (Has.idx rfl)⟩,
+      ⟨⟨True.intro, Nat.lt_succ_self 1⟩, True.intro, Nat.zero_lt_succ 1⟩,
+      True.intro, Nat.zero_lt_succ 1⟩
+  exact ⟨a, b, step_ready common_expansion.1 a.1 a.2, c⟩
+
+end Scope931
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -1368,3 +1433,9 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope93.plain_boundary
 #print axioms M2.SectionB.Scope93.ready_instance
 #print axioms M2.SectionB.Scope93.finish_given_921
+
+#print axioms M2.SectionB.Scope931.generalize_input
+#print axioms M2.SectionB.Scope931.common_expansion
+#print axioms M2.SectionB.Scope931.both_from_shared
+#print axioms M2.SectionB.Scope931.third_line
+#print axioms M2.SectionB.Scope931.check_scopes
