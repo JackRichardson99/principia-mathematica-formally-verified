@@ -420,7 +420,28 @@ theorem named_composition_counterexample :
   intro h
   cases h
 
+/-- Both unequal outputs are propositions in the same contexts. The outer
+    individual is at index zero before crossing the inner quantifier. -/
+theorem composition_outputs_typed
+    (hx : G 0 = some Ty.ind)
+    (hr : G 3 = some (.arr .ind (.arr .ind .prop)))
+    (ha : B 0 = some Ty.ind) :
+    let t := N.quant 2 Ty.ind (.ap (.var 1) (.var 0))
+    let u := N.var 2
+    let v := N.ap (.var 3) (.var 0)
+    Has G B (resolve (env [2]) (namedSub [2] 1 v (namedSub [2] 0 u t))) .prop ∧
+    Has G B (resolve (env [2]) (namedSub [2] 0 (namedSub [2] 1 v u)
+      (namedSub [2] 1 v t))) .prop := by
+  dsimp only
+  simp only [named_indexed_agreement]
+  have outer : Has G (push Ty.ind B) (bound 1) Ty.ind := Has.idx ha
+  have rel : Has G (push Ty.ind B) (free 3) (.arr .ind (.arr .ind .prop)) := Has.var hr
+  exact ⟨Has.quant (Has.ap (Has.ap rel (Has.var hx)) outer),
+         Has.quant (Has.ap (Has.ap rel outer) outer)⟩
+
 end M2
+
+#print axioms M2.composition_outputs_typed
 
 #print axioms M2.named_composition
 #print axioms M2.named_composition_counterexample
