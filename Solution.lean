@@ -1743,8 +1743,10 @@ theorem Principia.PM_5_71 (p q r : Formula) :
   have line1 : Derives (PM_4_01 (PM_3_01 (disj p q) r) (disj a b)) :=
     etrans (PM_4_3 (disj p q) r) (etrans (PM_4_4 r p q)
       (Derives.mp (PM_4_39 _ _ _ _) (PM_3_03 _ _ (PM_4_3 r p) (PM_4_3 r q))))
-  have absent := syll (mp_of (PM_4_62 q r)) (mpr_of (PM_4_51 q r))
-  have elimB := syll (syll absent (PM_4_74 b a)) (mp_of (PM_4_21 a (disj b a)))
+  have absent : Derives (imp (imp q (neg r)) (neg b)) :=
+    syll (mp_of (PM_4_62 q r)) (mpr_of (PM_4_51 q r))
+  have elimB : Derives (imp (imp q (neg r)) (PM_4_01 (disj b a) a)) :=
+    syll (syll absent (PM_4_74 b a)) (mp_of (PM_4_21 a (disj b a)))
   have line2 : Derives (imp (imp q (neg r)) (PM_4_01 (disj a b) a)) :=
     syll (comp (lift (PM_4_31 a b)) elimB) (PM_4_22 _ _ _)
   exact syll (comp (lift line1) line2) (PM_4_22 _ _ _)
@@ -1933,3 +1935,20 @@ theorem Principia.cross_555 (p q : Formula) :
 
 #print axioms Principia.cross_554
 #print axioms Principia.cross_555
+
+/-- Modern diagnostic for ∗5·71. Distribution followed by absorption
+    identifies the exact condition. The printed proof uses a sufficient
+    condition and remains separate from this calculation. -/
+theorem Principia.condition_571 (p q r : Formula) :
+    Derives (PM_4_01 (PM_4_01 (PM_3_01 (disj p q) r) (PM_3_01 p r))
+      (imp (PM_3_01 q r) (PM_3_01 p r))) := by
+  let a := PM_3_01 p r
+  let b := PM_3_01 q r
+  have dist : Derives (PM_4_01 (PM_3_01 (disj p q) r) (disj a b)) :=
+    etrans (PM_4_3 (disj p q) r) (etrans (PM_4_4 r p q)
+      (Derives.mp (PM_4_39 _ _ _ _) (PM_3_03 _ _ (PM_4_3 r p) (PM_4_3 r q))))
+  have swap := etrans dist (PM_4_31 a b)
+  exact etrans (Derives.mp (PM_4_86 _ _ a) swap)
+    (etrans (PM_4_21 (disj b a) a) (esymm (PM_4_72 b a)))
+
+#print axioms Principia.condition_571
