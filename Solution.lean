@@ -319,32 +319,69 @@ theorem Principia.PM_2_32 (p q r : Formula) :
 
 def Principia.PM_2_33 (p q r : Formula) := disj (disj p q) r
 
+/-- Vol. I p. 110, ∗2·36. Perm changes the output of Sum. -/
 theorem Principia.PM_2_36 (p q r : Formula) :
     Derives (imp (imp q r) (imp (disj p q) (disj r p))) := by
-  have h := Derives.mp (PM_2_05 (disj p q) _ _) (Derives.perm p r)
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (Derives.sum p q r)
+  have l1 : Derives (imp (imp (disj p q) (disj p r)) (imp (disj p q) (disj r p))) :=
+    Derives.mp (PM_2_05 (disj p q) (disj p r) (disj r p)) (Derives.perm p r)
+  have l2 : Derives (imp (imp q r) (imp (disj p q) (disj p r))) :=
+    Derives.sum p q r
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) l1) l2
 
+/-- Vol. I p. 110, ∗2·37. Reconstruction of the short citation.
+    Perm changes the input of Sum, so use Syll in the order ∗2·06. -/
 theorem Principia.PM_2_37 (p q r : Formula) :
     Derives (imp (imp q r) (imp (disj q p) (disj p r))) := by
-  have h := Derives.mp (PM_2_06 _ _ (disj p r)) (Derives.perm q p)
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (Derives.sum p q r)
+  have pre : Derives (imp (imp (disj p q) (disj p r)) (imp (disj q p) (disj p r))) :=
+    Derives.mp (PM_2_06 (disj q p) (disj p q) (disj p r)) (Derives.perm q p)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) pre) (Derives.sum p q r)
 
+/-- Vol. I p. 110, ∗2·38. Both ends change. The order of the two
+    permutations is editorial. Here ∗2·36 already changes the output. -/
 theorem Principia.PM_2_38 (p q r : Formula) :
     Derives (imp (imp q r) (imp (disj q p) (disj r p))) := by
-  have h := Derives.mp (PM_2_06 _ _ (disj r p)) (Derives.perm q p)
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (PM_2_36 p q r)
+  have pre : Derives (imp (imp (disj p q) (disj r p)) (imp (disj q p) (disj r p))) :=
+    Derives.mp (PM_2_06 (disj q p) (disj p q) (disj r p)) (Derives.perm q p)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) pre) (PM_2_36 p q r)
 
+-- Alternative reconstruction. Start with the changed input from ∗2·37.
+-- This is a check on the abbreviated citation, not a second ledger entry.
+example (p q r : Formula) :
+    Derives (imp (imp q r) (imp (disj q p) (disj r p))) := by
+  have post : Derives (imp (imp (disj q p) (disj p r)) (imp (disj q p) (disj r p))) :=
+    Derives.mp (PM_2_05 (disj q p) (disj p r) (disj r p)) (Derives.perm p r)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) post) (PM_2_37 p q r)
+
+/-- Vol. I p. 111, ∗2·4. Regroup with ∗2·31, then contract on the left
+    by the derived form ∗2·38. The final Syll is supplied. -/
 theorem Principia.PM_2_4 (p q : Formula) :
-    Derives (imp (disj p (disj p q)) (disj p q)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (PM_2_38 q _ _) (Derives.taut p))) (PM_2_31 p p q)
+    Derives (imp (disj p (disj p q)) (disj p q)) := by
+  have regroup : Derives (imp (disj p (disj p q)) (disj (disj p p) q)) :=
+    PM_2_31 p p q
+  have contractLeft : Derives (imp (disj (disj p p) q) (disj p q)) :=
+    Derives.mp (PM_2_38 q (disj p p) p) (Derives.taut p)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) contractLeft) regroup
 
+/-- Vol. I p. 111, ∗2·41. Assoc at q,p,q exchanges the first two
+    alternatives. Sum now contracts on the right with p fixed. -/
 theorem Principia.PM_2_41 (p q : Formula) :
-    Derives (imp (disj q (disj p q)) (disj p q)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (Derives.sum p _ _) (Derives.taut q))) (Derives.assoc q p q)
+    Derives (imp (disj q (disj p q)) (disj p q)) := by
+  have exchange : Derives (imp (disj q (disj p q)) (disj p (disj q q))) :=
+    Derives.assoc q p q
+  have contractRight : Derives (imp (disj p (disj q q)) (disj p q)) :=
+    Derives.mp (Derives.sum p (disj q q) q) (Derives.taut q)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) contractRight) exchange
 
+-- With distinct atoms, reassociation cannot stand in for the printed exchange.
+example : disj (disj (var 1) (var 0)) (var 1) ≠ disj (var 0) (disj (var 1) (var 1)) := by
+  intro h
+  cases h
+
+/-- Vol. I p. 111, ∗2·42. Substitute ¬p for p in ∗2·4 and fold ∗1·01. -/
 theorem Principia.PM_2_42 (p q : Formula) :
     Derives (imp (disj (neg p) (imp p q)) (imp p q)) := PM_2_4 (neg p) q
 
+/-- Vol. I p. 111, ∗2·43. One more fold of ∗1·01 in the antecedent. -/
 theorem Principia.PM_2_43 (p q : Formula) :
     Derives (imp (imp p (imp p q)) (imp p q)) := PM_2_42 p q
 
