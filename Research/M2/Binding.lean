@@ -2759,3 +2759,106 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.diagnostic_collision
 #print axioms M2.TwoBinder.diagnostic_eq_iff
 #print axioms M2.TwoBinder.diagnostic_named_eq_iff
+
+namespace M2.TwoBinder
+open T
+
+/-- Simultaneous replacement of free variables. Inserted trees are
+not traversed again. Lift every image when entering a quantifier. -/
+def many (σ : Env) : T → T
+  | free i => σ i
+  | bound i => bound i
+  | app f u => app (many σ f) (many σ u)
+  | all k s => all k (many (fun i => liftT (σ i)) s)
+
+theorem many_typed {G H B : Ctx} {t : T} {a : Ty} (ht : Has G B t a)
+    (σ : Env) (ok : ∀ i k, G i = some k → Has H B (σ i) k) :
+    Has H B (many σ t) a := by
+  induction ht generalizing σ with
+  | var h => exact ok _ _ h
+  | idx h => exact .idx h
+  | ap _ _ ih jh => exact .ap (ih σ ok) (jh σ ok)
+  | quant _ ih =>
+    exact .quant (ih (fun i => liftT (σ i))
+      (fun i k h => ren_ty (ok i k h) Nat.succ _ (fun _ => rfl)))
+
+theorem many_ren (t : T) (r : Nat → Nat) (σ τ : Env)
+    (h : ∀ i, ren r (σ i) = τ i) :
+    ren r (many σ t) = many τ (ren r t) := by
+  induction t generalizing r σ τ with
+  | free i => exact h i
+  | bound => rfl
+  | app f u ih jh => exact M2.congrArg₂ app (ih r σ τ h) (jh r σ τ h)
+  | all k s ih =>
+    apply congrArg (all k)
+    apply ih (up r) (fun i => liftT (σ i)) (fun i => liftT (τ i))
+    intro i
+    exact (square (σ i) (up r) Nat.succ Nat.succ r (fun _ => rfl)).trans
+      (congrArg liftT (h i))
+
+/-- The existing named freshening algorithm realizes the indexed operation. -/
+theorem many_resolve (s : N) (σ : Nat → N) (e d τ : Env)
+    (h : ∀ y, Uses y s → resolve d (σ y) = many τ (e y)) :
+    resolve d (replaceN σ s) = many τ (resolve e s) := by
+  induction s generalizing σ e d τ with
+  | var y => exact h y rfl
+  | ap f a ih jh =>
+    exact M2.congrArg₂ app (ih σ e d τ (fun y p => h y (.inl p)))
+      (jh σ e d τ (fun y p => h y (.inr p)))
+  | quant y k s ih =>
+    let z := freshName σ s
+    apply congrArg (all k)
+    apply ih (fun i => if i = y then .var z else σ i) (extend e y) (extend d z)
+      (fun i => liftT (τ i))
+    intro i p
+    by_cases eq : i = y
+    · rw [ite_eq_left eq]
+      change extend d z z = many _ (extend e y i)
+      have hi : extend e y i = bound 0 := ite_eq_left eq
+      rw [hi]
+      exact ite_eq_left rfl
+    · have hi : extend e y i = liftT (e i) := ite_eq_right eq
+      rw [ite_eq_right eq, hi]
+      exact (fresh_lift σ s i p d).trans ((congrArg liftT (h i p)).trans
+        (many_ren (e i) Nat.succ τ (fun j => liftT (τ j)) (fun _ => rfl)))
+
+def scanMany (b : Bool) (issues : Nat → Option Issue) : T → Option Issue
+  | free i => issues i
+  | bound _ => none
+  | app f u => chooseIssue (scanMany b issues f) (scanMany b issues u)
+  | all .ind s => if b then (scanMany true issues s).map Issue.body else none
+  | all .prop _ => some (.binder .prop)
+  | all (.arr a c) _ => some (.binder (.arr a c))
+
+theorem scan_many_exact (b : Bool) (issues : Nat → Option Issue) (σ : Env) (t : T)
+    (h : ∀ i, inspectQ b (σ i) = issues i) :
+    inspectQ b (many σ t) = scanMany b issues t := by
+  induction t generalizing b σ with
+  | free i => exact h i
+  | bound => rfl
+  | app f u ih jh =>
+    change chooseIssue (inspectQ b (many σ f)) (inspectQ b (many σ u)) =
+      chooseIssue (scanMany b issues f) (scanMany b issues u)
+    rw [ih b σ h, jh b σ h]
+  | all k s ih =>
+    cases k with
+    | prop | arr => rfl
+    | ind =>
+      cases b with
+      | false => rfl
+      | true => exact congrArg (Option.map Issue.body)
+          (ih true (fun i => liftT (σ i))
+            (fun i => (inspect_ren true Nat.succ (σ i)).trans (h i)))
+
+theorem scan_many_named (b : Bool) (σ : Nat → N) (d : Env) (s : N) :
+    inspectQ b (resolve d (replaceN σ s)) =
+      scanMany b (fun i => inspectQ b (resolve d (σ i))) (resolve free s) := by
+  rw [many_resolve s σ free d (fun i => resolve d (σ i)) (fun _ _ => rfl)]
+  exact scan_many_exact b _ _ _ (fun _ => rfl)
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.many_typed
+#print axioms M2.TwoBinder.many_ren
+#print axioms M2.TwoBinder.many_resolve
+#print axioms M2.TwoBinder.scan_many_exact
+#print axioms M2.TwoBinder.scan_many_named
