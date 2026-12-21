@@ -1919,3 +1919,140 @@ theorem probe_complete {G : Ctx} {l : Lexical} {x : Nat} {t : N} {a : Ty}
 end M2.TwoBinder
 #print axioms M2.TwoBinder.probe_spec
 #print axioms M2.TwoBinder.probe_complete
+
+namespace M2.TwoBinder
+variable {α : Type} {G : Ctx} {l : Lexical} {t : N} {a : Ty}
+  {σ ρ : Nat → Val α}
+
+abbrev ImpTy := Ty.arr .prop (.arr .prop .prop)
+abbrev UnaryTy := Ty.arr .prop .prop
+
+def VisibleImp (G : Ctx) (l : Lexical) :=
+  ∃ i, lookupName G i l = some ImpTy
+
+/-- Track the source of the only partial application that can carry
+an unsupported argument. The implication operator itself must be visible. -/
+inductive Profile (G : Ctx) (l : Lexical) (ok : Prop) : Ty → Prop where
+  | obj : ok → Profile G l ok .ind
+  | pred : ok → Profile G l ok (.arr .ind .prop)
+  | rel : ok → Profile G l ok (.arr .ind (.arr .ind .prop))
+  | truth : Profile G l ok .prop
+  | arrow : ok → VisibleImp G l → Profile G l ok ImpTy
+  | premise : (ok ∨ VisibleImp G l) → Profile G l ok UnaryTy
+
+theorem profile (ht : NamedHas G l t a) (g : Models G σ) (d : Models (boundTypes l) ρ) :
+    Profile G l (Supported α (resolve (env (binderNames l)) t)) a := by
+  induction ht with
+  | @var l i a e =>
+    have h := (lookup_resolution G l i a).mp e
+    have pair : Supported α (resolve (env (binderNames l)) (.var i)) ∧
+        ∃ v : Val α, Realizes a v := by
+      rw [resolve]
+      rcases env_lookup (binderNames l) i with ⟨_, j, eq⟩ | ⟨_, eq⟩
+      · rw [eq] at h ⊢
+        cases h with
+        | idx p => exact ⟨True.intro, _, d j a p⟩
+      · rw [eq] at h ⊢
+        cases h with
+        | var p => exact ⟨True.intro, _, g i a p⟩
+    obtain ⟨ok, v, hv⟩ := pair
+    cases hv with
+    | obj => exact .obj ok
+    | rel => exact .rel ok
+    | pred => exact .pred ok
+    | truth => exact .truth
+    | arrow => exact .arrow ok ⟨i, e⟩
+    | premise => exact .premise (.inl ok)
+  | quant => exact .truth
+  | ap _ _ ih jh =>
+    cases ih d with
+    | pred => exact .truth
+    | rel hf =>
+      cases jh d with
+      | obj hu => exact .pred ⟨hf, hu⟩
+    | arrow _ found => exact .premise (.inr found)
+    | premise => exact .truth
+
+/-- A proposition always admits an unsafe term. A unary connective
+does so exactly when the scope can supply binary implication. -/
+def Risk (G : Ctx) (l : Lexical) (a : Ty) :=
+  a = .prop ∨ (a = UnaryTy ∧ VisibleImp G l)
+
+theorem supported_or_risk (ht : NamedHas G l t a) (g : Models G σ)
+    (d : Models (boundTypes l) ρ) :
+    Supported α (resolve (env (binderNames l)) t) ∨ Risk G l a := by
+  cases profile ht g d with
+  | obj h | rel h | pred h | arrow h _ => exact .inl h
+  | truth => exact .inr (.inl rfl)
+  | premise h => exact h.elim Or.inl (fun e => .inr (.inr ⟨rfl, e⟩))
+
+theorem unsafe_iff (g : Models G σ) (d : Models (boundTypes l) ρ) (a : Ty) :
+    (∃ v, NamedHas G l v a ∧ ¬ Safe σ ρ (resolve (env (binderNames l)) v)) ↔
+      Risk G l a := by
+  constructor
+  · rintro ⟨v, hv, bad⟩
+    rcases supported_or_risk hv g d with ok | risk
+    · exact False.elim (bad (((supported_iff ((resolve_typing _ _ _ _).mp hv) g d).mp ok).2))
+    · exact risk
+  · intro risk
+    obtain ⟨hp, bad⟩ := probe_spec G l σ ρ
+    rcases risk with e | ⟨e, i, hi⟩
+    · subst a
+      exact ⟨probe, hp, bad⟩
+    · subst a
+      exact ⟨.ap (.var i) probe, .ap (.var hi) hp, fun h => bad h.2.2⟩
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.profile
+#print axioms M2.TwoBinder.supported_or_risk
+#print axioms M2.TwoBinder.unsafe_iff
+
+namespace M2.TwoBinder
+variable {α : Type} {G : Ctx} {l : Lexical} {t : N} {a b : Ty}
+  {σ ρ : Nat → Val α} {x : Nat}
+
+/-- Quantify over all replacements without assuming that their type
+has a named inhabitant. A shadowing binder can hide its only name. -/
+theorem all_safe (ht : NamedHas G l t a) (hx : G x = some b)
+    (g : Models G σ) (d : Models (boundTypes l) ρ) :
+    let scope := binderNames l
+    (∀ v, NamedHas G l v b →
+      Safe σ ρ (resolve (env scope) (namedSub scope x v t))) ↔
+    ((∃ v, NamedHas G l v b) → Safe σ ρ (resolve (env scope) t)) ∧
+      (NamedReached α x scope t → ¬ Risk G l b) := by
+  constructor
+  · intro h
+    constructor
+    · rintro ⟨v, hv⟩
+      exact ((named_safe_sub ht hx hv g d).mp (h v hv)).1
+    · intro occ risk
+      obtain ⟨v, hv, bad⟩ := (unsafe_iff g d b).mpr risk
+      exact bad (((named_safe_sub ht hx hv g d).mp (h v hv)).2 occ)
+  · intro h v hv
+    refine (named_safe_sub ht hx hv g d).mpr ⟨h.1 ⟨v, hv⟩, ?_⟩
+    intro occ
+    rcases supported_or_risk hv g d with ok | risk
+    · exact ((supported_iff ((resolve_typing _ _ _ _).mp hv) g d).mp ok).2
+    · exact False.elim (h.2 occ risk)
+
+/-- The same name at unary type hides the only binary operator.
+A different binder leaves the original operator accessible. -/
+theorem risk_boundary :
+    let G := push ImpTy (fun _ => none)
+    Risk G [] UnaryTy ∧ ¬ Risk G [(0, UnaryTy)] UnaryTy ∧
+    Risk G [(1, UnaryTy)] UnaryTy ∧ ¬ Risk G [] ImpTy := by
+  refine ⟨.inr ⟨rfl, 0, rfl⟩, ?_, .inr ⟨rfl, 0, rfl⟩, ?_⟩
+  · rintro (e | ⟨_, i, h⟩)
+    · cases e
+    · cases i with
+      | zero =>
+        change some UnaryTy = some ImpTy at h
+        cases h
+      | succ n =>
+        change (none : Option Ty) = some ImpTy at h
+        cases h
+  · rintro (e | ⟨e, _⟩) <;> cases e
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.all_safe
+#print axioms M2.TwoBinder.risk_boundary
