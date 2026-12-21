@@ -26,6 +26,34 @@ python3 - "$(lean --print-prefix)" > "$tmp/check.json" <<'PY'
 import json, sys
 from pathlib import Path
 config = json.loads(Path('comparator.json').read_text())
+# A target cannot disappear silently from both comparison and axiom checks.
+import csv, re
+from collections import Counter
+with open('ledger/ledger-m1.csv', encoding='utf-8-sig', newline='') as stream:
+    rows = [row for row in csv.DictReader(stream) if row['kind'] == 'theorem']
+numbered = ['Principia.' + row['lean_name'] for row in rows]
+if len(set(numbered)) != 189 or len(numbered) != 189:
+    sys.exit('Expected 189 distinct Section A theorem entries')
+controls = ['Principia.detach', 'Principia.E001_printed']
+expected = Counter(numbered + controls)
+def check_targets(names):
+    actual = Counter(names)
+    if actual != expected:
+        raise ValueError(f'missing {expected - actual}, unexpected {actual - expected}')
+check_targets(config['theorem_names'])
+try:
+    check_targets(config['theorem_names'][1:])
+except ValueError:
+    pass
+else:
+    sys.exit('Coverage check missed a removed target')
+support = 'instantiate bridge sound identityInterpretation consistent not_derives_var'
+helpers = 'syll lift comp fact eqv mp_of mpr_of mpe impCongr disjCongr negDisjCongr etrans esymm conjCongr cases chain mpUnder'
+classified = expected + Counter('Principia.' + n for n in support.split()) + Counter(helpers.split())
+decls = Counter(re.findall(r'(?m)^[ \t]*(?:(?:private|public|protected) +)*(?:theorem|lemma) +([^\s]+)', Path('Solution.lean').read_text()))
+if decls != classified:
+    sys.exit(f'Review theorem roles. Missing {classified - decls}, unclassified {decls - classified}')
+print('Section A coverage: 189 ledger entries, 2 controls, 23 support declarations.', file=sys.stderr)
 # The axiom whitelist and module names are part of the trust boundary: never widen them silently.
 assert config['permitted_axioms'] == ['propext', 'Classical.choice', 'Quot.sound']
 assert config['challenge_module'] == 'Challenge' and config['solution_module'] == 'Solution'
@@ -132,3 +160,84 @@ PY
   grep -F 'rfl' "$tmp/grouping33.log"
   echo 'Definition check rejected the changed body of Principia.PM_2_33.'
 )
+
+# Each pair uses the same term. Only the expected type changes.
+# Reject unrelated errors, including a misspelled identifier in the setup.
+check_pair() {
+  local name=$1 good=$2 bad=$3 term=$4
+  local file="$tmp/Pair.lean" log="$tmp/$1.log"
+  for goal in "$good" "$bad"; do
+    {
+      echo 'import Solution'
+      echo 'open Principia Principia.Formula'
+      echo 'variable (p q r : Formula)'
+      if [[ "$name" == detachment ]]; then
+        echo "example (h : Derives ($goal)) : Derives p := by exact $term"
+      else
+        echo "example : Derives ($goal) := by exact $term"
+      fi
+    } > "$file"
+    if [[ "$goal" == "$good" ]]; then
+      lake env lean "$file"
+    elif lake env lean "$file" > "$log" 2>&1; then
+      echo "Unexpected success for $name" >&2
+      exit 1
+    else
+      cat "$log"
+      grep -Ei 'Pair.lean:4:[0-9]+: error: (Application t|T)ype mismatch' "$log"
+      test "$(grep -c 'error:' "$log")" -eq 1
+    fi
+  done
+  echo "Positive and negative cases passed for $name"
+}
+check_pair substitution 'imp (imp p p) (imp (imp p p) (imp p p))' \
+  'imp (imp (disj p p) p) (imp (imp p (disj p p)) (imp p p))' \
+  'instantiate (fun _ => p) (PM_2_05 (var 0) (var 1) (var 2))'
+check_pair detachment 'disj p p' 'imp (disj p p) p' 'Derives.mp (Derives.taut p) h'
+check_pair E001 'imp (imp p q) (imp (imp q r) (imp p r))' \
+  'imp (imp p q) (imp (imp q r) (imp p q))' \
+  'Derives.mp (PM_2_04 (imp q r) (imp p q) (imp p r)) (PM_2_05 p q r)'
+check_pair permutation 'imp (disj p q) (disj q p)' \
+  'imp (disj (neg p) (neg q)) (disj (neg q) (neg p))' 'Derives.perm p q'
+
+# Dependent proofs can fail before comparison. Isolate the six definitions
+# from those proofs and mutate each one alone in a fresh source fixture.
+python3 - "$tmp" <<'PY'
+from pathlib import Path
+import sys
+root = Path(sys.argv[1])
+src = Path('Solution.lean').read_text()
+prefix = Path('Calculus.lean').read_text() + '\nopen Principia Principia.Formula\n'
+equations = (root / 'DefinitionCheck.lean').read_text().splitlines()[3:]
+mutants = {
+    'PM_2_33': 'disj p (disj q r)',
+    'PM_3_01': 'neg (disj (neg q) (neg p))',
+    'PM_3_02': 'PM_3_01 (imp q r) (imp p q)',
+    'PM_4_01': 'PM_3_01 (imp q p) (imp p q)',
+    'PM_4_02': 'PM_3_01 (PM_4_01 q r) (PM_4_01 p q)',
+    'PM_4_34': 'PM_3_01 p (PM_3_01 q r)',
+}
+definitions = {}
+for name in mutants:
+    start = src.index('def Principia.' + name + ' ')
+    definitions[name] = src[start:src.index('\n\n', start)]
+for name, replacement in mutants.items():
+    changed = definitions.copy()
+    changed[name] = changed[name].split(':=', 1)[0] + ':= ' + replacement
+    fixture = prefix + '\n\n'.join(changed.values()) + '\n'
+    (root / (name + '.lean')).write_text(fixture)
+    equation, = [eq for eq in equations if eq.startswith('example : ' + name + ' ')]
+    (root / (name + '.eq')).write_text('variable (p q r : Formula)\n' + equation + '\n')
+PY
+for eq in "$tmp"/PM_*.eq; do
+  src="${eq%.eq}.lean"
+  lake env lean "$src"
+  cat "$eq" >> "$src"
+  if lake env lean "$src" > "$src.log" 2>&1; then
+    echo "Missed definition change in $src" >&2
+    exit 1
+  fi
+  grep -F 'Tactic `rfl` failed' "$src.log"
+  grep -F "⊢ $(basename "$src" .lean) " "$src.log"
+  echo "Rejected isolated change to $(basename "$src" .lean)"
+done
