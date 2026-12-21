@@ -2235,3 +2235,122 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.inspect_location
 #print axioms M2.TwoBinder.inspect_named_sub
 #print axioms M2.TwoBinder.checked_false
+
+namespace M2.TwoBinder
+open T
+variable {b : Bool} {t : T} {e : Issue}
+
+/-- A reachable failure anywhere prevents a clean result, even when
+another binder has priority in the diagnostic. No typing premise. -/
+theorem AtBinder.reject (h : AtBinder b t e) : inspectQ b t ≠ none := by
+  induction h with
+  | @here k s ne =>
+    cases k with
+    | ind => exact False.elim (ne rfl)
+    | prop | arr => intro eq; cases eq
+  | fn _ ih => exact fun eq => ih ((inspect_app _ _ _).mp eq).1
+  | arg _ ih => exact fun eq => ih ((inspect_app _ _ _).mp eq).2
+  | @body s i hb _ ih =>
+    subst b
+    intro eq
+    exact ih ((inspect_all s).mpr ((inspect_all (all .ind s)).mp eq).2)
+
+theorem inspect_complete (b : Bool) (t : T) :
+    inspectQ b t ≠ none ↔ ∃ i, AtBinder b t i := by
+  constructor
+  · intro bad
+    cases eq : inspectQ b t with
+    | none => exact False.elim (bad eq)
+    | some i => exact ⟨i, inspect_location b t i eq⟩
+  · rintro ⟨i, h⟩
+    exact h.reject
+
+/-- A first diagnostic must have no reachable failure to its left at
+every application where its path enters the argument. -/
+inductive FirstAt (b : Bool) : T → Issue → Prop where
+  | here {k s} : k ≠ Ty.ind → FirstAt b (all k s) (.binder k)
+  | fn {f u i} : FirstAt b f i → FirstAt b (app f u) (.fn i)
+  | arg {f u i} : (∀ j, ¬ AtBinder b f j) → FirstAt b u i → FirstAt b (app f u) (.arg i)
+  | body {s i} : b = true → FirstAt b s i → FirstAt b (all .ind s) (.body i)
+
+theorem inspect_first (b : Bool) (t : T) (e : Issue) :
+    inspectQ b t = some e ↔ FirstAt b t e := by
+  constructor
+  · intro h
+    induction t generalizing e with
+    | free | bound => cases h
+    | app f u ih jh =>
+      rw [inspectQ] at h
+      cases hf : inspectQ b f with
+      | some i =>
+        rw [hf] at h
+        cases h
+        exact .fn (ih i hf)
+      | none =>
+        rw [hf] at h
+        change (inspectQ b u).map Issue.arg = some e at h
+        cases hu : inspectQ b u with
+        | none => rw [hu] at h; cases h
+        | some i =>
+          rw [hu] at h
+          cases h
+          exact .arg (fun _ bad => bad.reject hf) (jh i hu)
+    | all k s ih =>
+      cases k with
+      | prop | arr =>
+        cases h
+        exact .here (by intro eq; cases eq)
+      | ind =>
+        cases b with
+        | false => cases h
+        | true =>
+          change (inspectQ true s).map Issue.body = some e at h
+          cases hs : inspectQ true s with
+          | none => rw [hs] at h; cases h
+          | some i =>
+            rw [hs] at h
+            cases h
+            exact .body rfl (ih i hs)
+  · intro h
+    induction h with
+    | @here k s ne =>
+      cases k with
+      | ind => exact False.elim (ne rfl)
+      | prop | arr => rfl
+    | fn _ ih => rw [inspectQ, ih]; rfl
+    | @arg f u i clearFn _ ih =>
+      cases hf : inspectQ b f with
+      | none =>
+        rw [inspectQ, hf]
+        change (inspectQ b u).map Issue.arg = some (.arg i)
+        rw [ih]
+        rfl
+      | some j => exact False.elim (clearFn j (inspect_location b f j hf))
+    | @body s i hb _ ih =>
+      subst b
+      change (inspectQ true s).map Issue.body = some (.body i)
+      rw [ih]
+      rfl
+
+theorem FirstAt.unique {i j : Issue} (hi : FirstAt b t i) (hj : FirstAt b t j) : i = j :=
+  Option.some.inj (((inspect_first b t i).mpr hi).symm.trans ((inspect_first b t j).mpr hj))
+
+/-- The same two branches reverse diagnostic priority when the
+individual domain becomes empty. The argument remains a real failure. -/
+theorem priority_boundary :
+    let t := app objFirst predFirst
+    let k := Issue.binder (.arr .ind .prop)
+    AtBinder true t (.arg k) ∧ FirstAt true t (.fn (.body k)) ∧
+      FirstAt false t (.arg k) ∧ ¬ FirstAt true t (.arg k) := by
+  refine ⟨.arg (.here (by intro eq; cases eq)), (inspect_first _ _ _).mp rfl,
+    (inspect_first _ _ _).mp rfl, ?_⟩
+  intro h
+  have eq := (inspect_first _ _ _).mpr h
+  cases eq
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.AtBinder.reject
+#print axioms M2.TwoBinder.inspect_complete
+#print axioms M2.TwoBinder.inspect_first
+#print axioms M2.TwoBinder.FirstAt.unique
+#print axioms M2.TwoBinder.priority_boundary
