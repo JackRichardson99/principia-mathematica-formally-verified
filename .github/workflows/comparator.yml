@@ -68,7 +68,8 @@ jobs:
                       Scope925.lift_identity Scope932.Printed.composite_steps Scope932.Printed.printed32 \
                       Scope934.replay Scope934.both Scope934.add_routes Scope934.order_control \
                       Scope936.fold_both Scope936.reversals Scope936.directions \
-                      Scope94.liftPair Scope94.assoc_routes Scope94.grouping; do
+                      Scope94.liftPair Scope94.assoc_routes Scope94.grouping \
+                      Scope95.combine Scope95.syll05 Scope95.syll06 Scope95.chain Scope95.right_sum Scope95.not_direct; do
             grep -Fx "'M2.SectionB.$decl' does not depend on any axioms" "$RUNNER_TEMP/section-b.log"
           done
       - name: Verify detachment and reject a changed conclusion
