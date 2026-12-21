@@ -847,10 +847,24 @@ theorem Principia.PM_3_14 (p q : Formula) :
     Derives (imp (disj (neg p) (neg q)) (neg (PM_3_01 p q))) :=
   Derives.mp (PM_2_03 (PM_3_01 p q) (disj (neg p) (neg q))) (PM_3_1 p q)
 
+-- Check the direction of both Transp readings independently. On
+-- unfolding ∗3·01, ∗3·13 eliminates a double negation and ∗3·14
+-- introduces it. The numbered proofs retain ∗3·11 and ∗3·1 respectively.
+example (p q : Formula) :
+    Derives (imp (neg (PM_3_01 p q)) (disj (neg p) (neg q))) ∧
+    Derives (imp (disj (neg p) (neg q)) (neg (PM_3_01 p q))) :=
+  ⟨PM_2_14 (disj (neg p) (neg q)), PM_2_12 (disj (neg p) (neg q))⟩
+
 /-- Vol. I, ∗3·2, p. 116. ∗3·12 regrouped by ∗2·32 and read through ∗1·01. -/
 theorem Principia.PM_3_2 (p q : Formula) :
     Derives (imp p (imp q (PM_3_01 p q))) :=
   Derives.mp (PM_2_32 (neg p) (neg q) (PM_3_01 p q)) (PM_3_12 p q)
+
+-- Recover the *form* of ∗3·03 from the later ∗3·2 by detaching
+-- twice. This comparison cannot supply a historical premise at ∗3·03.
+example (p q : Formula) (hp : Derives p) (hq : Derives q) :
+    Derives (PM_3_01 p q) :=
+  Derives.mp (Derives.mp (PM_3_2 p q) hp) hq
 
 /-- Vol. I, ∗3·21, p. 116. Comm (∗2·04) on ∗3·2. -/
 theorem Principia.PM_3_21 (p q : Formula) :
