@@ -41,7 +41,9 @@ jobs:
                       perm_lookup perm_named perm_sub perm_reject perm_sub_exists \
                       TwoBinder.exact_tree TwoBinder.typed TwoBinder.all_three \
                       TwoBinder.both_iff TwoBinder.separate TwoBinder.semantic_sub \
-                      TwoBinder.readings TwoBinder.evaluated_iff TwoBinder.argument_order; do
+                      TwoBinder.readings TwoBinder.evaluated_iff TwoBinder.argument_order \
+                      TwoBinder.Agree.apply TwoBinder.eval_ren TwoBinder.eval_sub \
+                      TwoBinder.substitution_law; do
             grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
           done
           lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
