@@ -1228,18 +1228,23 @@ def consVal (x : α) (ρ : Nat → Val α) : Nat → Val α
   | 0 => .obj x
   | n+1 => ρ n
 
-def evaluate (σ ρ : Nat → Val α) : T → Val α
-  | .free x => σ x
-  | .bound i => ρ i
-  | .app f a => applyVal (evaluate σ ρ f) (evaluate σ ρ a)
-  | .all .ind t => .truth (∀ x : α, accepts (evaluate σ (consVal x ρ) t))
-  | .all _ _ => .invalid
+-- Use the primitive recursor so a change of environment below a binder
+-- does not require a well-founded recursion proof.
+noncomputable def evaluate (σ ρ : Nat → Val α) (t : T) : Val α :=
+  T.rec (motive := fun _ => (Nat → Val α) → Val α)
+    (fun x _ => σ x)
+    (fun i env => env i)
+    (fun _ _ f a env => applyVal (f env) (a env))
+    (fun ty _ body env => match ty with
+      | .ind => .truth (∀ x : α, accepts (body (consVal x env)))
+      | _ => .invalid)
+    t ρ
 
 def initial (R : α → α → Prop) (y : α) : Nat → Val α
   | 0 => .obj y
-  | 1 => .rel R
-  | 2 => .arrow
-  | _ => .invalid
+  | .succ 0 => .rel R
+  | .succ (.succ 0) => .arrow
+  | .succ (.succ (.succ _)) => .invalid
 
 def reads (R : α → α → Prop) (y : α) (t : T) :=
   accepts (evaluate (fun _ => .invalid) (initial R y) t)
@@ -1279,3 +1284,8 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.readings
 #print axioms M2.TwoBinder.evaluated_iff
 #print axioms M2.TwoBinder.argument_order
+
+#print axioms M2.TwoBinder.evaluate
+#print axioms M2.TwoBinder.initial
+#print axioms M2.TwoBinder.applyVal
+#print axioms M2.TwoBinder.accepts
