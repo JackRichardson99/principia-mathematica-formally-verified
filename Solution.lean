@@ -1023,6 +1023,19 @@ example (q r : Formula) : Derives (imp (imp q r) (imp (neg r) (neg q))) := by
 theorem Principia.PM_3_4 (p q : Formula) : Derives (imp (PM_3_01 p q) (imp p q)) :=
   Derives.mp (PM_2_15 (imp p q) (imp p (neg q))) (PM_2_51 p q)
 
+-- ∗3·4. Expand the imported ∗2·03 route alongside the direct ∗2·15.
+-- The input is ¬A ⊃ B. Both B and A need a double-negation step.
+example (p q : Formula) : Derives (imp (PM_3_01 p q) (imp p q)) := by
+  let a := imp p q
+  let b := imp p (neg q)
+  have premise : Derives (imp (neg a) b) := PM_2_51 p q
+  have lifted : Derives (imp (neg a) (neg (neg b))) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_12 b)) premise
+  have mid : Derives (imp (neg b) (neg (neg a))) :=
+    Derives.mp (PM_2_03 (neg a) (neg b)) lifted
+  fail_if_success exact mid
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_14 a)) mid
+
 /-- Vol. I, ∗3·41, p. 118. ∗3·26 and Syll (∗2·06). -/
 theorem Principia.PM_3_41 (p q r : Formula) :
     Derives (imp (imp p r) (imp (PM_3_01 p q) r)) :=
@@ -1032,6 +1045,19 @@ theorem Principia.PM_3_41 (p q r : Formula) :
 theorem Principia.PM_3_42 (p q r : Formula) :
     Derives (imp (imp q r) (imp (PM_3_01 p q) r)) :=
   Derives.mp (PM_2_06 (PM_3_01 p q) q r) (PM_3_27 p q)
+
+-- ∗3·41–42. The ledger records ∗2·05. Comm puts the projection
+-- first so that it can be detached without assuming the other premise.
+example (p q r : Formula) :
+    Derives (imp (imp p r) (imp (PM_3_01 p q) r)) ∧
+    Derives (imp (imp q r) (imp (PM_3_01 p q) r)) := by
+  let a := PM_3_01 p q
+  have project (s : Formula) (h : Derives (imp a s)) :
+      Derives (imp (imp s r) (imp a r)) := by
+    have raw := PM_2_05 a s r
+    have ordered := Derives.mp (PM_2_04 (imp s r) (imp a s) (imp a r)) raw
+    exact Derives.mp ordered h
+  exact ⟨project p (PM_3_26 p q), project q (PM_3_27 p q)⟩
 
 /-- Vol. I, ∗3·43 (Comp), p. 118. ∗3·2 lifted by Syll, ∗2·77 and Imp. -/
 theorem Principia.PM_3_43 (p q r : Formula) :
