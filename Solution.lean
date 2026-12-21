@@ -352,17 +352,36 @@ example (p q r : Formula) :
     Derives.mp (PM_2_05 (disj q p) (disj p r) (disj r p)) (Derives.perm p r)
   exact Derives.mp (Derives.mp (PM_2_05 _ _ _) post) (PM_2_37 p q r)
 
+/-- Vol. I p. 111, ∗2·4. Regroup with ∗2·31, then contract on the left
+    by the derived form ∗2·38. The final Syll is supplied. -/
 theorem Principia.PM_2_4 (p q : Formula) :
-    Derives (imp (disj p (disj p q)) (disj p q)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (PM_2_38 q _ _) (Derives.taut p))) (PM_2_31 p p q)
+    Derives (imp (disj p (disj p q)) (disj p q)) := by
+  have regroup : Derives (imp (disj p (disj p q)) (disj (disj p p) q)) :=
+    PM_2_31 p p q
+  have contractLeft : Derives (imp (disj (disj p p) q) (disj p q)) :=
+    Derives.mp (PM_2_38 q (disj p p) p) (Derives.taut p)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) contractLeft) regroup
 
+/-- Vol. I p. 111, ∗2·41. Assoc at q,p,q exchanges the first two
+    alternatives. Sum now contracts on the right with p fixed. -/
 theorem Principia.PM_2_41 (p q : Formula) :
-    Derives (imp (disj q (disj p q)) (disj p q)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (Derives.sum p _ _) (Derives.taut q))) (Derives.assoc q p q)
+    Derives (imp (disj q (disj p q)) (disj p q)) := by
+  have exchange : Derives (imp (disj q (disj p q)) (disj p (disj q q))) :=
+    Derives.assoc q p q
+  have contractRight : Derives (imp (disj p (disj q q)) (disj p q)) :=
+    Derives.mp (Derives.sum p (disj q q) q) (Derives.taut q)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) contractRight) exchange
 
+-- With distinct atoms, reassociation cannot stand in for the printed exchange.
+example : disj (disj (var 1) (var 0)) (var 1) ≠ disj (var 0) (disj (var 1) (var 1)) := by
+  intro h
+  cases h
+
+/-- Vol. I p. 111, ∗2·42. Substitute ¬p for p in ∗2·4 and fold ∗1·01. -/
 theorem Principia.PM_2_42 (p q : Formula) :
     Derives (imp (disj (neg p) (imp p q)) (imp p q)) := PM_2_4 (neg p) q
 
+/-- Vol. I p. 111, ∗2·43. One more fold of ∗1·01 in the antecedent. -/
 theorem Principia.PM_2_43 (p q : Formula) :
     Derives (imp (imp p (imp p q)) (imp p q)) := PM_2_42 p q
 
