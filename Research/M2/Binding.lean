@@ -1874,3 +1874,48 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.named_supported_sub
 #print axioms M2.TwoBinder.named_safe_sub
 #print axioms M2.TwoBinder.named_boundary
+
+namespace M2.TwoBinder
+variable {α : Type}
+
+/-- A closed, well-typed probe for a proposition slot. Its outer quantifier
+is outside the evaluator's domain even when there are no individuals. -/
+def probe : N := .quant 0 (.arr .ind .prop)
+  (.quant 1 .ind (.ap (.var 0) (.var 1)))
+
+theorem probe_spec (G : Ctx) (l : Lexical) (σ ρ : Nat → Val α) :
+    NamedHas G l probe .prop ∧
+    ¬ Safe σ ρ (resolve (env (binderNames l)) probe) := by
+  refine ⟨.quant (.quant (.ap (a := .ind) (.var rfl) (.var rfl))), ?_⟩
+  intro h
+  have e : Ty.arr .ind .prop = .ind := h.1
+  cases e
+
+/-- One concrete substitution tests whether every well-typed proposition
+replacement is safe. No assumption that the original term is safe. -/
+theorem probe_complete {G : Ctx} {l : Lexical} {x : Nat} {t : N} {a : Ty}
+    {σ ρ : Nat → Val α} (ht : NamedHas G l t a) (hx : G x = some .prop)
+    (g : Models G σ) (d : Models (boundTypes l) ρ) :
+    let scope := binderNames l
+    let ok := fun v => Safe σ ρ (resolve (env scope) (namedSub scope x v t))
+    (ok probe ↔ Safe σ ρ (resolve (env scope) t) ∧ ¬ NamedReached α x scope t) ∧
+    (ok probe ↔ ∀ v, NamedHas G l v .prop → ok v) := by
+  obtain ⟨typedProbe, bad⟩ := probe_spec G l σ ρ
+  have test := named_safe_sub ht hx typedProbe g d
+  constructor
+  · constructor
+    · intro h
+      obtain ⟨safe, k⟩ := test.mp h
+      exact ⟨safe, fun occ => bad (k occ)⟩
+    · intro h
+      exact test.mpr ⟨h.1, fun occ => False.elim (h.2 occ)⟩
+  · constructor
+    · intro h v hv
+      obtain ⟨safe, k⟩ := test.mp h
+      exact (named_safe_sub ht hx hv g d).mpr
+        ⟨safe, fun occ => False.elim (bad (k occ))⟩
+    · exact fun h => h probe typedProbe
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.probe_spec
+#print axioms M2.TwoBinder.probe_complete
