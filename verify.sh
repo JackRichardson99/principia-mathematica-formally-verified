@@ -29,6 +29,10 @@ config = json.loads(Path('comparator.json').read_text())
 # The axiom whitelist and module names are part of the trust boundary: never widen them silently.
 assert config['permitted_axioms'] == ['propext', 'Classical.choice', 'Quot.sound']
 assert config['challenge_module'] == 'Challenge' and config['solution_module'] == 'Solution'
+expected_defs = {'Principia.PM_' + suffix for suffix in
+                 ('2_33', '3_01', '3_02', '4_01', '4_02', '4_34')}
+if set(config['definition_names']) != expected_defs:
+    sys.exit('Reconcile definition targets with the Lean equations in verify.sh')
 names = config['theorem_names'] + config['definition_names']
 assert len(names) == len(set(names)), 'duplicate comparator target'
 assert all(n.startswith('Principia.') for n in names)
@@ -73,6 +77,29 @@ fi
 reject last "$last" \
   "/^theorem ${last//./\\.} (/{p;s/.*/    Derives (imp p p) :=\\n  PM_2_08 p/;q}"
 
+# The comparator accepted a reassociated ∗2·33 in run 50712590457.
+# Check each module separately against the same explicit syntax equations.
+check_definitions() {
+  local module=$1
+  {
+    echo "import $module"
+    cat <<'LEAN'
+open Principia Principia.Formula
+variable (p q r : Formula)
+example : PM_2_33 p q r = disj (disj p q) r := by rfl
+example : PM_3_01 p q = neg (disj (neg p) (neg q)) := by rfl
+example : PM_3_02 p q r = PM_3_01 (imp p q) (imp q r) := by rfl
+example : PM_4_01 p q = PM_3_01 (imp p q) (imp q p) := by rfl
+example : PM_4_02 p q r = PM_3_01 (PM_4_01 p q) (PM_4_01 q r) := by rfl
+example : PM_4_34 p q r = PM_3_01 (PM_3_01 p q) r := by rfl
+LEAN
+  } > "$tmp/DefinitionCheck.lean"
+  lake env lean "$tmp/DefinitionCheck.lean"
+}
+check_definitions Challenge
+check_definitions Solution
+echo 'Six definition equations checked in each module.'
+
 # ∗2·33, Vol. I p. 110. Same type, different syntax tree. The positive
 # comparison above uses the original Solution. Change only its unused body.
 (
@@ -96,12 +123,12 @@ src.write_text(text.replace(old, new))
 PY
   lake build
   echo 'Right-grouped ∗2·33 built successfully.'
-  if lake comparator --config "$tmp/check.json" > "$tmp/grouping33.log" 2>&1; then
-    cat "$tmp/grouping33.log"
-    echo 'Comparator accepted the changed body of Principia.PM_2_33' >&2
+  if check_definitions Solution > "$tmp/grouping33.log" 2>&1; then
+    echo 'Definition check accepted right-grouped ∗2·33' >&2
     exit 1
   fi
   cat "$tmp/grouping33.log"
-  grep -Ei '(mismatch|differ|do not match|does not match|not equal).*Principia\.PM_2_33\b|Principia\.PM_2_33\b.*(mismatch|differ|do not match|does not match|not equal)' "$tmp/grouping33.log"
-  echo 'Changed body of Principia.PM_2_33 rejected.'
+  grep -F 'PM_2_33' "$tmp/grouping33.log"
+  grep -F 'rfl' "$tmp/grouping33.log"
+  echo 'Definition check rejected the changed body of Principia.PM_2_33.'
 )
