@@ -64,7 +64,8 @@ jobs:
                       Scope931.through_three Scope931.last_folds Scope931.finish_from_four \
                       Scope931.compare_orders Scope931.typed_orders \
                       Scope931.separated Scope931.matrix931 Scope931.dependent_control Scope931.finish_if_outer03 \
-                      Scope932.add_instance Scope932.universal Scope932.via925 Scope932.existential Scope932.distinct; do
+                      Scope932.add_instance Scope932.universal Scope932.via925 Scope932.existential Scope932.distinct \
+                      Scope925.lift_identity Scope932.Printed.composite_steps Scope932.Printed.printed32; do
             grep -Fx "'M2.SectionB.$decl' does not depend on any axioms" "$RUNNER_TEMP/section-b.log"
           done
       - name: Verify detachment and reject a changed conclusion
