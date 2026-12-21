@@ -627,11 +627,24 @@ example (p q r : Formula) :
 
 #print axioms Principia.PM_2_74
 
-/-- Vol. I, ∗2·75, p. 113. To apply ∗2·53 at q,p, first exchange
-    the disjuncts. Regroup p ∨ (¬q ∨ r) by ∗2·31 before ∗2·74. -/
+/-- Vol. I, ∗2·75, p. 113. The bracket cites ∗2·74[¬q/q], ∗2·53 and
+    ∗2·31. The first needs ¬q ⊃ p, whereas ∗2·53 at p,q gives ¬p ⊃ q.
+    Supply Perm as in the nearby ∗2·8. The bracket leaves this choice open. -/
 theorem Principia.PM_2_75 (p q r : Formula) :
     Derives (imp (disj p q) (imp (disj p (imp q r)) (disj p r))) := by
-  have h := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_53 q p)) (Derives.perm p q)
+  have h : Derives (imp (disj p q) (imp (neg q) p)) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_53 q p)) (Derives.perm p q)
+  have k : Derives (imp (disj p q) (imp (disj (disj p (neg q)) r) (disj p r))) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_74 p (neg q) r)) h
+  have pre := Derives.mp (PM_2_06 _ _ (disj p r)) (PM_2_31 p (neg q) r)
+  exact Derives.mp (Derives.mp (PM_2_05 (disj p q) _ _) pre) k
+
+-- Comparison. Use ∗2·53 in the original order and apply ∗2·15
+-- to its consequent. This supplies the same premise after ∗2·53.
+example (p q r : Formula) :
+    Derives (imp (disj p q) (imp (disj p (imp q r)) (disj p r))) := by
+  have h : Derives (imp (disj p q) (imp (neg q) p)) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_15 p q)) (PM_2_53 p q)
   have k := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_74 p (neg q) r)) h
   have pre := Derives.mp (PM_2_06 _ _ (disj p r)) (PM_2_31 p (neg q) r)
   exact Derives.mp (Derives.mp (PM_2_05 (disj p q) _ _) pre) k
@@ -653,7 +666,8 @@ theorem Principia.PM_2_77 (p q r : Formula) :
 /-- Vol. I, ∗2·8, p. 113. Perm and ∗2·53 give ¬r ⊃ q, then use ∗2·38. -/
 theorem Principia.PM_2_8 (q r s : Formula) :
     Derives (imp (disj q r) (imp (disj (neg r) s) (disj q s))) := by
-  have h := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_53 r q)) (Derives.perm q r)
+  have h : Derives (imp (disj q r) (imp (neg r) q)) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_53 r q)) (Derives.perm q r)
   exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_38 s (neg r) q)) h
 
 /-- Vol. I, ∗2·81, p. 113. Sum gives line (1). Apply Syll to ∗2·76 for line (2). -/
