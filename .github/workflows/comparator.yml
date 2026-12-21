@@ -44,7 +44,8 @@ jobs:
                       TwoBinder.readings TwoBinder.evaluated_iff TwoBinder.argument_order \
                       TwoBinder.Agree.apply TwoBinder.eval_ren TwoBinder.eval_sub \
                       TwoBinder.substitution_law TwoBinder.coincidence TwoBinder.unused_value \
-                      TwoBinder.replacements_iff TwoBinder.typed_substitution; do
+                      TwoBinder.replacements_iff TwoBinder.typed_substitution \
+                      TwoBinder.named_replacements_iff TwoBinder.named_typed_eval; do
             grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
           done
           lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
