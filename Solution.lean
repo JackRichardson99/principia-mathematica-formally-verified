@@ -786,6 +786,32 @@ theorem Principia.PM_3_03 (p q : Formula)
   have line4 : Derives (imp q (PM_3_01 p q)) := Derives.mp line3 hp
   exact Derives.mp line4 hq
 
+-- E-003. Keep the citation issue separate from the repeated ψ in
+-- the Gutenberg demonstration. The repeated product fits the target
+-- as a formula exactly when the two arguments coincide.
+example (p q : Formula) : PM_3_01 p q = PM_3_01 q q ↔ p = q := by
+  constructor
+  · intro h
+    exact Formula.neg.inj (Formula.disj.inj (Formula.neg.inj h)).1
+  · intro h
+    cases h
+    rfl
+
+-- Both inputs are asserted and have distinct syntax. A diagonal test
+-- alone would fail to distinguish the two transcriptions.
+example (p : Formula) :
+    Derives (PM_3_01 (imp p p) (disj p (neg p))) ∧
+    PM_3_01 (imp p p) (disj p (neg p)) ≠ PM_3_01 (disj p (neg p)) (disj p (neg p)) := by
+  refine ⟨PM_3_03 _ _ (PM_2_08 p) (PM_2_11 p), ?_⟩
+  intro h
+  have e : neg p = p := (Formula.disj.inj
+    (Formula.neg.inj (Formula.disj.inj (Formula.neg.inj h)).1)).1
+  clear h
+  induction p with
+  | var => cases e
+  | disj => cases e
+  | neg a ih => exact ih (Formula.neg.inj e)
+
 #print axioms Principia.PM_3_01
 #print axioms Principia.PM_3_02
 #print axioms Principia.PM_3_03
@@ -821,10 +847,24 @@ theorem Principia.PM_3_14 (p q : Formula) :
     Derives (imp (disj (neg p) (neg q)) (neg (PM_3_01 p q))) :=
   Derives.mp (PM_2_03 (PM_3_01 p q) (disj (neg p) (neg q))) (PM_3_1 p q)
 
+-- Check the direction of both Transp readings independently. On
+-- unfolding ∗3·01, ∗3·13 eliminates a double negation and ∗3·14
+-- introduces it. The numbered proofs retain ∗3·11 and ∗3·1 respectively.
+example (p q : Formula) :
+    Derives (imp (neg (PM_3_01 p q)) (disj (neg p) (neg q))) ∧
+    Derives (imp (disj (neg p) (neg q)) (neg (PM_3_01 p q))) :=
+  ⟨PM_2_14 (disj (neg p) (neg q)), PM_2_12 (disj (neg p) (neg q))⟩
+
 /-- Vol. I, ∗3·2, p. 116. ∗3·12 regrouped by ∗2·32 and read through ∗1·01. -/
 theorem Principia.PM_3_2 (p q : Formula) :
     Derives (imp p (imp q (PM_3_01 p q))) :=
   Derives.mp (PM_2_32 (neg p) (neg q) (PM_3_01 p q)) (PM_3_12 p q)
+
+-- Recover the *form* of ∗3·03 from the later ∗3·2 by detaching
+-- twice. This comparison cannot supply a historical premise at ∗3·03.
+example (p q : Formula) (hp : Derives p) (hq : Derives q) :
+    Derives (PM_3_01 p q) :=
+  Derives.mp (Derives.mp (PM_3_2 p q) hp) hq
 
 /-- Vol. I, ∗3·21, p. 116. Comm (∗2·04) on ∗3·2. -/
 theorem Principia.PM_3_21 (p q : Formula) :
