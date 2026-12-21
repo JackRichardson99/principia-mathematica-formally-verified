@@ -82,8 +82,8 @@ images (printed page P = djvu page P+22) for every item, with Project
 Gutenberg #78050 as an independent transcription. Caution: Gutenberg
 silently applies the printed Errata (its transcriber's note says so) and
 gives intended readings elsewhere, so Gutenberg alone cannot distinguish
-a print error from a Wikisource slip — E-001/E-002 below were initially
-misread that way. The Wikisource scan copy also carries hand corrections
+a print error from a Wikisource slip. E-001 and E-002 illustrate why
+the evidence for each reading must be recorded separately. The Wikisource scan copy also carries hand corrections
 (ink), noted where relevant. Page numbers below are 1910.
 
 - E-001 *2.06 summary: **genuine 1910 print error.** Summary p.103 prints
@@ -93,14 +93,18 @@ misread that way. The Wikisource scan copy also carries hand corrections
   q read r" (same page, line 7: "assumption" → "assertion", also
   hand-corrected in the scan). Gutenberg applies the Errata and prints
   `p⊃r`. Formal statement p.104 is correct.
-- E-002 *2.51/*2.52 identical: **genuine 1910 print error, ledger fixed.**
-  Print p.112 gives *2.52 the same statement as *2.51,
-  `∼(p⊃q) .⊃. p⊃∼q`; the intended `∼(p⊃q) .⊃. ∼p⊃∼q` is required by
-  the derivation from *2.49 (substituting ∼p for p) and by *2.521
-  (`[*2·52·17]` yielding `q⊃p`). In the scan the missing `∼` before `p`
-  is hand-inserted (squeezed over the dot); Gutenberg gives the intended
-  reading. Not in the printed Errata. Ledger statement for *2.52
-  corrected to the intended form 2026-12-16.
+- E-002 ∗2·52. **Mathematical reading settled. Origin of the mark open.**
+  The [Wikisource text of p. 112](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/134)
+  repeats the consequent of ∗2·51. The scan has a mark before the second
+  `p`, previously classified here as a handwritten correction. Establishing
+  what the unmarked setting contained requires another 1910 witness.
+  [Gutenberg](https://www.gutenberg.org/files/78050/78050-src/78050-src.htm#Page_112)
+  gives `∼(p⊃q) .⊃. ∼p⊃∼q`, the reading adopted on 2026-12-16.
+  Substitution of ∼p for p in ∗2·49 yields that formula and ∗2·17 then
+  gives the link needed in ∗2·521. With p false and q true the shorter
+  consequent alone cannot imply q⊃p. Both full formulas are derivable.
+  See [the edition comparison](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/43)
+  and [the Lean checks](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/88).
 - E-003 *3.03 Dem. cites `(*3·03)` for `(*3·01)`: **genuine 1910 print
   error, confirmed on the page image** (p.116, Dem. step (3):
   `⊢.(2).(*3·03).⊃…`; compare `(*3·01)` in *3.1/*3.11 on the same page).
