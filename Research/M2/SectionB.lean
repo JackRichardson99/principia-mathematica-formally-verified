@@ -1186,7 +1186,7 @@ theorem lift_identity {u z xs ys b l1 l2 l3 l4 : F}
     (hz : G 0 = some .ind) (hc : BodyAt G .ind u) (pc : Plain z)
     (occ : Occurs 0 z) (occX : Occurs 0 (ex xs))
     (ez : instantiateF (free 0) u = z)
-    (eb : instantiateF (free 0) b = xs)
+    (eb : instantiateF (free 0) b = ex xs)
     (exs : instantiateF (free 0) xs = ex ys)
     (eys : instantiateF (free 0) ys = selfImp (selfImp z))
     (closeZ : generalizeF 0 .ind (selfImp z) = every (selfImp u))
@@ -1203,7 +1203,7 @@ theorem lift_identity {u z xs ys b l1 l2 l3 l4 : F}
   have h5 := step_ready d4 h6.1 h6.2
   have hb : BodyAt G .ind b := step_ready d5 h5.1 h5.2
   have bx : BodyAt G .ind xs :=
-    Eq.mp (congrArg (BodyAt G .ind) eb) (pm915_open hb (Has.var hz) True.intro)
+    Eq.mp (congrArg (Ready G) eb) (pm915_open hb (Has.var hz) True.intro)
   have bys : Ready G (ex ys) :=
     Eq.mp (congrArg (Ready G) exs) (pm915_open bx (Has.var hz) True.intro)
   have rc : Ready G z := ez ▸ pm915_open hc (Has.var hz) True.intro
