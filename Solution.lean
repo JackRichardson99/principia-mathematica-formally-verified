@@ -444,9 +444,28 @@ theorem Principia.PM_2_52 (p q : Formula) :
       PM_2_49 (neg p) q
     exact h
 
+-- Semantic audit of the isolated link in ∗2·521 (see the review in #43).
+-- The valuation makes p false and q true. This excludes an unrestricted
+-- bridge from the short consequent, not the full implication of ∗2·51.
+example : ¬ Derives (imp (imp (var 0) (neg (var 1))) (imp (var 1) (var 0))) := by
+  intro d
+  let v : Nat → Prop := fun i => i = 1
+  have step := (Principia.bridge v _ _).mp (Principia.sound v d)
+  have left : holds v (imp (var 0) (neg (var 1))) := by
+    apply (Principia.bridge v _ _).mpr
+    intro hp
+    change (0 : Nat) = 1 at hp
+    cases hp
+  have bad := (Principia.bridge v _ _).mp (step left) (show holds v (var 1) from rfl)
+  change (0 : Nat) = 1 at bad
+  cases bad
+
+/-- ∗2·521. The two negative arguments are required for this use of ∗2·17. -/
 theorem Principia.PM_2_521 (p q : Formula) :
     Derives (imp (neg (imp p q)) (imp q p)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_17 q p)) (PM_2_52 p q)
+  by
+    have link : Derives (imp (imp (neg p) (neg q)) (imp q p)) := PM_2_17 q p
+    exact Derives.mp (Derives.mp (PM_2_05 _ _ _) link) (PM_2_52 p q)
 
 theorem Principia.PM_2_53 (p q : Formula) : Derives (imp (disj p q) (imp (neg p) q)) :=
   Derives.mp (PM_2_38 q _ _) (PM_2_12 p)
