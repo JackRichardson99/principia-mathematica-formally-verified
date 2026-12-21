@@ -1062,7 +1062,7 @@ example (p q r : Formula) :
 /-- Vol. I, ∗3·43 (Comp), p. 118. ∗3·2 lifted by Syll, ∗2·77 and Imp. -/
 theorem Principia.PM_3_43 (p q r : Formula) :
     Derives (imp (PM_3_01 (imp p q) (imp p r)) (imp p (PM_3_01 q r))) := by
-  -- Printed (1) is ∗3·2 alone. Syll begins the next chain.
+  -- Printed (1) is ∗3·2 alone. Syll begins the next inference.
   have line1 : Derives (imp q (imp r (PM_3_01 q r))) := PM_3_2 q r
   have syllStep43 : Derives (imp (imp p q) (imp p (imp r (PM_3_01 q r)))) :=
     Derives.mp (PM_2_05 p _ _) line1
