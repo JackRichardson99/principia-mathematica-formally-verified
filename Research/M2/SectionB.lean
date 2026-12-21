@@ -1180,37 +1180,55 @@ theorem composite_steps :
   exact ⟨.left (.root .d01), .right (.left (.root .d01)), .right (.root inner),
     .root outer, .binder (.binder (.root first))⟩
 
+-- Share the proof of quantified identity across two different matrices.
+-- Each caller supplies the actual substitution equations and five folds.
+theorem lift_identity {u z xs ys b l1 l2 l3 l4 : F}
+    (hz : G 0 = some .ind) (hc : BodyAt G .ind u) (pc : Plain z)
+    (occ : Occurs 0 z) (occX : Occurs 0 (ex xs))
+    (ez : instantiateF (free 0) u = z)
+    (eb : instantiateF (free 0) b = xs)
+    (exs : instantiateF (free 0) xs = ex ys)
+    (eys : instantiateF (free 0) ys = selfImp (selfImp z))
+    (closeZ : generalizeF 0 .ind (selfImp z) = every (selfImp u))
+    (closeX : generalizeF 0 .ind (ex xs) = every b)
+    (steps : AtStep (impliesF (every (selfImp u)) (selfImp (every u))) l1 ∧
+      AtStep l1 l2 ∧ AtStep l2 l3 ∧ AtStep l3 l4 ∧ AtStep l4 (every b)) :
+    Trace G .original (selfImp (every u)) := by
+  have t : Ready G (impliesF (every (selfImp u)) (selfImp (every u))) :=
+    ⟨⟨⟨hc.1,hc.1⟩,hc.1,hc.1⟩, ⟨hc.2,hc.2⟩,hc.2,hc.2⟩
+  obtain ⟨d1,d2,d3,d4,d5⟩ := steps
+  have i := step_ready d1 t.1 t.2
+  have h7 := step_ready d2 i.1 i.2
+  have h6 := step_ready d3 h7.1 h7.2
+  have h5 := step_ready d4 h6.1 h6.2
+  have hb : BodyAt G .ind b := step_ready d5 h5.1 h5.2
+  have bx : BodyAt G .ind xs :=
+    Eq.mp (congrArg (BodyAt G .ind) eb) (pm915_open hb (Has.var hz) True.intro)
+  have bys : Ready G (ex ys) :=
+    Eq.mp (congrArg (Ready G) exs) (pm915_open bx (Has.var hz) True.intro)
+  have rc : Ready G z := ez ▸ pm915_open hc (Has.var hz) True.intro
+  have idc : Trace G .original (selfImp z) := Trace.pm21 pc rc
+  have one : Trace G .original (selfImp (selfImp z)) :=
+    Trace.pm21 (u := selfImp z) ⟨pc,pc⟩ ⟨⟨rc.1,rc.1⟩,rc.2,rc.2⟩
+  have two : Trace G .original (ex ys) := Trace.detach (u := instantiateF (free 0) ys) (eys.symm ▸ one) (Trace.pm91 hz (u := ys) bys)
+  have three : Trace G .original (ex xs) := Trace.detach (u := instantiateF (free 0) xs) (exs.symm ▸ two) (Trace.pm91 hz bx)
+  have four : Trace G .original (every b) := closeX ▸ Trace.generalize hz occX three
+  have m := Trace.context d1 (Trace.context d2
+    (Trace.context d3 (Trace.context d4 (Trace.context d5 four))))
+  have point : Trace G .original (every (selfImp u)) :=
+    closeZ ▸ Trace.generalize hz (u := selfImp z) (.inl occ) idc
+  exact Trace.detach point m
+
 theorem composite_identity (hp : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
     (hz : G 0 = some .ind) : Trace G .original (selfImp (every (c 0))) := by
   have hc : BodyAt G .ind (c 0) :=
     ⟨⟨Has.var hp, Has.ap (Has.var hf) (Has.idx rfl)⟩,
       True.intro, True.intro, Nat.zero_lt_succ 0⟩
-  have t : Ready G mono :=
-    ⟨⟨⟨hc.1,hc.1⟩,hc.1,hc.1⟩, ⟨hc.2,hc.2⟩,hc.2,hc.2⟩
-  obtain ⟨d1,d2,d3,d4,d5⟩ := composite_steps
-  have i := step_ready d1 t.1 t.2
-  have h7 := step_ready d2 i.1 i.2
-  have h6 := step_ready d3 h7.1 h7.2
-  have h5 := step_ready d4 h6.1 h6.2
-  have h4 := step_ready d5 h5.1 h5.2
-  have body : BodyAt G .ind (ex (ex (disj (shift negAntecedent) (impliesF (c 0) (c 2))))) := h4
-  have bx : BodyAt G .ind xSlot := pm915_open body (Has.var hz) True.intro
-  have bys : BodyAt G .ind ySlot := pm915_open bx (Has.var hz) True.intro
-  have rc : Ready G cz := pm915_open hc (Has.var hz) True.intro
-  have pc : Plain cz := ⟨True.intro, True.intro, True.intro⟩
-  have idc : Trace G .original (selfImp cz) := Trace.pm21 pc rc
-  have one : Trace G .original (selfImp (selfImp cz)) :=
-    Trace.pm21 (u := selfImp cz) ⟨pc,pc⟩ ⟨⟨rc.1,rc.1⟩,rc.2,rc.2⟩
-  have two : Trace G .original (ex ySlot) := Trace.detach one (Trace.pm91 hz bys)
-  have three : Trace G .original (ex xSlot) := Trace.detach two (Trace.pm91 hz bx)
   have occ : Occurs 0 cz := .inr (.inr rfl)
-  have four : Trace G .original fourth :=
-    Trace.generalize hz (u := ex xSlot) (.inr (.inr occ)) three
-  have m : Trace G .original mono := Trace.context d1 (Trace.context d2
-    (Trace.context d3 (Trace.context d4 (Trace.context d5 four))))
-  have point : Trace G .original (every (selfImp (c 0))) :=
-    Trace.generalize hz (u := selfImp cz) (.inl occ) idc
-  exact Trace.detach point m
+  exact lift_identity (xs := xSlot) (ys := ySlot)
+    (b := ex (ex (disj (shift negAntecedent) (impliesF (c 0) (c 2)))))
+    hz hc ⟨True.intro,True.intro,True.intro⟩ occ (.inr (.inr occ))
+    rfl rfl rfl rfl rfl rfl composite_steps
 
 theorem pm925 (hp : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
     (hz : G 0 = some .ind) :
@@ -1572,6 +1590,47 @@ theorem distinct : goal32 ≠ goal33 := by
   intro bad
   cases bad
 
+namespace Printed
+abbrev selfImp := Scope925.selfImp
+abbrev c (i : Nat) := impliesF q (disj (phi 1 i) q)
+abbrev cz := line1
+abbrev negAntecedent := F.neg (selfImp (c 0))
+abbrev ySlot := impliesF (selfImp cz) (impliesF (c 0) cz)
+abbrev xSlot := ex (impliesF (selfImp (c 1)) (impliesF (c 0) cz))
+abbrev fourth := every (ex (ex (disj (shift negAntecedent) (impliesF (c 0) (c 2)))))
+abbrev fifth := every (ex (disj negAntecedent (ex (impliesF (c 0) (c 2)))))
+abbrev sixth := disj (ex negAntecedent) (every (ex (impliesF (c 0) (c 1))))
+abbrev seventh := disj (ex negAntecedent) (disj (ex (.neg (c 0))) (every (c 0)))
+abbrev before := disj (ex negAntecedent) (selfImp (every (c 0)))
+abbrev mono := impliesF (every (selfImp (c 0))) (selfImp (every (c 0)))
+
+theorem composite_steps :
+    AtStep mono before ∧ AtStep before seventh ∧ AtStep seventh sixth ∧
+    AtStep sixth fifth ∧ AtStep fifth fourth := by
+  have plain : Plain (c 0) := ⟨True.intro, ⟨True.intro, True.intro⟩, True.intro⟩
+  have inner : Expands (disj (ex (.neg (c 0))) (every (c 0)))
+      (every (ex (impliesF (c 0) (c 1)))) :=
+    Expands.d08 (p := c 0) (r := .neg (c 0))
+  have outer : Expands sixth fifth :=
+    Expands.d08 (p := ex (impliesF (c 0) (c 1))) (r := negAntecedent)
+  have first : Expands (disj negAntecedent (ex (impliesF (c 0) (c 2))))
+      (ex (disj (shift negAntecedent) (impliesF (c 0) (c 2)))) :=
+    .d06 ⟨plain, plain⟩
+  exact ⟨.left (.root .d01), .right (.left (.root .d01)), .right (.root inner),
+    .root outer, .binder (.binder (.root first))⟩
+
+
+theorem printed32 (hq : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
+    (hx : G 0 = some .ind) : Trace G .original goal32 := by
+  have occ : Occurs 0 cz := .inr (.inl (.inr rfl))
+  have pc : Plain cz := ⟨True.intro, ⟨True.intro, True.intro⟩, True.intro⟩
+  have idq := Scope925.lift_identity (xs := xSlot) (ys := ySlot)
+    (b := ex (ex (disj (shift negAntecedent) (impliesF (c 0) (c 2)))))
+    hx (add_instance hq hf hx).1 pc occ (.inr (.inr occ))
+    rfl rfl rfl rfl rfl rfl composite_steps
+  exact via925 idq (universal hq hf hx).1
+
+end Printed
 end Scope932
 
 end M2.SectionB
@@ -1689,3 +1748,6 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope932.via925
 #print axioms M2.SectionB.Scope932.existential
 #print axioms M2.SectionB.Scope932.distinct
+#print axioms M2.SectionB.Scope925.lift_identity
+#print axioms M2.SectionB.Scope932.Printed.composite_steps
+#print axioms M2.SectionB.Scope932.Printed.printed32
