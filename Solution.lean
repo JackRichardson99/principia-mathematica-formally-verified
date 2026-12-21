@@ -674,8 +674,11 @@ theorem Principia.PM_2_8 (q r s : Formula) :
 theorem Principia.PM_2_81 (p q r s : Formula) :
     Derives (imp (imp q (imp r s))
       (imp (disj p q) (imp (disj p r) (disj p s)))) := by
-  have h := Derives.sum p q (imp r s)
-  have k := Derives.mp (PM_2_05 (disj p q) _ _) (PM_2_76 p r s)
+  have h : Derives (imp (imp q (imp r s)) (imp (disj p q) (disj p (imp r s)))) :=
+    Derives.sum p q (imp r s)
+  have k : Derives (imp (imp (disj p q) (disj p (imp r s)))
+      (imp (disj p q) (imp (disj p r) (disj p s)))) :=
+    Derives.mp (PM_2_05 (disj p q) _ _) (PM_2_76 p r s)
   exact Derives.mp (Derives.mp (PM_2_05 _ _ _) k) h
 
 /-- Vol. I, ∗2·82, p. 113. The printed substitution gives right grouping.
@@ -683,7 +686,9 @@ theorem Principia.PM_2_81 (p q r s : Formula) :
 theorem Principia.PM_2_82 (p q r s : Formula) :
     Derives (imp (disj (disj p q) r)
       (imp (disj (disj p (neg r)) s) (disj (disj p q) s))) := by
-  have h := Derives.mp (PM_2_81 p (disj q r) (disj (neg r) s) (disj q s)) (PM_2_8 q r s)
+  have h : Derives (imp (disj p (disj q r))
+      (imp (disj p (disj (neg r) s)) (disj p (disj q s)))) :=
+    Derives.mp (PM_2_81 p (disj q r) (disj (neg r) s) (disj q s)) (PM_2_8 q r s)
   have a := Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (PM_2_32 p q r)
   have b := Derives.mp (PM_2_06 _ _ (disj p (disj q s))) (PM_2_32 p (neg r) s)
   have c := Derives.mp (Derives.mp (PM_2_05 _ _ _) b) a
@@ -698,12 +703,21 @@ theorem Principia.PM_2_82 (p q r s : Formula) :
     the grouping of ∗2·33 to nested implications. -/
 theorem Principia.PM_2_83 (p q r s : Formula) :
     Derives (imp (imp p (imp q r)) (imp (imp p (imp r s)) (imp p (imp q s)))) := by
-  have h := PM_2_82 (neg p) (neg q) r s
+  have h : Derives (imp (disj (disj (neg p) (neg q)) r)
+      (imp (disj (disj (neg p) (neg r)) s) (disj (disj (neg p) (neg q)) s))) :=
+    PM_2_82 (neg p) (neg q) r s
   have a := Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (PM_2_31 (neg p) (neg q) r)
   have b := Derives.mp (PM_2_06 _ _ (disj (disj (neg p) (neg q)) s)) (PM_2_31 (neg p) (neg r) s)
   have c := Derives.mp (Derives.mp (PM_2_05 _ _ _) b) a
   have d := Derives.mp (PM_2_05 (imp p (imp r s)) _ _) (PM_2_32 (neg p) (neg q) s)
   exact Derives.mp (Derives.mp (PM_2_05 _ _ _) d) c
+
+-- Comparison for ∗2·83. Specialize the intermediate, right-grouped
+-- result of ∗2·82 before applying the ∗2·33 convention. All three
+-- occurrences then unfold directly. The named proof keeps the ∗2·82 citation.
+example (p q r s : Formula) :
+    Derives (imp (imp p (imp q r)) (imp (imp p (imp r s)) (imp p (imp q s)))) :=
+  Derives.mp (PM_2_81 (neg p) (imp q r) (imp r s) (imp q s)) (PM_2_8 (neg q) r s)
 
 /-- Vol. I, ∗2·85, p. 113. Lift line (1) under ¬p by Add to supply
     the second premise of ∗2·83. Comm and ∗2·54 finish the argument. -/
