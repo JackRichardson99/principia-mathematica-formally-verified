@@ -549,13 +549,23 @@ theorem Principia.PM_2_67 (p q : Formula) :
   -- (3) (1), (2), Syll
   exact Derives.mp (Derives.mp (PM_2_05 (imp (disj p q) q) _ _) l2) l1
 
+/-- Vol. I, p. 113. In (1) the antecedent ¬p ∨ q of the inner
+    implication in ∗2·67[¬p/p] is definitionally p ⊃ q. -/
 theorem Principia.PM_2_68 (p q : Formula) :
     Derives (imp (imp (imp p q) q) (disj p q)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_54 p q)) (PM_2_67 (neg p) q)
+  by
+    have line1 : Derives (imp (imp (imp p q) q) (imp (neg p) q)) :=
+      PM_2_67 (neg p) q
+    exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_54 p q)) line1
 
+/-- ∗2·69. The two compositions expand the bracketed chain.
+    Perm acts on the consequent of ∗2·68 before ∗2·62[q,p/p,q]. -/
 theorem Principia.PM_2_69 (p q : Formula) :
     Derives (imp (imp (imp p q) q) (imp (imp q p) p)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_62 q p)) (Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.perm p q)) (PM_2_68 p q))
+  by
+    have exchanged : Derives (imp (imp (imp p q) q) (disj q p)) :=
+      Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.perm p q)) (PM_2_68 p q)
+    exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_62 q p)) exchanged
 
 #print axioms Principia.PM_2_36
 #print axioms Principia.PM_2_37
@@ -603,6 +613,15 @@ theorem Principia.PM_2_74 (p q r : Formula) :
     Derives (imp (imp q p) (imp (disj (disj p q) r) (disj p r))) := by
   have h := Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.assoc p q r)) (PM_2_32 p q r)
   have swap := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_31 q p r)) h
+  have pre := Derives.mp (PM_2_06 _ _ (disj p r)) swap
+  exact Derives.mp (Derives.mp (PM_2_05 (imp q p) _ _) pre) (PM_2_73 q p r)
+
+-- Comparison only. With left grouping, ∗2·38 transports Perm across
+-- the final disjunct directly. Keep the cited Assoc in the named proof.
+example (p q r : Formula) :
+    Derives (imp (imp q p) (imp (disj (disj p q) r) (disj p r))) := by
+  have swap : Derives (imp (disj (disj p q) r) (disj (disj q p) r)) :=
+    Derives.mp (PM_2_38 r (disj p q) (disj q p)) (Derives.perm p q)
   have pre := Derives.mp (PM_2_06 _ _ (disj p r)) swap
   exact Derives.mp (Derives.mp (PM_2_05 (imp q p) _ _) pre) (PM_2_73 q p r)
 
