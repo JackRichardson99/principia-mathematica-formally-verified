@@ -2165,3 +2165,73 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.inspect_supported
 #print axioms M2.TwoBinder.checked_exact
 #print axioms M2.TwoBinder.inspect_cases
+
+namespace M2.TwoBinder
+open T
+variable {α : Type}
+
+/-- Check a proposed location independently of the traversal order. -/
+inductive AtBinder (b : Bool) : T → Issue → Prop where
+  | here {k t} : k ≠ Ty.ind → AtBinder b (all k t) (.binder k)
+  | fn {f u e} : AtBinder b f e → AtBinder b (app f u) (.fn e)
+  | arg {f u e} : AtBinder b u e → AtBinder b (app f u) (.arg e)
+  | body {s e} : b = true → AtBinder b s e → AtBinder b (all .ind s) (.body e)
+
+theorem inspect_location (b : Bool) (t : T) (e : Issue)
+    (h : inspectQ b t = some e) : AtBinder b t e := by
+  induction t generalizing e with
+  | free | bound => cases h
+  | app f u ih jh =>
+    rw [inspectQ] at h
+    cases hf : inspectQ b f with
+    | some i =>
+      rw [hf] at h
+      cases h
+      exact .fn (ih i hf)
+    | none =>
+      rw [hf] at h
+      change (inspectQ b u).map Issue.arg = some e at h
+      cases hu : inspectQ b u with
+      | none => rw [hu] at h; cases h
+      | some i =>
+        rw [hu] at h
+        cases h
+        exact .arg (jh i hu)
+  | all k s ih =>
+    cases k with
+    | prop | arr =>
+      cases h
+      exact .here (by intro eq; cases eq)
+    | ind =>
+      cases b with
+      | false => cases h
+      | true =>
+        change (inspectQ true s).map Issue.body = some e at h
+        cases hs : inspectQ true s with
+        | none => rw [hs] at h; cases h
+        | some i =>
+          rw [hs] at h
+          cases h
+          exact .body rfl (ih i hs)
+
+theorem inspect_named_sub (b : Bool) (domain : b = true ↔ Nonempty α)
+    (scope : List Nat) (x : Nat) (v t : N) :
+    let ok := fun n => inspectQ b (resolve (env scope) n) = none
+    ok (namedSub scope x v t) ↔ ok t ∧ (NamedReached α x scope t → ok v) := by
+  exact (inspect_supported b domain _).trans
+    ((named_supported_sub α scope x v t).trans
+      (and_congr (inspect_supported b domain _).symm
+        (imp_congr Iff.rfl (inspect_supported b domain _).symm)))
+
+/-- Genuine falsity remains a successful value. -/
+theorem checked_false (ρ : Nat → Val Unit) :
+    let dom : true = true ↔ Nonempty Unit := ⟨fun _ => ⟨()⟩, fun _ => rfl⟩
+    let σ : Nat → Val Unit := fun _ => .truth False
+    checkedEval σ ρ true dom (free 0) = .ok (.truth False) ∧
+    checkedEval σ ρ true dom objFirst = .error (.body (.binder (.arr .ind .prop))) :=
+  ⟨rfl, rfl⟩
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.inspect_location
+#print axioms M2.TwoBinder.inspect_named_sub
+#print axioms M2.TwoBinder.checked_false
