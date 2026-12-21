@@ -786,6 +786,32 @@ theorem Principia.PM_3_03 (p q : Formula)
   have line4 : Derives (imp q (PM_3_01 p q)) := Derives.mp line3 hp
   exact Derives.mp line4 hq
 
+-- E-003. Keep the citation issue separate from the repeated ψ in
+-- the Gutenberg demonstration. The repeated product fits the target
+-- as a formula exactly when the two arguments coincide.
+example (p q : Formula) : PM_3_01 p q = PM_3_01 q q ↔ p = q := by
+  constructor
+  · intro h
+    exact Formula.neg.inj (Formula.disj.inj (Formula.neg.inj h)).1
+  · intro h
+    cases h
+    rfl
+
+-- Both inputs are asserted and have distinct syntax. A diagonal test
+-- alone would fail to distinguish the two transcriptions.
+example (p : Formula) :
+    Derives (PM_3_01 (imp p p) (disj p (neg p))) ∧
+    PM_3_01 (imp p p) (disj p (neg p)) ≠ PM_3_01 (disj p (neg p)) (disj p (neg p)) := by
+  refine ⟨PM_3_03 _ _ (PM_2_08 p) (PM_2_11 p), ?_⟩
+  intro h
+  have e : neg p = p := (Formula.disj.inj
+    (Formula.neg.inj (Formula.disj.inj (Formula.neg.inj h)).1)).1
+  clear h
+  induction p with
+  | var => cases e
+  | disj => cases e
+  | neg a ih => exact ih (Formula.neg.inj e)
+
 #print axioms Principia.PM_3_01
 #print axioms Principia.PM_3_02
 #print axioms Principia.PM_3_03
