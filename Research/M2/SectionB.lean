@@ -1471,6 +1471,52 @@ theorem typed_orders (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind) 
   exact ⟨compare_orders.1 (check_scopes hp hx).2.2.2,
     compare_orders.2.1 (step_ready last_folds.2 i.1 i.2)⟩
 
+-- External semantics only. A decision about the independent right
+-- disjunct suffices. No choice function or global classical instance.
+theorem separated {D : Type} (A B : D → Prop) (fallback : D)
+    (split : (∃ z, B z) ∨ ¬ (∃ z, B z)) :
+    (∀ y, ∃ z, A y ∨ B z) ↔ (∃ z, ∀ y, A y ∨ B z) := by
+  constructor
+  · intro h
+    cases split with
+    | inl yes =>
+      obtain ⟨z, hz⟩ := yes
+      exact ⟨z, fun _ => .inr hz⟩
+    | inr no =>
+      refine ⟨fallback, fun y => ?_⟩
+      obtain ⟨z, hz⟩ := h y
+      exact .inl (hz.elim (fun a => a) (fun b => False.elim (no ⟨z,b⟩)))
+  · intro h y
+    obtain ⟨z, hz⟩ := h
+    exact ⟨z, hz y⟩
+
+-- The outer x itself supplies the fallback, including for empty domains
+-- where the outer universal is vacuous.
+theorem matrix931 {D : Type} (P : D → Prop)
+    (split : (∃ z, P z) ∨ ¬ (∃ z, P z)) :
+    (∀ x y, ∃ z, ¬ (P x ∨ P y) ∨ P z) ↔
+    (∀ x, ∃ z, ∀ y, ¬ (P x ∨ P y) ∨ P z) := by
+  have atX := fun x => separated (fun y => ¬ (P x ∨ P y)) P x split
+  exact ⟨fun h x => (atX x).mp (h x), fun h x => (atX x).mpr (h x)⟩
+
+theorem dependent_control :
+    (∀ y : Bool, ∃ z : Bool, y = z) ∧ ¬ (∃ z : Bool, ∀ y : Bool, y = z) := by
+  refine ⟨fun y => ⟨y,rfl⟩, ?_⟩
+  rintro ⟨z,h⟩
+  have bad := (h false).trans (h true).symm
+  cases bad
+
+-- Isolate the proposed outer ∗9·03 fold before touching the inner ∃y.
+-- This is a local premise, not a constructor of Trace or AtStep.
+abbrev outer03 := disj (every (.neg (ex (disj (predAt 1) (predAt 0))))) existsP
+
+theorem finish_if_outer03 (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .ind)
+    (hy : G 2 = some .ind)
+    (fold03 : Trace G .original third → Trace G .original outer03) :
+    Trace G .original goal931 :=
+  finish_from_four (Trace.context (.left (.root .d02))
+    (fold03 (through_three hp hx hy).2))
+
 end Scope931
 
 end M2.SectionB
@@ -1579,3 +1625,7 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope931.finish_from_four
 #print axioms M2.SectionB.Scope931.compare_orders
 #print axioms M2.SectionB.Scope931.typed_orders
+#print axioms M2.SectionB.Scope931.separated
+#print axioms M2.SectionB.Scope931.matrix931
+#print axioms M2.SectionB.Scope931.dependent_control
+#print axioms M2.SectionB.Scope931.finish_if_outer03
