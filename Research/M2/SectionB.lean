@@ -823,6 +823,8 @@ inductive Trace (G : Ctx) : Method → F → Prop where
       Trace G .original (impliesF (disj l r) (.bind exist k u))
   -- ∗1·3 (Add), elementary inputs only.
   -- First-edition ∗1·5, p. 101. The third operand stays on the right.
+  | pm16 {u v w : F} : Plain u → Plain v → Plain w → Ready G u → Ready G v → Ready G w →
+      Trace G .original (impliesF (impliesF v w) (impliesF (disj u v) (disj u w)))
   | pm15 {u v w : F} : Plain u → Plain v → Plain w → Ready G u → Ready G v → Ready G w →
       Trace G .original (impliesF (disj u (disj v w)) (disj v (disj u w)))
   | pm14 {u v : F} : Plain u → Plain v → Ready G u → Ready G v →
@@ -1901,6 +1903,118 @@ theorem grouping (k : Q) :
 
 end Scope94
 
+namespace Scope95
+open Scope921 Scope934 Scope94
+abbrev Elem (G : Ctx) (u : F) := Plain u ∧ Ready G u
+
+theorem combine {a b : F} (ha : Elem G a) (hb : Elem G b) : Elem G (disj a b) :=
+  ⟨⟨ha.1,hb.1⟩, ⟨ha.2.1,hb.2.1⟩, ha.2.2,hb.2.2⟩
+
+theorem syll05 {a b c : F} (ha : Elem G a) (hb : Elem G b) (hc : Elem G c) :
+    Trace G .original (impliesF (impliesF b c) (impliesF (impliesF a b) (impliesF a c))) :=
+  Trace.pm16 (u := .neg a) ha.1 hb.1 hc.1 ha.2 hb.2 hc.2
+
+theorem syll06 {a b c : F} (ha : Elem G a) (hb : Elem G b) (hc : Elem G c) :
+    Trace G .original (impliesF (impliesF a b) (impliesF (impliesF b c) (impliesF a c))) := by
+  have ab : Elem G (impliesF a b) := combine (a := .neg a) ha hb
+  have bc : Elem G (impliesF b c) := combine (a := .neg b) hb hc
+  have ac : Elem G (impliesF a c) := combine (a := .neg a) ha hc
+  exact Trace.detach (syll05 ha hb hc)
+    (Trace.pm15 (u := .neg (impliesF b c)) (v := .neg (impliesF a b)) (w := impliesF a c)
+      bc.1 ab.1 ac.1 bc.2 ab.2 ac.2)
+
+theorem chain {a b c : F} (ha : Elem G a) (hb : Elem G b) (hc : Elem G c)
+    (h : Trace G .original (impliesF b c)) (t : Trace G .original (impliesF a b)) :
+    Trace G .original (impliesF a c) :=
+  Trace.detach t (Trace.detach h (syll05 ha hb hc))
+
+-- Mirror Solution.lean PM_2_36 and PM_2_38. Sum alone adds a on the left.
+theorem right_sum {a b c : F} (ha : Elem G a) (hb : Elem G b) (hc : Elem G c) :
+    Trace G .original (impliesF (impliesF b c) (impliesF (disj b a) (disj c a))) := by
+  have impE : ∀ {u v : F}, Elem G u → Elem G v → Elem G (impliesF u v) :=
+    fun {u v} h j => combine (a := .neg u) h j
+  have ab := combine ha hb
+  have ac := combine ha hc
+  have ca := combine hc ha
+  have ba := combine hb ha
+  have bc := impE hb hc
+  have sum := Trace.pm16 ha.1 hb.1 hc.1 ha.2 hb.2 hc.2
+  have h36 := Trace.detach (Trace.pm14 ha.1 hc.1 ha.2 hc.2) (syll05 ab ac ca)
+  have t36 := chain bc (impE ab ac) (impE ab ca) h36 sum
+  have h38 := Trace.detach (Trace.pm14 hb.1 ha.1 hb.2 ha.2) (syll06 ba ab ca)
+  exact chain bc (impE ab ca) (impE ba ca) h38 t36
+
+abbrev prem := impliesF fixed other
+abbrev lineOne := impliesF prem (impliesF (disj fixed (fz 1)) (disj other (fz 1)))
+
+theorem not_direct (a b c : F) :
+    impliesF (impliesF b c) (impliesF (disj a b) (disj a c)) ≠ lineOne := by
+  intro bad
+  cases bad
+
+abbrev rhs := disj other base934
+abbrev openL := disj fixed (fz 1)
+abbrev openR := disj other (fz 1)
+abbrev target95 (k : Q) := impliesF prem
+  (impliesF (disj fixed (.bind k .ind base934)) (disj other (.bind k .ind base934)))
+abbrev firstSlot := impliesF prem (impliesF added openR)
+abbrev secondSlot := impliesF prem (impliesF openL rhs)
+
+theorem selective_sum :
+    instantiateF (free 0) firstSlot = lineOne ∧
+    instantiateF (free 0) secondSlot = lineOne ∧ firstSlot ≠ secondSlot := by
+  refine ⟨rfl,rfl,?_⟩
+  intro bad
+  cases bad
+
+theorem sum_routes (hp : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
+    (hq : G 3 = some .prop) (hy : G 0 = some .ind) :
+    Trace G .original (target95 univ) ∧ Trace G .original (target95 exist) := by
+  have atomT : BodyAt G .ind base934 :=
+    ⟨Has.ap (Has.var hf) (Has.idx rfl), True.intro, Nat.zero_lt_succ 0⟩
+  have h : Elem G (fz 1) :=
+    ⟨⟨True.intro,True.intro⟩,pm915_open atomT (Has.var hy) True.intro⟩
+  have p0 : Elem G fixed := ⟨True.intro, Has.var hp, True.intro⟩
+  have q0 : Elem G other := ⟨True.intro, Has.var hq, True.intro⟩
+  have one : Trace G .original lineOne := right_sum h p0 q0
+  have l : BodyAt G .ind added := ⟨⟨Has.var hp,atomT.1⟩,True.intro,atomT.2⟩
+  have r : BodyAt G .ind rhs := ⟨⟨Has.var hq,atomT.1⟩,True.intro,atomT.2⟩
+  have y : BodyAt G .ind (fz 1) :=
+    ⟨Has.ap (Has.var hf) (Has.var hy), True.intro, True.intro⟩
+  have u : BodyAt G .ind firstSlot :=
+    ⟨⟨⟨Has.var hp,Has.var hq⟩,l.1,Has.var hq,y.1⟩,
+      ⟨True.intro,True.intro⟩,l.2,True.intro,y.2⟩
+  have e : BodyAt G .ind secondSlot :=
+    ⟨⟨⟨Has.var hp,Has.var hq⟩,⟨Has.var hp,y.1⟩,r.1⟩,
+      ⟨True.intro,True.intro⟩,⟨True.intro,y.2⟩,r.2⟩
+  have pl : Plain (.neg prem) := ⟨True.intro,True.intro⟩
+  have twoU : Trace G .original (impliesF prem (ex (impliesF added openR))) :=
+    Trace.fold (.d06 pl) (Trace.detach one (Trace.pm91 hy u))
+  have twoE : Trace G .original (impliesF prem (ex (impliesF openL rhs))) :=
+    Trace.fold (.d06 pl) (Trace.detach one (Trace.pm91 hy e))
+  have occU : Occurs 0 (impliesF prem (ex (impliesF added openR))) :=
+    .inr (.inr (.inr (.inr rfl)))
+  have occE : Occurs 0 (impliesF prem (ex (impliesF openL rhs))) :=
+    .inr (.inl (.inr (.inr rfl)))
+  have threeU : Trace G .original (impliesF prem (every (ex (Scope934.pairU added rhs)))) :=
+    Trace.fold (.d04 pl) (Trace.generalize hy occU twoU)
+  have threeE : Trace G .original (impliesF prem (every (ex (Scope934.pairE added rhs)))) :=
+    Trace.fold (.d04 pl) (Trace.generalize hy occE twoE)
+  have fourU : Trace G .original (impliesF prem (disj (ex (.neg added)) (every rhs))) :=
+    Trace.context (.right (.root (.d08 (p := rhs) (r := .neg added)))) threeU
+  have fourE : Trace G .original (impliesF prem (disj (every (.neg added)) (ex rhs))) :=
+    Trace.context (.right (.root (.d07 (p := .neg added) (r := rhs)))) threeE
+  have fiveU : Trace G .original (impliesF prem (impliesF (every added) (every rhs))) :=
+    Trace.context (.right (.left (.root .d01))) fourU
+  have fiveE : Trace G .original (impliesF prem (impliesF (ex added) (ex rhs))) :=
+    Trace.context (.right (.left (.root .d02))) fourE
+  exact ⟨Trace.context (.right (.left (.negative (.root (.d04 True.intro)))))
+      (Trace.context (.right (.right (.root (.d04 True.intro)))) fiveU),
+    Trace.context (.right (.left (.negative (.root (.d06 True.intro)))))
+      (Trace.context (.right (.right (.root (.d06 True.intro)))) fiveE)⟩
+
+end Scope95
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -2029,3 +2143,11 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope94.liftPair
 #print axioms M2.SectionB.Scope94.assoc_routes
 #print axioms M2.SectionB.Scope94.grouping
+#print axioms M2.SectionB.Scope95.combine
+#print axioms M2.SectionB.Scope95.syll05
+#print axioms M2.SectionB.Scope95.syll06
+#print axioms M2.SectionB.Scope95.chain
+#print axioms M2.SectionB.Scope95.right_sum
+#print axioms M2.SectionB.Scope95.not_direct
+#print axioms M2.SectionB.Scope95.selective_sum
+#print axioms M2.SectionB.Scope95.sum_routes
