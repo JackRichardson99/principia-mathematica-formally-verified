@@ -1194,12 +1194,18 @@ theorem Principia.PM_4_7 (p q : Formula) :
       (PM_2_08 p))
     (Derives.mp (PM_2_05 p (PM_3_01 p q) q) (PM_3_27 p q))
 
-/-- Vol. I, ∗4·71, p. 126. ∗3·21 on ∗3·26 gives (p ⊃ p.q) ≡ (p ≡ p.q); ∗4·22 chains it
-    with ∗4·7. -/
+/-- Vol. I, ∗4·71, p. 126. In this reconstruction ∗3·21 applied to ∗3·26
+    supplies the forward implication. A second instance of ∗3·26 projects
+    the converse. Combine them by eqv and chain with ∗4·7 by ∗4·22. -/
 theorem Principia.PM_4_71 (p q : Formula) :
-    Derives (PM_4_01 (imp p q) (PM_4_01 p (PM_3_01 p q))) :=
-  Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (PM_4_7 p q)
-    (eqv (Derives.mp (PM_3_21 _ _) (PM_3_26 p q)) (PM_3_26 _ _)))
+    Derives (PM_4_01 (imp p q) (PM_4_01 p (PM_3_01 p q))) := by
+  let a := imp p (PM_3_01 p q)
+  let b := imp (PM_3_01 p q) p
+  have fwd : Derives (imp a (PM_4_01 p (PM_3_01 p q))) :=
+    Derives.mp (PM_3_21 a b) (PM_3_26 p q)
+  have back : Derives (imp (PM_4_01 p (PM_3_01 p q)) a) :=
+    PM_3_26 a b
+  exact Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (PM_4_7 p q) (eqv fwd back))
 
 /-- Vol. I, ∗4·72, p. 126. Reconstruction: Add and ∗2·621 by Comp; ∗3·27 and ∗2·67. -/
 theorem Principia.PM_4_72 (p q : Formula) :
