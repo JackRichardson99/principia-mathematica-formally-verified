@@ -1522,3 +1522,278 @@ theorem named_typed_eval {G : Ctx} {l : Lexical} {s v : N} {x : Nat} {a b : Ty}
 end M2.TwoBinder
 #print axioms M2.TwoBinder.named_replacements_iff
 #print axioms M2.TwoBinder.named_typed_eval
+
+namespace M2.TwoBinder
+open T
+variable {α : Type}
+
+/-- Quantifier restriction only. Free predicates and relations are allowed. -/
+def Individuals : T → Prop
+  | free _ | bound _ => True
+  | app f u => Individuals f ∧ Individuals u
+  | all a t => a = .ind ∧ Individuals t
+
+/-- The six value forms implemented by the evaluator. -/
+inductive Realizes : Ty → Val α → Prop where
+  | obj (x : α) : Realizes .ind (.obj x)
+  | rel (r : α → α → Prop) : Realizes (.arr .ind (.arr .ind .prop)) (.rel r)
+  | pred (p : α → Prop) : Realizes (.arr .ind .prop) (.pred p)
+  | truth (p : Prop) : Realizes .prop (.truth p)
+  | arrow : Realizes (.arr .prop (.arr .prop .prop)) .arrow
+  | premise (p : Prop) : Realizes (.arr .prop .prop) (.premise p)
+
+def Models (G : Ctx) (σ : Nat → Val α) :=
+  ∀ i a, G i = some a → Realizes a (σ i)
+
+theorem Realizes.apply {a b : Ty} {f u : Val α}
+    (hf : Realizes (.arr a b) f) (hu : Realizes a u) :
+    Realizes b (applyVal f u) := by
+  cases hf with
+  | rel r => cases hu with | obj x => exact .pred (r x)
+  | pred p => cases hu with | obj x => exact .truth (p x)
+  | arrow => cases hu with | truth p => exact .premise p
+  | premise p => cases hu with | truth q => exact .truth (p → q)
+
+theorem Realizes.valid {a : Ty} {v : Val α} (h : Realizes a v) : v ≠ .invalid := by
+  intro eq
+  subst v
+  cases h
+
+theorem Models.cons {B : Ctx} {ρ : Nat → Val α} (h : Models B ρ) (x : α) :
+    Models (push .ind B) (consVal x ρ) := by
+  intro i a e
+  cases i with
+  | zero =>
+    change some Ty.ind = some a at e
+    cases e
+    exact .obj x
+  | succ n => exact h n a e
+
+/-- Check every application and each quantified instance. Checking only the
+root misses an invalid body because accepts maps invalid to False. -/
+def Safe (σ ρ : Nat → Val α) (t : T) : Prop :=
+  T.rec (motive := fun _ => (Nat → Val α) → Prop)
+    (fun x _ => σ x ≠ .invalid)
+    (fun i env => env i ≠ .invalid)
+    (fun f u sf su env => evaluate σ env (app f u) ≠ .invalid ∧ sf env ∧ su env)
+    (fun a _ body env => a = .ind ∧ ∀ x : α, body (consVal x env))
+    t ρ
+
+theorem eval_safe {G B : Ctx} {t : T} {a : Ty} {σ ρ : Nat → Val α}
+    (ht : Has G B t a) (h : Individuals t) (g : Models G σ) (b : Models B ρ) :
+    Realizes a (evaluate σ ρ t) ∧ Safe σ ρ t := by
+  induction ht generalizing ρ with
+  | var e =>
+    have v := g _ _ e
+    exact ⟨v, by intro eq; rw [eq] at v; cases v⟩
+  | idx e =>
+    have v := b _ _ e
+    exact ⟨v, by intro eq; rw [eq] at v; cases v⟩
+  | ap _ _ ih jh =>
+    obtain ⟨vf, sf⟩ := ih h.1 b
+    obtain ⟨vu, su⟩ := jh h.2 b
+    exact ⟨vf.apply vu, (vf.apply vu).valid, sf, su⟩
+  | @quant B a t _ ih =>
+    have e : a = .ind := h.1
+    subst a
+    exact ⟨.truth (∀ x : α, accepts (evaluate σ (consVal x ρ) t)),
+      rfl, fun x => (ih h.2 (b.cons x)).2⟩
+
+def predFirst := all (.arr .ind .prop) (all .ind (app (bound 1) (bound 0)))
+def objFirst := all .ind (all (.arr .ind .prop) (app (bound 0) (bound 1)))
+
+theorem predicate_boundary (σ ρ : Nat → Val α) :
+    Has (fun _ => none) (fun _ => none) predFirst .prop ∧
+    Has (fun _ => none) (fun _ => none) objFirst .prop ∧
+    evaluate σ ρ predFirst = .invalid ∧
+    evaluate σ ρ objFirst = .truth (∀ _ : α, False) ∧
+    (¬ Safe σ ρ predFirst) ∧ (α → ¬ Safe σ ρ objFirst) := by
+  have ne : Ty.arr .ind .prop ≠ .ind := by intro e; cases e
+  exact ⟨.quant (.quant (.ap (a := .ind) (.idx rfl) (.idx rfl))),
+    .quant (.quant (.ap (a := .ind) (.idx rfl) (.idx rfl))),
+    rfl, rfl, fun h => ne h.1, fun x h => ne (h.2 x).1⟩
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.Realizes.apply
+#print axioms M2.TwoBinder.Realizes.valid
+#print axioms M2.TwoBinder.Models.cons
+#print axioms M2.TwoBinder.eval_safe
+#print axioms M2.TwoBinder.predicate_boundary
+
+namespace M2.TwoBinder
+variable {α : Type} {σ ρ : Nat → Val α} {G B : Ctx} {t u : T} {a b : Ty}
+
+/-- An inhabitant lets the test descend even through vacuous quantifiers. -/
+theorem Safe.individuals (w : α) (h : Safe σ ρ t) : Individuals t := by
+  induction t generalizing ρ with
+  | free | bound => exact True.intro
+  | app f u ih jh => exact ⟨ih h.2.1, jh h.2.2⟩
+  | all a t ih => exact ⟨h.1, ih (h.2 w)⟩
+
+theorem individuals_ren (r : Nat → Nat) (t : T) :
+    Individuals (ren r t) ↔ Individuals t := by
+  induction t generalizing r with
+  | free | bound => exact Iff.rfl
+  | app f u ih jh => exact and_congr (ih r) (jh r)
+  | all a t ih => exact and_congr Iff.rfl (ih (up r))
+
+theorem individuals_sub (x : Nat) (u t : T) :
+    Individuals (sub x u t) ↔ Individuals t ∧ (FV x t → Individuals u) := by
+  induction t generalizing u with
+  | free y =>
+    by_cases e : y = x
+    · rw [sub, ite_eq_left e]
+      exact ⟨fun h => ⟨True.intro, fun _ => h⟩, fun h => h.2 e⟩
+    · rw [sub, ite_eq_right e]
+      exact ⟨fun h => ⟨h, fun k => False.elim (e k)⟩, And.left⟩
+  | bound => exact ⟨fun h => ⟨h, fun k => False.elim k⟩, And.left⟩
+  | app f v ih jh =>
+    refine (and_congr (ih u) (jh u)).trans ?_
+    exact ⟨fun h => ⟨⟨h.1.1, h.2.1⟩, fun k => Or.elim k h.1.2 h.2.2⟩,
+      fun h => ⟨⟨h.1.1, fun k => h.2 (.inl k)⟩, ⟨h.1.2, fun k => h.2 (.inr k)⟩⟩⟩
+  | all a t ih =>
+    refine (and_congr Iff.rfl (ih (liftT u))).trans ?_
+    exact ⟨fun h => ⟨⟨h.1, h.2.1⟩, fun k => (individuals_ren Nat.succ u).mp (h.2.2 k)⟩,
+      fun h => ⟨h.1.1, h.1.2, fun k => (individuals_ren Nat.succ u).mpr (h.2 k)⟩⟩
+
+theorem safe_sub_iff (w : α) {x : Nat} (ht : Has G B t a) (hx : G x = some b)
+    (hu : Has G B u b) (g : Models G σ) (d : Models B ρ) :
+    Safe σ ρ (sub x u t) ↔ Safe σ ρ t ∧ (FV x t → Safe σ ρ u) := by
+  constructor
+  · intro h
+    obtain ⟨p, q⟩ := (individuals_sub x u t).mp (h.individuals w)
+    exact ⟨(eval_safe ht p g d).2, fun k => (eval_safe hu (q k) g d).2⟩
+  · intro h
+    exact (eval_safe (subst_preserves_typing ht hx hu)
+      ((individuals_sub x u t).mpr ⟨h.1.individuals w, fun k => (h.2 k).individuals w⟩) g d).2
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.Safe.individuals
+#print axioms M2.TwoBinder.individuals_ren
+#print axioms M2.TwoBinder.individuals_sub
+#print axioms M2.TwoBinder.safe_sub_iff
+
+namespace M2.TwoBinder
+open T
+
+/-- Over Empty the free occurrence is below an uninstantiated binder.
+The substituted tree passes the dynamic check even though its inserted
+closed predicate quantifier fails in isolation. -/
+theorem empty_counterexample :
+    let G := push .prop (fun _ => none)
+    let B : Ctx := fun _ => none
+    let σ : Nat → Val Empty := fun _ => .truth True
+    let ρ : Nat → Val Empty := fun _ => .invalid
+    let t := all .ind (free 0)
+    Models G σ ∧ Models B ρ ∧ G 0 = some .prop ∧
+    Has G B t .prop ∧ Has G B predFirst .prop ∧ FV 0 t ∧
+    Safe σ ρ (sub 0 predFirst t) ∧ ¬ Safe σ ρ predFirst := by
+  refine ⟨?_, ?_, rfl, .quant (.var rfl),
+    .quant (.quant (.ap (a := .ind) (.idx rfl) (.idx rfl))), rfl,
+    ⟨rfl, fun x => nomatch x⟩, (predicate_boundary _ _).2.2.2.2.1⟩
+  · intro i a h
+    cases i with
+    | zero =>
+      change some Ty.prop = some a at h
+      cases h
+      exact .truth True
+    | succ n => cases h
+  · intro i a h
+    cases h
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.empty_counterexample
+
+namespace M2.TwoBinder
+open T
+variable {α : Type} {σ ρ : Nat → Val α} {G B : Ctx} {t u : T} {a b : Ty}
+
+/-- Below the first binder a witness can be reused at every depth. -/
+def Supported (D : Type) : T → Prop
+  | free _ | bound _ => True
+  | app f v => Supported D f ∧ Supported D v
+  | all k body => k = .ind ∧ (D → Individuals body)
+
+def Reached (D : Type) (x : Nat) : T → Prop
+  | free y => y = x
+  | bound _ => False
+  | app f v => Reached D x f ∨ Reached D x v
+  | all _ body => Nonempty D ∧ FV x body
+
+theorem Safe.supported (h : Safe σ ρ t) : Supported α t := by
+  induction t with
+  | free | bound => exact True.intro
+  | app f v ih jh => exact ⟨ih h.2.1, jh h.2.2⟩
+  | all k body _ => exact ⟨h.1, fun w => Safe.individuals w (h.2 w)⟩
+
+theorem supported_iff (ht : Has G B t a) (g : Models G σ) (d : Models B ρ) :
+    Supported α t ↔ Realizes a (evaluate σ ρ t) ∧ Safe σ ρ t := by
+  induction ht generalizing ρ with
+  | var e => exact ⟨fun _ => ⟨g _ _ e, (g _ _ e).valid⟩, fun _ => True.intro⟩
+  | idx e => exact ⟨fun _ => ⟨d _ _ e, (d _ _ e).valid⟩, fun _ => True.intro⟩
+  | ap _ _ ih jh =>
+    constructor
+    · intro h
+      obtain ⟨vf, sf⟩ := (ih d).mp h.1
+      obtain ⟨vu, su⟩ := (jh d).mp h.2
+      exact ⟨vf.apply vu, (vf.apply vu).valid, sf, su⟩
+    · intro h
+      exact ⟨by exact Safe.supported h.2.2.1, by exact Safe.supported h.2.2.2⟩
+  | @quant B k body hb _ =>
+    constructor
+    · intro h
+      have e : k = .ind := h.1
+      subst k
+      exact ⟨.truth (∀ x : α, accepts (evaluate σ (consVal x ρ) body)),
+        rfl, fun x => (eval_safe hb (h.2 x) g (d.cons x)).2⟩
+    · exact fun h => Safe.supported h.2
+
+theorem supported_sub (x : Nat) (u t : T) (D : Type) :
+    Supported D (sub x u t) ↔ Supported D t ∧ (Reached D x t → Supported D u) := by
+  have equiv (w : D) (v : T) : Supported D v ↔ Individuals v := by
+    induction v with
+    | free | bound => exact Iff.rfl
+    | app f v ih jh => exact and_congr ih jh
+    | all k body _ => exact ⟨fun h => ⟨h.1, h.2 w⟩, fun h => ⟨h.1, fun _ => h.2⟩⟩
+  induction t with
+  | free y =>
+    by_cases e : y = x
+    · rw [sub, ite_eq_left e]
+      exact ⟨fun h => ⟨True.intro, fun _ => h⟩, fun h => h.2 e⟩
+    · rw [sub, ite_eq_right e]
+      exact ⟨fun h => ⟨h, fun k => False.elim (e k)⟩, And.left⟩
+  | bound => exact ⟨fun h => ⟨h, fun k => False.elim k⟩, And.left⟩
+  | app f v ih jh =>
+    refine (and_congr ih jh).trans ?_
+    exact ⟨fun h => ⟨⟨h.1.1, h.2.1⟩, fun k => Or.elim k h.1.2 h.2.2⟩,
+      fun h => ⟨⟨h.1.1, fun k => h.2 (.inl k)⟩, ⟨h.1.2, fun k => h.2 (.inr k)⟩⟩⟩
+  | all k body _ =>
+    constructor
+    · intro h
+      have q := fun w : D => (individuals_sub x (liftT u) body).mp (h.2 w)
+      refine ⟨⟨h.1, fun w => (q w).1⟩, ?_⟩
+      rintro ⟨⟨w⟩, occ⟩
+      exact (equiv w u).mpr ((individuals_ren Nat.succ u).mp ((q w).2 occ))
+    · intro h
+      exact ⟨h.1.1, fun w =>
+        (individuals_sub x (liftT u) body).mpr ⟨h.1.2 w, fun occ =>
+          (individuals_ren Nat.succ u).mpr ((equiv w u).mp (h.2 ⟨⟨w⟩, occ⟩))⟩⟩
+
+theorem safe_sub_reached {x : Nat} (ht : Has G B t a) (hx : G x = some b)
+    (hu : Has G B u b) (g : Models G σ) (d : Models B ρ) :
+    Safe σ ρ (sub x u t) ↔ Safe σ ρ t ∧ (Reached α x t → Safe σ ρ u) := by
+  have build {v : T} {c : Ty} (hv : Has G B v c) (p : Supported α v) :
+      Safe σ ρ v := ((supported_iff hv g d).mp p).2
+  constructor
+  · intro h
+    obtain ⟨p, q⟩ := (supported_sub x u t α).mp (Safe.supported h)
+    exact ⟨build ht p, fun k => build hu (q k)⟩
+  · intro h
+    exact build (subst_preserves_typing ht hx hu) ((supported_sub x u t α).mpr
+      ⟨Safe.supported h.1, fun k => Safe.supported (h.2 k)⟩)
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.Safe.supported
+#print axioms M2.TwoBinder.supported_iff
+#print axioms M2.TwoBinder.supported_sub
+#print axioms M2.TwoBinder.safe_sub_reached
