@@ -240,7 +240,8 @@ theorem Principia.PM_2_17 (p q : Formula) : Derives (imp (imp (neg q) (neg p)) (
 
 #print axioms Principia.PM_2_17
 
-/-- Vol. I, ∗2·15, p. 106. Print order: ∗2·12 and Syll give ¬p ⊃ ¬¬q, ∗2·03 transposes it,
+/-- Vol. I, ∗2·15, p. 106. Print order: ∗2·12 and Syll give (¬p ⊃ q) ⊃ (¬p ⊃ ¬¬q).
+    Under the same hypothesis, ∗2·03 gives ¬q ⊃ ¬¬p,
     and ∗2·14 with Syll removes the double negation. ∗2·16 is not used. -/
 theorem Principia.PM_2_15 (p q : Formula) : Derives (imp (imp (neg p) q) (imp (neg q) p)) :=
   by
@@ -615,8 +616,8 @@ theorem Principia.PM_3_03 (p q : Formula)
 
 /-! ## ∗3 · The logical product of two propositions, pp. 116–119
 
-`PM_3_01 p q` is the printed p.q. Every statement below uses it rather than its expansion,
-so the comparator checks the defined form. "Syll" steps are ∗2·05 or ∗2·06; PM's
+`PM_3_01 p q` is the printed p.q. The statements of ∗3·1 and ∗3·11 display
+its expansion on one side. "Syll" steps are ∗2·05 or ∗2·06; PM's
 "Transp" is the instance of ∗2·03 or ∗2·15–∗2·17 that fits the formula. -/
 
 /-- Vol. I, ∗3·1, p. 116. ∗2·08 read through ∗3·01. -/
@@ -681,8 +682,8 @@ theorem Principia.PM_3_26 (p q : Formula) : Derives (imp (PM_3_01 p q) p) := by
 theorem Principia.PM_3_27 (p q : Formula) : Derives (imp (PM_3_01 p q) q) :=
   Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_3_26 q p)) (PM_3_22 p q)
 
-/-- Vol. I, ∗3·3 (Exp), p. 117. Under the hypothesis p.q ⊃ r: Transp (∗2·15), ∗1·01,
-    Comm and Transp (∗2·17), each lifted by Syll. -/
+/-- Vol. I, ∗3·3 (Exp), p. 117. Apply Transp (∗2·15) directly and unfold ∗1·01.
+    Syll carries Comm and the final Transp (∗2·17) under the hypothesis p.q ⊃ r. -/
 theorem Principia.PM_3_3 (p q r : Formula) :
     Derives (imp (imp (PM_3_01 p q) r) (imp p (imp q r))) := by
   let h := imp (PM_3_01 p q) r
@@ -912,7 +913,7 @@ theorem disjCongr {a a' b b' : Formula} (ha : Derives (imp a a')) (hb : Derives 
   syll (Derives.mp (PM_2_38 b a a') ha) (Derives.mp (Derives.sum a' b b') hb)
 
 /-- From ⊢ a ≡ a′ and ⊢ b ≡ b′ infer ⊢ ¬(a ∨ b) ≡ ¬(a′ ∨ b′): replacement of equivalents
-    inside a negated disjunction, by the two congruences and Transp (∗2·16). -/
+    inside a negated disjunction, by disjCongr in each direction, Transp (∗2·16) and eqv. -/
 theorem negDisjCongr {a a' b b' : Formula} (ha : Derives (PM_4_01 a a')) (hb : Derives (PM_4_01 b b')) :
     Derives (PM_4_01 (neg (disj a b)) (neg (disj a' b'))) :=
   eqv (Derives.mp (PM_2_16 _ _) (disjCongr (mpr_of ha) (mpr_of hb)))
@@ -1194,12 +1195,18 @@ theorem Principia.PM_4_7 (p q : Formula) :
       (PM_2_08 p))
     (Derives.mp (PM_2_05 p (PM_3_01 p q) q) (PM_3_27 p q))
 
-/-- Vol. I, ∗4·71, p. 126. ∗3·21 on ∗3·26 gives (p ⊃ p.q) ≡ (p ≡ p.q); ∗4·22 chains it
-    with ∗4·7. -/
+/-- Vol. I, ∗4·71, p. 126. In this reconstruction ∗3·21 applied to ∗3·26
+    supplies the forward implication. A second instance of ∗3·26 projects
+    the converse. Combine them by eqv and chain with ∗4·7 by ∗4·22. -/
 theorem Principia.PM_4_71 (p q : Formula) :
-    Derives (PM_4_01 (imp p q) (PM_4_01 p (PM_3_01 p q))) :=
-  Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (PM_4_7 p q)
-    (eqv (Derives.mp (PM_3_21 _ _) (PM_3_26 p q)) (PM_3_26 _ _)))
+    Derives (PM_4_01 (imp p q) (PM_4_01 p (PM_3_01 p q))) := by
+  let a := imp p (PM_3_01 p q)
+  let b := imp (PM_3_01 p q) p
+  have fwd : Derives (imp a (PM_4_01 p (PM_3_01 p q))) :=
+    Derives.mp (PM_3_21 a b) (PM_3_26 p q)
+  have back : Derives (imp (PM_4_01 p (PM_3_01 p q)) a) :=
+    PM_3_26 a b
+  exact Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (PM_4_7 p q) (eqv fwd back))
 
 /-- Vol. I, ∗4·72, p. 126. Reconstruction: Add and ∗2·621 by Comp; ∗3·27 and ∗2·67. -/
 theorem Principia.PM_4_72 (p q : Formula) :
