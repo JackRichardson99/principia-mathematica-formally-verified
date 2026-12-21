@@ -60,7 +60,9 @@ jobs:
                       TwoBinder.checked_exact TwoBinder.inspect_cases \
                       TwoBinder.inspect_location TwoBinder.inspect_named_sub TwoBinder.checked_false \
                       TwoBinder.AtBinder.reject TwoBinder.inspect_complete TwoBinder.inspect_first \
-                      TwoBinder.FirstAt.unique TwoBinder.priority_boundary; do
+                      TwoBinder.FirstAt.unique TwoBinder.priority_boundary \
+                      TwoBinder.typed_priority TwoBinder.inspect_ren TwoBinder.inspect_sub_clean \
+                      TwoBinder.inspect_named_clean; do
             grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
           done
           lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
