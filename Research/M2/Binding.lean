@@ -1797,3 +1797,125 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.supported_iff
 #print axioms M2.TwoBinder.supported_sub
 #print axioms M2.TwoBinder.safe_sub_reached
+
+namespace M2.TwoBinder
+variable {α : Type}
+
+/-- A reference to x must escape both the local binders and the ambient scope. -/
+def Exposed (x : Nat) (scope : List Nat) : N → Prop
+  | .var y => y = x ∧ shadow y scope ≠ true
+  | .ap f u => Exposed x scope f ∨ Exposed x scope u
+  | .quant y _ t => Exposed x (y :: scope) t
+
+/-- Traversing a quantified body needs one individual. The same witness
+can be reused below all further binders. -/
+def NamedReached (D : Type) (x : Nat) (scope : List Nat) : N → Prop
+  | .var y => y = x ∧ shadow y scope ≠ true
+  | .ap f u => NamedReached D x scope f ∨ NamedReached D x scope u
+  | .quant y _ t => Nonempty D ∧ Exposed x (y :: scope) t
+
+theorem exposed_iff (x : Nat) (scope : List Nat) (t : N) :
+    Exposed x scope t ↔ FV x (resolve (env scope) t) := by
+  induction t generalizing scope with
+  | var y =>
+    rcases env_lookup scope y with ⟨h, i, e⟩ | ⟨h, e⟩
+    · rw [resolve, e]
+      exact ⟨fun p => p.2 h, fun k => False.elim k⟩
+    · rw [resolve, e]
+      exact ⟨And.left, fun k => ⟨k, h⟩⟩
+  | ap f u ih jh => exact or_congr (ih scope) (jh scope)
+  | quant y k t ih => exact ih (y :: scope)
+
+theorem named_reached_iff (D : Type) (x : Nat) (scope : List Nat) (t : N) :
+    NamedReached D x scope t ↔ Reached D x (resolve (env scope) t) := by
+  induction t generalizing scope with
+  | var y =>
+    rcases env_lookup scope y with ⟨h, i, e⟩ | ⟨h, e⟩
+    · rw [resolve, e]
+      exact ⟨fun p => p.2 h, fun k => False.elim k⟩
+    · rw [resolve, e]
+      exact ⟨And.left, fun k => ⟨k, h⟩⟩
+  | ap f u ih jh => exact or_congr (ih scope) (jh scope)
+  | quant y k t _ => exact and_congr Iff.rfl (exposed_iff x (y :: scope) t)
+
+theorem named_supported_sub (D : Type) (scope : List Nat) (x : Nat) (v t : N) :
+    Supported D (resolve (env scope) (namedSub scope x v t)) ↔
+      Supported D (resolve (env scope) t) ∧
+        (NamedReached D x scope t → Supported D (resolve (env scope) v)) := by
+  rw [named_indexed_agreement]
+  exact (supported_sub x _ _ D).trans
+    (and_congr Iff.rfl (imp_congr (named_reached_iff D x scope t).symm Iff.rfl))
+
+theorem named_safe_sub {G : Ctx} {l : Lexical} {x : Nat} {v t : N} {a b : Ty}
+    {σ ρ : Nat → Val α} (ht : NamedHas G l t a) (hx : G x = some b)
+    (hv : NamedHas G l v b) (g : Models G σ) (d : Models (boundTypes l) ρ) :
+    Safe σ ρ (resolve (env (binderNames l)) (namedSub (binderNames l) x v t)) ↔
+      Safe σ ρ (resolve (env (binderNames l)) t) ∧
+        (NamedReached α x (binderNames l) t → Safe σ ρ (resolve (env (binderNames l)) v)) := by
+  rw [named_indexed_agreement]
+  exact (safe_sub_reached ((resolve_typing _ _ _ _).mp ht) hx
+    ((resolve_typing _ _ _ _).mp hv) g d).trans
+      (and_congr Iff.rfl (imp_congr (named_reached_iff α x (binderNames l) t).symm Iff.rfl))
+
+/-- A bound occurrence in one branch must not hide a free sibling. -/
+theorem named_boundary :
+    let t := N.quant 1 .ind (.quant 2 .ind (.var 0))
+    let s := N.quant 0 .ind (.var 0)
+    NamedReached Unit 0 [] t ∧ ¬ NamedReached Empty 0 [] t ∧
+    (¬ NamedReached Unit 0 [0] t) ∧ (¬ NamedReached Unit 0 [] s) ∧
+    NamedReached Empty 0 [] (.ap s (.var 0)) := by
+  exact ⟨⟨⟨()⟩, rfl, Bool.false_ne_true⟩,
+    fun h => h.1.elim (fun x => nomatch x),
+    fun h => h.2.2 rfl, fun h => h.2.2 rfl, .inr ⟨rfl, Bool.false_ne_true⟩⟩
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.exposed_iff
+#print axioms M2.TwoBinder.named_reached_iff
+#print axioms M2.TwoBinder.named_supported_sub
+#print axioms M2.TwoBinder.named_safe_sub
+#print axioms M2.TwoBinder.named_boundary
+
+namespace M2.TwoBinder
+variable {α : Type}
+
+/-- A closed, well-typed probe for a proposition slot. Its outer quantifier
+is outside the evaluator's domain even when there are no individuals. -/
+def probe : N := .quant 0 (.arr .ind .prop)
+  (.quant 1 .ind (.ap (.var 0) (.var 1)))
+
+theorem probe_spec (G : Ctx) (l : Lexical) (σ ρ : Nat → Val α) :
+    NamedHas G l probe .prop ∧
+    ¬ Safe σ ρ (resolve (env (binderNames l)) probe) := by
+  refine ⟨.quant (.quant (.ap (a := .ind) (.var rfl) (.var rfl))), ?_⟩
+  intro h
+  have e : Ty.arr .ind .prop = .ind := h.1
+  cases e
+
+/-- One concrete substitution tests whether every well-typed proposition
+replacement is safe. No assumption that the original term is safe. -/
+theorem probe_complete {G : Ctx} {l : Lexical} {x : Nat} {t : N} {a : Ty}
+    {σ ρ : Nat → Val α} (ht : NamedHas G l t a) (hx : G x = some .prop)
+    (g : Models G σ) (d : Models (boundTypes l) ρ) :
+    let scope := binderNames l
+    let ok := fun v => Safe σ ρ (resolve (env scope) (namedSub scope x v t))
+    (ok probe ↔ Safe σ ρ (resolve (env scope) t) ∧ ¬ NamedReached α x scope t) ∧
+    (ok probe ↔ ∀ v, NamedHas G l v .prop → ok v) := by
+  obtain ⟨typedProbe, bad⟩ := probe_spec G l σ ρ
+  have test := named_safe_sub ht hx typedProbe g d
+  constructor
+  · constructor
+    · intro h
+      obtain ⟨safe, k⟩ := test.mp h
+      exact ⟨safe, fun occ => bad (k occ)⟩
+    · intro h
+      exact test.mpr ⟨h.1, fun occ => False.elim (h.2 occ)⟩
+  · constructor
+    · intro h v hv
+      obtain ⟨safe, k⟩ := test.mp h
+      exact (named_safe_sub ht hx hv g d).mpr
+        ⟨safe, fun occ => False.elim (bad (k occ))⟩
+    · exact fun h => h probe typedProbe
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.probe_spec
+#print axioms M2.TwoBinder.probe_complete
