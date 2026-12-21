@@ -1201,7 +1201,8 @@ theorem lift_identity {u z xs ys b l1 l2 l3 l4 : F}
   have h7 := step_ready d2 i.1 i.2
   have h6 := step_ready d3 h7.1 h7.2
   have h5 := step_ready d4 h6.1 h6.2
-  have hb : BodyAt G .ind b := step_ready d5 h5.1 h5.2
+  have h4 := step_ready d5 h5.1 h5.2
+  have hb : BodyAt G .ind b := h4
   have bx : BodyAt G .ind xs :=
     Eq.mp (congrArg (Ready G) eb) (pm915_open hb (Has.var hz) True.intro)
   have bys : Ready G (ex ys) :=
@@ -1225,7 +1226,7 @@ theorem composite_identity (hp : G 1 = some .prop) (hf : G 2 = some (.arr .ind .
     ⟨⟨Has.var hp, Has.ap (Has.var hf) (Has.idx rfl)⟩,
       True.intro, True.intro, Nat.zero_lt_succ 0⟩
   have occ : Occurs 0 cz := .inr (.inr rfl)
-  exact lift_identity (xs := xSlot) (ys := ySlot)
+  exact lift_identity (z := cz) (xs := xSlot) (ys := ySlot)
     (b := ex (ex (disj (shift negAntecedent) (impliesF (c 0) (c 2)))))
     hz hc ⟨True.intro,True.intro,True.intro⟩ occ (.inr (.inr occ))
     rfl rfl rfl rfl rfl rfl composite_steps
