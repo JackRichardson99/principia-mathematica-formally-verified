@@ -906,6 +906,14 @@ theorem Principia.PM_3_26 (p q : Formula) : Derives (imp (PM_3_01 p q) p) := by
 theorem Principia.PM_3_27 (p q : Formula) : Derives (imp (PM_3_01 p q) q) :=
   Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_3_26 q p)) (PM_3_22 p q)
 
+-- Comparison for ∗3·27. Project the second factor directly from
+-- excluded middle, without the product exchange used in the book.
+example (p q : Formula) : Derives (imp (PM_3_01 p q) q) := by
+  have expanded : Derives (disj (neg p) (disj (neg q) q)) :=
+    Derives.mp (Derives.add (neg p) (disj (neg q) q)) (PM_2_1 q)
+  have grouped := Derives.mp (PM_2_31 (neg p) (neg q) q) expanded
+  exact Derives.mp (PM_2_53 (disj (neg p) (neg q)) q) grouped
+
 /-- Vol. I, ∗3·3 (Exp), p. 117. Apply Transp (∗2·15) directly and unfold ∗1·01.
     Syll carries Comm and the final Transp (∗2·17) under the hypothesis p.q ⊃ r. -/
 theorem Principia.PM_3_3 (p q r : Formula) :
