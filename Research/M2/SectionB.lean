@@ -821,6 +821,9 @@ theorem fits911_ready {i j : Nat} {u l : F} (h : Fits911 G i j a u l r) :
 inductive Trace (G : Ctx) : Method → F → Prop where
   | pm911 {i j : Nat} {k : Ty} {u l r : F} : Fits911 G i j k u l r →
       Trace G .original (impliesF (disj l r) (.bind exist k u))
+  -- ∗1·3 (Add), elementary inputs only.
+  | pm13 {u v : F} : Plain u → Plain v → Ready G u → Ready G v →
+      Trace G .original (impliesF v (disj u v))
   | pm12 {u : F} : Plain u → Ready G u → Trace G .original (impliesF (disj u u) u)
   | pm21 {u : F} : Plain u → Ready G u → Trace G .original (disj (.neg u) u)
   | pm91 {u : F} {y : Nat} {k : Ty} : G y = some k → BodyAt G k u →
@@ -1519,6 +1522,58 @@ theorem finish_if_outer03 (hp : G 1 = some (.arr .ind .prop)) (hx : G 0 = some .
 
 end Scope931
 
+namespace Scope932
+open Scope921
+abbrev q := Scope925.fixedP
+abbrev rhs := disj (phi 1 0) q
+abbrev body := impliesF q rhs
+abbrev line1 := impliesF q (disj (fz 1) q)
+abbrev goal32 := impliesF q (disj (every (phi 1 0)) q)
+abbrev goal33 := impliesF q (disj (ex (phi 1 0)) q)
+
+theorem add_instance (hq : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
+    (hx : G 0 = some .ind) :
+    BodyAt G .ind body ∧ Trace G .original line1 := by
+  have rq : Ready G q := ⟨Has.var hq, True.intro⟩
+  have rf : BodyAt G .ind (phi 1 0) :=
+    ⟨Has.ap (Has.var hf) (Has.idx rfl), True.intro, Nat.zero_lt_succ 0⟩
+  have rx : Ready G (fz 1) := pm915_open rf (Has.var hx) True.intro
+  exact ⟨⟨⟨Has.var hq, rf.1, Has.var hq⟩, True.intro, rf.2, True.intro⟩,
+    Trace.pm13 ⟨True.intro, True.intro⟩ True.intro rx rq⟩
+
+-- Direct reconstruction via ∗9·04. The printed ∗9·25 detour is
+-- separately stated below, so it cannot be inferred from this trace.
+theorem universal (hq : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
+    (hx : G 0 = some .ind) :
+    Trace G .original (every body) ∧ Trace G .original goal32 := by
+  have occ : Occurs 0 line1 := .inr (.inl (.inr rfl))
+  have t : Trace G .original (every body) :=
+    Trace.generalize hx occ (add_instance hq hf hx).2
+  have m : Trace G .original (impliesF q (every rhs)) :=
+    Trace.fold (.d04 True.intro) t
+  exact ⟨t, Trace.context (.right (.root (.d03 True.intro))) m⟩
+
+theorem via925 (idq : Trace G .original (Scope925.selfImp (every body)))
+    (t : Trace G .original (every body)) : Trace G .original goal32 := by
+  have d := Scope925.fold_identity (p := .neg q) (r := rhs) True.intro idq
+  exact Trace.context (.right (.root (.d03 True.intro))) (Trace.detach t d)
+
+-- ∗9·33 says only "Proof as above". Here ∗9·1 acts on the entire
+-- implication before ∗9·06 and ∗9·05 move the existential inward.
+theorem existential (hq : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
+    (hx : G 0 = some .ind) : Trace G .original goal33 := by
+  obtain ⟨b,t⟩ := add_instance hq hf hx
+  have e : Trace G .original (ex body) := Trace.detach t (Trace.pm91 hx b)
+  have m : Trace G .original (impliesF q (ex rhs)) :=
+    Trace.fold (.d06 True.intro) e
+  exact Trace.context (.right (.root (.d05 True.intro))) m
+
+theorem distinct : goal32 ≠ goal33 := by
+  intro bad
+  cases bad
+
+end Scope932
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -1629,3 +1684,8 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope931.matrix931
 #print axioms M2.SectionB.Scope931.dependent_control
 #print axioms M2.SectionB.Scope931.finish_if_outer03
+#print axioms M2.SectionB.Scope932.add_instance
+#print axioms M2.SectionB.Scope932.universal
+#print axioms M2.SectionB.Scope932.via925
+#print axioms M2.SectionB.Scope932.existential
+#print axioms M2.SectionB.Scope932.distinct
