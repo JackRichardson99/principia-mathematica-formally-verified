@@ -997,16 +997,44 @@ theorem Principia.PM_3_35 (p q : Formula) :
 /-- Vol. I, ∗3·37 (Transp), p. 118. Transp (∗2·16) lifted under p by Syll, between Exp and Imp. -/
 theorem Principia.PM_3_37 (p q r : Formula) :
     Derives (imp (imp (PM_3_01 p q) r) (imp (PM_3_01 p (neg r)) (neg q))) := by
-  -- (1) Transp under p: (p ⊃ (q ⊃ r)) ⊃ (p ⊃ (¬r ⊃ ¬q))
-  have l1 := Derives.mp (PM_2_05 p _ _) (PM_2_16 q r)
-  -- (2) Exp, (1)
-  have l2 := Derives.mp (Derives.mp (PM_2_05 _ _ _) l1) (PM_3_3 p q r)
-  -- (3) (2), Imp
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_3_31 p (neg r) (neg q))) l2
+  have transp : Derives (imp (imp q r) (imp (neg r) (neg q))) := PM_2_16 q r
+  -- (1) Syll carries Transp under the common hypothesis p.
+  have line1 : Derives (imp (imp p (imp q r)) (imp p (imp (neg r) (neg q)))) :=
+    Derives.mp (PM_2_05 p _ _) transp
+  -- (2) Exp and (3) Imp are separate premises of the final Syll.
+  have line2 : Derives (imp (imp (PM_3_01 p q) r) (imp p (imp q r))) :=
+    PM_3_3 p q r
+  have line3 : Derives (imp (imp p (imp (neg r) (neg q)))
+      (imp (PM_3_01 p (neg r)) (neg q))) := PM_3_31 p (neg r) (neg q)
+  -- (2), (1), (3). The intermediate association is editorial.
+  have first := Derives.mp (Derives.mp (PM_2_05 _ _ _) line1) line2
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) line3) first
+
+-- Ledger comparison. ∗2·03 at q, ¬r requires q ⊃ ¬¬r.
+-- Test that this extra premise cannot be omitted, then expand ∗2·16.
+example (q r : Formula) : Derives (imp (imp q r) (imp (neg r) (neg q))) := by
+  have via03 : Derives (imp (imp q (neg (neg r))) (imp (neg r) (neg q))) :=
+    PM_2_03 q (neg r)
+  fail_if_success exact via03
+  have lift := Derives.mp (PM_2_05 q r (neg (neg r))) (PM_2_12 r)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) via03) lift
 
 /-- Vol. I, ∗3·4, p. 118. Transp on ∗2·51. The form that applies is ∗2·15. -/
 theorem Principia.PM_3_4 (p q : Formula) : Derives (imp (PM_3_01 p q) (imp p q)) :=
   Derives.mp (PM_2_15 (imp p q) (imp p (neg q))) (PM_2_51 p q)
+
+-- ∗3·4. Expand the imported ∗2·03 route alongside the direct ∗2·15.
+-- The input is ¬A ⊃ B. Both B and A need a double-negation step.
+example (p q : Formula) : Derives (imp (PM_3_01 p q) (imp p q)) := by
+  let a := imp p q
+  let b := imp p (neg q)
+  have premise : Derives (imp (neg a) b) := PM_2_51 p q
+  have lifted : Derives (imp (neg a) (neg (neg b))) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_12 b)) premise
+  have mid : Derives (imp (neg b) (neg (neg a))) :=
+    Derives.mp (PM_2_03 (neg a) (neg b)) lifted
+  fail_if_success exact mid
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_14 a)) mid
 
 /-- Vol. I, ∗3·41, p. 118. ∗3·26 and Syll (∗2·06). -/
 theorem Principia.PM_3_41 (p q r : Formula) :
@@ -1018,17 +1046,30 @@ theorem Principia.PM_3_42 (p q r : Formula) :
     Derives (imp (imp q r) (imp (PM_3_01 p q) r)) :=
   Derives.mp (PM_2_06 (PM_3_01 p q) q r) (PM_3_27 p q)
 
+-- ∗3·41–42. The ledger records ∗2·05. Comm puts the projection
+-- first so that it can be detached without assuming the other premise.
+example (p q r : Formula) :
+    Derives (imp (imp p r) (imp (PM_3_01 p q) r)) ∧
+    Derives (imp (imp q r) (imp (PM_3_01 p q) r)) := by
+  let a := PM_3_01 p q
+  have project (s : Formula) (h : Derives (imp a s)) :
+      Derives (imp (imp s r) (imp a r)) := by
+    have raw := PM_2_05 a s r
+    have ordered := Derives.mp (PM_2_04 (imp s r) (imp a s) (imp a r)) raw
+    exact Derives.mp ordered h
+  exact ⟨project p (PM_3_26 p q), project q (PM_3_27 p q)⟩
+
 /-- Vol. I, ∗3·43 (Comp), p. 118. ∗3·2 lifted by Syll, ∗2·77 and Imp. -/
 theorem Principia.PM_3_43 (p q r : Formula) :
     Derives (imp (PM_3_01 (imp p q) (imp p r)) (imp p (PM_3_01 q r))) := by
-  -- (1) ∗3·2, Syll: (p ⊃ q) ⊃ (p ⊃ (r ⊃ q.r))
-  have l1 := Derives.mp (PM_2_05 p _ _) (PM_3_2 q r)
-  -- (2) ∗2·77: (p ⊃ (r ⊃ q.r)) ⊃ ((p ⊃ r) ⊃ (p ⊃ q.r))
-  have l2 := PM_2_77 p r (PM_3_01 q r)
-  -- (3) (1), (2), Syll
-  have l3 := Derives.mp (Derives.mp (PM_2_05 _ _ _) l2) l1
-  -- (4) Imp
-  exact Derives.mp (PM_3_31 (imp p q) (imp p r) (imp p (PM_3_01 q r))) l3
+  -- Printed (1) is ∗3·2 alone. Syll begins the next inference.
+  have line1 : Derives (imp q (imp r (PM_3_01 q r))) := PM_3_2 q r
+  have syllStep43 : Derives (imp (imp p q) (imp p (imp r (PM_3_01 q r)))) :=
+    Derives.mp (PM_2_05 p _ _) line1
+  -- (2) ends after the instance of ∗2·77, before Imp.
+  have line2 : Derives (imp (imp p q) (imp (imp p r) (imp p (PM_3_01 q r)))) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_77 p r (PM_3_01 q r))) syllStep43
+  exact Derives.mp (PM_3_31 (imp p q) (imp p r) (imp p (PM_3_01 q r))) line2
 
 /-- Vol. I, ∗3·44, p. 118. Reconstruction: ∗2·05 and ∗2·6 give
     (r ⊃ p) ⊃ ((¬q ⊃ r) ⊃ ((q ⊃ p) ⊃ p)); ∗2·53 replaces ¬q ⊃ r by q ∨ r;
