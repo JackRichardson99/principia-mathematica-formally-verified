@@ -1062,14 +1062,14 @@ example (p q r : Formula) :
 /-- Vol. I, ∗3·43 (Comp), p. 118. ∗3·2 lifted by Syll, ∗2·77 and Imp. -/
 theorem Principia.PM_3_43 (p q r : Formula) :
     Derives (imp (PM_3_01 (imp p q) (imp p r)) (imp p (PM_3_01 q r))) := by
-  -- (1) ∗3·2, Syll: (p ⊃ q) ⊃ (p ⊃ (r ⊃ q.r))
-  have l1 := Derives.mp (PM_2_05 p _ _) (PM_3_2 q r)
-  -- (2) ∗2·77: (p ⊃ (r ⊃ q.r)) ⊃ ((p ⊃ r) ⊃ (p ⊃ q.r))
-  have l2 := PM_2_77 p r (PM_3_01 q r)
-  -- (3) (1), (2), Syll
-  have l3 := Derives.mp (Derives.mp (PM_2_05 _ _ _) l2) l1
-  -- (4) Imp
-  exact Derives.mp (PM_3_31 (imp p q) (imp p r) (imp p (PM_3_01 q r))) l3
+  -- Printed (1) is ∗3·2 alone. Syll begins the next chain.
+  have line1 : Derives (imp q (imp r (PM_3_01 q r))) := PM_3_2 q r
+  have lifted : Derives (imp (imp p q) (imp p (imp r (PM_3_01 q r)))) :=
+    Derives.mp (PM_2_05 p _ _) line1
+  -- (2) ends after the instance of ∗2·77, before Imp.
+  have line2 : Derives (imp (imp p q) (imp (imp p r) (imp p (PM_3_01 q r)))) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_77 p r (PM_3_01 q r))) lifted
+  exact Derives.mp (PM_3_31 (imp p q) (imp p r) (imp p (PM_3_01 q r))) line2
 
 /-- Vol. I, ∗3·44, p. 118. Reconstruction: ∗2·05 and ∗2·6 give
     (r ⊃ p) ⊃ ((¬q ⊃ r) ⊃ ((q ⊃ p) ⊃ p)); ∗2·53 replaces ¬q ⊃ r by q ∨ r;
