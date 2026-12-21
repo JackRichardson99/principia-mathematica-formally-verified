@@ -1411,3 +1411,71 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.eval_ren
 #print axioms M2.TwoBinder.eval_sub
 #print axioms M2.TwoBinder.substitution_law
+
+namespace M2.TwoBinder
+variable {α : Type}
+
+/-- Only free names occurring in the term constrain the two assignments. -/
+theorem coincidence (σ τ ρ : Nat → Val α) (t : T)
+    (h : ∀ i, FV i t → Agree (σ i) (τ i)) :
+    Agree (evaluate σ ρ t) (evaluate τ ρ t) := by
+  induction t generalizing ρ with
+  | free i => exact h i rfl
+  | bound => exact .same _
+  | app _ _ ih jh =>
+    exact .apply (ih ρ (fun i hi => h i (Or.inl hi)))
+      (jh ρ (fun i hi => h i (Or.inr hi)))
+  | all a t ih =>
+    cases a with
+    | ind =>
+      apply Agree.prop
+      apply forall_congr'
+      intro z
+      exact (ih (consVal z ρ) h).read
+    | _ => exact .same _
+
+/-- The alternative value need not be denoted by a term. -/
+theorem unused_value (σ ρ : Nat → Val α) (x : Nat) (v : Val α)
+    (t : T) (absent : ¬ FV x t) :
+    Agree (evaluate σ ρ t) (evaluate (fun i => if i = x then v else σ i) ρ t) := by
+  apply coincidence
+  intro i hi
+  have ne : i ≠ x := fun e => absent (e ▸ hi)
+  rw [if_neg ne]
+  exact .same _
+
+theorem Agree.reverse {m n : Val α} (h : Agree m n) : Agree n m := by
+  cases h with
+  | same => exact .same _
+  | prop w => exact .prop w.symm
+  | hyp w => exact .hyp w.symm
+
+/-- The free variable itself witnesses necessity. The reverse direction
+    uses the same semantic value for both substitutions. -/
+theorem replacements_iff (σ ρ : Nat → Val α) (x : Nat) (u v : T) :
+    (∀ t, Agree (evaluate σ ρ (sub x u t)) (evaluate σ ρ (sub x v t))) ↔
+    Agree (evaluate σ ρ u) (evaluate σ ρ v) := by
+  constructor
+  · intro h
+    have k := h (.free x)
+    rw [sub, sub, if_pos rfl, if_pos rfl] at k
+    exact k
+  · intro h t
+    have left := eval_sub σ ρ x u t _ h
+    have right := eval_sub σ ρ x v t _ (.same _)
+    exact left.chain right.reverse
+
+/-- Simultaneous typing and evaluation guarantee for the supported evaluator. -/
+theorem typed_substitution {G B : Ctx} {t u : T} {x : Nat} {a b : Ty}
+    (ht : Has G B t a) (hx : G x = some b) (hu : Has G B u b)
+    (σ ρ : Nat → Val α) :
+    Has G B (sub x u t) a ∧
+    Agree (evaluate σ ρ (sub x u t))
+      (evaluate (fun i => if i = x then evaluate σ ρ u else σ i) ρ t) :=
+  ⟨subst_preserves_typing ht hx hu, eval_sub σ ρ x u t _ (.same _)⟩
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.coincidence
+#print axioms M2.TwoBinder.unused_value
+#print axioms M2.TwoBinder.replacements_iff
+#print axioms M2.TwoBinder.typed_substitution
