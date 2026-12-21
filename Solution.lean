@@ -319,20 +319,38 @@ theorem Principia.PM_2_32 (p q r : Formula) :
 
 def Principia.PM_2_33 (p q r : Formula) := disj (disj p q) r
 
+/-- Vol. I p. 110, ∗2·36. Perm changes the output of Sum. -/
 theorem Principia.PM_2_36 (p q r : Formula) :
     Derives (imp (imp q r) (imp (disj p q) (disj r p))) := by
-  have h := Derives.mp (PM_2_05 (disj p q) _ _) (Derives.perm p r)
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (Derives.sum p q r)
+  have l1 : Derives (imp (imp (disj p q) (disj p r)) (imp (disj p q) (disj r p))) :=
+    Derives.mp (PM_2_05 (disj p q) (disj p r) (disj r p)) (Derives.perm p r)
+  have l2 : Derives (imp (imp q r) (imp (disj p q) (disj p r))) :=
+    Derives.sum p q r
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) l1) l2
 
+/-- Vol. I p. 110, ∗2·37. Reconstruction of the short citation.
+    Perm changes the input of Sum, so use Syll in the order ∗2·06. -/
 theorem Principia.PM_2_37 (p q r : Formula) :
     Derives (imp (imp q r) (imp (disj q p) (disj p r))) := by
-  have h := Derives.mp (PM_2_06 _ _ (disj p r)) (Derives.perm q p)
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (Derives.sum p q r)
+  have pre : Derives (imp (imp (disj p q) (disj p r)) (imp (disj q p) (disj p r))) :=
+    Derives.mp (PM_2_06 (disj q p) (disj p q) (disj p r)) (Derives.perm q p)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) pre) (Derives.sum p q r)
 
+/-- Vol. I p. 110, ∗2·38. Both ends change. The order of the two
+    permutations is editorial. Here ∗2·36 already changes the output. -/
 theorem Principia.PM_2_38 (p q r : Formula) :
     Derives (imp (imp q r) (imp (disj q p) (disj r p))) := by
-  have h := Derives.mp (PM_2_06 _ _ (disj r p)) (Derives.perm q p)
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (PM_2_36 p q r)
+  have pre : Derives (imp (imp (disj p q) (disj r p)) (imp (disj q p) (disj r p))) :=
+    Derives.mp (PM_2_06 (disj q p) (disj p q) (disj r p)) (Derives.perm q p)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) pre) (PM_2_36 p q r)
+
+-- Alternative reconstruction. Start with the changed input from ∗2·37.
+-- This is a check on the abbreviated citation, not a second ledger entry.
+example (p q r : Formula) :
+    Derives (imp (imp q r) (imp (disj q p) (disj r p))) := by
+  have post : Derives (imp (imp (disj q p) (disj p r)) (imp (disj q p) (disj r p))) :=
+    Derives.mp (PM_2_05 (disj q p) (disj p r) (disj r p)) (Derives.perm p r)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) post) (PM_2_37 p q r)
 
 theorem Principia.PM_2_4 (p q : Formula) :
     Derives (imp (disj p (disj p q)) (disj p q)) :=
