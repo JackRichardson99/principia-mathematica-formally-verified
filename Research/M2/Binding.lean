@@ -1301,3 +1301,224 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.initial
 #print axioms M2.TwoBinder.applyVal
 #print axioms M2.TwoBinder.accepts
+
+namespace M2.TwoBinder
+variable {α : Type}
+
+/-- A truth or a partially applied implication may vary by logical
+    equivalence. This avoids equating propositions by extensionality. -/
+inductive Agree : Val α → Val α → Prop where
+  | same (v) : Agree v v
+  | prop {p q : Prop} : (p ↔ q) → Agree (.truth p) (.truth q)
+  | hyp {p q : Prop} : (p ↔ q) → Agree (.premise p) (.premise q)
+
+theorem Agree.chain {a b c : Val α} (ab : Agree a b) (bc : Agree b c) :
+    Agree a c := by
+  cases ab with
+  | same => exact bc
+  | prop h =>
+    cases bc with
+    | same => exact .prop h
+    | prop k => exact .prop (h.trans k)
+  | hyp h =>
+    cases bc with
+    | same => exact .hyp h
+    | hyp k => exact .hyp (h.trans k)
+
+theorem Agree.read {a b : Val α} (h : Agree a b) : accepts a ↔ accepts b := by
+  cases h with
+  | same => exact Iff.rfl
+  | prop e => exact e
+  | hyp => exact Iff.rfl
+
+theorem Agree.apply {f g x y : Val α} (hf : Agree f g) (hx : Agree x y) :
+    Agree (applyVal f x) (applyVal g y) := by
+  cases hf with
+  | same f =>
+    cases hx with
+    | same => exact .same _
+    | hyp => cases f <;> exact .same _
+    | prop h =>
+      cases f with
+      | arrow => exact .hyp h
+      | premise => exact .prop ⟨fun k a => h.mp (k a), fun k a => h.mpr (k a)⟩
+      | _ => exact .same _
+  | prop => exact .same _
+  | hyp h =>
+    cases hx with
+    | same x =>
+      cases x with
+      | truth => exact .prop ⟨fun k a => k (h.mpr a), fun k a => k (h.mp a)⟩
+      | _ => exact .same _
+    | hyp => exact .same _
+    | prop k => exact .prop ⟨fun l a => k.mp (l (h.mpr a)), fun l a => k.mpr (l (h.mp a))⟩
+
+theorem eval_ren (σ ρ δ : Nat → Val α) (r : Nat → Nat) (t : T)
+    (h : ∀ i, δ (r i) = ρ i) :
+    Agree (evaluate σ δ (ren r t)) (evaluate σ ρ t) := by
+  induction t generalizing ρ δ r with
+  | free => exact .same _
+  | bound i =>
+    change Agree (δ (r i)) (ρ i)
+    rw [h i]
+    exact .same _
+  | app _ _ ih jh => exact .apply (ih ρ δ r h) (jh ρ δ r h)
+  | all a t ih =>
+    cases a with
+    | ind =>
+      apply Agree.prop
+      apply forall_congr'
+      intro z
+      apply Agree.read
+      apply ih (consVal z ρ) (consVal z δ) (up r)
+      intro i
+      cases i with
+      | zero => rfl
+      | succ i => exact h i
+    | _ => exact .same _
+
+theorem eval_sub (σ ρ : Nat → Val α) (x : Nat) (u t : T) (v : Val α)
+    (hv : Agree (evaluate σ ρ u) v) :
+    Agree (evaluate σ ρ (sub x u t))
+      (evaluate (fun i => if i = x then v else σ i) ρ t) := by
+  induction t generalizing u ρ with
+  | free i =>
+    change Agree (evaluate σ ρ (if i = x then u else T.free i)) (if i = x then v else σ i)
+    by_cases e : i = x
+    · rw [if_pos e, if_pos e]
+      exact hv
+    · rw [if_neg e, if_neg e]
+      exact .same _
+  | bound => exact .same _
+  | app _ _ ih jh => exact .apply (ih ρ u hv) (jh ρ u hv)
+  | all a t ih =>
+    cases a with
+    | ind =>
+      apply Agree.prop
+      apply forall_congr'
+      intro z
+      exact (ih (consVal z ρ) (liftT u)
+        ((eval_ren σ ρ (consVal z ρ) Nat.succ u (fun _ => rfl)).chain hv)).read
+    | _ => exact .same _
+
+theorem substitution_law (σ ρ : Nat → Val α) (x : Nat) (u t : T) :
+    accepts (evaluate σ ρ (sub x u t)) ↔
+    accepts (evaluate (fun i => if i = x then evaluate σ ρ u else σ i) ρ t) :=
+  (eval_sub σ ρ x u t _ (.same _)).read
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.Agree.apply
+#print axioms M2.TwoBinder.eval_ren
+#print axioms M2.TwoBinder.eval_sub
+#print axioms M2.TwoBinder.substitution_law
+
+namespace M2.TwoBinder
+variable {α : Type}
+
+/-- Only free names occurring in the term constrain the two assignments. -/
+theorem coincidence (σ τ ρ : Nat → Val α) (t : T)
+    (h : ∀ i, FV i t → Agree (σ i) (τ i)) :
+    Agree (evaluate σ ρ t) (evaluate τ ρ t) := by
+  induction t generalizing ρ with
+  | free i => exact h i rfl
+  | bound => exact .same _
+  | app _ _ ih jh =>
+    exact .apply (ih ρ (fun i hi => h i (Or.inl hi)))
+      (jh ρ (fun i hi => h i (Or.inr hi)))
+  | all a t ih =>
+    cases a with
+    | ind =>
+      apply Agree.prop
+      apply forall_congr'
+      intro z
+      exact (ih (consVal z ρ) h).read
+    | _ => exact .same _
+
+/-- The alternative value need not be denoted by a term. -/
+theorem unused_value (σ ρ : Nat → Val α) (x : Nat) (v : Val α)
+    (t : T) (absent : ¬ FV x t) :
+    Agree (evaluate σ ρ t) (evaluate (fun i => if i = x then v else σ i) ρ t) := by
+  apply coincidence
+  intro i hi
+  have ne : i ≠ x := fun e => absent (e ▸ hi)
+  rw [if_neg ne]
+  exact .same _
+
+theorem Agree.reverse {m n : Val α} (h : Agree m n) : Agree n m := by
+  cases h with
+  | same => exact .same _
+  | prop w => exact .prop w.symm
+  | hyp w => exact .hyp w.symm
+
+/-- The free variable itself witnesses necessity. The reverse direction
+    uses the same semantic value for both substitutions. -/
+theorem replacements_iff (σ ρ : Nat → Val α) (x : Nat) (u v : T) :
+    (∀ t, Agree (evaluate σ ρ (sub x u t)) (evaluate σ ρ (sub x v t))) ↔
+    Agree (evaluate σ ρ u) (evaluate σ ρ v) := by
+  constructor
+  · intro h
+    have k := h (.free x)
+    rw [sub, sub, if_pos rfl, if_pos rfl] at k
+    exact k
+  · intro h t
+    have left := eval_sub σ ρ x u t _ h
+    have right := eval_sub σ ρ x v t _ (.same _)
+    exact left.chain right.reverse
+
+/-- Simultaneous typing and evaluation guarantee for the supported evaluator. -/
+theorem typed_substitution {G B : Ctx} {t u : T} {x : Nat} {a b : Ty}
+    (ht : Has G B t a) (hx : G x = some b) (hu : Has G B u b)
+    (σ ρ : Nat → Val α) :
+    Has G B (sub x u t) a ∧
+    Agree (evaluate σ ρ (sub x u t))
+      (evaluate (fun i => if i = x then evaluate σ ρ u else σ i) ρ t) :=
+  ⟨subst_preserves_typing ht hx hu, eval_sub σ ρ x u t _ (.same _)⟩
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.coincidence
+#print axioms M2.TwoBinder.unused_value
+#print axioms M2.TwoBinder.replacements_iff
+#print axioms M2.TwoBinder.typed_substitution
+
+namespace M2.TwoBinder
+variable {α : Type}
+
+/-- At a fixed environment, the variable itself tests necessity unless
+    an enclosing declaration shadows it. Quantify over all named terms. -/
+theorem named_replacements_iff (σ ρ : Nat → Val α) (scope : List Nat) (x : Nat) (u v : N) :
+    (∀ t, Agree (evaluate σ ρ (resolve (env scope) (namedSub scope x u t)))
+                (evaluate σ ρ (resolve (env scope) (namedSub scope x v t)))) ↔
+    (shadow x scope = true ∨
+      Agree (evaluate σ ρ (resolve (env scope) u)) (evaluate σ ρ (resolve (env scope) v))) := by
+  constructor
+  · intro h
+    rcases env_lookup scope x with hidden | visible
+    · exact Or.inl hidden.1
+    · have k := h (.var x)
+      rw [named_indexed_agreement, named_indexed_agreement, resolve, visible.2,
+        sub, sub, if_pos rfl, if_pos rfl] at k
+      exact Or.inr k
+  · intro h t
+    cases h with
+    | inl hidden =>
+      simp only [namedSub, if_pos hidden]
+      exact .same _
+    | inr equivalent =>
+      rw [named_indexed_agreement, named_indexed_agreement]
+      exact (replacements_iff σ ρ x _ _).mpr equivalent _
+
+/-- Typing is checked independently, including when the target is shadowed. -/
+theorem named_typed_eval {G : Ctx} {l : Lexical} {s v : N} {x : Nat} {a b : Ty}
+    (hs : NamedHas G l s a) (hx : G x = some b) (hv : NamedHas G l v b)
+    (σ ρ : Nat → Val α) :
+    NamedHas G l (namedSub (binderNames l) x v s) a ∧
+    Agree (evaluate σ ρ (resolve (env (binderNames l)) (namedSub (binderNames l) x v s)))
+      (evaluate (fun i => if i = x then evaluate σ ρ (resolve (env (binderNames l)) v)
+                  else σ i) ρ (resolve (env (binderNames l)) s)) := by
+  refine ⟨named_sub_typed hs hx hv, ?_⟩
+  rw [named_indexed_agreement]
+  exact eval_sub σ ρ x _ _ _ (.same _)
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.named_replacements_iff
+#print axioms M2.TwoBinder.named_typed_eval
