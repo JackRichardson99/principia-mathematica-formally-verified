@@ -1213,16 +1213,28 @@ inductive Val (α : Type) where
 
 variable {α : Type}
 
-def applyVal : Val α → Val α → Val α
-  | .rel r, .obj x => .pred (r x)
-  | .pred p, .obj x => .truth (p x)
-  | .arrow, .truth p => .premise p
-  | .premise p, .truth q => .truth (p → q)
-  | _, _ => .invalid
+-- Explicit eliminators keep the semantic checks independent of propext.
+noncomputable def onObj (f : α → Val α) (x : Val α) : Val α :=
+  Val.rec (motive := fun _ => Val α) f (fun _ => .invalid) (fun _ => .invalid)
+    (fun _ => .invalid) .invalid (fun _ => .invalid) .invalid x
 
-def accepts : Val α → Prop
-  | .truth p => p
-  | _ => False
+noncomputable def onTruth (f : Prop → Val α) (x : Val α) : Val α :=
+  Val.rec (motive := fun _ => Val α) (fun _ => .invalid) (fun _ => .invalid)
+    (fun _ => .invalid) f .invalid (fun _ => .invalid) .invalid x
+
+noncomputable def applyVal (f x : Val α) : Val α :=
+  Val.rec (motive := fun _ => Val α)
+    (fun _ => .invalid)
+    (fun r => onObj (fun a => .pred (r a)) x)
+    (fun p => onObj (fun a => .truth (p a)) x)
+    (fun _ => .invalid)
+    (onTruth (fun p => .premise p) x)
+    (fun p => onTruth (fun q => .truth (p → q)) x)
+    .invalid f
+
+def accepts (x : Val α) : Prop :=
+  Val.rec (motive := fun _ => Prop) (fun _ => False) (fun _ => False)
+    (fun _ => False) (fun p => p) False (fun _ => False) False x
 
 def consVal (x : α) (ρ : Nat → Val α) : Nat → Val α
   | 0 => .obj x
@@ -1235,9 +1247,9 @@ noncomputable def evaluate (σ ρ : Nat → Val α) (t : T) : Val α :=
     (fun x _ => σ x)
     (fun i env => env i)
     (fun _ _ f a env => applyVal (f env) (a env))
-    (fun ty _ body env => match ty with
-      | .ind => .truth (∀ x : α, accepts (body (consVal x env)))
-      | _ => .invalid)
+    (fun ty _ body env => Ty.rec (motive := fun _ => Val α)
+      (.truth (∀ x : α, accepts (body (consVal x env))))
+      .invalid (fun _ _ _ _ => .invalid) ty)
     t ρ
 
 def initial (R : α → α → Prop) (y : α) : Nat → Val α
