@@ -68,7 +68,9 @@ jobs:
                       TwoBinder.plan_app TwoBinder.plan_bad TwoBinder.predict_exact \
                       TwoBinder.predict_named TwoBinder.predict_cases \
                       TwoBinder.diagnostic_collision TwoBinder.diagnostic_eq_iff \
-                      TwoBinder.diagnostic_named_eq_iff; do
+                      TwoBinder.diagnostic_named_eq_iff \
+                      TwoBinder.many_typed TwoBinder.many_ren TwoBinder.many_resolve \
+                      TwoBinder.scan_many_exact TwoBinder.scan_many_named; do
             grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
           done
           lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
