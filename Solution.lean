@@ -729,11 +729,26 @@ theorem Principia.PM_2_85 (p q r : Formula) :
     Derives.mp (PM_2_06 q (disj p q) r) (Derives.add p q)
   have h : Derives (imp (neg p) (imp a b)) :=
     Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_05 (disj p q) (disj p r) r)) (PM_2_55 p r)
+  -- The printed [(1).∗2·83] leaves the lift implicit. With ¬p as
+  -- common antecedent, ∗2·83 needs ¬p ⊃ (b ⊃ (q ⊃ r)), not (1) alone.
   have k : Derives (imp (neg p) (imp b (imp q r))) :=
     Derives.mp (Derives.add (neg (neg p)) (imp b (imp q r))) line1
-  have line2 := Derives.mp (Derives.mp (PM_2_83 (neg p) a b (imp q r)) h) k
-  have comm := Derives.mp (PM_2_04 _ _ _) line2
+  have step : Derives (imp (imp (neg p) (imp b (imp q r)))
+      (imp (neg p) (imp a (imp q r)))) :=
+    Derives.mp (PM_2_83 (neg p) a b (imp q r)) h
+  have line2 : Derives (imp (neg p) (imp a (imp q r))) := Derives.mp step k
+  have comm : Derives (imp a (imp (neg p) (imp q r))) :=
+    Derives.mp (PM_2_04 _ _ _) line2
   exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_54 p (imp q r))) comm
+
+-- Comparison for the inference to (2). With d = ¬p, a and b as
+-- above and c = q ⊃ r, two uses of Syll suffice. This route bypasses
+-- the printed ∗2·83 citation, so it stays separate from the numbered proof.
+example (d a b c : Formula) (h : Derives (imp d (imp a b)))
+    (line1 : Derives (imp b c)) : Derives (imp d (imp a c)) := by
+  have post : Derives (imp (imp a b) (imp a c)) :=
+    Derives.mp (PM_2_05 a b c) line1
+  exact Derives.mp (Derives.mp (PM_2_05 d _ _) post) h
 
 /-- Vol. I, ∗2·86, p. 113. Substitute ¬p for p in ∗2·85. -/
 theorem Principia.PM_2_86 (p q r : Formula) :
