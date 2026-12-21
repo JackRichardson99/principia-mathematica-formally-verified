@@ -874,12 +874,18 @@ theorem Principia.PM_3_21 (p q : Formula) :
 /-- Vol. I, ∗3·22, p. 116. ∗3·13, Perm and ∗3·14 give ¬(q.p) ⊃ ¬(p.q); Transp (∗2·17). -/
 theorem Principia.PM_3_22 (p q : Formula) :
     Derives (imp (PM_3_01 p q) (PM_3_01 q p)) := by
-  -- (1) ∗3·13, Perm: ¬(q.p) ⊃ ¬p ∨ ¬q
-  have l1 := Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.perm (neg q) (neg p))) (PM_3_13 q p)
-  -- (2) (1), ∗3·14: ¬(q.p) ⊃ ¬(p.q)
-  have l2 := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_3_14 p q)) l1
-  -- (3) Transp
-  exact Derives.mp (PM_2_17 (PM_3_01 p q) (PM_3_01 q p)) l2
+  have exchanged : Derives (imp (neg (PM_3_01 q p)) (disj (neg p) (neg q))) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.perm (neg q) (neg p))) (PM_3_13 q p)
+  -- The printed (1) ends after ∗3·14. Transp then reverses the products.
+  have line1 : Derives (imp (neg (PM_3_01 q p)) (neg (PM_3_01 p q))) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_3_14 p q)) exchanged
+  exact Derives.mp (PM_2_17 (PM_3_01 p q) (PM_3_01 q p)) line1
+
+-- Comparison. Unfold both products and contrapose Perm directly.
+-- This bypasses the cited ∗3·13 and ∗3·14 and does not replace them.
+example (p q : Formula) : Derives (imp (PM_3_01 p q) (PM_3_01 q p)) :=
+  Derives.mp (PM_2_16 (disj (neg q) (neg p)) (disj (neg p) (neg q)))
+    (Derives.perm (neg q) (neg p))
 
 /-- Vol. I, ∗3·24, p. 117. Law of contradiction: ∗2·11 at ¬p, doubly negated by ∗2·12. -/
 theorem Principia.PM_3_24 (p : Formula) : Derives (neg (PM_3_01 p (neg p))) :=
@@ -887,16 +893,26 @@ theorem Principia.PM_3_24 (p : Formula) : Derives (neg (PM_3_01 p (neg p))) :=
 
 /-- Vol. I, ∗3·26 (Simp), p. 117. ∗2·02, ∗2·31 and ∗2·53, then ∗3·01. -/
 theorem Principia.PM_3_26 (p q : Formula) : Derives (imp (PM_3_01 p q) p) := by
-  -- (1) ∗2·02 with q, p: p ⊃ (q ⊃ p), that is ¬p ∨ (¬q ∨ p)
-  have l1 := PM_2_02 q p
-  -- (2) ∗2·31: (¬p ∨ ¬q) ∨ p
-  have l2 := Derives.mp (PM_2_31 (neg p) (neg q) p) l1
-  -- (3) ∗2·53: ¬(¬p ∨ ¬q) ⊃ p
-  exact Derives.mp (PM_2_53 (disj (neg p) (neg q)) p) l2
+  have line1 : Derives (imp p (imp q p)) := PM_2_02 q p
+  have expanded : Derives (disj (neg p) (disj (neg q) p)) := line1
+  have grouped : Derives (disj (disj (neg p) (neg q)) p) :=
+    Derives.mp (PM_2_31 (neg p) (neg q) p) expanded
+  -- Printed (2) includes ∗2·53. Only the fold by ∗3·01 remains.
+  have line2 : Derives (imp (neg (disj (neg p) (neg q))) p) :=
+    Derives.mp (PM_2_53 (disj (neg p) (neg q)) p) grouped
+  exact line2
 
 /-- Vol. I, ∗3·27 (Simp), p. 117. ∗3·22, ∗3·26 and Syll. -/
 theorem Principia.PM_3_27 (p q : Formula) : Derives (imp (PM_3_01 p q) q) :=
   Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_3_26 q p)) (PM_3_22 p q)
+
+-- Comparison for ∗3·27. Project the second factor directly from
+-- excluded middle, without the product exchange used in the book.
+example (p q : Formula) : Derives (imp (PM_3_01 p q) q) := by
+  have expanded : Derives (disj (neg p) (disj (neg q) q)) :=
+    Derives.mp (Derives.add (neg p) (disj (neg q) q)) (PM_2_1 q)
+  have grouped := Derives.mp (PM_2_31 (neg p) (neg q) q) expanded
+  exact Derives.mp (PM_2_53 (disj (neg p) (neg q)) q) grouped
 
 /-- Vol. I, ∗3·3 (Exp), p. 117. Apply Transp (∗2·15) directly and unfold ∗1·01.
     Syll carries Comm and the final Transp (∗2·17) under the hypothesis p.q ⊃ r. -/
