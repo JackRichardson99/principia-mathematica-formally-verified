@@ -2006,3 +2006,53 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.profile
 #print axioms M2.TwoBinder.supported_or_risk
 #print axioms M2.TwoBinder.unsafe_iff
+
+namespace M2.TwoBinder
+variable {α : Type} {G : Ctx} {l : Lexical} {t : N} {a b : Ty}
+  {σ ρ : Nat → Val α} {x : Nat}
+
+/-- Quantify over all replacements without assuming that their type
+has a named inhabitant. A shadowing binder can hide its only name. -/
+theorem all_safe (ht : NamedHas G l t a) (hx : G x = some b)
+    (g : Models G σ) (d : Models (boundTypes l) ρ) :
+    let scope := binderNames l
+    (∀ v, NamedHas G l v b →
+      Safe σ ρ (resolve (env scope) (namedSub scope x v t))) ↔
+    ((∃ v, NamedHas G l v b) → Safe σ ρ (resolve (env scope) t)) ∧
+      (NamedReached α x scope t → ¬ Risk G l b) := by
+  constructor
+  · intro h
+    constructor
+    · rintro ⟨v, hv⟩
+      exact ((named_safe_sub ht hx hv g d).mp (h v hv)).1
+    · intro occ risk
+      obtain ⟨v, hv, bad⟩ := (unsafe_iff g d b).mpr risk
+      exact bad (((named_safe_sub ht hx hv g d).mp (h v hv)).2 occ)
+  · intro h v hv
+    refine (named_safe_sub ht hx hv g d).mpr ⟨h.1 ⟨v, hv⟩, ?_⟩
+    intro occ
+    rcases supported_or_risk hv g d with ok | risk
+    · exact ((supported_iff ((resolve_typing _ _ _ _).mp hv) g d).mp ok).2
+    · exact False.elim (h.2 occ risk)
+
+/-- The same name at unary type hides the only binary operator.
+A different binder leaves the original operator accessible. -/
+theorem risk_boundary :
+    let G := push ImpTy (fun _ => none)
+    Risk G [] UnaryTy ∧ ¬ Risk G [(0, UnaryTy)] UnaryTy ∧
+    Risk G [(1, UnaryTy)] UnaryTy ∧ ¬ Risk G [] ImpTy := by
+  refine ⟨.inr ⟨rfl, 0, rfl⟩, ?_, .inr ⟨rfl, 0, rfl⟩, ?_⟩
+  · rintro (e | ⟨_, i, h⟩)
+    · cases e
+    · cases i with
+      | zero =>
+        change some UnaryTy = some ImpTy at h
+        cases h
+      | succ n =>
+        change (none : Option Ty) = some ImpTy at h
+        cases h
+  · rintro (e | ⟨e, _⟩) <;> cases e
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.all_safe
+#print axioms M2.TwoBinder.risk_boundary
