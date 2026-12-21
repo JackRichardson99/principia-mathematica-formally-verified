@@ -2846,7 +2846,8 @@ theorem scan_many_exact (b : Bool) (issues : Nat → Option Issue) (σ : Env) (t
     | ind =>
       cases b with
       | false => rfl
-      | true => exact congrArg (Option.map Issue.body)
+      | true =>
+        exact congrArg (Option.map Issue.body)
           (ih true (fun i => liftT (σ i))
             (fun i => (inspect_ren true Nat.succ (σ i)).trans (h i)))
 
@@ -2862,3 +2863,65 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.many_resolve
 #print axioms M2.TwoBinder.scan_many_exact
 #print axioms M2.TwoBinder.scan_many_named
+
+namespace M2.TwoBinder
+open T
+variable {α : Type}
+
+/-- All images are evaluated in the original environment. -/
+theorem many_eval (σ ρ δ : Nat → Val α) (τ : Env) (t : T)
+    (h : ∀ i, Agree (evaluate σ ρ (τ i)) (δ i)) :
+    Agree (evaluate σ ρ (many τ t)) (evaluate δ ρ t) := by
+  induction t generalizing ρ τ with
+  | free i => exact h i
+  | bound => exact .same _
+  | app _ _ ih jh => exact .apply (ih ρ τ h) (jh ρ τ h)
+  | all k s ih =>
+    cases k with
+    | ind =>
+      apply Agree.prop
+      apply forall_congr'
+      intro z
+      exact (ih (consVal z ρ) (fun i => liftT (τ i))
+        (fun i => (eval_ren σ ρ (consVal z ρ) Nat.succ (τ i) (fun _ => rfl)).chain (h i))).read
+    | prop | arr => exact .same _
+
+theorem many_named_eval (σ ρ : Nat → Val α) (d : Env) (τ : Nat → N) (s : N) :
+    Agree (evaluate σ ρ (resolve d (replaceN τ s)))
+      (evaluate (fun i => evaluate σ ρ (resolve d (τ i))) ρ (resolve free s)) := by
+  rw [many_resolve s τ free d (fun i => resolve d (τ i)) (fun _ _ => rfl)]
+  exact many_eval σ ρ _ _ _ (fun _ => .same _)
+
+/-- Under a binder, inserting name 1 for 0 must not trigger the
+replacement for 1. Both outputs type-check, but only one passes inspection. -/
+theorem many_order :
+    let G : Ctx := fun _ => some .prop
+    let B : Ctx := fun _ => none
+    let t := all .ind (free 0)
+    let τ : Env := fun i => if i = 0 then free 1 else predFirst
+    let seqResult := sub 1 predFirst (sub 0 (free 1) t)
+    Has G B t .prop ∧ (∀ i, Has G B (τ i) .prop) ∧
+    Has G B (many τ t) .prop ∧ Has G B seqResult .prop ∧
+    many τ t = all .ind (free 1) ∧ inspectQ true (many τ t) = none ∧
+    inspectQ true seqResult = some (.body (.binder (.arr .ind .prop))) ∧
+    inspectQ false seqResult = none := by
+  refine ⟨.quant (.var rfl), ?_, .quant (.var rfl),
+    .quant (.quant (.quant (.ap (a := .ind) (.idx rfl) (.idx rfl)))),
+    rfl, rfl, rfl, rfl⟩
+  intro i
+  change Has (fun _ => some Ty.prop) (fun _ => none) (if i = 0 then free 1 else predFirst) .prop
+  by_cases h : i = 0
+  · rw [ite_eq_left h]
+    exact .var rfl
+  · rw [ite_eq_right h]
+    exact .quant (.quant (.ap (a := .ind) (.idx rfl) (.idx rfl)))
+
+theorem many_lift_test :
+    many (fun _ => bound 0) (all .ind (all .ind (app (free 2) (bound 0)))) =
+      all .ind (all .ind (app (bound 2) (bound 0))) := rfl
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.many_eval
+#print axioms M2.TwoBinder.many_named_eval
+#print axioms M2.TwoBinder.many_order
+#print axioms M2.TwoBinder.many_lift_test
