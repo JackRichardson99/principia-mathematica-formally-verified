@@ -2595,7 +2595,8 @@ def Plan.enter (step : Issue → Issue) : Plan → Plan
 def planApp (f u : Plan) : Plan :=
   match f with
   | .clear => u.enter Issue.arg
-  | other => other.enter Issue.fn
+  | .blocked i => .blocked (.fn i)
+  | .target w => .target (fun e => .fn (w e))
 
 def plan (b : Bool) (x : Nat) : T → Plan
   | free y => if y = x then .target id else .clear
@@ -2666,8 +2667,95 @@ theorem predict_cases :
   ⟨rfl, rfl, rfl, rfl⟩
 
 end M2.TwoBinder
+#print axioms M2.TwoBinder.Plan
+#print axioms M2.TwoBinder.Plan.run
+#print axioms M2.TwoBinder.Plan.enter
+#print axioms M2.TwoBinder.planApp
+#print axioms M2.TwoBinder.plan
 #print axioms M2.TwoBinder.plan_app
 #print axioms M2.TwoBinder.plan_bad
 #print axioms M2.TwoBinder.predict_exact
 #print axioms M2.TwoBinder.predict_named
 #print axioms M2.TwoBinder.predict_cases
+
+namespace M2.TwoBinder
+open T
+
+/-- Equal output paths force equal replacement diagnostics unless
+the source diagnostic itself survived. No decidable equality on issues. -/
+theorem diagnostic_collision (b : Bool) (x : Nat) (u v t : T)
+    (eq : inspectQ b (sub x u t) = inspectQ b (sub x v t)) :
+    inspectQ b u = inspectQ b v ∨ inspectQ b (sub x u t) = inspectQ b t := by
+  induction t generalizing b u v with
+  | free y =>
+    by_cases h : y = x
+    · rw [sub, ite_eq_left h, sub, ite_eq_left h] at eq
+      exact .inl eq
+    · right
+      rw [sub, ite_eq_right h]
+  | bound => exact .inr rfl
+  | app f a ih jh =>
+    change chooseIssue (inspectQ b (sub x u f)) (inspectQ b (sub x u a)) =
+      chooseIssue (inspectQ b (sub x v f)) (inspectQ b (sub x v a)) at eq
+    obtain ⟨ef, ea⟩ := (choose_eq _ _ _ _).mp eq
+    rcases ih b u v ef with same | old
+    · exact .inl same
+    cases hf : inspectQ b f with
+    | some e =>
+      right
+      change chooseIssue (inspectQ b (sub x u f)) (inspectQ b (sub x u a)) =
+        chooseIssue (inspectQ b f) (inspectQ b a)
+      rw [old, hf]
+      rfl
+    | none =>
+      rcases jh b u v (ea (ef.symm.trans (old.trans hf))) with same | prior
+      · exact .inl same
+      · right
+        change chooseIssue (inspectQ b (sub x u f)) (inspectQ b (sub x u a)) =
+          chooseIssue (inspectQ b f) (inspectQ b a)
+        rw [old, prior]
+  | all k s ih =>
+    cases k with
+    | prop | arr => exact .inr rfl
+    | ind =>
+      cases b with
+      | false => exact .inr rfl
+      | true =>
+        have inj (p q : Option Issue) (h : p.map Issue.body = q.map Issue.body) : p = q := by
+          cases p <;> cases q <;> cases h <;> rfl
+        have inner := inj (inspectQ true (sub x (liftT u) s))
+          (inspectQ true (sub x (liftT v) s)) eq
+        rcases ih true (liftT u) (liftT v) inner with same | old
+        · exact .inl ((inspect_ren true Nat.succ u).symm.trans
+            (same.trans (inspect_ren true Nat.succ v)))
+        · exact .inr (congrArg (Option.map Issue.body) old)
+
+theorem diagnostic_eq_iff (b : Bool) (x : Nat) (u v t : T) :
+    inspectQ b (sub x u t) = inspectQ b (sub x v t) ↔
+      inspectQ b u = inspectQ b v ∨ ¬ Early b x t := by
+  constructor
+  · intro h
+    rcases diagnostic_collision b x u v t h with same | old
+    · exact .inl same
+    rcases (inspect_sub_exact b x u t).mp old with hu | no
+    · rcases (inspect_sub_exact b x v t).mp (h.symm.trans old) with hv | no
+      · exact .inl (hu.trans hv.symm)
+      · exact .inr no
+    · exact .inr no
+  · rintro (same | no)
+    · rw [predict_exact, predict_exact, same]
+    · exact ((inspect_sub_exact b x u t).mpr (.inr no)).trans
+        ((inspect_sub_exact b x v t).mpr (.inr no)).symm
+
+theorem diagnostic_named_eq_iff (b : Bool) (scope : List Nat) (x : Nat) (u v t : N) :
+    let read := resolve (env scope)
+    inspectQ b (read (namedSub scope x u t)) = inspectQ b (read (namedSub scope x v t)) ↔
+      inspectQ b (read u) = inspectQ b (read v) ∨ ¬ Early b x (read t) := by
+  dsimp only
+  rw [named_indexed_agreement, named_indexed_agreement]
+  exact diagnostic_eq_iff b x _ _ _
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.diagnostic_collision
+#print axioms M2.TwoBinder.diagnostic_eq_iff
+#print axioms M2.TwoBinder.diagnostic_named_eq_iff
