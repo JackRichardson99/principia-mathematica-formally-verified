@@ -997,12 +997,27 @@ theorem Principia.PM_3_35 (p q : Formula) :
 /-- Vol. I, ∗3·37 (Transp), p. 118. Transp (∗2·16) lifted under p by Syll, between Exp and Imp. -/
 theorem Principia.PM_3_37 (p q r : Formula) :
     Derives (imp (imp (PM_3_01 p q) r) (imp (PM_3_01 p (neg r)) (neg q))) := by
-  -- (1) Transp under p: (p ⊃ (q ⊃ r)) ⊃ (p ⊃ (¬r ⊃ ¬q))
-  have l1 := Derives.mp (PM_2_05 p _ _) (PM_2_16 q r)
-  -- (2) Exp, (1)
-  have l2 := Derives.mp (Derives.mp (PM_2_05 _ _ _) l1) (PM_3_3 p q r)
-  -- (3) (2), Imp
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_3_31 p (neg r) (neg q))) l2
+  have transp : Derives (imp (imp q r) (imp (neg r) (neg q))) := PM_2_16 q r
+  -- (1) Syll carries Transp under the common hypothesis p.
+  have line1 : Derives (imp (imp p (imp q r)) (imp p (imp (neg r) (neg q)))) :=
+    Derives.mp (PM_2_05 p _ _) transp
+  -- (2) Exp and (3) Imp are separate premises of the final Syll.
+  have line2 : Derives (imp (imp (PM_3_01 p q) r) (imp p (imp q r))) :=
+    PM_3_3 p q r
+  have line3 : Derives (imp (imp p (imp (neg r) (neg q)))
+      (imp (PM_3_01 p (neg r)) (neg q))) := PM_3_31 p (neg r) (neg q)
+  -- (2), (1), (3). The intermediate association is editorial.
+  have first := Derives.mp (Derives.mp (PM_2_05 _ _ _) line1) line2
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) line3) first
+
+-- Ledger comparison. ∗2·03 at q, ¬r requires q ⊃ ¬¬r.
+-- Test that this extra premise cannot be omitted, then expand ∗2·16.
+example (q r : Formula) : Derives (imp (imp q r) (imp (neg r) (neg q))) := by
+  have via03 : Derives (imp (imp q (neg (neg r))) (imp (neg r) (neg q))) :=
+    PM_2_03 q (neg r)
+  fail_if_success exact via03
+  have lift := Derives.mp (PM_2_05 q r (neg (neg r))) (PM_2_12 r)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) via03) lift
 
 /-- Vol. I, ∗3·4, p. 118. Transp on ∗2·51. The form that applies is ∗2·15. -/
 theorem Principia.PM_3_4 (p q : Formula) : Derives (imp (PM_3_01 p q) (imp p q)) :=
