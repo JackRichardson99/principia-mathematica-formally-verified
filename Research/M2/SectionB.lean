@@ -822,6 +822,9 @@ inductive Trace (G : Ctx) : Method → F → Prop where
   | pm911 {i j : Nat} {k : Ty} {u l r : F} : Fits911 G i j k u l r →
       Trace G .original (impliesF (disj l r) (.bind exist k u))
   -- ∗1·3 (Add), elementary inputs only.
+  -- First-edition ∗1·5, p. 101. The third operand stays on the right.
+  | pm15 {u v w : F} : Plain u → Plain v → Plain w → Ready G u → Ready G v → Ready G w →
+      Trace G .original (impliesF (disj u (disj v w)) (disj v (disj u w)))
   | pm14 {u v : F} : Plain u → Plain v → Ready G u → Ready G v →
       Trace G .original (impliesF (disj u v) (disj v u))
   | pm13 {u v : F} : Plain u → Plain v → Ready G u → Ready G v →
@@ -1799,6 +1802,105 @@ theorem directions (k : Q) : forward k ≠ reverseF k := by
 
 end Scope936
 
+namespace Scope94
+open Scope921 Scope934
+-- ∗1·5 swaps the first two disjuncts and preserves the right nesting.
+abbrev assocF (a b c : F) := impliesF (disj a (disj b c)) (disj b (disj a c))
+abbrev other := F.atom (free 3)
+abbrev boundP (k : Q) := F.bind k .ind base934
+
+-- ∗9·4 compresses generalization into the call to ∗9·21.
+theorem liftPair {u v z : F} (hx : G 0 = some .ind)
+    (hu : BodyAt G .ind u) (hv : BodyAt G .ind v)
+    (pl : Plain (leftBody u v)) (one : Trace G .original z)
+    (occ : Occurs 0 z) (gen : generalizeF 0 .ind z = every (impliesF u v))
+    (su : Slots (matrix u v (pairU u v)) z)
+    (se : Slots (matrix u v (pairE u v)) z) :
+    Trace G .original (impliesF (every u) (every v)) ∧
+    Trace G .original (impliesF (ex u) (ex v)) := by
+  have t : Trace G .original (every (impliesF u v)) :=
+    gen ▸ Trace.generalize hx occ one
+  have routes := both hx hu hv pl su se
+  exact ⟨Trace.detach t routes.1, Trace.detach t routes.2⟩
+
+
+theorem assoc_routes (hp : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
+    (hr : G 3 = some .prop) (hx : G 0 = some .ind) :
+    Trace G .original (assocF fixed other (boundP univ)) ∧
+    Trace G .original (assocF fixed other (boundP exist)) ∧
+    Trace G .original (assocF fixed (boundP univ) other) ∧
+    Trace G .original (assocF fixed (boundP exist) other) ∧
+    Trace G .original (assocF (boundP univ) fixed other) ∧
+    Trace G .original (assocF (boundP exist) fixed other) := by
+  have ha : BodyAt G .ind base934 :=
+    ⟨Has.ap (Has.var hf) (Has.idx rfl), True.intro, Nat.zero_lt_succ 0⟩
+  have hp' : BodyAt G .ind fixed := ⟨Has.var hp,True.intro⟩
+  have hr' : BodyAt G .ind other := ⟨Has.var hr,True.intro⟩
+  have rp : Ready G fixed := ⟨Has.var hp,True.intro⟩
+  have rr : Ready G other := ⟨Has.var hr,True.intro⟩
+  have rx : Ready G (fz 1) := pm915_open ha (Has.var hx) True.intro
+  have pa : Plain (fz 1) := ⟨True.intro,True.intro⟩
+  have ax : Occurs 0 (fz 1) := .inr rfl
+  have join : ∀ {a b : F}, BodyAt G .ind a → BodyAt G .ind b → BodyAt G .ind (disj a b) :=
+    fun a b => ⟨⟨a.1,b.1⟩,a.2,b.2⟩
+  have last : Trace G .original (assocF fixed other (fz 1)) :=
+    Trace.pm15 True.intro True.intro pa rp rr rx
+  have middle : Trace G .original (assocF fixed (fz 1) other) :=
+    Trace.pm15 True.intro pa True.intro rp rx rr
+  have first : Trace G .original (assocF (fz 1) fixed other) :=
+    Trace.pm15 pa True.intro True.intro rx rp rr
+  have pl : Plain (assocF fixed other (fz 1)) :=
+    ⟨⟨True.intro,True.intro,pa⟩,True.intro,True.intro,pa⟩
+  have pm : Plain (assocF fixed (fz 1) other) :=
+    ⟨⟨True.intro,pa,True.intro⟩,pa,True.intro,True.intro⟩
+  have pf : Plain (assocF (fz 1) fixed other) := ⟨pm.2,pm.1⟩
+  have l := liftPair hx (join hp' (join hr' ha)) (join hr' (join hp' ha))
+    pl last (.inl (.inr (.inr ax))) rfl
+    ⟨pl,rfl,.inr (.inr (.inr (.inr ax))),rfl⟩
+    ⟨pl,rfl,.inr (.inl (.inr (.inr ax))),rfl⟩
+  have m := liftPair hx (join hp' (join ha hr')) (join ha (join hp' hr'))
+    pm middle (.inl (.inr (.inl ax))) rfl
+    ⟨pm,rfl,.inr (.inr (.inl ax)),rfl⟩
+    ⟨pm,rfl,.inr (.inl (.inr (.inl ax))),rfl⟩
+  have f := liftPair hx (join ha (join hp' hr')) (join hp' (join ha hr'))
+    pf first (.inl (.inl ax)) rfl
+    ⟨pf,rfl,.inr (.inr (.inr (.inl ax))),rfl⟩
+    ⟨pf,rfl,.inr (.inl (.inl ax)),rfl⟩
+  have l1 : Trace G .original (impliesF (disj fixed (.bind univ .ind (disj other base934)))
+      (disj other (.bind univ .ind (disj fixed base934)))) :=
+    Scope936.fold_both (.d04 True.intro) (.d04 True.intro) l.1
+  have m1 : Trace G .original (impliesF (disj fixed (.bind univ .ind (disj base934 other)))
+      (disj (boundP univ) (disj fixed other))) :=
+    Scope936.fold_both (.d04 True.intro) (.d03 ⟨True.intro,True.intro⟩) m.1
+  have f1 : Trace G .original (impliesF (disj (boundP univ) (disj fixed other))
+      (disj fixed (.bind univ .ind (disj base934 other)))) :=
+    Scope936.fold_both (.d03 ⟨True.intro,True.intro⟩) (.d04 True.intro) f.1
+  have l2 : Trace G .original (impliesF (disj fixed (.bind exist .ind (disj other base934)))
+      (disj other (.bind exist .ind (disj fixed base934)))) :=
+    Scope936.fold_both (.d06 True.intro) (.d06 True.intro) l.2
+  have m2 : Trace G .original (impliesF (disj fixed (.bind exist .ind (disj base934 other)))
+      (disj (boundP exist) (disj fixed other))) :=
+    Scope936.fold_both (.d06 True.intro) (.d05 ⟨True.intro,True.intro⟩) m.2
+  have f2 : Trace G .original (impliesF (disj (boundP exist) (disj fixed other))
+      (disj fixed (.bind exist .ind (disj base934 other)))) :=
+    Scope936.fold_both (.d05 ⟨True.intro,True.intro⟩) (.d06 True.intro) f.2
+  exact ⟨Trace.context (.left (.negative (.right (.root (.d04 True.intro)))))
+      (Trace.context (.right (.right (.root (.d04 True.intro)))) l1),
+    Trace.context (.left (.negative (.right (.root (.d06 True.intro)))))
+      (Trace.context (.right (.right (.root (.d06 True.intro)))) l2),
+    Trace.context (.left (.negative (.right (.root (.d03 True.intro))))) m1,
+    Trace.context (.left (.negative (.right (.root (.d05 True.intro))))) m2,
+    Trace.context (.right (.right (.root (.d03 True.intro)))) f1,
+    Trace.context (.right (.right (.root (.d05 True.intro)))) f2⟩
+
+theorem grouping (k : Q) :
+    assocF fixed other (boundP k) ≠ impliesF (disj fixed (disj other (boundP k)))
+      (disj (disj other fixed) (boundP k)) := by
+  intro bad
+  cases bad
+
+end Scope94
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -1924,3 +2026,6 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope936.fold_both
 #print axioms M2.SectionB.Scope936.reversals
 #print axioms M2.SectionB.Scope936.directions
+#print axioms M2.SectionB.Scope94.liftPair
+#print axioms M2.SectionB.Scope94.assoc_routes
+#print axioms M2.SectionB.Scope94.grouping
