@@ -1629,7 +1629,9 @@ theorem printed32 (hq : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
     (b := ex (ex (disj (shift negAntecedent) (impliesF (c 0) (c 2)))))
     hx (add_instance hq hf hx).1 pc occ (.inr (.inr occ))
     rfl rfl rfl rfl rfl rfl composite_steps
-  exact via925 idq (universal hq hf hx).1
+  have point : Trace G .original (every body) :=
+    Trace.generalize hx occ (add_instance hq hf hx).2
+  exact via925 idq point
 
 end Printed
 end Scope932
