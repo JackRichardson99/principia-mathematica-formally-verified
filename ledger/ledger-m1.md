@@ -61,13 +61,23 @@ deps_pm, status, errata`
   all 189 theorems have deps (560 citation edges), the 17 definitions /
   primitives / rules have none, no self- or forward-citations, no deps
   outside *1–*5, and PM names match our transcription throughout.
-  **This column records the printed citations, not the Lean proof terms.**
+  **Abbreviated citations can have several numerical readings.**
   The Lean derivations routinely use more: ∗2·05 or ∗2·06 wherever the
   authors compose implications by an unnumbered Syll, ∗2·31 and ∗2·32 to
   regroup the three-term disjunctions of ∗2·33, and sometimes Perm or an
   intermediate lemma that a demonstration leaves implicit. The distinct
   references actually used by each Lean proof are listed in the "Direct
   references" column of the [∗2 chapter report](../CHAPTER-2.md).
+  **Reading an abbreviated citation.** At [∗3·22, p. 116](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/138)
+  the last instruction is *Transp*. The imported edge ∗2·03 is one
+  member of the [family on p. 103](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/125).
+  Write A = p.q and B = q.p. Line (1) is ¬B ⊃ ¬A. Applying ∗2·03
+  yields A ⊃ ¬¬B. The [proof of ∗2·17 on p. 108](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/130)
+  uses ∗2·14 and Syll to remove the double negation. Accordingly
+  [the Lean proof](../Solution.lean) applies ∗2·17 directly. Its
+  companion test checks the intermediate formula and rejects it as
+  a final answer. Retain ∗2·03 as imported metadata. The printed
+  abbreviation alone does not specify that number.
 - `page`: 1910 printed page of the formal statement/definition/rule in the
   body (not the chapter-summary listing), pinned 2026-12-16 — see below.
 - `page_pm_mats`: PM-MATS page numbers, which track the reset

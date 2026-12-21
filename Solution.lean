@@ -881,6 +881,21 @@ theorem Principia.PM_3_22 (p q : Formula) :
     Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_3_14 p q)) exchanged
   exact Derives.mp (PM_2_17 (PM_3_01 p q) (PM_3_01 q p)) line1
 
+-- Ledger comparison for ∗3·22(1), pp. 103, 108 and 116. Transp
+-- names a family. The ledger's ∗2·03 is the first step inside ∗2·17.
+-- Check its actual output before using ∗2·14 and Syll.
+example (p q : Formula)
+    (line1 : Derives (imp (neg (PM_3_01 q p)) (neg (PM_3_01 p q)))) :
+    Derives (imp (PM_3_01 p q) (PM_3_01 q p)) := by
+  let a := PM_3_01 p q
+  let b := PM_3_01 q p
+  have via03 : Derives (imp a (neg (neg b))) :=
+    Derives.mp (PM_2_03 (neg b) a) line1
+  fail_if_success exact via03
+  have finish : Derives (imp (imp a (neg (neg b))) (imp a b)) :=
+    Derives.mp (PM_2_05 a (neg (neg b)) b) (PM_2_14 b)
+  exact Derives.mp finish via03
+
 -- Comparison. Unfold both products and contrapose Perm directly.
 -- This bypasses the cited ∗3·13 and ∗3·14 and does not replace them.
 example (p q : Formula) : Derives (imp (PM_3_01 p q) (PM_3_01 q p)) :=
