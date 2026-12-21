@@ -1195,3 +1195,87 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.all_three
 #print axioms M2.TwoBinder.both_iff
 #print axioms M2.TwoBinder.separate
+
+/- Evaluate just the fragment needed for the two-binder experiment.
+   Only individual quantification and the applications below are supported.
+   The laws below concern the displayed trees, not arbitrary typed terms. -/
+namespace M2.TwoBinder
+open T
+
+inductive Val (α : Type) where
+  | obj (x : α)
+  | rel (r : α → α → Prop)
+  | pred (p : α → Prop)
+  | truth (p : Prop)
+  | arrow
+  | premise (p : Prop)
+  | invalid
+
+variable {α : Type}
+
+def applyVal : Val α → Val α → Val α
+  | .rel r, .obj x => .pred (r x)
+  | .pred p, .obj x => .truth (p x)
+  | .arrow, .truth p => .premise p
+  | .premise p, .truth q => .truth (p → q)
+  | _, _ => .invalid
+
+def accepts : Val α → Prop
+  | .truth p => p
+  | _ => False
+
+def consVal (x : α) (ρ : Nat → Val α) : Nat → Val α
+  | 0 => .obj x
+  | n+1 => ρ n
+
+def evaluate (σ ρ : Nat → Val α) : T → Val α
+  | .free x => σ x
+  | .bound i => ρ i
+  | .app f a => applyVal (evaluate σ ρ f) (evaluate σ ρ a)
+  | .all .ind t => .truth (∀ x : α, accepts (evaluate σ (consVal x ρ) t))
+  | .all _ _ => .invalid
+
+def initial (R : α → α → Prop) (y : α) : Nat → Val α
+  | 0 => .obj y
+  | 1 => .rel R
+  | 2 => .arrow
+  | _ => .invalid
+
+def reads (R : α → α → Prop) (y : α) (t : T) :=
+  accepts (evaluate (fun _ => .invalid) (initial R y) t)
+
+def substituted := sub 0 (app (bound 1) (bound 0)) (matrix (free 0))
+
+theorem semantic_sub (R : α → α → Prop) (y : α) :
+    reads R y substituted ↔
+    accepts (evaluate (fun i => if i = 0 then .pred (R y) else .invalid)
+      (initial R y) (matrix (free 0))) := Iff.rfl
+
+theorem readings (R : α → α → Prop) (y : α) :
+    (reads R y substituted ↔ intended R y) ∧
+    (reads R y (resultAt 1) ↔ first R) ∧
+    (reads R y (resultAt 0) ↔ second R) :=
+  ⟨Iff.rfl, Iff.rfl, Iff.rfl⟩
+
+theorem evaluated_iff (R : α → α → Prop) (y : α) :
+    (reads R y (resultAt 1) ∧ reads R y (resultAt 0)) ↔
+    ∀ z, reads R z substituted := both_iff R
+
+-- Transposing the two arguments of R need not preserve the reading.
+theorem argument_order :
+    ∃ R : Bool → Bool → Prop, reads R true substituted ∧
+      ¬ reads (fun a b => R b a) true substituted := by
+  refine ⟨fun a _ => a = true, ?_, ?_⟩
+  · change ∀ _ _ : Bool, true = true → true = true
+    exact fun _ _ h => h
+  · change ¬ (∀ u v : Bool, u = true → v = true)
+    intro h
+    have bad : false = true := h true false rfl
+    cases bad
+
+end M2.TwoBinder
+
+#print axioms M2.TwoBinder.semantic_sub
+#print axioms M2.TwoBinder.readings
+#print axioms M2.TwoBinder.evaluated_iff
+#print axioms M2.TwoBinder.argument_order
