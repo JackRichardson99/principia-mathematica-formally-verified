@@ -29,6 +29,10 @@ config = json.loads(Path('comparator.json').read_text())
 # The axiom whitelist and module names are part of the trust boundary: never widen them silently.
 assert config['permitted_axioms'] == ['propext', 'Classical.choice', 'Quot.sound']
 assert config['challenge_module'] == 'Challenge' and config['solution_module'] == 'Solution'
+expected_defs = {'Principia.PM_' + suffix for suffix in
+                 ('2_33', '3_01', '3_02', '4_01', '4_02', '4_34')}
+if set(config['definition_names']) != expected_defs:
+    sys.exit('Reconcile definition targets with the Lean equations in verify.sh')
 names = config['theorem_names'] + config['definition_names']
 assert len(names) == len(set(names)), 'duplicate comparator target'
 assert all(n.startswith('Principia.') for n in names)
@@ -72,3 +76,59 @@ if [ -z "$last" ] || [ "$(grep -E '^theorem ' Challenge.lean | tail -1 | cut -d'
 fi
 reject last "$last" \
   "/^theorem ${last//./\\.} (/{p;s/.*/    Derives (imp p p) :=\\n  PM_2_08 p/;q}"
+
+# The comparator accepted a reassociated ∗2·33 in run 50712590457.
+# Check each module separately against the same explicit syntax equations.
+check_definitions() {
+  local module=$1
+  {
+    echo "import $module"
+    cat <<'LEAN'
+open Principia Principia.Formula
+variable (p q r : Formula)
+example : PM_2_33 p q r = disj (disj p q) r := by rfl
+example : PM_3_01 p q = neg (disj (neg p) (neg q)) := by rfl
+example : PM_3_02 p q r = PM_3_01 (imp p q) (imp q r) := by rfl
+example : PM_4_01 p q = PM_3_01 (imp p q) (imp q p) := by rfl
+example : PM_4_02 p q r = PM_3_01 (PM_4_01 p q) (PM_4_01 q r) := by rfl
+example : PM_4_34 p q r = PM_3_01 (PM_3_01 p q) r := by rfl
+LEAN
+  } > "$tmp/DefinitionCheck.lean"
+  lake env lean "$tmp/DefinitionCheck.lean"
+}
+check_definitions Challenge
+check_definitions Solution
+echo 'Six definition equations checked in each module.'
+
+# ∗2·33, Vol. I p. 110. Same type, different syntax tree. The positive
+# comparison above uses the original Solution. Change only its unused body.
+(
+  mkdir "$tmp/grouping33"
+  cp lean-toolchain lakefile.toml lake-manifest.json Calculus.lean Challenge.lean Solution.lean "$tmp/grouping33/"
+  cd "$tmp/grouping33"
+  python3 - "$tmp/check.json" <<'PY'
+from pathlib import Path
+import json, sys
+name = 'Principia.PM_2_33'
+if name not in json.loads(Path(sys.argv[1]).read_text())['definition_names']:
+    sys.exit('Missing definition target ' + name)
+src = Path('Solution.lean')
+text = src.read_text()
+header = 'def ' + name + ' (p q r : Formula) := '
+old = header + 'disj (disj p q) r'
+new = header + 'disj p (disj q r)'
+if text.splitlines().count(old) != 1 or text.count(old) != 1:
+    sys.exit('Expected exactly one left-grouped ∗2·33 definition')
+src.write_text(text.replace(old, new))
+PY
+  lake build
+  echo 'Right-grouped ∗2·33 built successfully.'
+  if check_definitions Solution > "$tmp/grouping33.log" 2>&1; then
+    echo 'Definition check accepted right-grouped ∗2·33' >&2
+    exit 1
+  fi
+  cat "$tmp/grouping33.log"
+  grep -F 'PM_2_33' "$tmp/grouping33.log"
+  grep -F 'rfl' "$tmp/grouping33.log"
+  echo 'Definition check rejected the changed body of Principia.PM_2_33.'
+)
