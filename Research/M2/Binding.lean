@@ -1122,3 +1122,76 @@ end M2
 
 #print axioms M2.perm_reject
 #print axioms M2.perm_sub_exists
+
+/- The two-binder probe from test_two_binders.py.
+   Before the crossings, y, R and implication have indices 0, 1 and 2.
+   Implication is a parameter of the syntax experiment. -/
+namespace M2.TwoBinder
+open T
+
+def matrix (f : T) : T :=
+  .all .ind (.all .ind (app (app (bound 4) (app f (bound 1))) (app f (bound 0))))
+
+def resultAt (i : Nat) := matrix (app (bound 3) (bound i))
+
+theorem exact_tree :
+    sub 0 (app (bound 1) (bound 0)) (matrix (free 0)) = resultAt 2 := rfl
+
+def outer : Ctx :=
+  push .ind (push (.arr .ind (.arr .ind .prop))
+    (push (.arr .prop (.arr .prop .prop)) (fun _ => none)))
+
+theorem typed (i : Nat) (hi : push .ind (push .ind outer) i = some .ind) :
+    Has (fun _ => none) outer (resultAt i) .prop := by
+  let B := push .ind (push .ind outer)
+  let G : Ctx := fun _ => none
+  have rel : Has G B (bound 3) (.arr .ind (.arr .ind .prop)) := .idx rfl
+  have fn : Has G B (app (bound 3) (bound i)) (.arr .ind .prop) := .ap rel (.idx hi)
+  have impl : Has G B (bound 4) (.arr .prop (.arr .prop .prop)) := .idx rfl
+  exact .quant (.quant (.ap (.ap impl (.ap fn (.idx rfl))) (.ap fn (.idx rfl))))
+
+theorem all_three :
+    Has (fun _ => none) outer (resultAt 2) .prop ∧
+    Has (fun _ => none) outer (resultAt 1) .prop ∧
+    Has (fun _ => none) outer (resultAt 0) .prop :=
+  ⟨typed 2 rfl, typed 1 rfl, typed 0 rfl⟩
+
+-- Semantic readings of the three trees, with implication interpreted as →.
+variable {α : Type} (R : α → α → Prop)
+def intended (y : α) := ∀ u v, R y u → R y v
+def first := ∀ u v, R u u → R u v
+def second := ∀ u v, R v u → R v v
+
+theorem both_iff : (first R ∧ second R) ↔ ∀ y, intended R y := by
+  constructor
+  · intro h y u v hyu
+    exact h.1 y v (h.2 u y hyu)
+  · intro h
+    exact ⟨fun u v => h u u v, fun u v => h v u v⟩
+
+-- A single off-diagonal edge makes the first capture vacuously true.
+-- A single diagonal edge makes the second true.
+theorem separate :
+    (∃ S : Bool → Bool → Prop, first S ∧ ¬ intended S true) ∧
+    (∃ S : Bool → Bool → Prop, second S ∧ ¬ intended S true) := by
+  constructor
+  · refine ⟨fun a b => a = true ∧ b = false, ?_, ?_⟩
+    · intro u v h
+      have bad : true = false := h.1.symm.trans h.2
+      cases bad
+    · intro h
+      have bad : true = false := (h false true ⟨rfl, rfl⟩).2
+      cases bad
+  · refine ⟨fun a b => a = true ∧ b = true, ?_, ?_⟩
+    · intro u v h
+      exact ⟨h.1, h.1⟩
+    · intro h
+      have bad : false = true := (h true false ⟨rfl, rfl⟩).2
+      cases bad
+end M2.TwoBinder
+
+#print axioms M2.TwoBinder.exact_tree
+#print axioms M2.TwoBinder.typed
+#print axioms M2.TwoBinder.all_three
+#print axioms M2.TwoBinder.both_iff
+#print axioms M2.TwoBinder.separate
