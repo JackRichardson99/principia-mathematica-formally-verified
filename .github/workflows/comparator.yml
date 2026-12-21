@@ -55,7 +55,10 @@ jobs:
                       TwoBinder.named_safe_sub TwoBinder.named_boundary \
                       TwoBinder.probe_spec TwoBinder.probe_complete \
                       TwoBinder.profile TwoBinder.supported_or_risk TwoBinder.unsafe_iff \
-                      TwoBinder.all_safe TwoBinder.risk_boundary; do
+                      TwoBinder.all_safe TwoBinder.risk_boundary \
+                      TwoBinder.inspect_app TwoBinder.inspect_all TwoBinder.inspect_supported \
+                      TwoBinder.checked_exact TwoBinder.inspect_cases \
+                      TwoBinder.inspect_location TwoBinder.inspect_named_sub TwoBinder.checked_false; do
             grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
           done
           lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
