@@ -385,41 +385,87 @@ theorem Principia.PM_2_42 (p q : Formula) :
 theorem Principia.PM_2_43 (p q : Formula) :
     Derives (imp (imp p (imp p q)) (imp p q)) := PM_2_42 p q
 
+/-- Vol. I p. 111. Transp here takes the direction of ∗2·16. -/
 theorem Principia.PM_2_45 (p q : Formula) :
     Derives (imp (neg (disj p q)) (neg p)) :=
-  Derives.mp (PM_2_16 _ _) (PM_2_2 p q)
+  Derives.mp (PM_2_16 p (disj p q)) (PM_2_2 p q)
 
+/-- ∗2·46 uses Add directly, so the projection now ends with ¬q. -/
 theorem Principia.PM_2_46 (p q : Formula) :
     Derives (imp (neg (disj p q)) (neg q)) :=
-  Derives.mp (PM_2_16 _ _) (Derives.add p q)
+  Derives.mp (PM_2_16 q (disj p q)) (Derives.add p q)
 
+/-- Vol. I p. 112. Insert ¬p only in ∗2·2 before composing with ∗2·45. -/
 theorem Principia.PM_2_47 (p q : Formula) :
-    Derives (imp (neg (disj p q)) (disj (neg p) q)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_2 (neg p) q)) (PM_2_45 p q)
+    Derives (imp (neg (disj p q)) (disj (neg p) q)) := by
+  have step : Derives (imp (neg p) (disj (neg p) q)) := PM_2_2 (neg p) q
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) step) (PM_2_45 p q)
 
+/-- ∗2·48 starts with the other projection and substitutes ¬q in Add. -/
 theorem Principia.PM_2_48 (p q : Formula) :
-    Derives (imp (neg (disj p q)) (disj p (neg q))) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.add p (neg q))) (PM_2_46 p q)
+    Derives (imp (neg (disj p q)) (disj p (neg q))) := by
+  have step : Derives (imp (neg q) (disj p (neg q))) := Derives.add p (neg q)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) step) (PM_2_46 p q)
 
+/-- ∗2·49 returns to ∗2·45 and substitutes both arguments of ∗2·2. -/
 theorem Principia.PM_2_49 (p q : Formula) :
-    Derives (imp (neg (disj p q)) (disj (neg p) (neg q))) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_2 (neg p) (neg q))) (PM_2_45 p q)
+    Derives (imp (neg (disj p q)) (disj (neg p) (neg q))) := by
+  have step : Derives (imp (neg p) (disj (neg p) (neg q))) := PM_2_2 (neg p) (neg q)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) step) (PM_2_45 p q)
 
+-- Expose the three consequents before folding implication by ∗1·01.
 theorem Principia.PM_2_5 (p q : Formula) :
-    Derives (imp (neg (imp p q)) (imp (neg p) q)) :=
-  PM_2_47 (neg p) q
+    Derives (imp (neg (imp p q)) (imp (neg p) q)) := by
+  have h : Derives (imp (neg (disj (neg p) q)) (disj (neg (neg p)) q)) :=
+    PM_2_47 (neg p) q
+  exact h
 
 theorem Principia.PM_2_51 (p q : Formula) :
-    Derives (imp (neg (imp p q)) (imp p (neg q))) :=
-  PM_2_48 (neg p) q
+    Derives (imp (neg (imp p q)) (imp p (neg q))) := by
+  have h : Derives (imp (neg (disj (neg p) q)) (disj (neg p) (neg q))) :=
+    PM_2_48 (neg p) q
+  exact h
+
+-- Both readings are derivable. They differ as syntax for every finite p.
+example (p q : Formula) : imp (neg p) (neg q) ≠ imp p (neg q) := by
+  have ne : ∀ a : Formula, neg a ≠ a := by
+    intro p
+    induction p with
+    | var _ => intro h; cases h
+    | disj _ _ _ _ => intro h; cases h
+    | neg _ ih => intro h; exact ih (Formula.neg.inj h)
+  intro h
+  exact ne (neg p) (Formula.disj.inj h).1
 
 theorem Principia.PM_2_52 (p q : Formula) :
     Derives (imp (neg (imp p q)) (imp (neg p) (neg q))) :=
-  PM_2_49 (neg p) q
+  by
+    have h : Derives (imp (neg (disj (neg p) q)) (disj (neg (neg p)) (neg q))) :=
+      PM_2_49 (neg p) q
+    exact h
 
+-- Semantic audit of the isolated link in ∗2·521 (see the review in #43).
+-- The valuation makes p false and q true. This excludes an unrestricted
+-- bridge from the short consequent, not the full implication of ∗2·51.
+example : ¬ Derives (imp (imp (var 0) (neg (var 1))) (imp (var 1) (var 0))) := by
+  intro d
+  let v : Nat → Prop := fun i => i = 1
+  have step := (Principia.bridge v _ _).mp (Principia.sound v d)
+  have left : holds v (imp (var 0) (neg (var 1))) := by
+    apply (Principia.bridge v _ _).mpr
+    intro hp
+    change (0 : Nat) = 1 at hp
+    cases hp
+  have bad := (Principia.bridge v _ _).mp (step left) (show holds v (var 1) from rfl)
+  change (0 : Nat) = 1 at bad
+  cases bad
+
+/-- ∗2·521. The two negative arguments are required for this use of ∗2·17. -/
 theorem Principia.PM_2_521 (p q : Formula) :
     Derives (imp (neg (imp p q)) (imp q p)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_17 q p)) (PM_2_52 p q)
+  by
+    have link : Derives (imp (imp (neg p) (neg q)) (imp q p)) := PM_2_17 q p
+    exact Derives.mp (Derives.mp (PM_2_05 _ _ _) link) (PM_2_52 p q)
 
 theorem Principia.PM_2_53 (p q : Formula) : Derives (imp (disj p q) (imp (neg p) q)) :=
   Derives.mp (PM_2_38 q _ _) (PM_2_12 p)
