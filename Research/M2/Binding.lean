@@ -1479,3 +1479,46 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.unused_value
 #print axioms M2.TwoBinder.replacements_iff
 #print axioms M2.TwoBinder.typed_substitution
+
+namespace M2.TwoBinder
+variable {α : Type}
+
+/-- At a fixed environment, the variable itself tests necessity unless
+    an enclosing declaration shadows it. Quantify over all named terms. -/
+theorem named_replacements_iff (σ ρ : Nat → Val α) (scope : List Nat) (x : Nat) (u v : N) :
+    (∀ t, Agree (evaluate σ ρ (resolve (env scope) (namedSub scope x u t)))
+                (evaluate σ ρ (resolve (env scope) (namedSub scope x v t)))) ↔
+    (shadow x scope = true ∨
+      Agree (evaluate σ ρ (resolve (env scope) u)) (evaluate σ ρ (resolve (env scope) v))) := by
+  constructor
+  · intro h
+    rcases env_lookup scope x with hidden | visible
+    · exact Or.inl hidden.1
+    · have k := h (.var x)
+      rw [named_indexed_agreement, named_indexed_agreement, resolve, visible.2,
+        sub, sub, if_pos rfl, if_pos rfl] at k
+      exact Or.inr k
+  · intro h t
+    cases h with
+    | inl hidden =>
+      simp only [namedSub, if_pos hidden]
+      exact .same _
+    | inr equivalent =>
+      rw [named_indexed_agreement, named_indexed_agreement]
+      exact (replacements_iff σ ρ x _ _).mpr equivalent _
+
+/-- Typing is checked independently, including when the target is shadowed. -/
+theorem named_typed_eval {G : Ctx} {l : Lexical} {s v : N} {x : Nat} {a b : Ty}
+    (hs : NamedHas G l s a) (hx : G x = some b) (hv : NamedHas G l v b)
+    (σ ρ : Nat → Val α) :
+    NamedHas G l (namedSub (binderNames l) x v s) a ∧
+    Agree (evaluate σ ρ (resolve (env (binderNames l)) (namedSub (binderNames l) x v s)))
+      (evaluate (fun i => if i = x then evaluate σ ρ (resolve (env (binderNames l)) v)
+                  else σ i) ρ (resolve (env (binderNames l)) s)) := by
+  refine ⟨named_sub_typed hs hx hv, ?_⟩
+  rw [named_indexed_agreement]
+  exact eval_sub σ ρ x _ _ _ (.same _)
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.named_replacements_iff
+#print axioms M2.TwoBinder.named_typed_eval
