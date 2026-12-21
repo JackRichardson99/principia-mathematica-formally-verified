@@ -963,6 +963,32 @@ theorem Principia.PM_3_34 (p q r : Formula) :
     Derives (imp (PM_3_01 (imp q r) (imp p q)) (imp p r)) :=
   Derives.mp (PM_3_31 (imp q r) (imp p q) (imp p r)) (PM_2_05 p q r)
 
+-- Both ledger rows list ∗2·05. Importation preserves the order of
+-- its arguments. Test both mismatches only after the inputs elaborate.
+example (p q r : Formula) :
+    Derives (imp (PM_3_01 (imp p q) (imp q r)) (imp p r)) ∧
+    Derives (imp (PM_3_01 (imp q r) (imp p q)) (imp p r)) := by
+  let a := imp p q
+  let b := imp q r
+  let c := imp p r
+  have ba : Derives (imp b (imp a c)) := PM_2_05 p q r
+  have ab : Derives (imp a (imp b c)) := Derives.mp (PM_2_04 b a c) ba
+  have left := Derives.mp (PM_3_31 a b c) ab
+  have right := Derives.mp (PM_3_31 b a c) ba
+  constructor
+  · fail_if_success exact right
+    exact left
+  · fail_if_success exact left
+    exact right
+
+-- Alternatively exchange the product after importing ∗2·05.
+-- This uses ∗3·22 rather than Comm and adds no numbered theorem.
+example (p q r : Formula) :
+    Derives (imp (PM_3_01 (imp p q) (imp q r)) (imp p r)) := by
+  have swapped := PM_3_22 (imp p q) (imp q r)
+  have imported := Derives.mp (PM_3_31 (imp q r) (imp p q) (imp p r)) (PM_2_05 p q r)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) imported) swapped
+
 /-- Vol. I, ∗3·35 (Ass), p. 118. Imp on ∗2·27. -/
 theorem Principia.PM_3_35 (p q : Formula) :
     Derives (imp (PM_3_01 p (imp p q)) q) :=
