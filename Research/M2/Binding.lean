@@ -2506,7 +2506,7 @@ theorem inspect_sub_bad (b : Bool) (x : Nat) (u t : T)
         fun e => (jh b u bad).mpr (fun r => h (.inr ⟨e, r⟩))⟩
   | all k s ih =>
     cases k with
-    | prop | arr => exact ⟨fun _ h => by cases h.1, fun _ => rfl⟩
+    | prop | arr => exact ⟨fun _ h => (by cases h.1), fun _ => rfl⟩
     | ind =>
       cases b with
       | false => exact ⟨fun _ h => Bool.false_ne_true h.2.1, fun _ => rfl⟩
@@ -2541,3 +2541,33 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.inspect_sub_bad
 #print axioms M2.TwoBinder.inspect_sub_exact
 #print axioms M2.TwoBinder.inspect_named_exact
+
+namespace M2.TwoBinder
+open T
+
+/-- A typed implication fails both before and after substitution.
+Changing which side holds the target changes whether the path moves. -/
+theorem preemption_cases :
+    let G := push ImpTy (push .prop (fun _ => none))
+    let B : Ctx := fun _ => none
+    let left := app (app (free 0) (free 1)) predFirst
+    let right := app (app (free 0) predFirst) (free 1)
+    let err := Issue.binder (.arr .ind .prop)
+    Has G B left .prop ∧ Has G B right .prop ∧ Has G B predFirst .prop ∧
+    inspectQ true left = some (.arg err) ∧
+    inspectQ true (sub 1 predFirst left) = some (.fn (.arg err)) ∧
+    inspectQ true right = some (.fn (.arg err)) ∧
+    inspectQ true (sub 1 predFirst right) = inspectQ true right ∧
+    FV 1 right ∧ ¬ Early true 1 right := by
+  have hp : Has (push ImpTy (push .prop (fun _ => none))) (fun _ => none)
+      predFirst .prop := .quant (.quant (.ap (a := .ind) (.idx rfl) (.idx rfl)))
+  refine ⟨.ap (a := .prop) (.ap (a := .prop) (.var rfl) (.var rfl)) hp,
+    .ap (a := .prop) (.ap (a := .prop) (.var rfl) hp) (.var rfl),
+    hp, rfl, rfl, rfl, rfl, .inr rfl, ?_⟩
+  rintro ((h | ⟨_, h⟩) | ⟨h, _⟩)
+  · cases h
+  · cases h.1
+  · cases h
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.preemption_cases
