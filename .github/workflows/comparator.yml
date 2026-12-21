@@ -49,7 +49,8 @@ jobs:
                       TwoBinder.Realizes.apply TwoBinder.Realizes.valid TwoBinder.Models.cons \
                       TwoBinder.eval_safe TwoBinder.predicate_boundary TwoBinder.Safe.individuals \
                       TwoBinder.individuals_ren TwoBinder.individuals_sub TwoBinder.safe_sub_iff \
-                      TwoBinder.empty_counterexample; do
+                      TwoBinder.empty_counterexample TwoBinder.Safe.supported \
+                      TwoBinder.supported_iff TwoBinder.supported_sub TwoBinder.safe_sub_reached; do
             grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
           done
           lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
