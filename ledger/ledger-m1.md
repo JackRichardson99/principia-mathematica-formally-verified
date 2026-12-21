@@ -78,6 +78,15 @@ deps_pm, status, errata`
   companion test checks the intermediate formula and rejects it as
   a final answer. Retain ∗2·03 as imported metadata. The printed
   abbreviation alone does not specify that number.
+
+  **Order matters at [∗3·33 and ∗3·34, p. 118](https://www.gutenberg.org/files/78050/78050-src/78050-src.htm#Page_118).**
+  Both rows import ∗2·05 and ∗3·31 from PM-MATS. Both demonstrations
+  cite Syll and Imp. With A = p ⊃ q, B = q ⊃ r and C = p ⊃ r, ∗2·05
+  gives B ⊃ (A ⊃ C). Imp yields ∗3·34 directly. For ∗3·33, Comm
+  exchanges the premises before Imp, as in ∗2·06. The comparison in
+  [Lean](../Solution.lean) also checks exchange by ∗3·22 after Imp.
+  These are distinct expansions of the shorthand. The imported
+  numbers alone do not determine the order.
 - `page`: 1910 printed page of the formal statement/definition/rule in the
   body (not the chapter-summary listing), pinned 2026-12-16 — see below.
 - `page_pm_mats`: PM-MATS page numbers, which track the reset
