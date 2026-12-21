@@ -1703,3 +1703,97 @@ theorem empty_counterexample :
 
 end M2.TwoBinder
 #print axioms M2.TwoBinder.empty_counterexample
+
+namespace M2.TwoBinder
+open T
+variable {α : Type} {σ ρ : Nat → Val α} {G B : Ctx} {t u : T} {a b : Ty}
+
+/-- Below the first binder a witness can be reused at every depth. -/
+def Supported (D : Type) : T → Prop
+  | free _ | bound _ => True
+  | app f v => Supported D f ∧ Supported D v
+  | all k body => k = .ind ∧ (D → Individuals body)
+
+def Reached (D : Type) (x : Nat) : T → Prop
+  | free y => y = x
+  | bound _ => False
+  | app f v => Reached D x f ∨ Reached D x v
+  | all _ body => Nonempty D ∧ FV x body
+
+theorem Safe.supported (h : Safe σ ρ t) : Supported α t := by
+  induction t with
+  | free | bound => exact True.intro
+  | app f v ih jh => exact ⟨ih h.2.1, jh h.2.2⟩
+  | all k body _ => exact ⟨h.1, fun w => Safe.individuals w (h.2 w)⟩
+
+theorem supported_iff (ht : Has G B t a) (g : Models G σ) (d : Models B ρ) :
+    Supported α t ↔ Realizes a (evaluate σ ρ t) ∧ Safe σ ρ t := by
+  induction ht generalizing ρ with
+  | var e => exact ⟨fun _ => ⟨g _ _ e, (g _ _ e).valid⟩, fun _ => True.intro⟩
+  | idx e => exact ⟨fun _ => ⟨d _ _ e, (d _ _ e).valid⟩, fun _ => True.intro⟩
+  | ap _ _ ih jh =>
+    constructor
+    · intro h
+      obtain ⟨vf, sf⟩ := (ih d).mp h.1
+      obtain ⟨vu, su⟩ := (jh d).mp h.2
+      exact ⟨vf.apply vu, (vf.apply vu).valid, sf, su⟩
+    · intro h
+      exact ⟨by exact Safe.supported h.2.2.1, by exact Safe.supported h.2.2.2⟩
+  | @quant B k body hb _ =>
+    constructor
+    · intro h
+      have e : k = .ind := h.1
+      subst k
+      exact ⟨.truth (∀ x : α, accepts (evaluate σ (consVal x ρ) body)),
+        rfl, fun x => (eval_safe hb (h.2 x) g (d.cons x)).2⟩
+    · exact fun h => Safe.supported h.2
+
+theorem supported_sub (x : Nat) (u t : T) (D : Type) :
+    Supported D (sub x u t) ↔ Supported D t ∧ (Reached D x t → Supported D u) := by
+  have equiv (w : D) (v : T) : Supported D v ↔ Individuals v := by
+    induction v with
+    | free | bound => exact Iff.rfl
+    | app f v ih jh => exact and_congr ih jh
+    | all k body _ => exact ⟨fun h => ⟨h.1, h.2 w⟩, fun h => ⟨h.1, fun _ => h.2⟩⟩
+  induction t with
+  | free y =>
+    by_cases e : y = x
+    · rw [sub, ite_eq_left e]
+      exact ⟨fun h => ⟨True.intro, fun _ => h⟩, fun h => h.2 e⟩
+    · rw [sub, ite_eq_right e]
+      exact ⟨fun h => ⟨h, fun k => False.elim (e k)⟩, And.left⟩
+  | bound => exact ⟨fun h => ⟨h, fun k => False.elim k⟩, And.left⟩
+  | app f v ih jh =>
+    refine (and_congr ih jh).trans ?_
+    exact ⟨fun h => ⟨⟨h.1.1, h.2.1⟩, fun k => Or.elim k h.1.2 h.2.2⟩,
+      fun h => ⟨⟨h.1.1, fun k => h.2 (.inl k)⟩, ⟨h.1.2, fun k => h.2 (.inr k)⟩⟩⟩
+  | all k body _ =>
+    constructor
+    · intro h
+      have q := fun w : D => (individuals_sub x (liftT u) body).mp (h.2 w)
+      refine ⟨⟨h.1, fun w => (q w).1⟩, ?_⟩
+      rintro ⟨⟨w⟩, occ⟩
+      exact (equiv w u).mpr ((individuals_ren Nat.succ u).mp ((q w).2 occ))
+    · intro h
+      exact ⟨h.1.1, fun w =>
+        (individuals_sub x (liftT u) body).mpr ⟨h.1.2 w, fun occ =>
+          (individuals_ren Nat.succ u).mpr ((equiv w u).mp (h.2 ⟨⟨w⟩, occ⟩))⟩⟩
+
+theorem safe_sub_reached {x : Nat} (ht : Has G B t a) (hx : G x = some b)
+    (hu : Has G B u b) (g : Models G σ) (d : Models B ρ) :
+    Safe σ ρ (sub x u t) ↔ Safe σ ρ t ∧ (Reached α x t → Safe σ ρ u) := by
+  have build {v : T} {c : Ty} (hv : Has G B v c) (p : Supported α v) :
+      Safe σ ρ v := ((supported_iff hv g d).mp p).2
+  constructor
+  · intro h
+    obtain ⟨p, q⟩ := (supported_sub x u t α).mp (Safe.supported h)
+    exact ⟨build ht p, fun k => build hu (q k)⟩
+  · intro h
+    exact build (subst_preserves_typing ht hx hu) ((supported_sub x u t α).mpr
+      ⟨Safe.supported h.1, fun k => Safe.supported (h.2 k)⟩)
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.Safe.supported
+#print axioms M2.TwoBinder.supported_iff
+#print axioms M2.TwoBinder.supported_sub
+#print axioms M2.TwoBinder.safe_sub_reached
