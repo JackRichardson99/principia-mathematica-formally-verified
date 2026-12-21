@@ -822,6 +822,8 @@ inductive Trace (G : Ctx) : Method → F → Prop where
   | pm911 {i j : Nat} {k : Ty} {u l r : F} : Fits911 G i j k u l r →
       Trace G .original (impliesF (disj l r) (.bind exist k u))
   -- ∗1·3 (Add), elementary inputs only.
+  | pm14 {u v : F} : Plain u → Plain v → Ready G u → Ready G v →
+      Trace G .original (impliesF (disj u v) (disj v u))
   | pm13 {u v : F} : Plain u → Plain v → Ready G u → Ready G v →
       Trace G .original (impliesF v (disj u v))
   | pm12 {u : F} : Plain u → Ready G u → Trace G .original (impliesF (disj u u) u)
@@ -1741,6 +1743,62 @@ theorem order_control : ¬ Expands (disj (every (.neg base934)) (ex added))
 
 end Scope934
 
+namespace Scope936
+open Scope921 Scope934
+abbrev swapped := disj base934 fixed
+abbrev onLeft (k : Q) := disj fixed (.bind k .ind base934)
+abbrev onRight (k : Q) := disj (.bind k .ind base934) fixed
+abbrev forward (k : Q) := impliesF (onLeft k) (onRight k)
+abbrev reverseF (k : Q) := impliesF (onRight k) (onLeft k)
+
+-- Folding the antecedent requires passing through the negation in ⊃.
+theorem fold_both {l r u v : F} (a : Expands l u) (b : Expands r v)
+    (h : Trace G .original (impliesF u v)) : Trace G .original (impliesF l r) :=
+  Trace.context (.left (.negative (.root a))) (Trace.context (.right (.root b)) h)
+
+theorem reversals (hp : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
+    (hx : G 0 = some .ind) :
+    Trace G .original (forward univ) ∧ Trace G .original (reverseF univ) ∧
+    Trace G .original (forward exist) ∧ Trace G .original (reverseF exist) := by
+  have ha : BodyAt G .ind base934 :=
+    ⟨Has.ap (Has.var hf) (Has.idx rfl), True.intro, Nat.zero_lt_succ 0⟩
+  have hl : BodyAt G .ind added := ⟨⟨Has.var hp,ha.1⟩,True.intro,ha.2⟩
+  have hr : BodyAt G .ind swapped := ⟨⟨ha.1,Has.var hp⟩,ha.2,True.intro⟩
+  have rp : Ready G fixed := ⟨Has.var hp,True.intro⟩
+  have rx : Ready G (fz 1) := pm915_open ha (Has.var hx) True.intro
+  let l := disj fixed (fz 1)
+  let r := disj (fz 1) fixed
+  have pl : Plain l := ⟨True.intro,True.intro,True.intro⟩
+  have pr : Plain r := ⟨⟨True.intro,True.intro⟩,True.intro⟩
+  have ol : Occurs 0 l := .inr (.inr rfl)
+  have oright : Occurs 0 r := .inl (.inr rfl)
+  have a := both (z := impliesF l r) hx hl hr ⟨pl,pr⟩
+    ⟨⟨pl,pr⟩,rfl,.inr (.inr oright),rfl⟩
+    ⟨⟨pl,pr⟩,rfl,.inr (.inl ol),rfl⟩
+  have b := both (z := impliesF r l) hx hr hl ⟨pr,pl⟩
+    ⟨⟨pr,pl⟩,rfl,.inr (.inr ol),rfl⟩
+    ⟨⟨pr,pl⟩,rfl,.inr (.inl oright),rfl⟩
+  have lr : Trace G .original (impliesF l r) :=
+    Trace.pm14 True.intro ⟨True.intro,True.intro⟩ rp rx
+  have rl : Trace G .original (impliesF r l) :=
+    Trace.pm14 ⟨True.intro,True.intro⟩ True.intro rx rp
+  have x : Trace G .original (every (impliesF added swapped)) :=
+    Trace.generalize hx (u := impliesF l r) (.inl ol) lr
+  have y : Trace G .original (every (impliesF swapped added)) :=
+    Trace.generalize hx (u := impliesF r l) (.inl oright) rl
+  have lu : Expands (onLeft univ) (every added) := .d04 True.intro
+  have ru : Expands (onRight univ) (every swapped) := .d03 True.intro
+  have le : Expands (onLeft exist) (ex added) := .d06 True.intro
+  have re : Expands (onRight exist) (ex swapped) := .d05 True.intro
+  exact ⟨fold_both lu ru (Trace.detach x a.1), fold_both ru lu (Trace.detach y b.1),
+    fold_both le re (Trace.detach x a.2), fold_both re le (Trace.detach y b.2)⟩
+
+theorem directions (k : Q) : forward k ≠ reverseF k := by
+  intro bad
+  cases bad
+
+end Scope936
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -1863,3 +1921,6 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope934.both
 #print axioms M2.SectionB.Scope934.add_routes
 #print axioms M2.SectionB.Scope934.order_control
+#print axioms M2.SectionB.Scope936.fold_both
+#print axioms M2.SectionB.Scope936.reversals
+#print axioms M2.SectionB.Scope936.directions
