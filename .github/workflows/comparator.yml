@@ -70,7 +70,9 @@ jobs:
                       TwoBinder.diagnostic_collision TwoBinder.diagnostic_eq_iff \
                       TwoBinder.diagnostic_named_eq_iff \
                       TwoBinder.many_typed TwoBinder.many_ren TwoBinder.many_resolve \
-                      TwoBinder.scan_many_exact TwoBinder.scan_many_named; do
+                      TwoBinder.scan_many_exact TwoBinder.scan_many_named \
+                      TwoBinder.many_eval TwoBinder.many_named_eval TwoBinder.many_order \
+                      TwoBinder.many_lift_test; do
             grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
           done
           lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
