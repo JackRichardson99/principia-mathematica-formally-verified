@@ -2571,3 +2571,191 @@ theorem preemption_cases :
 
 end M2.TwoBinder
 #print axioms M2.TwoBinder.preemption_cases
+
+namespace M2.TwoBinder
+open T
+
+/-- A scan stops at the first unsupported binder or the first target.
+The latter stores how to prefix the replacement's path. -/
+inductive Plan where
+  | clear
+  | blocked (e : Issue)
+  | target (wrap : Issue → Issue)
+
+def Plan.run (e : Issue) : Plan → Option Issue
+  | .clear => none
+  | .blocked i => some i
+  | .target w => some (w e)
+
+def Plan.enter (step : Issue → Issue) : Plan → Plan
+  | .clear => .clear
+  | .blocked i => .blocked (step i)
+  | .target w => .target (fun e => step (w e))
+
+def planApp (f u : Plan) : Plan :=
+  match f with
+  | .clear => u.enter Issue.arg
+  | .blocked i => .blocked (.fn i)
+  | .target w => .target (fun e => .fn (w e))
+
+def plan (b : Bool) (x : Nat) : T → Plan
+  | free y => if y = x then .target id else .clear
+  | bound _ => .clear
+  | app f v => planApp (plan b x f) (plan b x v)
+  | all .ind s => if b then (plan true x s).enter Issue.body else .clear
+  | all .prop _ => .blocked (.binder .prop)
+  | all (.arr a c) _ => .blocked (.binder (.arr a c))
+
+theorem plan_app (e : Issue) (f u : Plan) :
+    (planApp f u).run e = chooseIssue (f.run e) (u.run e) := by
+  cases f <;> cases u <;> rfl
+
+theorem plan_bad (b : Bool) (x : Nat) (u t : T) (e : Issue)
+    (bad : inspectQ b u = some e) :
+    inspectQ b (sub x u t) = (plan b x t).run e := by
+  induction t generalizing b u with
+  | free y =>
+    by_cases h : y = x
+    · rw [sub, ite_eq_left h, plan, ite_eq_left h]
+      exact bad
+    · rw [sub, ite_eq_right h, plan, ite_eq_right h]
+      rfl
+  | bound => rfl
+  | app f v ih jh =>
+    change chooseIssue (inspectQ b (sub x u f)) (inspectQ b (sub x u v)) =
+      (planApp (plan b x f) (plan b x v)).run e
+    rw [ih b u bad, jh b u bad, plan_app]
+  | all k s ih =>
+    cases k with
+    | prop | arr => rfl
+    | ind =>
+      cases b with
+      | false => rfl
+      | true =>
+        change (inspectQ true (sub x (liftT u) s)).map Issue.body =
+          ((plan true x s).enter Issue.body).run e
+        rw [ih true (liftT u) ((inspect_ren true Nat.succ u).trans bad)]
+        cases plan true x s <;> rfl
+
+/-- The two summaries depend only on the source. No replacement syntax
+is needed once its diagnostic is known. -/
+def predict (b : Bool) (x : Nat) (t : T) : Option Issue → Option Issue
+  | none => inspectQ b t
+  | some e => (plan b x t).run e
+
+theorem predict_exact (b : Bool) (x : Nat) (u t : T) :
+    inspectQ b (sub x u t) = predict b x t (inspectQ b u) := by
+  cases h : inspectQ b u with
+  | none => exact inspect_sub_clean b x u t h
+  | some e => exact plan_bad b x u t e h
+
+theorem predict_named (b : Bool) (scope : List Nat) (x : Nat) (v t : N) :
+    inspectQ b (resolve (env scope) (namedSub scope x v t)) =
+      predict b x (resolve (env scope) t) (inspectQ b (resolve (env scope) v)) := by
+  rw [named_indexed_agreement]
+  exact predict_exact b x _ _
+
+theorem predict_cases :
+    let t := app (all .ind (app (free 0) (free 1))) predFirst
+    let e := Issue.binder .prop
+    let old := Issue.arg (.binder (.arr .ind .prop))
+    predict true 1 t (some e) = some (.fn (.body (.arg e))) ∧
+    predict false 1 t (some e) = some old ∧
+    predict true 1 t none = some old ∧
+    predict true 1 (app predFirst (free 1)) (some e) =
+      some (.fn (.binder (.arr .ind .prop))) :=
+  ⟨rfl, rfl, rfl, rfl⟩
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.Plan
+#print axioms M2.TwoBinder.Plan.run
+#print axioms M2.TwoBinder.Plan.enter
+#print axioms M2.TwoBinder.planApp
+#print axioms M2.TwoBinder.plan
+#print axioms M2.TwoBinder.plan_app
+#print axioms M2.TwoBinder.plan_bad
+#print axioms M2.TwoBinder.predict_exact
+#print axioms M2.TwoBinder.predict_named
+#print axioms M2.TwoBinder.predict_cases
+
+namespace M2.TwoBinder
+open T
+
+/-- Equal output paths force equal replacement diagnostics unless
+the source diagnostic itself survived. No decidable equality on issues. -/
+theorem diagnostic_collision (b : Bool) (x : Nat) (u v t : T)
+    (eq : inspectQ b (sub x u t) = inspectQ b (sub x v t)) :
+    inspectQ b u = inspectQ b v ∨ inspectQ b (sub x u t) = inspectQ b t := by
+  induction t generalizing b u v with
+  | free y =>
+    by_cases h : y = x
+    · rw [sub, ite_eq_left h, sub, ite_eq_left h] at eq
+      exact .inl eq
+    · right
+      rw [sub, ite_eq_right h]
+  | bound => exact .inr rfl
+  | app f a ih jh =>
+    change chooseIssue (inspectQ b (sub x u f)) (inspectQ b (sub x u a)) =
+      chooseIssue (inspectQ b (sub x v f)) (inspectQ b (sub x v a)) at eq
+    obtain ⟨ef, ea⟩ := (choose_eq _ _ _ _).mp eq
+    rcases ih b u v ef with same | old
+    · exact .inl same
+    cases hf : inspectQ b f with
+    | some e =>
+      right
+      change chooseIssue (inspectQ b (sub x u f)) (inspectQ b (sub x u a)) =
+        chooseIssue (inspectQ b f) (inspectQ b a)
+      rw [old, hf]
+      rfl
+    | none =>
+      rcases jh b u v (ea (ef.symm.trans (old.trans hf))) with same | prior
+      · exact .inl same
+      · right
+        change chooseIssue (inspectQ b (sub x u f)) (inspectQ b (sub x u a)) =
+          chooseIssue (inspectQ b f) (inspectQ b a)
+        rw [old, prior]
+  | all k s ih =>
+    cases k with
+    | prop | arr => exact .inr rfl
+    | ind =>
+      cases b with
+      | false => exact .inr rfl
+      | true =>
+        have inj (p q : Option Issue) (h : p.map Issue.body = q.map Issue.body) : p = q := by
+          cases p <;> cases q <;> cases h <;> rfl
+        have inner := inj (inspectQ true (sub x (liftT u) s))
+          (inspectQ true (sub x (liftT v) s)) eq
+        rcases ih true (liftT u) (liftT v) inner with same | old
+        · exact .inl ((inspect_ren true Nat.succ u).symm.trans
+            (same.trans (inspect_ren true Nat.succ v)))
+        · exact .inr (congrArg (Option.map Issue.body) old)
+
+theorem diagnostic_eq_iff (b : Bool) (x : Nat) (u v t : T) :
+    inspectQ b (sub x u t) = inspectQ b (sub x v t) ↔
+      inspectQ b u = inspectQ b v ∨ ¬ Early b x t := by
+  constructor
+  · intro h
+    rcases diagnostic_collision b x u v t h with same | old
+    · exact .inl same
+    rcases (inspect_sub_exact b x u t).mp old with hu | no
+    · rcases (inspect_sub_exact b x v t).mp (h.symm.trans old) with hv | no
+      · exact .inl (hu.trans hv.symm)
+      · exact .inr no
+    · exact .inr no
+  · rintro (same | no)
+    · rw [predict_exact, predict_exact, same]
+    · exact ((inspect_sub_exact b x u t).mpr (.inr no)).trans
+        ((inspect_sub_exact b x v t).mpr (.inr no)).symm
+
+theorem diagnostic_named_eq_iff (b : Bool) (scope : List Nat) (x : Nat) (u v t : N) :
+    let read := resolve (env scope)
+    inspectQ b (read (namedSub scope x u t)) = inspectQ b (read (namedSub scope x v t)) ↔
+      inspectQ b (read u) = inspectQ b (read v) ∨ ¬ Early b x (read t) := by
+  dsimp only
+  rw [named_indexed_agreement, named_indexed_agreement]
+  exact diagnostic_eq_iff b x _ _ _
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.diagnostic_collision
+#print axioms M2.TwoBinder.diagnostic_eq_iff
+#print axioms M2.TwoBinder.diagnostic_named_eq_iff
