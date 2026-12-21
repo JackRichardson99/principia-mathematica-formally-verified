@@ -1522,3 +1522,100 @@ theorem named_typed_eval {G : Ctx} {l : Lexical} {s v : N} {x : Nat} {a b : Ty}
 end M2.TwoBinder
 #print axioms M2.TwoBinder.named_replacements_iff
 #print axioms M2.TwoBinder.named_typed_eval
+
+namespace M2.TwoBinder
+open T
+variable {α : Type}
+
+/-- Quantifier restriction only. Free predicates and relations are allowed. -/
+def Individuals : T → Prop
+  | free _ | bound _ => True
+  | app f u => Individuals f ∧ Individuals u
+  | all a t => a = .ind ∧ Individuals t
+
+/-- The six value forms implemented by the evaluator. -/
+inductive Realizes : Ty → Val α → Prop where
+  | obj (x : α) : Realizes .ind (.obj x)
+  | rel (r : α → α → Prop) : Realizes (.arr .ind (.arr .ind .prop)) (.rel r)
+  | pred (p : α → Prop) : Realizes (.arr .ind .prop) (.pred p)
+  | truth (p : Prop) : Realizes .prop (.truth p)
+  | arrow : Realizes (.arr .prop (.arr .prop .prop)) .arrow
+  | premise (p : Prop) : Realizes (.arr .prop .prop) (.premise p)
+
+def Models (G : Ctx) (σ : Nat → Val α) :=
+  ∀ i a, G i = some a → Realizes a (σ i)
+
+theorem Realizes.apply {a b : Ty} {f u : Val α}
+    (hf : Realizes (.arr a b) f) (hu : Realizes a u) :
+    Realizes b (applyVal f u) := by
+  cases hf with
+  | rel r => cases hu with | obj x => exact .pred (r x)
+  | pred p => cases hu with | obj x => exact .truth (p x)
+  | arrow => cases hu with | truth p => exact .premise p
+  | premise p => cases hu with | truth q => exact .truth (p → q)
+
+theorem Models.cons {B : Ctx} {ρ : Nat → Val α} (h : Models B ρ) (x : α) :
+    Models (push .ind B) (consVal x ρ) := by
+  intro i a e
+  cases i with
+  | zero =>
+    change some Ty.ind = some a at e
+    cases e
+    exact .obj x
+  | succ n => exact h n a e
+
+/-- Check every application and each quantified instance. Checking only the
+root misses an invalid body because accepts maps invalid to False. -/
+def Safe (σ ρ : Nat → Val α) (t : T) : Prop :=
+  T.rec (motive := fun _ => (Nat → Val α) → Prop)
+    (fun x _ => σ x ≠ .invalid)
+    (fun i env => env i ≠ .invalid)
+    (fun f u sf su env => evaluate σ env (app f u) ≠ .invalid ∧ sf env ∧ su env)
+    (fun a _ body env => a = .ind ∧ ∀ x : α, body (consVal x env))
+    t ρ
+
+theorem eval_safe {G B : Ctx} {t : T} {a : Ty} {σ ρ : Nat → Val α}
+    (ht : Has G B t a) (h : Individuals t) (g : Models G σ) (b : Models B ρ) :
+    Realizes a (evaluate σ ρ t) ∧ Safe σ ρ t := by
+  induction ht generalizing ρ with
+  | var e =>
+    have v := g _ _ e
+    exact ⟨v, by intro eq; rw [eq] at v; cases v⟩
+  | idx e =>
+    have v := b _ _ e
+    exact ⟨v, by intro eq; rw [eq] at v; cases v⟩
+  | ap _ _ ih jh =>
+    obtain ⟨vf, sf⟩ := ih h.1 b
+    obtain ⟨vu, su⟩ := jh h.2 b
+    exact ⟨vf.apply vu, by
+      refine ⟨?_, sf, su⟩
+      intro eq
+      have v := vf.apply vu
+      change applyVal _ _ = Val.invalid at eq
+      rw [eq] at v
+      cases v⟩
+  | @quant B a t _ ih =>
+    have e : a = .ind := h.1
+    subst a
+    exact ⟨.truth (∀ x : α, accepts (evaluate σ (consVal x ρ) t)),
+      rfl, fun x => (ih h.2 (b.cons x)).2⟩
+
+def predFirst := all (.arr .ind .prop) (all .ind (app (bound 1) (bound 0)))
+def objFirst := all .ind (all (.arr .ind .prop) (app (bound 0) (bound 1)))
+
+theorem predicate_boundary (σ ρ : Nat → Val α) :
+    Has (fun _ => none) (fun _ => none) predFirst .prop ∧
+    Has (fun _ => none) (fun _ => none) objFirst .prop ∧
+    evaluate σ ρ predFirst = .invalid ∧
+    evaluate σ ρ objFirst = .truth (∀ _ : α, False) ∧
+    (¬ Safe σ ρ predFirst) ∧ (α → ¬ Safe σ ρ objFirst) := by
+  have ne : Ty.arr .ind .prop ≠ .ind := by intro e; cases e
+  exact ⟨.quant (.quant (.ap (a := .ind) (.idx rfl) (.idx rfl))),
+    .quant (.quant (.ap (a := .ind) (.idx rfl) (.idx rfl))),
+    rfl, rfl, fun h => ne h.1, fun x h => ne (h.2 x).1⟩
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.Realizes.apply
+#print axioms M2.TwoBinder.Models.cons
+#print axioms M2.TwoBinder.eval_safe
+#print axioms M2.TwoBinder.predicate_boundary
