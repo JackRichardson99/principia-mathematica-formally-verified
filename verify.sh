@@ -72,3 +72,36 @@ if [ -z "$last" ] || [ "$(grep -E '^theorem ' Challenge.lean | tail -1 | cut -d'
 fi
 reject last "$last" \
   "/^theorem ${last//./\\.} (/{p;s/.*/    Derives (imp p p) :=\\n  PM_2_08 p/;q}"
+
+# ∗2·33, Vol. I p. 110. Same type, different syntax tree. The positive
+# comparison above uses the original Solution. Change only its unused body.
+(
+  mkdir "$tmp/grouping33"
+  cp lean-toolchain lakefile.toml lake-manifest.json Calculus.lean Challenge.lean Solution.lean "$tmp/grouping33/"
+  cd "$tmp/grouping33"
+  python3 - "$tmp/check.json" <<'PY'
+from pathlib import Path
+import json, sys
+name = 'Principia.PM_2_33'
+if name not in json.loads(Path(sys.argv[1]).read_text())['definition_names']:
+    sys.exit('Missing definition target ' + name)
+src = Path('Solution.lean')
+text = src.read_text()
+header = 'def ' + name + ' (p q r : Formula) := '
+old = header + 'disj (disj p q) r'
+new = header + 'disj p (disj q r)'
+if text.splitlines().count(old) != 1 or text.count(old) != 1:
+    sys.exit('Expected exactly one left-grouped ∗2·33 definition')
+src.write_text(text.replace(old, new))
+PY
+  lake build
+  echo 'Right-grouped ∗2·33 built successfully.'
+  if lake comparator --config "$tmp/check.json" > "$tmp/grouping33.log" 2>&1; then
+    cat "$tmp/grouping33.log"
+    echo 'Comparator accepted the changed body of Principia.PM_2_33' >&2
+    exit 1
+  fi
+  cat "$tmp/grouping33.log"
+  grep -Ei '(mismatch|differ|do not match|does not match|not equal).*Principia\.PM_2_33\b|Principia\.PM_2_33\b.*(mismatch|differ|do not match|does not match|not equal)' "$tmp/grouping33.log"
+  echo 'Changed body of Principia.PM_2_33 rejected.'
+)
