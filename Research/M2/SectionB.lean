@@ -1636,6 +1636,111 @@ theorem printed32 (hq : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
 end Printed
 end Scope932
 
+namespace Scope934
+open Scope921
+
+-- The two monotonicity proofs have different inner scopes. Keep the
+-- matrices explicit so compound arguments need no new Trace rule.
+abbrev pairU (u v : F) := impliesF (insertOuter u) (shift v)
+abbrev pairE (u v : F) := impliesF (shift u) (insertOuter v)
+abbrev leftBody (u v : F) := insertOuter (.neg (impliesF u v))
+abbrev matrix (u v m : F) := disj (shift (leftBody u v)) (insertOuter m)
+abbrev openX934 (b : F) := applyF (under (under (openA (free 0)))) b
+abbrev openY934 (b : F) := applyF (under (openA (free 0))) (openX934 b)
+abbrev mono (k : Q) (u v : F) :=
+  impliesF (every (impliesF u v)) (impliesF (.bind k .ind u) (.bind k .ind v))
+
+-- Two selective openings must restore the identity instance after
+-- the outer name has been opened. Check reclosure independently.
+structure Slots (b z : F) : Prop where
+  plain : Plain z
+  restored : instantiateF (free 0) (openY934 b) = impliesF z z
+  occurs : Occurs 0 (ex (ex (openX934 b)))
+  closed : generalizeF 0 .ind (ex (ex (openX934 b))) = every (ex (ex b))
+
+theorem replay {k : Q} {u v m mid z : F} (hx : G 0 = some .ind)
+    (hu : BodyAt G .ind u) (hv : BodyAt G .ind v)
+    (plain : Plain (leftBody u v))
+    (negStep : AtStep (impliesF (.bind k .ind u) (.bind k .ind v)) mid)
+    (mix : Expands mid (every (ex m)))
+    (slots : Slots (matrix u v m) z) : Trace G .original (mono k u v) := by
+  have t : Ready G (mono k u v) :=
+    ⟨⟨⟨hu.1,hv.1⟩,hu.1,hv.1⟩, ⟨hu.2,hv.2⟩,hu.2,hv.2⟩
+  have d1 : AtStep (mono k u v)
+      (disj (ex (.neg (impliesF u v))) (impliesF (.bind k .ind u) (.bind k .ind v))) :=
+    .left (.root .d01)
+  have d2 : AtStep (disj (ex (.neg (impliesF u v))) (impliesF (.bind k .ind u) (.bind k .ind v)))
+      (disj (ex (.neg (impliesF u v))) mid) := .right negStep
+  have d3 : AtStep (disj (ex (.neg (impliesF u v))) mid)
+      (disj (ex (.neg (impliesF u v))) (every (ex m))) := .right (.root mix)
+  have d4 : AtStep (disj (ex (.neg (impliesF u v))) (every (ex m)))
+      (every (ex (disj (leftBody u v) (ex (insertOuter m))))) :=
+    .root (.d08 (p := ex m) (r := .neg (impliesF u v)))
+  have d5 : AtStep (every (ex (disj (leftBody u v) (ex (insertOuter m)))))
+      (every (ex (ex (matrix u v m)))) := .binder (.binder (.root (.d06 plain)))
+  have i := step_ready d1 t.1 t.2
+  have j := step_ready d2 i.1 i.2
+  have l := step_ready d3 j.1 j.2
+  have n := step_ready d4 l.1 l.2
+  have o := step_ready d5 n.1 n.2
+  let b := matrix u v m
+  have hb : BodyAt G .ind (ex (ex b)) := o
+  have bx : BodyAt G .ind (ex (openX934 b)) := pm915_open hb (Has.var hx) True.intro
+  have bys : BodyAt G .ind (openY934 b) := pm915_open bx (Has.var hx) True.intro
+  have rz : Ready G (impliesF z z) :=
+    Eq.mp (congrArg (Ready G) slots.restored) (pm915_open bys (Has.var hx) True.intro)
+  have one : Trace G .original (impliesF z z) := Trace.pm21 slots.plain ⟨rz.1.2,rz.2.2⟩
+  have two := Trace.detach (u := instantiateF (free 0) (openY934 b))
+    (slots.restored.symm ▸ one) (Trace.pm91 hx bys)
+  have three : Trace G .original (ex (ex (openX934 b))) := Trace.detach two (Trace.pm91 hx bx)
+  have four : Trace G .original (every (ex (ex b))) :=
+    slots.closed ▸ Trace.generalize hx slots.occurs three
+  exact Trace.context d1 (Trace.context d2 (Trace.context d3
+    (Trace.context d4 (Trace.context d5 four))))
+
+theorem both {u v z : F} (hx : G 0 = some .ind)
+    (hu : BodyAt G .ind u) (hv : BodyAt G .ind v)
+    (plain : Plain (leftBody u v))
+    (su : Slots (matrix u v (pairU u v)) z)
+    (se : Slots (matrix u v (pairE u v)) z) :
+    Trace G .original (mono univ u v) ∧ Trace G .original (mono exist u v) :=
+  ⟨replay hx hu hv plain (.left (.root .d01)) (.d08 (p := v) (r := .neg u)) su,
+   replay hx hu hv plain (.left (.root .d02)) (.d07 (p := .neg u) (r := v)) se⟩
+
+abbrev fixed := Scope925.fixedP
+abbrev base934 := phi 1 0
+abbrev added := disj fixed base934
+abbrev instanceAdd := impliesF (fz 1) (disj fixed (fz 1))
+abbrev goal (k : Q) := impliesF (.bind k .ind base934) (disj fixed (.bind k .ind base934))
+
+theorem add_routes (hp : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
+    (hx : G 0 = some .ind) :
+    Trace G .original (goal univ) ∧ Trace G .original (goal exist) := by
+  have ha : BodyAt G .ind base934 :=
+    ⟨Has.ap (Has.var hf) (Has.idx rfl), True.intro, Nat.zero_lt_succ 0⟩
+  have hb : BodyAt G .ind added := ⟨⟨Has.var hp,ha.1⟩,True.intro,ha.2⟩
+  have pl : Plain instanceAdd := ⟨⟨True.intro,True.intro⟩,True.intro,True.intro,True.intro⟩
+  have routes := both (z := instanceAdd) hx ha hb pl
+    ⟨pl,rfl,.inr (.inr (.inr (.inr rfl))),rfl⟩
+    ⟨pl,rfl,.inr (.inl (.inr rfl)),rfl⟩
+  have one : Trace G .original instanceAdd :=
+    Trace.pm13 True.intro ⟨True.intro,True.intro⟩ ⟨Has.var hp, True.intro⟩
+      (pm915_open ha (Has.var hx) True.intro)
+  have two : Trace G .original (every (impliesF base934 added)) :=
+    Trace.generalize hx (u := instanceAdd) (.inl (.inr rfl)) one
+  exact ⟨Trace.context (.right (.root (.d04 True.intro))) (Trace.detach two routes.1),
+    Trace.context (.right (.root (.d06 True.intro))) (Trace.detach two routes.2)⟩
+
+theorem order_control : ¬ Expands (disj (every (.neg base934)) (ex added))
+    (every (ex (pairU base934 added))) := by
+  have good : Expands (disj (every (.neg base934)) (ex added)) (every (ex (pairE base934 added))) :=
+    .d07 (p := .neg base934) (r := added)
+  intro bad
+  have clash := expansion_unique good bad
+  cases clash
+
+end Scope934
+
 end M2.SectionB
 
 #print axioms M2.SectionB.open_close
@@ -1754,3 +1859,7 @@ end M2.SectionB
 #print axioms M2.SectionB.Scope925.lift_identity
 #print axioms M2.SectionB.Scope932.Printed.composite_steps
 #print axioms M2.SectionB.Scope932.Printed.printed32
+#print axioms M2.SectionB.Scope934.replay
+#print axioms M2.SectionB.Scope934.both
+#print axioms M2.SectionB.Scope934.add_routes
+#print axioms M2.SectionB.Scope934.order_control
