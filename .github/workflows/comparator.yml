@@ -45,7 +45,11 @@ jobs:
                       TwoBinder.Agree.apply TwoBinder.eval_ren TwoBinder.eval_sub \
                       TwoBinder.substitution_law TwoBinder.coincidence TwoBinder.unused_value \
                       TwoBinder.replacements_iff TwoBinder.typed_substitution \
-                      TwoBinder.named_replacements_iff TwoBinder.named_typed_eval; do
+                      TwoBinder.named_replacements_iff TwoBinder.named_typed_eval \
+                      TwoBinder.Realizes.apply TwoBinder.Realizes.valid TwoBinder.Models.cons \
+                      TwoBinder.eval_safe TwoBinder.predicate_boundary TwoBinder.Safe.individuals \
+                      TwoBinder.individuals_ren TwoBinder.individuals_sub TwoBinder.safe_sub_iff \
+                      TwoBinder.empty_counterexample; do
             grep -Fx "'M2.$decl' does not depend on any axioms" "$RUNNER_TEMP/m2.log"
           done
           lake env lean Research/M2/SectionB.lean | tee "$RUNNER_TEMP/section-b.log"
