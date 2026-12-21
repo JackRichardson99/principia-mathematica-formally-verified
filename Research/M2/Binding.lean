@@ -2435,3 +2435,139 @@ end M2.TwoBinder
 #print axioms M2.TwoBinder.inspect_ren
 #print axioms M2.TwoBinder.inspect_sub_clean
 #print axioms M2.TwoBinder.inspect_named_clean
+
+namespace M2.TwoBinder
+open T
+
+/-- A target is visited before any unsupported binder. At an application
+the argument gets a turn only if the original function passes inspection. -/
+def Early (b : Bool) (x : Nat) : T → Prop
+  | free y => y = x
+  | bound _ => False
+  | app f u => Early b x f ∨ (inspectQ b f = none ∧ Early b x u)
+  | all k s => k = .ind ∧ b = true ∧ Early b x s
+
+private def chooseIssue (f u : Option Issue) : Option Issue :=
+  match f with
+  | some i => some (.fn i)
+  | none => u.map Issue.arg
+
+private theorem choose_eq (f u g v : Option Issue) :
+    chooseIssue f u = chooseIssue g v ↔ f = g ∧ (g = none → u = v) := by
+  cases f with
+  | none =>
+    cases g with
+    | none =>
+      constructor
+      · intro h
+        refine ⟨rfl, fun _ => ?_⟩
+        cases u <;> cases v <;> cases h <;> rfl
+      · intro h
+        rw [h.2 rfl]
+    | some i =>
+      constructor
+      · intro h; cases u <;> cases h
+      · intro h; cases h.1
+  | some i =>
+    cases g with
+    | none =>
+      constructor
+      · intro h; cases v <;> cases h
+      · intro h; cases h.1
+    | some j =>
+      constructor
+      · intro h; cases h; exact ⟨rfl, fun e => by cases e⟩
+      · intro h; cases h.1; rfl
+
+/-- If the replacement fails, the exact path survives iff no occurrence
+of x precedes the old failure (or the end of a clean traversal). -/
+theorem inspect_sub_bad (b : Bool) (x : Nat) (u t : T)
+    (bad : inspectQ b u ≠ none) :
+    inspectQ b (sub x u t) = inspectQ b t ↔ ¬ Early b x t := by
+  induction t generalizing b u with
+  | free y =>
+    by_cases h : y = x
+    · rw [sub, ite_eq_left h]
+      exact ⟨fun eq => False.elim (bad eq), fun ne => False.elim (ne h)⟩
+    · rw [sub, ite_eq_right h]
+      exact ⟨fun _ => h, fun _ => rfl⟩
+  | bound => exact ⟨fun _ h => h, fun _ => rfl⟩
+  | app f v ih jh =>
+    change chooseIssue (inspectQ b (sub x u f)) (inspectQ b (sub x u v)) =
+      chooseIssue (inspectQ b f) (inspectQ b v) ↔ _
+    refine (choose_eq _ _ _ _).trans ?_
+    constructor
+    · intro h occ
+      cases occ with
+      | inl l => exact (ih b u bad).mp h.1 l
+      | inr r => exact (jh b u bad).mp (h.2 r.1) r.2
+    · intro h
+      exact ⟨(ih b u bad).mpr (fun l => h (.inl l)),
+        fun e => (jh b u bad).mpr (fun r => h (.inr ⟨e, r⟩))⟩
+  | all k s ih =>
+    cases k with
+    | prop | arr => exact ⟨fun _ h => (by cases h.1), fun _ => rfl⟩
+    | ind =>
+      cases b with
+      | false => exact ⟨fun _ h => Bool.false_ne_true h.2.1, fun _ => rfl⟩
+      | true =>
+        have lifted : inspectQ true (liftT u) ≠ none :=
+          fun e => bad ((inspect_ren true Nat.succ u).symm.trans e)
+        have inj (a c : Option Issue) : a.map Issue.body = c.map Issue.body ↔ a = c := by
+          constructor
+          · intro h; cases a <;> cases c <;> cases h <;> rfl
+          · intro h; cases h; rfl
+        refine (inj (inspectQ true (sub x (liftT u) s)) (inspectQ true s)).trans ?_
+        exact (ih true (liftT u) lifted).trans
+          ⟨fun h e => h e.2.2, fun h e => h ⟨rfl, rfl, e⟩⟩
+
+theorem inspect_sub_exact (b : Bool) (x : Nat) (u t : T) :
+    inspectQ b (sub x u t) = inspectQ b t ↔ inspectQ b u = none ∨ ¬ Early b x t := by
+  cases eq : inspectQ b u with
+  | none => exact ⟨fun _ => .inl rfl, fun _ => inspect_sub_clean b x u t eq⟩
+  | some i =>
+    have bad : inspectQ b u ≠ none := by rw [eq]; intro h; cases h
+    exact (inspect_sub_bad b x u t bad).trans
+      ⟨Or.inr, fun h => h.elim (fun e => by cases e) id⟩
+
+theorem inspect_named_exact (b : Bool) (scope : List Nat) (x : Nat) (v s : N) :
+    inspectQ b (resolve (env scope) (namedSub scope x v s)) =
+      inspectQ b (resolve (env scope) s) ↔
+    inspectQ b (resolve (env scope) v) = none ∨ ¬ Early b x (resolve (env scope) s) := by
+  rw [named_indexed_agreement]
+  exact inspect_sub_exact b x _ _
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.inspect_sub_bad
+#print axioms M2.TwoBinder.inspect_sub_exact
+#print axioms M2.TwoBinder.inspect_named_exact
+
+namespace M2.TwoBinder
+open T
+
+/-- A typed implication fails both before and after substitution.
+Changing which side holds the target changes whether the path moves. -/
+theorem preemption_cases :
+    let G := push ImpTy (push .prop (fun _ => none))
+    let B : Ctx := fun _ => none
+    let left := app (app (free 0) (free 1)) predFirst
+    let right := app (app (free 0) predFirst) (free 1)
+    let err := Issue.binder (.arr .ind .prop)
+    Has G B left .prop ∧ Has G B right .prop ∧ Has G B predFirst .prop ∧
+    inspectQ true left = some (.arg err) ∧
+    inspectQ true (sub 1 predFirst left) = some (.fn (.arg err)) ∧
+    inspectQ true right = some (.fn (.arg err)) ∧
+    inspectQ true (sub 1 predFirst right) = inspectQ true right ∧
+    FV 1 right ∧ ¬ Early true 1 right := by
+  have hp : Has (push ImpTy (push .prop (fun _ => none))) (fun _ => none)
+      predFirst .prop := .quant (.quant (.ap (a := .ind) (.idx rfl) (.idx rfl)))
+  refine ⟨.ap (a := .prop) (.ap (a := .prop) (.var rfl) (.var rfl)) hp,
+    .ap (a := .prop) (.ap (a := .prop) (.var rfl) hp) (.var rfl),
+    hp, rfl, rfl, rfl, rfl, .inr rfl, ?_⟩
+  rintro ((h | ⟨_, h⟩) | ⟨h, _⟩)
+  · cases h
+  · cases h.1
+  · cases h
+
+end M2.TwoBinder
+#print axioms M2.TwoBinder.preemption_cases
