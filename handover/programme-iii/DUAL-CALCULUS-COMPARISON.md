@@ -35,3 +35,15 @@ Before any adoption, three things are needed:
 1. a formalized general extraction lemma for ∗9·21;
 2. a decision on the same-order cases that go beyond ∗9·07 and ∗9·08 (whether to keep the free order, or to restrict extraction to ∀ before ∃ for independent quantifiers and test whether that is enough);
 3. the conservativity question.
+
+## Correction (22 Dec 2026)
+
+> **Correction, 22 Dec 2026.** Applied after review by Codex. The text above is kept unchanged as the record. See #143 (the defect and the audit), #144 (supported soundness) and #145 (#137's recovery).
+>
+> - **Vacuous original theorems:** "Sound under #131's provision" is vacuous for both calculi (#143).
+> - **Unaffected syntactic results:** The derivability comparison between the original and extended calculi is unaffected.
+> - **The semantic counterexample:** Full `Trace` is unsound under `evalF`: `SupS.trace_unsound` (#144) derives a formula that is false in a model of `ctxO`.
+> - **Recovered in the restricted sound calculi:** The supported sub-calculi `TraceS` and `XTraceS` are sound (#144). #135's and #137's non-derivability results hold for `TraceS` (#144, #145).
+> - **Still open in the original calculi:** Soundness of the original `Trace` and of `XTrace` is not available under `evalF`. Non-derivability in either unrestricted calculus is open.
+>
+> Results recovered in `TraceS` or `XTraceS` hold only in those restricted sound calculi. They do not establish non-derivability in the original `Trace` or the unrestricted `XTrace`.

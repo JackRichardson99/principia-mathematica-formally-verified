@@ -9,8 +9,11 @@
   examination.
 - **Correction notices.** Notices for #131, #134, #135, #136, #137, #138, #139
   and DUAL-CALCULUS-COMPARISON are prepared in `CORRECTION-NOTICES.md` on
-  #143. None has been applied. The original files, failing hypotheses and
-  counterexamples are kept as they were.
+  #143. They were applied on 22 Dec 2026, after review by Codex, as dated
+  corrections beneath the original text, in each PR description and document.
+  The original files, failing hypotheses and counterexamples are kept as they
+  were. The corrections were carried up each stack by merging each base into
+  the branch above it.
 - **Recovery.**
   - #135's and #137's four results are recovered for the supported sub-calculus
     (#144, #145).

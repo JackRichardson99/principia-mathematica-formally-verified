@@ -10,3 +10,15 @@
 8. **∗2·33 fixture:** #81 or #50 (#111).
 9. **∗9·6:** is the "same type" assertion a theorem, a type rule or a remark?
 10. **General ∗9·21:** the #129 method (forced prenex order, one instantiation) does not extend to all compound bodies. With φx = (∃y).A(x,y) and ψx = (∃y).B(x,y), the forced order puts an existential before the universal it would have to be matched with. This is a pen-and-paper analysis, not machine-checked. The candidate routes are multiple instances with contraction, an induction-based extension of ∗1–∗5 to quantified propositions, or a restricted lemma.
+
+## Correction (22 Dec 2026)
+
+> **Correction, 22 Dec 2026.** Applied after review by Codex. The text above is kept unchanged as the record. See #143 (the defect and the audit), #144 (supported soundness) and #145 (#137's recovery).
+>
+> - **Vacuous original theorems:** `semantic_conservativity` and `derives_tautology` are vacuous. They assume `StepsHold ctxA Unit`, and `valuation_models` gives a model of `ctxA`, so that hypothesis is false.
+> - **Unaffected syntactic results:** `embed_derives` (the embedding of Section A into `Trace`) is unaffected.
+> - **The semantic counterexample:** Full `Trace` is unsound under `evalF`: `SupS.trace_unsound` (#144) derives a formula that is false in a model of `ctxO`.
+> - **Recovered in the restricted sound calculi:** None yet. Semantic conservativity is not recovered.
+> - **Still open in the original calculi:** Conservativity of the extension over the original calculus is open. It needs a sound semantics for the full calculus or a syntactic translation.
+>
+> Results recovered in `TraceS` or `XTraceS` hold only in those restricted sound calculi. They do not establish non-derivability in the original `Trace` or the unrestricted `XTrace`.
