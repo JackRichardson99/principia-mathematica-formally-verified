@@ -224,6 +224,60 @@ jobs:
           grep -Fx "'M2.SectionB.XScope.PEX_traced' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
           grep -Fx "'M2.SectionB.XScope.pm921_exist_univ' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/General921X.log"
+      - name: Check general quantifier extraction and general ∗9·21 on the extended branch (CL-070, CL-071)
+        run: |
+          set -o pipefail
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Soundness ExpandsSemantics ExistentialImport TraceSoundness Obstruction921 ExtendedScope General921X; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/GeneralExtraction.lean | tee "$RUNNER_TEMP/GeneralExtraction.log"
+          test "$(grep -c '^#print axioms' Research/M2/GeneralExtraction.lean)" -eq 44
+          grep -Fx "'M2.SectionB.GenX.comp_formula' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.same_formula' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.open_insert' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.open_shift_under' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.close_fresh_under' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.close_shift_under' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.qc_apply' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.nonvac_apply' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.occurs_apply' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.adm_apply' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.plain_of' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.EStep.toX' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.ESteps.id' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.estep_ready' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.estep_qc' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.estep_good' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.esteps_all' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.extract' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.id_univ' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.id_exist' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.id_general' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.shift_comm' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.insert_comm' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.chain921' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.pm921_general' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.supplyO' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.goodB_ok' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.t_elementary' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.t_single' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.t_nested_univ' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.t_nested_exist' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.t_alternating' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.t_mixed' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.t_repeated' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.t_obstruction' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.t_contraction_body' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.pm921_general_valid' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.beq_ok' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.of_or' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.of_and' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.usesTB_ok' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.usesB_ok' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.plainTB_ok' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          grep -Fx "'M2.SectionB.GenX.isInd_ok' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/GeneralExtraction.log"
       - name: Check soundness of the ∗9 proof trace
         run: |
           set -o pipefail
