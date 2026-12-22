@@ -161,3 +161,23 @@ jobs:
                       d05_empty d06_empty d05_unrealized_type d07_empty d08_empty hypothesis_not_necessary; do
             grep -Fx "'M2.ExistentialImport.$decl' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/existential.log"
           done
+      - name: Check regression controls for the quantified definitions
+        run: |
+          set -o pipefail
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Soundness ExpandsSemantics ExistentialImport; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/DefinitionTests.lean | tee "$RUNNER_TEMP/definitions.log"
+          test "$(grep -c '^#print axioms' Research/M2/DefinitionTests.lean)" -eq 15
+          for decl in d01_wrong_quantifier d01_lost_negation d02_wrong_quantifier d03_unlifted d03_not_quantified \
+                      d04_wrong_side d05_unlifted d06_wrong_side d07_wrong_order d08_wrong_order d07_semantic; do
+            grep -Fx "'M2.DefinitionTests.$decl' does not depend on any axioms" "$RUNNER_TEMP/definitions.log"
+          done
+          for decl in d07_capture d08_capture; do
+            grep -Fx "'M2.DefinitionTests.$decl' depends on axioms: [propext]" "$RUNNER_TEMP/definitions.log"
+          done
+          for decl in d01_semantic d03_semantic; do
+            grep -Fx "'M2.DefinitionTests.$decl' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/definitions.log"
+          done
+          ! grep -E "error|sorry" "$RUNNER_TEMP/definitions.log"
