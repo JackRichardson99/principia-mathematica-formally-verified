@@ -547,6 +547,29 @@ jobs:
           grep -Fx "'M2.SectionB.S911.toDerives0' does not depend on any axioms" "$RUNNER_TEMP/Star911.log"
           grep -Fx "'M2.SectionB.S911.transportC' does not depend on any axioms" "$RUNNER_TEMP/Star911.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Star911.log"
+      - name: Check the permanent semantic regression guards (CL-088)
+        run: |
+          set -o pipefail
+          python3 scripts/semantic_regression.py --self-test
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Soundness ExpandsSemantics ExistentialImport TraceSoundness Obstruction921 ExtendedScope General921X GeneralExtraction GeneralizedContraction GeneralizedPrimitives SectionATransport IntegratedSoundness SoundnessDefect SupportedSoundness NonvacuityCertificates ContractionFree Star911; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/RegressionGuards.lean | tee "$RUNNER_TEMP/RegressionGuards.log"
+          test "$(grep -c '^#print axioms' Research/M2/RegressionGuards.lean)" -eq 11
+          grep -Fx "'M2.SectionB.Guards.guard_stepsHold_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/RegressionGuards.log"
+          grep -Fx "'M2.SectionB.Guards.guard_xstepsHold_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/RegressionGuards.log"
+          grep -Fx "'M2.SectionB.Guards.guard_sound_assert' does not depend on any axioms" "$RUNNER_TEMP/RegressionGuards.log"
+          grep -Fx "'M2.SectionB.Guards.guard_soundS_applied' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/RegressionGuards.log"
+          grep -Fx "'M2.SectionB.Guards.guard_xsoundS_applied' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/RegressionGuards.log"
+          grep -Fx "'M2.SectionB.Guards.guard_models' depends on axioms: [propext]" "$RUNNER_TEMP/RegressionGuards.log"
+          grep -Fx "'M2.SectionB.Guards.guard_trace_unsound' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/RegressionGuards.log"
+          grep -Fx "'M2.SectionB.Guards.guard_unsound_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/RegressionGuards.log"
+          grep -Fx "'M2.SectionB.Guards.guard_empty_domain' does not depend on any axioms" "$RUNNER_TEMP/RegressionGuards.log"
+          grep -Fx "'M2.SectionB.Guards.guard_function_types' does not depend on any axioms" "$RUNNER_TEMP/RegressionGuards.log"
+          grep -Fx "'M2.SectionB.Guards.guard_taut_independent' depends on axioms: [propext]" "$RUNNER_TEMP/RegressionGuards.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/RegressionGuards.log"
       - name: Check soundness of the ∗9 proof trace
         run: |
           set -o pipefail
