@@ -14,7 +14,7 @@ The project's five labels (verified by Lean, faithful transcription, reconstruct
 
 ## 2. Implicit inference
 
-PM's demonstrations leave steps unstated: Syll is used without a PM-MATS citation in 24 Section A terms (∗2·05) and 16 more (∗2·06), and some printed routes chain identities that the text leaves as "Proof as above" (∗9·33). Making such steps explicit is editorial work. Each explicit step should be marked as supplied, and where two supplements are possible (∗3·3, #112; ∗4·71, #83) the choice should be recorded rather than settled silently.
+PM's demonstrations leave steps unstated: Syll is used without a PM-MATS citation (∗2·05 in 24 Section A terms, ∗2·06 in 16), and some printed routes chain identities that the text leaves as "Proof as above" (∗9·33). Making such steps explicit is editorial work. Each explicit step should be marked as supplied, and where two supplements are possible (∗3·3, #112; ∗4·71, #83) the choice should be recorded rather than settled silently.
 
 ## 3. Editorial intervention and errors
 
