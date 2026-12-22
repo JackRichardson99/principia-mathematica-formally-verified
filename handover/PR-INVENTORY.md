@@ -22,10 +22,11 @@ All open, all draft, none merged. Head commits and CI read from the GitHub API a
 | #123 | `integration/cl-006-grouping-resolution` | b4b362c | `integration/m1r-with-coverage-roles` | success | ∗2·33 resolution, option A (CL-006) |
 | #124 | `research/cl-025-existential-import` | 06b085c | `research/m2-expands-semantics` | success | Existential import (CL-025) |
 | #125 | `research/cl-027-printed-routes` | 80d4c72 | `review/section-a-544-projection` | success | Printed routes of ∗2·38 and ∗4·2 (CL-027) |
-| #126 | `research/cl-034-uniform-existential-import` | 2de9c64 | `research/cl-025-existential-import` | pending | Uniform existential import (CL-034) |
-| #127 | `research/cl-033-definition-tests` | e8825fd | `research/cl-025-existential-import` | pending | Regression controls for ∗9·01–∗9·08 (CL-033) |
-| #128 | `research/cl-036-star9-501` | 2869791 | `research/m2-simultaneous-diagnostics` | pending | Name ∗9·501 (CL-036) |
+| #126 | `research/cl-034-uniform-existential-import` | 2de9c64 | `research/cl-025-existential-import` | success | Uniform existential import (CL-034) |
+| #127 | `research/cl-033-definition-tests` | e8825fd | `research/cl-025-existential-import` | success | Regression controls for ∗9·01–∗9·08 (CL-033) |
+| #128 | `research/cl-036-star9-501` | 2869791 | `research/m2-simultaneous-diagnostics` | success | Name ∗9·501 (CL-036) |
+| #129 | `research/cl-038-star9-3` | ef33c98 | `research/m2-simultaneous-diagnostics` | pending | ∗9·3 without its conditional premise (CL-038) |
 
-Stacking: #123 → #111 → `review/section-a-544-projection` (S1, #69). #125 → `review/section-a-544-projection` (S1, #69). #126 and #127 → #124. #128 → #107. #124 → #122 → #118 → `research/m2-simultaneous-diagnostics` (#107). #116, #117, #119, #120 and #121 are each directly on #107. #112 is on `review/section-a-337-lines` (S2, #106). The rest are on `main`.
+Stacking: #123 → #111 → `review/section-a-544-projection` (S1, #69). #125 → `review/section-a-544-projection` (S1, #69). #126 and #127 → #124. #128 and #129 → #107. #124 → #122 → #118 → `research/m2-simultaneous-diagnostics` (#107). #116, #117, #119, #120 and #121 are each directly on #107. #112 is on `review/section-a-337-lines` (S2, #106). The rest are on `main`.
 
 #111 stays red on purpose: it holds the original ∗2·33 failing evidence. #123 is its resolution and is green.

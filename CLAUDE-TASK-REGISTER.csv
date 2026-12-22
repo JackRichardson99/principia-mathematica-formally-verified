@@ -36,7 +36,7 @@ CL-034,III,"Existential import, historical and formal",Uniform vs instance condi
 CL-035,III,Variable binding and substitution fidelity,"Apparent/real variables, capture, lifting, order, types",not started,,,,
 CL-036,II,The ∗9·501 question,"Identifier, kind, content, documentation",drafted,#128 (on #107); private report,"Printed (1910 p. 141, checked); content already in Scope95.sum_routes; docstrings only",Close #120 discrepancy after review,
 CL-037,II,∗9 historical proof dependencies,Historical vs Lean dependency networks per demonstration,partial (private),private project notes,Spook's 94 numbered citations independently recounted (agree per entry),Lean dependency network not built,
-CL-038,III,∗9 formalization pilot,"Earliest incomplete entry (∗9·3, conditional on ∗9·21 at a compound body)",not started,,,,
+CL-038,III,∗9 formalization pilot,"Earliest incomplete entry (∗9·3, conditional on ∗9·21 at a compound body)",drafted,#129 (on #107); private pilot note,∗9·3 traced with no premise: ∗9·21 at a compound body derived by the printed pattern; 4 axiom-free declarations,"General prenex ∗9·21 lemma; apply to ∗9·31, ∗9·51–∗9·52",
 CL-039,III,Systematic ∗9 formalization,Remaining entries in printed order,not started,,,"∗9·51, ·511, ·52, ·521 next after ∗9·3 and ∗9·31",
 CL-040,III,Quantified calculus soundness,Soundness of supported Trace derivations,not started,"#118, #122 (existing parts)",,,
 CL-041,III,Conservativity over Section A,"Embedding, preservation, conservativity",not started,,,,
