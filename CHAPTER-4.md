@@ -1,6 +1,6 @@
 # ∗4 · Equivalence and formal rules
 
-**Volume I, Section A · Chapter report · 18 December 2026 · Status: machine-checked, not yet historically collated**
+**Volume I, Section A · Chapter report · 18 December 2026 · Status: partial first-edition collation · independent review pending**
 
 All 58 theorem entries of ∗4 (pp. 120–127) now have Lean derivations in the elementary calculus, and its three definitions, ∗4·01 (equivalence), ∗4·02 (p ≡ q ≡ r) and ∗4·34 (p.q.r), are compared as definitions. With ∗2 and ∗3, Section A stands at **151 of 189 theorem entries (79.89%)**. The 38 that remained, all in ∗5, are covered in [CHAPTER-5.md](CHAPTER-5.md).
 
@@ -8,7 +8,7 @@ All 58 theorem entries of ∗4 (pp. 120–127) now have Lean derivations in the 
 
 - **Machine verification.** `bash verify.sh` passed locally on `leanprover/lean4:v4.35.0`. Lean, Nanoda and Con-Ron accepted all 153 theorem targets and six definitions, every ∗4 result reports no axioms, and both changed-conclusion controls were rejected. Consult the GitHub Actions run for this revision as the evidence of record.
 - **Statements.** Each statement is the ledger's `statement_pm` with scope dots replaced by grouping. `PM_4_01 p q` stands for p ≡ q and `PM_3_01 p q` for p.q, so the comparator checks the defined forms. The ledger's `lean_statement` column matches `Challenge.lean` for all 58.
-- **Proofs.** As for ∗3, the proofs were reconstructed from the printed statements and the PM-MATS citation lists in the ledger. **The page images of pp. 120–127 were not consulted.** Classifications compare the Lean references with the printed citations; they are not a line-by-line collation.
+- **Proofs.** The initial reconstruction used the ledger and PM-MATS index. The [subsequent facsimile review](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d9d47e5f597d5d269e31acf090415df140668f0c/VOLUME-I-TRACKER.md#chapters-4-and-5-facsimile-review) compared eight priority routes on pp. 123–124 and 126–127. The revised ∗4·32 follows the transitivity note on p. 123. Its use of ∗2·03 in both directions expands the printed ∗4·12 reference at the level of implications. The table retains the original index categories for comparison. Numerical disagreement with the index alone does not establish a departure from the printed proof.
 
 ## Derived rules
 
@@ -20,6 +20,7 @@ All 58 theorem entries of ∗4 (pp. 120–127) now have Lean derivations in the 
 | `lift` | from a, infer h ⊃ a | ∗2·02 |
 | `comp` | from h ⊃ a and h ⊃ b, infer h ⊃ a.b | ∗3·03 and ∗3·43 |
 | `fact` | from a ⊃ c and b ⊃ d, infer a.b ⊃ c.d | ∗3·03 and ∗3·47 |
+| `middleFactors` | regroup (a.b).(c.d) as (a.c).(b.d) | ∗4·32, ∗3·22, Id, `fact`, `syll`, `mp_of`, `mpr_of` |
 | `eqv` | from a ⊃ b and b ⊃ a, infer a ≡ b | ∗3·03 and ∗4·01 |
 | `mp_of`, `mpr_of`, `mpe` | read a ≡ b as a ⊃ b or b ⊃ a; detach | ∗3·26, ∗3·27 |
 | `impCongr`, `disjCongr` | replace the parts of an implication or a disjunction | ∗2·05, ∗2·06, ∗2·38 and Sum |
@@ -29,7 +30,7 @@ Each rule is proved, not assumed. None adds a constructor to `Derives`, and none
 
 ## How to read the classifications
 
-The categories are those of [CHAPTER-3.md](CHAPTER-3.md). In ∗4 a proof counts as **cited** when it uses every printed citation and adds only the unnumbered steps above: Syll, combining or reading an equivalence, or chaining and reversing equivalences by ∗4·22 and ∗4·21. **Expanded** proofs spell out a replacement of equivalents, or add a lemma, that the printed citations leave implicit. **Reconstruction** marks a different route. In ∗4·72, ∗4·78 and ∗4·79 the printed demonstrations run through long chains of earlier equivalences; the Lean proofs are shorter direct derivations, and the printed routes remain to be reconstructed.
+The categories are those of [CHAPTER-3.md](CHAPTER-3.md). In ∗4 a proof counts as **cited** when it uses every printed citation and adds only the unnumbered steps above: Syll, combining or reading an equivalence, or chaining and reversing equivalences by ∗4·22 and ∗4·21. **Expanded** proofs spell out a replacement of equivalents, or add a lemma, that the printed citations leave implicit. **Reconstruction** marks a different route.
 
 ## Proposition register
 
@@ -50,12 +51,12 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·25 | 123 |  | `⊢: p .≡. p∨p` | ∗1·2, ∗1·3, ∗3·03 | ∗1·2, ∗1·3 | Cited |
 | ∗4·3 | 123 |  | `⊢: p.q .≡. q.p` | ∗3·03, ∗3·22 | ∗3·22 | Cited |
 | ∗4·31 | 123 |  | `⊢: p∨q .≡. q∨p` | ∗1·4, ∗3·03 | ∗1·4 | Cited |
-| ∗4·32 | 123 |  | `⊢: (p.q).r .≡. p.(q.r)` | ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43 | ∗4·11, ∗4·12, ∗4·15, ∗4·22 | Reconstruction (Simp and Comp on each side, not ∗4·11, ∗4·12, ∗4·15) |
+| ∗4·32 | 123 |  | `⊢: (p.q).r .≡. p.(q.r)` | ∗2·03, ∗3·03, ∗3·26, ∗4·11, ∗4·15, ∗4·22 | ∗4·11, ∗4·12, ∗4·15, ∗4·22 | Reconstruction (∗4·15, tacit ∗4·22 and ∗4·11 in print order, with ∗4·12 expanded at implication level by ∗2·03 twice) |
 | ∗4·33 | 123 |  | `⊢: (p∨q)∨r .≡. p∨(q∨r)` | ∗2·31, ∗2·32, ∗3·03 | ∗2·31, ∗2·32 | Cited |
 | ∗4·36 | 124 |  | `⊢:. p≡q .⊃: p.r .≡. q.r` | ∗3·03, ∗3·45, ∗3·47 | ∗3·45, ∗3·47 | Cited |
 | ∗4·37 | 124 |  | `⊢:. p≡q .⊃: p∨r .≡. q∨r` | ∗2·38, ∗3·03, ∗3·47 | ∗1·6, ∗3·47 | Variant (Sum in the form ∗2·38) |
-| ∗4·38 | 124 |  | `⊢:. p≡r . q≡s .⊃: p.q .≡. r.s` | ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗3·47 | ∗3·22, ∗3·47, ∗4·32 | Reconstruction (Simp, Comp and ∗3·47 directly, not ∗4·32) |
-| ∗4·39 | 124 |  | `⊢:. p≡r . q≡s .⊃: p∨q .≡. r∨s` | ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗3·48 | ∗3·22, ∗3·47, ∗3·48, ∗4·32 | Reconstruction (Simp, Comp and ∗3·48 directly, not ∗4·32) |
+| ∗4·38 | 124 |  | `⊢:. p≡r . q≡s .⊃: p.q .≡. r.s` | ∗2·05, ∗2·08, ∗3·03, ∗3·22, ∗3·26, ∗3·27, ∗3·47, ∗4·32 | ∗3·22, ∗3·47, ∗4·32 | Expanded (Id and Fact lift the middle exchange) |
+| ∗4·39 | 124 |  | `⊢:. p≡r . q≡s .⊃: p∨q .≡. r∨s` | ∗2·05, ∗2·08, ∗3·03, ∗3·22, ∗3·26, ∗3·27, ∗3·47, ∗3·48, ∗4·32 | ∗3·22, ∗3·47, ∗3·48, ∗4·32 | Expanded (Id and Fact lift the middle exchange) |
 | ∗4·4 | 124 |  | `⊢:. p . q∨r .≡: p.q .∨. p.r` | ∗1·3, ∗2·05, ∗2·2, ∗3·03, ∗3·2, ∗3·26, ∗3·27, ∗3·31, ∗3·43, ∗3·44, ∗3·48 | ∗3·2, ∗3·26, ∗3·27, ∗3·31, ∗3·43, ∗3·44, ∗3·48 | Expanded (adds ∗2·2 and Add for the converse) |
 | ∗4·41 | 124 |  | `⊢: p∨.q.r :≡. p∨q . p∨r` | ∗1·6, ∗2·05, ∗2·53, ∗2·54, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗3·47 | ∗1·6, ∗2·53, ∗2·54, ∗3·26, ∗3·27, ∗3·43, ∗3·47 | Cited |
 | ∗4·42 | 124 |  | `⊢:. p .≡: p.q .∨. p.∼q` | ∗2·05, ∗2·11, ∗3·03, ∗3·21, ∗3·26, ∗3·44, ∗4·4 | ∗2·11, ∗3·21, ∗3·26, ∗4·22, ∗4·4 | Expanded (∗3·44 for the converse; Syll for ∗4·22) |
@@ -80,13 +81,13 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·67 | 126 |  | `⊢: ∼(∼p⊃∼q) .≡. ∼p.q` | ∗3·03, ∗3·26, ∗4·11, ∗4·21, ∗4·22, ∗4·54, ∗4·66 | ∗4·11, ∗4·54, ∗4·66 | Cited |
 | ∗4·7 | 126 |  | `⊢:. p⊃q .≡: p .⊃. p.q` | ∗2·05, ∗2·08, ∗3·03, ∗3·27, ∗3·3, ∗3·43 | ∗2·05, ∗2·08, ∗3·27, ∗3·3, ∗3·43 | Cited |
 | ∗4·71 | 126 |  | `⊢:. p⊃q .≡: p .≡. p.q` | ∗3·03, ∗3·21, ∗3·26, ∗4·22, ∗4·7 | ∗3·21, ∗3·26, ∗4·22, ∗4·7 | Cited |
-| ∗4·72 | 126 |  | `⊢:. p⊃q .≡: q .≡. p∨q` | ∗1·3, ∗2·02, ∗2·05, ∗2·621, ∗2·67, ∗3·03, ∗3·27, ∗3·43 | ∗4·1, ∗4·12, ∗4·22, ∗4·31, ∗4·57, ∗4·71 | Reconstruction (Add, ∗2·621 and ∗2·67, not the printed chain of equivalences) |
-| ∗4·73 | 127 |  | `⊢:. q .⊃: p .≡. p.q` | ∗2·02, ∗2·05, ∗3·26, ∗4·71 | ∗3·31, ∗4·71 | Reconstruction (∗2·02 in place of ∗3·31) |
+| ∗4·72 | 126 |  | `⊢:. p⊃q .≡: q .≡. p∨q` | ∗2·05, ∗3·03, ∗3·21, ∗3·26, ∗4·1, ∗4·12, ∗4·21, ∗4·22, ∗4·31, ∗4·57, ∗4·71 | ∗4·1, ∗4·12, ∗4·22, ∗4·31, ∗4·57, ∗4·71 | Expanded (symmetry before ∗4·12 and replacement under q ≡ _) |
+| ∗4·73 | 127 |  | `⊢:. q .⊃: p .≡. p.q` | ∗2·02, ∗2·05, ∗3·26, ∗4·71 | ∗3·31, ∗4·71 | Cited (Simp as ∗2·02, see below) |
 | ∗4·74 | 127 |  | `⊢:. ∼p .⊃: q .≡. p∨q` | ∗2·05, ∗2·21, ∗3·26, ∗4·72 | ∗2·21, ∗4·72 | Cited |
 | ∗4·76 | 127 |  | `⊢:. p⊃q . p⊃r .≡: p .⊃. q.r` | ∗3·26, ∗4·21, ∗4·41 | ∗4·41 | Cited |
 | ∗4·77 | 127 |  | `⊢:. q⊃p . r⊃p .≡: q∨r .⊃. p` | ∗1·3, ∗2·06, ∗2·2, ∗3·03, ∗3·43, ∗3·44 | ∗1·3, ∗2·2, ∗3·44 | Cited |
-| ∗4·78 | 127 |  | `⊢:. p⊃q .∨. p⊃r :≡: p .⊃. q∨r` | ∗1·3, ∗1·5, ∗1·6, ∗2·05, ∗2·31, ∗2·32, ∗2·4, ∗3·03 | ∗4·2, ∗4·22, ∗4·25, ∗4·31, ∗4·33, ∗4·37 | Reconstruction (regrouping by ∗2·31, ∗2·32, Assoc and ∗2·4, not the printed chain of equivalences) |
-| ∗4·79 | 127 |  | `⊢:. q⊃p .∨. r⊃p :≡: q.r .⊃. p` | ∗2·05, ∗2·2, ∗2·38, ∗3·03, ∗3·3, ∗3·41, ∗3·42, ∗3·44 | ∗2·15, ∗4·1, ∗4·2, ∗4·22, ∗4·39, ∗4·78 | Reconstruction (∗3·41, ∗3·42, ∗3·44 and Exp, not the printed chain through ∗4·78) |
+| ∗4·78 | 127 |  | `⊢:. p⊃q .∨. p⊃r :≡: p .⊃. q∨r` | ∗3·03, ∗3·26, ∗4·2, ∗4·21, ∗4·22, ∗4·25, ∗4·31, ∗4·33, ∗4·37 | ∗4·2, ∗4·22, ∗4·25, ∗4·31, ∗4·33, ∗4·37 | Expanded (explicit reassociation and outer commutations) |
+| ∗4·79 | 127 |  | `⊢:. q⊃p .∨. r⊃p :≡: q.r .⊃. p` | ∗2·15, ∗3·03, ∗4·1, ∗4·2, ∗4·22, ∗4·39, ∗4·78 | ∗2·15, ∗4·1, ∗4·2, ∗4·22, ∗4·39, ∗4·78 | Cited |
 | ∗4·8 | 127 |  | `⊢: p⊃∼p .≡. ∼p` | ∗2·01, ∗2·02, ∗3·03 | ∗2·01, ∗2·02 | Cited |
 | ∗4·81 | 127 |  | `⊢: ∼p⊃p .≡. p` | ∗2·02, ∗2·18, ∗3·03 | ∗2·02, ∗2·18 | Cited |
 | ∗4·82 | 127 |  | `⊢: p⊃q . p⊃∼q .≡. ∼p` | ∗2·21, ∗2·65, ∗3·03, ∗3·31, ∗3·43 | ∗2·21, ∗2·65, ∗3·31, ∗3·43 | Cited |
@@ -96,7 +97,13 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·86 | 127 |  | `⊢:. p≡q .⊃: p≡r .≡. q≡r` | ∗2·05, ∗3·03, ∗3·26, ∗3·3, ∗3·43, ∗4·21, ∗4·22 | ∗4·21, ∗4·22 | Cited |
 | ∗4·87 | 127 |  | `⊢:. p.q .⊃. r :≡: p .⊃. q⊃r :≡: q .⊃. p⊃r :≡: q.p .⊃. r` | ∗2·04, ∗3·03, ∗3·3, ∗3·31 | ∗2·04, ∗3·3, ∗3·31 | Cited |
 
-**Summary.** 42 cited, 8 expanded, 1 variant, 7 reconstruction.
+**Summary.** 44 cited, 12 expanded, 1 variant, 1 reconstruction.
+
+**∗4·73.** [Page 127](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/149) cites Simp and ∗4·71. [Page 103](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/125) names ∗2·02 Simp. It supplies exactly q ⊃ (p ⊃ q), followed by the forward implication of ∗4·71. The other simplifications on [p. 117](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/139) project from a product. The index entry ∗3·31 is retained for comparison because it expresses Importation. This classification concerns the 1910 text only.
+
+**∗4·38–39.** [Page 124](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/146) gives citation lists. The following grouping is a reconstruction of the omitted steps. Set a = p⊃r, b = r⊃p, c = q⊃s and d = s⊃q. Reassociate (a.b).(c.d) to ((a.b).c).d, exchange b and c inside the first triple, and reassociate to (a.c).(b.d). Id holds a and d fixed at different depths. The final application of `fact` combines two instances of ∗3·47 or two of ∗3·48. The latter also uses ∗3·47 through `fact`.
+
+**∗4·72.** On [p. 126](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/148), let M = ∼q.∼p. The first two steps give ∼q ≡ M inside the chain. Lean turns this into M ≡ ∼q by ∗4·21 before using ∗4·12 backwards to obtain q ≡ ∼M. The last two replacements keep q fixed. ∗4·57 with q, p gives q∨p, so ∗4·31 is still necessary. The local rule `underQ` derives replacement in both directions from ∗3·21 and ∗4·22.
 
 ## Notes on particular entries
 
@@ -106,8 +113,10 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 
 ## Follow-up
 
-- [ ] Collate pp. 122–127 of the 1910 edition and pp. 117–122 of the second edition, where the numbered entries stand, starting with the seven reconstructions.
-- [ ] Reconstruct the printed chains of equivalences for ∗4·72, ∗4·78 and ∗4·79.
+- **∗4·32 (1), citation scope.** In the 1910 transcription, [p. 122](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/144) gives ∗4·12 with two inner equivalences. Put u = q.r and v = p. The second step on [p. 123](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/145) needs (u ⊃ ∼v) ≡ (v ⊃ ∼u). The note explains the composition by ∗4·22. It does not explain the change of connective. In `Solution.lean`, `transp_shapes_ne` separates the schemata under arbitrary substitutions because an expanded equivalence begins with negation and an implication begins with disjunction. The adjacent example checks the actual declarations. This rules out direct instantiation only. Retain Reconstruction pending independent collation of the reference and possible shorthand.
+- [ ] Collate pp. 122–127 of the 1910 edition and pp. 117–122 of the second edition, where the numbered entries stand, starting with ∗4·32.
+- **Scope check on p. 127.** The [1910 transcription](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/149) illustrates the warning with ∗4·78. In the modern check `Principia.class_limits`, take Q = {false}, R = {true}. For ∗4·78 let P be the universe. P lies in the union but in neither singleton individually. For ∗4·79 let P be empty. The intersection lies in P but neither singleton does. The second example is our dual construction. In both cases the outer disjunction is between inclusion statements. These are semantic controls outside the PM calculus.
+- [ ] Independently check the [p. 127](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/149) grouping in ∗4·78 and the paired uses of ∗2·15 in ∗4·79. With a = ∼p, the middle interchange rewrites q∨(a∨r) as a∨(q∨r) inside a larger disjunction. Lean uses ∗4·33 in both directions and commutes the outer operands to apply ∗4·37 on the left. In ∗4·79, put d = ∼q∨∼r. The two instances of ∗2·15 give both implications between (∼p ⊃ d) and (∼d ⊃ p).
 - [ ] Independent review. The chapter is tracked in [issue #6](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/6).
 
 **AI assistance.** Claude (Claude Code) wrote the proofs, the derived rules and this report at Jack Richardson's request.
