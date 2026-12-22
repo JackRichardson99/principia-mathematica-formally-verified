@@ -124,7 +124,7 @@ Jack supplied Muse's research materials privately on 22 December. On his instruc
 Jack assigned CL-026 to CL-029 at 18:33 UTC and authorized comparison with Spook's primary-source evidence. All four rest on restricted materials, so, as for CL-011 to CL-013, their findings are kept in the project's private folder and nothing from them is committed here. Status only:
 
 - CL-026, cross-agent reconciliation: drafted. Each observation keeps its agent's provenance, and Spook's page and witness citations are recorded as claims, not as my inspection.
-- CL-027, the 26 Section A citation discrepancies: drafted. Each case is classified. No Lean reconstruction was prepared in this step, and no historical statement was changed.
+- CL-027, the 26 Section A citation discrepancies: drafted. Each case is classified. Draft #125 (80d4c72, on #69) follows the printed routes of ∗2·38 (by Sum and Perm, "analogous to ∗2·36") and ∗4·2 ([Id.∗3·2]). Statements are unchanged. verify.sh exits 0 (log SHA-256 eadc9b66…1d47), check_ledger.py passes and 18 tests pass. CI is green. No historical statement was changed.
 - CL-028, critical apparatus for the three ∗95 differences and the ∗3·03 self-citation: drafted. The base text is not altered.
 - CL-029, inventory reconciliation: drafted with explicit counting conventions and alternative totals. No total is promoted to authoritative status.
 
