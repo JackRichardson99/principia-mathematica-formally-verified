@@ -129,3 +129,15 @@ Jack assigned CL-026 to CL-029 at 18:33 UTC and authorized comparison with Spook
 - CL-029, inventory reconciliation: drafted with explicit counting conventions and alternative totals. No total is promoted to authoritative status.
 
 All four are provisional pending independent review by Codex.
+
+## 22 December, CL-030 to CL-047 (first round)
+
+Jack registered CL-030 to CL-047 at 19:05 UTC and supplied Spook's SP-010 to SP-020 privately, with 1910 and 1963 page images of ∗9. On his instruction the historical findings stay in the project's private folder. Done in this round:
+
+- CL-030, register reconciliation: REGISTER-RECONCILIATION.md. CL-030 to CL-047 are added to the register, and STATUS.md is kept current.
+- CL-033, draft #127 (e8825fd, on #124): 15 regression controls for the eight quantified definitions. 12 are syntactic through `expansion_unique` and 3 semantic. Local check: no errors, and 15 of 15 axiom lines as expected.
+- CL-034, draft #126 (2de9c64, on #124): uniform validity of d05–d08 is equivalent to a realized existential type (d05, d06), or that or an unrealized universal type (d07, d08). Eight theorems, all on the permitted classical axioms.
+- CL-036, draft #128 (2869791, on #107): ∗9·501's content was already proved as the existential conjunct of `Scope95.sum_routes`. Docstrings now name it. Documentation only.
+- CL-031 and CL-032, with the historical parts of CL-033 and CL-034: drafted privately.
+
+CL-020 is superseded by CL-038.
