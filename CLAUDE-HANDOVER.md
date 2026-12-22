@@ -65,6 +65,12 @@ Jack's instructions of 22 December 2026: dedicated branches and draft PRs only; 
 - Branch `research/cl-010-dependency-graphs` (1fae55f). `Research/Dependencies/FormalDeps.lean` reads elaborated proof terms; `compare_dependencies.py` compares with PM-MATS (`deps_pm`) and `scripts/lean_refs.py`.
 - At `main`: 84 same, 52 add steps, 11 through helpers, 42 with an unused citation (25 on #69). Textual scanner over-reports ∗2·02 for ∗2·73 (local `have lift` matches `Rule.lift`); #66's scanner is correct there.
 
+### CL-014 · Section A bridge into M2 · draft PR #116 (stacked on #107)
+
+- Built the M2 tip (#107, 109d89a) locally: Binding.lean 138 and SectionB.lean 117 `#print axioms` lines, all axiom-free; M2 Python tests OK.
+- M2 had no reference to Calculus.lean. `Research/M2/SectionABridge.lean` (d52d6f8): `embed` injective, `embed_imp`, `embed_subst` (with `substAtoms` shifting under binders), `embed_ready`, `derives_embed`, `conservative` (`DerivesF (embed p) ↔ Derives p` via a retraction), control `reaches_quantified`. Nine declarations, axiom-free; CI step added.
+- Coverage of CL-015 to CL-017 by existing M2 theorems recorded in the register. Gaps: renaming identity, a general lifting lemma, explicit alpha-equivalence on named syntax, an interpretation of `SectionB.F` and soundness of `Assert`.
+
 ## Outstanding questions for Jack
 
 1. Answered 22 Dec: the CL register came from Codex and is now in CLAUDE-RESEARCH-PROGRAMME.md.
