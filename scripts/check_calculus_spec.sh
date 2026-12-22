@@ -8,9 +8,11 @@ spec=Tests/Lean/CalculusSpec.lean
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 
-run_spec() {  # run_spec <dir> <module> <output file>
-  { echo 'import Lean'; echo "import $2"; cat "$spec"; } > "$1/SpecCheck_$2.lean"
-  (cd "$1" && lake env lean "SpecCheck_$2.lean") > "$3" 2>&1
+run_spec() {  # run_spec <dir> <module> <output file>; the check file stays outside the checkout
+  local file
+  file=$(mktemp "$tmp/SpecCheck_$2.XXXXXX.lean")
+  { echo 'import Lean'; echo "import $2"; cat "$spec"; } > "$file"
+  (cd "$1" && lake env lean "$file") > "$3" 2>&1
 }
 
 # Positive: the unchanged modules satisfy the specification.
@@ -21,7 +23,6 @@ for module in Calculus Challenge Solution; do
     echo "Specification check failed for $module" >&2
     exit 1
   fi
-  rm -f "SpecCheck_$module.lean"
   echo "Calculus specification holds in $module."
 done
 
