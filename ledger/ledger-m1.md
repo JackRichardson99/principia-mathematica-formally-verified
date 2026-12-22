@@ -104,6 +104,11 @@ misread that way. The Wikisource scan copy also carries hand corrections
 - E-003 *3.03 Dem. cites `(*3·03)` for `(*3·01)`: **genuine 1910 print
   error, confirmed on the page image** (p.116, Dem. step (3):
   `⊢.(2).(*3·03).⊃…`; compare `(*3·01)` in *3.1/*3.11 on the same page).
+  **Second-edition correction confirmed.** Volume I, printed p. 111
+  (PDF p. 156 in the project copy), Dem. (3), reads `⊢.(2).(*3·01).⊃…`.
+  The page image supplied by the project lead confirms that line (3)
+  abbreviates the negated disjunction in (2) by the logical product.
+  Retain the 1910 reading in transcription and use ∗3·01 in the proof.
   PM-MATS deps correctly use *3.01. Not in the printed Errata. (Gutenberg's
   Dem. additionally garbles φ/ψ to ψ throughout — its own slip.)
 - E-004 *3.34 bracket `Syll.Imp]`: **Wikisource transcription error.**
@@ -122,9 +127,21 @@ misread that way. The Wikisource scan copy also carries hand corrections
   statement correct. Gutenberg also drops the star in the *1.5 heading
   (`1·5.`, p.101) — print has `*1·5.`
 
-The 1910 front-matter ERRATA list also touches M1's neighbourhood
-(e.g. p.91 delete "and in *3·03"; p.14 after "*3·03" insert
-"*1·7, *1·71, and *1·72") — fold into the errata ledger.
+## Section A and the printed corrections
+
+**19 December 2026 · AI-assisted comparison.** The [1910 errata leaf](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/15) lists two corrections within pp. 95–131, both on p. 103. The following introductory passages also bear on the interpretation of the rules. The numbers below are printed pages.
+
+| Location | Editorial action | Consequence for the formalization |
+|---|---|---|
+| [14, line 2](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/36) | Change the wording from stating to licensing an inference. | Distinguish a rule of inference from a formula in the calculus. |
+| [14, line 7](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/36) | Add ∗1·7, ∗1·71 and ∗1·72 after ∗3·03. | Retain ∗3·03 in this passage. Link the three formation rules in the commentary without inserting them as direct proof citations. |
+| [91, line 8](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/113) | Remove the reference to ∗3·03 from the opening description of the axioms. | Keep the demonstration of ∗3·03 for review as a derived rule. This deletion does not correct the separate self-reference in E-003. |
+| [103, line 7](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/125) | Replace “assumption” with “assertion”. | Prose correction only. |
+| [103, line 25](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/125) | Replace final q with r in the summary of ∗2·06. | E-001. Use the [numbered statement on p. 104](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/126) and retain the variant separately. |
+
+### E-008 · Digital transcription
+
+The [1910 text on p. 100](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/122) gives (p ∨ q) → (q ∨ p). The alternative (p ∨ q) → (p ∨ p) fails for p false and q true. The [Gutenberg HTML](https://www.gutenberg.org/files/78050/78050-h/78050-h.htm) explains permutation correctly in prose. The formula image was unavailable as text in this pass, so the TeX discrepancy above retains its earlier attribution. The same HTML drops the star at 1·5, which appears in the [1910 heading on p. 101](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/123). Neither slip calls for a change to the Lean statements.
 
 ## Page pinning — done 2026-12-16
 
@@ -162,8 +179,7 @@ additionally checked on djvu page images.
 
 1. ~~Pin `page`; resolve E-001–E-007~~ — done 2026-12-16 against the
    1910 print (djvu page images) with Gutenberg #78050 as cross-check
-   (see above). Remaining errata-ledger work: fold in the printed
-   Errata items touching M1 and the E-008 Gutenberg slips.
+   (see above). The Section A corrections and E-008 are recorded above. Independent review remains open.
 2. ~~Fill `deps_pm`~~ — done 2026-12-16 from PM-MATS (see schema notes).
 3. Land *1 (definitions + primitives as Lean theorems/rules) as the first
    file; then *2 in ledger order — every proof is short and deps are local.
