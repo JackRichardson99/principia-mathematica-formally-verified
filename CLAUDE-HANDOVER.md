@@ -118,3 +118,14 @@ The handover set now lives in `handover/` on this branch: VERIFICATION-RESULTS.m
 ## 22 December, private research materials
 
 Jack supplied Muse's research materials privately on 22 December. On his instruction, nothing from them, and no finding drawn from them, is committed here. CL-011, CL-013, and parts of CL-012, CL-008 and CL-009 were worked on those materials. The notes are kept in the project's private folder, for Codex and Jack. CL-020 is not started for lack of a page-verified ∗9 source. CL-008, CL-009, CL-011, CL-012, CL-013 and CL-020 stay open where their sources remain incomplete.
+
+## 22 December, CL-026 to CL-029
+
+Jack assigned CL-026 to CL-029 at 18:33 UTC and authorized comparison with Spook's primary-source evidence. All four rest on restricted materials, so, as for CL-011 to CL-013, their findings are kept in the project's private folder and nothing from them is committed here. Status only:
+
+- CL-026, cross-agent reconciliation: drafted. Each observation keeps its agent's provenance, and Spook's page and witness citations are recorded as claims, not as my inspection.
+- CL-027, the 26 Section A citation discrepancies: drafted. Each case is classified. No Lean reconstruction was prepared in this step, and no historical statement was changed.
+- CL-028, critical apparatus for the three ∗95 differences and the ∗3·03 self-citation: drafted. The base text is not altered.
+- CL-029, inventory reconciliation: drafted with explicit counting conventions and alternative totals. No total is promoted to authoritative status.
+
+All four are provisional pending independent review by Codex.
