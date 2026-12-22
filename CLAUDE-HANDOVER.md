@@ -94,3 +94,7 @@ Jack's instructions of 22 December 2026: dedicated branches and draft PRs only; 
 - **Lean ledger:** none; no new verified declarations or historical credit.
 - **Discussion:** which ∗3·3 route to keep (direct ∗2·15 on `main`, or #20's explicit Id steps), pending a reading of p. 117; whether the ∗5·53 grouping example should depend on the body of ∗2·33.
 - **Project status:** the page cites #96, #41 and #97 as the latest drafts; GitHub now reaches #106, #69 and #107, plus #108–#113. The 11 controls it links on the review branch are now proposed in #113. The formalization stage is blocked by the platform's Challenge.lean size limit, not by verification.
+
+## 22 December, CL-024 handover files
+
+The handover set now lives in `handover/` on this branch: VERIFICATION-RESULTS.md, AXIOM-AUDIT.md, INTEGRATION-ORDER.md, OPEN-QUESTIONS.md, FAILED-APPROACHES.md, REPRODUCTION-INSTRUCTIONS.md, PROPOSED-PROJECT-UPDATES.md (not posted), CHANGED-DECLARATIONS.csv, HISTORICAL-DISCREPANCIES.csv and SHA256SUMS. With this file and CLAUDE-TASK-REGISTER.csv that is the full CL-024 list. All entries are provisional pending Codex's review.
