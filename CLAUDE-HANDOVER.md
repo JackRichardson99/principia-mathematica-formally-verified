@@ -75,6 +75,14 @@ Jack's instructions of 22 December 2026: dedicated branches and draft PRs only; 
 
 - `Research/M2/Renaming.lean` (ed8894f): `ren_ext`, `ren_id`, `ren_comp`, `ren_lift`, control `ren_moves`; axiom-free; CI step (conflicts with #116 only at the workflow's end).
 
+### Next · CL-017 plan (not started)
+
+1. Reuse `M2.TwoBinder.Val`, `eval`, `Realizes` and `Models` from Binding.lean rather than a new term semantics.
+2. Define `evalF` on `SectionB.F`: atoms by `eval` and `accepts`; classical negation and disjunction; `bind univ a` and `bind exist a` over values with `Realizes a`.
+3. Prove a coincidence lemma (names not in `Occurs` do not matter) and a semantic opening lemma for `instantiateF` and `abstractF`, the formula-level analogue of `eval_sub`.
+4. Prove soundness of `Assert` (hyp, add, pm913) over models of the hypotheses, using the independence side condition of pm913; state the domain assumption, since `empty_counterexample` shows the empty-domain case differs.
+5. Stack on #107 as its own draft PR, with a negative control showing pm913 unsound without independence (`pm913_blocked` gives the syntactic side).
+
 ## Outstanding questions for Jack
 
 1. Answered 22 Dec: the CL register came from Codex and is now in CLAUDE-RESEARCH-PROGRAMME.md.
