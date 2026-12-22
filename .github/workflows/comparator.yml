@@ -211,12 +211,15 @@ jobs:
             lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
           done
           lake env lean Research/M2/General921X.lean | tee "$RUNNER_TEMP/General921X.log"
-          test "$(grep -c '^#print axioms' Research/M2/General921X.lean)" -eq 5
+          test "$(grep -c '^#print axioms' Research/M2/General921X.lean)" -eq 8
           grep -Fx "'M2.SectionB.XScope.chainX' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
           grep -Fx "'M2.SectionB.XScope.PX_traced' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
           grep -Fx "'M2.SectionB.XScope.pm921_example' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
           grep -Fx "'M2.SectionB.XScope.d07_via' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
           grep -Fx "'M2.SectionB.XScope.d08_via' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
+          grep -Fx "'M2.SectionB.XScope.chainUUX' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
+          grep -Fx "'M2.SectionB.XScope.PUX_traced' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
+          grep -Fx "'M2.SectionB.XScope.pm921_univ_univ' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/General921X.log"
       - name: Check soundness of the ∗9 proof trace
         run: |
