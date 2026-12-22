@@ -106,3 +106,11 @@ The handover set now lives in `handover/` on this branch: VERIFICATION-RESULTS.m
 - #121 ramified types preliminary specification in Research/M3 (9 axiom-free); reducibility not postulated.
 - memos/CL-022-methodological-memorandum.md drafted on this branch.
 - #122 (on #118): the Expands steps d01–d08 preserve truth when every existential disjunct of the source has a realized type; control shows d05 fails with no individuals. `expands_iff` uses the three permitted classical axioms.
+
+## 22 December, Codex follow-up (relayed by Jack at 16:22 UTC)
+
+- CL-006: option A drafted as #123 on #111. The ∗5·53 example moved unchanged to `Tests/Lean/GroupingReadings.lean`. Both safeguards are kept and verify.sh exits 0. The memo has a resolution section (same text on #108 and #123), and #111 keeps the failing evidence.
+- CL-025: #124 on #122, with `Research/M2/EXISTENTIAL-IMPORT.md`. Exact conditions for every expansion step, typed counterexamples, and a statement of where witnesses come from in M2. No historical attribution.
+- Every draft PR, with its head, base and CI: `handover/PR-INVENTORY.md`.
+- Remaining integration conflicts: S1 and S2 differ textually on the ∗3·3 docstring (resolved in #112). Workflow steps appended at the end of comparator.yml conflict trivially between #109, #110, #113, #114 and #116 to #124; keep every step. README section numbers clash between #116 and #119.
+- Still open for lack of source access: CL-008, CL-009, CL-011, CL-012, CL-013, CL-020.

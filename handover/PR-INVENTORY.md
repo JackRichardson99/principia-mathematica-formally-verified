@@ -1,0 +1,27 @@
+# Draft PR inventory · 22 December 2026, 16:35 UTC
+
+All open, all draft, none merged. Head commits and CI read from the GitHub API at the time above. "Stacked on" names the base branch.
+
+| PR | Branch | Head | Base (stacked on) | CI on head | Content |
+| --- | --- | --- | --- | --- | --- |
+| #108 | `docs/baseline-reconciliation` | ece750c | `main` | success | Baseline reconciliation, register, handover (this branch) |
+| #109 | `audit/section-a-calculus-specification` | 35c8fbb | `main` | success | Calculus specification checks (CL-002) |
+| #110 | `audit/section-a-unexpanded-3-1` | 8bd78c0 | `main` | success | ∗3·1/∗3·11 unexpanded forms (CL-003) |
+| #111 | `integration/m1r-with-coverage-roles` | 4ff6736 | `review/section-a-544-projection` | failure | M1-R tip + #84 + role classification; fails by design (CL-006 evidence) |
+| #112 | `integration/s2-s1-exportation` | caca3b5 | `review/section-a-337-lines` | success | S2 + S1 with ∗3·3 docstring from #20 (CL-004) |
+| #113 | `audit/section-a-controls-carryover` | 2cab064 | `main` | success | Carried-over substitution and metatheory controls (CL-007) |
+| #114 | `audit/cl-005-negative-tests` | 9c5ada9 | `main` | success | Negative-test checker (CL-005) |
+| #115 | `research/cl-010-dependency-graphs` | 1fae55f | `main` | success | Formal dependency graphs (CL-010) |
+| #116 | `research/m2-section-a-bridge` | d52d6f8 | `research/m2-simultaneous-diagnostics` | success | Section A bridge into M2 (CL-014) |
+| #117 | `research/m2-renaming-laws` | ed8894f | `research/m2-simultaneous-diagnostics` | success | Renaming laws (CL-016) |
+| #118 | `research/m2-quantified-soundness` | 5c86ce8 | `research/m2-simultaneous-diagnostics` | success | Quantified soundness (CL-017) |
+| #119 | `research/m2-alpha-equivalence` | ef94226 | `research/m2-simultaneous-diagnostics` | success | Alpha-equivalence (CL-016) |
+| #120 | `research/cl-018-section-b-ledger` | dd5181b | `research/m2-simultaneous-diagnostics` | success | Section B implementation ledger (CL-018) |
+| #121 | `research/cl-021-ramified-types` | 4543786 | `research/m2-simultaneous-diagnostics` | success | Ramified types specification (CL-021) |
+| #122 | `research/m2-expands-semantics` | 2af3917 | `research/m2-quantified-soundness` | success | Truth of the expansions (CL-016/017) |
+| #123 | `integration/cl-006-grouping-resolution` | b4b362c | `integration/m1r-with-coverage-roles` | success | ∗2·33 resolution, option A (CL-006) |
+| #124 | `research/cl-025-existential-import` | 06b085c | `research/m2-expands-semantics` | success | Existential import (CL-025) |
+
+Stacking: #123 → #111 → `review/section-a-544-projection` (S1, #69). #124 → #122 → #118 → `research/m2-simultaneous-diagnostics` (#107). #116, #117, #119, #120 and #121 are each directly on #107. #112 is on `review/section-a-337-lines` (S2, #106). The rest are on `main`.
+
+#111 stays red on purpose: it holds the original ∗2·33 failing evidence. #123 is its resolution and is green.

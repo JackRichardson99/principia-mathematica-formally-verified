@@ -12,6 +12,9 @@ Every declaration added by Claude's PRs reports `does not depend on any axioms` 
 | #121 | Research/M3/RamifiedTypes.lean | predicative_wf, predicativize_predicative, erase_predicativize, le_max_first, argument_below, no_self_level, erase_forgets_order, impredicative_level, eraseA_ne_arr_ind | none |
 | #122 | Research/M2/ExpandsSemantics.lean | weak_reproduces, shift_iff, insert_iff, empty_breaks_d05 | none |
 | #122 | Research/M2/ExpandsSemantics.lean | expands_iff | propext, Classical.choice, Quot.sound (classical semantics; permitted set) |
+| #123 | Tests/Lean/GroupingReadings.lean | one `example` moved from Solution.lean; no declaration | n/a |
+| #124 | Research/M2/ExistentialImport.lean | witnessed_iff, witnessed_of_models, d02_iff, no_individual, no_function, q0_ready, controls_ready | none |
+| #124 | Research/M2/ExistentialImport.lean | definiens_implies, d01_iff, d03_iff, d04_iff, d05_exact–d08_exact, d05_empty, d06_empty, d05_unrealized_type, d07_empty, d08_empty, hypothesis_not_necessary | propext, Classical.choice, Quot.sound |
 | #111 | (classification only) | middleFactors, exportEquiv, transp_shapes_ne, class_limits, scope_575, cross_554, cross_555, condition_571 (existing M1-R declarations) | none |
 
 Existing baseline: on `main`, the 191 comparator targets, `instantiate` and five definitions are axiom-free; `bridge`, `sound`, `identityInterpretation`, `consistent`, `not_derives_var` use propext, Classical.choice and Quot.sound. The comparator's permitted list remains exactly these three; no PR widens it. Two early drafts of #116 used `propext` (simp) and `sorryAx` (a failed proof); both were rewritten before committing, and no committed file contains `sorry` or `admit`.

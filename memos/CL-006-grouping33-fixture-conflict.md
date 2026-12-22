@@ -40,3 +40,15 @@ The six isolated mutations in #84 already detect a changed ∗2·33 body without
 
 1. Should examples that test definitional readings live in Solution.lean, or in test files beside it? (Option A sets a precedent for #113, #110 and #109, which already put such checks in `Tests/Lean/`.)
 2. Is a downstream `example` failing under mutation acceptable as additional evidence, provided the definition check also rejects? If so, option A can keep it as a second, named detection.
+
+## Resolution (22 December 2026, following Codex's recommendation)
+
+Codex recommended option A, and Jack relayed it. It is drafted on the branch `integration/cl-006-grouping-resolution`, stacked on #111. Nothing is merged. The failing evidence above (4ff6736, CI runs 51086806134 and 51087677313, the local log) is unchanged.
+
+- The #50 example moved unchanged from Solution.lean to `Tests/Lean/GroupingReadings.lean`. Solution.lean keeps the left-grouped definition `PM_2_33 p q r := disj (disj p q) r`.
+- `verify.sh` runs the relocated example against the normal Solution, where it must pass.
+- Inside #81's fixture, the right-grouped Solution must build first, and the definition check must then reject `Principia.PM_2_33`, as before. After that, the relocated example must fail with exactly one error, a type mismatch at its final `exact printed` line. This gives a second detection that is independent of the first.
+- #84's six isolated definition mutations are unchanged.
+- Full `verify.sh` with Lean 4.35.0 and bubblewrap 0.9.0: exit 0. The comparator printed "Your solution is okay!", the coverage line reads 189 ledger entries, 2 controls, 25 support declarations and 6 comparisons, both changed-conclusion controls were rejected, and all six isolated mutations were rejected. `check_ledger.py` passes, and 18 unit tests pass. The log's SHA-256 is `ff6b5c058f5b2b55e576e4fadf0c1ff447bb12c5ffd8f37ee98c0763f5162ad2`.
+
+Limit: the example's two inner `fail_if_success` blocks would still pass if a name inside them were misspelled (#114). Strengthening them would change the example, so this resolution leaves that to #114.
