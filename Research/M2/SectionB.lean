@@ -1955,6 +1955,8 @@ theorem not_direct (a b c : F) :
 abbrev rhs := disj other base934
 abbrev openL := disj fixed (fz 1)
 abbrev openR := disj other (fz 1)
+/-- ∗9·5 (`univ`) and ∗9·501 (`exist`), 1910 p. 141. ∗9·501 is printed as its own
+    heading after ∗9·5 with the proof indication [As above]. -/
 abbrev target95 (k : Q) := impliesF prem
   (impliesF (disj fixed (.bind k .ind base934)) (disj other (.bind k .ind base934)))
 abbrev firstSlot := impliesF prem (impliesF added openR)
@@ -1967,6 +1969,7 @@ theorem selective_sum :
   intro bad
   cases bad
 
+/-- ∗9·5 and ∗9·501, 1910 p. 141: the first conjunct is ∗9·5, the second ∗9·501. -/
 theorem sum_routes (hp : G 1 = some .prop) (hf : G 2 = some (.arr .ind .prop))
     (hq : G 3 = some .prop) (hy : G 0 = some .ind) :
     Trace G .original (target95 univ) ∧ Trace G .original (target95 exist) := by
