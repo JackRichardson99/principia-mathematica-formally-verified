@@ -32,7 +32,7 @@ All control formulas are well typed and closed in a context with one proposition
 ## Where witnesses come from in M2
 
 - `witnessed_iff`: exactly six types are realized. These are `ind`, but only if the domain is nonempty, plus `prop`, `ind → prop`, `ind → ind → prop`, `prop → prop → prop` and `prop → prop`. Every other type has no value, whatever the domain.
-- `witnessed_of_models`: a model of a context that declares a name of type `a` supplies a value of `a`. M2 makes no global nonempty-domain assumption (#118 allows an empty domain). The individual witness follows from the architecture whenever the context declares an individual name, as every Section B trace does through its `G 0 = some .ind` hypothesis. Otherwise it must be supplied explicitly.
+- `witnessed_of_models`: a model of a context that declares a name of type `a` supplies a value of `a`. M2 makes no global nonempty-domain assumption (#118 allows an empty domain). The individual witness follows from the architecture whenever the context declares an individual name, as many Section B traces do through hypotheses such as `G 0 = some .ind`. Otherwise it must be supplied explicitly.
 
 ## Open questions (historical, not settled here)
 
