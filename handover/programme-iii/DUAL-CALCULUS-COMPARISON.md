@@ -10,11 +10,11 @@ Claude, 22 Dec 2026. Provisional, pending review by Codex. The architectural dec
 | **Semantic soundness** | Sound under #131's provision | Sound under the same provision (`xsound`, `xatstep_iff`). ext05 and ext06 need an inhabited type, as d05 and d06 do. |
 | **Proof-theoretic strength** | — | It embeds the original (`embed`). Whether it is conservative, or strictly stronger, is open. |
 | **General ∗9·21** | Not proved | Not proved in general. The general argument is pen and paper. |
-| **∗9·21 instances in Lean** | (∀, ∃) bodies, plus elementary bodies and #129's body. (∃, ∃), (∀, ∀) and (∃, ∀) are blocked under #129's method. | (∃, ∃) and (∀, ∀) |
+| **∗9·21 instances in Lean** | (∀, ∃) bodies, plus elementary bodies and #129's body. (∃, ∃), (∀, ∀) and (∃, ∀) are blocked under #129's method. | All four one-quantifier pairs: (∃, ∃), (∀, ∀) and (∃, ∀) with extended steps, (∀, ∃) without |
 | **Contraction** | Blocked by one instantiation at (x):(∃y).φ(x,y) (#135) | Not given by the extension alone, because three copies need two instances. Needs ∗9·11 or the ∗9·3 pattern. |
 | **Supported historical propositions** | ∗9 entries as in the ledger, with ∗9·31 conditional | The same, plus ∗9·31 (via univExist ⊂ ext03, as in #132) |
-| **Remaining limitations** | Derivability of the blocked ∗9·21 instances is open. No local route changes the forced order. | General extraction procedure not formalized. Test bodies left: nested, mixed, shared free variables, (∃, ∀). |
-| **Verification** | CI axiom checks on #135 and #137. 29 declarations, 13 axiom-free. | CI axiom checks on #136. 17 declarations, 14 axiom-free. |
+| **Remaining limitations** | Derivability of the blocked ∗9·21 instances is open. No local route changes the forced order. | General extraction procedure not formalized. Test bodies left: nested, mixed, shared free variables. |
+| **Verification** | CI axiom checks on #135 and #137. 29 declarations, 13 axiom-free. | CI axiom checks on #136. 20 declarations, 17 axiom-free. |
 
 ## Consequences
 
