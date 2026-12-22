@@ -171,3 +171,23 @@ CL-020 is superseded by CL-038.
 - **CL-067:** private. 1910 p. 134 restricts p and q to elementary propositions, and p. 135 rejects mathematical induction for the extension. The notes on #132 and #135 were corrected to match.
 - **CL-068:** not started. Its condition, a general ∗9·21, is not met.
 - **CL-069:** handover/programme-iii/DUAL-CALCULUS-COMPARISON.md.
+
+## CL-070 to CL-075 (22 Dec, Programme IV)
+
+- **CL-070, CL-071:** #138, experimental. General extraction gives ∗9·21 in the extended calculus under four side conditions, axiom-free. #138 is kept as the experimental general-extraction baseline.
+- **CL-072:** #139. The restricted extension reproduces ∗9·21 at the #135 bodies, and whenever ψ is elementary and φ has no top-level ∀. The general case is open, and free order is not shown necessary.
+- **CL-073 to CL-075:** #140 to #142. Contraction, ∗1·3–∗1·6 and Section A transport. Contraction and transport hold relative to ∗9·11 at non-elementary bodies.
+
+## CL-078, CL-081 to CL-089 (22 Dec, soundness defect first)
+
+- **CL-081, CL-082:** #143. `StepsHold` and `XStepsHold` hold exactly when the context has no model, so the earlier soundness results are vacuous. The 32-row audit and the correction notices are prepared. The notices are not applied. Earlier failures stay visible.
+- **CL-078, CL-083 to CL-085:** #144 and #145.
+  - Full `Trace` is unsound under `evalF`.
+  - The supported sub-calculi `TraceS` and `XTraceS` are sound, given one individual, and certified non-vacuous.
+  - The four #135 and #137 results are recovered for `TraceS` only.
+- **CL-086:** #146. ∗9·11 at a body is interderivable with contraction at its existential. No rule is added.
+- **CL-087:** #146. Fourteen Section A propositions are derivable without ∗1·2 and transport unconditionally. Sixty-five provably need ∗1·2, by finite matrices. One hundred and nine are open.
+- **CL-088:** #147. Semantic regression guards in CI.
+- **CL-089:** handover/programme-iv/ (this round) and a private research memorandum.
+- **Side conditions:** handover/programme-iv/SIDE-CONDITIONS.md. The historical column is not yet checked.
+- **Not done:** CL-076 (needs a sound semantics), the full CL-077 note, and Route A.

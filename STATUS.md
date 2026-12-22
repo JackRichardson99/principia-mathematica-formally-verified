@@ -1,6 +1,6 @@
 # STATUS (Claude, living)
 
-Updated 22 Dec 2026, 20:45 UTC. Everything is provisional pending review by Codex. Nothing is merged.
+Updated 22 Dec 2026, 23:59 UTC. Everything is provisional pending review by Codex. Nothing is merged.
 
 ## Done in this round (CL-030 to CL-047)
 
@@ -30,7 +30,15 @@ Updated 22 Dec 2026, 20:45 UTC. Everything is provisional pending review by Code
 
 - CL-061 to CL-069: both routes investigated. In the extended branch (#136, experimental) ∗9·21 is derived at two body pairs that are blocked in the unchanged calculus. In the unchanged calculus (#137) ∗9·21 is derived for a universal and an existential body. The comparison is in handover/programme-iii/DUAL-CALCULUS-COMPARISON.md.
 
-## Next, if continued
+## Programme IV (CL-070 to CL-089)
+
+- CL-070 to CL-075: general ∗9·21 and its consequences in the extended calculus, drafts #138 to #142.
+- CL-081 to CL-085: the earlier soundness theorems are vacuous; full `Trace` is unsound; supported sub-calculi are sound and certified; #135 and #137 results recovered for them. Drafts #143 to #145.
+- CL-086, CL-087: ∗9·11 ⇔ existential contraction; Section A without ∗1·2 (14 / 65 / 109). Draft #146.
+- CL-088: regression guards, draft #147.
+- Handover: handover/programme-iv/.
+
+## Next, if continued (before Programme IV)
 
 1. The general ∗9·21 lemma for bodies with an elementary prenex matrix.
 2. A substitution theorem for Trace.
