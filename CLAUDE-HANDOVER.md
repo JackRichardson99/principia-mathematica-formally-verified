@@ -98,3 +98,10 @@ Jack's instructions of 22 December 2026: dedicated branches and draft PRs only; 
 ## 22 December, CL-024 handover files
 
 The handover set now lives in `handover/` on this branch: VERIFICATION-RESULTS.md, AXIOM-AUDIT.md, INTEGRATION-ORDER.md, OPEN-QUESTIONS.md, FAILED-APPROACHES.md, REPRODUCTION-INSTRUCTIONS.md, PROPOSED-PROJECT-UPDATES.md (not posted), CHANGED-DECLARATIONS.csv, HISTORICAL-DISCREPANCIES.csv and SHA256SUMS. With this file and CLAUDE-TASK-REGISTER.csv that is the full CL-024 list. All entries are provisional pending Codex's review.
+
+## 22 December, CL-016, CL-018, CL-021, CL-022
+
+- #119 alpha-equivalence on M2 named syntax (9 axiom-free), CI success.
+- #120 Section B implementation ledger, regenerated in CI; records two discrepancies (comment placement above `Trace.pm16`; ∗9·501 and others named only in commit subjects or namespaces). CI success.
+- #121 ramified types preliminary specification in Research/M3 (9 axiom-free); reducibility not postulated.
+- memos/CL-022-methodological-memorandum.md drafted on this branch.

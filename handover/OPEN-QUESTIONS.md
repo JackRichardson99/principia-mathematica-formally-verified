@@ -10,3 +10,5 @@
 8. Is `ModelOf` in #118 (hypotheses true at every index environment) the intended reading of open assumptions?
 9. Where are the Muse archives (CL-011, CL-013) and the EHproves index (CL-012)?
 10. Can page images be supplied, or Wikisource allowed, for CL-008, CL-009, CL-020?
+11. Does PM's order match Church's level as used in #121, and should reducibility be a per-theorem hypothesis?
+12. Should the SectionB comments above `Trace.pm16` move to `pm13` and `pm15` (#120)?
