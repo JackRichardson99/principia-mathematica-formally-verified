@@ -21,6 +21,16 @@ Bodies: φx = (∃y).A(x,y), ψx = (∃y).B(x,y). Target: ∗9·21, universal ca
 | Definitional equality | P differs from the order that one instantiation would need | `prenex_differs` (axiom-free) |
 | Semantics | No semantic obstruction: P and `mono` are valid in every model | `prenex_valid`, `mono_valid` |
 
+## The same obstruction for ∗1·2 (CL-056 test case)
+
+Contraction (p ∨ p) ⊃ p at p = (x):(∃y).φ(x,y):
+
+- `chainC`: 11 forced steps reach ∀z ∃x ∃x′ ∀y ∃w ∀y′ (∼(φ(x,y) ∨ φ(x′,y′)) ∨ φ(z,w)).
+- `MCI_opens`, `contraction_instance_invalid`, `contraction_instance_not_derivable`: one instantiation would need w to be both y and y′, but y′ lies inside w. Every instance with w ≠ y′ has a countermodel, and is not derivable given #131's provision.
+- `taut_valid`: the contraction instance is valid.
+
+So Option 2 cannot start from a contraction proved by the same method. A quantified contraction needs two instances of the inner ∃w, which is contraction one level down (at (∃w).φ(z,w), the form of ∗9·31).
+
 ## Not shown
 
 - **The only prenex form:** that every AtStep chain from `mono` ends at P. The lemmas show the order is forced at each combining step, but there is no uniqueness theorem for whole chains.

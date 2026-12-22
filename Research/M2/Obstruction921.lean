@@ -268,6 +268,69 @@ theorem prenex_differs : P ≠ needed := fun h => by cases h
 
 end semantics
 
+/-! ## The same obstruction for ∗1·2 at p = (x):(∃y).φ(x,y) (CL-056 test case)
+
+Contraction (p ∨ p) ⊃ p, with the predicate φ = A. The forced prenex form is
+∀z ∃x ∃x′ ∀y ∃w ∀y′ (∼(φ(x,y) ∨ φ(x′,y′)) ∨ φ(z,w)). One instantiation
+would need w to be both y and y′, and y′ lies inside w. -/
+
+abbrev pC : F := every (ex (A (bound 1) (bound 0)))
+abbrev taut : F := impliesF (disj pC pC) pC
+abbrev MC : F := disj (.neg (disj (A (bound 4) (bound 2)) (A (bound 3) (bound 0)))) (A (bound 5) (bound 1))
+abbrev PC : F := every (ex (ex (every (ex (every MC)))))
+
+theorem chainC : Steps taut PC :=
+  (Steps.step (.left (.negative .bothUniv))
+  (Steps.step (.left (.negative (.binder (.root .d08))))
+  (Steps.step (.left (.negative (.binder (.binder (.binder (.root (.d06 (by pl))))))))
+  (Steps.step (.left (.root .d01))
+  (Steps.step (.left (.binder (.root .d01)))
+  (Steps.step (.left (.binder (.binder (.root .d02))))
+  (Steps.step (.left (.binder (.binder (.binder (.root .d02)))))
+  (Steps.step (.root .d08)
+  (Steps.step (.binder (.binder .bothExist))
+  (Steps.step (.binder (.binder (.binder (.root .d07))))
+  (Steps.step (.binder (.binder (.binder (.binder (.binder (.root (.d03 (by pl))))))))
+  (Steps.refl _))))))))))))
+
+/-- Universal names z = 10, y = 11, y′ = 12; existentials x, x′, w get s₁, s₂, s₃. -/
+abbrev MCI (s₁ s₂ s₃ : Nat) : F := disj (.neg (disj (Af s₁ 11) (Af s₂ 12))) (Af 10 s₃)
+
+theorem MCI_opens (s₁ s₂ s₃ : Nat) :
+    instantiateF (free 12) (bodyOf (instantiateF (free s₃) (bodyOf (instantiateF (free 11)
+      (bodyOf (instantiateF (free s₂) (bodyOf (instantiateF (free s₁)
+        (bodyOf (instantiateF (free 10) (bodyOf PC))))))))))) = MCI s₁ s₂ s₃ := rfl
+
+section contraction
+open M2.TwoBinder M2.Soundness M2.TraceSoundness
+
+theorem contraction_instance_invalid {s₁ s₂ s₃ : Nat} (h₂ : 3 ≤ s₂) (h₃ : 3 ≤ s₃)
+    (hw : s₃ ≠ 12) :
+    ¬ evalF (σO (fun _ b => b = 12) (fun _ _ => False)) (MCI s₁ s₂ s₃) (fun _ => .invalid) := by
+  intro h
+  rcases h with h | h
+  · exact h (.inr ((evalA h₂ (by omega) _).mpr rfl))
+  · exact hw ((evalA (by omega) h₃ _).mp h)
+
+theorem contraction_instance_not_derivable {s₁ s₂ s₃ : Nat} {m : Method}
+    (h₂ : 3 ≤ s₂) (h₃ : 3 ≤ s₃) (hw : s₃ ≠ 12)
+    (hs : StepsHold ctxO Nat) : ¬ Trace ctxO m (MCI s₁ s₂ s₃) := fun d =>
+  contraction_instance_invalid h₂ h₃ hw (sound_given_steps d hs _ (σO_models _ _) _)
+
+end contraction
+
+section contractionValid
+open M2.TwoBinder M2.Soundness
+variable {α : Type}
+
+/-- The contraction instance is valid in every model. -/
+theorem taut_valid (σ : Nat → Val α) (ρ : Nat → Val α) : evalF σ taut ρ := by
+  by_cases h : evalF σ pC ρ
+  · exact .inr h
+  · exact .inl (fun k => k.elim h h)
+
+end contractionValid
+
 end M2.SectionB.Obs
 
 #print axioms M2.SectionB.Obs.chain
@@ -283,3 +346,8 @@ end M2.SectionB.Obs
 #print axioms M2.SectionB.Obs.matched_instance_valid
 #print axioms M2.SectionB.Obs.prenex_valid
 #print axioms M2.SectionB.Obs.mono_valid
+#print axioms M2.SectionB.Obs.chainC
+#print axioms M2.SectionB.Obs.MCI_opens
+#print axioms M2.SectionB.Obs.contraction_instance_invalid
+#print axioms M2.SectionB.Obs.contraction_instance_not_derivable
+#print axioms M2.SectionB.Obs.taut_valid
