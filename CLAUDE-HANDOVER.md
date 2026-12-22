@@ -60,6 +60,11 @@ Jack's instructions of 22 December 2026: dedicated branches and draft PRs only; 
 - On a disposable copy of `main`, `Derives.taut` misspelled inside the negative test at Solution.lean line 91 still built. The checker rejects it ("Unknown constant").
 - Results: 4/4 negatives on `main`, 7/7 on #69, 9/9 on #106 fail with a type mismatch. `bash verify.sh` exit 0.
 
+### CL-010 · Dependency graphs · draft PR #115
+
+- Branch `research/cl-010-dependency-graphs` (1fae55f). `Research/Dependencies/FormalDeps.lean` reads elaborated proof terms; `compare_dependencies.py` compares with PM-MATS (`deps_pm`) and `scripts/lean_refs.py`.
+- At `main`: 84 same, 52 add steps, 11 through helpers, 42 with an unused citation (25 on #69). Textual scanner over-reports ∗2·02 for ∗2·73 (local `have lift` matches `Rule.lift`); #66's scanner is correct there.
+
 ## Outstanding questions for Jack
 
 1. Answered 22 Dec: the CL register came from Codex and is now in CLAUDE-RESEARCH-PROGRAMME.md.
