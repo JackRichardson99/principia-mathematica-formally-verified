@@ -36,3 +36,5 @@ jobs:
           for decl in "${decls[@]}"; do
             grep -F "'$decl' does not depend on any axioms" <<< "$audit"
           done
+      - name: Check the calculus against its proposed specification
+        run: bash scripts/check_calculus_spec.sh
