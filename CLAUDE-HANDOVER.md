@@ -143,3 +143,4 @@ Jack registered CL-030 to CL-047 at 19:05 UTC and supplied Spook's SP-010 to SP-
 CL-020 is superseded by CL-038.
 
 - CL-038, draft #129 (ef33c98, on #107): ∗9·3 is traced with no premise. The ∗9·21 instance at the compound body φx ∨ (y).φy is derived in Trace by the printed ∗9·21 pattern, through 13 existing definitional steps, with no new rule. All four declarations are axiom-free.
+- CL-039, draft #130 (a532536, on #107): ∗9·51, ∗9·511, ∗9·52 and ∗9·521 are traced, axiom-free. ∗9·31 is blocked on a decision about ∗9·03 with an existential operand (STATUS.md). CL-037 dependency comparison drafted privately.

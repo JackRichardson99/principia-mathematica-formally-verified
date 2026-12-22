@@ -25,8 +25,9 @@ All open, all draft, none merged. Head commits and CI read from the GitHub API a
 | #126 | `research/cl-034-uniform-existential-import` | 2de9c64 | `research/cl-025-existential-import` | success | Uniform existential import (CL-034) |
 | #127 | `research/cl-033-definition-tests` | e8825fd | `research/cl-025-existential-import` | success | Regression controls for ∗9·01–∗9·08 (CL-033) |
 | #128 | `research/cl-036-star9-501` | 2869791 | `research/m2-simultaneous-diagnostics` | success | Name ∗9·501 (CL-036) |
-| #129 | `research/cl-038-star9-3` | ef33c98 | `research/m2-simultaneous-diagnostics` | pending | ∗9·3 without its conditional premise (CL-038) |
+| #129 | `research/cl-038-star9-3` | ef33c98 | `research/m2-simultaneous-diagnostics` | success | ∗9·3 without its conditional premise (CL-038) |
+| #130 | `research/cl-039-star9-51-52` | a532536 | `research/m2-simultaneous-diagnostics` | pending | ∗9·51 to ∗9·521 (CL-039) |
 
-Stacking: #123 → #111 → `review/section-a-544-projection` (S1, #69). #125 → `review/section-a-544-projection` (S1, #69). #126 and #127 → #124. #128 and #129 → #107. #124 → #122 → #118 → `research/m2-simultaneous-diagnostics` (#107). #116, #117, #119, #120 and #121 are each directly on #107. #112 is on `review/section-a-337-lines` (S2, #106). The rest are on `main`.
+Stacking: #123 → #111 → `review/section-a-544-projection` (S1, #69). #125 → `review/section-a-544-projection` (S1, #69). #126 and #127 → #124. #128, #129 and #130 → #107. #124 → #122 → #118 → `research/m2-simultaneous-diagnostics` (#107). #116, #117, #119, #120 and #121 are each directly on #107. #112 is on `review/section-a-337-lines` (S2, #106). The rest are on `main`.
 
 #111 stays red on purpose: it holds the original ∗2·33 failing evidence. #123 is its resolution and is green.
