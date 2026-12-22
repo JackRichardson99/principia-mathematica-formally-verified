@@ -170,6 +170,67 @@ theorem PUX_traced : Trace ctxO .original PUX := by
 /-- ∗9·21 at two universal bodies, relative to the experimental extended cases. -/
 theorem pm921_univ_univ : XTrace ctxO monoUU := of_steps chainUUX (.base PUX_traced)
 
+/-! Third test: φx = (∃y).A(x,y), ψx = (y).B(x,y). Blocked in the unchanged
+calculus under #129's method (#137 `chainEU`). Extended order:
+∀x₂ ∃x₁ ∀y₁ ∀y₂ ∃x ∃y ∃y′. -/
+
+abbrev monoEU : F := impliesF (every (impliesF u vU)) (impliesF (every u) (every vU))
+abbrev MEX : F := disj (.neg (disj (.neg (A (bound 2) (bound 1))) (B (bound 2) (bound 0))))
+  (disj (.neg (A (bound 5) (bound 4))) (B (bound 6) (bound 3)))
+abbrev PEX : F := every (ex (every (every (ex (ex (ex MEX))))))
+
+theorem chainEUX : XSteps monoEU PEX :=
+  (XSteps.step (.left (.negative (.binder (.left (.base (.root .d02))))))
+  (XSteps.step (.left (.negative (.binder (.base .bothUniv))))
+  (XSteps.step (.left (.negative (.binder (.binder (.base (.root (.d04 (by pl))))))))
+  (XSteps.step (.left (.base (.root .d01)))
+  (XSteps.step (.left (.binder (.base (.root .d01))))
+  (XSteps.step (.left (.binder (.binder (.base (.root .d01)))))
+  (XSteps.step (.right (.left (.base (.root .d01))))
+  (XSteps.step (.right (.left (.binder (.base (.root .d02)))))
+  (XSteps.step (.right .ext04)
+  (XSteps.step .ext04
+  (XSteps.step (.binder (.right .ext05))
+  (XSteps.step (.binder .ext06)
+  (XSteps.step (.binder (.binder (.right .ext03)))
+  (XSteps.step (.binder (.binder .ext04))
+  (XSteps.step (.binder (.binder (.binder (.right (.base (.root (.d04 (by pl))))))))
+  (XSteps.step (.binder (.binder (.binder .ext04)))
+  (XSteps.step (.binder (.binder (.binder (.binder (.base (.root (.d05 (by pl))))))))
+  (XSteps.step (.binder (.binder (.binder (.binder (.binder (.base (.root (.d05 (by pl)))))))))
+  (XSteps.step (.binder (.binder (.binder (.binder (.binder (.binder (.base (.root (.d05 (by pl))))))))))
+  (XSteps.refl _))))))))))))))))))))
+
+abbrev f1 : F := ex (disj (.neg (disj (.neg (A (free 10) (bound 1))) (B (free 10) (bound 0)))) Z)
+abbrev f2 : F := ex (ex (disj (.neg (disj (.neg (A (bound 2) (bound 1))) (B (bound 2) (bound 0)))) Z))
+abbrev f3 : F := every (every (ex (ex (ex (disj (.neg (disj (.neg (A (bound 2) (bound 1))) (B (bound 2) (bound 0))))
+  (disj (.neg (A (bound 5) (bound 4))) (B (free 10) (bound 3))))))))
+
+theorem PEX_traced : Trace ctxO .original PEX := by
+  have h10 : ctxO 10 = some .ind := rfl
+  have h11 : ctxO 11 = some .ind := rfl
+  have h12 : ctxO 12 = some .ind := rfl
+  have e0 : BodyAt ctxO .ind d0 := by unfold BodyAt; rd
+  have e1 : BodyAt ctxO .ind f1 := by unfold BodyAt; rd
+  have e2 : BodyAt ctxO .ind f2 := by unfold BodyAt; rd
+  have e3 : BodyAt ctxO .ind f3 := by unfold BodyAt; rd
+  have rZ : Ready ctxO Z := by unfold Ready; rd
+  have one : Trace ctxO .original (disj (.neg Z) Z) := Trace.pm21 (by pl) rZ
+  have two : Trace ctxO .original (ex d0) := Trace.detach one (Trace.pm91 h12 e0)
+  have three : Trace ctxO .original (ex f1) := Trace.detach two (Trace.pm91 h11 e1)
+  have four : Trace ctxO .original (ex f2) := Trace.detach three (Trace.pm91 h10 e2)
+  have o12 : Occurs 12 (ex f2) := .inr (.inr (.inr rfl))
+  have five : Trace ctxO .original (generalizeF 12 .ind (ex f2)) := Trace.generalize h12 o12 four
+  have o11 : Occurs 11 (generalizeF 12 .ind (ex f2)) := .inr (.inl (.inr rfl))
+  have six : Trace ctxO .original (generalizeF 11 .ind (generalizeF 12 .ind (ex f2))) :=
+    Trace.generalize h11 o11 five
+  have seven : Trace ctxO .original (ex f3) := Trace.detach six (Trace.pm91 h10 e3)
+  have o10 : Occurs 10 (ex f3) := .inr (.inr (.inl (.inr rfl)))
+  exact Trace.generalize h10 o10 seven
+
+/-- ∗9·21 at an existential and a universal body, relative to the extended cases. -/
+theorem pm921_exist_univ : XTrace ctxO monoEU := of_steps chainEUX (.base PEX_traced)
+
 end M2.SectionB.XScope
 
 #print axioms M2.SectionB.XScope.chainX
@@ -180,3 +241,6 @@ end M2.SectionB.XScope
 #print axioms M2.SectionB.XScope.chainUUX
 #print axioms M2.SectionB.XScope.PUX_traced
 #print axioms M2.SectionB.XScope.pm921_univ_univ
+#print axioms M2.SectionB.XScope.chainEUX
+#print axioms M2.SectionB.XScope.PEX_traced
+#print axioms M2.SectionB.XScope.pm921_exist_univ

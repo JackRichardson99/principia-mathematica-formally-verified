@@ -16,7 +16,9 @@ The only dependence on the extension is the 7 steps in `chainX`.
 - **Proved in Lean, both bodies existential:** `pm921_example`.
 - **Proved in Lean, both bodies universal:** `pm921_univ_univ` (axiom-free). φx = (y).A(x,y), ψx = (y).B(x,y), which is blocked in the unchanged calculus under #129's method (#137). It takes 19 steps, 11 of them extended, to ∀x₂ ∃x ∀y ∃x₁ ∀y₂ ∃y₁ ∃y′. The instantiation reduces it to the same ∼Z ∨ Z.
 - **Pen and paper:** the general argument for any bodies. Each existential in the ∗9·21 instance has exactly one dual partner, because each body occurs twice with opposite signs. With free extraction order, each dual pair can be taken with its ∀ member first while keeping the order inside each copy. One instantiation then reduces the matrix to ∼Z ∨ Z. This is not formalized: it needs a general extraction procedure over de Bruijn syntax.
-- **Other test bodies not yet run:** nested, mixed, independent disjuncts, shared free variables and renaming. The pair with an existential antecedent and a universal consequent (blocked in #137) has not yet been run on this branch. Elementary bodies are covered by `Scope934.both` through `XTrace.base`.
+- **Proved in Lean, existential antecedent and universal consequent:** `pm921_exist_univ` (axiom-free), blocked in #137. 19 steps reach ∀x₂ ∃x₁ ∀y₁ ∀y₂ ∃x ∃y ∃y′.
+- **All four one-quantifier pairs therefore hold on this branch.** The (∀, ∃) pair needs no extended step (#137).
+- **Other test bodies not yet run:** nested, mixed, independent disjuncts, shared free variables and renaming. Elementary bodies are covered by `Scope934.both` through `XTrace.base`.
 
 ## Contraction is different
 
