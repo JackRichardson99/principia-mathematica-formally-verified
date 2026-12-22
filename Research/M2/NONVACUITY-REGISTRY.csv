@@ -12,3 +12,4 @@ M2.SectionB.SupS.trace_unsound,Research/M2/SupportedSoundness.lean,control,count
 Principia.NoTaut.M3.sound,Research/M2/ContractionFree.lean,certified,M2.SectionB.Guards.guard_taut_independent
 Principia.NoTaut.M4a.sound,Research/M2/ContractionFree.lean,certified,Principia.NoTaut.M4a.needs_taut_2_69
 Principia.NoTaut.M4b.sound,Research/M2/ContractionFree.lean,certified,Principia.NoTaut.M4b.needs_taut_5_75
+M2.SectionB.G911S.gsoundS,Research/M2/Generalized911Soundness.lean,certified,M2.SectionB.G911S.gsoundS_nonvacuous

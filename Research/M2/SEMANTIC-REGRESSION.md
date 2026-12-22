@@ -31,7 +31,7 @@ The script reads the Lean source and fails when any of these holds:
 - a declaration takes `StepsHold` or `XStepsHold` as a hypothesis but is not
   registered as vacuous or as a control (vacuous entries must also be
   classified vacuous in `SOUNDNESS-DEPENDENCY-AUDIT.csv`);
-- a theorem named `sound`, `soundS`, `xsound`, `xsoundS` or
+- a theorem named `sound`, `soundS`, `xsound`, `xsoundS`, `gsoundS` or
   `sound_given_steps` has no entry in `NONVACUITY-REGISTRY.csv`;
 - a "certified" entry names an evidence theorem that does not exist;
 - a registered declaration has been removed.
