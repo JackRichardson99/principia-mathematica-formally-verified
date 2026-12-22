@@ -8,7 +8,7 @@ The demonstration of ∗9·31 (1910 p. 140) runs in four lines. Line (3) is (x):
 
 ## Historical convention, kept apart from the formal decision
 
-- **Historical (text):** after ∗9·08 the authors say the true scope of an apparent variable is always the whole asserted proposition, and that (∃x).φx and (x).φx behave, for deduction, like propositions without apparent variables. They extend ∗9·07/·08 explicitly to non-elementary functions. They do not restrict the p of ∗9·03 in the Df line.
+- **Historical (text):** after ∗9·08 the authors say the true scope of an apparent variable is always the whole asserted proposition, and that (∃x).φx and (x).φx behave, for deduction, like propositions without apparent variables. They extend ∗9·07/·08 explicitly to non-elementary functions. They do not restrict the p of ∗9·03 in the Df line. (CL-067 correction: earlier, on 1910 p. 134, they say that in ∗9 the letters p and q stand for elementary propositions. So the use at ∗9·31 goes beyond that general stipulation. It is covered only by the remarks that first-order propositions behave, for deduction, like propositions without apparent variables (p. 136), and that the definitions can be repeated at higher orders (pp. 134, 136).)
 - **Formal (implementation):** the repository restricts d03–d06 to an elementary separate operand. It adds `AtStep.bothUniv` and `AtStep.bothExist` for ∗9·3 (5) and ∗9·31 (4). This PR adds one more case on a separate branch.
 
 ## Can the existing rules do the step? (safeguard 1)
