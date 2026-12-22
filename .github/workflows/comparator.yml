@@ -107,6 +107,18 @@ jobs:
                       Scope95.selective_sum Scope95.sum_routes; do
             grep -Fx "'M2.SectionB.$decl' does not depend on any axioms" "$RUNNER_TEMP/section-b.log"
           done
+      - name: Check the printed binding examples
+        run: |
+          set -o pipefail
+          mkdir -p .lake/build/lib/lean/Research/M2
+          lake env lean -o .lake/build/lib/lean/Research/M2/Binding.olean Research/M2/Binding.lean > /dev/null
+          lake env lean -o .lake/build/lib/lean/Research/M2/SectionB.olean Research/M2/SectionB.lean > /dev/null
+          lake env lean Research/M2/BindingExamples.lean | tee "$RUNNER_TEMP/binding-ex.log"
+          test "$(grep -c '^#print axioms' Research/M2/BindingExamples.lean)" -eq 4
+          for decl in separate_x varies_every_occurrence selective_value definiens_keeps_reals; do
+            grep -Fx "'M2.SectionB.BindingExamples.$decl' does not depend on any axioms" "$RUNNER_TEMP/binding-ex.log"
+          done
+          ! grep -E "error|sorry" "$RUNNER_TEMP/binding-ex.log"
       - name: Verify detachment and reject a changed conclusion
         run: bash verify.sh
       - name: Check the Bernays ∗1·5 research proof
