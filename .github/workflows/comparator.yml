@@ -36,3 +36,5 @@ jobs:
           for decl in "${decls[@]}"; do
             grep -F "'$decl' does not depend on any axioms" <<< "$audit"
           done
+      - name: Require negative tests to fail by type mismatch
+        run: bash scripts/check_negative_tests.sh
