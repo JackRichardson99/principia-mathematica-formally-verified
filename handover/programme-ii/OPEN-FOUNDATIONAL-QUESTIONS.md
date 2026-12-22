@@ -9,3 +9,4 @@
 7. **Substitution for Trace:** a substitution theorem is needed to lift Section A theorems to quantified instances (∗10 roadmap step 2).
 8. **∗2·33 fixture:** #81 or #50 (#111).
 9. **∗9·6:** is the "same type" assertion a theorem, a type rule or a remark?
+10. **General ∗9·21:** the #129 method (forced prenex order, one instantiation) does not extend to all compound bodies. With φx = (∃y).A(x,y) and ψx = (∃y).B(x,y), the forced order puts an existential before the universal it would have to be matched with. This is a pen-and-paper analysis, not machine-checked. The candidate routes are multiple instances with contraction, an induction-based extension of ∗1–∗5 to quantified propositions, or a restricted lemma.
