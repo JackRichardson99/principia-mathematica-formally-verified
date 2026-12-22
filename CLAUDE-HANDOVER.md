@@ -105,3 +105,4 @@ The handover set now lives in `handover/` on this branch: VERIFICATION-RESULTS.m
 - #120 Section B implementation ledger, regenerated in CI; records two discrepancies (comment placement above `Trace.pm16`; ∗9·501 and others named only in commit subjects or namespaces). CI success.
 - #121 ramified types preliminary specification in Research/M3 (9 axiom-free); reducibility not postulated.
 - memos/CL-022-methodological-memorandum.md drafted on this branch.
+- #122 (on #118): the Expands steps d01–d08 preserve truth when every existential disjunct of the source has a realized type; control shows d05 fails with no individuals. `expands_iff` uses the three permitted classical axioms.

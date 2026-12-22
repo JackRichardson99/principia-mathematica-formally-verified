@@ -21,7 +21,8 @@ Environment: cloud container; Lean 4.35.0 (commit eb6cafb7) from the GitHub rele
 | #118 5c86ce8 | `lake env lean Research/M2/Soundness.lean` | 6 declarations axiom-free; CI success |
 | #119 ef94226 | `lake env lean Research/M2/Alpha.lean` | 9 declarations axiom-free, no errors; CI success |
 | #120 dd5181b | `section_b_ledger.py` on SectionB output | 321 rows, 117 printed and axiom-free; CI regenerates and diffs; CI success |
-| #121 4543786 | `lake env lean Research/M3/RamifiedTypes.lean` | 9 declarations axiom-free, no errors |
+| #121 4543786 | `lake env lean Research/M3/RamifiedTypes.lean` | 9 declarations axiom-free, no errors; CI success |
+| #122 2af3917 | `lake env lean Research/M2/ExpandsSemantics.lean` | no errors; 4 declarations axiom-free; `expands_iff` uses propext, Classical.choice, Quot.sound |
 | #107 109d89a | M2 Binding.lean, SectionB.lean | 138 and 117 no-axiom lines; no errors |
 | S4+S2+S3 simulation (#82, #81, #84, #83→#106, #16, #43, #107 on main) | `bash verify.sh` | exit 0, including #81 and #84 checks |
 | #106 + #69 (#112) | `bash verify.sh` | exit 0 |

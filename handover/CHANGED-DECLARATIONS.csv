@@ -8,3 +8,4 @@ pr,file,declaration,kind,change
 #119,Research/M2/Alpha.lean,M2.Alpha and 9 theorems,modern metatheory,added
 #120,Research/M2/section-b-ledger.csv,(none; ledger only),implementation ledger,added
 #121,Research/M3/RamifiedTypes.lean,M3.RTy and 9 theorems,modern specification,added
+#122,Research/M2/ExpandsSemantics.lean,M2.ExpandsSemantics.*,modern semantics,added
