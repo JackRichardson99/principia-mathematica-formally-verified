@@ -51,8 +51,9 @@ A's steps through `RStep.base`. `RTrace` is the original `Trace` closed under
    - Why this order works and #135's did not: each existential must be
      witnessed by a universal bound outside it. The witness of `s` is `s′`, and
      the witness of `r″` is `r`. B's universal-first order puts `s′` before `s`
-     and `r` before `r″`. The original calculus, forced through ∗9·07 at the
-     inner pair, puts them the other way round.
+     and `r` before `r″`. In the prefix that #135 reaches in the original
+     calculus, no choice of witnesses gives a valid instance (`instance_invalid`
+     there); I have not traced which of these two constraints that prefix breaks.
 3. **The general route in B.** The seven moves of `chain921` are moves of B
    exactly when ψ has no quantifier and φ has no universal at its top level
    (`chain921_R`, with the prenex derivation `prenex921_R`). At the #135 bodies
