@@ -26,7 +26,7 @@ Run in this session's cloud container with Lean 4.35.0 (commit `eb6cafb7`) insta
 | prefix comparison from `verify.sh` | Challenge.lean and Solution.lean prefixes equal Calculus.lean. |
 | `python3 scripts/check_ledger.py` | `Numbered theorem targets: 189/189; controls: 2`, `Compared definitions: 6`. |
 | `python3 -m unittest discover -s Tests` | `Ran 16 tests … OK`. |
-| `bash verify.sh` | **Not completed locally.** It stops at `lake comparator`, which needs `bwrap` (bubblewrap). Installing it needs Jack's yes because `verify.sh` lists it. The comparator result for `main` rests on the GitHub run above. |
+| `bash verify.sh` | First run stopped at `lake comparator` (no bubblewrap). After Jack approved installing bubblewrap 0.9.0, it exited 0: con-ron accepted 694 declarations, Nanoda and the Lean kernel accepted the solution, and both changed-conclusion controls were rejected. |
 
 ### Limits of this baseline
 

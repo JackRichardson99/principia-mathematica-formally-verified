@@ -9,7 +9,8 @@ Jack's instructions of 22 December 2026: dedicated branches and draft PRs only; 
 ## Environment
 
 - Lean 4.35.0 (`eb6cafb7`), from the GitHub release archive, linked with `elan toolchain link` because `release.lean-lang.org` is refused by this session's network.
-- `bwrap` (bubblewrap) is not installed, so `lake comparator` and therefore `bash verify.sh` cannot complete locally. Comparator evidence comes from GitHub CI. Installing bubblewrap here awaits Jack's yes.
+- bubblewrap 0.9.0 installed with apt on 22 Dec after Jack's approval. `bwrap --ro-bind / / --unshare-all /bin/echo` ran, and `bash verify.sh` on `main` 18a14c9 exited 0 with the comparator's own sandbox: con-ron accepted 694 declarations, Nanoda and the Lean kernel accepted the solution ("Your solution is okay!"), and both changed-conclusion controls were rejected. No sandbox or comparator setting was changed.
+- en.wikisource.org is refused by this session's network, so page images and transcriptions there cannot be read here.
 
 ## Assignment log
 
@@ -19,22 +20,46 @@ Jack's instructions of 22 December 2026: dedicated branches and draft PRs only; 
 - Verification on `main`: `lake build` succeeded; `lake env lean Solution.lean` gave 197 no-axiom lines and 5 classical semantic results; `python3 scripts/check_ledger.py` reported 189/189 and 6 definitions; `python3 -m unittest discover -s Tests` ran 16 tests OK. `verify.sh` stopped at the comparator (no `bwrap`).
 - Findings that change later work: #84's role check fails against S1's eight new declarations; #83 and #20 give conflicting accounts of ∗3·3; `verification/section-a-controls` has no PR and conflicts with S4 and S2; #43's CI awaits maintainer approval; #10 is superseded except four documentation lines.
 
-### Assignment 2 · H2 calculus specification · in progress
+### Assignment 2 · H2 calculus specification · draft PR #109
 
-- Branch `audit/section-a-calculus-specification`, commit 6ff4b7b on 18a14c9. Adds `Tests/Lean/CalculusSpec.lean` and `scripts/check_calculus_spec.sh`.
-- Local run: `bash scripts/check_calculus_spec.sh` passed. The specification holds in Calculus, Challenge and Solution, and each of six built mutations of Calculus.lean (reversed implication, substitution ignoring σ, changed minor premise of mp, reassociated ∗1·5, an extra schema, an extra connective) fails with exactly one named error.
-- Open: wire into CI; human approval of the specification against Vol. I pp. 95–102.
+- Branch `audit/section-a-calculus-specification` (6ff4b7b, f8c887d, 35c8fbb) on 18a14c9. Adds `Tests/Lean/CalculusSpec.lean`, `scripts/check_calculus_spec.sh` and a CI step at the end of the workflow.
+- `bash scripts/check_calculus_spec.sh`: the specification holds in Calculus, Challenge and Solution; six built mutations each fail with one named error. `bash verify.sh` exit 0. CI success (runs 51086633227, 51086648842).
+- Open: human approval of the specification against Vol. I pp. 95–102; `holds` is not specified; no change record for altered primitives yet.
+
+### Assignment 3 · H1 residual, ∗3·1 and ∗3·11 · draft PR #110
+
+- Branch `audit/section-a-unexpanded-3-1` (8bd78c0). Adds `Tests/Lean/StatementForms.lean`, `scripts/check_statement_forms.sh`, CI step after verify.sh.
+- Both modules keep p.q on the printed side; three unfolded copies build and fail with one named error each. `bash verify.sh` exit 0; CI success (51086468220, 51086528279).
+- Comparator probe (disposable copy of `main`, ∗3·1 unfolded in Solution): `lake comparator` failed with "Challenge and solution theorem statement do not match: 'Principia.PM_3_1'". The comparator compares statements syntactically, so #110 adds the Challenge-side guard and a named test.
+
+### Assignment 4 · #84 role check against the M1-R stack · draft PR #111
+
+- Branch `integration/m1r-with-coverage-roles` = #69 tip 3aa5f1b + merge of #84 tip 2d703b8 + classification (4ff6736). Helpers: `middleFactors`, `exportEquiv`. Comparisons: `transp_shapes_ne`, `class_limits`, `scope_575`, `cross_554`, `cross_555`, `condition_571`. All eight axiom-free.
+- Role check passes. `verify.sh` then fails in #81's right-grouped ∗2·33 fixture: #50's ∗5·53 example (be47e22) relies on the left-grouped body and no longer type-checks (`Solution.lean:1906:2: Type mismatch`). Same failure in CI run 51086806134. Comparator passed before that point.
+- Open decision for Jack or Codex: restate #50's example literally, or count the downstream failure as detection in #81. Not changed by me.
+
+### Assignment 5 · ∗3·3 in #20 and #83 · draft PR #112
+
+- Both docstrings are accurate for their own proof terms: `main`/#83 apply ∗2·15 directly with the Id steps absorbed definitionally; #20 proves both Id steps by ∗2·08 and joins every step by Syll.
+- Branch `integration/s2-s1-exportation` = #106 tip + merge of #69 tip, resolving the conflict by keeping #20's term and #106's ∗3·27 comparison with a docstring that describes the kept term exactly. Metadata OK, `bash verify.sh` exit 0, CI run 51088251582 success (second run pending at the time of writing).
+- Historical evidence used: #20's reading of the p. 117 facsimile and VOLUME-I-TRACKER.md. I could not read p. 117 (Wikisource refused; the stored Gutenberg copy available here stops before p. 117). Needs a human reading.
+
+### Assignment 6 · 11 controls on the review branch · draft PR #113
+
+- Branch `audit/section-a-controls-carryover` (2cab064). Substitution and grouping controls in `Tests/Lean/SubstitutionControls.lean` (axiom-free in both modules, with new negative `sequentialSwapDiffers`); six metatheory statements fixed in `Tests/Lean/MetatheoryForms.lean` with a weakened `identityInterpretation` as negative twin. Challenge.lean and Solution.lean unchanged.
+- `bash verify.sh` exit 0; CI success (51088725135, 51088811190). Conflicts with #109 only at the end of the workflow file (keep both steps).
 
 ## Outstanding questions for Jack
 
-1. May I install bubblewrap in this cloud session so that `bash verify.sh`, including the comparator, runs locally?
-2. #43 (skishore23) needs a maintainer to approve its workflow run before CI evidence exists.
+1. Which CL assignment list is meant by CL-002, CL-003 and "the remaining CL assignments"? No file with CL numbers is in the repository, the shared project folder or the inputs copied from the Mac. I have treated Task 01 as CL-001 and worked through the numbered priorities in Jack's 22 Dec message instead.
+2. #111: how should the ∗5·53 example (#50) and #81's ∗2·33 fixture be reconciled?
+3. #43 (skishore23) still needs a maintainer to approve its workflow run. I have not approved or run it.
 
 ## Proposed Principia updates (not posted)
 
-- **Research notes:** none yet; a note on the baseline would only restate this file.
+- **Research notes:** a short note "Section A · What the comparator rejects" recording the 22 Dec probe (an unfolded ∗3·1 statement is rejected; a changed definition body is not, per #81), with the commands and revision.
 - **Exposition:** none.
 - **Paper:** none.
-- **Lean ledger:** none; no new verified declarations.
-- **Discussion:** whether the comparator compares theorem statements syntactically, which decides whether ∗3·1 and ∗3·11 keep their unexpanded form on the Solution side.
-- **Project status:** the page cites #96, #41 and #97 as the latest drafts; GitHub now reaches #106, #69 and #107. The formalization stage is blocked by the platform's Challenge.lean size limit, not by verification.
+- **Lean ledger:** none; no new verified declarations or historical credit.
+- **Discussion:** which ∗3·3 route to keep (direct ∗2·15 on `main`, or #20's explicit Id steps), pending a reading of p. 117; whether the ∗5·53 grouping example should depend on the body of ∗2·33.
+- **Project status:** the page cites #96, #41 and #97 as the latest drafts; GitHub now reaches #106, #69 and #107, plus #108–#113. The 11 controls it links on the review branch are now proposed in #113. The formalization stage is blocked by the platform's Challenge.lean size limit, not by verification.
