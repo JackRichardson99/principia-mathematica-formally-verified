@@ -30,3 +30,15 @@ The table uses #129's method: the forced prenex order followed by one instantiat
 ## Generalized contraction in the unchanged calculus
 
 At p = (x):(∃y).φ(x,y) one instantiation is blocked (#135 `chainC`). Route 6 is the open lead.
+
+## Correction (22 Dec 2026)
+
+> **Correction, 22 Dec 2026.** Applied after review by Codex. The text above is kept unchanged as the record. See #143 (the defect and the audit), #144 (supported soundness) and #145 (#137's recovery).
+>
+> - **Vacuous original theorems:** `uu_instance_not_derivable` and `eu_instance_not_derivable` are vacuous. They assume `StepsHold ctxO Nat`, which is false (#143).
+> - **Unaffected syntactic results:** The derivation of ∗9·21 for a universal and an existential body in the unchanged calculus is unaffected.
+> - **The semantic counterexample:** Full `Trace` is unsound under `evalF`: `SupS.trace_unsound` (#144) derives a formula that is false in a model of `ctxO`.
+> - **Recovered in the restricted sound calculi:** `uu_instance_not_derivableS` and `eu_instance_not_derivableS` (#145) state non-derivability in `TraceS`, from the existing countermodels.
+> - **Still open in the original calculi:** "Blocked" should read: every allowed instance has a countermodel. Non-derivability in the original `Trace` is not established.
+>
+> Results recovered in `TraceS` or `XTraceS` hold only in those restricted sound calculi. They do not establish non-derivability in the original `Trace` or the unrestricted `XTrace`.
