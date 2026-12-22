@@ -570,6 +570,48 @@ jobs:
           grep -Fx "'M2.SectionB.Guards.guard_function_types' does not depend on any axioms" "$RUNNER_TEMP/RegressionGuards.log"
           grep -Fx "'M2.SectionB.Guards.guard_taut_independent' depends on axioms: [propext]" "$RUNNER_TEMP/RegressionGuards.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/RegressionGuards.log"
+      - name: Check the generalized ∗9·11 calculus, contraction and Section A transport (CL-090, CL-092, CL-093)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Soundness ExpandsSemantics ExistentialImport TraceSoundness Obstruction921 ExtendedScope General921X GeneralExtraction GeneralizedContraction GeneralizedPrimitives SectionATransport IntegratedSoundness SoundnessDefect SupportedSoundness NonvacuityCertificates ContractionFree Star911 RegressionGuards; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/Generalized911.lean | tee "$RUNNER_TEMP/Generalized911.log"
+          test "$(grep -c '^#print axioms' Research/M2/Generalized911.lean)" -eq 12
+          grep -Fx "'M2.SectionB.G911X.GTrace.ofX' does not depend on any axioms" "$RUNNER_TEMP/Generalized911.log"
+          grep -Fx "'M2.SectionB.G911X.GTrace.ofTrace' does not depend on any axioms" "$RUNNER_TEMP/Generalized911.log"
+          grep -Fx "'M2.SectionB.G911X.of_stepsG' does not depend on any axioms" "$RUNNER_TEMP/Generalized911.log"
+          grep -Fx "'M2.SectionB.G911X.g911_obligation' does not depend on any axioms" "$RUNNER_TEMP/Generalized911.log"
+          grep -Fx "'M2.SectionB.G911X.con_univG' does not depend on any axioms" "$RUNNER_TEMP/Generalized911.log"
+          grep -Fx "'M2.SectionB.G911X.con_existG' does not depend on any axioms" "$RUNNER_TEMP/Generalized911.log"
+          grep -Fx "'M2.SectionB.G911X.con_generalG' does not depend on any axioms" "$RUNNER_TEMP/Generalized911.log"
+          grep -Fx "'M2.SectionB.G911X.con_allG' does not depend on any axioms" "$RUNNER_TEMP/Generalized911.log"
+          grep -Fx "'M2.SectionB.G911X.relative_discharged' does not depend on any axioms" "$RUNNER_TEMP/Generalized911.log"
+          grep -Fx "'M2.SectionB.G911X.transportG' does not depend on any axioms" "$RUNNER_TEMP/Generalized911.log"
+          grep -Fx "'M2.SectionB.G911X.transportC_in_G' does not depend on any axioms" "$RUNNER_TEMP/Generalized911.log"
+          grep -Fx "'M2.SectionB.G911X.transport_pm303' does not depend on any axioms" "$RUNNER_TEMP/Generalized911.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Generalized911.log"
+      - name: Check soundness and non-vacuity of generalized ∗9·11 (CL-091)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Soundness ExpandsSemantics ExistentialImport TraceSoundness Obstruction921 ExtendedScope General921X GeneralExtraction GeneralizedContraction GeneralizedPrimitives SectionATransport IntegratedSoundness SoundnessDefect SupportedSoundness NonvacuityCertificates ContractionFree Star911 RegressionGuards Generalized911; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/Generalized911Soundness.lean | tee "$RUNNER_TEMP/Generalized911Soundness.log"
+          test "$(grep -c '^#print axioms' Research/M2/Generalized911Soundness.lean)" -eq 8
+          grep -Fx "'M2.SectionB.G911S.GTraceS.toG' does not depend on any axioms" "$RUNNER_TEMP/Generalized911Soundness.log"
+          grep -Fx "'M2.SectionB.G911S.g911_valid' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/Generalized911Soundness.log"
+          grep -Fx "'M2.SectionB.G911S.gsoundS' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/Generalized911Soundness.log"
+          grep -Fx "'M2.SectionB.G911S.instN_derived' does not depend on any axioms" "$RUNNER_TEMP/Generalized911Soundness.log"
+          grep -Fx "'M2.SectionB.G911S.instM_derived' does not depend on any axioms" "$RUNNER_TEMP/Generalized911Soundness.log"
+          grep -Fx "'M2.SectionB.G911S.gsoundS_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/Generalized911Soundness.log"
+          grep -Fx "'M2.SectionB.G911S.ctxO_no_empty_model' does not depend on any axioms" "$RUNNER_TEMP/Generalized911Soundness.log"
+          grep -Fx "'M2.SectionB.G911S.unsound_still_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/Generalized911Soundness.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Generalized911Soundness.log"
       - name: Check soundness of the ∗9 proof trace
         run: |
           set -o pipefail
