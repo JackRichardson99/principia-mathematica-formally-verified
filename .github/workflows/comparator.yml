@@ -107,6 +107,18 @@ jobs:
                       Scope95.selective_sum Scope95.sum_routes; do
             grep -Fx "'M2.SectionB.$decl' does not depend on any axioms" "$RUNNER_TEMP/section-b.log"
           done
+      - name: Check the ∗9·51 to ∗9·521 traces
+        run: |
+          set -o pipefail
+          mkdir -p .lake/build/lib/lean/Research/M2
+          lake env lean -o .lake/build/lib/lean/Research/M2/Binding.olean Research/M2/Binding.lean > /dev/null
+          lake env lean -o .lake/build/lib/lean/Research/M2/SectionB.olean Research/M2/SectionB.lean > /dev/null
+          lake env lean Research/M2/Star951.lean | tee "$RUNNER_TEMP/star951.log"
+          test "$(grep -c '^#print axioms' Research/M2/Star951.lean)" -eq 5
+          for decl in fv_of occurs_of elem_atoms routes51 routes52; do
+            grep -Fx "'M2.SectionB.Star951.$decl' does not depend on any axioms" "$RUNNER_TEMP/star951.log"
+          done
+          ! grep -E "error|sorry" "$RUNNER_TEMP/star951.log"
       - name: Verify detachment and reject a changed conclusion
         run: bash verify.sh
       - name: Check the Bernays ∗1·5 research proof
