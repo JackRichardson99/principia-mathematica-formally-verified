@@ -184,6 +184,40 @@ jobs:
           grep -Fx "'M2.SectionB.Obs.contraction_instance_not_derivable' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/obstruction.log"
           grep -Fx "'M2.SectionB.Obs.taut_valid' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/obstruction.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/obstruction.log"
+      - name: Check the experimental extended ∗9·03–∗9·06 (investigation only)
+        run: |
+          set -o pipefail
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Soundness ExpandsSemantics ExistentialImport TraceSoundness Obstruction921; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/ExtendedScope.lean | tee "$RUNNER_TEMP/ExtendedScope.log"
+          test "$(grep -c '^#print axioms' Research/M2/ExtendedScope.lean)" -eq 9
+          grep -Fx "'M2.SectionB.XScope.embed' does not depend on any axioms" "$RUNNER_TEMP/ExtendedScope.log"
+          grep -Fx "'M2.SectionB.XScope.ext05_iff' does not depend on any axioms" "$RUNNER_TEMP/ExtendedScope.log"
+          grep -Fx "'M2.SectionB.XScope.xhead_kept' does not depend on any axioms" "$RUNNER_TEMP/ExtendedScope.log"
+          grep -Fx "'M2.SectionB.XScope.no_swap' does not depend on any axioms" "$RUNNER_TEMP/ExtendedScope.log"
+          grep -Fx "'M2.SectionB.XScope.ext05_empty' does not depend on any axioms" "$RUNNER_TEMP/ExtendedScope.log"
+          grep -Fx "'M2.SectionB.XScope.unlifted03_wrong' does not depend on any axioms" "$RUNNER_TEMP/ExtendedScope.log"
+          grep -Fx "'M2.SectionB.XScope.xsound' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/ExtendedScope.log"
+          grep -Fx "'M2.SectionB.XScope.ext03_iff' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/ExtendedScope.log"
+          grep -Fx "'M2.SectionB.XScope.xatstep_iff' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/ExtendedScope.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/ExtendedScope.log"
+      - name: Check ∗9·21 at the #135 bodies on the extended branch
+        run: |
+          set -o pipefail
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Soundness ExpandsSemantics ExistentialImport TraceSoundness Obstruction921 ExtendedScope; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/General921X.lean | tee "$RUNNER_TEMP/General921X.log"
+          test "$(grep -c '^#print axioms' Research/M2/General921X.lean)" -eq 5
+          grep -Fx "'M2.SectionB.XScope.chainX' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
+          grep -Fx "'M2.SectionB.XScope.PX_traced' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
+          grep -Fx "'M2.SectionB.XScope.pm921_example' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
+          grep -Fx "'M2.SectionB.XScope.d07_via' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
+          grep -Fx "'M2.SectionB.XScope.d08_via' does not depend on any axioms" "$RUNNER_TEMP/General921X.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/General921X.log"
       - name: Check soundness of the ∗9 proof trace
         run: |
           set -o pipefail
