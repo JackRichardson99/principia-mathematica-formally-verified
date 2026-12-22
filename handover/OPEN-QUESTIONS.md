@@ -1,0 +1,12 @@
+# Open questions · 22 December 2026
+
+1. ∗2·33: how to reconcile #81's right-grouped fixture with #50's ∗5·53 example (memo, four options). Reserved for Codex and Jack.
+2. ∗3·3: keep `main`'s direct ∗2·15 term or #20's explicit Id steps (#112)? Needs a reading of p. 117.
+3. ∗4·71: which projection is explicit on p. 126 (#83)?
+4. Approve the calculus specification (#109) against Vol. I pp. 95–102; should `holds` be specified too?
+5. Promote the #113 controls to comparator targets through a reviewed Challenge.lean migration?
+6. Should definitional-reading examples live in Solution.lean or in Tests/Lean?
+7. Does `DerivesF` (#116) correspond to PM's extension of the elementary primitives in ∗9?
+8. Is `ModelOf` in #118 (hypotheses true at every index environment) the intended reading of open assumptions?
+9. Where are the Muse archives (CL-011, CL-013) and the EHproves index (CL-012)?
+10. Can page images be supplied, or Wikisource allowed, for CL-008, CL-009, CL-020?

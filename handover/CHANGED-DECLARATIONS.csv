@@ -1,0 +1,7 @@
+pr,file,declaration,kind,change
+#113,Tests/Lean/SubstitutionControls.lean,PrincipiaControls.*,modern control,added (test file)
+#116,Research/M2/SectionABridge.lean,M2.SectionABridge.*,modern metatheory,added
+#117,Research/M2/Renaming.lean,M2.ren_ext/ren_id/ren_comp/ren_lift/ren_moves,modern metatheory,added
+#118,Research/M2/Soundness.lean,M2.Soundness.*,modern metatheory,added
+#112,Solution.lean,Principia.PM_3_3,numbered theorem,docstring only (conflict resolution); term from #20
+#111,verify.sh,role lists,verification script,eight declarations classified

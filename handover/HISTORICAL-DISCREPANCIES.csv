@@ -1,0 +1,5 @@
+entry,source,issue,status,evidence
+∗3·3,p. 117,main applies ∗2·15 directly; #20 makes both Id steps explicit,open: needs page reading,#112; #20 CHAPTER-3 note
+∗4·71,p. 126,which projection is explicit,open,#83
+∗2·73,lean_refs.py,textual scanner adds ∗2·02 via local name lift,tooling error (not historical),#115; fixed in #66
+42 theorems,PM-MATS deps_pm,at least one cited proposition unused in the Lean term,candidates for CL-008,#115 dependency-comparison.csv
