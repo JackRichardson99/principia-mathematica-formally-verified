@@ -169,11 +169,11 @@ jobs:
             lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
           done
           lake env lean Research/M2/TraceSoundness.lean | tee "$RUNNER_TEMP/trace-sound.log"
-          test "$(grep -c '^#print axioms' Research/M2/TraceSoundness.lean)" -eq 6
+          test "$(grep -c '^#print axioms' Research/M2/TraceSoundness.lean)" -eq 7
           for decl in open_reproduces instantiate_iff update_models g0_models; do
             grep -Fx "'M2.TraceSoundness.$decl' does not depend on any axioms" "$RUNNER_TEMP/trace-sound.log"
           done
-          for decl in sound_given_steps steps_can_fail; do
+          for decl in sound_given_steps steps_can_fail atstep_iff; do
             grep -Fx "'M2.TraceSoundness.$decl' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/trace-sound.log"
           done
           ! grep -E "error|sorry" "$RUNNER_TEMP/trace-sound.log"

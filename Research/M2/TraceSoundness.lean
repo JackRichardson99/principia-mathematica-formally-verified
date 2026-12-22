@@ -16,10 +16,16 @@ context `G` (`Models G σ`: each declared name realizes its type).
 * `steps_can_fail`: the provision is not vacuous. Over the empty domain a root
   ∗9·05 step is not an equivalence in a model of `G0` (#124's `d05_empty`).
 
-What is not proved: that every `AtStep` the ∗9 traces use is an equivalence.
-`bothExist` and steps under a negation need the existential type realized at
-the position where they act. The provision in `sound_given_steps` records exactly
-that remaining obligation. AI-drafted, pending review.
+* `atstep_iff`: every `AtStep` (all eight definitions, `bothUniv`, `bothExist`,
+  and the negation, disjunction and binder contexts) is an equivalence at every
+  environment when the existential binders of its source range over realized
+  types (`ExW`). Over a nonempty domain this covers every step of the ∗9 traces,
+  whose binders all range over individuals.
+
+What is not proved: a single theorem that tracks `ExW` through a whole
+derivation. Lean cannot define a derivation-indexed predicate on `Trace` by
+recursion, because `Trace` is a `Prop`. So the provision of `sound_given_steps`
+is discharged step by step with `atstep_iff`. AI-drafted, pending review.
 -/
 namespace M2.TraceSoundness
 open M2 M2.SectionB M2.TwoBinder M2.Soundness M2.ExpandsSemantics M2.ExistentialImport T F Q
@@ -122,6 +128,64 @@ theorem g0_models : Models G0 (yesE) := by
 theorem steps_can_fail : ¬ StepsHold G0 Empty := fun hs =>
   d05_empty (hs (AtStep.root (Expands.d05 (a := .ind) (p := q0) (r := q0) True.intro)) yesE g0_models yesE)
 
+/-! ### Discharging the provision where existential types are realized -/
+
+/-- Every existential binder of the formula ranges over a realized type. -/
+def ExW : F → Prop
+  | .atom _ => True
+  | .neg p => ExW p
+  | .disj p r => ExW p ∧ ExW r
+  | .bind .univ _ p => ExW p
+  | .bind .exist a p => Witnessed (α := α) a ∧ ExW p
+
+/-- Each `AtStep` is an equivalence at every environment when the existential
+    binders of its source range over realized types. -/
+theorem atstep_iff {u w : F} (e : AtStep u w) (h : ExW (α := α) u) :
+    ∀ (σ ρ : Nat → Val α), evalF σ u ρ ↔ evalF σ w ρ := by
+  induction e with
+  | root d =>
+    intro σ ρ
+    cases d with
+    | d01 => exact d01_iff σ ρ _ _
+    | d02 => exact d02_iff σ ρ _ _
+    | d03 hr => exact d03_iff σ ρ _ _ _ hr
+    | d04 hr => exact d04_iff σ ρ _ _ _ hr
+    | d05 hr => exact (d05_exact σ ρ _ _ _ hr).mpr (.inl h.1.1)
+    | d06 hr => exact (d06_exact σ ρ _ _ _ hr).mpr (.inl h.2.1)
+    | d07 => exact (d07_exact σ ρ _ _ _ _).mpr (.inl h.2.1)
+    | d08 => exact (d08_exact σ ρ _ _ _ _).mpr (.inl h.1.1)
+  | @bothUniv a b u w =>
+    intro σ ρ
+    show (∀ v, Realizes a v → evalF σ u (consV v ρ)) ∨ evalF σ (.bind univ b w) ρ ↔
+      ∀ v, Realizes a v → (evalF σ u (consV v ρ) ∨ evalF σ (shift (.bind univ b w)) (consV v ρ))
+    constructor
+    · intro x v hv
+      exact x.elim (fun l => .inl (l v hv)) (fun r => .inr ((shift_iff σ ρ v _).mpr r))
+    · intro x
+      by_cases r : evalF σ (.bind univ b w) ρ
+      · exact .inr r
+      · exact .inl fun v hv => (x v hv).resolve_right fun s => r ((shift_iff σ ρ v _).mp s)
+  | @bothExist a b u w =>
+    intro σ ρ
+    show (∃ v, Realizes a v ∧ evalF σ u (consV v ρ)) ∨ evalF σ (.bind exist b w) ρ ↔
+      ∃ v, Realizes a v ∧ (evalF σ u (consV v ρ) ∨ evalF σ (shift (.bind exist b w)) (consV v ρ))
+    obtain ⟨v0, h0⟩ := h.1.1
+    constructor
+    · intro x
+      rcases x with ⟨v, hv, l⟩ | r
+      · exact ⟨v, hv, .inl l⟩
+      · exact ⟨v0, h0, .inr ((shift_iff σ ρ v0 _).mpr r)⟩
+    · intro ⟨v, hv, y⟩
+      exact y.elim (fun l => .inl ⟨v, hv, l⟩) (fun r => .inr ((shift_iff σ ρ v _).mp r))
+  | negative _ ih => exact fun σ ρ => not_congr (ih h σ ρ)
+  | left _ ih => exact fun σ ρ => or_congr (ih h.1 σ ρ) .rfl
+  | right _ ih => exact fun σ ρ => or_congr .rfl (ih h.2 σ ρ)
+  | @binder u w q k _ ih =>
+    intro σ ρ
+    cases q with
+    | univ => exact forall_congr' fun v => imp_congr_right fun _ => ih h σ _
+    | exist => exact exists_congr fun v => and_congr_right fun _ => ih h.2 σ _
+
 end M2.TraceSoundness
 
 #print axioms M2.TraceSoundness.open_reproduces
@@ -130,3 +194,4 @@ end M2.TraceSoundness
 #print axioms M2.TraceSoundness.sound_given_steps
 #print axioms M2.TraceSoundness.g0_models
 #print axioms M2.TraceSoundness.steps_can_fail
+#print axioms M2.TraceSoundness.atstep_iff
