@@ -328,10 +328,15 @@ theorem Principia.PM_2_37 (p q r : Formula) :
   have h := Derives.mp (PM_2_06 _ _ (disj p r)) (Derives.perm q p)
   exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (Derives.sum p q r)
 
+/-- Vol. I, ∗2·38, p. 110. PM gives no demonstration; it says the proof is exactly analogous
+    to that of ∗2·36. As there: Sum, then Perm on the consequent by Syll, here also Perm
+    on the antecedent by Syll. -/
 theorem Principia.PM_2_38 (p q r : Formula) :
     Derives (imp (imp q r) (imp (disj q p) (disj r p))) := by
-  have h := Derives.mp (PM_2_06 _ _ (disj r p)) (Derives.perm q p)
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (PM_2_36 p q r)
+  have h₁ := Derives.mp (PM_2_05 (disj p q) _ _) (Derives.perm p r)
+  have h₂ := Derives.mp (PM_2_06 _ _ (disj r p)) (Derives.perm q p)
+  have h := Derives.mp (Derives.mp (PM_2_05 _ _ _) h₁) (Derives.sum p q r)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h₂) h
 
 theorem Principia.PM_2_4 (p q : Formula) :
     Derives (imp (disj p (disj p q)) (disj p q)) :=
@@ -960,9 +965,9 @@ theorem Principia.PM_4_15 (p q r : Formula) :
       (syll (mpr_of (PM_4_14 q p (neg r)))
         (impCongr (PM_3_22 p q) (PM_2_08 (neg r)))))
 
-/-- Vol. I, ∗4·2, p. 122. ∗2·08 twice, combined as in ∗3·2. -/
+/-- Vol. I, ∗4·2, p. 122. [Id.∗3·2]: ∗3·2 applied to ∗2·08 twice. -/
 theorem Principia.PM_4_2 (p : Formula) : Derives (PM_4_01 p p) :=
-  eqv (PM_2_08 p) (PM_2_08 p)
+  Derives.mp (Derives.mp (PM_3_2 (imp p p) (imp p p)) (PM_2_08 p)) (PM_2_08 p)
 
 /-- Vol. I, ∗4·21, p. 122. ∗3·22 each way. -/
 theorem Principia.PM_4_21 (p q : Formula) :
