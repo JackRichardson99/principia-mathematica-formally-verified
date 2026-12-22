@@ -27,9 +27,11 @@ All open, all draft, none merged. Head commits and CI read from the GitHub API a
 | #128 | `research/cl-036-star9-501` | 2869791 | `research/m2-simultaneous-diagnostics` | success | Name ∗9·501 (CL-036) |
 | #129 | `research/cl-038-star9-3` | ef33c98 | `research/m2-simultaneous-diagnostics` | success | ∗9·3 without its conditional premise (CL-038) |
 | #130 | `research/cl-039-star9-51-52` | a532536 | `research/m2-simultaneous-diagnostics` | success | ∗9·51 to ∗9·521 (CL-039) |
-| #131 | `research/cl-040-trace-soundness` | 80419d5 | `research/cl-025-existential-import` | pending | Soundness of the ∗9 proof trace (CL-040) |
-| #132 | `research/cl-052-star9-31-scope` | 50e4260 | `research/cl-040-trace-soundness` | pending | Experimental: ∗9·31 on one extended ∗9·03 case (CL-052) |
+| #131 | `research/cl-040-trace-soundness` | 80419d5 | `research/cl-025-existential-import` | success | Soundness of the ∗9 proof trace (CL-040) |
+| #132 | `research/cl-052-star9-31-scope` | 50e4260 | `research/cl-040-trace-soundness` | success | Experimental: ∗9·31 on one extended ∗9·03 case (CL-052) |
+| #133 | `research/cl-035-binding-examples` | 2ac9f40 | `research/m2-simultaneous-diagnostics` | success | Printed binding conventions (CL-035) |
+| #134 | `research/cl-041-conservativity` | 20c407f | `research/cl-040-trace-soundness` | success | Section A embedded in Trace (CL-041) |
 
-Stacking: #123 → #111 → `review/section-a-544-projection` (S1, #69). #125 → `review/section-a-544-projection` (S1, #69). #126, #127 and #131 → #124. #132 → #131. #128, #129 and #130 → #107. #124 → #122 → #118 → `research/m2-simultaneous-diagnostics` (#107). #116, #117, #119, #120 and #121 are each directly on #107. #112 is on `review/section-a-337-lines` (S2, #106). The rest are on `main`.
+Stacking: #123 → #111 → `review/section-a-544-projection` (S1, #69). #125 → `review/section-a-544-projection` (S1, #69). #126, #127 and #131 → #124. #132 and #134 → #131. #128, #129, #130 and #133 → #107. #124 → #122 → #118 → `research/m2-simultaneous-diagnostics` (#107). #116, #117, #119, #120 and #121 are each directly on #107. #112 is on `review/section-a-337-lines` (S2, #106). The rest are on `main`.
 
 #111 stays red on purpose: it holds the original ∗2·33 failing evidence. #123 is its resolution and is green.

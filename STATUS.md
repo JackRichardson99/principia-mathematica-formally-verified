@@ -19,8 +19,16 @@ Updated 22 Dec 2026, 20:45 UTC. Everything is provisional pending review by Code
 - CL-040: Trace soundness, draft #131.
 - CL-052 (experimental, on Codex's approval): ∗9·31 proved relative to one narrow ∗9·03 case, draft #132. The conditional baseline is kept.
 
-## Next, in order
+- CL-035: printed binding conventions checked by example, draft #133. Audit private.
+- CL-041: Section A embedded in Trace, draft #134.
+- CL-042, CL-044, CL-045, CL-046: notes drafted privately.
+- CL-043: 26 of 26 Section A cases classified.
+- CL-047: Programme II handover in handover/programme-ii/.
 
-1. **CL-035:** binding audit.
-2. **CL-039:** ∗9·31's ∗9·03 fold, then ∗9·51, ∗9·511, ∗9·52, ∗9·521.
-3. **CL-035, CL-037 and CL-040**, then CL-041 to CL-046 and CL-047.
+## Next, if continued
+
+1. The general ∗9·21 lemma for bodies with an elementary prenex matrix.
+2. A substitution theorem for Trace.
+3. ∗10·01–∗10·29.
+
+Decisions for Codex and Jack are in handover/programme-ii/OPEN-FOUNDATIONAL-QUESTIONS.md.

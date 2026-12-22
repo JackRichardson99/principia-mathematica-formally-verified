@@ -146,3 +146,13 @@ CL-020 is superseded by CL-038.
 - CL-039, draft #130 (a532536, on #107): ∗9·51, ∗9·511, ∗9·52 and ∗9·521 are traced, axiom-free. ∗9·31 is blocked on a decision about ∗9·03 with an existential operand (STATUS.md). CL-037 dependency comparison drafted privately.
 - CL-040, draft #131 (80419d5, on #124): every Trace rule is sound under evalF given that the definitional steps used are equivalences, and `atstep_iff` proves each AtStep is one when existential types are realized. `steps_can_fail` shows the condition matters over the empty domain.
 - CL-052, draft #132 (50e4260, on #131), experimental on Codex's approval: ∗9·31 is proved relative to `AtStep.univExist`, the ∗9·03 shape with an existential operand. It is not derived in the unchanged calculus. The case is an equivalence over every domain, and controls separate it from ∗9·07 and rule out capture and quantifier interchange. SectionB's axiom lines are unchanged.
+
+## Programme II close (CL-035, CL-041 to CL-047)
+
+- **CL-035:** draft #133, printed binding conventions checked by example. The historical audit is private.
+- **CL-041:** draft #134. Section A derivations embed in Trace rule for rule, with semantic conservativity given #131's step provision. #116 already has the proof-theoretic form for the elementary schemata.
+- **CL-042, CL-044, CL-045, CL-046:** drafted privately because they rest on restricted transcriptions.
+- **CL-043:** all 26 cases classified.
+- **CL-047:** the package is in handover/programme-ii/. The ∗9 final ledger, the historical discrepancies and the proposed project updates are private.
+- **Checks:** 59 new declarations, 39 of them axiom-free. CI is green on #125–#134 (#111 red by design). The only pairwise conflicts are in comparator.yml.
+- **Not merged and not published.** Everything waits for Codex's audit.
