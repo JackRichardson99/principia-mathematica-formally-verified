@@ -7,11 +7,13 @@
 
 *A critical edition of Alfred North Whitehead and Bertrand Russell’s* Principia Mathematica *in Lean 4*
 
-[Research project](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed) &nbsp; · &nbsp; [Proposition ledger](ledger/ledger-m1.csv) &nbsp; · &nbsp; [Research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) &nbsp; · &nbsp; [Roadmap](ROADMAP.md) &nbsp; · &nbsp; [Contribute](CONTRIBUTING.md)
+[Research project](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed) &nbsp; · &nbsp; [Volume I tracker](VOLUME-I-TRACKER.md) &nbsp; · &nbsp; [Proposition ledger](ledger/ledger-m1.csv) &nbsp; · &nbsp; [Research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) &nbsp; · &nbsp; [Roadmap](ROADMAP.md) &nbsp; · &nbsp; [Contribute](CONTRIBUTING.md)
 
 </div>
 
 ---
+
+> **Review update · 18 December 2026** — [PR #13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13) includes the ∗3 pilot and all 122 entries beyond ∗2. The [candidate passed CI for 189/189](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50407403189). The [review queue](VOLUME-I-TRACKER.md#review-queue) lists 24 reconstructions and 13 variants. The progress and next steps below describe the merged branch.
 
 **Can we reconstruct the arguments of *Principia Mathematica* using the rules Whitehead and Russell gave their readers?** This project follows the first edition page by page. For every numbered item, the aim is to connect the printed text to a precise statement, a record of its dependencies and a proof that another reader can check.
 
