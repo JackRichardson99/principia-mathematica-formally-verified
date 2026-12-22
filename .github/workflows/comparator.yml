@@ -205,6 +205,22 @@ jobs:
           grep -Fx "'M2.SectionB.Restricted.eu_instance_invalid' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/restricted.log"
           grep -Fx "'M2.SectionB.Restricted.eu_instance_not_derivable' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/restricted.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/restricted.log"
+      - name: Check the recovery of the #137 results in the supported sub-calculus (CL-085)
+        run: |
+          set -o pipefail
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Soundness ExpandsSemantics ExistentialImport TraceSoundness Obstruction921 Restricted921; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/Recover137.lean | tee "$RUNNER_TEMP/Recover137.log"
+          test "$(grep -c '^#print axioms' Research/M2/Recover137.lean)" -eq 6
+          grep -Fx "'M2.SectionB.Recover137.witnessed_sup' does not depend on any axioms" "$RUNNER_TEMP/Recover137.log"
+          grep -Fx "'M2.SectionB.Recover137.exw_of_exS' does not depend on any axioms" "$RUNNER_TEMP/Recover137.log"
+          grep -Fx "'M2.SectionB.Recover137.TraceS.toTrace' does not depend on any axioms" "$RUNNER_TEMP/Recover137.log"
+          grep -Fx "'M2.SectionB.Recover137.soundS' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/Recover137.log"
+          grep -Fx "'M2.SectionB.Recover137.uu_instance_not_derivableS' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/Recover137.log"
+          grep -Fx "'M2.SectionB.Recover137.eu_instance_not_derivableS' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/Recover137.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Recover137.log"
       - name: Check soundness of the ∗9 proof trace
         run: |
           set -o pipefail
