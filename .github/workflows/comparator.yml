@@ -342,6 +342,52 @@ jobs:
           grep -Fx "'M2.SectionB.Transport.pm208_quantified' does not depend on any axioms" "$RUNNER_TEMP/SectionATransport.log"
           grep -Fx "'M2.SectionB.Transport.pm205_quantified' does not depend on any axioms" "$RUNNER_TEMP/SectionATransport.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/SectionATransport.log"
+      - name: Check localized soundness and the side-condition evidence (CL-078)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Soundness ExpandsSemantics ExistentialImport TraceSoundness Obstruction921 ExtendedScope General921X GeneralExtraction GeneralizedContraction GeneralizedPrimitives SectionATransport; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/IntegratedSoundness.lean | tee "$RUNNER_TEMP/IntegratedSoundness.log"
+          test "$(grep -c '^#print axioms' Research/M2/IntegratedSoundness.lean)" -eq 12
+          grep -Fx "'M2.SectionB.ISound.stepsHold_ctxO_false' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/IntegratedSoundness.log"
+          grep -Fx "'M2.SectionB.ISound.xstepsHold_ctxO_false' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/IntegratedSoundness.log"
+          grep -Fx "'M2.SectionB.ISound.exw_of_exInd' does not depend on any axioms" "$RUNNER_TEMP/IntegratedSoundness.log"
+          grep -Fx "'M2.SectionB.ISound.xatstep_ind' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/IntegratedSoundness.log"
+          grep -Fx "'M2.SectionB.ISound.ext03_empty_ok' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/IntegratedSoundness.log"
+          grep -Fx "'M2.SectionB.ISound.pm921_valid' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/IntegratedSoundness.log"
+          grep -Fx "'M2.SectionB.ISound.con_valid' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/IntegratedSoundness.log"
+          grep -Fx "'M2.SectionB.ISound.pm921_valid_empty' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/IntegratedSoundness.log"
+          grep -Fx "'M2.SectionB.ISound.id_generalT' does not depend on any axioms" "$RUNNER_TEMP/IntegratedSoundness.log"
+          grep -Fx "'M2.SectionB.ISound.trace_empty' does not depend on any axioms" "$RUNNER_TEMP/IntegratedSoundness.log"
+          grep -Fx "'M2.SectionB.ISound.xtrace_empty' does not depend on any axioms" "$RUNNER_TEMP/IntegratedSoundness.log"
+          grep -Fx "'M2.SectionB.ISound.pm921_needs_names' does not depend on any axioms" "$RUNNER_TEMP/IntegratedSoundness.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/IntegratedSoundness.log"
+      - name: Check the soundness defect regression (CL-081)
+        run: |
+          set -o pipefail
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Soundness ExpandsSemantics ExistentialImport TraceSoundness Obstruction921 ExtendedScope; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/SoundnessDefect.lean | tee "$RUNNER_TEMP/SoundnessDefect.log"
+          test "$(grep -c '^#print axioms' Research/M2/SoundnessDefect.lean)" -eq 13
+          grep -Fx "'M2.SectionB.Defect.em0_true' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/SoundnessDefect.log"
+          grep -Fx "'M2.SectionB.Defect.bad_step' does not depend on any axioms" "$RUNNER_TEMP/SoundnessDefect.log"
+          grep -Fx "'M2.SectionB.Defect.bad_step_fails' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/SoundnessDefect.log"
+          grep -Fx "'M2.SectionB.Defect.stepsHold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/SoundnessDefect.log"
+          grep -Fx "'M2.SectionB.Defect.xstepsHold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/SoundnessDefect.log"
+          grep -Fx "'M2.SectionB.Defect.sound_given_steps_vacuous' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/SoundnessDefect.log"
+          grep -Fx "'M2.SectionB.Defect.xsound_vacuous' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/SoundnessDefect.log"
+          grep -Fx "'M2.SectionB.Defect.empty_ctx_model' does not depend on any axioms" "$RUNNER_TEMP/SoundnessDefect.log"
+          grep -Fx "'M2.SectionB.Defect.impossible_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/SoundnessDefect.log"
+          grep -Fx "'M2.SectionB.Defect.ctxF_no_model' does not depend on any axioms" "$RUNNER_TEMP/SoundnessDefect.log"
+          grep -Fx "'M2.SectionB.Defect.unsatisfiable_context' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/SoundnessDefect.log"
+          grep -Fx "'M2.SectionB.Defect.ctxI_no_model_empty' does not depend on any axioms" "$RUNNER_TEMP/SoundnessDefect.log"
+          grep -Fx "'M2.SectionB.Defect.empty_domain_vacuous' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/SoundnessDefect.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/SoundnessDefect.log"
       - name: Check soundness of the ∗9 proof trace
         run: |
           set -o pipefail
