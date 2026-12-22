@@ -162,3 +162,12 @@ CL-020 is superseded by CL-038.
 - **CL-053:** draft #135, with the forced prenex chain, the countermodel to every single instantiation, conditional non-derivability of those instances, and semantic validity. The four kinds of claim are kept apart.
 - **CL-056 test case:** contraction at (x):(∃y).φ(x,y) is blocked in the same way.
 - **CL-054:** GENERALIZED-PROPOSITIONAL-CALCULUS.md. The base step already needs ∗9·31 (#132), and repeating the printed proofs needs ∗9·03–∗9·06 with compound operands. Waiting on a decision about an extended scope convention.
+
+## CL-061 to CL-069 (22 Dec, both routes authorized)
+
+- **CL-061:** the scope of the obstruction is recorded on #135. No impossibility result is claimed.
+- **CL-062 to CL-064, CL-066:** #136, experimental. ∗9·03–∗9·06 for any operand live in a separate relation, sound in the same domains as d03–d06. ∗9·21 is derived at the (∃,∃) and (∀,∀) bodies, with no axioms. Conservativity is open.
+- **CL-065:** #137. In the unchanged calculus ∗9·21 is derived for (∀,∃) bodies. (∀,∀) and (∃,∀) are blocked as in #135.
+- **CL-067:** private. 1910 p. 134 restricts p and q to elementary propositions, and p. 135 rejects mathematical induction for the extension. The notes on #132 and #135 were corrected to match.
+- **CL-068:** not started. Its condition, a general ∗9·21, is not met.
+- **CL-069:** handover/programme-iii/DUAL-CALCULUS-COMPARISON.md.

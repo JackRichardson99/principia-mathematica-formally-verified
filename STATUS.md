@@ -28,6 +28,8 @@ Updated 22 Dec 2026, 20:45 UTC. Everything is provisional pending review by Code
 - CL-053: the ∗9·21 obstruction is formalized in draft #135, together with the same obstruction for contraction (CL-056 test case).
 - CL-054: specification in #135. Repeating the printed proofs needs ∗9·03–∗9·06 with compound operands. Decision needed.
 
+- CL-061 to CL-069: both routes investigated. In the extended branch (#136, experimental) ∗9·21 is derived at two body pairs that are blocked in the unchanged calculus. In the unchanged calculus (#137) ∗9·21 is derived for a universal and an existential body. The comparison is in handover/programme-iii/DUAL-CALCULUS-COMPARISON.md.
+
 ## Next, if continued
 
 1. The general ∗9·21 lemma for bodies with an elementary prenex matrix.
