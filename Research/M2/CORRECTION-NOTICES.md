@@ -1,6 +1,12 @@
 # Correction notices for the soundness defect (CL-082)
 
-These are prepared, not applied. The original PR descriptions and documents
+**Applied 22 Dec 2026** on Jack's and Codex's decision: each affected PR
+description and document now carries a dated correction, extended to name
+#144 and #145 and to separate vacuous theorems, unaffected syntactic results,
+the semantic counterexample, recovered results and open questions. The
+wording below is the version prepared before review, kept as the record.
+
+These were prepared, not applied, when first written. The original PR descriptions and documents
 are left as they were, as the record of the defect. Each notice is meant to
 be added beneath the original text, not to replace it, once Jack and Codex
 decide. See `SOUNDNESS-DEFECT-REPORT.md` and `SOUNDNESS-DEPENDENCY-AUDIT.csv`.
