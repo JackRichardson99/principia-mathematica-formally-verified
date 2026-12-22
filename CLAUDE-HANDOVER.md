@@ -49,9 +49,20 @@ Jack's instructions of 22 December 2026: dedicated branches and draft PRs only; 
 - Branch `audit/section-a-controls-carryover` (2cab064). Substitution and grouping controls in `Tests/Lean/SubstitutionControls.lean` (axiom-free in both modules, with new negative `sequentialSwapDiffers`); six metatheory statements fixed in `Tests/Lean/MetatheoryForms.lean` with a weakened `identityInterpretation` as negative twin. Challenge.lean and Solution.lean unchanged.
 - `bash verify.sh` exit 0; CI success (51088725135, 51088811190). Conflicts with #109 only at the end of the workflow file (keep both steps).
 
+### Register and CL-006 memo · 22 Dec
+
+- Jack supplied the 24-item CL register (from Codex). Added CLAUDE-RESEARCH-PROGRAMME.md and CLAUDE-TASK-REGISTER.csv on this branch (dbcab89).
+- memos/CL-006-grouping33-fixture-conflict.md: #81's right-grouped ∗2·33 fixture requires a buildable Solution; #50's ∗5·53 example depends on the left-grouped body by design. Four options compared; option A (move the example to a test file) tested on a scratch copy of 4ff6736 only: verify.sh exit 0 and the relocated example still fails on a right-grouped ∗2·33. Decision reserved for Codex and Jack. Failing log kept in the shared folder (SHA-256 031e38d4…afbeb48).
+
+### CL-005 · Negative tests · draft PR #114
+
+- Branch `audit/cl-005-negative-tests` (9c5ada9). `scripts/check_negative_tests.sh` with `Tests/Lean/NegativeTestPrelude.lean`; CI step at the end of the workflow.
+- On a disposable copy of `main`, `Derives.taut` misspelled inside the negative test at Solution.lean line 91 still built. The checker rejects it ("Unknown constant").
+- Results: 4/4 negatives on `main`, 7/7 on #69, 9/9 on #106 fail with a type mismatch. `bash verify.sh` exit 0.
+
 ## Outstanding questions for Jack
 
-1. Which CL assignment list is meant by CL-002, CL-003 and "the remaining CL assignments"? No file with CL numbers is in the repository, the shared project folder or the inputs copied from the Mac. I have treated Task 01 as CL-001 and worked through the numbered priorities in Jack's 22 Dec message instead.
+1. Answered 22 Dec: the CL register came from Codex and is now in CLAUDE-RESEARCH-PROGRAMME.md.
 2. #111: how should the ∗5·53 example (#50) and #81's ∗2·33 fixture be reconciled?
 3. #43 (skishore23) still needs a maintainer to approve its workflow run. I have not approved or run it.
 
