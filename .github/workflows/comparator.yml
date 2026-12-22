@@ -120,3 +120,16 @@ jobs:
           for decl in "${decls[@]}"; do
             grep -F "'$decl' does not depend on any axioms" <<< "$audit"
           done
+      - name: Check the Section A bridge into the M2 formula language
+        run: |
+          set -o pipefail
+          lake build Calculus
+          mkdir -p .lake/build/lib/lean/Research/M2
+          lake env lean -o .lake/build/lib/lean/Research/M2/Binding.olean Research/M2/Binding.lean > /dev/null
+          lake env lean -o .lake/build/lib/lean/Research/M2/SectionB.olean Research/M2/SectionB.lean > /dev/null
+          lake env lean Research/M2/SectionABridge.lean | tee "$RUNNER_TEMP/bridge.log"
+          mapfile -t decls < <(sed -n 's/^#print axioms //p' Research/M2/SectionABridge.lean)
+          test "${#decls[@]}" -eq 9
+          for decl in "${decls[@]}"; do
+            grep -Fx "'$decl' does not depend on any axioms" "$RUNNER_TEMP/bridge.log"
+          done
