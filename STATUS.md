@@ -25,6 +25,9 @@ Updated 22 Dec 2026, 20:45 UTC. Everything is provisional pending review by Code
 - CL-043: 26 of 26 Section A cases classified.
 - CL-047: Programme II handover in handover/programme-ii/.
 
+- CL-053: the ∗9·21 obstruction is formalized in draft #135, together with the same obstruction for contraction (CL-056 test case).
+- CL-054: specification in #135. Repeating the printed proofs needs ∗9·03–∗9·06 with compound operands. Decision needed.
+
 ## Next, if continued
 
 1. The general ∗9·21 lemma for bodies with an elementary prenex matrix.

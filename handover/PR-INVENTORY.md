@@ -31,7 +31,8 @@ All open, all draft, none merged. Head commits and CI read from the GitHub API a
 | #132 | `research/cl-052-star9-31-scope` | 50e4260 | `research/cl-040-trace-soundness` | success | Experimental: ∗9·31 on one extended ∗9·03 case (CL-052) |
 | #133 | `research/cl-035-binding-examples` | 2ac9f40 | `research/m2-simultaneous-diagnostics` | success | Printed binding conventions (CL-035) |
 | #134 | `research/cl-041-conservativity` | 20c407f | `research/cl-040-trace-soundness` | success | Section A embedded in Trace (CL-041) |
+| #135 | `research/cl-053-star921-obstruction` | 376572f | `research/cl-040-trace-soundness` | pending | ∗9·21 obstruction and the CL-054 specification (CL-053, CL-054) |
 
-Stacking: #123 → #111 → `review/section-a-544-projection` (S1, #69). #125 → `review/section-a-544-projection` (S1, #69). #126, #127 and #131 → #124. #132 and #134 → #131. #128, #129, #130 and #133 → #107. #124 → #122 → #118 → `research/m2-simultaneous-diagnostics` (#107). #116, #117, #119, #120 and #121 are each directly on #107. #112 is on `review/section-a-337-lines` (S2, #106). The rest are on `main`.
+Stacking: #123 → #111 → `review/section-a-544-projection` (S1, #69). #125 → `review/section-a-544-projection` (S1, #69). #126, #127 and #131 → #124. #132, #134 and #135 → #131. #128, #129, #130 and #133 → #107. #124 → #122 → #118 → `research/m2-simultaneous-diagnostics` (#107). #116, #117, #119, #120 and #121 are each directly on #107. #112 is on `review/section-a-337-lines` (S2, #106). The rest are on `main`.
 
 #111 stays red on purpose: it holds the original ∗2·33 failing evidence. #123 is its resolution and is green.

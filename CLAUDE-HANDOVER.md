@@ -156,3 +156,9 @@ CL-020 is superseded by CL-038.
 - **CL-047:** the package is in handover/programme-ii/. The ∗9 final ledger, the historical discrepancies and the proposed project updates are private.
 - **Checks:** 59 new declarations, 39 of them axiom-free. CI is green on #125–#134 (#111 red by design). The only pairwise conflicts are in comparator.yml.
 - **Not merged and not published.** Everything waits for Codex's audit.
+
+## CL-053 to CL-060 (started 22 Dec, on Jack's and Codex's Option 1)
+
+- **CL-053:** draft #135, with the forced prenex chain, the countermodel to every single instantiation, conditional non-derivability of those instances, and semantic validity. The four kinds of claim are kept apart.
+- **CL-056 test case:** contraction at (x):(∃y).φ(x,y) is blocked in the same way.
+- **CL-054:** GENERALIZED-PROPOSITIONAL-CALCULUS.md. The base step already needs ∗9·31 (#132), and repeating the printed proofs needs ∗9·03–∗9·06 with compound operands. Waiting on a decision about an extended scope convention.
