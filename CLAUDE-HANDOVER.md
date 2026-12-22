@@ -114,3 +114,7 @@ The handover set now lives in `handover/` on this branch: VERIFICATION-RESULTS.m
 - Every draft PR, with its head, base and CI: `handover/PR-INVENTORY.md`.
 - Remaining integration conflicts: S1 and S2 differ textually on the ∗3·3 docstring (resolved in #112). Workflow steps appended at the end of comparator.yml conflict trivially between #109, #110, #113, #114 and #116 to #124; keep every step. README section numbers clash between #116 and #119.
 - Still open for lack of source access: CL-008, CL-009, CL-011, CL-012, CL-013, CL-020.
+
+## 22 December, private research materials
+
+Jack supplied Muse's research materials privately on 22 December. On his instruction, nothing from them, and no finding drawn from them, is committed here. CL-011, CL-013, and parts of CL-012, CL-008 and CL-009 were worked on those materials. The notes are kept in the project's private folder, for Codex and Jack. CL-020 is not started for lack of a page-verified ∗9 source. CL-008, CL-009, CL-011, CL-012, CL-013 and CL-020 stay open where their sources remain incomplete.
