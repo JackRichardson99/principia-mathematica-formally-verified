@@ -40,3 +40,17 @@ So Option 2 cannot start from a contraction proved by the same method. A quantif
 ## Consequence for the general theorem
 
 The general ∗9·21 cannot come from "prenex, then instantiate once". It needs either a ∗1·2 analogue at quantified propositions, so that two instances can be combined (Option 2), or a route that does not prenex the whole formula (Option 1, CL-054 and CL-055).
+
+## Scope of the obstruction (CL-061)
+
+This branch is the fixed baseline for the unchanged calculus: `SectionB`, `Trace` and `AtStep` exactly as in #131, plus the obstruction file. Every verification control from #107 to #131 is kept.
+
+| Claim | Status here |
+|---|---|
+| #129's substitution strategy fails for these bodies | Proved for the forced prenex form `P`: every single instantiation with y ≠ y₁ has a countermodel. That `P` is the only prenex form reachable is not proved. |
+| A particular induction construction fails | Shown only for the construction that repeats the printed ∗9·4–∗9·52 proofs with compound operands: it needs ∗9·03–∗9·06 steps that the calculus lacks (GENERALIZED-PROPOSITIONAL-CALCULUS.md §5). That is pen-and-paper, not a Lean theorem. |
+| Definitional equivalence fails | Only `P ≠ needed` (`prenex_differs`). No claim that the two are inequivalent under the definitions. |
+| Non-derivability in the calculus | Proved only for the matrix instances, and only given #131's step provision. Non-derivability of the ∗9·21 instance and of the contraction instance is NOT claimed. |
+| Semantic invalidity | None. Both instances are valid in every model (`mono_valid`, `taut_valid`). |
+
+No general impossibility result is claimed.
