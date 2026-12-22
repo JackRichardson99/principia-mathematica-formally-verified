@@ -5,3 +5,4 @@ pr,file,declaration,kind,change
 #118,Research/M2/Soundness.lean,M2.Soundness.*,modern metatheory,added
 #112,Solution.lean,Principia.PM_3_3,numbered theorem,docstring only (conflict resolution); term from #20
 #111,verify.sh,role lists,verification script,eight declarations classified
+#119,Research/M2/Alpha.lean,M2.Alpha and 9 theorems,modern metatheory,added

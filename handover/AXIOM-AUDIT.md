@@ -8,6 +8,7 @@ Every declaration added by Claude's PRs reports `does not depend on any axioms` 
 | #116 | Research/M2/SectionABridge.lean | embed_imp, embed_injective, embed_subst, embed_ready, derives_embed, retract_embed, derives_retract, conservative, reaches_quantified | none |
 | #117 | Research/M2/Renaming.lean | ren_ext, ren_id, ren_comp, ren_lift, ren_moves | none |
 | #118 | Research/M2/Soundness.lean | act_agree, applyF_iff, generalize_iff, unused_iff, sound, pm913_needs_independence | none |
+| #119 | Research/M2/Alpha.lean | env_idx, var_iff, alpha_iff, alpha_refl, alpha_symm, alpha_trans, namedSub_alpha, capture_not_alpha, free_bound_not_alpha | none |
 | #111 | (classification only) | middleFactors, exportEquiv, transp_shapes_ne, class_limits, scope_575, cross_554, cross_555, condition_571 (existing M1-R declarations) | none |
 
 Existing baseline: on `main`, the 191 comparator targets, `instantiate` and five definitions are axiom-free; `bridge`, `sound`, `identityInterpretation`, `consistent`, `not_derives_var` use propext, Classical.choice and Quot.sound. The comparator's permitted list remains exactly these three; no PR widens it. Two early drafts of #116 used `propext` (simp) and `sorryAx` (a failed proof); both were rewritten before committing, and no committed file contains `sorry` or `admit`.

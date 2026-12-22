@@ -19,6 +19,7 @@ Environment: cloud container; Lean 4.35.0 (commit eb6cafb7) from the GitHub rele
 | #116 d52d6f8 | `lake env lean Research/M2/SectionABridge.lean` | 9 declarations axiom-free; M2 Python tests OK; CI success |
 | #117 ed8894f | `lake env lean Research/M2/Renaming.lean` | 5 declarations axiom-free; CI success |
 | #118 5c86ce8 | `lake env lean Research/M2/Soundness.lean` | 6 declarations axiom-free; CI success |
+| #119 ef94226 | `lake env lean Research/M2/Alpha.lean` | 9 declarations axiom-free, no errors; CI pending at time of writing |
 | #107 109d89a | M2 Binding.lean, SectionB.lean | 138 and 117 no-axiom lines; no errors |
 | S4+S2+S3 simulation (#82, #81, #84, #83→#106, #16, #43, #107 on main) | `bash verify.sh` | exit 0, including #81 and #84 checks |
 | #106 + #69 (#112) | `bash verify.sh` | exit 0 |
