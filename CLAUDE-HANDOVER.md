@@ -71,6 +71,10 @@ Jack's instructions of 22 December 2026: dedicated branches and draft PRs only; 
 - M2 had no reference to Calculus.lean. `Research/M2/SectionABridge.lean` (d52d6f8): `embed` injective, `embed_imp`, `embed_subst` (with `substAtoms` shifting under binders), `embed_ready`, `derives_embed`, `conservative` (`DerivesF (embed p) ↔ Derives p` via a retraction), control `reaches_quantified`. Nine declarations, axiom-free; CI step added.
 - Coverage of CL-015 to CL-017 by existing M2 theorems recorded in the register. Gaps: renaming identity, a general lifting lemma, explicit alpha-equivalence on named syntax, an interpretation of `SectionB.F` and soundness of `Assert`.
 
+### CL-016 · Renaming laws · draft PR #117 (stacked on #107)
+
+- `Research/M2/Renaming.lean` (ed8894f): `ren_ext`, `ren_id`, `ren_comp`, `ren_lift`, control `ren_moves`; axiom-free; CI step (conflicts with #116 only at the workflow's end).
+
 ## Outstanding questions for Jack
 
 1. Answered 22 Dec: the CL register came from Codex and is now in CLAUDE-RESEARCH-PROGRAMME.md.
