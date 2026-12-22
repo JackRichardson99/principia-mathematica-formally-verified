@@ -13,7 +13,12 @@ AI-drafted, pending review by Codex. Pen-and-paper analysis, except where a Lean
 
 After ∗9·63 the text says that "by merely repeating the proofs" any other proposition in the primitives can be replaced at the same time. It then says that, "by mere repetition of the proofs", ∗1–∗5 hold for propositions with any number of apparent variables.
 
-That is iteration described informally. The text states no induction principle over propositions, and PM's own mathematical induction (∗89–∗90 in Vol. I) is a different thing. Any induction below is a modern metatheoretic reconstruction in Lean. It is not an argument inside the object calculus, and it is not attributed to the authors.
+Two more passages bear on this. Both were read from the 1910 page images.
+
+- **p. 134:** in ∗9, p and q stand for elementary propositions. "By mere repetition of the analogous process", analogous ideas and propositions "can be defined and proved for propositions of any order".
+- **p. 135:** the authors say that ∗9 proves that if the analogues of the ∗1 primitives hold for propositions with n apparent variables, they hold for n + 1. They add that mathematical induction may not be used to infer the result for any number of apparent variables: induction "is not yet applicable". Instead the result holds for "any assigned number of apparent variables—say ten—by ten applications of the same proof", step by step.
+
+So the authors state the step from n to n + 1, measured by the number of apparent variables, and they reject the use of induction to pass to every n. An induction proved in Lean is a modern metatheorem. It is not the authors' argument, and it goes beyond what they claim. Their own claim corresponds, at most, to a family of separate derivations, one for each assigned n. PM's mathematical induction (∗89–∗90) is not involved.
 
 ## 2. Admissible propositions
 
@@ -24,6 +29,7 @@ These are Ready M2 formulas under simple types (CL-042). In ∗9 the quantifiers
 | Measure | Supports the argument? |
 |---|---|
 | Structural size of the formula | No. The definitional steps do not preserve structure, and the printed proofs go through instances that are not subformulas. |
+| Number of apparent variables (the authors' own measure, p. 135) | The authors state the step n to n + 1 in this measure. See §5 for what that step needs in M2. |
 | Binder count of one argument | It is the measure for the replaced argument in step 1 above: S(…, Qx.Φx, …) comes from S(…, Φz, …). But step 3 needs ∗9·21 or ∗9·22 at a body that contains every other argument. |
 | Total binder count over the arguments | Step 1 lowers it. Step 3 needs monotonicity at bodies of the same total. |
 | Type level | Not relevant inside ∗9: every apparent variable is an individual. It matters from ∗10·5 and ∗12 on (CL-042). |
