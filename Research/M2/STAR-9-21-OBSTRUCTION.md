@@ -54,3 +54,15 @@ This branch is the fixed baseline for the unchanged calculus: `SectionB`, `Trace
 | Semantic invalidity | None. Both instances are valid in every model (`mono_valid`, `taut_valid`). |
 
 No general impossibility result is claimed.
+
+## Correction (22 Dec 2026)
+
+> **Correction, 22 Dec 2026.** Applied after review by Codex. The text above is kept unchanged as the record. See #143 (the defect and the audit), #144 (supported soundness) and #145 (#137's recovery).
+>
+> - **Vacuous original theorems:** `instance_not_derivable` and `contraction_instance_not_derivable` are vacuous. They assume `StepsHold ctxO Nat`, which is false (`ISound.stepsHold_ctxO_false`, #143).
+> - **Unaffected syntactic results:** The forced prenex chains and the other derivation results are unaffected.
+> - **The semantic counterexample:** Full `Trace` is unsound under `evalF`: `SupS.trace_unsound` (#144) derives a formula that is false in a model of `ctxO`.
+> - **Recovered in the restricted sound calculi:** `instance_not_derivableS` and `contraction_instance_not_derivableS` (#144) state non-derivability in `TraceS`, from the same countermodels. The countermodels (`instance_invalid`, `contraction_instance_invalid`) and the validity results stand.
+> - **Still open in the original calculi:** Non-derivability of these instances in the original `Trace` is not established. The statement that the #129 strategy fails therefore rests on the invalidity of its instances, not on a non-derivability proof in `Trace`.
+>
+> Results recovered in `TraceS` or `XTraceS` hold only in those restricted sound calculi. They do not establish non-derivability in the original `Trace` or the unrestricted `XTrace`.
