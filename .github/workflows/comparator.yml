@@ -120,3 +120,14 @@ jobs:
           for decl in "${decls[@]}"; do
             grep -F "'$decl' does not depend on any axioms" <<< "$audit"
           done
+      - name: Check the ramified type specification
+        run: |
+          set -o pipefail
+          mkdir -p .lake/build/lib/lean/Research/M2
+          lake env lean -o .lake/build/lib/lean/Research/M2/Binding.olean Research/M2/Binding.lean > /dev/null
+          lake env lean Research/M3/RamifiedTypes.lean | tee "$RUNNER_TEMP/ramified.log"
+          mapfile -t decls < <(sed -n 's/^#print axioms //p' Research/M3/RamifiedTypes.lean)
+          test "${#decls[@]}" -eq 9
+          for decl in "${decls[@]}"; do
+            grep -Fx "'$decl' does not depend on any axioms" "$RUNNER_TEMP/ramified.log"
+          done
