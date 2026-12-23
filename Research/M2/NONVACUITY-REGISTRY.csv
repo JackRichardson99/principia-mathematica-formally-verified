@@ -19,3 +19,6 @@ Principia.NoTaut.M6.N2.sound,Research/M2/ContractionMatrix6.lean,certified,Princ
 Principia.NoTaut.M6.N3.sound,Research/M2/ContractionMatrix6.lean,certified,Principia.NoTaut.M6.N3.needs_taut_5_35
 Principia.NoTaut.M6.N4.sound,Research/M2/ContractionMatrix6.lean,certified,Principia.NoTaut.M6.N4.needs_taut_5_501
 M2.SectionB.Recover137.soundS,Research/M2/Recover137.lean,certified,M2.SectionB.Recover137.uu_instance_not_derivableS
+M2.SectionB.Typed.tsound,Research/M2/TypedSemantics.lean,certified,M2.SectionB.Typed.tsound_hypothesis_satisfiable
+M2.SectionB.Typed.txsound,Research/M2/TypedSemantics.lean,certified,M2.SectionB.Typed.tsound_hypothesis_satisfiable
+M2.SectionB.Typed.tgsound,Research/M2/TypedSemantics.lean,certified,M2.SectionB.Typed.tsound_hypothesis_satisfiable
