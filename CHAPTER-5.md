@@ -28,7 +28,7 @@ The rules of [CHAPTER-4.md](CHAPTER-4.md) are reused. ∗5 adds six, again prove
 
 ## How to read the classifications
 
-The categories and the meaning of **cited** are those of [CHAPTER-4.md](CHAPTER-4.md). **Variant** marks a proof that uses an equivalent form of a printed citation: in ∗5·42 and ∗5·6, Exp and Imp (∗3·3, ∗3·31) stand in for ∗4·87, which combines them. **Reconstruction** marks a different route. ∗5 has more of these than ∗4, 8 of 38. The printed proofs of ∗5 often cite a chain of ∗4 equivalences or an earlier ∗5 result, where the Lean proof argues under a hypothesis directly. These routes remain to be checked against the scans.
+The categories and the meaning of **cited** are those of [CHAPTER-4.md](CHAPTER-4.md). **Variant** marks a proof that uses an equivalent form of a printed citation: in ∗5·42 and ∗5·6, Exp and Imp (∗3·3, ∗3·31) stand in for ∗4·87, which combines them. **Reconstruction** marks a different route. ∗5 has more of these than ∗4, 7 of 38. The printed proofs of ∗5 often cite a chain of ∗4 equivalences or an earlier ∗5 result, where the Lean proof argues under a hypothesis directly. These routes remain to be checked against the scans.
 
 ## Proposition register
 
@@ -41,7 +41,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗5·12 | 129 |  | `⊢: p⊃q .∨. p⊃∼q` | ∗2·51, ∗2·54 | ∗2·51, ∗2·54 | Cited |
 | ∗5·13 | 129 |  | `⊢: p⊃q .∨. q⊃p` | ∗2·521, ∗2·54 | ∗2·521 | Expanded (∗2·54 turns ∗2·521 into the disjunction) |
 | ∗5·14 | 129 |  | `⊢: p⊃q .∨. q⊃r` | ∗2·02, ∗2·05, ∗2·16, ∗2·21, ∗2·54 | ∗2·02, ∗2·03, ∗2·21 | Variant (Transp in the form ∗2·16, not ∗2·03) |
-| ∗5·15 | 129 |  | `⊢: p≡q .∨. p≡∼q` | ∗1·6, ∗2·05, ∗2·38, ∗2·54, ∗3·03, ∗3·26, ∗3·27, ∗3·44, ∗4·12, ∗4·51, ∗4·61, ∗5·1 | ∗2·54, ∗4·12, ∗4·41, ∗4·61, ∗5·1 | Reconstruction (cases by ∗3·44, not distribution by ∗4·41) |
+| ∗5·15 | 129 |  | `⊢: p≡q .∨. p≡∼q` | ∗1·4, ∗2·05, ∗2·54, ∗3·03, ∗3·26, ∗3·27, ∗4·12, ∗4·41, ∗4·61, ∗5·1 | ∗2·54, ∗4·12, ∗4·41, ∗4·61, ∗5·1 | Expanded (Perm aligns both lines for ∗4·41 and restores the conclusion) |
 | ∗5·16 | 129 |  | `⊢. ∼(p≡q . p≡∼q)` | ∗2·05, ∗2·65, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗4·82, ∗4·83 | ∗2·01, ∗2·04, ∗2·05, ∗2·08, ∗3·26, ∗3·27, ∗3·3, ∗4·51, ∗4·65, ∗4·82 | Reconstruction (∗4·82, ∗4·83 and ∗2·65, not ∗4·51 and ∗4·65) |
 | ∗5·17 | 129 |  | `⊢: p∨q . ∼(p.q) .≡. p≡∼q` | ∗3·03, ∗3·26, ∗4·12, ∗4·21, ∗4·22, ∗4·31, ∗4·38, ∗4·63, ∗4·64 | ∗2·03, ∗4·21, ∗4·38, ∗4·63, ∗4·64 | Expanded (∗4·31 supplied in line 1, Transp read as ∗4·12) |
 | ∗5·18 | 130 |  | `⊢: p≡q .≡. ∼(p≡∼q)` | ∗3·03, ∗3·26, ∗5·15, ∗5·16, ∗5·17 | ∗5·15, ∗5·16, ∗5·17 | Cited |
@@ -75,7 +75,9 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗5·74 | 131 |  | `⊢:. p .⊃. q≡r :≡: p⊃q .≡. p⊃r` | ∗3·03, ∗3·26, ∗4·21, ∗4·22, ∗4·38, ∗4·76, ∗5·41 | ∗4·22, ∗4·38, ∗4·76, ∗5·41 | Cited |
 | ∗5·75 | 131 |  | `⊢:. r⊃∼q : p .≡. q∨r :⊃: p.∼q .≡. r` | ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗4·77, ∗5·6 | ∗2·04, ∗3·26, ∗3·27, ∗4·77, ∗5·6 | Reconstruction (four printed steps using ∗5·6 and ∗4·77, resolving Comp as ∗3·43 where the index lists ∗2·04) |
 
-**Summary.** 13 cited, 12 expanded, 5 variant, 8 reconstruction.
+**Summary.** 13 cited, 13 expanded, 5 variant, 7 reconstruction.
+
+**∗5·15 on [p. 129](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/151).** Write E for p ≡ ∼q. Lines (1) and (2) give (p ⊃ q) ∨ E and (q ⊃ p) ∨ E. Only line (2) requires ∗4·12. The printed last step cites ∗4·41, whose common disjunct is on the left. Lean supplies two permutations before applying its reverse implication, then one more to put p ≡ q first. This expansion preserves both numbered lines.
 
 **∗5·17 on [p. 129](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/151).** Line (1) needs p∨q ≡ (∼q ⊃ p). Reversing ∗4·64 at q,p gives q∨p on the left, so Lean supplies ∗4·31. In line (2), put M = p.q and X = (p ⊃ ∼q). Reverse ∗4·63 to get M ≡ ∼X. [∗4·12](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/144) gives X ≡ ∼M, which reverses to the printed ∼M ≡ X. This reading of Transp is provisional. ∗4·38 pairs the two lines and ∗4·21 reverses the inner equivalence.
 
@@ -91,7 +93,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 
 ## Follow-up
 
-- [ ] Collate pp. 128–131 of the 1910 edition and the matching pages of the second edition, starting with the eight reconstructions.
+- [ ] Collate pp. 128–131 of the 1910 edition and the matching pages of the second edition, starting with the seven reconstructions.
 - [ ] Reconstruct the printed routes, which run through ∗4·74, ∗4·77, ∗4·87 and earlier ∗5 results.
 - [ ] Independent review. The chapter is tracked in [issue #7](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/7).
 
