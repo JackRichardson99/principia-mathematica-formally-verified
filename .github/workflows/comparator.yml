@@ -63,6 +63,26 @@ jobs:
           grep -Fx "'Principia.SectionAStar33.line5_not_2_16' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star33.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Star33.log"
           python3 scripts/dependency_layers.py 3.3 | grep -Fx "  direct : ∗2·04 ∗2·05 ∗2·08 ∗2·15 ∗2·17"
+      - name: Check the ∗3·37 Transp reading (CL-136, CL-146)
+        run: |
+          set -o pipefail
+          lake build Solution
+          lake env lean Research/SectionA/Star337Dependencies.lean | tee "$RUNNER_TEMP/Star337.log"
+          test "$(grep -c '^#print axioms' Research/SectionA/Star337Dependencies.lean)" -eq 12
+          grep -Fx "'Principia.SectionAStar337.t03_ne_t15' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star337.log"
+          grep -Fx "'Principia.SectionAStar337.t03_ne_t16' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star337.log"
+          grep -Fx "'Principia.SectionAStar337.t03_ne_t17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star337.log"
+          grep -Fx "'Principia.SectionAStar337.t15_ne_t16' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star337.log"
+          grep -Fx "'Principia.SectionAStar337.t15_ne_t17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star337.log"
+          grep -Fx "'Principia.SectionAStar337.t16_ne_t17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star337.log"
+          grep -Fx "'Principia.SectionAStar337.line337_is_2_16' does not depend on any axioms" "$RUNNER_TEMP/Star337.log"
+          grep -Fx "'Principia.SectionAStar337.line337_by_2_16' does not depend on any axioms" "$RUNNER_TEMP/Star337.log"
+          grep -Fx "'Principia.SectionAStar337.line337_not_2_03' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star337.log"
+          grep -Fx "'Principia.SectionAStar337.line337_not_2_15' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star337.log"
+          grep -Fx "'Principia.SectionAStar337.line337_not_2_17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star337.log"
+          grep -Fx "'Principia.SectionAStar337.star337_unchanged' does not depend on any axioms" "$RUNNER_TEMP/Star337.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Star337.log"
+          python3 -m unittest Tests.test_star337_correction
       - name: Check the calculus against its proposed specification
         run: bash scripts/check_calculus_spec.sh
       - name: Check the unexpanded statements of ∗3·1 and ∗3·11
