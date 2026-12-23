@@ -127,6 +127,7 @@ jobs:
           done
       - name: Check soundness of the M2 assertion rules
       - name: Check the M2 renaming laws
+      - name: Check the ramified type specification
         run: |
           set -o pipefail
           mkdir -p .lake/build/lib/lean/Research/M2
@@ -1040,4 +1041,9 @@ jobs:
           test "${#decls[@]}" -eq 5
           for decl in "${decls[@]}"; do
             grep -Fx "'$decl' does not depend on any axioms" "$RUNNER_TEMP/renaming.log"
+          lake env lean Research/M3/RamifiedTypes.lean | tee "$RUNNER_TEMP/ramified.log"
+          mapfile -t decls < <(sed -n 's/^#print axioms //p' Research/M3/RamifiedTypes.lean)
+          test "${#decls[@]}" -eq 9
+          for decl in "${decls[@]}"; do
+            grep -Fx "'$decl' does not depend on any axioms" "$RUNNER_TEMP/ramified.log"
           done
