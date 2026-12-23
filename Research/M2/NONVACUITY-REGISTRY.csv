@@ -1,0 +1,5 @@
+declaration,file,status,evidence
+M2.Soundness.sound,Research/M2/Soundness.lean,certified,M2.SectionB.QGuards.guard_sound_assert
+M2.TraceSoundness.sound_given_steps,Research/M2/TraceSoundness.lean,vacuous,SOUNDNESS-DEPENDENCY-AUDIT.csv
+M2.SectionB.QDefect.sound_given_steps_vacuous,Research/M2/StepsHoldDefect.lean,control,states the vacuity
+M2.SectionB.Recover137.soundS,Research/M2/Recover137.lean,certified,M2.SectionB.QGuards.guard_recover_soundS_applied
