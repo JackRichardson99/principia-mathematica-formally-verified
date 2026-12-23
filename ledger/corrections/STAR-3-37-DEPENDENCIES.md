@@ -57,6 +57,16 @@ On #159 the same correction was made at `77f0a27` with the evidence in
 `CitationFamilies.lean` and `DEPENDENCY-REGISTER.md`. Only the part that bears
 on ∗3·37 is carried here; the Syll results and the register are not.
 
+## Related records (CL-161, Decision 8)
+
+Codex and Jack adopted `ledger/corrections/DEPENDENCY-REGISTER.md` as the
+canonical consolidated reference for Section A dependency corrections, to take
+effect when #159 and the research branches meet. That register is on #159
+(`integration/cl-114-section-a-reconciliation`) and not yet on this branch.
+This file stays the detailed, case-specific record for ∗3·37; the register's
+∗3·37 row points here. The CL-147 cases are recorded in
+`CL-147-DEPENDENCY-INVESTIGATION.md` until the register absorbs them.
+
 ## Commands
 
 ```
