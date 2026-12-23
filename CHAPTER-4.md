@@ -20,6 +20,7 @@ All 58 theorem entries of ∗4 (pp. 120–127) now have Lean derivations in the 
 | `lift` | from a, infer h ⊃ a | ∗2·02 |
 | `comp` | from h ⊃ a and h ⊃ b, infer h ⊃ a.b | ∗3·03 and ∗3·43 |
 | `fact` | from a ⊃ c and b ⊃ d, infer a.b ⊃ c.d | ∗3·03 and ∗3·47 |
+| `middleFactors` | regroup (a.b).(c.d) as (a.c).(b.d) | ∗4·32, ∗3·22, Id, `fact`, `syll`, `mp_of`, `mpr_of` |
 | `eqv` | from a ⊃ b and b ⊃ a, infer a ≡ b | ∗3·03 and ∗4·01 |
 | `mp_of`, `mpr_of`, `mpe` | read a ≡ b as a ⊃ b or b ⊃ a; detach | ∗3·26, ∗3·27 |
 | `impCongr`, `disjCongr` | replace the parts of an implication or a disjunction | ∗2·05, ∗2·06, ∗2·38 and Sum |
@@ -54,8 +55,8 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·33 | 123 |  | `⊢: (p∨q)∨r .≡. p∨(q∨r)` | ∗2·31, ∗2·32, ∗3·03 | ∗2·31, ∗2·32 | Cited |
 | ∗4·36 | 124 |  | `⊢:. p≡q .⊃: p.r .≡. q.r` | ∗3·03, ∗3·45, ∗3·47 | ∗3·45, ∗3·47 | Cited |
 | ∗4·37 | 124 |  | `⊢:. p≡q .⊃: p∨r .≡. q∨r` | ∗2·38, ∗3·03, ∗3·47 | ∗1·6, ∗3·47 | Variant (Sum in the form ∗2·38) |
-| ∗4·38 | 124 |  | `⊢:. p≡r . q≡s .⊃: p.q .≡. r.s` | ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗3·47 | ∗3·22, ∗3·47, ∗4·32 | Reconstruction (Simp, Comp and ∗3·47 directly, not ∗4·32) |
-| ∗4·39 | 124 |  | `⊢:. p≡r . q≡s .⊃: p∨q .≡. r∨s` | ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗3·48 | ∗3·22, ∗3·47, ∗3·48, ∗4·32 | Reconstruction (Simp, Comp and ∗3·48 directly, not ∗4·32) |
+| ∗4·38 | 124 |  | `⊢:. p≡r . q≡s .⊃: p.q .≡. r.s` | ∗2·05, ∗2·08, ∗3·03, ∗3·22, ∗3·26, ∗3·27, ∗3·47, ∗4·32 | ∗3·22, ∗3·47, ∗4·32 | Expanded (Id and Fact lift the middle exchange) |
+| ∗4·39 | 124 |  | `⊢:. p≡r . q≡s .⊃: p∨q .≡. r∨s` | ∗2·05, ∗2·08, ∗3·03, ∗3·22, ∗3·26, ∗3·27, ∗3·47, ∗3·48, ∗4·32 | ∗3·22, ∗3·47, ∗3·48, ∗4·32 | Expanded (Id and Fact lift the middle exchange) |
 | ∗4·4 | 124 |  | `⊢:. p . q∨r .≡: p.q .∨. p.r` | ∗1·3, ∗2·05, ∗2·2, ∗3·03, ∗3·2, ∗3·26, ∗3·27, ∗3·31, ∗3·43, ∗3·44, ∗3·48 | ∗3·2, ∗3·26, ∗3·27, ∗3·31, ∗3·43, ∗3·44, ∗3·48 | Expanded (adds ∗2·2 and Add for the converse) |
 | ∗4·41 | 124 |  | `⊢: p∨.q.r :≡. p∨q . p∨r` | ∗1·6, ∗2·05, ∗2·53, ∗2·54, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗3·47 | ∗1·6, ∗2·53, ∗2·54, ∗3·26, ∗3·27, ∗3·43, ∗3·47 | Cited |
 | ∗4·42 | 124 |  | `⊢:. p .≡: p.q .∨. p.∼q` | ∗2·05, ∗2·11, ∗3·03, ∗3·21, ∗3·26, ∗3·44, ∗4·4 | ∗2·11, ∗3·21, ∗3·26, ∗4·22, ∗4·4 | Expanded (∗3·44 for the converse; Syll for ∗4·22) |
@@ -96,7 +97,9 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·86 | 127 |  | `⊢:. p≡q .⊃: p≡r .≡. q≡r` | ∗2·05, ∗3·03, ∗3·26, ∗3·3, ∗3·43, ∗4·21, ∗4·22 | ∗4·21, ∗4·22 | Cited |
 | ∗4·87 | 127 |  | `⊢:. p.q .⊃. r :≡: p .⊃. q⊃r :≡: q .⊃. p⊃r :≡: q.p .⊃. r` | ∗2·04, ∗3·03, ∗3·3, ∗3·31 | ∗2·04, ∗3·3, ∗3·31 | Cited |
 
-**Summary.** 43 cited, 10 expanded, 1 variant, 4 reconstruction.
+**Summary.** 43 cited, 12 expanded, 1 variant, 2 reconstructions.
+
+**∗4·38–39.** [Page 124](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/146) gives citation lists. The following grouping is a reconstruction of the omitted steps. Set a = p⊃r, b = r⊃p, c = q⊃s and d = s⊃q. Reassociate (a.b).(c.d) to ((a.b).c).d, exchange b and c inside the first triple, and reassociate to (a.c).(b.d). Id holds a and d fixed at different depths. The final application of `fact` combines two instances of ∗3·47 or two of ∗3·48. The latter also uses ∗3·47 through `fact`.
 
 **∗4·72.** On [p. 126](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/148), let M = ∼q.∼p. The first two steps give ∼q ≡ M inside the chain. Lean turns this into M ≡ ∼q by ∗4·21 before using ∗4·12 backwards to obtain q ≡ ∼M. The last two replacements keep q fixed. ∗4·57 with q, p gives q∨p, so ∗4·31 is still necessary. The local rule `underQ` derives replacement in both directions from ∗3·21 and ∗4·22.
 
@@ -108,7 +111,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 
 ## Follow-up
 
-- [ ] Collate pp. 122–127 of the 1910 edition and pp. 117–122 of the second edition, where the numbered entries stand, starting with the four reconstructions.
+- [ ] Collate pp. 122–127 of the 1910 edition and pp. 117–122 of the second edition, where the numbered entries stand, starting with the two reconstructions.
 - [ ] Independently check the [p. 127](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/149) grouping in ∗4·78 and the paired uses of ∗2·15 in ∗4·79. With a = ∼p, the middle interchange rewrites q∨(a∨r) as a∨(q∨r) inside a larger disjunction. Lean uses ∗4·33 in both directions and commutes the outer operands to apply ∗4·37 on the left. In ∗4·79, put d = ∼q∨∼r. The two instances of ∗2·15 give both implications between (∼p ⊃ d) and (∼d ⊃ p).
 - [ ] Independent review. The chapter is tracked in [issue #6](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/6).
 
