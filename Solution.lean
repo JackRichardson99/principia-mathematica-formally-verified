@@ -1462,18 +1462,28 @@ theorem Principia.PM_5_15 (p q : Formula) :
   have dist := Derives.mp (mpr_of (PM_4_41 e (imp p q) (imp q p))) pair
   exact Derives.mp (Derives.perm e (PM_4_01 p q)) dist
 
-/-- Vol. I, ∗5·16, p. 129. Under the hypothesis, ∗4·82 gives ¬p and ∗4·83 gives p;
-    ∗2·65 concludes. -/
+/-- Vol. I, ∗5·16, p. 129. The shared hypothesis of (1)–(3) contains
+    only the forward implication of the second equivalence. -/
 theorem Principia.PM_5_16 (p q : Formula) :
     Derives (neg (PM_3_01 (PM_4_01 p q) (PM_4_01 p (neg q)))) := by
-  let x := PM_3_01 (PM_4_01 p q) (PM_4_01 p (neg q))
-  have xpq : Derives (imp x (imp p q)) := syll (PM_3_26 _ _) (PM_3_26 _ _)
-  have xqp : Derives (imp x (imp q p)) := syll (PM_3_26 _ _) (PM_3_27 _ _)
-  have xpnq : Derives (imp x (imp p (neg q))) := syll (PM_3_27 _ _) (PM_3_26 _ _)
-  have xnqp : Derives (imp x (imp (neg q) p)) := syll (PM_3_27 _ _) (PM_3_27 _ _)
-  have xnp := syll (comp xpq xpnq) (mp_of (PM_4_82 p q))
-  have xp := syll (comp xqp xnqp) (mp_of (PM_4_83 q p))
-  exact Derives.mp (Derives.mp (PM_2_65 x p) xp) xnp
+  let e := PM_4_01 p q
+  let a := imp p (neg q)
+  let b := imp (neg q) p
+  let h := PM_3_01 e a
+  have line1 : Derives (imp h (neg p)) :=
+    syll (fact (PM_3_26 (imp p q) (imp q p)) (PM_2_08 a)) (mp_of (PM_4_82 p q))
+  have line2 : Derives (imp h (neg q)) :=
+    syll (fact (PM_3_27 (imp p q) (imp q p)) (PM_2_08 a))
+      (syll (PM_3_33 q p (neg q)) (PM_2_01 q))
+  -- The printed product is ∼p.∼q, but ∗4·65 at q,p takes ∼q.∼p.
+  have line3 : Derives (imp h (neg b)) :=
+    syll (comp line1 line2) (syll (PM_3_22 (neg p) (neg q)) (mpr_of (PM_4_65 q p)))
+  have exported := Derives.mp (PM_3_3 e a (neg b)) line3
+  have rewriteImp : Derives (imp (imp a (neg b)) (disj (neg a) (neg b))) :=
+    PM_2_08 (imp a (neg b))
+  have last : Derives (imp e (neg (PM_4_01 p (neg q)))) :=
+    syll (syll exported rewriteImp) (mpr_of (PM_4_51 a b))
+  exact Derives.mp (mpr_of (PM_4_51 e (PM_4_01 p (neg q)))) last
 
 /-- Vol. I, ∗5·17, p. 129. Supply ∗4·31 in (1) to align the disjuncts.
     In (2) read Transp as ∗4·12 between two uses of symmetry. -/
