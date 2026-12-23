@@ -1,6 +1,6 @@
 # ∗5 · Miscellaneous propositions
 
-**Volume I, Section A · Chapter report · 18 December 2026 · Status: machine-checked, not yet historically collated**
+**Volume I, Section A · Chapter report · 18 December 2026 · Status: partial first-edition collation · independent review pending**
 
 All 38 theorem entries of ∗5 (pp. 128–131) now have Lean derivations in the elementary calculus. With ∗1–∗4, Section A, the theory of deduction, stands at **189 of 189 theorem entries (100%)**. ∗5 has no definitions of its own.
 
@@ -8,7 +8,7 @@ All 38 theorem entries of ∗5 (pp. 128–131) now have Lean derivations in the 
 
 - **Machine verification.** `bash verify.sh` passed locally on `leanprover/lean4:v4.35.0`. Lean, Nanoda and Con-Ron accepted all 191 theorem targets and six definitions, every ∗5 result reports no axioms, and both changed-conclusion controls were rejected. Consult the GitHub Actions run for this revision as the evidence of record.
 - **Statements.** Each statement is the ledger's `statement_pm` with scope dots replaced by grouping, as in ∗3 and ∗4. In ∗5·53 the triple disjunction is grouped to the left, following ∗2·33, and the triple product follows ∗4·34. The ledger's `lean_statement` column records each statement.
-- **Proofs.** The proofs were reconstructed from the printed statements and the PM-MATS citation lists in the ledger. **The page images of pp. 128–131 were not consulted.** Classifications compare the Lean references with the printed citations; they are not a line-by-line collation.
+- **Proofs.** The initial reconstruction used the ledger and PM-MATS index. The [subsequent facsimile review](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d9d47e5f597d5d269e31acf090415df140668f0c/VOLUME-I-TRACKER.md#chapters-4-and-5-facsimile-review) compared eighteen priority routes on pp. 129–131. The revised ∗5·31 and ∗5·75 read Comp as composition (∗3·43, p. 115). Comm denotes ∗2·04 on p. 103. The table retains the original index categories for comparison. Numerical disagreement with the index alone does not establish a departure from the printed proof.
 
 ## Change to the negative control
 
@@ -52,7 +52,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗5·24 | 130 |  | `⊢:. ∼(p.q .∨. ∼p.∼q) .≡: p.∼q .∨. q.∼p` | ∗3·03, ∗3·26, ∗4·11, ∗4·21, ∗4·22, ∗5·22, ∗5·23 | ∗5·22, ∗5·23 | Expanded (∗4·11 negates both sides of ∗5·23) |
 | ∗5·25 | 130 |  | `⊢:. p∨q .≡: p⊃q .⊃. q` | ∗2·62, ∗2·68, ∗3·03 | ∗2·62, ∗2·68 | Cited |
 | ∗5·3 | 130 |  | `⊢:. p.q .⊃. r :≡: p.q .⊃. p.r` | ∗2·02, ∗2·05, ∗2·08, ∗3·03, ∗3·26, ∗3·27, ∗3·43 | ∗2·02, ∗2·04, ∗2·05 | Reconstruction (Comp and Simp, not ∗2·04) |
-| ∗5·31 | 130 |  | `⊢:. r . p⊃q :⊃: p .⊃. q.r` | ∗2·05, ∗3·21, ∗3·31 | ∗2·02, ∗2·04 | Reconstruction (∗3·21 and Imp, not ∗2·04) |
+| ∗5·31 | 130 |  | `⊢:. r . p⊃q :⊃: p .⊃. q.r` | ∗2·02, ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43 | ∗2·02, ∗2·04 | Reconstruction (Simp and Comp as on p. 130, using ∗3·43 for Comp where the index lists ∗2·04) |
 | ∗5·32 | 130 |  | `⊢:. p .⊃. q≡r :≡: p.q .≡. p.r` | ∗3·03, ∗3·26, ∗3·3, ∗3·31, ∗4·21, ∗4·22, ∗4·38, ∗4·76, ∗5·3 | ∗3·3, ∗3·31, ∗4·76, ∗5·3 | Expanded (∗4·38 combines the two converted factors) |
 | ∗5·33 | 130 |  | `⊢:. p . q⊃r .≡: p : p.q .⊃. r` | ∗2·02, ∗2·05, ∗3·03, ∗3·2, ∗3·26, ∗3·27, ∗3·43, ∗4·84, ∗5·32 | ∗4·73, ∗4·84, ∗5·32 | Variant (q ≡ p.q under p from ∗3·2 and ∗3·27, not ∗4·73) |
 | ∗5·35 | 130 |  | `⊢:. p⊃q . p⊃r .⊃: p .⊃. q≡r` | ∗2·05, ∗3·43, ∗5·1 | ∗2·04, ∗5·1 | Reconstruction (Comp, not ∗2·04) |
@@ -73,7 +73,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗5·7 | 131 |  | `⊢:. p∨r .≡. q∨r :≡: r .∨. p≡q` | ∗1·3, ∗2·02, ∗2·04, ∗2·05, ∗2·2, ∗2·54, ∗2·56, ∗2·83, ∗3·03, ∗3·26, ∗3·27, ∗3·3, ∗3·43, ∗3·44, ∗4·37, ∗5·1 | ∗1·3, ∗4·37, ∗4·74, ∗5·1 | Reconstruction (Syll under the hypothesis and ∗4·37, not ∗4·74) |
 | ∗5·71 | 131 |  | `⊢:. q⊃∼r .⊃: p∨q . r .≡. p.r` | ∗2·02, ∗2·03, ∗2·05, ∗2·08, ∗2·2, ∗2·56, ∗2·77, ∗3·03, ∗3·26, ∗3·27, ∗3·3, ∗3·43, ∗3·47 | ∗4·22, ∗4·4, ∗4·51, ∗4·62, ∗4·74 | Reconstruction (Transp and ∗2·56 under the hypothesis, not ∗4·4, ∗4·62 and ∗4·74) |
 | ∗5·74 | 131 |  | `⊢:. p .⊃. q≡r :≡: p⊃q .≡. p⊃r` | ∗3·03, ∗3·26, ∗4·21, ∗4·22, ∗4·38, ∗4·76, ∗5·41 | ∗4·22, ∗4·38, ∗4·76, ∗5·41 | Cited |
-| ∗5·75 | 131 |  | `⊢:. r⊃∼q : p .≡. q∨r :⊃: p.∼q .≡. r` | ∗1·3, ∗2·02, ∗2·05, ∗2·53, ∗2·83, ∗3·03, ∗3·26, ∗3·27, ∗3·31, ∗3·43 | ∗2·04, ∗3·26, ∗3·27, ∗4·77, ∗5·6 | Reconstruction (∗2·53, Imp, Add and Comp, not ∗4·77 and ∗5·6) |
+| ∗5·75 | 131 |  | `⊢:. r⊃∼q : p .≡. q∨r :⊃: p.∼q .≡. r` | ∗2·05, ∗3·03, ∗3·26, ∗3·27, ∗3·43, ∗4·77, ∗5·6 | ∗2·04, ∗3·26, ∗3·27, ∗4·77, ∗5·6 | Reconstruction (four printed steps using ∗5·6 and ∗4·77, resolving Comp as ∗3·43 where the index lists ∗2·04) |
 
 **Summary.** 11 cited, 9 expanded, 5 variant, 13 reconstruction.
 
