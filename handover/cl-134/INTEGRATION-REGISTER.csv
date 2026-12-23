@@ -1,0 +1,14 @@
+item,kind,pr,branch,head,role,status,change_in_this_round
+main,branch,,main,18a14c93ed0c2667229beca59f119d443aba0fb3,main,unchanged,none (nothing merged)
+Section A reconciliation,draft PR,159,integration/cl-114-section-a-reconciliation,31fbf346b44e6d0e1d486d764c0840406e049249,proposed main content,open,CL-126 preservation record; CL-127 ∗3·3 correction; CL-128 normalized #123 log; alternatives regression checks
+#112,closed PR,112,integration/s2-s1-exportation,caca3b58ce378107f326f781e73edca772839cec,superseded by #159,closed 23 Dec (branch kept),closed after the preservation check
+Contraction package,draft PR,161,research/cl-116-contraction-package,fd1df37dd915a14762058fa8064eb46863fcbcd8,research (propositional; imports only Solution),open,CL-129 two denominators; CL-130 M3 is Bernays's matrix
+∗9 generalization,draft PR,162,research/cl-118-star9-generalization,2d91ef7446b9c319013dc53fd572f6536cbd6b35,quantified chain,open,CL-133 four levels
+Quantified safeguards,draft PR,168,research/cl-131-quantified-safeguards,4240f61196660347ed225258e0064f45a991c4f0,quantified chain (on #145),open (new),CL-131
+#145 (quantified supported calculus copy),draft PR,145,research/cl-085-recover-137,7380a3756e7f16c4c1a1a82ed0dd97549d651daf,quantified chain,open,unchanged; its copy is retired only in the integrated rehearsal
+#144 (canonical supported calculus),draft PR,144,research/cl-083-supported-soundness,03bf8dfee546386198e0495d29be671a83778508,experimental chain,open,unchanged; canonical (Codex 23 Dec)
+#147 (regression guards),draft PR,147,research/cl-088-regression,942f5dd3a3bf075412570371b13bf43e5a2cdb56,experimental chain,open,unchanged; ported to #168
+#160 (equivalence of the two copies),draft PR,160,research/cl-113-unified-supported-soundness,76a046dcb16de2cb0dbb88024602f64fd0a8302c,experimental chain,open,unchanged; its result is the evidence for the retirement
+Rehearsal A (quantified),branch,,integration/cl-134-final-a-quantified,2e51f5b9c6f27395c063e3c589d59ddcdf483f29,proposed research/quantified-logic,disposable,new: 37 steps
+Rehearsal B (generalized),branch,,integration/cl-134-final-b-generalized,c57f61a9f299458e753ab32a425bccfe7cc30100,proposed research/generalized-logic,disposable,new: 71 steps
+Handover,draft PR,167,docs/cl-125-handover,this commit,documentation,open,this update

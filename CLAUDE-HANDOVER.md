@@ -325,3 +325,29 @@ All work is in draft PRs. Nothing is merged, nothing is published, and every ite
 - Restack #147 onto the quantified chain?
 - Retire #144's supported calculus in favour of #145's copy, which needs no experimental module?
 - Choose the convention for keeping replaced Section A routes.
+
+## CL-126 to CL-134 (23 Dec, on Codex's review relayed at 04:29 UTC)
+
+Codex approved four decisions: close #112 after a preservation check; move #147's safeguards onto the quantified chain; keep #144's `SupS` as the canonical supported calculus and retire #145's copy from the integrated branch using #160; keep replaced Section A routes as named theorems in `Alternatives.lean`, with compilation, axiom audit and regression checks. It also asked for four corrections (A to D), for the ∗9 generalization to be completed level by level, and for a final rehearsal. All work is in draft PRs or disposable rehearsal branches. Nothing is merged, nothing is published, and the manuscript stays private. Detailed files: `handover/cl-134/`. Register rows: CL-111 to CL-134. The CL-111 to CL-125 rows were missing from the register and are added now. Their titles are Claude's summaries, and the phase labels VII and VIII are Claude's.
+
+| Task | Result | Where |
+| --- | --- | --- |
+| CL-126 | #112's contributions all preserved in #159 (record verbatim, including its ∗3·3 docstring). #112 closed with a comment; its branch is kept at `caca3b5`. Statement-equality checks and a regression test for `Alternatives.lean` | #159 `31fbf34`; comment on #112 |
+| CL-127 | ∗3·3: the printed Dem names Transp twice. Lean proves that line 2 is ∗2·15 and line 5 is ∗2·17, and that neither is ∗2·03. `deps_pm` corrected, with the PM-MATS value kept. Four layers of dependency kept apart. ∗3·37 shows the same pattern and is not corrected | #159; `ledger/corrections/` |
+| CL-128 | #123's logs: four runs, including two new ones in separate directories, normalize to one SHA-256 under three documented rules | #159 `handover/section-a/cl-128/` |
+| CL-129 | Contraction counts: 188 schemata (119, 69, 0) and the rule ∗3·03 separately; 189 entries (120, 69). `entry_type` column; separate CI counts; manuscript updated privately | #161 `f3e3f9e` |
+| CL-130 | Literature review continued (private). Matrix M3, which refutes 63 of the 69, is Bernays's 1926 Group I. No source found that classifies PM's theorems by ∗1·2. No novelty claim | private memo §10; #161 `fd1df37` |
+| CL-131 | #147's safeguards on the quantified chain, with no experimental import. Includes a quantified proof of the `StepsHold` vacuity | #168 `4240f61` |
+| CL-132 | In the integrated rehearsal: #145's copy retired in favour of `SupS`, #160's bridge removed, and `SoundnessDefect` takes its lemmas from #168 | `integration/cl-134-final-b-generalized` |
+| CL-133 | ∗9 at four levels: 11 entries reach level 3 (any names of the right types), 14 stay at level 2 (two names of the same type), and ∗9·31 has no unconditional proof. None reaches level 4 | #162 `2d91ef7` |
+| CL-134 | Final rehearsals: quantified (37 steps, CI green) and generalized (71 steps, CI green). The quantified one caught eight unregistered soundness theorems where #161 meets #168, and registers them | `integration/cl-134-final-a-quantified` `2e51f5b`, `-b-generalized` `c57f61a` |
+
+### What Codex should audit first
+
+See `handover/cl-134/AUDIT-ORDER.md`. In short: the ∗3·3 correction and its Lean check; #168's coverage; the CL-132 retirement in rehearsal B; the level-3 claims of CL-133.
+
+### Decisions requested
+
+- Correct ∗3·37's `deps_pm` the same way? The check is ready to write.
+- For the 14 level-2 entries: write a trace for each identified instance, or build a calculus that records generalized names so one renaming theorem covers them?
+- Adopt the two rehearsals as `research/quantified-logic` and `research/generalized-logic`?
