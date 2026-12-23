@@ -18,10 +18,11 @@ turned into 5.
 Two mechanisms:
 
 * `raise τ`  PM p. 172: "if we prove any proposition on the assumption that one
-  of our variables is an individual, and another is a function of order m, the
+  of our variables is an individual, and another is a function of order n, the
   proof will still hold if, in place of an individual, we take a function of
-  order n, and in place of our function of order m we take a function of order
-  m + n." This is `ambiguity` below, for all theories at once.
+  order m, and in place of our function of order n we take a function of order
+  n + m, with corresponding changes for any other variables that may be
+  involved." This is `ambiguity` below, for all theories at once.
 * `STrace`   derivations written once with type and order variables; `instantiate`
   gives the derivation of every admissible instance.
 -/
