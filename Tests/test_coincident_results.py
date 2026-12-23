@@ -36,3 +36,16 @@ class CoincidentResults(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CompletionMatrix(unittest.TestCase):
+    def test_matrix_matches_tables(self):
+        import subprocess, sys
+        p = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "star9_matrix.py"), "--check"],
+                           capture_output=True, text=True)
+        self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+
+    def test_forty_nine_entries(self):
+        rows = list(csv.DictReader(open(os.path.join(M2, "STAR-9-COMPLETION-MATRIX.csv"), encoding="utf-8")))
+        self.assertEqual(len(rows), 49)
+        self.assertFalse(any(r["values_for_real_variables"].startswith("yes") for r in rows))
