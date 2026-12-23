@@ -1,5 +1,6 @@
 import Research.M2.Star9Compound
 import Research.M2.TypedGaps
+import Research.M2.QuantKit
 
 /-
 CC-010 · The existing semantics `evalF` and the typed semantics agree on every
@@ -108,6 +109,15 @@ theorem xtrace_evalF {G : Ctx} {u : F} (x : α) (hu : IndOnly u) (d : XTrace G u
 theorem gtrace_evalF {G : Ctx} {u : F} (x : α) (hu : IndOnly u) (d : GTrace G u)
     (σ : Nat → Val α) (hσ : Models G σ) (ρ : Nat → Val α) : evalF σ u ρ :=
   (agree hu σ ρ).mpr (tgsound x d _ (emb_models hσ) _)
+
+/-- Every admissible conclusion of any of the three calculi is true in every
+    typed model and in every `evalF` model, over any inhabited domain. This is
+    the semantic check for the entries of `Star10Full`, `Star10Elementary`,
+    `Star9Quantified` and `Star9Compound`. -/
+theorem admissible_valid {G : Ctx} {u : F} (x : α) (h : Quant.Fine G u) (d : GTrace G u) :
+    (∀ σ : Nat → TV α, TModels G σ → ∀ ρ, tF σ u ρ) ∧
+      (∀ σ : Nat → Val α, Models G σ → ∀ ρ, evalF σ u ρ) :=
+  ⟨tgsound x d, gtrace_evalF x h.good.ind d⟩
 
 /-- The restriction on the conclusion cannot be dropped, and the defect's
     formula is exactly of the excluded kind. -/
@@ -224,6 +234,7 @@ end M2.SectionB.Bridge
 #print axioms M2.SectionB.Bridge.trace_evalF
 #print axioms M2.SectionB.Bridge.xtrace_evalF
 #print axioms M2.SectionB.Bridge.gtrace_evalF
+#print axioms M2.SectionB.Bridge.admissible_valid
 #print axioms M2.SectionB.Bridge.restriction_needed
 #print axioms M2.SectionB.Bridge.nonvacuous
 #print axioms M2.SectionB.Bridge.model_of
