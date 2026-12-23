@@ -390,3 +390,29 @@ force-pushed; no branch deleted; nothing published. Files in `handover/cl-145/`.
 
 The register rows CL-111 to CL-134 and the handover sections for them come
 from #167 (`6db4939`) unchanged; #167 itself is not changed.
+
+## CL-146 to CL-160 (23 Dec, on Jack's 13:54 UTC decisions, Codex-reviewed)
+
+All provisional, pending review by Codex. Nothing merged into main or into
+either permanent research branch; nothing force-pushed or deleted; nothing
+published. Files in `handover/cl-160/`; start with `CL-160-HANDOVER.md`.
+
+- **CL-146 (#171, #172):** the approved ∗3·37 correction on both research
+  branches, carrying only the ∗3·37 part of #159's `77f0a27`; PM-MATS value
+  kept; CI green on both.
+- **CL-147 (#173, #174):** nine proposals investigated in Lean; seven
+  confirmed, ∗3·22 needs a page reading, ∗5·54 has ∗2·03 as a possible reading.
+  The seven ledger changes are prepared on an isolated branch and not approved.
+  Its first commit failed CI (an unquoted comma split a ledger field); fixed,
+  and a ledger shape test now guards it.
+- **CL-148, CL-149 (#175, #176):** the fresh-name supply reduced to a
+  strengthening question; weakening and strengthening results; weakening for
+  all six calculi. Necessity is not claimed.
+- **CL-150, CL-151, CL-154 (#177):** elementary terms for names, a
+  preservation theorem for recorded derivations, and its semantic counterpart.
+- **CL-152:** blocked on recording the ∗9 traces in `TraceW`.
+- **CL-153:** ∗9·21 at any names; ∗9·2 already schematic.
+- **CL-155, CL-157:** no new strength result; ∗10 requirements by kind.
+- **CL-156:** not started in this session; the manuscript is unchanged.
+- **CL-158, CL-159, CL-160:** per-level matrix, audit of every new branch, and
+  this handover, which also carries #170's content by merge.

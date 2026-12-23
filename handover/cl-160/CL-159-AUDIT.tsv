@@ -1,0 +1,303 @@
+branch	commit	pr	step	result	seconds	name
+research/cl-146-star337-quantified	eedfa18	#171	0	SKIP(uses)		actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+research/cl-146-star337-quantified	eedfa18	#171	1	PASS	0	Validate research metadata
+research/cl-146-star337-quantified	eedfa18	#171	2	PASS	6	Install sandbox
+research/cl-146-star337-quantified	eedfa18	#171	3	SKIP(uses)		leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+research/cl-146-star337-quantified	eedfa18	#171	4	PASS	21	Verify detachment and reject a changed conclusion
+research/cl-146-star337-quantified	eedfa18	#171	5	PASS	0	Check the Bernays ∗1·5 research proof
+research/cl-146-star337-quantified	eedfa18	#171	6	PASS	0	Check the Section A reconciliation alternatives (CL-114, CL-126)
+research/cl-146-star337-quantified	eedfa18	#171	7	PASS	0	Check the ∗3·3 Transp readings (CL-127)
+research/cl-146-star337-quantified	eedfa18	#171	8	PASS	0	Check the ∗3·37 Transp reading (CL-136, CL-146)
+research/cl-146-star337-quantified	eedfa18	#171	9	PASS	60	Check the calculus against its proposed specification
+research/cl-146-star337-quantified	eedfa18	#171	10	PASS	10	Check the unexpanded statements of ∗3·1 and ∗3·11
+research/cl-146-star337-quantified	eedfa18	#171	11	PASS	7	Check the carried-over Section A controls
+research/cl-146-star337-quantified	eedfa18	#171	12	PASS	6	Require negative tests to fail by type mismatch
+research/cl-146-star337-quantified	eedfa18	#171	13	PASS	6	Check M2 substitution
+research/cl-146-star337-quantified	eedfa18	#171	14	PASS	6	Check soundness of the M2 assertion rules
+research/cl-146-star337-quantified	eedfa18	#171	15	PASS	7	Check the truth of the M2 definitional expansions
+research/cl-146-star337-quantified	eedfa18	#171	16	PASS	8	Check existential import of the M2 expansions
+research/cl-146-star337-quantified	eedfa18	#171	17	PASS	10	Check the ∗9·21 obstruction for compound bodies
+research/cl-146-star337-quantified	eedfa18	#171	18	PASS	8	Check soundness of the ∗9 proof trace
+research/cl-146-star337-quantified	eedfa18	#171	19	PASS	6	Check the Section A bridge into the M2 formula language
+research/cl-146-star337-quantified	eedfa18	#171	20	PASS	3	Check the M2 renaming laws
+research/cl-146-star337-quantified	eedfa18	#171	21	PASS	3	Check alpha-equivalence on M2 named syntax
+research/cl-146-star337-quantified	eedfa18	#171	22	PASS	3	Check the ramified type specification
+research/cl-146-star337-quantified	eedfa18	#171	23	PASS	9	Check uniform existential import of the M2 expansions
+research/cl-146-star337-quantified	eedfa18	#171	24	PASS	8	Check regression controls for the quantified definitions
+research/cl-146-star337-quantified	eedfa18	#171	25	PASS	7	Check the unconditional ∗9·3 trace
+research/cl-146-star337-quantified	eedfa18	#171	26	PASS	7	Check the ∗9·51 to ∗9·521 traces
+research/cl-146-star337-quantified	eedfa18	#171	27	PASS	7	Check the printed binding examples
+research/cl-146-star337-quantified	eedfa18	#171	28	PASS	10	Check the Section A embedding into M2
+research/cl-146-star337-quantified	eedfa18	#171	29	PASS	15	Check the restricted ∗9·21 in the unchanged calculus
+research/cl-146-star337-quantified	eedfa18	#171	30	PASS	15	Check the recovery of the
+research/cl-146-star337-quantified	eedfa18	#171	31	PASS	8	Check the quantified StepsHold vacuity (CL-131)
+research/cl-146-star337-quantified	eedfa18	#171	32	PASS	16	Check the quantified semantic regression guards (CL-131)
+research/cl-146-star337-quantified	eedfa18	#171	33	PASS	0	Run the semantic regression check on the quantified chain (CL-131)
+research/cl-146-star337-quantified	eedfa18	#171	34	PASS	8	Check the self-contained contraction classification (CL-116)
+research/cl-146-star337-quantified	eedfa18	#171	35	PASS	7	Check renaming of free names in the ∗9 trace (CL-118)
+research/cl-146-star337-quantified	eedfa18	#171	36	PASS	10	Check the ∗9 entries generalized over names (CL-118)
+research/cl-146-star337-quantified	eedfa18	#171	37	PASS	10	Check the ∗9 generality levels (CL-133)
+research/cl-146-star337-generalized	c65e920	#172	0	SKIP(uses)		actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+research/cl-146-star337-generalized	c65e920	#172	1	PASS	0	Validate research metadata
+research/cl-146-star337-generalized	c65e920	#172	2	PASS	4	Install sandbox
+research/cl-146-star337-generalized	c65e920	#172	3	SKIP(uses)		leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+research/cl-146-star337-generalized	c65e920	#172	4	PASS	19	Verify detachment and reject a changed conclusion
+research/cl-146-star337-generalized	c65e920	#172	5	PASS	0	Check the Bernays ∗1·5 research proof
+research/cl-146-star337-generalized	c65e920	#172	6	PASS	0	Check the Section A reconciliation alternatives (CL-114, CL-126)
+research/cl-146-star337-generalized	c65e920	#172	7	PASS	0	Check the ∗3·3 Transp readings (CL-127)
+research/cl-146-star337-generalized	c65e920	#172	8	PASS	0	Check the ∗3·37 Transp reading (CL-136, CL-146)
+research/cl-146-star337-generalized	c65e920	#172	9	PASS	23	Check the calculus against its proposed specification
+research/cl-146-star337-generalized	c65e920	#172	10	PASS	9	Check the unexpanded statements of ∗3·1 and ∗3·11
+research/cl-146-star337-generalized	c65e920	#172	11	PASS	6	Check the carried-over Section A controls
+research/cl-146-star337-generalized	c65e920	#172	12	PASS	5	Require negative tests to fail by type mismatch
+research/cl-146-star337-generalized	c65e920	#172	13	PASS	6	Check M2 substitution
+research/cl-146-star337-generalized	c65e920	#172	14	PASS	6	Check soundness of the M2 assertion rules
+research/cl-146-star337-generalized	c65e920	#172	15	PASS	7	Check the truth of the M2 definitional expansions
+research/cl-146-star337-generalized	c65e920	#172	16	PASS	7	Check existential import of the M2 expansions
+research/cl-146-star337-generalized	c65e920	#172	17	PASS	10	Check the ∗9·21 obstruction for compound bodies
+research/cl-146-star337-generalized	c65e920	#172	18	PASS	8	Check soundness of the ∗9 proof trace
+research/cl-146-star337-generalized	c65e920	#172	19	PASS	6	Check the Section A bridge into the M2 formula language
+research/cl-146-star337-generalized	c65e920	#172	20	PASS	3	Check the M2 renaming laws
+research/cl-146-star337-generalized	c65e920	#172	21	PASS	3	Check alpha-equivalence on M2 named syntax
+research/cl-146-star337-generalized	c65e920	#172	22	PASS	3	Check the ramified type specification
+research/cl-146-star337-generalized	c65e920	#172	23	PASS	8	Check uniform existential import of the M2 expansions
+research/cl-146-star337-generalized	c65e920	#172	24	PASS	7	Check regression controls for the quantified definitions
+research/cl-146-star337-generalized	c65e920	#172	25	PASS	5	Check the unconditional ∗9·3 trace
+research/cl-146-star337-generalized	c65e920	#172	26	PASS	6	Check the ∗9·51 to ∗9·521 traces
+research/cl-146-star337-generalized	c65e920	#172	27	PASS	6	Check the printed binding examples
+research/cl-146-star337-generalized	c65e920	#172	28	PASS	8	Check the Section A embedding into M2
+research/cl-146-star337-generalized	c65e920	#172	29	PASS	13	Check the restricted ∗9·21 in the unchanged calculus
+research/cl-146-star337-generalized	c65e920	#172	30	PASS	35	Check the recovery of the
+research/cl-146-star337-generalized	c65e920	#172	31	PASS	8	Check the quantified StepsHold vacuity (CL-131)
+research/cl-146-star337-generalized	c65e920	#172	32	PASS	34	Check the quantified semantic regression guards (CL-131)
+research/cl-146-star337-generalized	c65e920	#172	33	PASS	0	Run the semantic regression check on the quantified chain (CL-131)
+research/cl-146-star337-generalized	c65e920	#172	34	PASS	9	Check the self-contained contraction classification (CL-116)
+research/cl-146-star337-generalized	c65e920	#172	35	PASS	7	Check renaming of free names in the ∗9 trace (CL-118)
+research/cl-146-star337-generalized	c65e920	#172	36	PASS	9	Check the ∗9 entries generalized over names (CL-118)
+research/cl-146-star337-generalized	c65e920	#172	37	PASS	10	Check the ∗9 generality levels (CL-133)
+research/cl-146-star337-generalized	c65e920	#172	38	PASS	11	Check the experimental extended ∗9·03–∗9·06 (investigation only)
+research/cl-146-star337-generalized	c65e920	#172	39	PASS	15	Check ∗9·21 at the
+research/cl-146-star337-generalized	c65e920	#172	40	PASS	20	Check general quantifier extraction and general ∗9·21 on the extended branch (CL-070, CL-071)
+research/cl-146-star337-generalized	c65e920	#172	41	PASS	22	Check generalized contraction on the extended branch (CL-073)
+research/cl-146-star337-generalized	c65e920	#172	42	PASS	25	Check the generalized ∗1 primitives on the extended branch (CL-074)
+research/cl-146-star337-generalized	c65e920	#172	43	PASS	23	Check the transport of Section A to quantified formulas (CL-075)
+research/cl-146-star337-generalized	c65e920	#172	44	PASS	25	Check localized soundness and the side-condition evidence (CL-078)
+research/cl-146-star337-generalized	c65e920	#172	45	PASS	10	Check the soundness defect regression (CL-081)
+research/cl-146-star337-generalized	c65e920	#172	46	PASS	27	Check soundness of the supported sub-calculi (CL-083, CL-085)
+research/cl-146-star337-generalized	c65e920	#172	47	PASS	30	Check the non-vacuity certificates and negative controls (CL-084)
+research/cl-146-star337-generalized	c65e920	#172	48	PASS	1	Check Section A without ∗1·2, matrix refutations and re-derivations (CL-087)
+research/cl-146-star337-generalized	c65e920	#172	49	PASS	25	Check ∗9·11 against existential contraction and the contraction-free transport (CL-086, CL-087)
+research/cl-146-star337-generalized	c65e920	#172	50	PASS	31	Check the permanent semantic regression guards (CL-088)
+research/cl-146-star337-generalized	c65e920	#172	51	PASS	30	Check the generalized ∗9·11 calculus, contraction and Section A transport (CL-090, CL-092, CL-093)
+research/cl-146-star337-generalized	c65e920	#172	52	PASS	32	Check soundness and non-vacuity of generalized ∗9·11 (CL-091)
+research/cl-146-star337-generalized	c65e920	#172	53	PASS	33	Check the typed-interpretation feasibility results (CL-095)
+research/cl-146-star337-generalized	c65e920	#172	54	PASS	32	Check the strength of generalized ∗9·11 (CL-096)
+research/cl-146-star337-generalized	c65e920	#172	55	PASS	1	Check the contraction classification, searched derivations and lifted proofs (CL-094)
+research/cl-146-star337-generalized	c65e920	#172	56	PASS	1	Check the first lifting of printed proofs without ∗1·2 (CL-094)
+research/cl-146-star337-generalized	c65e920	#172	57	PASS	2	Check the second searched derivations without ∗1·2 (CL-094)
+research/cl-146-star337-generalized	c65e920	#172	58	PASS	2	Check the second lifting of printed proofs without ∗1·2 (CL-094)
+research/cl-146-star337-generalized	c65e920	#172	59	PASS	34	Check the complete typed semantics (CL-102)
+research/cl-146-star337-generalized	c65e920	#172	60	PASS	35	Check typed models and unrestricted non-derivability (CL-102)
+research/cl-146-star337-generalized	c65e920	#172	61	PASS	38	Check candidates separating GTrace from XTrace (CL-103)
+research/cl-146-star337-generalized	c65e920	#172	62	PASS	39	Check successive extension of ∗9·11 by level (CL-105)
+research/cl-146-star337-generalized	c65e920	#172	63	PASS	4	Check six-valued matrices for four Section A schemata (CL-104)
+research/cl-146-star337-generalized	c65e920	#172	64	PASS	3	Check the affine sequent embedding (CL-104)
+research/cl-146-star337-generalized	c65e920	#172	65	PASS	4	Check affine proofs of 34 Section A schemata (CL-104)
+research/cl-146-star337-generalized	c65e920	#172	66	PASS	42	Check ∗10 prerequisites on the experimental calculi (CL-107)
+research/cl-146-star337-generalized	c65e920	#172	67	PASS	34	Check typed model existence and the typed non-vacuity certificates (CL-120)
+research/cl-146-star337-generalized	c65e920	#172	68	PASS	40	Check the existential contraction analysis (CL-119)
+research/cl-146-star337-generalized	c65e920	#172	69	PASS	43	Check the controlled ∗10 advance (CL-122)
+research/cl-146-star337-generalized	c65e920	#172	70	PASS	25	Check the restricted extension, universal before existential (CL-072)
+research/cl-146-star337-generalized	c65e920	#172	71	PASS	39	Check the experimental corollaries of the generalized ∗9 entries (CL-118)
+research/cl-147-dependency-investigation	4d8d33d	#173	0	SKIP(uses)		actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+research/cl-147-dependency-investigation	4d8d33d	#173	1	PASS	0	Validate research metadata
+research/cl-147-dependency-investigation	4d8d33d	#173	2	PASS	3	Install sandbox
+research/cl-147-dependency-investigation	4d8d33d	#173	3	SKIP(uses)		leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+research/cl-147-dependency-investigation	4d8d33d	#173	4	PASS	17	Verify detachment and reject a changed conclusion
+research/cl-147-dependency-investigation	4d8d33d	#173	5	PASS	0	Check the Bernays ∗1·5 research proof
+research/cl-147-dependency-investigation	4d8d33d	#173	6	PASS	0	Check the Section A reconciliation alternatives (CL-114, CL-126)
+research/cl-147-dependency-investigation	4d8d33d	#173	7	PASS	0	Check the ∗3·3 Transp readings (CL-127)
+research/cl-147-dependency-investigation	4d8d33d	#173	8	PASS	0	Check the nine dependency proposals (CL-147)
+research/cl-147-dependency-investigation	4d8d33d	#173	9	PASS	22	Check the calculus against its proposed specification
+research/cl-147-dependency-investigation	4d8d33d	#173	10	PASS	7	Check the unexpanded statements of ∗3·1 and ∗3·11
+research/cl-147-dependency-investigation	4d8d33d	#173	11	PASS	5	Check the carried-over Section A controls
+research/cl-147-dependency-investigation	4d8d33d	#173	12	PASS	5	Require negative tests to fail by type mismatch
+research/cl-147-dependency-investigation	4d8d33d	#173	13	PASS	6	Check M2 substitution
+research/cl-147-dependency-investigation	4d8d33d	#173	14	PASS	6	Check soundness of the M2 assertion rules
+research/cl-147-dependency-investigation	4d8d33d	#173	15	PASS	6	Check the truth of the M2 definitional expansions
+research/cl-147-dependency-investigation	4d8d33d	#173	16	PASS	6	Check existential import of the M2 expansions
+research/cl-147-dependency-investigation	4d8d33d	#173	17	PASS	8	Check the ∗9·21 obstruction for compound bodies
+research/cl-147-dependency-investigation	4d8d33d	#173	18	PASS	7	Check soundness of the ∗9 proof trace
+research/cl-147-dependency-investigation	4d8d33d	#173	19	PASS	5	Check the Section A bridge into the M2 formula language
+research/cl-147-dependency-investigation	4d8d33d	#173	20	PASS	2	Check the M2 renaming laws
+research/cl-147-dependency-investigation	4d8d33d	#173	21	PASS	2	Check alpha-equivalence on M2 named syntax
+research/cl-147-dependency-investigation	4d8d33d	#173	22	PASS	2	Check the ramified type specification
+research/cl-147-dependency-investigation	4d8d33d	#173	23	PASS	6	Check uniform existential import of the M2 expansions
+research/cl-147-dependency-investigation	4d8d33d	#173	24	PASS	6	Check regression controls for the quantified definitions
+research/cl-147-dependency-investigation	4d8d33d	#173	25	PASS	5	Check the unconditional ∗9·3 trace
+research/cl-147-dependency-investigation	4d8d33d	#173	26	PASS	5	Check the ∗9·51 to ∗9·521 traces
+research/cl-147-dependency-investigation	4d8d33d	#173	27	PASS	6	Check the printed binding examples
+research/cl-147-dependency-investigation	4d8d33d	#173	28	PASS	8	Check the Section A embedding into M2
+research/cl-147-dependency-investigation	4d8d33d	#173	29	PASS	12	Check the restricted ∗9·21 in the unchanged calculus
+research/cl-147-dependency-investigation	4d8d33d	#173	30	PASS	13	Check the recovery of the
+research/cl-147-dependency-investigation	4d8d33d	#173	31	PASS	8	Check the quantified StepsHold vacuity (CL-131)
+research/cl-147-dependency-investigation	4d8d33d	#173	32	PASS	17	Check the quantified semantic regression guards (CL-131)
+research/cl-147-dependency-investigation	4d8d33d	#173	33	PASS	0	Run the semantic regression check on the quantified chain (CL-131)
+research/cl-147-dependency-investigation	4d8d33d	#173	34	PASS	8	Check the self-contained contraction classification (CL-116)
+research/cl-147-dependency-investigation	4d8d33d	#173	35	PASS	8	Check renaming of free names in the ∗9 trace (CL-118)
+research/cl-147-dependency-investigation	4d8d33d	#173	36	PASS	8	Check the ∗9 entries generalized over names (CL-118)
+research/cl-147-dependency-investigation	4d8d33d	#173	37	PASS	9	Check the ∗9 generality levels (CL-133)
+research/cl-147-proposed-ledger-corrections	e940684	#174	0	SKIP(uses)		actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+research/cl-147-proposed-ledger-corrections	e940684	#174	1	PASS	0	Validate research metadata
+research/cl-147-proposed-ledger-corrections	e940684	#174	2	PASS	3	Install sandbox
+research/cl-147-proposed-ledger-corrections	e940684	#174	3	SKIP(uses)		leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+research/cl-147-proposed-ledger-corrections	e940684	#174	4	PASS	18	Verify detachment and reject a changed conclusion
+research/cl-147-proposed-ledger-corrections	e940684	#174	5	PASS	0	Check the Bernays ∗1·5 research proof
+research/cl-147-proposed-ledger-corrections	e940684	#174	6	PASS	0	Check the Section A reconciliation alternatives (CL-114, CL-126)
+research/cl-147-proposed-ledger-corrections	e940684	#174	7	PASS	0	Check the ∗3·3 Transp readings (CL-127)
+research/cl-147-proposed-ledger-corrections	e940684	#174	8	PASS	0	Check the nine dependency proposals (CL-147)
+research/cl-147-proposed-ledger-corrections	e940684	#174	9	PASS	21	Check the calculus against its proposed specification
+research/cl-147-proposed-ledger-corrections	e940684	#174	10	PASS	8	Check the unexpanded statements of ∗3·1 and ∗3·11
+research/cl-147-proposed-ledger-corrections	e940684	#174	11	PASS	5	Check the carried-over Section A controls
+research/cl-147-proposed-ledger-corrections	e940684	#174	12	PASS	5	Require negative tests to fail by type mismatch
+research/cl-147-proposed-ledger-corrections	e940684	#174	13	PASS	6	Check M2 substitution
+research/cl-147-proposed-ledger-corrections	e940684	#174	14	PASS	5	Check soundness of the M2 assertion rules
+research/cl-147-proposed-ledger-corrections	e940684	#174	15	PASS	6	Check the truth of the M2 definitional expansions
+research/cl-147-proposed-ledger-corrections	e940684	#174	16	PASS	7	Check existential import of the M2 expansions
+research/cl-147-proposed-ledger-corrections	e940684	#174	17	PASS	8	Check the ∗9·21 obstruction for compound bodies
+research/cl-147-proposed-ledger-corrections	e940684	#174	18	PASS	8	Check soundness of the ∗9 proof trace
+research/cl-147-proposed-ledger-corrections	e940684	#174	19	PASS	5	Check the Section A bridge into the M2 formula language
+research/cl-147-proposed-ledger-corrections	e940684	#174	20	PASS	3	Check the M2 renaming laws
+research/cl-147-proposed-ledger-corrections	e940684	#174	21	PASS	3	Check alpha-equivalence on M2 named syntax
+research/cl-147-proposed-ledger-corrections	e940684	#174	22	PASS	3	Check the ramified type specification
+research/cl-147-proposed-ledger-corrections	e940684	#174	23	PASS	7	Check uniform existential import of the M2 expansions
+research/cl-147-proposed-ledger-corrections	e940684	#174	24	PASS	7	Check regression controls for the quantified definitions
+research/cl-147-proposed-ledger-corrections	e940684	#174	25	PASS	6	Check the unconditional ∗9·3 trace
+research/cl-147-proposed-ledger-corrections	e940684	#174	26	PASS	6	Check the ∗9·51 to ∗9·521 traces
+research/cl-147-proposed-ledger-corrections	e940684	#174	27	PASS	6	Check the printed binding examples
+research/cl-147-proposed-ledger-corrections	e940684	#174	28	PASS	8	Check the Section A embedding into M2
+research/cl-147-proposed-ledger-corrections	e940684	#174	29	PASS	12	Check the restricted ∗9·21 in the unchanged calculus
+research/cl-147-proposed-ledger-corrections	e940684	#174	30	PASS	14	Check the recovery of the
+research/cl-147-proposed-ledger-corrections	e940684	#174	31	PASS	8	Check the quantified StepsHold vacuity (CL-131)
+research/cl-147-proposed-ledger-corrections	e940684	#174	32	PASS	16	Check the quantified semantic regression guards (CL-131)
+research/cl-147-proposed-ledger-corrections	e940684	#174	33	PASS	0	Run the semantic regression check on the quantified chain (CL-131)
+research/cl-147-proposed-ledger-corrections	e940684	#174	34	PASS	10	Check the self-contained contraction classification (CL-116)
+research/cl-147-proposed-ledger-corrections	e940684	#174	35	PASS	7	Check renaming of free names in the ∗9 trace (CL-118)
+research/cl-147-proposed-ledger-corrections	e940684	#174	36	PASS	9	Check the ∗9 entries generalized over names (CL-118)
+research/cl-147-proposed-ledger-corrections	e940684	#174	37	PASS	9	Check the ∗9 generality levels (CL-133)
+research/cl-149-context-weakening-experimental	8d2436d	#176	0	SKIP(uses)		actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+research/cl-149-context-weakening-experimental	8d2436d	#176	1	PASS	0	Validate research metadata
+research/cl-149-context-weakening-experimental	8d2436d	#176	2	PASS	3	Install sandbox
+research/cl-149-context-weakening-experimental	8d2436d	#176	3	SKIP(uses)		leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+research/cl-149-context-weakening-experimental	8d2436d	#176	4	PASS	18	Verify detachment and reject a changed conclusion
+research/cl-149-context-weakening-experimental	8d2436d	#176	5	PASS	0	Check the Bernays ∗1·5 research proof
+research/cl-149-context-weakening-experimental	8d2436d	#176	6	PASS	0	Check the Section A reconciliation alternatives (CL-114, CL-126)
+research/cl-149-context-weakening-experimental	8d2436d	#176	7	PASS	0	Check the ∗3·3 Transp readings (CL-127)
+research/cl-149-context-weakening-experimental	8d2436d	#176	8	PASS	20	Check the calculus against its proposed specification
+research/cl-149-context-weakening-experimental	8d2436d	#176	9	PASS	8	Check the unexpanded statements of ∗3·1 and ∗3·11
+research/cl-149-context-weakening-experimental	8d2436d	#176	10	PASS	5	Check the carried-over Section A controls
+research/cl-149-context-weakening-experimental	8d2436d	#176	11	PASS	4	Require negative tests to fail by type mismatch
+research/cl-149-context-weakening-experimental	8d2436d	#176	12	PASS	5	Check M2 substitution
+research/cl-149-context-weakening-experimental	8d2436d	#176	13	PASS	5	Check soundness of the M2 assertion rules
+research/cl-149-context-weakening-experimental	8d2436d	#176	14	PASS	5	Check the truth of the M2 definitional expansions
+research/cl-149-context-weakening-experimental	8d2436d	#176	15	PASS	7	Check existential import of the M2 expansions
+research/cl-149-context-weakening-experimental	8d2436d	#176	16	PASS	9	Check the ∗9·21 obstruction for compound bodies
+research/cl-149-context-weakening-experimental	8d2436d	#176	17	PASS	7	Check soundness of the ∗9 proof trace
+research/cl-149-context-weakening-experimental	8d2436d	#176	18	PASS	5	Check the Section A bridge into the M2 formula language
+research/cl-149-context-weakening-experimental	8d2436d	#176	19	PASS	3	Check the M2 renaming laws
+research/cl-149-context-weakening-experimental	8d2436d	#176	20	PASS	3	Check alpha-equivalence on M2 named syntax
+research/cl-149-context-weakening-experimental	8d2436d	#176	21	PASS	3	Check the ramified type specification
+research/cl-149-context-weakening-experimental	8d2436d	#176	22	PASS	7	Check uniform existential import of the M2 expansions
+research/cl-149-context-weakening-experimental	8d2436d	#176	23	PASS	7	Check regression controls for the quantified definitions
+research/cl-149-context-weakening-experimental	8d2436d	#176	24	PASS	6	Check the unconditional ∗9·3 trace
+research/cl-149-context-weakening-experimental	8d2436d	#176	25	PASS	5	Check the ∗9·51 to ∗9·521 traces
+research/cl-149-context-weakening-experimental	8d2436d	#176	26	PASS	5	Check the printed binding examples
+research/cl-149-context-weakening-experimental	8d2436d	#176	27	PASS	8	Check the Section A embedding into M2
+research/cl-149-context-weakening-experimental	8d2436d	#176	28	PASS	12	Check the restricted ∗9·21 in the unchanged calculus
+research/cl-149-context-weakening-experimental	8d2436d	#176	29	PASS	32	Check the recovery of the
+research/cl-149-context-weakening-experimental	8d2436d	#176	30	PASS	9	Check the quantified StepsHold vacuity (CL-131)
+research/cl-149-context-weakening-experimental	8d2436d	#176	31	PASS	34	Check the quantified semantic regression guards (CL-131)
+research/cl-149-context-weakening-experimental	8d2436d	#176	32	PASS	0	Run the semantic regression check on the quantified chain (CL-131)
+research/cl-149-context-weakening-experimental	8d2436d	#176	33	PASS	10	Check the self-contained contraction classification (CL-116)
+research/cl-149-context-weakening-experimental	8d2436d	#176	34	PASS	7	Check renaming of free names in the ∗9 trace (CL-118)
+research/cl-149-context-weakening-experimental	8d2436d	#176	35	PASS	9	Check the ∗9 entries generalized over names (CL-118)
+research/cl-149-context-weakening-experimental	8d2436d	#176	36	PASS	10	Check the ∗9 generality levels (CL-133)
+research/cl-149-context-weakening-experimental	8d2436d	#176	37	PASS	9	Check the experimental extended ∗9·03–∗9·06 (investigation only)
+research/cl-149-context-weakening-experimental	8d2436d	#176	38	PASS	14	Check ∗9·21 at the
+research/cl-149-context-weakening-experimental	8d2436d	#176	39	PASS	18	Check general quantifier extraction and general ∗9·21 on the extended branch (CL-070, CL-071)
+research/cl-149-context-weakening-experimental	8d2436d	#176	40	PASS	19	Check generalized contraction on the extended branch (CL-073)
+research/cl-149-context-weakening-experimental	8d2436d	#176	41	PASS	20	Check the generalized ∗1 primitives on the extended branch (CL-074)
+research/cl-149-context-weakening-experimental	8d2436d	#176	42	PASS	20	Check the transport of Section A to quantified formulas (CL-075)
+research/cl-149-context-weakening-experimental	8d2436d	#176	43	PASS	22	Check localized soundness and the side-condition evidence (CL-078)
+research/cl-149-context-weakening-experimental	8d2436d	#176	44	PASS	9	Check the soundness defect regression (CL-081)
+research/cl-149-context-weakening-experimental	8d2436d	#176	45	PASS	26	Check soundness of the supported sub-calculi (CL-083, CL-085)
+research/cl-149-context-weakening-experimental	8d2436d	#176	46	PASS	28	Check the non-vacuity certificates and negative controls (CL-084)
+research/cl-149-context-weakening-experimental	8d2436d	#176	47	PASS	1	Check Section A without ∗1·2, matrix refutations and re-derivations (CL-087)
+research/cl-149-context-weakening-experimental	8d2436d	#176	48	PASS	23	Check ∗9·11 against existential contraction and the contraction-free transport (CL-086, CL-087)
+research/cl-149-context-weakening-experimental	8d2436d	#176	49	PASS	29	Check the permanent semantic regression guards (CL-088)
+research/cl-149-context-weakening-experimental	8d2436d	#176	50	PASS	29	Check the generalized ∗9·11 calculus, contraction and Section A transport (CL-090, CL-092, CL-093)
+research/cl-149-context-weakening-experimental	8d2436d	#176	51	PASS	27	Check soundness and non-vacuity of generalized ∗9·11 (CL-091)
+research/cl-149-context-weakening-experimental	8d2436d	#176	52	PASS	30	Check the typed-interpretation feasibility results (CL-095)
+research/cl-149-context-weakening-experimental	8d2436d	#176	53	PASS	33	Check the strength of generalized ∗9·11 (CL-096)
+research/cl-149-context-weakening-experimental	8d2436d	#176	54	PASS	3	Check the contraction classification, searched derivations and lifted proofs (CL-094)
+research/cl-149-context-weakening-experimental	8d2436d	#176	55	PASS	2	Check the first lifting of printed proofs without ∗1·2 (CL-094)
+research/cl-149-context-weakening-experimental	8d2436d	#176	56	PASS	2	Check the second searched derivations without ∗1·2 (CL-094)
+research/cl-149-context-weakening-experimental	8d2436d	#176	57	PASS	2	Check the second lifting of printed proofs without ∗1·2 (CL-094)
+research/cl-149-context-weakening-experimental	8d2436d	#176	58	PASS	33	Check the complete typed semantics (CL-102)
+research/cl-149-context-weakening-experimental	8d2436d	#176	59	PASS	33	Check typed models and unrestricted non-derivability (CL-102)
+research/cl-149-context-weakening-experimental	8d2436d	#176	60	PASS	37	Check candidates separating GTrace from XTrace (CL-103)
+research/cl-149-context-weakening-experimental	8d2436d	#176	61	PASS	34	Check successive extension of ∗9·11 by level (CL-105)
+research/cl-149-context-weakening-experimental	8d2436d	#176	62	PASS	3	Check six-valued matrices for four Section A schemata (CL-104)
+research/cl-149-context-weakening-experimental	8d2436d	#176	63	PASS	4	Check the affine sequent embedding (CL-104)
+research/cl-149-context-weakening-experimental	8d2436d	#176	64	PASS	4	Check affine proofs of 34 Section A schemata (CL-104)
+research/cl-149-context-weakening-experimental	8d2436d	#176	65	PASS	37	Check ∗10 prerequisites on the experimental calculi (CL-107)
+research/cl-149-context-weakening-experimental	8d2436d	#176	66	PASS	31	Check typed model existence and the typed non-vacuity certificates (CL-120)
+research/cl-149-context-weakening-experimental	8d2436d	#176	67	PASS	34	Check the existential contraction analysis (CL-119)
+research/cl-149-context-weakening-experimental	8d2436d	#176	68	PASS	40	Check the controlled ∗10 advance (CL-122)
+research/cl-149-context-weakening-experimental	8d2436d	#176	69	PASS	22	Check the restricted extension, universal before existential (CL-072)
+research/cl-149-context-weakening-experimental	8d2436d	#176	70	PASS	31	Check the experimental corollaries of the generalized ∗9 entries (CL-118)
+research/cl-149-context-weakening-experimental	8d2436d	#176	71	PASS	28	Check context weakening for the six calculi (CL-149)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	0	SKIP(uses)		actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	1	PASS	0	Validate research metadata
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	2	PASS	4	Install sandbox
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	3	SKIP(uses)		leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	4	PASS	20	Verify detachment and reject a changed conclusion
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	5	PASS	0	Check the Bernays ∗1·5 research proof
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	6	PASS	0	Check the Section A reconciliation alternatives (CL-114, CL-126)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	7	PASS	0	Check the ∗3·3 Transp readings (CL-127)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	8	PASS	22	Check the calculus against its proposed specification
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	9	PASS	9	Check the unexpanded statements of ∗3·1 and ∗3·11
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	10	PASS	5	Check the carried-over Section A controls
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	11	PASS	5	Require negative tests to fail by type mismatch
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	12	PASS	6	Check M2 substitution
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	13	PASS	8	Check soundness of the M2 assertion rules
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	14	PASS	7	Check the truth of the M2 definitional expansions
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	15	PASS	7	Check existential import of the M2 expansions
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	16	PASS	10	Check the ∗9·21 obstruction for compound bodies
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	17	PASS	9	Check soundness of the ∗9 proof trace
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	18	PASS	7	Check the Section A bridge into the M2 formula language
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	19	PASS	3	Check the M2 renaming laws
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	20	PASS	3	Check alpha-equivalence on M2 named syntax
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	21	PASS	3	Check the ramified type specification
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	22	PASS	7	Check uniform existential import of the M2 expansions
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	23	PASS	7	Check regression controls for the quantified definitions
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	24	PASS	6	Check the unconditional ∗9·3 trace
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	25	PASS	6	Check the ∗9·51 to ∗9·521 traces
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	26	PASS	6	Check the printed binding examples
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	27	PASS	9	Check the Section A embedding into M2
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	28	PASS	14	Check the restricted ∗9·21 in the unchanged calculus
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	29	PASS	13	Check the recovery of the
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	30	PASS	7	Check the quantified StepsHold vacuity (CL-131)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	31	PASS	14	Check the quantified semantic regression guards (CL-131)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	32	PASS	0	Run the semantic regression check on the quantified chain (CL-131)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	33	PASS	8	Check the self-contained contraction classification (CL-116)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	34	PASS	5	Check renaming of free names in the ∗9 trace (CL-118)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	35	PASS	8	Check the ∗9 entries generalized over names (CL-118)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	36	PASS	9	Check the ∗9 generality levels (CL-133)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	37	PASS	6	Check generalization-sensitive renaming (CL-137, CL-138)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	38	PASS	10	Check the fourteen ∗9 entries with coinciding names (CL-139)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	39	PASS	5	Check the substitution obstructions (CL-140)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	40	PASS	7	Check context weakening, strengthening and localized freshness (CL-148, CL-149)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	41	PASS	7	Check substitution for proposition and predicate names (CL-150, CL-151)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	42	PASS	8	Check semantic substitution (CL-154)
+research/cl-160-handover	622a56e	CL-160 (contains #169, #175, #177)	43	PASS	9	Check ∗9·2 and ∗9·21 at arbitrary names (CL-153)
