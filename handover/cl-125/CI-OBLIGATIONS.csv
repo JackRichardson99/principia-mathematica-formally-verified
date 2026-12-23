@@ -1,0 +1,61 @@
+index,step,category,introduced_by,in_dry_run_57,body_vs_dry_run,in_branch_A,explicit_axiom_greps,rejects_error_sorry_warning
+0,actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1,infrastructure,#10,yes,same,yes,0,no
+1,Validate research metadata,historical statement coverage (ledger metadata and unit tests),#10,yes,same,yes,0,no
+2,Install sandbox,infrastructure,#10,yes,same,yes,0,no
+3,leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9,infrastructure,#10,yes,same,yes,0,no
+4,Verify detachment and reject a changed conclusion,comparator; definition integrity; primitive calculus basis; statement coverage; changed-conclusion controls; ∗2·33 grouping controls,#10,yes,same,yes,0,no
+5,Check the Bernays ∗1·5 research proof,primitive calculus integrity,#14,yes,same,yes,1,no
+6,Check the Section A reconciliation alternatives (CL-114),historical grouping and route alternatives,#159,no,n/a,yes,2,yes
+7,Check the calculus against its proposed specification,primitive calculus integrity,#109,yes,same,yes,0,no
+8,Check the unexpanded statements of ∗3·1 and ∗3·11,historical statement coverage,#110,yes,same,yes,0,no
+9,Check the carried-over Section A controls,negative regression controls,#113,yes,same,yes,0,no
+10,Require negative tests to fail by type mismatch,negative regression controls,#114,yes,same,yes,0,no
+11,Check M2 substitution,substitution checks,#15,yes,changed,yes,4,no
+12,Check soundness of the M2 assertion rules,soundness,#118,yes,same,yes,2,no
+13,Check the truth of the M2 definitional expansions,axiom audit of a research module,#122,yes,same,yes,3,no
+14,Check existential import of the M2 expansions,axiom audit of a research module,#124,yes,same,yes,3,no
+15,Check the ∗9·21 obstruction for compound bodies,axiom audit of a research module,#135,yes,same,yes,12,yes
+16,Check soundness of the ∗9 proof trace,soundness,#131,yes,same,yes,3,yes
+17,Check the Section A bridge into the M2 formula language,axiom audit of a research module,#116,yes,same,yes,2,no
+18,Check the M2 renaming laws,substitution checks,#117,yes,same,yes,2,no
+19,Check alpha-equivalence on M2 named syntax,substitution checks,#119,no,n/a,yes,2,no
+20,Check the ramified type specification,primitive calculus integrity,#121,yes,same,yes,2,no
+21,Check uniform existential import of the M2 expansions,axiom audit of a research module,#126,yes,same,yes,1,yes
+22,Check regression controls for the quantified definitions,negative regression controls,#127,yes,same,yes,4,yes
+23,Check the unconditional ∗9·3 trace,axiom audit of a research module,#129,yes,same,yes,2,yes
+24,Check the ∗9·51 to ∗9·521 traces,axiom audit of a research module,#130,yes,same,yes,2,yes
+25,Check the printed binding examples,axiom audit of a research module,#133,yes,same,yes,2,yes
+26,Check the Section A embedding into M2,axiom audit of a research module,#134,yes,same,yes,3,yes
+27,Check the restricted ∗9·21 in the unchanged calculus,axiom audit of a research module,#137,yes,same,yes,16,yes
+28,Check the recovery of the,axiom audit of a research module,#145,yes,same,yes,9,yes
+29,Check the experimental extended ∗9·03–∗9·06 (investigation only),axiom audit of a research module,#136,yes,same,no,15,yes
+30,Check ∗9·21 at the,axiom audit of a research module,#136,yes,same,no,22,yes
+31,"Check general quantifier extraction and general ∗9·21 on the extended branch (CL-070, CL-071)",axiom audit of a research module,#138,yes,same,no,87,yes
+32,Check generalized contraction on the extended branch (CL-073),contraction certificates,#140,yes,same,no,18,yes
+33,Check the generalized ∗1 primitives on the extended branch (CL-074),axiom audit of a research module,#141,yes,same,no,30,yes
+34,Check the transport of Section A to quantified formulas (CL-075),axiom audit of a research module,#142,yes,same,no,18,yes
+35,Check localized soundness and the side-condition evidence (CL-078),soundness,#143,yes,same,no,17,yes
+36,Check the soundness defect regression (CL-081),negative regression controls,#143,yes,same,no,17,yes
+37,"Check soundness of the supported sub-calculi (CL-083, CL-085)",soundness,#144,yes,same,no,36,yes
+38,Check the non-vacuity certificates and negative controls (CL-084),non-vacuity certificates,#144,yes,same,no,8,yes
+39,"Check Section A without ∗1·2, matrix refutations and re-derivations (CL-087)",contraction certificates,#146,yes,same,no,99,yes
+40,"Check ∗9·11 against existential contraction and the contraction-free transport (CL-086, CL-087)",contraction certificates,#146,yes,same,no,10,yes
+41,Check the permanent semantic regression guards (CL-088),semantic regression guards,#147,yes,same,no,14,yes
+42,"Check the generalized ∗9·11 calculus, contraction and Section A transport (CL-090, CL-092, CL-093)",contraction certificates,#148,yes,same,no,24,yes
+43,Check soundness and non-vacuity of generalized ∗9·11 (CL-091),non-vacuity certificates,#148,yes,same,no,12,yes
+44,Check the typed-interpretation feasibility results (CL-095),axiom audit of a research module,#149,yes,same,no,18,yes
+45,Check the strength of generalized ∗9·11 (CL-096),axiom audit of a research module,#149,yes,same,no,24,yes
+46,"Check the contraction classification, searched derivations and lifted proofs (CL-094)",contraction certificates,#150,yes,same,no,52,yes
+47,Check the first lifting of printed proofs without ∗1·2 (CL-094),contraction certificates,#150,yes,same,no,92,yes
+48,Check the second searched derivations without ∗1·2 (CL-094),contraction certificates,#150,yes,same,no,22,yes
+49,Check the second lifting of printed proofs without ∗1·2 (CL-094),contraction certificates,#150,yes,same,no,10,yes
+50,Check the complete typed semantics (CL-102),axiom audit of a research module,#151,yes,same,no,11,yes
+51,Check typed models and unrestricted non-derivability (CL-102),axiom audit of a research module,#151,yes,same,no,17,yes
+52,Check candidates separating GTrace from XTrace (CL-103),axiom audit of a research module,#152,yes,same,no,30,yes
+53,Check successive extension of ∗9·11 by level (CL-105),axiom audit of a research module,#153,yes,same,no,28,yes
+54,Check six-valued matrices for four Section A schemata (CL-104),contraction certificates,#154,yes,same,no,16,yes
+55,Check the affine sequent embedding (CL-104),contraction certificates,#154,yes,same,no,3,yes
+56,Check affine proofs of 34 Section A schemata (CL-104),contraction certificates,#154,yes,same,no,34,yes
+57,Check ∗10 prerequisites on the experimental calculi (CL-107),axiom audit of a research module,#156,yes,same,no,18,yes
+58,Check the port of,axiom audit of a research module,#160,no,n/a,no,9,yes
+59,"Check the restricted extension, universal before existential (CL-072)",axiom audit of a research module,#139,yes,same,no,34,yes

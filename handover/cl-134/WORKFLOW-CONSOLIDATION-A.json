@@ -1,0 +1,54 @@
+{
+ "superseded": {
+  "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1": 22,
+  "Validate research metadata": 22,
+  "Install sandbox": 22,
+  "leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9": 22,
+  "Verify detachment and reject a changed conclusion": 22,
+  "Check the Bernays \u22171\u00b75 research proof": 22,
+  "Check the Section A reconciliation alternatives (CL-114, CL-126)": 0,
+  "Check the \u22173\u00b73 Transp readings (CL-127)": 0,
+  "Check the calculus against its proposed specification": 1,
+  "Check the unexpanded statements of \u22173\u00b71 and \u22173\u00b711": 1,
+  "Check the carried-over Section A controls": 1,
+  "Require negative tests to fail by type mismatch": 1,
+  "Check M2 substitution": 14,
+  "Check soundness of the M2 assertion rules": 5,
+  "Check the truth of the M2 definitional expansions": 5,
+  "Check existential import of the M2 expansions": 5,
+  "Check the \u22179\u00b721 obstruction for compound bodies": 2,
+  "Check soundness of the \u22179 proof trace": 3,
+  "Check the Section A bridge into the M2 formula language": 1,
+  "Check the M2 renaming laws": 1,
+  "Check alpha-equivalence on M2 named syntax": 1,
+  "Check the ramified type specification": 1,
+  "Check uniform existential import of the M2 expansions": 1,
+  "Check regression controls for the quantified definitions": 1,
+  "Check the unconditional \u22179\u00b73 trace": 1,
+  "Check the \u22179\u00b751 to \u22179\u00b7521 traces": 1,
+  "Check the printed binding examples": 1,
+  "Check the Section A embedding into M2": 1,
+  "Check the restricted \u22179\u00b721 in the unchanged calculus": 1,
+  "Check the recovery of the": 0,
+  "Check the quantified StepsHold vacuity (CL-131)": 0,
+  "Check the quantified semantic regression guards (CL-131)": 0,
+  "Run the semantic regression check on the quantified chain (CL-131)": 0,
+  "Check the self-contained contraction classification (CL-116)": 0,
+  "Check renaming of free names in the \u22179 trace (CL-118)": 0,
+  "Check the \u22179 entries generalized over names (CL-118)": 0,
+  "Check the Section A reconciliation alternatives (CL-114)": 0,
+  "Check the \u22179 generality levels (CL-133)": 0
+ },
+ "merged3": [
+  {
+   "step": "Check M2 substitution",
+   "refs": [
+    "origin/research/cl-131-quantified-safeguards",
+    "origin/research/cl-118-star9-generalization"
+   ]
+  }
+ ],
+ "conflicts": [],
+ "deleted_by_descendant": [],
+ "steps": 38
+}

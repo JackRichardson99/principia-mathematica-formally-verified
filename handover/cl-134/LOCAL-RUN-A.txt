@@ -1,0 +1,39 @@
+0	SKIP(uses)	actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+1	PASS	0s	Validate research metadata
+2	PASS	3s	Install sandbox
+3	SKIP(uses)	leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+4	PASS	18s	Verify detachment and reject a changed conclusion
+5	PASS	0s	Check the Bernays ∗1·5 research proof
+6	PASS	0s	Check the Section A reconciliation alternatives (CL-114, CL-126)
+7	PASS	0s	Check the ∗3·3 Transp readings (CL-127)
+8	PASS	22s	Check the calculus against its proposed specification
+9	PASS	9s	Check the unexpanded statements of ∗3·1 and ∗3·11
+10	PASS	5s	Check the carried-over Section A controls
+11	PASS	5s	Require negative tests to fail by type mismatch
+12	PASS	6s	Check M2 substitution
+13	PASS	6s	Check soundness of the M2 assertion rules
+14	PASS	6s	Check the truth of the M2 definitional expansions
+15	PASS	7s	Check existential import of the M2 expansions
+16	PASS	9s	Check the ∗9·21 obstruction for compound bodies
+17	PASS	8s	Check soundness of the ∗9 proof trace
+18	PASS	6s	Check the Section A bridge into the M2 formula language
+19	PASS	3s	Check the M2 renaming laws
+20	PASS	4s	Check alpha-equivalence on M2 named syntax
+21	PASS	3s	Check the ramified type specification
+22	PASS	8s	Check uniform existential import of the M2 expansions
+23	PASS	7s	Check regression controls for the quantified definitions
+24	PASS	6s	Check the unconditional ∗9·3 trace
+25	PASS	7s	Check the ∗9·51 to ∗9·521 traces
+26	PASS	6s	Check the printed binding examples
+27	PASS	8s	Check the Section A embedding into M2
+28	PASS	14s	Check the restricted ∗9·21 in the unchanged calculus
+29	PASS	14s	Check the recovery of the
+30	PASS	8s	Check the quantified StepsHold vacuity (CL-131)
+31	PASS	14s	Check the quantified semantic regression guards (CL-131)
+32	PASS	0s	Run the semantic regression check on the quantified chain (CL-131)
+33	PASS	7s	Check the self-contained contraction classification (CL-116)
+34	PASS	6s	Check renaming of free names in the ∗9 trace (CL-118)
+35	PASS	8s	Check the ∗9 entries generalized over names (CL-118)
+36	PASS	10s	Check the ∗9 generality levels (CL-133)
+TOTAL 37 FAILS 0
+done
