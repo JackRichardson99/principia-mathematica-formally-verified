@@ -18,7 +18,7 @@ follow the pattern; it does not decide satisfiability of new hypotheses.
 import csv, os, re, sys, tempfile, shutil
 
 IMPOSSIBLE = ["StepsHold", "XStepsHold"]
-SOUND_NAME = re.compile(r"^[gx]?sound(S|_given_steps)?$")
+SOUND_NAME = re.compile(r"^t?[gx]?sound(S|_given_steps)?$")  # CL-120: t-prefixed typed soundness included
 DECL = re.compile(r"^(?:private )?(?:theorem|lemma) (\S+)", re.M)
 
 def decls(root):
