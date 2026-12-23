@@ -1,0 +1,290 @@
+# Claude handover log
+
+Cumulative record of Claude's assignments on this project from 22 December 2026, for Jack Richardson and for review by Codex. Every entry is provisional. Nothing here declares a milestone complete or publishes a conclusion. Starting state and evidence are in [BASELINE-RECONCILIATION.md](BASELINE-RECONCILIATION.md).
+
+## Working rules in force
+
+Jack's instructions of 22 December 2026: dedicated branches and draft PRs only; no merges into `main`, force-pushes or branch deletions; no `sorry`, `admit`, new axioms or weakened statements; keep Lean verification, transcription, reconstruction, modern proof and interpretation distinct; record suspected errors rather than correcting the text silently; use scans for notation; record exact commands and results. The local AGENTS.md asks for Principia publication at milestones; Jack's later instruction not to publish takes precedence, so proposed Principia updates are written below instead.
+
+## Environment
+
+- Lean 4.35.0 (`eb6cafb7`), from the GitHub release archive, linked with `elan toolchain link` because `release.lean-lang.org` is refused by this session's network.
+- bubblewrap 0.9.0 installed with apt on 22 Dec after Jack's approval. `bwrap --ro-bind / / --unshare-all /bin/echo` ran, and `bash verify.sh` on `main` 18a14c9 exited 0 with the comparator's own sandbox: con-ron accepted 694 declarations, Nanoda and the Lean kernel accepted the solution ("Your solution is okay!"), and both changed-conclusion controls were rejected. No sandbox or comparator setting was changed.
+- en.wikisource.org is refused by this session's network, so page images and transcriptions there cannot be read here.
+
+## Assignment log
+
+### Task 01 · Baseline reconciliation · 22 Dec 2026
+
+- Branch `docs/baseline-reconciliation` from `main` 18a14c9. Adds BASELINE-RECONCILIATION.md and this file. No Lean, ledger or script changes.
+- Verification on `main`: `lake build` succeeded; `lake env lean Solution.lean` gave 197 no-axiom lines and 5 classical semantic results; `python3 scripts/check_ledger.py` reported 189/189 and 6 definitions; `python3 -m unittest discover -s Tests` ran 16 tests OK. `verify.sh` stopped at the comparator (no `bwrap`).
+- Findings that change later work: #84's role check fails against S1's eight new declarations; #83 and #20 give conflicting accounts of ∗3·3; `verification/section-a-controls` has no PR and conflicts with S4 and S2; #43's CI awaits maintainer approval; #10 is superseded except four documentation lines.
+
+### Assignment 2 · H2 calculus specification · draft PR #109
+
+- Branch `audit/section-a-calculus-specification` (6ff4b7b, f8c887d, 35c8fbb) on 18a14c9. Adds `Tests/Lean/CalculusSpec.lean`, `scripts/check_calculus_spec.sh` and a CI step at the end of the workflow.
+- `bash scripts/check_calculus_spec.sh`: the specification holds in Calculus, Challenge and Solution; six built mutations each fail with one named error. `bash verify.sh` exit 0. CI success (runs 51086633227, 51086648842).
+- Open: human approval of the specification against Vol. I pp. 95–102; `holds` is not specified; no change record for altered primitives yet.
+
+### Assignment 3 · H1 residual, ∗3·1 and ∗3·11 · draft PR #110
+
+- Branch `audit/section-a-unexpanded-3-1` (8bd78c0). Adds `Tests/Lean/StatementForms.lean`, `scripts/check_statement_forms.sh`, CI step after verify.sh.
+- Both modules keep p.q on the printed side; three unfolded copies build and fail with one named error each. `bash verify.sh` exit 0; CI success (51086468220, 51086528279).
+- Comparator probe (disposable copy of `main`, ∗3·1 unfolded in Solution): `lake comparator` failed with "Challenge and solution theorem statement do not match: 'Principia.PM_3_1'". The comparator compares statements syntactically, so #110 adds the Challenge-side guard and a named test.
+
+### Assignment 4 · #84 role check against the M1-R stack · draft PR #111
+
+- Branch `integration/m1r-with-coverage-roles` = #69 tip 3aa5f1b + merge of #84 tip 2d703b8 + classification (4ff6736). Helpers: `middleFactors`, `exportEquiv`. Comparisons: `transp_shapes_ne`, `class_limits`, `scope_575`, `cross_554`, `cross_555`, `condition_571`. All eight axiom-free.
+- Role check passes. `verify.sh` then fails in #81's right-grouped ∗2·33 fixture: #50's ∗5·53 example (be47e22) relies on the left-grouped body and no longer type-checks (`Solution.lean:1906:2: Type mismatch`). Same failure in CI run 51086806134. Comparator passed before that point.
+- Open decision for Jack or Codex: restate #50's example literally, or count the downstream failure as detection in #81. Not changed by me.
+
+### Assignment 5 · ∗3·3 in #20 and #83 · draft PR #112
+
+- Both docstrings are accurate for their own proof terms: `main`/#83 apply ∗2·15 directly with the Id steps absorbed definitionally; #20 proves both Id steps by ∗2·08 and joins every step by Syll.
+- Branch `integration/s2-s1-exportation` = #106 tip + merge of #69 tip, resolving the conflict by keeping #20's term and #106's ∗3·27 comparison with a docstring that describes the kept term exactly. Metadata OK, `bash verify.sh` exit 0, CI run 51088251582 success (second run pending at the time of writing).
+- Historical evidence used: #20's reading of the p. 117 facsimile and VOLUME-I-TRACKER.md. I could not read p. 117 (Wikisource refused; the stored Gutenberg copy available here stops before p. 117). Needs a human reading.
+
+### Assignment 6 · 11 controls on the review branch · draft PR #113
+
+- Branch `audit/section-a-controls-carryover` (2cab064). Substitution and grouping controls in `Tests/Lean/SubstitutionControls.lean` (axiom-free in both modules, with new negative `sequentialSwapDiffers`); six metatheory statements fixed in `Tests/Lean/MetatheoryForms.lean` with a weakened `identityInterpretation` as negative twin. Challenge.lean and Solution.lean unchanged.
+- `bash verify.sh` exit 0; CI success (51088725135, 51088811190). Conflicts with #109 only at the end of the workflow file (keep both steps).
+
+### Register and CL-006 memo · 22 Dec
+
+- Jack supplied the 24-item CL register (from Codex). Added CLAUDE-RESEARCH-PROGRAMME.md and CLAUDE-TASK-REGISTER.csv on this branch (dbcab89).
+- memos/CL-006-grouping33-fixture-conflict.md: #81's right-grouped ∗2·33 fixture requires a buildable Solution; #50's ∗5·53 example depends on the left-grouped body by design. Four options compared; option A (move the example to a test file) tested on a scratch copy of 4ff6736 only: verify.sh exit 0 and the relocated example still fails on a right-grouped ∗2·33. Decision reserved for Codex and Jack. Failing log kept in the shared folder (SHA-256 031e38d4…afbeb48).
+
+### CL-005 · Negative tests · draft PR #114
+
+- Branch `audit/cl-005-negative-tests` (9c5ada9). `scripts/check_negative_tests.sh` with `Tests/Lean/NegativeTestPrelude.lean`; CI step at the end of the workflow.
+- On a disposable copy of `main`, `Derives.taut` misspelled inside the negative test at Solution.lean line 91 still built. The checker rejects it ("Unknown constant").
+- Results: 4/4 negatives on `main`, 7/7 on #69, 9/9 on #106 fail with a type mismatch. `bash verify.sh` exit 0.
+
+### CL-010 · Dependency graphs · draft PR #115
+
+- Branch `research/cl-010-dependency-graphs` (1fae55f). `Research/Dependencies/FormalDeps.lean` reads elaborated proof terms; `compare_dependencies.py` compares with PM-MATS (`deps_pm`) and `scripts/lean_refs.py`.
+- At `main`: 84 same, 52 add steps, 11 through helpers, 42 with an unused citation (25 on #69). Textual scanner over-reports ∗2·02 for ∗2·73 (local `have lift` matches `Rule.lift`); #66's scanner is correct there.
+
+### CL-014 · Section A bridge into M2 · draft PR #116 (stacked on #107)
+
+- Built the M2 tip (#107, 109d89a) locally: Binding.lean 138 and SectionB.lean 117 `#print axioms` lines, all axiom-free; M2 Python tests OK.
+- M2 had no reference to Calculus.lean. `Research/M2/SectionABridge.lean` (d52d6f8): `embed` injective, `embed_imp`, `embed_subst` (with `substAtoms` shifting under binders), `embed_ready`, `derives_embed`, `conservative` (`DerivesF (embed p) ↔ Derives p` via a retraction), control `reaches_quantified`. Nine declarations, axiom-free; CI step added.
+- Coverage of CL-015 to CL-017 by existing M2 theorems recorded in the register. Gaps: renaming identity, a general lifting lemma, explicit alpha-equivalence on named syntax, an interpretation of `SectionB.F` and soundness of `Assert`.
+
+### CL-016 · Renaming laws · draft PR #117 (stacked on #107)
+
+- `Research/M2/Renaming.lean` (ed8894f): `ren_ext`, `ren_id`, `ren_comp`, `ren_lift`, control `ren_moves`; axiom-free; CI step (conflicts with #116 only at the workflow's end).
+
+### CL-017 · Semantics and soundness · draft PR #118 (stacked on #107)
+
+- `Research/M2/Soundness.lean` (5c86ce8): `evalF` on `SectionB.F`; `act_agree`, `applyF_iff`, `generalize_iff`, `unused_iff`, `sound` for `Assert`, control `pm913_needs_independence`. Six declarations, axiom-free; CI step.
+- Not covered: `DerivesF` (#116) and `Expands` under `evalF`.
+
+## Outstanding questions for Jack
+
+1. Answered 22 Dec: the CL register came from Codex and is now in CLAUDE-RESEARCH-PROGRAMME.md.
+2. #111: how should the ∗5·53 example (#50) and #81's ∗2·33 fixture be reconciled?
+3. #43 (skishore23) still needs a maintainer to approve its workflow run. I have not approved or run it.
+
+## Proposed Principia updates (not posted)
+
+- **Research notes:** a short note "Section A · What the comparator rejects" recording the 22 Dec probe (an unfolded ∗3·1 statement is rejected; a changed definition body is not, per #81), with the commands and revision.
+- **Exposition:** none.
+- **Paper:** none.
+- **Lean ledger:** none; no new verified declarations or historical credit.
+- **Discussion:** which ∗3·3 route to keep (direct ∗2·15 on `main`, or #20's explicit Id steps), pending a reading of p. 117; whether the ∗5·53 grouping example should depend on the body of ∗2·33.
+- **Project status:** the page cites #96, #41 and #97 as the latest drafts; GitHub now reaches #106, #69 and #107, plus #108–#113. The 11 controls it links on the review branch are now proposed in #113. The formalization stage is blocked by the platform's Challenge.lean size limit, not by verification.
+
+## 22 December, CL-024 handover files
+
+The handover set now lives in `handover/` on this branch: VERIFICATION-RESULTS.md, AXIOM-AUDIT.md, INTEGRATION-ORDER.md, OPEN-QUESTIONS.md, FAILED-APPROACHES.md, REPRODUCTION-INSTRUCTIONS.md, PROPOSED-PROJECT-UPDATES.md (not posted), CHANGED-DECLARATIONS.csv, HISTORICAL-DISCREPANCIES.csv and SHA256SUMS. With this file and CLAUDE-TASK-REGISTER.csv that is the full CL-024 list. All entries are provisional pending Codex's review.
+
+## 22 December, CL-016, CL-018, CL-021, CL-022
+
+- #119 alpha-equivalence on M2 named syntax (9 axiom-free), CI success.
+- #120 Section B implementation ledger, regenerated in CI; records two discrepancies (comment placement above `Trace.pm16`; ∗9·501 and others named only in commit subjects or namespaces). CI success.
+- #121 ramified types preliminary specification in Research/M3 (9 axiom-free); reducibility not postulated.
+- memos/CL-022-methodological-memorandum.md drafted on this branch.
+- #122 (on #118): the Expands steps d01–d08 preserve truth when every existential disjunct of the source has a realized type; control shows d05 fails with no individuals. `expands_iff` uses the three permitted classical axioms.
+
+## 22 December, Codex follow-up (relayed by Jack at 16:22 UTC)
+
+- CL-006: option A drafted as #123 on #111. The ∗5·53 example moved unchanged to `Tests/Lean/GroupingReadings.lean`. Both safeguards are kept and verify.sh exits 0. The memo has a resolution section (same text on #108 and #123), and #111 keeps the failing evidence.
+- CL-025: #124 on #122, with `Research/M2/EXISTENTIAL-IMPORT.md`. Exact conditions for every expansion step, typed counterexamples, and a statement of where witnesses come from in M2. No historical attribution.
+- Every draft PR, with its head, base and CI: `handover/PR-INVENTORY.md`.
+- Remaining integration conflicts: S1 and S2 differ textually on the ∗3·3 docstring (resolved in #112). Workflow steps appended at the end of comparator.yml conflict trivially between #109, #110, #113, #114 and #116 to #124; keep every step. README section numbers clash between #116 and #119.
+- Still open for lack of source access: CL-008, CL-009, CL-011, CL-012, CL-013, CL-020.
+
+## 22 December, private research materials
+
+Jack supplied Muse's research materials privately on 22 December. On his instruction, nothing from them, and no finding drawn from them, is committed here. CL-011, CL-013, and parts of CL-012, CL-008 and CL-009 were worked on those materials. The notes are kept in the project's private folder, for Codex and Jack. CL-020 is not started for lack of a page-verified ∗9 source. CL-008, CL-009, CL-011, CL-012, CL-013 and CL-020 stay open where their sources remain incomplete.
+
+## 22 December, CL-026 to CL-029
+
+Jack assigned CL-026 to CL-029 at 18:33 UTC and authorized comparison with Spook's primary-source evidence. All four rest on restricted materials, so, as for CL-011 to CL-013, their findings are kept in the project's private folder and nothing from them is committed here. Status only:
+
+- CL-026, cross-agent reconciliation: drafted. Each observation keeps its agent's provenance, and Spook's page and witness citations are recorded as claims, not as my inspection.
+- CL-027, the 26 Section A citation discrepancies: drafted. Each case is classified. Draft #125 (80d4c72, on #69) follows the printed routes of ∗2·38 (by Sum and Perm, "analogous to ∗2·36") and ∗4·2 ([Id.∗3·2]). Statements are unchanged. verify.sh exits 0 (log SHA-256 eadc9b66…1d47), check_ledger.py passes and 18 tests pass. CI is green. No historical statement was changed.
+- CL-028, critical apparatus for the three ∗95 differences and the ∗3·03 self-citation: drafted. The base text is not altered.
+- CL-029, inventory reconciliation: drafted with explicit counting conventions and alternative totals. No total is promoted to authoritative status.
+
+All four are provisional pending independent review by Codex.
+
+## 22 December, CL-030 to CL-047 (first round)
+
+Jack registered CL-030 to CL-047 at 19:05 UTC and supplied Spook's SP-010 to SP-020 privately, with 1910 and 1963 page images of ∗9. On his instruction the historical findings stay in the project's private folder. Done in this round:
+
+- CL-030, register reconciliation: REGISTER-RECONCILIATION.md. CL-030 to CL-047 are added to the register, and STATUS.md is kept current.
+- CL-033, draft #127 (e8825fd, on #124): 15 regression controls for the eight quantified definitions. 12 are syntactic through `expansion_unique` and 3 semantic. Local check: no errors, and 15 of 15 axiom lines as expected.
+- CL-034, draft #126 (2de9c64, on #124): uniform validity of d05–d08 is equivalent to a realized existential type (d05, d06), or that or an unrealized universal type (d07, d08). Eight theorems, all on the permitted classical axioms.
+- CL-036, draft #128 (2869791, on #107): ∗9·501's content was already proved as the existential conjunct of `Scope95.sum_routes`. Docstrings now name it. Documentation only.
+- CL-031 and CL-032, with the historical parts of CL-033 and CL-034: drafted privately.
+
+CL-020 is superseded by CL-038.
+
+- CL-038, draft #129 (ef33c98, on #107): ∗9·3 is traced with no premise. The ∗9·21 instance at the compound body φx ∨ (y).φy is derived in Trace by the printed ∗9·21 pattern, through 13 existing definitional steps, with no new rule. All four declarations are axiom-free.
+- CL-039, draft #130 (a532536, on #107): ∗9·51, ∗9·511, ∗9·52 and ∗9·521 are traced, axiom-free. ∗9·31 is blocked on a decision about ∗9·03 with an existential operand (STATUS.md). CL-037 dependency comparison drafted privately.
+- CL-040, draft #131 (80419d5, on #124): every Trace rule is sound under evalF given that the definitional steps used are equivalences, and `atstep_iff` proves each AtStep is one when existential types are realized. `steps_can_fail` shows the condition matters over the empty domain.
+- CL-052, draft #132 (50e4260, on #131), experimental on Codex's approval: ∗9·31 is proved relative to `AtStep.univExist`, the ∗9·03 shape with an existential operand. It is not derived in the unchanged calculus. The case is an equivalence over every domain, and controls separate it from ∗9·07 and rule out capture and quantifier interchange. SectionB's axiom lines are unchanged.
+
+## Programme II close (CL-035, CL-041 to CL-047)
+
+- **CL-035:** draft #133, printed binding conventions checked by example. The historical audit is private.
+- **CL-041:** draft #134. Section A derivations embed in Trace rule for rule, with semantic conservativity given #131's step provision. #116 already has the proof-theoretic form for the elementary schemata.
+- **CL-042, CL-044, CL-045, CL-046:** drafted privately because they rest on restricted transcriptions.
+- **CL-043:** all 26 cases classified.
+- **CL-047:** the package is in handover/programme-ii/. The ∗9 final ledger, the historical discrepancies and the proposed project updates are private.
+- **Checks:** 59 new declarations, 39 of them axiom-free. CI is green on #125–#134 (#111 red by design). The only pairwise conflicts are in comparator.yml.
+- **Not merged and not published.** Everything waits for Codex's audit.
+
+## CL-053 to CL-060 (started 22 Dec, on Jack's and Codex's Option 1)
+
+- **CL-053:** draft #135, with the forced prenex chain, the countermodel to every single instantiation, conditional non-derivability of those instances, and semantic validity. The four kinds of claim are kept apart.
+- **CL-056 test case:** contraction at (x):(∃y).φ(x,y) is blocked in the same way.
+- **CL-054:** GENERALIZED-PROPOSITIONAL-CALCULUS.md. The base step already needs ∗9·31 (#132), and repeating the printed proofs needs ∗9·03–∗9·06 with compound operands. Waiting on a decision about an extended scope convention.
+
+## CL-061 to CL-069 (22 Dec, both routes authorized)
+
+- **CL-061:** the scope of the obstruction is recorded on #135. No impossibility result is claimed.
+- **CL-062 to CL-064, CL-066:** #136, experimental. ∗9·03–∗9·06 for any operand live in a separate relation, sound in the same domains as d03–d06. ∗9·21 is derived at the (∃,∃) and (∀,∀) bodies, with no axioms. Conservativity is open.
+- **CL-065:** #137. In the unchanged calculus ∗9·21 is derived for (∀,∃) bodies. (∀,∀) and (∃,∀) are blocked as in #135.
+- **CL-067:** private. 1910 p. 134 restricts p and q to elementary propositions, and p. 135 rejects mathematical induction for the extension. The notes on #132 and #135 were corrected to match.
+- **CL-068:** not started. Its condition, a general ∗9·21, is not met.
+- **CL-069:** handover/programme-iii/DUAL-CALCULUS-COMPARISON.md.
+
+## CL-070 to CL-075 (22 Dec, Programme IV)
+
+- **CL-070, CL-071:** #138, experimental. General extraction gives ∗9·21 in the extended calculus under four side conditions, axiom-free. #138 is kept as the experimental general-extraction baseline.
+- **CL-072:** #139. The restricted extension reproduces ∗9·21 at the #135 bodies, and whenever ψ is elementary and φ has no top-level ∀. The general case is open, and free order is not shown necessary.
+- **CL-073 to CL-075:** #140 to #142. Contraction, ∗1·3–∗1·6 and Section A transport. Contraction and transport hold relative to ∗9·11 at non-elementary bodies.
+
+## CL-078, CL-081 to CL-089 (22 Dec, soundness defect first)
+
+- **CL-081, CL-082:** #143. `StepsHold` and `XStepsHold` hold exactly when the context has no model, so the earlier soundness results are vacuous. The 32-row audit and the correction notices are prepared. The notices are not applied. Earlier failures stay visible.
+- **CL-078, CL-083 to CL-085:** #144 and #145.
+  - Full `Trace` is unsound under `evalF`.
+  - The supported sub-calculi `TraceS` and `XTraceS` are sound, given one individual, and certified non-vacuous.
+  - The four #135 and #137 results are recovered for `TraceS` only.
+- **CL-086:** #146. ∗9·11 at a body is interderivable with contraction at its existential. No rule is added.
+- **CL-087:** #146. Fourteen Section A propositions are derivable without ∗1·2 and transport unconditionally. Sixty-five provably need ∗1·2, by finite matrices. One hundred and nine are open.
+- **CL-088:** #147. Semantic regression guards in CI.
+- **CL-089:** handover/programme-iv/ (this round) and a private research memorandum.
+- **Side conditions:** handover/programme-iv/SIDE-CONDITIONS.md. The historical column is not yet checked.
+- **Not done:** CL-076 (needs a sound semantics), the full CL-077 note, and Route A.
+
+## Correction (22 Dec 2026): entries CL-040, CL-041, CL-053, CL-062 to CL-065, CL-070 to CL-072
+
+The entries above are kept unchanged as the record. The soundness results they mention that assume `StepsHold` or `XStepsHold` are vacuous (#143). Each affected PR description and document now carries a dated correction:
+
+- **CL-040 (#131):** handover/programme-ii/MATHEMATICAL-RESULTS.md item 5.
+- **CL-041 (#134):** M1-M2-CONSERVATIVITY.md and OPEN-FOUNDATIONAL-QUESTIONS.md item 6.
+- **CL-053 (#135):** STAR-9-21-OBSTRUCTION.md.
+- **CL-062 to CL-064 (#136):** EXTENDED-DEFINITIONS-SOUNDNESS.md and EXTENSION-CONSERVATIVITY.md.
+- **CL-065 (#137):** RESTRICTED-STAR-9-21.md.
+- **CL-070, CL-071 (#138):** GENERAL-EXTRACTION.md.
+- **CL-072 (#139):** RESTRICTED-EXTENSION-COMPARISON.md.
+- **CL-069:** handover/programme-iii/DUAL-CALCULUS-COMPARISON.md.
+
+**Correction, 22 Dec 2026.** Applied after review by Codex. The text above is kept unchanged as the record. See #143 (the defect and the audit), #144 (supported soundness) and #145 (#137's recovery).
+
+- **Vacuous original theorems:** "Sound under #131's provision" is vacuous for both calculi (#143).
+- **Unaffected syntactic results:** The derivability comparison between the original and extended calculi is unaffected.
+- **The semantic counterexample:** Full `Trace` is unsound under `evalF`: `SupS.trace_unsound` (#144) derives a formula that is false in a model of `ctxO`.
+- **Recovered in the restricted sound calculi:** The supported sub-calculi `TraceS` and `XTraceS` are sound (#144). #135's and #137's non-derivability results hold for `TraceS` (#144, #145).
+- **Still open in the original calculi:** Soundness of the original `Trace` and of `XTrace` is not available under `evalF`. Non-derivability in either unrestricted calculus is open.
+
+Results recovered in `TraceS` or `XTraceS` hold only in those restricted sound calculi. They do not establish non-derivability in the original `Trace` or the unrestricted `XTrace`.
+
+## CL-090 to CL-100 (22 and 23 Dec, Programme V)
+
+- **Corrections.** The prepared notices were applied on Jack's and Codex's
+  decision. They are dated, sit beneath the original text, were carried up the
+  stacks, and were checked as visible on GitHub.
+- **CL-090 to CL-093:** #148. `GTrace` adds ∗9·11 at every admissible body as
+  one constructor, with no axiom. In it, contraction and Section A transport
+  are unconditional. `GTraceS` is sound and certified.
+- **CL-095, CL-096:** #149.
+  - `Trace` is unsound over every domain, and only six types have values.
+  - A typed space fixes the failing step. The full typed semantics is not built.
+  - `GTrace` is exactly `XTrace` plus existential contraction.
+- **CL-094:** #150. Section A without ∗1·2: 85 free, 65 need it, 38 open.
+- **CL-097, CL-098:** private. A historical note on ∗9·11 (1910 pp. 136–138),
+  and an academic draft of the defect report.
+- **CL-099:** handover/programme-v/SECTION-B-READINESS.csv. ∗9 is not
+  declared complete.
+- **CL-100:** handover/complete/, the consolidated handover for CL-001 to
+  CL-100.
+
+## CL-101 to CL-110 (23 Dec, Programme VI, on the 23 Dec architecture decision)
+
+All results are drafts, unmerged and provisional pending Codex. The stack is
+#151 ← #152 ← #153 ← #154 ← #155 ← #156 ← #157, all based on #150.
+
+- **CL-101 (#151):** `ARCHITECTURE-DECISION-STAR-9-11.md` records the
+  decision. Generalized ∗9·11 is a reconstruction convention, not a printed
+  schema. The calculus policy is recorded, and conservativity is left open.
+- **CL-102 (#151, `d4e4683`):** complete typed semantics, beside the old one.
+  - `tsound`, `txsound`, `tgsound`: `Trace`, `XTrace` and `GTrace` are sound
+    for it over any inhabited domain, with no step hypothesis.
+  - The #135 instances `MI`/`MCI` are underivable in all three,
+    unconditionally. This strengthens #135.
+  - `badF` holds in every typed model.
+  - The old `evalF`, `trace_unsound` and the restricted calculi are unchanged.
+- **CL-103 (#152, `8fc7734`):** the drinker proposition is derivable in
+  `XTrace` by a cut (`DR_extended`). Contraction at (∃x)(y)A(x,y) (`CR`) is in
+  `GTrace`; whether it is in `XTrace` is open.
+- **CL-105 (#153, `942dfd7`):**
+  - the uniform schema is the union of the levels `GTraceL n`, and every
+    derivation has a finite level;
+  - level 0 is conservative over `XTrace`;
+  - level n gives contraction at count n + 1 (`con_levelL`);
+  - count, depth and type level differ; ramified order is not modelled.
+- **CL-104 (#154, `2ef9fe4`):** all 38 settled and Lean-checked. 34 are free,
+  by a proved embedding of cut-free affine sequent proofs (`ASeq.sound`). Four
+  need ∗1·2, by six-valued matrices. Final counts 119/69/0; the CL-094 counts
+  85/65/38 are kept as record.
+- **CL-106 (#155, `a9aa898`):** ∗9 audit of all 49 entries. 26 are proved only
+  at fixed variables, and 27 have `TraceS` unchecked. ∗9 is not declared
+  complete.
+- **CL-107 (#156, `544f906`):**
+  - `liftA`: Section A in `GTrace` at admissible instances;
+  - `liftC`: its ∗1·2-free part in `XTrace`;
+  - ∗10·1 and ∗10·12 general in `XTrace`;
+  - function binders are outside `Good`.
+- **CL-108:** private academic draft (memo/CL-108-…).
+- **CL-109 (#157, `123d6a7`):** integration plan.
+  - Disposable branch `integration/cl-109-dry-run`: main plus the chain plus 55
+    other pull requests.
+  - Full CI passes (run 51217658974), with #132 reverted, the workflow rebuilt,
+    and #145's `soundS` registered.
+- **Process correction.** #154–#156 first failed CI on the non-vacuity
+  registry check, because I had run only the modules' own steps locally. They
+  were fixed by `40e9635`, and all three then passed. CSV line endings written
+  as CRLF were restored to LF (`2ef9fe4`, `a9aa898`, `123d6a7`). Before every
+  push, run `python3 scripts/semantic_regression.py --self-test`.
+- **Superseded claims.**
+  - "38 undetermined" (CL-094) is superseded by CL-104.
+  - "#135 non-derivability relative to `StepsHold`" is superseded by the
+    unconditional result of CL-102.
+  - "The full typed semantics is not built" (CL-095) is superseded by CL-102.
+  - The CL-095 statement that `Trace` is unsound stays true for `evalF`.
