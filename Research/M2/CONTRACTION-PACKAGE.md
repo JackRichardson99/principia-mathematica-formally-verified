@@ -66,6 +66,8 @@ For a refutation, the evidence is: a matrix (truth tables for ∼ and ∨, ⊃ r
 | 1 | 0 | 0 | 1 | 2 |
 | 2 | 2 | 0 | 2 | 0 |
 
+M3 is Bernays's matrix "Group I" from his 1926 paper (*Math. Z.* 25, 305–320), which he used to show that ∗1·2 is independent of ∗1·3 to ∗1·6: with α, β, γ read as 0, 1, 2, his equations ∼α = β, ∼β = α, ∼γ = γ, α ∨ p = p ∨ α = α, β ∨ p = p ∨ β = p and γ ∨ γ = α give exactly the tables above, with α designated (as read in R. Zach's English translation, 2012, pp. 43–58). So 63 of the 69 refutations use Bernays's own independence matrix; M4a, M4b and N1 to N4 are not his. Found in the CL-130 literature review.
+
 ### M4a (4 values, designated {0}; refutes 1)
 
 | a | ∼a | a∨0 | a∨1 | a∨2 | a∨3 |
