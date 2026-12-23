@@ -27,6 +27,15 @@ then are listed at the end.
 7. **Orders.** ∗10·5 onwards and the order content of ∗9·6 to ∗9·63 need a
    representation of ramified orders; a foundational decision for Codex and
    Jack (`STAR-10-PROGRESS.md`).
+
+   **Correction, 23 December 2026 (CC-001).** The claim above that ∗10·5 needs
+   quantification over functions, or orders, is wrong. The printed ∗10·5
+   (1910, p. 155) is `(∃x).φx.ψx .⊃: (∃x).φx : (∃x).ψx`: its only apparent
+   variable is x. No numbered proposition of ∗10 or ∗11 binds a function; the
+   first to do so is ∗12·1 (p. 174). The earlier wording is kept as the
+   record. See `handover/cc-012/HISTORICAL-PREMISE-CORRECTIONS.md`. The order
+   content of ∗9·6 to ∗9·63 stays open.
+
 8. **∗5·54.** Expansion of ≡ makes ∗2·03 exactly applicable at the first
    contraposition, and a complete ∗2·03 route exists that ends without ∗2·54.
    Both routes still need ∗2·16 once and use uncited propositions. Which route

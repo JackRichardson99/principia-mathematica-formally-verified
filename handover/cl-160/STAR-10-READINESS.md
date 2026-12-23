@@ -13,6 +13,13 @@ here, and no new primitive is introduced.
 | Context management | weakening for all six calculi; strengthening in `Trace` given a supply (CL-149) |
 | Orders (∗10·5 onwards) | open (CL-042) |
 
+**Correction, 23 December 2026 (CC-001).** The claim above that ∗10·5 needs
+quantification over functions, or orders, is wrong. The printed ∗10·5 (1910,
+p. 155) is `(∃x).φx.ψx .⊃: (∃x).φx : (∃x).ψx`: its only apparent variable is
+x. No numbered proposition of ∗10 or ∗11 binds a function; the first to do so
+is ∗12·1 (p. 174). The earlier wording is kept as the record. See
+`handover/cc-012/HISTORICAL-PREMISE-CORRECTIONS.md`.
+
 What ∗10 needs, by kind of requirement. The classification is by the
 requirement, not by entry number, because the ∗10 entries were not re-read
 against the page in this session.

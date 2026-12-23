@@ -37,6 +37,16 @@ used. Dependencies on ∗9: ∗9·1 and the extended ∗9·05 step (inside ∗10
    typed binders over function types with their own ∗9·1 and ∗9·11 (a new
    primitive), or a separate order index on names. This is a foundational
    choice for Codex and Jack, and nothing here makes it.
+
+   **Correction, 23 December 2026 (CC-001).** The claim above that ∗10·5 needs
+   quantification over functions, or orders, is wrong. The printed ∗10·5
+   (1910, p. 155) is `(∃x).φx.ψx .⊃: (∃x).φx : (∃x).ψx`: its only apparent
+   variable is x. No numbered proposition of ∗10 or ∗11 binds a function; the
+   first to do so is ∗12·1 (p. 174). The earlier wording is kept as the
+   record. See `handover/cc-012/HISTORICAL-PREMISE-CORRECTIONS.md`. The
+   typical ambiguity of ∗10·13 is a separate question: see
+   `ACTUAL-TYPE-BOUNDARIES.md`.
+
 2. **Term witnesses.** ∗10·1 instantiates at names only. The ∗10 entries that
    instantiate at a compound term need a term form of ∗10·1, which `Trace`
    does not have (`SubstLevels.witness_obstruction`).

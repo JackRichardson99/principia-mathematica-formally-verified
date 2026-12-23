@@ -90,5 +90,13 @@ remaining: none known.
 3. A decision on representing ramified orders is needed before ∗10·5 and
    before the order content of ∗9·6 to ∗9·63 (`STAR-10-PROGRESS.md`).
 
+   **Correction, 23 December 2026 (CC-001).** The claim above that ∗10·5 needs
+   quantification over functions, or orders, is wrong. The printed ∗10·5
+   (1910, p. 155) is `(∃x).φx.ψx .⊃: (∃x).φx : (∃x).ψx`: its only apparent
+   variable is x. No numbered proposition of ∗10 or ∗11 binds a function; the
+   first to do so is ∗12·1 (p. 174). The earlier wording is kept as the
+   record. See `handover/cc-012/HISTORICAL-PREMISE-CORRECTIONS.md`. The order
+   content of ∗9·6 to ∗9·63 stays open.
+
 Open questions: `OPEN-MATHEMATICAL-QUESTIONS.md`. Register:
 `COMPLETE-TASK-REGISTER.csv` (through CL-175).
