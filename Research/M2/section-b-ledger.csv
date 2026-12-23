@@ -315,8 +315,8 @@ line,kind,declaration,pm_references,namespace_number,pages_cited,axioms,comment
 1955,abbrev,M2.SectionB.Scope95.rhs,,∗9·5,,not printed,
 1956,abbrev,M2.SectionB.Scope95.openL,,∗9·5,,not printed,
 1957,abbrev,M2.SectionB.Scope95.openR,,∗9·5,,not printed,
-1958,abbrev,M2.SectionB.Scope95.target95,,∗9·5,,not printed,
-1960,abbrev,M2.SectionB.Scope95.firstSlot,,∗9·5,,not printed,
-1961,abbrev,M2.SectionB.Scope95.secondSlot,,∗9·5,,not printed,
-1963,theorem,M2.SectionB.Scope95.selective_sum,,∗9·5,,none,
-1970,theorem,M2.SectionB.Scope95.sum_routes,,∗9·5,,none,
+1960,abbrev,M2.SectionB.Scope95.target95,∗9·5 ∗9·501,∗9·5,141,not printed,"∗9·5 (`univ`) and ∗9·501 (`exist`), 1910 p. 141. ∗9·501 is printed as its own heading after ∗9·5 with the proof indication [As above]."
+1962,abbrev,M2.SectionB.Scope95.firstSlot,,∗9·5,,not printed,
+1963,abbrev,M2.SectionB.Scope95.secondSlot,,∗9·5,,not printed,
+1965,theorem,M2.SectionB.Scope95.selective_sum,,∗9·5,,none,
+1973,theorem,M2.SectionB.Scope95.sum_routes,∗9·5 ∗9·501,∗9·5,141,none,"∗9·5 and ∗9·501, 1910 p. 141: the first conjunct is ∗9·5, the second ∗9·501."
