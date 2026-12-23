@@ -1574,11 +1574,21 @@ theorem Principia.PM_5_35 (p q r : Formula) :
     Derives (imp (PM_3_01 (imp p q) (imp p r)) (imp p (PM_4_01 q r))) :=
   syll (PM_3_43 p q r) (Derives.mp (PM_2_05 p _ _) (PM_5_1 q r))
 
-/-- Vol. I, ∗5·36, p. 130. Ass (∗3·35) on each side, with Simp, then Comp. -/
+/-- Vol. I, ∗5·36, p. 130. Under h, ∗4·38 changes only the first
+    factor. Each side supplies h, so Ass detaches the corresponding direction. -/
 theorem Principia.PM_5_36 (p q : Formula) :
-    Derives (PM_4_01 (PM_3_01 p (PM_4_01 p q)) (PM_3_01 q (PM_4_01 p q))) :=
-  eqv (comp (syll (fact (PM_2_08 p) (PM_3_26 _ _)) (PM_3_35 p q)) (PM_3_27 _ _))
-    (comp (syll (fact (PM_2_08 q) (PM_3_27 _ _)) (PM_3_35 q p)) (PM_3_27 _ _))
+    Derives (PM_4_01 (PM_3_01 p (PM_4_01 p q)) (PM_3_01 q (PM_4_01 p q))) := by
+  let h := PM_4_01 p q
+  let a := PM_3_01 p h
+  let b := PM_3_01 q h
+  have underH : Derives (imp h (PM_4_01 a b)) :=
+    syll (comp (PM_2_08 h) (lift (PM_4_2 h))) (PM_4_38 p h q h)
+  have ab : Derives (imp a (imp a b)) :=
+    syll (PM_3_27 p h) (syll underH (PM_3_26 (imp a b) (imp b a)))
+  have ba : Derives (imp b (imp b a)) :=
+    syll (PM_3_27 q h) (syll underH (PM_3_27 (imp a b) (imp b a)))
+  exact eqv (syll (comp (PM_2_08 a) ab) (PM_3_35 a b))
+    (syll (comp (PM_2_08 b) ba) (PM_3_35 b a))
 
 /-- Vol. I, ∗5·4, p. 130. ∗2·43 and ∗2·02. -/
 theorem Principia.PM_5_4 (p q : Formula) :
