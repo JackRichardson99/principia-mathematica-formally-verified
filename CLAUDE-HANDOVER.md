@@ -288,3 +288,40 @@ All results are drafts, unmerged and provisional pending Codex. The stack is
     unconditional result of CL-102.
   - "The full typed semantics is not built" (CL-095) is superseded by CL-102.
   - The CL-095 statement that `Trace` is unsound stays true for `evalF`.
+
+## CL-111 to CL-125 (23 Dec, on Jack's four integration decisions)
+
+All work is in draft PRs. Nothing is merged, nothing is published, and every item is provisional pending review by Codex. The detailed files are in `handover/cl-125/`.
+
+| Task | Result | PR |
+| --- | --- | --- |
+| CL-111 | Machine-readable integration register and baseline | #158 |
+| CL-112 | #132 closed as superseded; branch `research/cl-052-star9-31-scope` kept at `02b0d1e`; no other PR closed | comment on #132 |
+| CL-113 | #145 ported onto #144: `same_calculus` shows the two `TraceS` are identical; recovered results follow from `SupS.soundS`; original kept | #160 |
+| CL-114 | Section A reconciled proposition by proposition. Correction: 12 of the 13 "conflicting" PRs were already in the CL-109 dry run through #112; only ∗3·3 and ∗2·38 are revised differently; ∗4·2 is #125's; #123 reproduced | #159 |
+| CL-115 | Workflow rebuilt one step at a time; the CL-109 rebuild had silently dropped #119's alpha-equivalence check and #120's ledger regeneration, and the restored check found #120's ledgers stale after #128 | in #159's step, the rehearsals, `handover/cl-125/CI-*` |
+| CL-116 | Self-contained classification relative to ∗1·2: 119/69/0 and ∗3·03, restated in Lean against the ledger statements, from main with no quantified modules | #161 |
+| CL-117 | Manuscript draft kept privately (`pm-claude/private/memo/CL-117-CONTRACTION-MANUSCRIPT-DRAFT.md`); literature review incomplete; no novelty claim | — |
+| CL-118 | `Trace.rename`; 25 of 26 fixed-variable ∗9 entries general over names, not over formulas; corollaries in `XTrace`, `GTrace` and typed models | #162, #163 |
+| CL-119 | Existential contraction: two more failed routes checked; still open | #165 |
+| CL-120 | Typed models for every context; the non-vacuity guard missed `tsound`, `txsound` and `tgsound` and now covers them; gap review | #164 |
+| CL-121 | ∗9 completion matrix for 49 entries | `handover/cl-125/STAR-9-COMPLETION*` |
+| CL-122 | ∗10·24 (`Trace`) and ∗10·25 (`XTrace`), isolated | #166 |
+| CL-123 | Rehearsal A (non-experimental, 29 steps) and B (with experimental, 60 steps), both green in CI | branches `integration/cl-123-a-quantified`, `integration/cl-123-b-experimental` |
+| CL-124 | Proposed project updates, not posted | `handover/cl-125/PROPOSED-PROJECT-UPDATES.md` |
+| CL-125 | This handover | this PR |
+
+### What Codex should audit first
+
+1. **`Rename9.Trace.rename` (#162).** It makes 25 ∗9 entries general over names. Check the injectivity and type-preservation hypotheses, and that `Generalize9`'s statements are the original formulas with names replaced (`pm94_explicit` shows one).
+2. **The Section A choices in #159.** ∗2·38 now follows #125's reading of "exactly analogous". ∗3·3 keeps stack 1's term. Also the `deps_pm` discrepancy for ∗3·3.
+3. **The CL-115 finding.** The CL-109 rebuild dropped two checks. Check that `consolidate_workflow.py` keeps every obligation, against `CI-OBLIGATIONS.csv`.
+4. **`ContractionPackage.lean` (#161).** The generator, the 69 matrices, and that each restated statement is the ledger's.
+5. **The widened guard pattern in #164.** It tightens a check; confirm it is wanted.
+
+### Decisions requested
+
+- Close #112 as superseded by #159?
+- Restack #147 onto the quantified chain?
+- Retire #144's supported calculus in favour of #145's copy, which needs no experimental module?
+- Choose the convention for keeping replaced Section A routes.
