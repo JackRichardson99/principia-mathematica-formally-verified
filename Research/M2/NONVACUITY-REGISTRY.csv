@@ -3,3 +3,11 @@ M2.Soundness.sound,Research/M2/Soundness.lean,certified,M2.SectionB.QGuards.guar
 M2.TraceSoundness.sound_given_steps,Research/M2/TraceSoundness.lean,vacuous,SOUNDNESS-DEPENDENCY-AUDIT.csv
 M2.SectionB.QDefect.sound_given_steps_vacuous,Research/M2/StepsHoldDefect.lean,control,states the vacuity
 M2.SectionB.Recover137.soundS,Research/M2/Recover137.lean,certified,M2.SectionB.QGuards.guard_recover_soundS_applied
+Principia.NoTaut.M3.sound,Research/M2/ContractionFree.lean,certified,Principia.NoTaut.M3.taut_independent
+Principia.NoTaut.M4a.sound,Research/M2/ContractionFree.lean,certified,Principia.NoTaut.M4a.needs_taut_2_69
+Principia.NoTaut.M4b.sound,Research/M2/ContractionFree.lean,certified,Principia.NoTaut.M4b.needs_taut_5_75
+Principia.NoTaut.Affine.ASeq.sound,Research/M2/AffineSequent.lean,certified,Principia.NoTaut.Affine.free_2_85
+Principia.NoTaut.M6.N1.sound,Research/M2/ContractionMatrix6.lean,certified,Principia.NoTaut.M6.N1.needs_taut_4_86
+Principia.NoTaut.M6.N2.sound,Research/M2/ContractionMatrix6.lean,certified,Principia.NoTaut.M6.N2.needs_taut_5_15
+Principia.NoTaut.M6.N3.sound,Research/M2/ContractionMatrix6.lean,certified,Principia.NoTaut.M6.N3.needs_taut_5_35
+Principia.NoTaut.M6.N4.sound,Research/M2/ContractionMatrix6.lean,certified,Principia.NoTaut.M6.N4.needs_taut_5_501
