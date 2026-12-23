@@ -36,7 +36,8 @@ When the guard was widened it failed on exactly the three unregistered typed sou
 | `XTraceS` | sound (`xsoundS`) | sound, through `XTrace` |
 | `GTrace` | no evalF soundness | sound (`tgsound`) |
 | `GTraceS` | sound (`gsoundS`), non-vacuous (`gsoundS_nonvacuous`) | sound, through `GTrace` |
-| `GTraceL n`, `GTraceP` | none separately | sound, since each is contained in `GTrace` |
+| `GTraceL n` | none separately | sound: contained in `GTrace` (`GTraceL.toG`) |
+| `GTraceP` | none separately | sound: contained in `XTrace` (`plain_conservative`) |
 | `DerivesC` (Section A without ∗1·2) | classical truth through `Derives`; seven matrix semantics (`M3`, `M4a`, `M4b`, `M6.N1–N4`) | — |
 
 The two columns are different statements, and neither implies the other. Every typed result assumes the full function-space model and one individual.
