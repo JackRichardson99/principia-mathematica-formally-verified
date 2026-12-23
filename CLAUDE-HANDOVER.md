@@ -416,3 +416,31 @@ published. Files in `handover/cl-160/`; start with `CL-160-HANDOVER.md`.
 - **CL-156:** not started in this session; the manuscript is unchanged.
 - **CL-158, CL-159, CL-160:** per-level matrix, audit of every new branch, and
   this handover, which also carries #170's content by merge.
+
+## CL-161 to CL-175 (23 Dec, on Jack's 15:18 UTC decisions, Codex-reviewed)
+
+All provisional, pending review by Codex, except the two integrations that
+Decision 1 authorized. Nothing merged into main; nothing force-pushed or
+deleted; nothing published. Files in `handover/cl-175/`; start with
+`CL-175-HANDOVER.md`.
+
+- **CL-161:** #171 and #172 integrated into `research/quantified-logic`
+  (`02a9846`) and `research/generalized-logic` (`3295c44`) after final checks.
+  The eight approved corrections (seven in Decision 2, and ∗3·22 → ∗2·17 in
+  Decision 3, checked in Lean from Spook's reading of the printed (1)) are
+  applied on isolated draft branches: #173/#174 (quantified) and #179/#180
+  (generalized). ∗5·54 keeps ∗2·03 (Decision 4); a complete ∗2·03 route exists
+  once ≡ is expanded. Decision 8 cross-references on #173 and #159.
+- **CL-162 to CL-168 (#182):** `TraceI`, the individual-witness calculus, is
+  `TraceW` with the individual record. The ∗9 derivations copied verbatim by a
+  generator elaborate in it, so all 26 derived entries and ∗9·2 carry their
+  witness record. Substitution theorems for each; freshening discharges the
+  capture condition; the witness condition remains. Elementary predicate
+  substitution: 27 of 32 assertions.
+- **CL-169, CL-170:** ∗9·6 to ∗9·63 as typing statements; semantic counterparts
+  (erasure, model witnesses, conditional transfer). Non-vacuous soundness of the
+  copies is open.
+- **CL-171:** no route to eliminate generalized ∗9·11.
+- **CL-172 (#181):** ∗10·14 in `XTrace`, without generalized ∗9·11.
+- **CL-173:** literature register begun, kept privately; no novelty claimed.
+- **CL-174, CL-175:** full local runs and this handover.
