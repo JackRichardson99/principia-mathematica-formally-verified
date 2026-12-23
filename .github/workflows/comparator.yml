@@ -52,6 +52,29 @@ jobs:
           grep -Fx "'Principia.SectionAStar33.line5_not_2_16' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star33.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Star33.log"
           python3 scripts/dependency_layers.py 3.3 | grep -Fx "  direct : ∗2·04 ∗2·05 ∗2·08 ∗2·15 ∗2·17"
+      - name: Check the printed citation families and ∗3·37 (CL-136)
+        run: |
+          set -o pipefail
+          lake build Solution
+          lake env lean Research/SectionA/CitationFamilies.lean | tee "$RUNNER_TEMP/CitationFamilies.log"
+          test "$(grep -c '^#print axioms' Research/SectionA/CitationFamilies.lean)" -eq 15
+          grep -Fx "'Principia.SectionACitations.t03_ne_t15' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.t03_ne_t16' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.t03_ne_t17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.t15_ne_t16' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.t15_ne_t17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.t16_ne_t17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.syll_overlap' depends on axioms: [propext]" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.line337_is_2_16' does not depend on any axioms" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.line337_by_2_16' does not depend on any axioms" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.line337_not_2_03' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.line337_not_2_15' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.line337_not_2_17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.syll_333_distinct' depends on axioms: [propext]" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.syll_341' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/CitationFamilies.log"
+          grep -Fx "'Principia.SectionACitations.syll_342' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/CitationFamilies.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/CitationFamilies.log"
+          python3 scripts/dependency_register.py --check
       - name: Check the Bernays ∗1·5 research proof
         run: |
           lake build Calculus
