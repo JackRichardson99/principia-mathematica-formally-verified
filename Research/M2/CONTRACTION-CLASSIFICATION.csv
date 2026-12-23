@@ -1,0 +1,190 @@
+proposition,lean_name,classification,evidence
+∗2·05,Principia.PM_2_05,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_05; Principia.NoTaut.C_PM_2_05
+∗2·07,Principia.PM_2_07,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_07; Principia.NoTaut.C_PM_2_07
+∗2·08,Principia.PM_2_08,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_08
+∗2·04,Principia.PM_2_04,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_04; Principia.NoTaut.C_PM_2_04
+∗2·06,Principia.PM_2_06,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_06; Principia.NoTaut.C_PM_2_06
+∗2·03,Principia.PM_2_03,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_2_03
+∗2·01,Principia.PM_2_01,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_01
+∗2·02,Principia.PM_2_02,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_02; Principia.NoTaut.C_PM_2_02
+∗2·1,Principia.PM_2_1,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_1
+∗2·11,Principia.PM_2_11,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_11
+∗2·12,Principia.PM_2_12,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_12
+∗2·13,Principia.PM_2_13,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_13
+∗2·14,Principia.PM_2_14,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_14
+∗2·16,Principia.PM_2_16,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_16
+∗2·17,Principia.PM_2_17,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_2_17
+∗2·15,Principia.PM_2_15,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_2_15
+∗2·18,Principia.PM_2_18,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_18
+∗2·2,Principia.PM_2_2,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_2; Principia.NoTaut.C_PM_2_2
+∗2·21,Principia.PM_2_21,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_21; Principia.NoTaut.C_PM_2_21
+∗2·24,Principia.PM_2_24,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_24; Principia.NoTaut.C_PM_2_24
+∗2·25,Principia.PM_2_25,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_25
+∗2·26,Principia.PM_2_26,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_26
+∗2·27,Principia.PM_2_27,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_27
+∗2·3,Principia.PM_2_3,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_3; Principia.NoTaut.C_PM_2_3
+∗2·31,Principia.PM_2_31,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_31; Principia.NoTaut.C_PM_2_31
+∗2·32,Principia.PM_2_32,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_32; Principia.NoTaut.C_PM_2_32
+∗2·36,Principia.PM_2_36,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_36; Principia.NoTaut.C_PM_2_36
+∗2·37,Principia.PM_2_37,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_37; Principia.NoTaut.C_PM_2_37
+∗2·38,Principia.PM_2_38,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_38; Principia.NoTaut.C_PM_2_38
+∗2·4,Principia.PM_2_4,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_4
+∗2·41,Principia.PM_2_41,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_41
+∗2·42,Principia.PM_2_42,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_42
+∗2·43,Principia.PM_2_43,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_43
+∗2·45,Principia.PM_2_45,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_45
+∗2·46,Principia.PM_2_46,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_46
+∗2·47,Principia.PM_2_47,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_47
+∗2·48,Principia.PM_2_48,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_48
+∗2·49,Principia.PM_2_49,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_49
+∗2·5,Principia.PM_2_5,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_5
+∗2·51,Principia.PM_2_51,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_51
+∗2·52,Principia.PM_2_52,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_52
+∗2·521,Principia.PM_2_521,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_2_521
+∗2·53,Principia.PM_2_53,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_53
+∗2·54,Principia.PM_2_54,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_54
+∗2·55,Principia.PM_2_55,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_55
+∗2·56,Principia.PM_2_56,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_56
+∗2·6,Principia.PM_2_6,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_6
+∗2·61,Principia.PM_2_61,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_61
+∗2·62,Principia.PM_2_62,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_62
+∗2·621,Principia.PM_2_621,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_621
+∗2·63,Principia.PM_2_63,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_63
+∗2·64,Principia.PM_2_64,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_64
+∗2·65,Principia.PM_2_65,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_65
+∗2·67,Principia.PM_2_67,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_67
+∗2·68,Principia.PM_2_68,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_68
+∗2·69,Principia.PM_2_69,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M4a.needs_taut_2_69
+∗2·73,Principia.PM_2_73,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_73
+∗2·74,Principia.PM_2_74,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_74
+∗2·75,Principia.PM_2_75,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_75
+∗2·76,Principia.PM_2_76,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_76
+∗2·77,Principia.PM_2_77,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_77
+∗2·8,Principia.PM_2_8,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_2_8
+∗2·81,Principia.PM_2_81,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_81
+∗2·82,Principia.PM_2_82,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_82
+∗2·83,Principia.PM_2_83,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_83
+∗2·85,Principia.PM_2_85,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_2_85; Principia.NoTaut.Affine.ASeq.sound
+∗2·86,Principia.PM_2_86,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_2_86; Principia.NoTaut.Affine.ASeq.sound
+∗3·1,Principia.PM_3_1,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_3_1
+∗3·11,Principia.PM_3_11,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_3_11
+∗3·12,Principia.PM_3_12,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_3_12
+∗3·13,Principia.PM_3_13,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_3_13
+∗3·14,Principia.PM_3_14,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_3_14
+∗3·2,Principia.PM_3_2,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_3_2
+∗3·21,Principia.PM_3_21,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_3_21
+∗3·22,Principia.PM_3_22,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_3_22
+∗3·24,Principia.PM_3_24,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_3_24
+∗3·26,Principia.PM_3_26,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_3_26
+∗3·27,Principia.PM_3_27,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_3_27
+∗3·3,Principia.PM_3_3,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_3_3
+∗3·31,Principia.PM_3_31,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_3_31
+∗3·33,Principia.PM_3_33,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_3_33
+∗3·34,Principia.PM_3_34,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_3_34
+∗3·35,Principia.PM_3_35,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_3_35
+∗3·37,Principia.PM_3_37,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift2.D_PM_3_37
+∗3·4,Principia.PM_3_4,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_3_4
+∗3·41,Principia.PM_3_41,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_3_41
+∗3·42,Principia.PM_3_42,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_3_42
+∗3·43,Principia.PM_3_43,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_3_43
+∗3·44,Principia.PM_3_44,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_3_44
+∗3·45,Principia.PM_3_45,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_3_45
+∗3·47,Principia.PM_3_47,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_3_47; Principia.NoTaut.Affine.ASeq.sound
+∗3·48,Principia.PM_3_48,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_3_48; Principia.NoTaut.Affine.ASeq.sound
+∗4·1,Principia.PM_4_1,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift2.D_PM_4_1
+∗4·11,Principia.PM_4_11,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_11; Principia.NoTaut.Affine.ASeq.sound
+∗4·12,Principia.PM_4_12,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_12; Principia.NoTaut.Affine.ASeq.sound
+∗4·13,Principia.PM_4_13,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_13
+∗4·14,Principia.PM_4_14,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_14; Principia.NoTaut.Affine.ASeq.sound
+∗4·15,Principia.PM_4_15,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_15; Principia.NoTaut.Affine.ASeq.sound
+∗4·2,Principia.PM_4_2,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_2
+∗4·21,Principia.PM_4_21,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift2.D_PM_4_21
+∗4·22,Principia.PM_4_22,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_22; Principia.NoTaut.Affine.ASeq.sound
+∗4·24,Principia.PM_4_24,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_24
+∗4·25,Principia.PM_4_25,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_25
+∗4·3,Principia.PM_4_3,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift2.D_PM_4_3
+∗4·31,Principia.PM_4_31,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_31
+∗4·32,Principia.PM_4_32,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_32; Principia.NoTaut.Affine.ASeq.sound
+∗4·33,Principia.PM_4_33,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_33
+∗4·36,Principia.PM_4_36,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_36; Principia.NoTaut.Affine.ASeq.sound
+∗4·37,Principia.PM_4_37,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_37; Principia.NoTaut.Affine.ASeq.sound
+∗4·38,Principia.PM_4_38,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_38; Principia.NoTaut.Affine.ASeq.sound
+∗4·39,Principia.PM_4_39,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_39; Principia.NoTaut.Affine.ASeq.sound
+∗4·4,Principia.PM_4_4,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_4
+∗4·41,Principia.PM_4_41,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_41
+∗4·42,Principia.PM_4_42,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_42
+∗4·43,Principia.PM_4_43,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_43
+∗4·44,Principia.PM_4_44,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_44
+∗4·45,Principia.PM_4_45,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_45
+∗4·5,Principia.PM_4_5,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_5
+∗4·51,Principia.PM_4_51,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_4_51
+∗4·52,Principia.PM_4_52,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_52; Principia.NoTaut.Affine.ASeq.sound
+∗4·53,Principia.PM_4_53,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_53; Principia.NoTaut.Affine.ASeq.sound
+∗4·54,Principia.PM_4_54,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_54; Principia.NoTaut.Affine.ASeq.sound
+∗4·55,Principia.PM_4_55,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_55; Principia.NoTaut.Affine.ASeq.sound
+∗4·56,Principia.PM_4_56,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_56; Principia.NoTaut.Affine.ASeq.sound
+∗4·57,Principia.PM_4_57,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_57; Principia.NoTaut.Affine.ASeq.sound
+∗4·6,Principia.PM_4_6,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_6
+∗4·61,Principia.PM_4_61,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_61; Principia.NoTaut.Affine.ASeq.sound
+∗4·62,Principia.PM_4_62,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_62
+∗4·63,Principia.PM_4_63,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_4_63
+∗4·64,Principia.PM_4_64,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_64
+∗4·65,Principia.PM_4_65,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_65; Principia.NoTaut.Affine.ASeq.sound
+∗4·66,Principia.PM_4_66,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_66
+∗4·67,Principia.PM_4_67,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_4_67
+∗4·7,Principia.PM_4_7,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_7
+∗4·71,Principia.PM_4_71,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_71
+∗4·72,Principia.PM_4_72,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_72
+∗4·73,Principia.PM_4_73,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_73; Principia.NoTaut.Affine.ASeq.sound
+∗4·74,Principia.PM_4_74,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_74; Principia.NoTaut.Affine.ASeq.sound
+∗4·76,Principia.PM_4_76,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_76
+∗4·77,Principia.PM_4_77,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_77
+∗4·78,Principia.PM_4_78,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_78
+∗4·79,Principia.PM_4_79,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_79
+∗4·8,Principia.PM_4_8,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_8
+∗4·81,Principia.PM_4_81,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_81
+∗4·82,Principia.PM_4_82,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_82
+∗4·83,Principia.PM_4_83,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_83
+∗4·84,Principia.PM_4_84,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_84; Principia.NoTaut.Affine.ASeq.sound
+∗4·85,Principia.PM_4_85,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_85; Principia.NoTaut.Affine.ASeq.sound
+∗4·86,Principia.PM_4_86,needs ∗1·2 (six-valued matrix refutes it without ∗1·2; CL-104),Principia.NoTaut.M6.N1.needs_taut_4_86; Principia.NoTaut.M6.N1.derivable_4_86
+∗4·87,Principia.PM_4_87,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift2.D_PM_4_87
+∗5·1,Principia.PM_5_1,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_1; Principia.NoTaut.Affine.ASeq.sound
+∗5·11,Principia.PM_5_11,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_5_11
+∗5·12,Principia.PM_5_12,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_5_12
+∗5·13,Principia.PM_5_13,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_5_13
+∗5·14,Principia.PM_5_14,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_5_14
+∗5·15,Principia.PM_5_15,needs ∗1·2 (six-valued matrix refutes it without ∗1·2; CL-104),Principia.NoTaut.M6.N2.needs_taut_5_15; Principia.NoTaut.M6.N2.derivable_5_15
+∗5·16,Principia.PM_5_16,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_16
+∗5·17,Principia.PM_5_17,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_17; Principia.NoTaut.Affine.ASeq.sound
+∗5·18,Principia.PM_5_18,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_18
+∗5·19,Principia.PM_5_19,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_19
+∗5·21,Principia.PM_5_21,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_21; Principia.NoTaut.Affine.ASeq.sound
+∗5·22,Principia.PM_5_22,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_22; Principia.NoTaut.Affine.ASeq.sound
+∗5·23,Principia.PM_5_23,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_23
+∗5·24,Principia.PM_5_24,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_24
+∗5·25,Principia.PM_5_25,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_25
+∗5·3,Principia.PM_5_3,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_3
+∗5·31,Principia.PM_5_31,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_5_31
+∗5·32,Principia.PM_5_32,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_32
+∗5·33,Principia.PM_5_33,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_33
+∗5·35,Principia.PM_5_35,needs ∗1·2 (six-valued matrix refutes it without ∗1·2; CL-104),Principia.NoTaut.M6.N3.needs_taut_5_35; Principia.NoTaut.M6.N3.derivable_5_35
+∗5·36,Principia.PM_5_36,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_36
+∗5·4,Principia.PM_5_4,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_4
+∗5·41,Principia.PM_5_41,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_41
+∗5·42,Principia.PM_5_42,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_42
+∗5·44,Principia.PM_5_44,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_44
+∗5·5,Principia.PM_5_5,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_5; Principia.NoTaut.Affine.ASeq.sound
+∗5·501,Principia.PM_5_501,needs ∗1·2 (six-valued matrix refutes it without ∗1·2; CL-104),Principia.NoTaut.M6.N4.needs_taut_5_501; Principia.NoTaut.M6.N4.derivable_5_501
+∗5·53,Principia.PM_5_53,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_53
+∗5·54,Principia.PM_5_54,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_54; Principia.NoTaut.Affine.ASeq.sound
+∗5·55,Principia.PM_5_55,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_55; Principia.NoTaut.Affine.ASeq.sound
+∗5·6,Principia.PM_5_6,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_6; Principia.NoTaut.Affine.ASeq.sound
+∗5·61,Principia.PM_5_61,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_61
+∗5·62,Principia.PM_5_62,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_62
+∗5·63,Principia.PM_5_63,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_63
+∗5·7,Principia.PM_5_7,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_7
+∗5·71,Principia.PM_5_71,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_71
+∗5·74,Principia.PM_5_74,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_74
+∗5·75,Principia.PM_5_75,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M4b.needs_taut_5_75
+∗3·03 (rule),Principia.PM_3_03,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_3_03
