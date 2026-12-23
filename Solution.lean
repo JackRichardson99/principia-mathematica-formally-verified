@@ -1821,3 +1821,23 @@ theorem Principia.not_derives_var (i : Nat) : ¬Derives (var i) :=
 
 #print axioms Principia.consistent
 #print axioms Principia.not_derives_var
+
+/-- Citation check for ∗4·32 (1). Even with independent substitutions,
+    the conclusion schema of ∗4·12 cannot literally supply the bridge.
+    This compares syntax only. Both schemata are derivable. -/
+theorem Principia.transp_shapes_ne (u v w z : Formula) :
+    PM_4_01 (PM_4_01 u (neg v)) (PM_4_01 v (neg u)) ≠
+    PM_4_01 (imp w (neg z)) (imp z (neg w)) := by
+  unfold PM_4_01 PM_3_01 imp
+  intro h
+  cases h
+
+#print axioms Principia.transp_shapes_ne
+
+-- Check the actual declarations as well as the two formula shapes.
+example (p q r : Formula) :
+    Derives (PM_4_01 (imp (PM_3_01 q r) (neg p)) (imp p (neg (PM_3_01 q r)))) := by
+  have literal : Derives (PM_4_01 (PM_4_01 (PM_3_01 q r) (neg p))
+      (PM_4_01 p (neg (PM_3_01 q r)))) := PM_4_12 (PM_3_01 q r) p
+  fail_if_success exact literal
+  exact eqv (PM_2_03 (PM_3_01 q r) p) (PM_2_03 p (PM_3_01 q r))
