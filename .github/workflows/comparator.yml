@@ -891,3 +891,17 @@ jobs:
           grep -Fx "'M2.SectionB.SemSubst.Examples.model_exists' does not depend on any axioms" "$RUNNER_TEMP/SemSubst.log"
           grep -Fx "'M2.SectionB.SemSubst.Examples.instance_true' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/SemSubst.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/SemSubst.log"
+      - name: Check ∗9·2 and ∗9·21 at arbitrary names (CL-153)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Rename9 Star93Pilot Star951 Generalize9; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/Star9Remaining.lean | tee "$RUNNER_TEMP/Star9Remaining.log"
+          test "$(grep -c '^#print axioms' Research/M2/Star9Remaining.lean)" -eq 3
+          grep -Fx "'M2.SectionB.Star9Remaining.target'_fixed' does not depend on any axioms" "$RUNNER_TEMP/Star9Remaining.log"
+          grep -Fx "'M2.SectionB.Star9Remaining.pm921_any' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star9Remaining.log"
+          grep -Fx "'M2.SectionB.Star9Remaining.pm921_identified' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star9Remaining.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Star9Remaining.log"
