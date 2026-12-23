@@ -36,3 +36,10 @@ nothing.
    `emit_lean_known.py` writes the Lean proofs.
 7. **Lifting the second results.** `lift_proofs_round2.py` lifts again.
 8. **Third search.** A third search (`13 3 300`) found nothing new.
+
+9. **Affine linear logic (CL-104).** `affine_mll_search.py STMTS OUT` decides
+   cut-free provability in classical affine multiplicative linear logic, which
+   `DerivesC` is sound for. It agrees with every Lean-checked classification.
+   Of the 38 undetermined it found no proof for ∗4·86, ∗5·15, ∗5·35 and
+   ∗5·501. `matrix_sat.py 6` then found six-valued matrices refuting those
+   four, checked in `ContractionMatrix6.lean`.
