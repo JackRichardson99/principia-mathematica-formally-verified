@@ -812,3 +812,30 @@ jobs:
           grep -Fx "'M2.SectionB.SubstLevels.witness_obstruction' does not depend on any axioms" "$RUNNER_TEMP/SubstLevels.log"
           grep -Fx "'M2.SectionB.SubstLevels.plain_obstruction' does not depend on any axioms" "$RUNNER_TEMP/SubstLevels.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/SubstLevels.log"
+      - name: Check context weakening, strengthening and localized freshness (CL-148, CL-149)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Rename9 RenameGen; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/ContextMeta.lean | tee "$RUNNER_TEMP/ContextMeta.log"
+          test "$(grep -c '^#print axioms' Research/M2/ContextMeta.lean)" -eq 16
+          grep -Fx "'M2.SectionB.ContextMeta.rn_id' does not depend on any axioms" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.weaken' depends on axioms: [propext]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.permute' depends on axioms: [propext]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.agree' depends on axioms: [propext]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.strengthen_of_supply' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.remove_unused' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.rename_via_extension' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.rename_any_again' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.TraceR.rename_local' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.rename_without_generalization' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.Candidate.source' does not depend on any axioms" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.Candidate.collapse_typed' does not depend on any axioms" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.Candidate.target_formula' does not depend on any axioms" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.Candidate.only_individual' does not depend on any axioms" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.Candidate.generalize_zero_differs' does not depend on any axioms" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.Candidate.one_no_supply' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/ContextMeta.log"
