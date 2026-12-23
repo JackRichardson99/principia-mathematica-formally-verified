@@ -4,7 +4,7 @@
 
 ## Source collation and scope
 
-Whitehead and Russell, *Principia Mathematica*, Volume I, first edition (Cambridge, 1910), Part I, Section A, printed p. 116. [Page image and transcription (DjVu leaf 138)](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/138); [preceding discussion and primitive propositions](https://en.wikisource.org/wiki/Russell_%26_Whitehead%27s_Principia_Mathematica/Part_1/Section_A). Visual collation of p. 116 confirms the definitions, distinct φ and ψ, and the printed self-reference on line (3). The second-edition page 111 is indexed in the ledger, not visually re-collated in this session.
+Whitehead and Russell, *Principia Mathematica*, Volume I, first edition (Cambridge, 1910), Part I, Section A, printed p. 116. [Page image and transcription (DjVu leaf 138)](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/138); [preceding discussion and primitive propositions](https://en.wikisource.org/wiki/Russell_%26_Whitehead%27s_Principia_Mathematica/Part_1/Section_A). Visual collation of p. 116 confirms the definitions, distinct φ and ψ, and the printed self-reference on line (3). Visual comparison with the project lead’s second-edition image (Volume I, printed p. 111, PDF p. 156) confirms the two definitions, the elementary restriction and the corrected citation in Dem. (3).
 
 | Item | Normalized historical reading | Lean declaration | Kind |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ See [Solution.lean](Solution.lean) for typed intermediates and [Challenge.lean](
 
 ## Editorial disposition E-003
 
-Printed Dem. (3) cites `(*3·03)`, the very rule under proof. Preserve that reading in the historical record; interpret the intended citation as `(*3·01)` because (2) and (3) differ only by the logical-product abbreviation. The neighboring ∗3·1 and ∗3·11 explicitly use that definition. The correction removes the apparent cycle without importing a later proposition. This is a correction to a reference, not a claim that the rule's statement is false. No new discrepancy identifier is needed. The existing ledger notes the additional Gutenberg transcription corruption; it is not evidence against the print witness.
+First-edition Dem. (3) cites `(*3·03)`, the very rule under proof. Preserve that reading in the historical record; follow the second edition, which explicitly prints `(*3·01)` because (2) and (3) differ only by the logical-product abbreviation. The neighboring ∗3·1 and ∗3·11 explicitly use that definition. The correction removes the apparent cycle without importing a later proposition. This is a correction to a reference, not a claim that the rule's statement is false. No new discrepancy identifier is needed. The existing ledger notes the additional Gutenberg transcription corruption; it is not evidence against the print witness.
 
 ## Fidelity and attempted routes
 
@@ -46,7 +46,7 @@ Printed Dem. (3) cites `(*3·03)`, the very rule under proof. Preserve that read
 
 The distinct schematic formulas `p` and `q` represent elementary functions of the same real-variable environment, including common multi-variable schemata. Numbered variables, `neg` and `disj` give closure under ∗1·7 and ∗1·72 by construction; matching in `Derives.mp` models the restricted ∗1·11 detachment. This is an explicit modeling choice, not a general derivation of their type-identification principles. There is no separate object-level type or order, significance predicate, general function application, quantification, or assertion context. No claim is made that the result extends to non-elementary propositional functions.
 
-**Classification:** direct route with editorial citation repair and explicit restricted schematic interpretation. Independent source/mathematical review requested.
+**Classification.** E-003 is a documented inter-edition correction. The reconstruction follows the second-edition citation within the elementary schematic interpretation. The 1910 errata for pp. 14 and 91 concern separate passages.
 
 ## Verification evidence and follow-up
 
@@ -55,7 +55,7 @@ Machine verification: [push Comparator run 50372030948](https://github.com/JackR
 The candidate adds one theorem target (the rule ∗3·03) and two definition targets to `comparator.json`. The audit requires axiom-free reports for the three additions; the unchanged control must still reject a changed theorem conclusion. At the base revision, 67/189 theorem entries and one definition are checked. The successful comparator at the candidate revision yields 68/189 theorem entries (35.98%), 121 remaining, with 70 total theorem targets including the two controls, and three compared definitions. These are branch-revision counts. Main continues at its prior checked count until integration; consult [PR #10](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/10) for review.
 
 - [ ] Independent review: examine the source image, E-003, ∗3·02's scope and the common-environment interpretation.
-- [ ] Visually collate second-edition p. 111; compare the printed citation.
+- [x] Visually collate second-edition p. 111. Line (3) cites ∗3·01.
 - [ ] Resolve broader ∗1 representation questions under issue #2 before generalizing the rule.
 - [ ] Continue ∗3·1 and later results under issue #5 only after the pilot clears its review gate. *Update:* at the project lead's request, ∗3·1–∗3·48 were machine-checked on the PR #13 branch before that review; see [CHAPTER-3.md](CHAPTER-3.md). The review gate still applies before merging.
 
