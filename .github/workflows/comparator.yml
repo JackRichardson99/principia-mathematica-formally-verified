@@ -1015,3 +1015,5 @@ jobs:
           ! grep -E "error|sorry" "$RUNNER_TEMP/trace-sound.log"
       - name: Check the calculus against its proposed specification
         run: bash scripts/check_calculus_spec.sh
+      - name: Check the carried-over Section A controls
+        run: bash scripts/check_section_a_controls.sh
