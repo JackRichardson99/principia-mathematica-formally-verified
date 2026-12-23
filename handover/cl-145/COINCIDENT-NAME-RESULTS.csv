@@ -1,0 +1,15 @@
+entry,names_and_types,coinciding_pair,coincident_theorem,specializes_to_general,hypotheses_added,direct_control,remarks
+∗9·22,"x : ind; f, g : ind → prop",f and g,Coincident9.pm922_coincident,Coincident9.pm922_specializes (Generalize9.pm922_general),"Supply of ind and ind → prop names",Coincident9.direct922 (Scope922.traced_result 0 0; same formula by direct922_same),the direct proof uses no renaming theorem
+∗9·3,"x, b : ind; f : ind → prop",x and b,Coincident9.pm93_coincident,Coincident9.pm93_specializes (Generalize9.pm93_general),"Supply of ind and ind → prop names",none,b is an auxiliary name of the derivation and does not occur in the formula; pm93_specializes shows the formula does not depend on b
+∗9·4,"x : ind; p, r : prop; f : ind → prop",p and r,Coincident9.pm94_coincident,Coincident9.four_specializes (Generalize9.pm94_general),"Supply of ind, prop and ind → prop names",Coincident9.pm94_coincident_explicit and the instance in rich,formula written out with p = r
+∗9·401,"x : ind; p, r : prop; f : ind → prop",p and r,Coincident9.pm9401_coincident,Coincident9.four_specializes (Generalize9.pm9401_general),"Supply of ind, prop and ind → prop names",none,
+∗9·41,"x : ind; p, r : prop; f : ind → prop",p and r,Coincident9.pm941_coincident,Coincident9.four_specializes (Generalize9.pm941_general),"Supply of ind, prop and ind → prop names",none,
+∗9·411,"x : ind; p, r : prop; f : ind → prop",p and r,Coincident9.pm9411_coincident,Coincident9.four_specializes (Generalize9.pm9411_general),"Supply of ind, prop and ind → prop names",none,
+∗9·42,"x : ind; p, r : prop; f : ind → prop",p and r,Coincident9.pm942_coincident,Coincident9.four_specializes (Generalize9.pm942_general),"Supply of ind, prop and ind → prop names",none,
+∗9·421,"x : ind; p, r : prop; f : ind → prop",p and r,Coincident9.pm9421_coincident,Coincident9.four_specializes (Generalize9.pm9421_general),"Supply of ind, prop and ind → prop names",none,
+∗9·5,"x : ind; p, r : prop; f : ind → prop",p and r,Coincident9.pm95_coincident,Coincident9.four_specializes (Generalize9.pm95_general),"Supply of ind, prop and ind → prop names",none,
+∗9·501,"x : ind; p, r : prop; f : ind → prop",p and r,Coincident9.pm9501_coincident,Coincident9.four_specializes (Generalize9.pm9501_general),"Supply of ind, prop and ind → prop names",none,
+∗9·51,"x : ind; p, r : prop; f : ind → prop",p and r,Coincident9.pm951_coincident,Coincident9.four_specializes (Generalize9.pm951_general),"Supply of ind, prop and ind → prop names",none,
+∗9·511,"x : ind; p, r : prop; f : ind → prop",p and r,Coincident9.pm9511_coincident,Coincident9.four_specializes (Generalize9.pm9511_general),"Supply of ind, prop and ind → prop names",none,
+∗9·52,"x : ind; p, r : prop; f : ind → prop",p and r,Coincident9.pm952_coincident,Coincident9.four_specializes (Generalize9.pm952_general),"Supply of ind, prop and ind → prop names",none,
+∗9·521,"x : ind; p, r : prop; f : ind → prop",p and r,Coincident9.pm9521_coincident,Coincident9.four_specializes (Generalize9.pm9521_general),"Supply of ind, prop and ind → prop names",none,
