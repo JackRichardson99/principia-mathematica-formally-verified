@@ -35,6 +35,14 @@ the original CL-100 list follows, annotated.
 7. **∗9·22 at compound bodies.**
 8. **A substitution theorem for `Trace`.**
 9. **Orders and quantification over functions, for ∗10·5 onwards.**
+
+   **Correction, 23 December 2026 (CC-001).** The claim above that ∗10·5 needs
+   quantification over functions, or orders, is wrong. The printed ∗10·5
+   (1910, p. 155) is `(∃x).φx.ψx .⊃: (∃x).φx : (∃x).ψx`: its only apparent
+   variable is x. No numbered proposition of ∗10 or ∗11 binds a function; the
+   first to do so is ∗12·1 (p. 174). The earlier wording is kept as the
+   record. See `handover/cc-012/HISTORICAL-PREMISE-CORRECTIONS.md`.
+
 10. **Historical questions.**
     - The edition of image Series 2.
     - Whether ∗9·11 at non-elementary bodies is an authorized extension or an

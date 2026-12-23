@@ -1,0 +1,144 @@
+declaration,axioms,ci_step,branch,commit,pr
+Principia.SectionAStar337.t03_ne_t15,"[propext, Quot.sound]","Check the ∗3·37 Transp reading (CL-136, CL-146)",research/cl-146-star337-quantified,eedfa18,#171 (and #172)
+Principia.SectionAStar337.t03_ne_t16,"[propext, Quot.sound]","Check the ∗3·37 Transp reading (CL-136, CL-146)",research/cl-146-star337-quantified,eedfa18,#171 (and #172)
+Principia.SectionAStar337.t03_ne_t17,"[propext, Quot.sound]","Check the ∗3·37 Transp reading (CL-136, CL-146)",research/cl-146-star337-quantified,eedfa18,#171 (and #172)
+Principia.SectionAStar337.t15_ne_t16,"[propext, Quot.sound]","Check the ∗3·37 Transp reading (CL-136, CL-146)",research/cl-146-star337-quantified,eedfa18,#171 (and #172)
+Principia.SectionAStar337.t15_ne_t17,"[propext, Quot.sound]","Check the ∗3·37 Transp reading (CL-136, CL-146)",research/cl-146-star337-quantified,eedfa18,#171 (and #172)
+Principia.SectionAStar337.t16_ne_t17,"[propext, Quot.sound]","Check the ∗3·37 Transp reading (CL-136, CL-146)",research/cl-146-star337-quantified,eedfa18,#171 (and #172)
+Principia.SectionAStar337.line337_is_2_16,none,"Check the ∗3·37 Transp reading (CL-136, CL-146)",research/cl-146-star337-quantified,eedfa18,#171 (and #172)
+Principia.SectionAStar337.line337_by_2_16,none,"Check the ∗3·37 Transp reading (CL-136, CL-146)",research/cl-146-star337-quantified,eedfa18,#171 (and #172)
+Principia.SectionAStar337.line337_not_2_03,"[propext, Quot.sound]","Check the ∗3·37 Transp reading (CL-136, CL-146)",research/cl-146-star337-quantified,eedfa18,#171 (and #172)
+Principia.SectionAStar337.line337_not_2_15,"[propext, Quot.sound]","Check the ∗3·37 Transp reading (CL-136, CL-146)",research/cl-146-star337-quantified,eedfa18,#171 (and #172)
+Principia.SectionAStar337.line337_not_2_17,"[propext, Quot.sound]","Check the ∗3·37 Transp reading (CL-136, CL-146)",research/cl-146-star337-quantified,eedfa18,#171 (and #172)
+Principia.SectionAStar337.star337_unchanged,none,"Check the ∗3·37 Transp reading (CL-136, CL-146)",research/cl-146-star337-quantified,eedfa18,#171 (and #172)
+Principia.SectionAProposals.t03_ne_t15,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.t03_ne_t16,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.t03_ne_t17,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.t15_ne_t16,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.t15_ne_t17,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.t16_ne_t17,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.syll_overlap,[propext],Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step313_is_2_15,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step313_not_2_03,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step313_not_2_16,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step313_not_2_17,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step34_is_2_15,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step34_not_2_03,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step34_not_2_16,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step34_not_2_17,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step322_is_2_17,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step322_not_2_03,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step322_not_2_15,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step322_not_2_16,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.prem345_only_2_16,[propext],Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.prem345_by_2_16,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.prem514_only_2_16,[propext],Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.prem514_not_2_15,[propext],Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.prem514_by_2_16,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.prem554_by_2_03,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.prem554_by_2_16,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.syll333,[propext],Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step341_is_2_06,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step341_not_2_05,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step342_is_2_06,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+Principia.SectionAProposals.step342_not_2_05,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,4d8d33d,#173
+M2.SectionB.RenameGen.genSafe_of_injective,none,"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.rn_abstract_gen,[propext],"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.rn_congr,none,"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.rn_comp,none,"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.occurs_lt,"[propext, Quot.sound]","Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.TraceR.erase,none,"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.TraceR.ofTrace,none,"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.trace_iff_traceR_true,none,"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.TraceR.mono,none,"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.TraceR.rename,[propext],"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.trace_of_recorded,[propext],"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.rename_of_injective,[propext],"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.Trace.rename_any,"[propext, Quot.sound]","Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.injective_on_generalized_not_enough,[propext],"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.unsafe_step_fails,none,"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.bound_untouched,none,"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.RenameGen.identification_not_injective_on_formulas,none,"Check generalization-sensitive renaming (CL-137, CL-138)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.transferAny,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.agree4,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm922_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm93_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm922_specializes,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm93_specializes,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.direct922,none,Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.direct922_same,none,Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm94_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm9401_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm941_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm9411_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm942_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm9421_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm95_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm9501_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm951_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm9511_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm952_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm9521_coincident,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.pm94_coincident_explicit,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.four_specializes,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.rich_supply_ind,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.rich_supply_prop,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Coincident9.rich_supply_arr,"[propext, Quot.sound]",Check the fourteen ∗9 entries with coinciding names (CL-139),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.SubstLevels.witness_obstruction,none,Check the substitution obstructions (CL-140),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.SubstLevels.plain_obstruction,none,Check the substitution obstructions (CL-140),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.rn_id,none,"Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.weaken,[propext],"Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.permute,[propext],"Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.agree,[propext],"Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.strengthen_of_supply,"[propext, Classical.choice, Quot.sound]","Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.remove_unused,"[propext, Classical.choice, Quot.sound]","Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.rename_via_extension,"[propext, Quot.sound]","Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.rename_any_again,"[propext, Quot.sound]","Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.TraceR.rename_local,"[propext, Quot.sound]","Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.rename_without_generalization,"[propext, Quot.sound]","Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.Candidate.source,none,"Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.Candidate.collapse_typed,none,"Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.Candidate.target_formula,none,"Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.Candidate.only_individual,none,"Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.Candidate.generalize_zero_differs,none,"Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMeta.Candidate.one_no_supply,"[propext, Quot.sound]","Check context weakening, strengthening and localized freshness (CL-148, CL-149)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.act_under_sb,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.sb_lift,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.sb_applyF_occ,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.sb_shift,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.sb_insertOuter,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.sb_instantiate,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.sb_abstract,[propext],"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.plain_sb,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.occurs_sb,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.expands_sb,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.atStep_sb,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.has_sb,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.typed_sb,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.ready_sb,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.bodyAt_sb,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.fits911_sb,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.sb_comp_act,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.TraceW.erase,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.TraceW.ofTrace,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.trace_iff_traceW,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.TraceW.subst,[propext],"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.subst_propositional,[propext],"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.Examples.lem_fx,[propext],"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.Examples.all_lem_R,[propext],"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.PredSubst.Examples.capture_breaks,none,"Check substitution for proposition and predicate names (CL-150, CL-151)",research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.SemSubst.eval_subst,none,Check semantic substitution (CL-154),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.SemSubst.models_subst,none,Check semantic substitution (CL-154),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.SemSubst.valid_subst,none,Check semantic substitution (CL-154),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.SemSubst.Examples.model_exists,none,Check semantic substitution (CL-154),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.SemSubst.Examples.instance_true,"[propext, Quot.sound]",Check semantic substitution (CL-154),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Star9Remaining.target'_fixed,none,Check ∗9·2 and ∗9·21 at arbitrary names (CL-153),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Star9Remaining.pm921_any,"[propext, Quot.sound]",Check ∗9·2 and ∗9·21 at arbitrary names (CL-153),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.Star9Remaining.pm921_identified,"[propext, Quot.sound]",Check ∗9·2 and ∗9·21 at arbitrary names (CL-153),research/cl-160-handover,622a56e,"#169, #175, #177, CL-160 branch"
+M2.SectionB.ContextMetaX.rn_id,none,Check context weakening for the six calculi (CL-149),research/cl-149-context-weakening-experimental,8d2436d,#176
+M2.SectionB.ContextMetaX.weakenT,[propext],Check context weakening for the six calculi (CL-149),research/cl-149-context-weakening-experimental,8d2436d,#176
+M2.SectionB.ContextMetaX.weakenTS,none,Check context weakening for the six calculi (CL-149),research/cl-149-context-weakening-experimental,8d2436d,#176
+M2.SectionB.ContextMetaX.weakenX,[propext],Check context weakening for the six calculi (CL-149),research/cl-149-context-weakening-experimental,8d2436d,#176
+M2.SectionB.ContextMetaX.weakenXS,none,Check context weakening for the six calculi (CL-149),research/cl-149-context-weakening-experimental,8d2436d,#176
+M2.SectionB.ContextMetaX.weakenG,[propext],Check context weakening for the six calculi (CL-149),research/cl-149-context-weakening-experimental,8d2436d,#176
+M2.SectionB.ContextMetaX.weakenGS,none,Check context weakening for the six calculi (CL-149),research/cl-149-context-weakening-experimental,8d2436d,#176

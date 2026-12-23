@@ -44,3 +44,10 @@ bodies.
 5. **Orders, for ∗10·5 onwards.** Those entries need quantification over
    functions and a decision on orders (CL-042). Nothing in Programmes IV and V
    addresses this.
+
+   **Correction, 23 December 2026 (CC-001).** The claim above that ∗10·5 needs
+   quantification over functions, or orders, is wrong. The printed ∗10·5
+   (1910, p. 155) is `(∃x).φx.ψx .⊃: (∃x).φx : (∃x).ψx`: its only apparent
+   variable is x. No numbered proposition of ∗10 or ∗11 binds a function; the
+   first to do so is ∗12·1 (p. 174). The earlier wording is kept as the
+   record. See `handover/cc-012/HISTORICAL-PREMISE-CORRECTIONS.md`.

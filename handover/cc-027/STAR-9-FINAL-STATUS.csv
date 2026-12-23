@@ -1,0 +1,34 @@
+entry,Trace_quantifier_free,Trace_quantified,XTrace_quantifier_free,XTrace_quantified,GTrace_all,evidence,remark
+∗9·1,proved,proved,proved,proved,proved,"proved: primitive proposition, S9Q.pm91; proved: S9Q.pm91 (through Trace)",—
+∗9·2,proved,open,proved,proved,proved,proved: pm92_derived (as at CL-168); proved: S9Q.pm92,"Trace, quantified: open; no non-derivability is claimed."
+∗9·21,proved,open,proved,proved,proved,proved: Compound9.pm921; proved: S9Q.pm921,—
+∗9·22,proved,open,proved,proved,proved,proved: Compound9.pm922; proved: S9Q.pm922,—
+∗9·23,proved,open,proved,proved,proved,proved: Compound9.pm923; proved: S9Q.pm923,—
+∗9·24,proved,open,proved,proved,proved,proved: Compound9.pm924; proved: S9Q.pm924,—
+∗9·25,proved,open,proved,proved,proved,proved: Compound9.pm925; proved: S9Q.pm925,—
+∗9·3,proved,open,proved,open,proved,proved: Compound9.pm93; proved: S9Q.pm93_plain; proved: S9Q.pm93,XTrace: extended at CC-018 for ∗1·2 to every ∀…∀∃…∃ prefix over a quantifier-free matrix (Multi.con_pi2). The entry itself at a quantified matrix is open in XTrace.
+∗9·31,open,open,proved,open,proved,open in Trace; proved: S9Q.pm931_plain; proved: S9Q.pm931,"XTrace: extended at CC-018 for ∗1·2 to every ∀…∀∃…∃ prefix over a quantifier-free matrix (Multi.con_pi2). The entry itself at a quantified matrix is open in XTrace. Open in Trace, also at quantifier-free matrices; no non-derivability is claimed."
+∗9·32,proved,open,proved,proved,proved,proved: Compound9.pm932; proved: S9Q.pm932,—
+∗9·33,proved,open,proved,proved,proved,proved: Compound9.pm933; proved: S9Q.pm933,—
+∗9·34,proved,open,proved,proved,proved,proved: Compound9.pm934; proved: S9Q.pm934,—
+∗9·35,proved,open,proved,proved,proved,proved: Compound9.pm935; proved: S9Q.pm935,—
+∗9·36,proved,open,proved,proved,proved,proved: Compound9.pm936; proved: S9Q.pm936,—
+∗9·361,proved,open,proved,proved,proved,proved: Compound9.pm9361; proved: S9Q.pm9361,—
+∗9·37,proved,open,proved,proved,proved,proved: Compound9.pm937; proved: S9Q.pm937,—
+∗9·371,proved,open,proved,proved,proved,proved: Compound9.pm9371; proved: S9Q.pm9371,—
+∗9·4,proved,open,proved,proved,proved,proved: Compound9.pm94; proved: S9Q.pm94,—
+∗9·401,proved,open,proved,proved,proved,proved: Compound9.pm9401; proved: S9Q.pm9401,—
+∗9·41,proved,open,proved,proved,proved,proved: Compound9.pm941; proved: S9Q.pm941,—
+∗9·411,proved,open,proved,proved,proved,proved: Compound9.pm9411; proved: S9Q.pm9411,—
+∗9·42,proved,open,proved,proved,proved,proved: Compound9.pm942; proved: S9Q.pm942,—
+∗9·421,proved,open,proved,proved,proved,proved: Compound9.pm9421; proved: S9Q.pm9421,—
+∗9·5,proved,open,proved,proved,proved,proved: Compound9.pm95; proved: S9Q.pm95,—
+∗9·501,proved,open,proved,proved,proved,proved: Compound9.pm9501; proved: S9Q.pm9501,—
+∗9·51,proved,open,proved,proved,proved,proved: Compound9.pm951; proved: S9Q.pm951,—
+∗9·511,proved,open,proved,proved,proved,proved: Compound9.pm9511; proved: S9Q.pm9511,—
+∗9·52,proved,open,proved,proved,proved,proved: Compound9.pm952; proved: S9Q.pm952,—
+∗9·521,proved,open,proved,proved,proved,proved: Compound9.pm9521; proved: S9Q.pm9521,—
+∗9·6,typing statement,typing statement,typing statement,typing statement,typing statement,"typing statement: Star96.pm96, pm961 to pm963 at every body; typing statement, same as Trace",—
+∗9·61,typing statement,typing statement,typing statement,typing statement,typing statement,"typing statement: Star96.pm96, pm961 to pm963 at every body; typing statement, same as Trace",—
+∗9·62,typing statement,typing statement,typing statement,typing statement,typing statement,"typing statement: Star96.pm96, pm961 to pm963 at every body; typing statement, same as Trace",—
+∗9·63,typing statement,typing statement,typing statement,typing statement,typing statement,"typing statement: Star96.pm96, pm961 to pm963 at every body; typing statement, same as Trace",—

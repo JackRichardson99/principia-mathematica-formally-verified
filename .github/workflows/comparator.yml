@@ -1644,3 +1644,399 @@ jobs:
           grep -Fx "'M2.SectionB.Generalize9T.lift' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/Generalize9Typed.log"
           grep -Fx "'M2.SectionB.Generalize9T.pm94_all' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/Generalize9Typed.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Generalize9Typed.log"
+      - name: Check the ∗10·14 pilot (CL-172)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Soundness ExpandsSemantics ExistentialImport TraceSoundness Obstruction921 ExtendedScope General921X GeneralExtraction GeneralizedContraction GeneralizedPrimitives SectionATransport IntegratedSoundness StepsHoldDefect SoundnessDefect SupportedSoundness NonvacuityCertificates ContractionFree Star911 RegressionGuards Generalized911 Generalized911Soundness TypedInterpretation Conservativity911 TypedSemantics TypedModels Separation911 SuccessiveExtension ContractionClassification ContractionLift ContractionSearch2 ContractionLift2 AffineSequent AffineFree Star10Readiness Star10Advance; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/Star10Pilot.lean | tee "$RUNNER_TEMP/Star10Pilot.log"
+          test "$(grep -c '^#print axioms' Research/M2/Star10Pilot.lean)" -eq 4
+          grep -Fx "'M2.SectionB.Star10P.adm14' does not depend on any axioms" "$RUNNER_TEMP/Star10Pilot.log"
+          grep -Fx "'M2.SectionB.Star10P.pm1014' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/Star10Pilot.log"
+          grep -Fx "'M2.SectionB.Star10P.pm1014_in_G' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/Star10Pilot.log"
+          grep -Fx "'M2.SectionB.Star10P.goal1014_eq' does not depend on any axioms" "$RUNNER_TEMP/Star10Pilot.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Star10Pilot.log"
+      - name: Check generalization-sensitive renaming (CL-137, CL-138)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Rename9; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/RenameGen.lean | tee "$RUNNER_TEMP/RenameGen.log"
+          test "$(grep -c '^#print axioms' Research/M2/RenameGen.lean)" -eq 17
+          grep -Fx "'M2.SectionB.RenameGen.genSafe_of_injective' does not depend on any axioms" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.rn_abstract_gen' depends on axioms: [propext]" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.rn_congr' does not depend on any axioms" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.rn_comp' does not depend on any axioms" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.occurs_lt' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.TraceR.erase' does not depend on any axioms" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.TraceR.ofTrace' does not depend on any axioms" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.trace_iff_traceR_true' does not depend on any axioms" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.TraceR.mono' does not depend on any axioms" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.TraceR.rename' depends on axioms: [propext]" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.trace_of_recorded' depends on axioms: [propext]" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.rename_of_injective' depends on axioms: [propext]" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.Trace.rename_any' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.injective_on_generalized_not_enough' depends on axioms: [propext]" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.unsafe_step_fails' does not depend on any axioms" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.bound_untouched' does not depend on any axioms" "$RUNNER_TEMP/RenameGen.log"
+          grep -Fx "'M2.SectionB.RenameGen.identification_not_injective_on_formulas' does not depend on any axioms" "$RUNNER_TEMP/RenameGen.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/RenameGen.log"
+      - name: Check the fourteen ∗9 entries with coinciding names (CL-139)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Rename9 RenameGen Star93Pilot Star951 Generalize9; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/Coincident9.lean | tee "$RUNNER_TEMP/Coincident9.log"
+          test "$(grep -c '^#print axioms' Research/M2/Coincident9.lean)" -eq 25
+          grep -Fx "'M2.SectionB.Coincident9.transferAny' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.agree4' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm922_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm93_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm922_specializes' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm93_specializes' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.direct922' does not depend on any axioms" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.direct922_same' does not depend on any axioms" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm94_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm9401_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm941_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm9411_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm942_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm9421_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm95_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm9501_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm951_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm9511_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm952_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm9521_coincident' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.pm94_coincident_explicit' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.four_specializes' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.rich_supply_ind' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.rich_supply_prop' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          grep -Fx "'M2.SectionB.Coincident9.rich_supply_arr' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Coincident9.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Coincident9.log"
+      - name: Check the substitution obstructions (CL-140)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/SubstLevels.lean | tee "$RUNNER_TEMP/SubstLevels.log"
+          test "$(grep -c '^#print axioms' Research/M2/SubstLevels.lean)" -eq 2
+          grep -Fx "'M2.SectionB.SubstLevels.witness_obstruction' does not depend on any axioms" "$RUNNER_TEMP/SubstLevels.log"
+          grep -Fx "'M2.SectionB.SubstLevels.plain_obstruction' does not depend on any axioms" "$RUNNER_TEMP/SubstLevels.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/SubstLevels.log"
+      - name: Check context weakening, strengthening and localized freshness (CL-148, CL-149)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Rename9 RenameGen; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/ContextMeta.lean | tee "$RUNNER_TEMP/ContextMeta.log"
+          test "$(grep -c '^#print axioms' Research/M2/ContextMeta.lean)" -eq 16
+          grep -Fx "'M2.SectionB.ContextMeta.rn_id' does not depend on any axioms" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.weaken' depends on axioms: [propext]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.permute' depends on axioms: [propext]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.agree' depends on axioms: [propext]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.strengthen_of_supply' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.remove_unused' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.rename_via_extension' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.rename_any_again' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.TraceR.rename_local' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.rename_without_generalization' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.Candidate.source' does not depend on any axioms" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.Candidate.collapse_typed' does not depend on any axioms" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.Candidate.target_formula' does not depend on any axioms" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.Candidate.only_individual' does not depend on any axioms" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.Candidate.generalize_zero_differs' does not depend on any axioms" "$RUNNER_TEMP/ContextMeta.log"
+          grep -Fx "'M2.SectionB.ContextMeta.Candidate.one_no_supply' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/ContextMeta.log"
+      - name: Check substitution for proposition and predicate names (CL-150, CL-151)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Rename9 RenameGen; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/PredSubst.lean | tee "$RUNNER_TEMP/PredSubst.log"
+          test "$(grep -c '^#print axioms' Research/M2/PredSubst.lean)" -eq 25
+          grep -Fx "'M2.SectionB.PredSubst.act_under_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_lift' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_applyF_occ' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_shift' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_insertOuter' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_instantiate' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_abstract' depends on axioms: [propext]" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.plain_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.occurs_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.expands_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.atStep_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.has_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.typed_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.ready_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.bodyAt_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.fits911_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_comp_act' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.TraceW.erase' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.TraceW.ofTrace' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.trace_iff_traceW' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.TraceW.subst' depends on axioms: [propext]" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.subst_propositional' depends on axioms: [propext]" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.Examples.lem_fx' depends on axioms: [propext]" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.Examples.all_lem_R' depends on axioms: [propext]" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.Examples.capture_breaks' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/PredSubst.log"
+      - name: Check semantic substitution (CL-154)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Rename9 RenameGen PredSubst Soundness; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/SemSubst.lean | tee "$RUNNER_TEMP/SemSubst.log"
+          test "$(grep -c '^#print axioms' Research/M2/SemSubst.lean)" -eq 5
+          grep -Fx "'M2.SectionB.SemSubst.eval_subst' does not depend on any axioms" "$RUNNER_TEMP/SemSubst.log"
+          grep -Fx "'M2.SectionB.SemSubst.models_subst' does not depend on any axioms" "$RUNNER_TEMP/SemSubst.log"
+          grep -Fx "'M2.SectionB.SemSubst.valid_subst' does not depend on any axioms" "$RUNNER_TEMP/SemSubst.log"
+          grep -Fx "'M2.SectionB.SemSubst.Examples.model_exists' does not depend on any axioms" "$RUNNER_TEMP/SemSubst.log"
+          grep -Fx "'M2.SectionB.SemSubst.Examples.instance_true' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/SemSubst.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/SemSubst.log"
+      - name: Check ∗9·2 and ∗9·21 at arbitrary names (CL-153)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Rename9 Star93Pilot Star951 Generalize9; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/Star9Remaining.lean | tee "$RUNNER_TEMP/Star9Remaining.log"
+          test "$(grep -c '^#print axioms' Research/M2/Star9Remaining.lean)" -eq 3
+          grep -Fx "'M2.SectionB.Star9Remaining.target'_fixed' does not depend on any axioms" "$RUNNER_TEMP/Star9Remaining.log"
+          grep -Fx "'M2.SectionB.Star9Remaining.pm921_any' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star9Remaining.log"
+          grep -Fx "'M2.SectionB.Star9Remaining.pm921_identified' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star9Remaining.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Star9Remaining.log"
+      - name: Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Rename9 RenameGen PredSubst ContextMeta Star951; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          python3 scripts/tracei_star9.py --check
+          lake env lean Research/M2/TraceI.lean | tee "$RUNNER_TEMP/TraceI.log"
+          test "$(grep -c '^#print axioms' Research/M2/TraceI.lean)" -eq 17
+          grep -Fx "'M2.SectionB.IndRecord.TraceI.toTrace' does not depend on any axioms" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.TraceI.toTraceW' does not depend on any axioms" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.TraceW.toTraceI' does not depend on any axioms" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.traceI_iff' does not depend on any axioms" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.wmono' does not depend on any axioms" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.Trace.lift_finite' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.lem_with' depends on axioms: [propext]" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.record_not_determined' depends on axioms: [propext]" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.TraceI.rename' depends on axioms: [propext]" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.TraceI.subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.capture_free_of_images' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.TraceI.freshen_rn' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.TraceI.freshen' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.TraceI.subst_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.wfreshen_rn' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.wfreshen' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/TraceI.log"
+          grep -Fx "'M2.SectionB.IndRecord.wsubst_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/TraceI.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/TraceI.log"
+          lake env lean -o .lake/build/lib/lean/Research/M2/TraceI.olean Research/M2/TraceI.lean > /dev/null
+          lake env lean Research/M2/TraceIStar9.lean | tee "$RUNNER_TEMP/TraceIStar9.log"
+          test "$(grep -c '^#print axioms' Research/M2/TraceIStar9.lean)" -eq 16
+          grep -Fx "'M2.SectionB.IndRecord.pm92_derived' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.pm101_primitive' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Scope921.traced' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Scope922.traced_result' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Identity.pm923' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Identity.pm924' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Scope925.pm925' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Scope932.Printed.printed32' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Scope932.existential' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Scope934.add_routes' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Scope936.reversals' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Scope94.assoc_routes' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Scope95.sum_routes' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Star93.pm93' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Star951.routes51' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          grep -Fx "'M2.SectionB.IndRecord.Star951.routes52' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/TraceIStar9.log"
+          lake env lean -o .lake/build/lib/lean/Research/M2/TraceIStar9.olean Research/M2/TraceIStar9.lean > /dev/null
+          python3 -m unittest Tests.test_tracei_matrices
+          lake env lean Research/M2/TraceIStar9Subst.lean | tee "$RUNNER_TEMP/TraceIStar9Subst.log"
+          test "$(grep -c '^#print axioms' Research/M2/TraceIStar9Subst.lean)" -eq 99
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.only0' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.subst0' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm921_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm921_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm921_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm922_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm922_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm922_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm923_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm923_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm923_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm924_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm924_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm924_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm925_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm925_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm925_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm932_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm932_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm932_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm933_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm933_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm933_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm934_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm934_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm934_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm935_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm935_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm935_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm936_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm936_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm936_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9361_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9361_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9361_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm937_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm937_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm937_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9371_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9371_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9371_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm94_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm94_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm94_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9401_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9401_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9401_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm941_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm941_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm941_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9411_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9411_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9411_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm942_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm942_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm942_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9421_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9421_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9421_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm95_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm95_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm95_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9501_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9501_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9501_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm951_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm951_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm951_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9511_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9511_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9511_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm952_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm952_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm952_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9521_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9521_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm9521_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm93_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm93_trace' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm93_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm921_coincident_I' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.pm921_coincident_subst' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.fv0' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.fvRc' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.admA' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.hxA' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.admB' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.hxB' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.admE' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.hxE' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.admC' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.hxC' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.admD' does not depend on any axioms" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.pilot923' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.pilot924' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.pilot921' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.pilot921_coincident' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.pilot95' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          grep -Fx "'M2.SectionB.IndRecord.Subst9.Pilot.pilot93' depends on axioms: [propext]" "$RUNNER_TEMP/TraceIStar9Subst.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/TraceIStar9Subst.log"
+      - name: Check the semantic counterparts of the TraceI results (CL-170)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Rename9 RenameGen PredSubst ContextMeta Star951 TraceI TraceIStar9 TraceIStar9Subst Soundness SemSubst; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/TraceISemantics.lean | tee "$RUNNER_TEMP/TraceISemantics.log"
+          test "$(grep -c '^#print axioms' Research/M2/TraceISemantics.lean)" -eq 4
+          grep -Fx "'M2.SectionB.IndRecord.Semantics.recording_erases' does not depend on any axioms" "$RUNNER_TEMP/TraceISemantics.log"
+          grep -Fx "'M2.SectionB.IndRecord.Semantics.m21_models' does not depend on any axioms" "$RUNNER_TEMP/TraceISemantics.log"
+          grep -Fx "'M2.SectionB.IndRecord.Semantics.mGt_models' does not depend on any axioms" "$RUNNER_TEMP/TraceISemantics.log"
+          grep -Fx "'M2.SectionB.IndRecord.Semantics.pilot921_valid_of' does not depend on any axioms" "$RUNNER_TEMP/TraceISemantics.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/TraceISemantics.log"
+      - name: Check the typing statements ∗9·6 to ∗9·63 (CL-169)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/Star96.lean | tee "$RUNNER_TEMP/Star96.log"
+          test "$(grep -c '^#print axioms' Research/M2/Star96.lean)" -eq 5
+          grep -Fx "'M2.SectionB.Star96.pm96' does not depend on any axioms" "$RUNNER_TEMP/Star96.log"
+          grep -Fx "'M2.SectionB.Star96.pm961' does not depend on any axioms" "$RUNNER_TEMP/Star96.log"
+          grep -Fx "'M2.SectionB.Star96.pm962' does not depend on any axioms" "$RUNNER_TEMP/Star96.log"
+          grep -Fx "'M2.SectionB.Star96.pm963' does not depend on any axioms" "$RUNNER_TEMP/Star96.log"
+          grep -Fx "'M2.SectionB.Star96.pm96_closed' does not depend on any axioms" "$RUNNER_TEMP/Star96.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Star96.log"
+  # The CC programme runs beside the main job, so that neither nears its limit.
+  ramified:
+    name: Quantifier and ramified calculi
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          build: false
+          use-mathlib-cache: false
+      - name: Check the quantifier, term, ramified and reducibility results (CC-002 to CC-065)
+        run: |
+          set -o pipefail
+          lake build Solution
+          python3 scripts/check_cc012.py
+      - name: Check the reducibility register against the Lean statements (CC-040)
+        run: python3 scripts/reducibility_dependencies.py --check
+      - name: Check the regression controls of the ramified calculus (CC-043, CC-065)
+        run: python3 scripts/ramified_regression.py
+      - name: Check the Lean names cited in the handover (CC-065)
+        run: python3 scripts/check_handover_names.py
+      - name: Check the handover file hashes
+        run: |
+          for d in cc-012 cc-027 cc-044 cc-065; do (cd "handover/$d" && sha256sum --quiet -c SHA256SUMS); done
