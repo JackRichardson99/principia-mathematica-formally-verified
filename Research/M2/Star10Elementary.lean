@@ -297,6 +297,31 @@ theorem pm1057 (hu : Body G u) (ou : GenX.Uses 0 u) (lu : Plain u) (hv : Body G 
     rw [at_disj, at_shift]; exact r
   exact .context (.right .ext03) g
 
+omit sup in
+/-- **∗10·13 in the original calculus**, at quantifier-free φ and ψ: the printed
+    line (2), φx ⊃ (ψx ⊃ φx.ψx), and ∗9·12 twice. -/
+theorem pm1013_trace {y : Nat} (hy : G y = some .ind) (hu : Body G u) (hv : Body G v) (lu : Plain u) (lv : Plain v)
+    (h : Trace G .original (at' y u)) (k : Trace G .original (at' y v)) :
+    Trace G .original (at' y (u & v)) :=
+  .detach k (.detach h (pcP (hu.at' hy) (hv.at' hy) (hu.at' hy) (hu.at' hy) (inst_plain lu y) (inst_plain lv y)
+    (inst_plain lu y) (inst_plain lu y) (free_3_2 v0 v1).toDerives))
+
+/-- **∗10·25 in the original calculus**, at quantifier-free φ. -/
+theorem pm1025_trace (hu : Body G u) (lu : Plain u) : Trace G .original (every u ⇒ ex u) := by
+  obtain ⟨z, hz, _⟩ := sup u
+  have hz' := hu.at' hz
+  have l0 : Trace G .original (.neg (at' z u) ∨' at' z u) := .pm21 (inst_plain lu z) hz'.ready
+  have l1 : Trace G .original (ex (shift (.neg (at' z u)) ∨' u)) := by
+    refine .detach (u := at' z (shift (.neg (at' z u)) ∨' u)) ?_
+      (.pm91 hz ((Body.shift hz'.neg).disj hu).body)
+    rw [at_disj, at_shift]; exact l0
+  have l2 : Trace G .original (ex (.neg u ∨' shift (ex u))) := by
+    refine .detach (u := at' z (.neg u ∨' shift (ex u))) ?_ (.pm91 hz
+      ⟨⟨hu.body.1, apply_ty (weak_maps G emptyB .ind) (p := ex u) hu.body.1⟩, ⟨hu.body.2, apply_scope (weak_fits 0) (p := ex u) hu.body.2⟩⟩)
+    rw [at_disj, at_shift]
+    exact .context (.root (.d06 (inst_plain (u := .neg u) lu z))) l1
+  exact .context (.left (.root .d01)) (.context .bothExist l2)
+
 end M2.SectionB.S10E
 
 #print axioms M2.SectionB.S10E.con_one
@@ -319,3 +344,5 @@ end M2.SectionB.S10E
 #print axioms M2.SectionB.S10E.pm1043
 #print axioms M2.SectionB.S10E.pm1055
 #print axioms M2.SectionB.S10E.pm1057
+#print axioms M2.SectionB.S10E.pm1013_trace
+#print axioms M2.SectionB.S10E.pm1025_trace
