@@ -24,7 +24,7 @@ variable {G : RCtx} {Ax : RF → Prop}
 
 mutual
 def TD : RTy → Type
-  | .ind => Unit
+  | .ind => Bool
   | .pred as _ => Bool × TA as
 def TA : Args → Type
   | .nil => Prop
@@ -34,19 +34,19 @@ def ta_default : ∀ as, TA as
   | .nil => False
   | .cons _ r => fun _ => ta_default r
 def td_default : ∀ a, TD a
-  | .ind => ()
+  | .ind => true
   | .pred as _ => (false, ta_default as)
 
 /-- Objects carry their type. -/
 abbrev TObj : Type := Σ a : RTy, TD a
 open Classical in
 noncomputable def tagApp : TObj → TObj → TObj
-  | ⟨.pred (.cons a r) n, (t, f)⟩, ⟨b, v⟩ => if h : b = a then ⟨.pred r n, (t, f (h ▸ v))⟩ else ⟨.ind, ()⟩
-  | _, _ => ⟨.ind, ()⟩
+  | ⟨.pred (.cons a r) n, (t, f)⟩, ⟨b, v⟩ => if h : b = a then ⟨.pred r n, (t, f (h ▸ v))⟩ else ⟨.ind, true⟩
+  | _, _ => ⟨.ind, true⟩
 def tagTrue : TObj → Prop
   | ⟨.pred .nil _, (_, p)⟩ => p
   | _ => False
-noncomputable def Tagged : Str := ⟨TObj, tagApp, tagTrue, fun a d => ∃ v, d = ⟨a, v⟩, ⟨.ind, ()⟩⟩
+noncomputable def Tagged : Str := ⟨TObj, tagApp, tagTrue, fun a d => ∃ v, d = ⟨a, v⟩, ⟨.ind, true⟩⟩
 
 /-- No domain is empty: the structure is not a trivial one. -/
 theorem tagged_inhabited (a : RTy) : ∃ d, Tagged.S a d := ⟨_, td_default a, rfl⟩
@@ -85,28 +85,28 @@ abbrev extF (f g F : Nat) : RF := .imp (.all .ind (.iff (.atom (app (free f) (bo
   (.iff (.atom (app (free F) (free f))) (.atom (app (free F) (free g))))
 
 theorem tagged_not_ext {f g F n : Nat} (hf : G f = some (one .ind 1)) (hg : G g = some (one .ind 1)) (hF : G F = some (one (one .ind 1) n)) (ne : f ≠ g) : ¬ Tagged.Valid G (extF f g F) := fun v => by
-  have base : Tagged.Mod G fun i => match G i with | some a => ⟨a, td_default a⟩ | none => ⟨.ind, ()⟩ := fun i a e => ⟨td_default a, by simp [e]⟩
-  let e1 : TA (.cons .ind .nil) := fun _ : Unit => (True : Prop)
-  let e2 : TA (.cons (one .ind 1) .nil) := fun w : Bool × (Unit → Prop) => (w.1 = true : Prop)
+  have base : Tagged.Mod G fun i => match G i with | some a => ⟨a, td_default a⟩ | none => ⟨.ind, true⟩ := fun i a e => ⟨td_default a, by simp [e]⟩
+  let e1 : TA (.cons .ind .nil) := fun _ : Bool => (True : Prop)
+  let e2 : TA (.cons (one .ind 1) .nil) := fun w : Bool × (Bool → Prop) => (w.1 = true : Prop)
   let ff : TObj := ⟨one .ind 1, (true, e1)⟩
   let gg : TObj := ⟨one .ind 1, (false, e1)⟩
   let FF : TObj := ⟨one (one .ind 1) n, (false, e2)⟩
   have m := mod_update (mod_update (mod_update base hf ⟨_, (rfl : ff = _)⟩) hg ⟨_, (rfl : gg = _)⟩) hF ⟨_, (rfl : FF = _)⟩
   have n1 : f ≠ F := fun e => by rw [e, hF] at hf; cases hf
   have n2 : g ≠ F := fun e => by rw [e, hF] at hg; cases hg
-  have h := v _ m fun _ => ⟨.ind, ()⟩
+  have h := v _ m fun _ => ⟨.ind, true⟩
   have a1 : Tagged.app FF ff = ⟨.pred .nil n, (false, (true = true : Prop))⟩ := tagApp_eq (a := one .ind 1) (r := .nil) false e2 (true, e1)
   have a2 : Tagged.app FF gg = ⟨.pred .nil n, (false, (false = true : Prop))⟩ := tagApp_eq (a := one .ind 1) (r := .nil) false e2 (false, e1)
-  have b1 : Tagged.app ff ⟨.ind, ()⟩ = ⟨.pred .nil 1, (true, True)⟩ := tagApp_eq (a := .ind) (r := .nil) true e1 ()
-  have b2 : Tagged.app gg ⟨.ind, ()⟩ = ⟨.pred .nil 1, (false, True)⟩ := tagApp_eq (a := .ind) (r := .nil) false e1 ()
+  have b1 : ∀ b : Bool, Tagged.app ff ⟨.ind, b⟩ = ⟨.pred .nil 1, (true, True)⟩ := fun b => tagApp_eq (a := .ind) (r := .nil) true e1 b
+  have b2 : ∀ b : Bool, Tagged.app gg ⟨.ind, b⟩ = ⟨.pred .nil 1, (false, True)⟩ := fun b => tagApp_eq (a := .ind) (r := .nil) false e1 b
   rcases h with h | h
   · refine h fun x hx => ?_
-    obtain ⟨⟨⟩, rfl⟩ := hx
+    obtain ⟨b, rfl⟩ := hx
     refine (tru_iff _ _ _ _).mpr ?_
     show Tagged.tr (Tagged.app (ite _ _ _) _) ↔ Tagged.tr (Tagged.app (ite _ _ _) _)
     simp only [n1, n2, ne]
-    show Tagged.tr (Tagged.app ff ⟨.ind, ()⟩) ↔ Tagged.tr (Tagged.app gg ⟨.ind, ()⟩)
-    rw [b1, b2]; exact Iff.rfl
+    show Tagged.tr (Tagged.app ff ⟨.ind, b⟩) ↔ Tagged.tr (Tagged.app gg ⟨.ind, b⟩)
+    exact iff_of_eq ((congrArg Tagged.tr (b1 b)).trans (congrArg Tagged.tr (b2 b)).symm)
   · have h := (tru_iff _ _ _ _).mp h
     have h : Tagged.tr (Tagged.app (ite _ _ _) (ite _ _ _)) ↔ Tagged.tr (Tagged.app (ite _ _ _) (ite _ _ _)) := h
     simp only [n1, n2, ne] at h
