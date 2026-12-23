@@ -444,3 +444,12 @@ deleted; nothing published. Files in `handover/cl-175/`; start with
 - **CL-172 (#181):** ∗10·14 in `XTrace`, without generalized ∗9·11.
 - **CL-173:** literature register begun, kept privately; no novelty claimed.
 - **CL-174, CL-175:** full local runs and this handover.
+
+## CC-001 to CC-012 (23 Dec, on Jack's instruction, premise confirmed by Codex)
+
+All provisional, pending review by Codex; draft only. Files in
+`handover/cc-012/`; start with `CLAUDE-CODE-HANDOVER.md`. ∗10·5 does not bind a
+function, so ramified orders are deferred. ∗10 is derived in full, replacement
+under quantifiers is a derived rule, ∗10·1 at compound terms is proved
+underivable, and the unrestricted calculi are sound for `evalF` at conclusions
+that bind individuals only.

@@ -6,6 +6,12 @@ the provisional working calculus for ∗10, with `GTraceS` for semantic claims
 in its fragment; `Trace` and `XTrace` stay as comparison systems. Nothing here
 assumes unrestricted soundness or conservativity.
 
+**Update, 23 December 2026 (CC-006 to CC-008).** Every proposition of ∗10 is now
+derived: see `handover/cc-012/STAR-10-LEDGER.csv`. The table and the
+requirements below are the CL-172 record. Requirement 1 was mistaken about
+∗10·5 (correction in place); requirement 2 is settled negatively by
+`TermSpec.lean`: ∗10·1 at a compound term is not derivable.
+
 | Entry | Status | Calculus | Lean |
 | --- | --- | --- | --- |
 | ∗10·1 | derived at every admissible body | `XTrace` | `Star10.pm101_general` (CL-107) |
