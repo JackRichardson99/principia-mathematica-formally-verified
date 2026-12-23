@@ -1,0 +1,2 @@
+date,cl,pm_id,field,before,after,evidence,status
+2026-12-23,CL-127,*3.3,deps_pm,*1.01 *1.11 *2.03 *2.04 *2.05 *2.08 *3.01,*1.01 *1.11 *2.04 *2.05 *2.08 *2.15 *2.17 *3.01,Research/SectionA/Star33Dependencies.lean; ledger/corrections/STAR-3-3-DEPENDENCIES.md,provisional pending Codex review

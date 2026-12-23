@@ -25,6 +25,33 @@ jobs:
           use-mathlib-cache: false
       - name: Verify detachment and reject a changed conclusion
         run: bash verify.sh
+      - name: Check the Section A reconciliation alternatives (CL-114, CL-126)
+        run: |
+          lake build Solution
+          audit=$(lake env lean Research/SectionA/Alternatives.lean)
+          echo "$audit"
+          mapfile -t decls < <(sed -n 's/^#print axioms //p' Research/SectionA/Alternatives.lean)
+          test "${#decls[@]}" -eq 3
+          for decl in "${decls[@]}"; do
+            grep -Fx "'$decl' does not depend on any axioms" <<< "$audit"
+          done
+          ! grep -E "error|sorry|warning" <<< "$audit"
+      - name: Check the ∗3·3 Transp readings (CL-127)
+        run: |
+          set -o pipefail
+          lake build Solution
+          lake env lean Research/SectionA/Star33Dependencies.lean | tee "$RUNNER_TEMP/Star33.log"
+          test "$(grep -c '^#print axioms' Research/SectionA/Star33Dependencies.lean)" -eq 8
+          grep -Fx "'Principia.SectionAStar33.line2_by_2_15' does not depend on any axioms" "$RUNNER_TEMP/Star33.log"
+          grep -Fx "'Principia.SectionAStar33.line5_by_2_17' does not depend on any axioms" "$RUNNER_TEMP/Star33.log"
+          grep -Fx "'Principia.SectionAStar33.line2_not_2_03' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star33.log"
+          grep -Fx "'Principia.SectionAStar33.line2_not_2_16' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star33.log"
+          grep -Fx "'Principia.SectionAStar33.line2_not_2_17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star33.log"
+          grep -Fx "'Principia.SectionAStar33.line5_not_2_03' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star33.log"
+          grep -Fx "'Principia.SectionAStar33.line5_not_2_15' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star33.log"
+          grep -Fx "'Principia.SectionAStar33.line5_not_2_16' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/Star33.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Star33.log"
+          python3 scripts/dependency_layers.py 3.3 | grep -Fx "  direct : ∗2·04 ∗2·05 ∗2·08 ∗2·15 ∗2·17"
       - name: Check the Bernays ∗1·5 research proof
         run: |
           lake build Calculus
