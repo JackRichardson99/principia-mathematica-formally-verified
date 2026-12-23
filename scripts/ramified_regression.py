@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""Regression controls for the ramified calculus M3 (CC-043).
+
+Each control names a defect D as a Lean proposition and checks two things:
+  baseline  the calculus as it stands proves ¬ D;
+  mutant    with one definition changed as shown, D itself becomes provable.
+So the guard is not idle: the change it guards against is one it would notice.
+A mutant is compiled from a changed copy of one source file in a temporary
+directory. Other theorems of that file may break; only the proof of D is judged,
+and it must not depend on `sorryAx`.
+
+The last controls check the checkers: a wrong axiom record, a recorded theorem
+that is missing, and a wrong theory in the reducibility register are rejected.
+Run after `check_cc012.py`, which builds the modules.
+"""
+import os, re, subprocess, sys, tempfile
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+M3 = os.path.join(ROOT, "Research", "M3")
+OPEN = """
+namespace M3.Regression
+open M3 M2 M2.SectionB M2.SectionB.RouteA M2.SectionB.Typed M2.SectionB.TermSpec
+open T F Q
+"""
+CTX = "abbrev G0 (n : Nat) : RCtx := fun i => if i = 0 then some (one .ind n) else none\n"
+# name, module, original text, changed text, defect D, proof of ¬D now, proof of D in the mutant
+CONTROLS = [
+    ("improper order assignment", "RamifiedTypes",
+     "WFA as ∧ maxOrder as < n", "WFA as ∧ maxOrder as ≤ n",
+     "WF (.pred (.cons (.pred (.cons .ind .nil) 1) .nil) 1)",
+     "improper_order (a := one .ind 1) (Nat.le_refl 1)",
+     "⟨⟨⟨⟨trivial, trivial⟩, by decide⟩, trivial⟩, by decide⟩"),
+    ("accidental cumulative typing", "RamifiedCalculus",
+     "  | idx {B i a} : B i = some a → RHas G B (bound i) a\n",
+     "  | idx {B i a} : B i = some a → RHas G B (bound i) a\n  | up {B t r n m} : RHas G B t (.pred r n) → n ≤ m → RHas G B t (.pred r m)\n",
+     "RHas (G0 1) rnil (free 0) (one .ind 2)",
+     "fun h => absurd (no_reclassification (.var (y := 0) rfl : RHas (G0 1) rnil (free 0) (one .ind 1)) h) (by decide)",
+     ".up (n := 1) (.var rfl) (by decide)"),
+    ("unjustified order lowering", "RamifiedCalculus",
+     "  | idx {B i a} : B i = some a → RHas G B (bound i) a\n",
+     "  | idx {B i a} : B i = some a → RHas G B (bound i) a\n  | down {B t r n m} : RHas G B t (.pred r n) → m ≤ n → RHas G B t (.pred r m)\n",
+     "RHas (G0 2) rnil (free 0) (one .ind 1)",
+     "no_downgrade (m := 2) rfl (by decide)",
+     ".down (n := 2) (.var rfl) (by decide)"),
+    ("comprehension over a bound variable of too high order", "RamifiedCalculus",
+     "max (order a + 1) (ordF G (rpush a B) p)", "max (order a) (ordF G (rpush a B) p)",
+     "Admissible (G0 1) .ind 1 (.bind exist (one .ind 1) (.atom (app (bound 0) (bound 1))))",
+     "invalid_comprehension (Nat.le_refl 1)",
+     "⟨⟨⟨trivial, trivial⟩, by decide⟩, ⟨⟨⟨trivial, trivial⟩, by decide⟩, 1, .ap (.idx rfl) (.idx rfl)⟩, by decide⟩"),
+    ("comprehension over a parameter of too high order", "RamifiedCalculus",
+     "ord : ordF G (rpush a rnil) p ≤ n", "ord : ordF G (rpush a rnil) p ≤ n + 1",
+     "Admissible (G0 2) .ind 1 (.atom (app (free 0) (bound 0)))",
+     "invalid_parameter (m := 2) rfl (by decide)",
+     "⟨⟨⟨trivial, trivial⟩, by decide⟩, ⟨2, .ap (.var rfl) (.idx rfl)⟩, by decide⟩"),
+    ("reducibility hidden in theory A", "Reducibility",
+     "abbrev ThA (G : RCtx) := Theory G false false", "abbrev ThA (G : RCtx) := Theory G true false",
+     "RTrace (G0 2) (ThA (G0 2)) (pm121 .ind 0)",
+     "A_not_unary (n := 2) rfl (by decide)",
+     ".ax (.inr (.inl ⟨rfl, .mk (n := 2) rfl⟩))"),
+    ("vacuous semantic hypothesis", "RamifiedCalculus",
+     "  ∀ i a, G i = some a → ∃ v : Dom α (erase a), S a v ∧ σ i = some ⟨erase a, v⟩\n",
+     "  (∀ i a, G i = some a → ∃ v : Dom α (erase a), S a v ∧ σ i = some ⟨erase a, v⟩) ∧ False\n",
+     "∀ σ, ¬ RMod (α := Bool) (fun _ _ => True) (G0 1) σ",
+     "fun h => (full_model (G := G0 1) true).elim fun σ m => h σ fun i b e => (m i b e).imp fun _ k => ⟨trivial, k.2⟩",
+     "fun _ m => m.2"),
+]
+
+
+def lean(text):
+    with tempfile.TemporaryDirectory() as d:
+        p = os.path.join(d, "Control.lean")
+        with open(p, "w", encoding="utf8") as f:
+            f.write(text)
+        r = subprocess.run(["lake", "env", "lean", p], cwd=ROOT, capture_output=True, text=True)
+    out = r.stdout + r.stderr
+    m = re.search(r"'M3\.Regression\.result' (does not depend on any axioms|depends on axioms: \[([^\]]*)\])", out)
+    return bool(m) and "sorryAx" not in m.group(0), out
+
+
+def result(head, prop, proof):
+    return head + OPEN + CTX + f"theorem result : {prop} :=\n  {proof}\nend M3.Regression\n#print axioms M3.Regression.result\n"
+
+
+def control(c):
+    name, module, old, new, defect, guard, exploit = c
+    with open(os.path.join(M3, module + ".lean"), encoding="utf8") as f:
+        src = f.read()
+    if src.count(old) != 1:
+        return [f"{name}: the guarded definition is no longer found once in {module}.lean; review the control"]
+    ctx = CTX if module != "RamifiedTypes" else ""
+    head = src if module != "RamifiedTypes" else src + "\nabbrev M3.one (a : M3.RTy) (n : Nat) : M3.RTy := .pred (.cons a .nil) n\nabbrev M3.RCtx := Nat → Option M3.RTy\n"
+    good, out = lean(result("import Research.M3.Audit\n", f"¬ ({defect})", guard))
+    bad = [] if good else [f"{name}: the baseline no longer refutes the defect\n{out[:1500]}"]
+    if lean(result(head, defect, exploit))[0]:
+        bad.append(f"{name}: the defect is provable in the calculus as it stands")
+    caught, out = lean(result(head.replace(old, new), defect, exploit))
+    if not caught:
+        bad.append(f"{name}: the mutant does not show the defect, so the control is idle\n{out[-1500:]}")
+    return bad
+
+
+def checkers():
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    import check_cc012, reducibility_dependencies as rd
+    bad = []
+    rec = {"M3.t": {"axioms": "propext"}}
+    if check_cc012.compare(rec, {"M3.t": "propext"}):
+        bad.append("axiom record: a correct record is rejected")
+    for what, r, s in [("a different axiom list", rec, {"M3.t": "none"}), ("a missing theorem", rec, {}),
+                       ("an unrecorded theorem", {}, {"M3.t": "none"}),
+                       ("a new axiom", {"M3.t": {"axioms": "M3.bad"}}, {"M3.t": "M3.bad"}),
+                       ("sorryAx", {"M3.t": {"axioms": "sorryAx"}}, {"M3.t": "sorryAx"})]:
+        if not check_cc012.compare(r, s):
+            bad.append(f"axiom record: {what} is not caught")
+    found = rd.scan()
+    rd.rows(found)
+    for what, t, claim in [("a proof of a refuted claim in theory A", "star13_101", [("A", "+", "")]),
+                           ("reducibility as a hypothesis", "star13_16", [("A", "+", "contains ∗12·1")]),
+                           ("a countermodel theorem that is gone", "star13_101_needs_reducibility", []),
+                           ("a claim in an unknown theory", "star13_15", [("other:M3.X", "+", "")])]:
+        try:
+            rd.rows({**found, t: claim})
+            bad.append(f"reducibility register: {what} is not caught")
+        except SystemExit:
+            pass
+    return bad
+
+
+def main():
+    with ThreadPoolExecutor(os.cpu_count() or 2) as pool:
+        bad = [b for r in pool.map(control, CONTROLS) for b in r]
+    bad += checkers()
+    if bad:
+        print("\n".join(bad))
+        return 1
+    print(f"{len(CONTROLS)} defects refuted in the calculus and exhibited by a mutant; 9 wrong records rejected")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

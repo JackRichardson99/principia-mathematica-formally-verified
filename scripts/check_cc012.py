@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Compile the modules of the CC programme and compare every axiom report with
-the records in handover/cc-012 and handover/cc-027 (exactly, in both directions).
+the records in handover/cc-012, cc-027 and cc-044 (exactly, in both directions).
 
 Fails on an error, warning or sorry, on a theorem without a report, on a report
 that differs from the record, and on `axiom`, `sorry` or `admit` in a source.
@@ -12,12 +12,26 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "Research")
 OUT = os.path.join(ROOT, ".lake", "build", "lib", "lean", "Research")
-RECORDS = [os.path.join(ROOT, "handover", d, "VERIFIED-DECLARATIONS.csv") for d in ("cc-012", "cc-027")]
+RECORDS = [os.path.join(ROOT, "handover", d, "VERIFIED-DECLARATIONS.csv") for d in ("cc-012", "cc-027", "cc-044")]
 
 
 def imports(m):
     with open(os.path.join(SRC, m + ".lean"), encoding="utf8") as f:
         return ["/".join(p) for p in re.findall(r"^import Research\.(M\d)\.(\w+)", f.read(), re.M)]
+
+
+def compare(record, seen):
+    """Differences between the recorded and the reported axioms, in both directions."""
+    bad = []
+    for n, r in record.items():
+        if seen.get(n) != r["axioms"]:
+            bad.append(f"{n}: recorded [{r['axioms']}], found [{seen.get(n)}]")
+    bad += [f"{n}: not in the record" for n in seen if n not in record]
+    allowed = {"propext", "Classical.choice", "Quot.sound"}
+    for n, a in seen.items():
+        if a != "none" and not set(a.split(", ")) <= allowed:
+            bad.append(f"{n}: axiom outside propext, Classical.choice, Quot.sound")
+    return bad
 
 
 def main():
@@ -72,14 +86,7 @@ def main():
             seen[name] = "none" if rest.startswith("does") else rest.split("[")[1][:-1]
         if len(re.findall(r"^(?:theorem|lemma) ", code, re.M)) != text.count("#print axioms"):
             bad.append(f"{m}: a theorem has no axiom report")
-    for n, r in record.items():
-        if seen.get(n) != r["axioms"]:
-            bad.append(f"{n}: recorded [{r['axioms']}], found [{seen.get(n)}]")
-    bad += [f"{n}: not in the record" for n in seen if n not in record]
-    allowed = {"propext", "Classical.choice", "Quot.sound"}
-    for n, a in seen.items():
-        if a != "none" and not set(a.split(", ")) <= allowed:
-            bad.append(f"{n}: axiom outside propext, Classical.choice, Quot.sound")
+    bad += compare(record, seen)
     if bad:
         print("\n".join(bad))
         return 1

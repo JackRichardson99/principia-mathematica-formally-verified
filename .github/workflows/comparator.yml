@@ -2013,8 +2013,28 @@ jobs:
           grep -Fx "'M2.SectionB.Star96.pm963' does not depend on any axioms" "$RUNNER_TEMP/Star96.log"
           grep -Fx "'M2.SectionB.Star96.pm96_closed' does not depend on any axioms" "$RUNNER_TEMP/Star96.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Star96.log"
-      - name: Check the ∗9 to ∗11 quantifier results, the term extension and the ramified prototype (CC-002 to CC-024)
+  # The CC programme runs beside the main job, so that neither nears its limit.
+  ramified:
+    name: Quantifier and ramified calculi
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          build: false
+          use-mathlib-cache: false
+      - name: Check the quantifier, term, ramified and reducibility results (CC-002 to CC-041)
         run: |
           set -o pipefail
           lake build Solution
           python3 scripts/check_cc012.py
+      - name: Check the reducibility register against the Lean statements (CC-040)
+        run: python3 scripts/reducibility_dependencies.py --check
+      - name: Check the regression controls of the ramified calculus (CC-043)
+        run: python3 scripts/ramified_regression.py
+      - name: Check the handover file hashes
+        run: |
+          for d in cc-012 cc-027 cc-044; do (cd "handover/$d" && sha256sum --quiet -c SHA256SUMS); done
