@@ -4,15 +4,15 @@
 
 | Evidence | Coverage | Interpretation |
 |---|---:|---|
-| [Merged ledger](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/33ea37a378989e3760b49e7e4c0a46de6fe98949/ledger/ledger-m1.csv) | 67/189 (35.45%) | All 67 numbered theorems of ∗2. ∗2·33 is a definition. |
-| [PR #13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13) · [CI run 83](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50407403189) | 189/189 | The proposed merge passed CI. It adds 26 entries in ∗3, 58 in ∗4 and 38 in ∗5. ∗3·03 is a derived rule counted once. |
-| Independent historical review | Pending | The candidate includes the ∗3 pilot from #10. No separate credit is due for that pilot. |
+| [Merged ledger](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/18a14c93ed0c2667229beca59f119d443aba0fb3/ledger/ledger-m1.csv) | 189/189 | The chapter totals are 67 in ∗2, 26 in ∗3, 58 in ∗4 and 38 in ∗5. |
+| [Automated checks](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50407403189) | Passed | The candidate for [PR #13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13) passed before merge. The merged Lean challenge, solution and comparator configuration match that revision. |
+| Independent historical review | Pending | The merged count includes the ∗3 pilot from #10. No separate credit is due for that pilot. |
 
 The denominator covers Section A alone. The other 17 of its 206 entries comprise seven definitions, five primitive propositions and five primitive rules. No percentage for Volume I follows from this count.
 
-## M1-R · Review before merging
+## M1-R · Independent review of proof fidelity
 
-**First reading complete for 121 classified routes plus the ∗3·03 pilot.** The [84-entry comparison](SECTION-A-COLLATION.md) complements the 37 priority readings below. The [second-edition record](SECTION-A-COLLATION.md#second-edition-collation-record) confirms E-001 through E-003 in the 1963 printing and preserves the earlier OCR notes. The first-edition proof of ∗3·24 cites ∗3·14 after ∗2·11. The revised Lean term now follows both substitutions.
+**First reading complete for 121 classified routes plus the ∗3·03 pilot.** The [84-entry comparison](SECTION-A-COLLATION.md) complements the 37 priority readings below. The [second-edition record](SECTION-A-COLLATION.md#second-edition-collation-record) confirms E-001 through E-003 in the 1963 printing and preserves the earlier OCR notes. The first-edition proof of ∗3·24 cites ∗3·14 after ∗2·11. The proposed Lean term in #14 follows both substitutions.
 
 [Candidate close report](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/SECTION-A.md) · [Ledger](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/ledger/ledger-m1.csv) · [Solution](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Solution.lean) · [Challenge](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Challenge.lean)
 
@@ -96,7 +96,7 @@ The page links include both the scan and the transcription. Checked items record
 - [x] Compare ∗2·15, ∗2·67, ∗2·33 and all 11 ∗1 dispositions with the candidate in an AI-assisted review.
 - [ ] Independently assess the ∗2·15 step order, the Syll expansion at ∗2·67 and the scope of ∗1·72.
 - [ ] [Independent review] Recheck the selected 1963 readings on pp. 99–100, 102, 107–108 and 111 and reconcile the printed errata with the ledger.
-- [ ] Before promotion, record the reviewer’s decisions, reconcile the ledger and rerun CI on the final revision. Update public counts only after merge.
+- [ ] Record independent decisions on the merged proofs and the four changes in #14. Reconcile the chapter tables and rerun CI on the final revision of #14.
 
 ### Review of the foundations and three ∗2 entries
 
@@ -136,9 +136,9 @@ Independent review remains open. This comparison changes no proof or count and i
 | M1b–c · Identity and E-001 | Verified within ∗2 | ∗2·08 and ∗2·06 are included in 67. The [separate reading of E-001](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50232095135) adds no numbered theorem. |
 | M1d · ∗1 | Calculus implemented | Calculus.lean contains the formula grammar, primitive schemata and detachment. Independent review of all 11 source entries remains unconfirmed. |
 | M1e · ∗2 | 67 proofs plus one audited definition | [Run 31](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50315010145) passed according to the project notes. The [∗2·33 ledger audit](https://github.com/JackRichardson99/principia-mathematica-formally-verified/commit/fc42916417e89e05354f749c6c45df37bc7b5bde) resolved the earlier pending entry. Independent historical review remains open. |
-| M1f–h · ∗3–∗5 | Candidate passed CI | 122 theorem entries across 127 source entries. Historical review pending. |
+| M1f–h · ∗3–∗5 | Merged in #13 | 122 theorem entries across 127 source entries. Historical review pending. |
 
-**Verification boundary.** I matched all 69 comparator theorem names to declarations in the [Principia project](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed) on 18 December. Solution.lean contains 67 numbered ∗2 theorems and no visible sorry or admit. The two additional targets are detach and E001_printed. PM_2_33 appears in the definition list. The [research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) report acceptance by Lean, Nanoda and Con-Ron and rejection of the altered conclusion. This review inspected the files without rerunning the build.
+**Historical baseline before #13.** I matched all 69 comparator theorem names to declarations in the [Principia project](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed) on 18 December. Solution.lean contains 67 numbered ∗2 theorems and no visible sorry or admit. The two additional targets are detach and E001_printed. PM_2_33 appears in the definition list. The [research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) report acceptance by Lean, Nanoda and Con-Ron and rejection of the altered conclusion. This review inspected the files without rerunning the build.
 
 ## Proof dependencies and attempted strategies
 
@@ -148,10 +148,10 @@ The [chapter register](https://github.com/JackRichardson99/principia-mathematica
 |---|---|---|
 | ∗2·06 · E-001 | ∗2·04 and ∗2·05, then ∗1·11, give (p ⊃ q) ⊃ ((q ⊃ r) ⊃ (p ⊃ r)). | The marked reading ends in p ⊃ q. The same detachment fails there, but Add proves that reading separately. Derivability alone cannot decide the text. |
 | ∗2·08 · Identity | In ∗2·05 substitute p ∨ p for q and p for r. Apply Taut, then ∗2·07, detaching each time. | Verified p ⊃ p. This tests the historical inference chain even though Lean can prove modern identity directly. |
-| ∗2·15 | Preserve the printed order in the source ledger. | The proof uses the later ∗2·16 at ¬p. Recover a proof using only earlier results before claiming a faithful replay. |
+| ∗2·15 | Preserve the printed order in the source ledger. | The merged proof uses ∗2·12, ∗2·03 and ∗2·14 with ∗2·05. The earlier reliance on ∗2·16 is gone. |
 | ∗2·33 · Triple disjunction | Read p ∨ q ∨ r as (p ∨ q) ∨ r. | Definition with no proof premises. ∗2·31 and ∗2·32 justify changes of grouping in opposite directions. |
 | ∗2·43 | Test both scopes against ∗2·42. | Right nesting failed the type check. Unfolding supports (p ⊃ (p ⊃ q)) ⊃ (p ⊃ q). |
-| ∗2·67 | Printed route cites ∗2·54 and ∗2·24. | Lean detaches ∗2·2 from an instance of ∗2·06. Replay the printed pair separately. |
+| ∗2·67 | Printed route cites ∗2·54 and ∗2·24. | Lean applies ∗2·06 to each printed premise and composes the two implications with ∗2·05. |
 | ∗2·83 → ∗2·85 → ∗2·86 | ∗2·83 uses ∗2·82 with ∗2·31–32 to regroup. ∗2·85 needs a common hypothesis. | Add supplies the missing hypothesis in ∗2·85. Substituting ¬p in ∗2·85 yields ∗2·86 by unfolding implication. |
 
 **Proof fidelity · 58 direct, 7 with supplementary steps, 2 alternative.** Supplementary steps occur at ∗2·37, ∗2·38, ∗2·74, ∗2·75, ∗2·82, ∗2·83 and ∗2·85. The alternatives are ∗2·15 and ∗2·67. All three categories count toward Lean coverage.
