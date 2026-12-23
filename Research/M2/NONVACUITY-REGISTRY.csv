@@ -1,0 +1,21 @@
+declaration,file,status,evidence
+M2.Soundness.sound,Research/M2/Soundness.lean,certified,M2.SectionB.Guards.guard_sound_assert
+M2.TraceSoundness.sound_given_steps,Research/M2/TraceSoundness.lean,vacuous,SOUNDNESS-DEPENDENCY-AUDIT.csv
+M2.SectionB.XScope.xsound,Research/M2/ExtendedScope.lean,vacuous,SOUNDNESS-DEPENDENCY-AUDIT.csv
+M2.SectionB.SupS.soundS,Research/M2/SupportedSoundness.lean,certified,M2.SectionB.Guards.guard_soundS_applied
+M2.SectionB.SupS.xsoundS,Research/M2/SupportedSoundness.lean,certified,M2.SectionB.Guards.guard_xsoundS_applied
+M2.SectionB.Defect.sound_given_steps_vacuous,Research/M2/SoundnessDefect.lean,control,states the vacuity
+M2.SectionB.Defect.xsound_vacuous,Research/M2/SoundnessDefect.lean,control,states the vacuity
+M2.SectionB.Cert.soundS_nonvacuous,Research/M2/NonvacuityCertificates.lean,control,certificate
+M2.SectionB.Cert.control_unsound_derivation,Research/M2/NonvacuityCertificates.lean,control,negative control
+M2.SectionB.SupS.trace_unsound,Research/M2/SupportedSoundness.lean,control,counterexample
+Principia.NoTaut.M3.sound,Research/M2/ContractionFree.lean,certified,M2.SectionB.Guards.guard_taut_independent
+Principia.NoTaut.M4a.sound,Research/M2/ContractionFree.lean,certified,Principia.NoTaut.M4a.needs_taut_2_69
+Principia.NoTaut.M4b.sound,Research/M2/ContractionFree.lean,certified,Principia.NoTaut.M4b.needs_taut_5_75
+M2.SectionB.G911S.gsoundS,Research/M2/Generalized911Soundness.lean,certified,M2.SectionB.G911S.gsoundS_nonvacuous
+Principia.NoTaut.Affine.ASeq.sound,Research/M2/AffineSequent.lean,certified,Principia.NoTaut.Affine.free_2_85
+Principia.NoTaut.M6.N1.sound,Research/M2/ContractionMatrix6.lean,certified,Principia.NoTaut.M6.N1.needs_taut_4_86
+Principia.NoTaut.M6.N2.sound,Research/M2/ContractionMatrix6.lean,certified,Principia.NoTaut.M6.N2.needs_taut_5_15
+Principia.NoTaut.M6.N3.sound,Research/M2/ContractionMatrix6.lean,certified,Principia.NoTaut.M6.N3.needs_taut_5_35
+Principia.NoTaut.M6.N4.sound,Research/M2/ContractionMatrix6.lean,certified,Principia.NoTaut.M6.N4.needs_taut_5_501
+M2.SectionB.Recover137.soundS,Research/M2/Recover137.lean,certified,M2.SectionB.Recover137.uu_instance_not_derivableS
