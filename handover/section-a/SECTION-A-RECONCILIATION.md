@@ -32,6 +32,7 @@ Neither stack was taken wholesale. Each proposition was compared on its own (led
 - **Historical evidence:** the printed Dem cites Id twice. Spook's 1910 and 1963 reading, as recorded in the private CL-027 audit, supports the explicit route (Spook's claim, not checked against page images here).
 - **Recommendation:** keep stack 1's term, with a docstring that describes it. Keep #106's ∗3·27 comparison example, which sits in the same hunk. Main's term is kept as `PM_3_3_main_route` in `Research/SectionA/Alternatives.lean`.
 - **Open point:** the ledger's `deps_pm` for ∗3·3 lists ∗2·03 and no ∗2·15 or ∗2·17. The formal term uses ∗2·15 and ∗2·17. Not changed here; it needs a human reading of p. 117.
+- **CL-127 update (23 Dec):** settled and corrected. The printed demonstration names Transp twice with no number; `Research/SectionA/Star33Dependencies.lean` proves that the first step is ∗2·15 and the second ∗2·17, and that neither is ∗2·03. `deps_pm` was corrected, with the PM-MATS value kept. See `ledger/corrections/STAR-3-3-DEPENDENCIES.md`.
 - **Cross-check:** the substance agrees with `caca3b5` (same term, same example kept). Only the docstring wording differs.
 
 ## Conflict 2: ∗2·38, p. 110
@@ -56,7 +57,7 @@ Neither stack was taken wholesale. Each proposition was compared on its own (led
 
 #123 moves #50's ∗5·53 grouping example unchanged to `Tests/Lean/GroupingReadings.lean`. `verify.sh` runs it against Solution (must pass) and inside #81's right-grouped fixture after the definition check (must fail with one type mismatch). The left-grouped ∗2·33 definition is unchanged.
 
-I reproduced this independently on #123's head `b4b362c`, in a fresh worktree with its own build directory: `bash verify.sh` exit 0, "Your solution is okay!", "The ∗5·53 grouping readings hold against Solution.", "Definition check rejected the changed body of Principia.PM_2_33.", the relocated example failing at line 26 under the fixture, and all six isolated mutations rejected. `check_ledger.py` passes and 18 tests pass. The log's SHA-256 is `b0df2dbd…a9eb7`; it differs from the memo's `ff6b5c05…` because the log contains temporary directory names. The log is kept privately in the project folder.
+I reproduced this independently on #123's head `b4b362c`, in a fresh worktree with its own build directory: `bash verify.sh` exit 0, "Your solution is okay!", "The ∗5·53 grouping readings hold against Solution.", "Definition check rejected the changed body of Principia.PM_2_33.", the relocated example failing at line 26 under the fixture, and all six isolated mutations rejected. `check_ledger.py` passes and 18 tests pass. The log's SHA-256 is `b0df2dbd…a9eb7`; it differs from the memo's `ff6b5c05…` because the log contains temporary directory names. **CL-128 update (23 Dec):** both logs, and two new runs in separate temporary directories, normalize to one hash, `dd865bbd…8cdc0`. The raw logs, the script and both sets of checksums are in `handover/section-a/cl-128/`.
 
 **Documentation status.** #123's memo calls the resolution "drafted" and stacked on #111; that is accurate. #111 itself stays red by design, because it preserves the failing evidence. The CL-109 plan's line that the #111 conflict was unresolved was corrected in #158. The remaining limit the memo names (#114: the inner `fail_if_success` blocks would pass on a misspelled name) is still open.
 
@@ -74,5 +75,5 @@ Head `1626eb2`, Lean 4.35.0, bubblewrap from the workflow's install step:
 ## For review by Codex
 
 1. Whether #125's reading of "exactly analogous" should be the primary ∗2·38.
-2. The ∗3·3 `deps_pm` discrepancy (∗2·03 against ∗2·15 and ∗2·17).
+2. The ∗3·3 `deps_pm` discrepancy (∗2·03 against ∗2·15 and ∗2·17). Corrected by CL-127.
 3. Whether keeping replaced routes as theorems in `Research/SectionA/Alternatives.lean`, rather than as `example`s in `Solution.lean`, should be the convention.

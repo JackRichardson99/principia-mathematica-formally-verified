@@ -43,6 +43,14 @@ theorem PM_3_3_main_route (p q r : Formula) :
   have t := Derives.mp (PM_2_05 p _ _) (PM_2_17 q r)
   exact Derives.mp (Derives.mp (PM_2_05 h _ _) t) l2
 
+/-! Regression checks (CL-126): each alternative has exactly the statement of
+the theorem it stands beside in `Solution.lean`. If either statement drifts,
+these fail to elaborate. -/
+
+example : type_of% @PM_2_38_via_2_36 = type_of% @Principia.PM_2_38 := rfl
+example : type_of% @PM_4_2_via_3_03 = type_of% @Principia.PM_4_2 := rfl
+example : type_of% @PM_3_3_main_route = type_of% @Principia.PM_3_3 := rfl
+
 end Principia.SectionAAlternatives
 
 #print axioms Principia.SectionAAlternatives.PM_2_38_via_2_36

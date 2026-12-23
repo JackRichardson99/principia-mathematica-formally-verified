@@ -58,7 +58,7 @@ deps_pm, status, errata`
 - `deps_pm`: PM numbers cited in the original demonstration. **Filled
   2026-12-16 from PM-MATS** (`fill_deps_pm_mats.py`; source
   `pm-mats-repo/src/pmdata.json`, github.com/ui-libraries/principia):
-  all 189 theorems have deps (560 citation edges), the 17 definitions /
+  all 189 theorems have deps (560 citation edges as filled; 561 after the CL-127 correction of ∗3·3 recorded in `ledger/corrections/`), the 17 definitions /
   primitives / rules have none, no self- or forward-citations, no deps
   outside *1–*5, and PM names match our transcription throughout.
   **Abbreviated citations can have several numerical readings.**
