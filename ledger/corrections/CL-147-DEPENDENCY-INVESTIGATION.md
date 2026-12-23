@@ -98,6 +98,13 @@ Qualifications, recorded and not hidden:
 - In every case PM-MATS's member remains a transitive dependency, except where
   the table says otherwise; the correction concerns the direct citation only.
 
+## Related records (CL-161, Decision 8)
+
+`DEPENDENCY-REGISTER.md` on #159 is the canonical consolidated reference once
+#159 and the research branches meet; when they do, its rows for these nine
+entries should cite this file and `STAR-3-37-DEPENDENCIES.md` as the detailed
+records. Until then this file is the record for the nine entries.
+
 ## Commands
 
 ```
