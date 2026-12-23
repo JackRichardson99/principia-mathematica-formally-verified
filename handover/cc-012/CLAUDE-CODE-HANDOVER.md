@@ -6,6 +6,7 @@ review by Codex. Nothing here is merged, published or claimed as novel.
 ## Main results
 
 1. **∗10 is derived in full at quantifier-free and at quantified matrices.**
+   (Limits by calculus, route and evidence: `handover/cc-027/STAR-10-AUDIT-NOTE.md`.)
    Every numbered proposition has a Lean declaration, except the definitions
    ∗10·02·03 (written out) and the statements of significance
    ∗10·121·122·221 (typing). At quantifier-free matrices all are in `XTrace`.
