@@ -58,10 +58,10 @@ def smooth : (as : Args) → (Φ.P → Dom U (eraseA as)) → Prop
   | .nil, v => Φ.Sm v
   | .cons .ind r, v => ∀ e, Φ.Co e → smooth r fun s => (v s : U → Dom U (eraseA r)) (e s)
   | .cons (.pred _ _) _, _ => True
-/-- Functions whose order satisfies `lv` are smooth; the others arbitrary. -/
-def FM (lv : Nat → Prop) : RPart U
+/-- Functions whose arguments and order satisfy `lv` are smooth; the others arbitrary. -/
+def FM (lv : Args → Nat → Prop) : RPart U
   | .ind, _ => True
-  | .pred as n, v => lv n → smooth Φ as fun _ => v
+  | .pred as n, v => lv as n → smooth Φ as fun _ => v
 
 theorem smooth_free : ∀ {as : Args}, ¬ AllInd as → ∀ v, smooth Φ as v
   | .nil, h, _ => absurd trivial h
@@ -71,16 +71,16 @@ theorem smooth_default (d : U) : ∀ as, smooth Φ as fun _ => dom_default d (er
   | .nil => Φ.all _
   | .cons .ind r => fun _ _ => smooth_default d r
   | .cons (.pred _ _) _ => trivial
-theorem fm_default (lv : Nat → Prop) (d : U) (a : RTy) : FM Φ lv a (dom_default d (erase a)) := by
+theorem fm_default (lv : Args → Nat → Prop) (d : U) (a : RTy) : FM Φ lv a (dom_default d (erase a)) := by
   cases a with | ind => trivial | pred as n => exact fun _ => smooth_default Φ d as
 
 /-! ## 2. Matrices preserve smoothness -/
 
-variable {Φ} {lv : Nat → Prop}
+variable {Φ} {lv : Args → Nat → Prop}
 
 /-- Loose variables are individuals and move along coordinates. -/
 def Along (Φ : Frame U) (B : RCtx) (ρ : Φ.P → Nat → TV U) : Prop := ∀ j a, B j = some a → a = .ind ∧ ∃ e, Φ.Co e ∧ ∀ s, ρ s j = some ⟨.ind, e s⟩
-theorem along_term (hl : ∀ n ≤ 1, lv n) {σ : Nat → TV U} (hG : WFC G) (m : RMod (FM Φ lv) G σ) {B : RCtx} {ρ : Φ.P → Nat → TV U} (r : Along Φ B ρ) {t : T} {a : RTy} (h : RHas G B t a)
+theorem along_term (hl : ∀ as, ∀ n ≤ 1, lv as n) {σ : Nat → TV U} (hG : WFC G) (m : RMod (FM Φ lv) G σ) {B : RCtx} {ρ : Φ.P → Nat → TV U} (r : Along Φ B ρ) {t : T} {a : RTy} (h : RHas G B t a)
     (o : ordT G B t ≤ 1) : (a = .ind ∧ ∃ e, Φ.Co e ∧ ∀ s, tev σ t (ρ s) = some ⟨.ind, e s⟩) ∨
     ∃ as n v, a = .pred as n ∧ AllInd as ∧ (∀ s, tev σ t (ρ s) = some ⟨eraseA as, v s⟩) ∧ smooth Φ as v := by
   induction h with
@@ -91,7 +91,7 @@ theorem along_term (hl : ∀ n ≤ 1, lv n) {σ : Nat → TV U} (hG : WFC G) (m 
     | pred as n =>
       have o : n ≤ 1 := by have : look G y ≤ 1 := o; rwa [look, e] at this
       have w := hG y _ e
-      exact .inr ⟨as, n, fun _ => v, rfl, all_ind w.1 (Nat.lt_of_lt_of_le w.2 o), fun _ => hv, s (hl n o)⟩
+      exact .inr ⟨as, n, fun _ => v, rfl, all_ind w.1 (Nat.lt_of_lt_of_le w.2 o), fun _ => hv, s (hl as n o)⟩
   | @idx j a e => exact .inl (r j a e)
   | @ap f u a q l hf hu ih jh =>
     rcases ih (Nat.le_trans (Nat.le_max_left _ _) o) with ⟨q, _⟩ | ⟨as, n, v, q', i, h1, h2⟩
@@ -105,7 +105,7 @@ theorem along_term (hl : ∀ n ≤ 1, lv n) {σ : Nat → TV U} (hG : WFC G) (m 
         show tapp (tev σ f (ρ s)) (tev σ u (ρ s)) = _
         rw [h1, k]; exact tapp_same (a := .ind) (b := eraseA q) (v s) (e s)
       · cases q
-theorem along_form (hl : ∀ n ≤ 1, lv n) {σ : Nat → TV U} (hG : WFC G) (m : RMod (FM Φ lv) G σ) {B : RCtx} {ρ : Φ.P → Nat → TV U} (r : Along Φ B ρ) {p : RF} (mp : Matrix p) (h : RTyped G B p)
+theorem along_form (hl : ∀ as, ∀ n ≤ 1, lv as n) {σ : Nat → TV U} (hG : WFC G) (m : RMod (FM Φ lv) G σ) {B : RCtx} {ρ : Φ.P → Nat → TV U} (r : Along Φ B ρ) {p : RF} (mp : Matrix p) (h : RTyped G B p)
     (o : ordF G B p ≤ 1) : Φ.Sm fun s => sat (FM Φ lv) σ p (ρ s) := by
   induction p with
   | atom t =>
@@ -128,18 +128,18 @@ theorem along_cur {A : (Nat → TV U) → Prop} : ∀ (as : Args) {B : RCtx} {ρ
 
 /-- A matrix of the least order over its arguments has a value in the model,
     whatever orders `lv` binds. -/
-theorem fm_matrix (hl : ∀ n ≤ 1, lv n) (hG : WFC G) {as : Args} {p : RF} (h : AdmissibleN G as (maxOrder as + 1) p) (mp : Matrix p) : Holds (FM Φ lv) G (compN as (maxOrder as + 1) p) := by
+theorem fm_matrix (hl : ∀ as, ∀ n ≤ 1, lv as n) (hG : WFC G) {as : Args} {p : RF} (h : AdmissibleN G as (maxOrder as + 1) p) (mp : Matrix p) : Holds (FM Φ lv) G (compN as (maxOrder as + 1) p) := by
   intro σ m ρ
   refine (compN_sat σ ρ).mpr ⟨_, fun _ => ?_, agr_cur _ _ _⟩
   by_cases i : AllInd as
   · refine along_cur as (B := rnil) (ρ := fun _ => ρ) (fun r => along_form hl hG m r mp h.ty ?_) (fun _ _ e => by cases e)
     exact Nat.le_trans h.ord (by rw [(allInd_predicative i).2]; exact Nat.le_refl _)
   · exact smooth_free Φ i _
-theorem fm_strict (hl : ∀ n ≤ 1, lv n) (hG : WFC G) : ∀ u, HMat G u → Holds (FM Φ lv) G u := by
+theorem fm_strict (hl : ∀ as, ∀ n ≤ 1, lv as n) (hG : WFC G) : ∀ u, HMat G u → Holds (FM Φ lv) G u := by
   rintro u ⟨h, _, mp⟩; exact fm_matrix hl hG h mp
-theorem fm_mat (hG : WFC G) : ∀ u, MatComp G u → Holds (FM Φ (· ≤ 1)) G u := by
+theorem fm_mat (hG : WFC G) : ∀ u, MatComp G u → Holds (FM Φ fun _ n => n ≤ 1) G u := by
   rintro u (⟨h, mp⟩ | ⟨h, l⟩)
-  · exact fm_matrix (fun _ => id) hG h mp
+  · exact fm_matrix (fun _ _ => id) hG h mp
   · intro σ m ρ; exact (compN_sat σ ρ).mpr ⟨_, fun o => absurd o (by omega), agr_cur _ _ _⟩
 /-- If all relations of k individuals are smooth, reducibility at k arguments
     holds, for any expression. -/
@@ -147,7 +147,7 @@ theorem fm_sred {k : Nat} (h : ∀ as, lenA as = k → ∀ v, smooth Φ as fun _
   rintro u ⟨l, _, _⟩ σ m ρ
   exact (compN_sat σ ρ).mpr ⟨_, fun _ => h _ l _, agr_cur _ _ _⟩
 /-- If every order is bound alike, a function letter is its own reduct. -/
-theorem fm_letters : ∀ u, RedN G u → Holds (FM Φ fun _ => True) G u := by
+theorem fm_letters : ∀ u, RedN G u → Holds (FM Φ fun _ _ => True) G u := by
   rintro u ⟨hy⟩ σ m ρ
   obtain ⟨φ, s, e⟩ := m _ _ hy
   exact (redN_sat e ρ).mpr ⟨φ, fun _ => s trivial, coF_refl _ _⟩
@@ -184,9 +184,9 @@ theorem letters_separate {z : Nat} (hG : WFC G) (hz : G z = some (two .ind .ind 
     HComp G (compN (inds 1) 1 (domR z)) ∧ ¬ RTrace G (Or' (HMat G) (RedN G)) (compN (inds 1) 1 (domR z)) := by
   refine ⟨.mk (as := inds 1) (order_not_matrix hz).2 ⟨trivial, trivial⟩ ⟨trivial, trivial⟩, fun d => ?_⟩
   let R : Nat → Nat → Prop := fun x y => x = 2*y
-  have hR : FM Lines (fun _ => True) (two .ind .ind 1) R := fun _ e he e' he' => lines_double e e' he he'
-  obtain ⟨σ, m, e⟩ := fm_assign (d := 0) (S := FM Lines fun _ => True) (fm_default Lines _ 0) hz hR
-  obtain ⟨f, hf, c⟩ := (compN_sat (as := inds 1) σ _).mp (r_sound (S := FM Lines fun _ => True) (fun u h => h.elim (fm_strict (fun _ _ => trivial) hG u) (fm_letters u)) d σ m fun _ => none)
+  have hR : FM Lines (fun _ _ => True) (two .ind .ind 1) R := fun _ e he e' he' => lines_double e e' he he'
+  obtain ⟨σ, m, e⟩ := fm_assign (d := 0) (S := FM Lines fun _ _ => True) (fm_default Lines _ 0) hz hR
+  obtain ⟨f, hf, c⟩ := (compN_sat (as := inds 1) σ _).mp (r_sound (S := FM Lines fun _ _ => True) (fun u h => h.elim (fm_strict (fun _ _ _ => trivial) hG u) (fm_letters u)) d σ m fun _ => none)
   have key : ∀ x : Nat, ((∃ y, x = 2*y) ↔ (f : Nat → Prop) x) := fun x => by
     refine Iff.trans ?_ (c x trivial)
     refine exists_congr fun y => ?_
@@ -273,8 +273,8 @@ theorem marks_ident : ¬ Marks.Sm fun s => s true = s false := by
 /-- **∗12·1 for expressions does not give ∗12·11**, with strict comprehension; the
     logic may be the unrestricted one. -/
 theorem E_B_not_binary {y n : Nat} (hG : WFC G) (hy : G y = some (two .ind .ind n)) (hn : 2 ≤ n) : ¬ RTrace G (Or' (MatComp G) (SRed G 1)) (redN (inds 2) y) := fun d => by
-  obtain ⟨σ, m, e⟩ := fm_assign (d := 0) (S := FM Marks (· ≤ 1)) (fm_default Marks _ 0) hy (v := fun a b : Nat => a = b) fun h => by omega
-  obtain ⟨f, hf, c⟩ := (redN_sat (as := inds 2) e _).mp (r_sound (S := FM Marks (· ≤ 1)) (fun u h => h.elim (fm_mat hG u) (fm_sred marks_unary u)) d σ m fun _ => none)
+  obtain ⟨σ, m, e⟩ := fm_assign (d := 0) (S := FM Marks fun _ n => n ≤ 1) (fm_default Marks _ 0) hy (v := fun a b : Nat => a = b) fun h => by omega
+  obtain ⟨f, hf, c⟩ := (redN_sat (as := inds 2) e _).mp (r_sound (S := FM Marks fun _ n => n ≤ 1) (fun u h => h.elim (fm_mat hG u) (fm_sred marks_unary u)) d σ m fun _ => none)
   refine marks_ident (Marks.iff (hf (Nat.le_refl _) (fun s => s true) (.inr ⟨_, rfl⟩) (fun s => s false) (.inr ⟨_, rfl⟩)) fun s => ?_)
   exact (c (s true) trivial (s false) trivial).symm
 

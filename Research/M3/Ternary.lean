@@ -106,11 +106,11 @@ theorem dom3_order {z : Nat} (hz : G z = some (.pred (inds 4) 1)) : HComp G (com
     arguments, do not give comprehension in the order reading at three. -/
 theorem general_separate {z : Nat} (hG : WFC G) (hz : G z = some (.pred (inds 4) 1)) :
     ¬ RTrace G (fun u => MatComp G u ∨ ∃ k ≤ 2, SRed G k u) (compN (inds 3) 1 (dom3 z)) := fun d => by
-  have hR : FM Pairs (· ≤ 1) (.pred (inds 4) 1) Rq := fun _ e1 h1 e2 h2 e3 h3 e4 h4 => by
+  have hR : FM Pairs (fun _ n => n ≤ 1) (.pred (inds 4) 1) Rq := fun _ e1 h1 e2 h2 e3 h3 e4 h4 => by
     refine Pairs.iff (Pairs.conj (Pairs.conj (pairs_test p1 h1 h4) (pairs_test p2 h2 h4)) (Pairs.conj (pairs_test p3 h3 h4) (pairs_test good h4 h4))) fun s => ?_
     exact (Rq_iff _ _ _ _).symm
-  obtain ⟨σ, m, e⟩ := fm_assign (d := pt 0) (S := FM Pairs (· ≤ 1)) (fm_default Pairs _ (pt 0)) hz hR
-  obtain ⟨f, hf, c⟩ := (compN_sat (as := inds 3) σ _).mp (r_sound (S := FM Pairs (· ≤ 1)) (fun u h => h.elim (fm_mat hG u) fun ⟨_, l, h⟩ => fm_sred (fun as e v => pairs_low as (e ▸ l) v) u h) d σ m fun _ => none)
+  obtain ⟨σ, m, e⟩ := fm_assign (d := pt 0) (S := FM Pairs fun _ n => n ≤ 1) (fm_default Pairs _ (pt 0)) hz hR
+  obtain ⟨f, hf, c⟩ := (compN_sat (as := inds 3) σ _).mp (r_sound (S := FM Pairs fun _ n => n ≤ 1) (fun u h => h.elim (fm_mat hG u) fun ⟨_, l, h⟩ => fm_sred (fun as e v => pairs_low as (e ▸ l) v) u h) d σ m fun _ => none)
   refine pairs_Tr (Pairs.iff (hf (Nat.le_refl _) (fun s => s 0) (.inr ⟨_, rfl⟩) (fun s => s 1) (.inr ⟨_, rfl⟩) (fun s => s 2) (.inr ⟨_, rfl⟩)) fun s => ?_)
   refine (c (s 0) trivial (s 1) trivial (s 2) trivial).symm.trans ?_
   have step : ∀ w, taccepts (tapp (tapp (tapp (tapp (σ z) (some ⟨.ind, s 0⟩)) (some ⟨.ind, s 1⟩)) (some ⟨.ind, s 2⟩)) (some ⟨.ind, w⟩)) ↔ Rq (s 0) (s 1) (s 2) w := fun w => by
@@ -137,8 +137,8 @@ theorem expressions_separate {z : Nat} (hG : WFC G) (hz : G z = some (.pred (ind
     individuals.** The function has order 2 or more. -/
 theorem E_D_not_ternary {y n : Nat} (hG : WFC G) (hy : G y = some (.pred (inds 3) n)) (hn : 2 ≤ n) :
     ¬ RTrace G (fun u => MatComp G u ∨ ∃ k ≤ 2, SRed G k u) (redN (inds 3) y) := fun d => by
-  obtain ⟨σ, m, e⟩ := fm_assign (d := pt 0) (S := FM Pairs (· ≤ 1)) (fm_default Pairs _ (pt 0)) hy (v := Tr) fun h => by omega
-  obtain ⟨f, hf, c⟩ := (redN_sat (as := inds 3) e _).mp (r_sound (S := FM Pairs (· ≤ 1)) (fun u h => h.elim (fm_mat hG u) fun ⟨_, l, h⟩ => fm_sred (fun as e v => pairs_low as (e ▸ l) v) u h) d σ m fun _ => none)
+  obtain ⟨σ, m, e⟩ := fm_assign (d := pt 0) (S := FM Pairs fun _ n => n ≤ 1) (fm_default Pairs _ (pt 0)) hy (v := Tr) fun h => by omega
+  obtain ⟨f, hf, c⟩ := (redN_sat (as := inds 3) e _).mp (r_sound (S := FM Pairs fun _ n => n ≤ 1) (fun u h => h.elim (fm_mat hG u) fun ⟨_, l, h⟩ => fm_sred (fun as e v => pairs_low as (e ▸ l) v) u h) d σ m fun _ => none)
   refine pairs_Tr (Pairs.iff (hf (Nat.le_refl _) (fun s => s 0) (.inr ⟨_, rfl⟩) (fun s => s 1) (.inr ⟨_, rfl⟩) (fun s => s 2) (.inr ⟨_, rfl⟩)) fun s => ?_)
   exact (c (s 0) trivial (s 1) trivial (s 2) trivial).symm
 
