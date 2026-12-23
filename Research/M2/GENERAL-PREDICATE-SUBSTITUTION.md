@@ -70,3 +70,22 @@ traces through `TraceW`, so **no ∗9 assertion is yet proved under predicate
 substitution**. In every ∗9 trace read so far the witnesses and generalized
 names are individuals, so once recorded, substitution for proposition and
 predicate names would meet the conditions; this is an expectation, not a result.
+
+## Semantic substitution (CL-154)
+
+`Research/M2/SemSubst.lean`, for the interpretation `Soundness.evalF`:
+
+- `eval_subst`: the substituted formula is true in (σ', ρ) exactly when the
+  original is true with each name read as the value of its image. Quantifiers
+  need no extra condition, because images contain no bound index.
+- `models_subst`: an admissible substitution turns a model of the target
+  context into a model of the source context (the images have the right types,
+  by `eval_safe`).
+- `valid_subst`: so truth in every model of the source context carries over to
+  every substitution instance in every model of the target context.
+- Non-vacuity: `Examples.model_exists` is a model of the example context, and
+  `Examples.instance_true` evaluates a substituted instance there.
+
+No soundness theorem is used or stated. The regression safeguards of the
+soundness defect (#143) are untouched: `semantic_regression.py --self-test`
+passes, and no new declaration takes an impossible hypothesis.
