@@ -318,6 +318,7 @@ jobs:
           grep -Fx "'M2.SectionB.GenX.isInd_ok' does not depend on any axioms" "$RUNNER_TEMP/GeneralExtraction.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/GeneralExtraction.log"
       - name: Check generalized contraction on the extended branch (CL-073)
+      - name: Check the restricted extension, universal before existential (CL-072)
         run: |
           set -o pipefail
           mkdir -p .lake/build/lib/lean/Research/M2
@@ -1066,6 +1067,26 @@ jobs:
           grep -Fx "'M2.SectionB.Restricted.eu_instance_invalid' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/restricted.log"
           grep -Fx "'M2.SectionB.Restricted.eu_instance_not_derivable' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/restricted.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/restricted.log"
+          lake env lean Research/M2/RestrictedExtension.lean | tee "$RUNNER_TEMP/RestrictedExtension.log"
+          test "$(grep -c '^#print axioms' Research/M2/RestrictedExtension.lean)" -eq 17
+          grep -Fx "'M2.SectionB.RX.RStep.toX' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.RSteps.toX' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.RTrace.toX' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.of_rsteps' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.chainX_step2_outside' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.chainR' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.PR_traced' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.pm921_obstruction_R' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.extractR' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.id_general_R' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.topU_apply' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.chain921_R' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.prenex921_R' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.pm921_R' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.r_elementary' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.r_single' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          grep -Fx "'M2.SectionB.RX.r_obstruction_route_outside' does not depend on any axioms" "$RUNNER_TEMP/RestrictedExtension.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/RestrictedExtension.log"
       - name: Check soundness of the ∗9 proof trace
       - name: Check uniform existential import of the M2 expansions
       - name: Check regression controls for the quantified definitions
