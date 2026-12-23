@@ -18,3 +18,4 @@ Principia.NoTaut.M6.N1.sound,Research/M2/ContractionMatrix6.lean,certified,Princ
 Principia.NoTaut.M6.N2.sound,Research/M2/ContractionMatrix6.lean,certified,Principia.NoTaut.M6.N2.needs_taut_5_15
 Principia.NoTaut.M6.N3.sound,Research/M2/ContractionMatrix6.lean,certified,Principia.NoTaut.M6.N3.needs_taut_5_35
 Principia.NoTaut.M6.N4.sound,Research/M2/ContractionMatrix6.lean,certified,Principia.NoTaut.M6.N4.needs_taut_5_501
+M2.SectionB.Recover137.soundS,Research/M2/Recover137.lean,certified,M2.SectionB.Recover137.uu_instance_not_derivableS
