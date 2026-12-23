@@ -41,7 +41,7 @@ reproduced.
 
 | Generality | Entries |
 |---|---|
-| Arbitrary formulas | 10 definitions (∗9·03–∗9·06 with elementary separate operand), ∗9·12, ∗9·13 |
+| Arbitrary formulas | 8 definitions (∗9·03–∗9·06 with elementary separate operand), ∗9·12, ∗9·13 |
 | Arbitrary body | ∗9·1 (witness a free name), ∗9·2 (elementary instance), ∗9·11 (elementary in `Trace`, arbitrary admissible in `GTrace`) |
 | Arbitrary bodies under side conditions | ∗9·21 |
 | **Fixed variables** | **26**: ∗9·22–∗9·25, ∗9·3, ∗9·31–∗9·371, ∗9·4–∗9·421, ∗9·5–∗9·521 |
