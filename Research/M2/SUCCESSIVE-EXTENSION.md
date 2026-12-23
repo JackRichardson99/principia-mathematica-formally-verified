@@ -49,7 +49,7 @@ hold when p, q, r are replaced by propositions containing any number of
 apparent variables". `con_levelL` gives a precise sense in which this
 works: each level's ∗9·11 delivers ∗1·2 one level up. That is the one
 non-linear primitive. The linear primitives were already generalized over
-`XTrace` (CL-079, `GeneralizedPrimitives.lean`). What the theorem does not
+`XTrace` (CL-074, `GeneralizedPrimitives.lean`: `pm13_general`–`pm16_general`, `pm21_general`; `taut_not_linear` shows ∗1·2 is the one non-linear schema). What the theorem does not
 give:
 
 - The printed text provides only the elementary ∗9·11. On this reading the
