@@ -2013,3 +2013,8 @@ jobs:
           grep -Fx "'M2.SectionB.Star96.pm963' does not depend on any axioms" "$RUNNER_TEMP/Star96.log"
           grep -Fx "'M2.SectionB.Star96.pm96_closed' does not depend on any axioms" "$RUNNER_TEMP/Star96.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Star96.log"
+      - name: Check the ∗10 quantifier rules, ∗9 generality, term and boundary results (CC-002 to CC-010)
+        run: |
+          set -o pipefail
+          lake build Solution
+          python3 scripts/check_cc012.py
