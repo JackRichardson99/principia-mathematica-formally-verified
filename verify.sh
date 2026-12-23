@@ -59,12 +59,15 @@ except ValueError:
 else:
     sys.exit('Coverage check missed a removed target')
 support = 'instantiate bridge sound identityInterpretation consistent not_derives_var'
-helpers = 'syll lift comp fact eqv mp_of mpr_of mpe impCongr disjCongr negDisjCongr etrans esymm conjCongr cases chain mpUnder'
-classified = expected + Counter('Principia.' + n for n in support.split()) + Counter(helpers.split())
+helpers = 'syll lift comp fact eqv mp_of mpr_of mpe impCongr disjCongr negDisjCongr etrans esymm conjCongr cases chain mpUnder middleFactors exportEquiv'
+# Modern comparisons from the M1-R review stack: no historical credit, not comparator targets.
+comparisons = 'transp_shapes_ne class_limits scope_575 cross_554 cross_555 condition_571'
+classified = (expected + Counter('Principia.' + n for n in support.split() + comparisons.split())
+              + Counter(helpers.split()))
 decls = Counter(re.findall(r'(?m)^[ \t]*(?:(?:private|public|protected) +)*(?:theorem|lemma) +([^\s]+)', Path('Solution.lean').read_text()))
 if decls != classified:
     sys.exit(f'Review theorem roles. Missing {classified - decls}, unclassified {decls - classified}')
-print('Section A coverage: 189 ledger entries, 2 controls, 23 support declarations.', file=sys.stderr)
+print('Section A coverage: 189 ledger entries, 2 controls, 25 support declarations, 6 comparisons.', file=sys.stderr)
 # The axiom whitelist and module names are part of the trust boundary: never widen them silently.
 assert config['permitted_axioms'] == ['propext', 'Classical.choice', 'Quot.sound']
 assert config['challenge_module'] == 'Challenge' and config['solution_module'] == 'Solution'
