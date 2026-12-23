@@ -25,3 +25,18 @@
 - **Open.** Whether `XTrace` is conservative over `Trace`, whether `GTrace` is
   strictly stronger than `XTrace`, and soundness of any unrestricted calculus
   under a repaired (typed) semantics.
+
+
+## Update for CL-102 to CL-105 (23 Dec)
+
+| Calculus | `evalF` (original interpretation) | Typed interpretation (CL-102) |
+|---|---|---|
+| `Trace` | unsound (`trace_unsound`) | sound over any inhabited domain (`tsound`) |
+| `TraceS`, `XTraceS`, `GTraceS` | sound | sound (they embed in the unrestricted calculi) |
+| `XTrace` | not claimed | sound (`txsound`) |
+| `GTrace` | not claimed; `GTraceS` soundness is not attributed to it | sound (`tgsound`) |
+
+The two interpretations are different. Neither result implies the other.
+`GTraceL n` (CL-105) sits between `XTrace` (= level 0) and `GTrace` (= the
+union of the levels). Whether `GTrace` is stronger than `XTrace` is open
+(CL-103).

@@ -2,6 +2,17 @@
 
 Updated 23 Dec 2026. Everything is provisional pending review by Codex. Nothing is merged.
 
+## Latest round (CL-101 to CL-110, 23 Dec)
+
+- Drafts #151–#157, stacked on #150. Nothing is merged.
+- Typed semantics: `Trace`, `XTrace` and `GTrace` are sound for it.
+- Section A is fully classified: 119 schemata free of ∗1·2, 69 need it.
+- Successive extension of ∗9·11 is formalized.
+- ∗9 is audited and not declared complete.
+- ∗10 prerequisites are in place.
+- A tested integration plan is ready, with full CI passing on a disposable dry run.
+- Open: whether `GTrace` is stronger than `XTrace`.
+
 ## Done in this round (CL-030 to CL-047)
 
 - **CL-030:** register reconciled (REGISTER-RECONCILIATION.md); CL-030 to CL-047 registered.

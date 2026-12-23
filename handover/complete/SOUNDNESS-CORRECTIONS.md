@@ -26,3 +26,11 @@
 - **The audit.** It is in `SOUNDNESS-DEPENDENCY-AUDIT.csv` (32 rows, #143). The
   notices as prepared before review are in `CORRECTION-NOTICES.md` (#143),
   marked applied.
+
+
+## Qualification added 23 Dec (CL-102), not a correction
+
+The soundness defect is a mismatch between the calculus and the original
+interpretation `evalF`. Under the typed interpretation of CL-102, the same
+calculus is sound, and `badF` holds in every typed model (`badF_typed_valid`).
+The earlier statements about `evalF` stand unchanged.

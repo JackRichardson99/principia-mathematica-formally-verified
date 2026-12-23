@@ -234,3 +234,57 @@ Results recovered in `TraceS` or `XTraceS` hold only in those restricted sound c
   declared complete.
 - **CL-100:** handover/complete/, the consolidated handover for CL-001 to
   CL-100.
+
+## CL-101 to CL-110 (23 Dec, Programme VI, on the 23 Dec architecture decision)
+
+All results are drafts, unmerged and provisional pending Codex. The stack is
+#151 ← #152 ← #153 ← #154 ← #155 ← #156 ← #157, all based on #150.
+
+- **CL-101 (#151):** `ARCHITECTURE-DECISION-STAR-9-11.md` records the
+  decision. Generalized ∗9·11 is a reconstruction convention, not a printed
+  schema. The calculus policy is recorded, and conservativity is left open.
+- **CL-102 (#151, `d4e4683`):** complete typed semantics, beside the old one.
+  - `tsound`, `txsound`, `tgsound`: `Trace`, `XTrace` and `GTrace` are sound
+    for it over any inhabited domain, with no step hypothesis.
+  - The #135 instances `MI`/`MCI` are underivable in all three,
+    unconditionally. This strengthens #135.
+  - `badF` holds in every typed model.
+  - The old `evalF`, `trace_unsound` and the restricted calculi are unchanged.
+- **CL-103 (#152, `8fc7734`):** the drinker proposition is derivable in
+  `XTrace` by a cut (`DR_extended`). Contraction at (∃x)(y)A(x,y) (`CR`) is in
+  `GTrace`; whether it is in `XTrace` is open.
+- **CL-105 (#153, `942dfd7`):**
+  - the uniform schema is the union of the levels `GTraceL n`, and every
+    derivation has a finite level;
+  - level 0 is conservative over `XTrace`;
+  - level n gives contraction at count n + 1 (`con_levelL`);
+  - count, depth and type level differ; ramified order is not modelled.
+- **CL-104 (#154, `2ef9fe4`):** all 38 settled and Lean-checked. 34 are free,
+  by a proved embedding of cut-free affine sequent proofs (`ASeq.sound`). Four
+  need ∗1·2, by six-valued matrices. Final counts 119/69/0; the CL-094 counts
+  85/65/38 are kept as record.
+- **CL-106 (#155, `a9aa898`):** ∗9 audit of all 49 entries. 26 are proved only
+  at fixed variables, and 27 have `TraceS` unchecked. ∗9 is not declared
+  complete.
+- **CL-107 (#156, `544f906`):**
+  - `liftA`: Section A in `GTrace` at admissible instances;
+  - `liftC`: its ∗1·2-free part in `XTrace`;
+  - ∗10·1 and ∗10·12 general in `XTrace`;
+  - function binders are outside `Good`.
+- **CL-108:** private academic draft (memo/CL-108-…).
+- **CL-109 (#157, `123d6a7`):** integration plan.
+  - Disposable branch `integration/cl-109-dry-run`: main plus the chain plus 55
+    other pull requests.
+  - Full CI passes (run 51217658974), with #132 reverted, the workflow rebuilt,
+    and #145's `soundS` registered.
+- **Process correction.** #154–#156 first failed CI on the non-vacuity
+  registry check, because I had run only the modules' own steps locally. They
+  were fixed by `40e9635`, and all three then passed. CSV line endings written
+  as CRLF were restored to LF (`2ef9fe4`, `a9aa898`, `123d6a7`). Before every
+  push, run `python3 scripts/semantic_regression.py --self-test`.
+- **Superseded claims.**
+  - "38 undetermined" (CL-094) is superseded by CL-104.
+  - "#135 non-derivability relative to `StepsHold`" is superseded by the
+    unconditional result of CL-102.
+  - "The full typed semantics is not built" (CL-095) is superseded by CL-102.
+  - The CL-095 statement that `Trace` is unsound stays true for `evalF`.

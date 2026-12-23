@@ -47,3 +47,12 @@ The earlier heads are in `handover/programme-iv/PR-INVENTORY.md`.
    and #149.
 
 PR #43 (external contributor) is untouched.
+
+
+## Superseded in part by CL-109 (23 Dec)
+
+The tested plan is `handover/integration/CL-109-INTEGRATION-PLAN.md` on #157.
+It is based on a disposable dry-run branch on which full CI passes. It adds
+the following points. #132 breaks the baseline and is recommended not to be
+merged as it stands. The workflow must be regenerated, not text-merged.
+#145 needs a registry decision.

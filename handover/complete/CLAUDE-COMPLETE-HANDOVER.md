@@ -77,3 +77,24 @@ The following are in the project folder only:
 - the CL-079/089 memorandum and the CL-098 academic draft;
 - the ∗9 ledger;
 - Spook's and Muse's materials.
+
+## Addendum: CL-101 to CL-110 (23 Dec)
+
+This handover now runs through CL-110. The summary is in `CLAUDE-HANDOVER.md`
+under "CL-101 to CL-110". The task rows are in `COMPLETE-TASK-REGISTER.csv`.
+120 new declarations, with their exact axiom lines, are in
+`VERIFIED-DECLARATIONS.csv` and `AXIOM-DEPENDENCIES.csv`. The final Section A
+classification is in `CONTRACTION-CLASSIFICATION.csv`.
+
+| PR | Task | Head |
+|---|---|---|
+| #151 | CL-101, CL-102 | d4e4683 |
+| #152 | CL-103 | 8fc7734 |
+| #153 | CL-105 | 942dfd7 |
+| #154 | CL-104 | 2ef9fe4 |
+| #155 | CL-106 | a9aa898 |
+| #156 | CL-107 | 544f906 |
+| #157 | CL-109 | 123d6a7 |
+| dry run | CL-109 | integration/cl-109-dry-run 8fd211c (CI run 51217658974, success) |
+
+Earlier findings, corrections and superseded claims are kept above, unchanged.

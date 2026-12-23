@@ -1,4 +1,22 @@
-# Open research problems (as of CL-100)
+# Open research problems (as of CL-110)
+
+Updated 23 Dec for CL-101 to CL-110. Items 1, 2 (in part) and 5 are resolved;
+the original CL-100 list follows, annotated.
+
+- **Resolved by CL-102:** item 1 (typed semantics built; `Trace` sound for it),
+  and the #135 part of item 2 (unconditional non-derivability).
+- **Resolved by CL-104:** item 5 (34 free, 4 need ∗1·2, all Lean-checked).
+- **New, CL-103:** whether `XTrace` derives contraction at (∃x)(y)A(x,y) (`CR`);
+  a separating interpretation must depend on quantifier structure.
+- **New, CL-105:** whether each level `GTraceL n` is strictly weaker than the
+  next (at level 0 this is item 3).
+- **New, CL-106, CL-107:** a formula-for-predicate substitution theorem (26
+  fixed-variable ∗9 entries); replacement of equivalents under binders (∗10·01);
+  `TraceS` membership of 27 ∗9 entries.
+- **New, CL-109:** disposition of #132 and #145; reconciliation of the two
+  Section A review stacks in `Solution.lean`.
+
+## The CL-100 list
 
 1. **Route A.** Build a complete typed semantics, prove full `Trace` sound for
    it, and so settle non-derivability in `Trace` (#149 gives the feasibility
