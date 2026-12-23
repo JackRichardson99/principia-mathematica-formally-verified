@@ -61,8 +61,10 @@ requests as merged.
   cases of #136 (`XAtStep.ext03`–`ext06`) and by contraction in #140 and #148.
   **Recommendation:** do not merge #132 as it stands. Either close it as
   superseded or move its constructor into `XAtStep`.
-- **#111** fails CI on purpose, because #81 and #50 disagree about ∗2·33. It
-  waits on the decision in section 8.
+- **#111** fails CI on purpose, because #81 and #50 disagree about ∗2·33.
+  **Correction (CL-111, 23 Dec):** #123, stacked on #111, already resolves
+  this. It moves the ∗5·53 grouping example to a test file, and its CI is
+  green. This plan wrongly listed the conflict as outstanding.
 
 ## 5. Conflicting declarations and duplicate implementations
 
@@ -116,7 +118,7 @@ requests as merged.
 1. Codex's independent audit of every pull request, #148 and #149 included.
 2. Reconciling the two Section A review stacks. #57–#69 and #83–#106 (with
    #125) edit the same parts of `Solution.lean`, and 13 of them conflict.
-3. The ∗2·33 disagreement between #81 and #50 (#111).
+3. ~~The ∗2·33 disagreement between #81 and #50 (#111).~~ Resolved by #123 (see section 4); CL-114 reproduces it.
 4. The disposition of #132.
 5. The disposition of #145's duplicate supported calculus.
 6. Whether segment B should reach main at all, and in what form.
