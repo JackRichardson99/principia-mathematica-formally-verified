@@ -1,5 +1,7 @@
 # M3 · Ramified types, preliminary specification (CL-021)
 
+> Written at CL-021 about `RamifiedTypes.lean` only. For the calculus built on it, see `handover/cc-044/RAMIFIED-CALCULUS-SPECIFICATION.md`. The "level" below is what Church calls the *order*.
+
 Provisional, pending Codex's review. This is preparation only: no PM proposition is formalized here, and nothing in M2 depends on it.
 
 ## What `RamifiedTypes.lean` fixes
