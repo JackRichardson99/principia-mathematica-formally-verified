@@ -177,17 +177,6 @@ theorem atstep_iff {u w : F} (e : AtStep u w) (h : ExW (α := α) u) :
       · exact ⟨v0, h0, .inr ((shift_iff σ ρ v0 _).mpr r)⟩
     · intro ⟨v, hv, y⟩
       exact y.elim (fun l => .inl ⟨v, hv, l⟩) (fun r => .inr ((shift_iff σ ρ v _).mp r))
-  | @univExist a b u w =>
-    intro σ ρ
-    show (∀ v, Realizes a v → evalF σ u (consV v ρ)) ∨ evalF σ (.bind exist b w) ρ ↔
-      ∀ v, Realizes a v → (evalF σ u (consV v ρ) ∨ evalF σ (shift (.bind exist b w)) (consV v ρ))
-    constructor
-    · intro x v hv
-      exact x.elim (fun l => .inl (l v hv)) (fun r => .inr ((shift_iff σ ρ v _).mpr r))
-    · intro x
-      by_cases r : evalF σ (.bind exist b w) ρ
-      · exact .inr r
-      · exact .inl fun v hv => (x v hv).resolve_right fun s => r ((shift_iff σ ρ v _).mp s)
   | negative _ ih => exact fun σ ρ => not_congr (ih h σ ρ)
   | left _ ih => exact fun σ ρ => or_congr (ih h.1 σ ρ) .rfl
   | right _ ih => exact fun σ ρ => or_congr .rfl (ih h.2 σ ρ)

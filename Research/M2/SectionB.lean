@@ -775,12 +775,6 @@ inductive AtStep : F → F → Prop where
   | bothExist {a b : Ty} {u w : F} :
       AtStep (disj (.bind exist a u) (.bind exist b w))
         (.bind exist a (disj u (shift (.bind exist b w))))
-  -- CL-052, experimental. ∗9·31 (3)→(4) prints (∗9·03·02): ∗9·03 with an
-  -- existential separate operand. The narrowest case: a universal on the
-  -- left, an existential on the right, kept whole and lifted under the binder.
-  | univExist {a b : Ty} {u w : F} :
-      AtStep (disj (.bind univ a u) (.bind exist b w))
-        (.bind univ a (disj u (shift (.bind exist b w))))
   | negative {u w} : AtStep u w → AtStep (.neg u) (.neg w)
   | left {u w z} : AtStep u w → AtStep (disj u z) (disj w z)
   | right {u w z} : AtStep u w → AtStep (disj z u) (disj z w)
@@ -794,9 +788,6 @@ theorem step_ready (e : AtStep p r) (ht : Typed G B p) (hs : Scope n p) :
     exact ⟨⟨ht.1, apply_ty (weak_maps _ _ _) ht.2⟩,
       hs.1, apply_scope (weak_fits _) hs.2⟩
   | bothExist =>
-    exact ⟨⟨ht.1, apply_ty (weak_maps _ _ _) ht.2⟩,
-      hs.1, apply_scope (weak_fits _) hs.2⟩
-  | univExist =>
     exact ⟨⟨ht.1, apply_ty (weak_maps _ _ _) ht.2⟩,
       hs.1, apply_scope (weak_fits _) hs.2⟩
   | negative _ ih => exact ih ht hs
