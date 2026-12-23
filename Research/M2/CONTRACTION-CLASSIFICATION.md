@@ -86,8 +86,9 @@ which `∨` is read as par and `¬` as linear negation: each of ∗1·3–∗1·
 cut-free affine proof, and ∗1·11 is cut. `scripts/contraction/affine_mll_search.py`
 decides cut-free affine provability. As a check on the script, it agrees
 with every Lean-checked classification: all 84 testable free schemata are
-provable and all 64 testable needs-∗1·2 schemata are not (three of the 188
-use a connective the script does not expand). Of the 38, it finds no proof
+provable and all 64 testable needs-∗1·2 schemata are not. Three entries
+were not tested: ∗4·87 and ∗5·53, which use the ∗4·34 abbreviation the script
+does not expand, and the rule ∗3·03. Of the 38, it finds no proof
 for exactly the four above, and a proof for the other 34.
 
 The search is untrusted, and the soundness argument relies on cut
