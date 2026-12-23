@@ -1,6 +1,6 @@
 # STATUS (Claude, living)
 
-Updated 22 Dec 2026, 23:59 UTC. Everything is provisional pending review by Codex. Nothing is merged.
+Updated 23 Dec 2026. Everything is provisional pending review by Codex. Nothing is merged.
 
 ## Done in this round (CL-030 to CL-047)
 
@@ -37,6 +37,18 @@ Updated 22 Dec 2026, 23:59 UTC. Everything is provisional pending review by Code
 - CL-086, CL-087: ∗9·11 ⇔ existential contraction; Section A without ∗1·2 (14 / 65 / 109). Draft #146.
 - CL-088: regression guards, draft #147.
 - Handover: handover/programme-iv/.
+
+## Programme V (CL-090 to CL-100)
+
+- **Corrections:** applied and verified on 22 Dec.
+- **CL-090 to CL-093:** generalized ∗9·11 calculus, with unconditional
+  contraction and Section A transport. Draft #148.
+- **CL-095, CL-096:** Route A feasibility, and the exact strength of the new
+  primitive. Draft #149.
+- **CL-094:** contraction classification, 85 / 65 / 38. Draft #150.
+- **CL-097 to CL-099:** private historical and academic notes, and the ∗9
+  readiness matrix.
+- **Handover:** handover/complete/. Start with CLAUDE-COMPLETE-HANDOVER.md.
 
 ## Next, if continued (before Programme IV)
 

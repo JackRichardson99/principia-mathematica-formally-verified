@@ -214,3 +214,23 @@ The entries above are kept unchanged as the record. The soundness results they m
 - **Still open in the original calculi:** Soundness of the original `Trace` and of `XTrace` is not available under `evalF`. Non-derivability in either unrestricted calculus is open.
 
 Results recovered in `TraceS` or `XTraceS` hold only in those restricted sound calculi. They do not establish non-derivability in the original `Trace` or the unrestricted `XTrace`.
+
+## CL-090 to CL-100 (22 and 23 Dec, Programme V)
+
+- **Corrections.** The prepared notices were applied on Jack's and Codex's
+  decision. They are dated, sit beneath the original text, were carried up the
+  stacks, and were checked as visible on GitHub.
+- **CL-090 to CL-093:** #148. `GTrace` adds ∗9·11 at every admissible body as
+  one constructor, with no axiom. In it, contraction and Section A transport
+  are unconditional. `GTraceS` is sound and certified.
+- **CL-095, CL-096:** #149.
+  - `Trace` is unsound over every domain, and only six types have values.
+  - A typed space fixes the failing step. The full typed semantics is not built.
+  - `GTrace` is exactly `XTrace` plus existential contraction.
+- **CL-094:** #150. Section A without ∗1·2: 85 free, 65 need it, 38 open.
+- **CL-097, CL-098:** private. A historical note on ∗9·11 (1910 pp. 136–138),
+  and an academic draft of the defect report.
+- **CL-099:** handover/programme-v/SECTION-B-READINESS.csv. ∗9 is not
+  declared complete.
+- **CL-100:** handover/complete/, the consolidated handover for CL-001 to
+  CL-100.

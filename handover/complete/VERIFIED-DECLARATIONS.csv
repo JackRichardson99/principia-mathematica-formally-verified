@@ -1,0 +1,435 @@
+declaration,module_log,pr,branch,head_commit,checked_by
+$decl,soundness,before #138,,,comparator.yml exact #print axioms line
+M2.$decl,m2,before #138,,,comparator.yml exact #print axioms line
+M2.ExistentialImport.$decl,existential,before #138,,,comparator.yml exact #print axioms line
+M2.ExpandsSemantics.$decl,expands,before #138,,,comparator.yml exact #print axioms line
+M2.ExpandsSemantics.expands_iff,expands,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.$decl,section-b,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Cert.control_empty_domain,NonvacuityCertificates,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.Cert.control_function_types,NonvacuityCertificates,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.Cert.control_global_hypothesis,NonvacuityCertificates,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.Cert.control_unsound_derivation,NonvacuityCertificates,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.Cert.mono_in_singleton,NonvacuityCertificates,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.Cert.soundS_nonvacuous,NonvacuityCertificates,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.Cons911.A_sub_C,Conservativity911,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.Cons911.B_sub_A,Conservativity911,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.Cons911.B_sub_D,Conservativity911,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.Cons911.C_sub_E,Conservativity911,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.Cons911.D_sub_C,Conservativity911,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.Cons911.D_sub_GS,Conservativity911,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.Cons911.GS_sub_E,Conservativity911,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.Cons911.gtrace_iff_xc,Conservativity911,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.Cons911.of_XC,Conservativity911,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.Cons911.plain_conservative,Conservativity911,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.Cons911.to_XC,Conservativity911,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.Cons911.to_double,Conservativity911,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.Defect.bad_step,SoundnessDefect,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.Defect.bad_step_fails,SoundnessDefect,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.Defect.ctxF_no_model,SoundnessDefect,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.Defect.ctxI_no_model_empty,SoundnessDefect,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.Defect.em0_true,SoundnessDefect,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.Defect.empty_ctx_model,SoundnessDefect,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.Defect.empty_domain_vacuous,SoundnessDefect,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.Defect.impossible_hypothesis,SoundnessDefect,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.Defect.sound_given_steps_vacuous,SoundnessDefect,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.Defect.stepsHold_iff,SoundnessDefect,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.Defect.unsatisfiable_context,SoundnessDefect,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.Defect.xsound_vacuous,SoundnessDefect,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.Defect.xstepsHold_iff,SoundnessDefect,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.G911S.GTraceS.toG,Generalized911Soundness,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911S.ctxO_no_empty_model,Generalized911Soundness,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911S.g911_valid,Generalized911Soundness,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911S.gsoundS,Generalized911Soundness,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911S.gsoundS_nonvacuous,Generalized911Soundness,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911S.instM_derived,Generalized911Soundness,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911S.instN_derived,Generalized911Soundness,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911S.unsound_still_excluded,Generalized911Soundness,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911X.GTrace.ofTrace,Generalized911,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911X.GTrace.ofX,Generalized911,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911X.con_allG,Generalized911,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911X.con_existG,Generalized911,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911X.con_generalG,Generalized911,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911X.con_univG,Generalized911,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911X.g911_obligation,Generalized911,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911X.of_stepsG,Generalized911,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911X.relative_discharged,Generalized911,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911X.transportC_in_G,Generalized911,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911X.transportG,Generalized911,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.G911X.transport_pm303,Generalized911,#148,research/cl-090-generalized-911,8f08a4b,comparator.yml exact #print axioms line
+M2.SectionB.GenC.ESteps.con,GeneralizedContraction,#140,research/cl-073-generalized-contraction,882f792,comparator.yml exact #print axioms line
+M2.SectionB.GenC.chainCon,GeneralizedContraction,#140,research/cl-073-generalized-contraction,882f792,comparator.yml exact #print axioms line
+M2.SectionB.GenC.chainConE,GeneralizedContraction,#140,research/cl-073-generalized-contraction,882f792,comparator.yml exact #print axioms line
+M2.SectionB.GenC.con_exist,GeneralizedContraction,#140,research/cl-073-generalized-contraction,882f792,comparator.yml exact #print axioms line
+M2.SectionB.GenC.con_four,GeneralizedContraction,#140,research/cl-073-generalized-contraction,882f792,comparator.yml exact #print axioms line
+M2.SectionB.GenC.con_general,GeneralizedContraction,#140,research/cl-073-generalized-contraction,882f792,comparator.yml exact #print axioms line
+M2.SectionB.GenC.con_univ,GeneralizedContraction,#140,research/cl-073-generalized-contraction,882f792,comparator.yml exact #print axioms line
+M2.SectionB.GenC.g911_plain,GeneralizedContraction,#140,research/cl-073-generalized-contraction,882f792,comparator.yml exact #print axioms line
+M2.SectionB.GenC.two_fresh,GeneralizedContraction,#140,research/cl-073-generalized-contraction,882f792,comparator.yml exact #print axioms line
+M2.SectionB.GenP.apply_plug,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.lift_all,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.linB_ok,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.plug_congr,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.pm13_general,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.pm14_general,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.pm15_general,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.pm16_general,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.pm21_general,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.pull,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.schema,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.step_both,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.step_onlyE,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.step_onlyU,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenP.taut_not_linear,GeneralizedPrimitives,#141,research/cl-074-generalized-primitives,91beff7,comparator.yml exact #print axioms line
+M2.SectionB.GenX.EStep.toX,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.ESteps.id,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.adm_apply,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.beq_ok,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.chain921,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.close_fresh_under,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.close_shift_under,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.comp_formula,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.estep_good,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.estep_qc,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.estep_ready,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.esteps_all,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.extract,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.goodB_ok,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.id_exist,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.id_general,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.id_univ,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.insert_comm,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.isInd_ok,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.nonvac_apply,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.occurs_apply,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.of_and,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.of_or,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.open_insert,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.open_shift_under,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.plainTB_ok,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.plain_of,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.pm921_general,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.pm921_general_valid,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.qc_apply,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.same_formula,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.shift_comm,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.supplyO,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.t_alternating,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.t_contraction_body,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.t_elementary,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.t_mixed,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.t_nested_exist,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.t_nested_univ,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.t_obstruction,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.t_repeated,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.t_single,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.usesB_ok,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.GenX.usesTB_ok,GeneralExtraction,#138,research/cl-070-general-extraction,d883a13,comparator.yml exact #print axioms line
+M2.SectionB.Guards.guard_empty_domain,RegressionGuards,#147,research/cl-088-regression,942f5dd,comparator.yml exact #print axioms line
+M2.SectionB.Guards.guard_function_types,RegressionGuards,#147,research/cl-088-regression,942f5dd,comparator.yml exact #print axioms line
+M2.SectionB.Guards.guard_models,RegressionGuards,#147,research/cl-088-regression,942f5dd,comparator.yml exact #print axioms line
+M2.SectionB.Guards.guard_soundS_applied,RegressionGuards,#147,research/cl-088-regression,942f5dd,comparator.yml exact #print axioms line
+M2.SectionB.Guards.guard_sound_assert,RegressionGuards,#147,research/cl-088-regression,942f5dd,comparator.yml exact #print axioms line
+M2.SectionB.Guards.guard_stepsHold_impossible,RegressionGuards,#147,research/cl-088-regression,942f5dd,comparator.yml exact #print axioms line
+M2.SectionB.Guards.guard_taut_independent,RegressionGuards,#147,research/cl-088-regression,942f5dd,comparator.yml exact #print axioms line
+M2.SectionB.Guards.guard_trace_unsound,RegressionGuards,#147,research/cl-088-regression,942f5dd,comparator.yml exact #print axioms line
+M2.SectionB.Guards.guard_unsound_excluded,RegressionGuards,#147,research/cl-088-regression,942f5dd,comparator.yml exact #print axioms line
+M2.SectionB.Guards.guard_xsoundS_applied,RegressionGuards,#147,research/cl-088-regression,942f5dd,comparator.yml exact #print axioms line
+M2.SectionB.Guards.guard_xstepsHold_impossible,RegressionGuards,#147,research/cl-088-regression,942f5dd,comparator.yml exact #print axioms line
+M2.SectionB.ISound.con_valid,IntegratedSoundness,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.ISound.ext03_empty_ok,IntegratedSoundness,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.ISound.exw_of_exInd,IntegratedSoundness,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.ISound.id_generalT,IntegratedSoundness,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.ISound.pm921_needs_names,IntegratedSoundness,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.ISound.pm921_valid,IntegratedSoundness,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.ISound.pm921_valid_empty,IntegratedSoundness,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.ISound.stepsHold_ctxO_false,IntegratedSoundness,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.ISound.trace_empty,IntegratedSoundness,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.ISound.xatstep_ind,IntegratedSoundness,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.ISound.xstepsHold_ctxO_false,IntegratedSoundness,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.ISound.xtrace_empty,IntegratedSoundness,#143,research/cl-081-soundness-defect,2c3447a,comparator.yml exact #print axioms line
+M2.SectionB.Obs.$decl,obstruction,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Obs.MCI_opens,obstruction,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Obs.MI_opens,obstruction,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Obs.contraction_instance_invalid,obstruction,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Obs.contraction_instance_not_derivable,obstruction,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Obs.instance_invalid,obstruction,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Obs.instance_not_derivable,obstruction,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Obs.matched_instance_valid,obstruction,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Obs.mono_valid,obstruction,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Obs.prenex_valid,obstruction,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Obs.taut_valid,obstruction,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.RX.PR_traced,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.RStep.toX,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.RSteps.toX,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.RTrace.toX,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.chain921_R,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.chainR,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.chainX_step2_outside,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.extractR,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.id_general_R,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.of_rsteps,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.pm921_R,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.pm921_obstruction_R,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.prenex921_R,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.r_elementary,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.r_obstruction_route_outside,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.r_single,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.RX.topU_apply,RestrictedExtension,#139,research/cl-072-restricted-extension,67a027f,comparator.yml exact #print axioms line
+M2.SectionB.Recover137.TraceS.toTrace,Recover137,#145,research/cl-085-recover-137,7380a37,comparator.yml exact #print axioms line
+M2.SectionB.Recover137.eu_instance_not_derivableS,Recover137,#145,research/cl-085-recover-137,7380a37,comparator.yml exact #print axioms line
+M2.SectionB.Recover137.exw_of_exS,Recover137,#145,research/cl-085-recover-137,7380a37,comparator.yml exact #print axioms line
+M2.SectionB.Recover137.soundS,Recover137,#145,research/cl-085-recover-137,7380a37,comparator.yml exact #print axioms line
+M2.SectionB.Recover137.uu_instance_not_derivableS,Recover137,#145,research/cl-085-recover-137,7380a37,comparator.yml exact #print axioms line
+M2.SectionB.Recover137.witnessed_sup,Recover137,#145,research/cl-085-recover-137,7380a37,comparator.yml exact #print axioms line
+M2.SectionB.Restricted.MEI_opens,restricted,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Restricted.MUI_opens,restricted,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Restricted.PR_traced,restricted,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Restricted.chainEU,restricted,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Restricted.chainR,restricted,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Restricted.chainUU,restricted,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Restricted.eu_instance_invalid,restricted,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Restricted.eu_instance_not_derivable,restricted,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Restricted.pm921_univ_exist,restricted,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Restricted.uu_instance_invalid,restricted,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.Restricted.uu_instance_not_derivable,restricted,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.RouteA.badF_false_any,TypedInterpretation,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.RouteA.dom_default,TypedInterpretation,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.RouteA.dom_nonempty,TypedInterpretation,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.RouteA.existing_bad_step_fails,TypedInterpretation,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.RouteA.not_all_witnessed,TypedInterpretation,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.RouteA.trace_unsound_every_domain,TypedInterpretation,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.RouteA.typed_bad_step,TypedInterpretation,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.RouteA.typed_d05,TypedInterpretation,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.RouteA.typed_d06,TypedInterpretation,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.RouteA.witnessed_iff_sup,TypedInterpretation,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.RouteA.σA_models,TypedInterpretation,#149,research/cl-095-typed-conservativity,911aa58,comparator.yml exact #print axioms line
+M2.SectionB.S911.g911_iff_con,Star911,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+M2.SectionB.S911.g911_of_con,Star911,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+M2.SectionB.S911.syll,Star911,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+M2.SectionB.S911.toDerives0,Star911,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+M2.SectionB.S911.transportC,Star911,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+M2.SectionB.SupS.PX_tracedS,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.PX_true,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.TraceS.toTrace,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.XTraceS.toX,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.badF_false,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.badF_not_supported,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.bad_source_unsupported,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.chainXS,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.contraction_instance_not_derivableS,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.ctxO_models,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.exw_of_exS,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.instance_not_derivableS,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.of_stepsS,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.pm921_exampleS,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.pm921_example_true,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.singleton_witnesses,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.soundS,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.trace_derives_badF,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.trace_unsound,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.witnessed_sup,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.xsoundS,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.σ1_models,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.SupS.σ2_models,SupportedSoundness,#144,research/cl-083-supported-soundness,03bf8df,comparator.yml exact #print axioms line
+M2.SectionB.Transport.Derives0.toDerives,SectionATransport,#142,research/cl-075-section-a-transport,c1bcf2d,comparator.yml exact #print axioms line
+M2.SectionB.Transport.good_instA,SectionATransport,#142,research/cl-075-section-a-transport,c1bcf2d,comparator.yml exact #print axioms line
+M2.SectionB.Transport.pm205_quantified,SectionATransport,#142,research/cl-075-section-a-transport,c1bcf2d,comparator.yml exact #print axioms line
+M2.SectionB.Transport.pm208_quantified,SectionATransport,#142,research/cl-075-section-a-transport,c1bcf2d,comparator.yml exact #print axioms line
+M2.SectionB.Transport.ready_instA,SectionATransport,#142,research/cl-075-section-a-transport,c1bcf2d,comparator.yml exact #print axioms line
+M2.SectionB.Transport.syll_quantified,SectionATransport,#142,research/cl-075-section-a-transport,c1bcf2d,comparator.yml exact #print axioms line
+M2.SectionB.Transport.transport,SectionATransport,#142,research/cl-075-section-a-transport,c1bcf2d,comparator.yml exact #print axioms line
+M2.SectionB.Transport.transport0,SectionATransport,#142,research/cl-075-section-a-transport,c1bcf2d,comparator.yml exact #print axioms line
+M2.SectionB.Transport.transport_911,SectionATransport,#142,research/cl-075-section-a-transport,c1bcf2d,comparator.yml exact #print axioms line
+M2.SectionB.XScope.PEX_traced,General921X,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.PUX_traced,General921X,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.PX_traced,General921X,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.chainEUX,General921X,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.chainUUX,General921X,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.chainX,General921X,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.d07_via,General921X,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.d08_via,General921X,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.embed,ExtendedScope,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.ext03_iff,ExtendedScope,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.ext05_empty,ExtendedScope,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.ext05_iff,ExtendedScope,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.no_swap,ExtendedScope,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.pm921_example,General921X,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.pm921_exist_univ,General921X,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.pm921_univ_univ,General921X,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.unlifted03_wrong,ExtendedScope,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.xatstep_iff,ExtendedScope,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.xhead_kept,ExtendedScope,before #138,,,comparator.yml exact #print axioms line
+M2.SectionB.XScope.xsound,ExtendedScope,before #138,,,comparator.yml exact #print axioms line
+M2.TraceSoundness.$decl,trace-sound,before #138,,,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_02,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_04,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_05,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_06,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_07,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_2,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_21,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_24,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_3,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_31,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_32,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_36,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_37,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.C_PM_2_38,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.DerivesC.toDerives,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_02,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_04,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_05,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_06,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_07,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_13,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_14,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_2,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_21,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_24,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_3,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_31,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_32,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_36,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_37,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_38,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_45,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_46,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_53,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_54,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_55,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_56,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_67,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_68,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_2_8,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_3_03,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_3_24,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_3_26,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_3_31,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_3_33,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_3_34,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_3_35,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_3_41,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_3_45,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_4_13,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_4_2,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_4_31,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_4_33,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_4_5,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_4_6,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_4_62,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_4_64,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_4_66,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_PM_5_31,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_eqv,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift.D_syll,ContractionLift,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift2.D_PM_3_37,ContractionLift2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift2.D_PM_4_1,ContractionLift2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift2.D_PM_4_21,ContractionLift2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift2.D_PM_4_3,ContractionLift2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Lift2.D_PM_4_87,ContractionLift2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_01,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_18,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_4,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_41,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_42,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_43,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_6,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_61,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_62,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_621,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_63,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_64,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_65,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_73,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_74,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_75,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_76,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_77,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_81,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_82,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_2_83,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_3_43,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_3_44,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_24,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_25,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_4,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_41,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_42,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_43,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_44,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_45,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_7,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_71,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_72,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_76,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_77,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_78,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_79,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_8,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_81,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_82,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_4_83,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_16,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_18,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_19,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_23,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_24,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_25,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_3,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_32,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_33,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_36,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_4,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_41,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_42,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_44,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_53,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_61,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_62,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_63,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_7,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_71,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.needs_taut_5_74,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.sound,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M3.taut_independent,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M4a.needs_taut_2_69,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M4a.sound,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M4b.needs_taut_5_75,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.M4b.sound,ContractionFree,#146,research/cl-086-star9-11,6c6f1d0,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_08,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_1,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_11,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_12,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_16,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_25,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_26,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_27,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_47,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_48,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_49,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_5,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_51,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_52,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_2_521,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_3_1,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_3_11,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_3_12,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_3_14,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_3_2,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_3_21,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_3_4,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_5_11,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_5_12,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_5_13,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search.free_5_14,ContractionClassification,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search2.free_2_03,ContractionSearch2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search2.free_2_15,ContractionSearch2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search2.free_2_17,ContractionSearch2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search2.free_3_13,ContractionSearch2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search2.free_3_22,ContractionSearch2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search2.free_3_27,ContractionSearch2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search2.free_3_3,ContractionSearch2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search2.free_3_42,ContractionSearch2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search2.free_4_51,ContractionSearch2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search2.free_4_63,ContractionSearch2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
+Principia.NoTaut.Search2.free_4_67,ContractionSearch2,#150,research/cl-094-contraction-classification,58c3335,comparator.yml exact #print axioms line
