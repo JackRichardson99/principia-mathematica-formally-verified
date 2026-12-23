@@ -240,7 +240,8 @@ theorem Principia.PM_2_17 (p q : Formula) : Derives (imp (imp (neg q) (neg p)) (
 
 #print axioms Principia.PM_2_17
 
-/-- Vol. I, ∗2·15, p. 106. Print order: ∗2·12 and Syll give ¬p ⊃ ¬¬q, ∗2·03 transposes it,
+/-- Vol. I, ∗2·15, p. 106. Print order: ∗2·12 and Syll give (¬p ⊃ q) ⊃ (¬p ⊃ ¬¬q).
+    Under the same hypothesis, ∗2·03 gives ¬q ⊃ ¬¬p,
     and ∗2·14 with Syll removes the double negation. ∗2·16 is not used. -/
 theorem Principia.PM_2_15 (p q : Formula) : Derives (imp (imp (neg p) q) (imp (neg q) p)) :=
   by
@@ -318,107 +319,221 @@ theorem Principia.PM_2_32 (p q r : Formula) :
 
 def Principia.PM_2_33 (p q r : Formula) := disj (disj p q) r
 
+/-- Vol. I p. 110, ∗2·36. Perm changes the output of Sum. -/
 theorem Principia.PM_2_36 (p q r : Formula) :
     Derives (imp (imp q r) (imp (disj p q) (disj r p))) := by
-  have h := Derives.mp (PM_2_05 (disj p q) _ _) (Derives.perm p r)
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (Derives.sum p q r)
+  have l1 : Derives (imp (imp (disj p q) (disj p r)) (imp (disj p q) (disj r p))) :=
+    Derives.mp (PM_2_05 (disj p q) (disj p r) (disj r p)) (Derives.perm p r)
+  have l2 : Derives (imp (imp q r) (imp (disj p q) (disj p r))) :=
+    Derives.sum p q r
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) l1) l2
 
+/-- Vol. I p. 110, ∗2·37. Reconstruction of the short citation.
+    Perm changes the input of Sum, so use Syll in the order ∗2·06. -/
 theorem Principia.PM_2_37 (p q r : Formula) :
     Derives (imp (imp q r) (imp (disj q p) (disj p r))) := by
-  have h := Derives.mp (PM_2_06 _ _ (disj p r)) (Derives.perm q p)
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (Derives.sum p q r)
+  have pre : Derives (imp (imp (disj p q) (disj p r)) (imp (disj q p) (disj p r))) :=
+    Derives.mp (PM_2_06 (disj q p) (disj p q) (disj p r)) (Derives.perm q p)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) pre) (Derives.sum p q r)
 
+/-- Vol. I p. 110, ∗2·38. Both ends change. The order of the two
+    permutations is editorial. Here ∗2·36 already changes the output. -/
 theorem Principia.PM_2_38 (p q r : Formula) :
     Derives (imp (imp q r) (imp (disj q p) (disj r p))) := by
-  have h := Derives.mp (PM_2_06 _ _ (disj r p)) (Derives.perm q p)
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (PM_2_36 p q r)
+  have pre : Derives (imp (imp (disj p q) (disj r p)) (imp (disj q p) (disj r p))) :=
+    Derives.mp (PM_2_06 (disj q p) (disj p q) (disj r p)) (Derives.perm q p)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) pre) (PM_2_36 p q r)
 
+-- Alternative reconstruction. Start with the changed input from ∗2·37.
+-- This is a check on the abbreviated citation, not a second ledger entry.
+example (p q r : Formula) :
+    Derives (imp (imp q r) (imp (disj q p) (disj r p))) := by
+  have post : Derives (imp (imp (disj q p) (disj p r)) (imp (disj q p) (disj r p))) :=
+    Derives.mp (PM_2_05 (disj q p) (disj p r) (disj r p)) (Derives.perm p r)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) post) (PM_2_37 p q r)
+
+/-- Vol. I p. 111, ∗2·4. Regroup with ∗2·31, then contract on the left
+    by the derived form ∗2·38. The final Syll is supplied. -/
 theorem Principia.PM_2_4 (p q : Formula) :
-    Derives (imp (disj p (disj p q)) (disj p q)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (PM_2_38 q _ _) (Derives.taut p))) (PM_2_31 p p q)
+    Derives (imp (disj p (disj p q)) (disj p q)) := by
+  have regroup : Derives (imp (disj p (disj p q)) (disj (disj p p) q)) :=
+    PM_2_31 p p q
+  have contractLeft : Derives (imp (disj (disj p p) q) (disj p q)) :=
+    Derives.mp (PM_2_38 q (disj p p) p) (Derives.taut p)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) contractLeft) regroup
 
+/-- Vol. I p. 111, ∗2·41. Assoc at q,p,q exchanges the first two
+    alternatives. Sum now contracts on the right with p fixed. -/
 theorem Principia.PM_2_41 (p q : Formula) :
-    Derives (imp (disj q (disj p q)) (disj p q)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (Derives.sum p _ _) (Derives.taut q))) (Derives.assoc q p q)
+    Derives (imp (disj q (disj p q)) (disj p q)) := by
+  have exchange : Derives (imp (disj q (disj p q)) (disj p (disj q q))) :=
+    Derives.assoc q p q
+  have contractRight : Derives (imp (disj p (disj q q)) (disj p q)) :=
+    Derives.mp (Derives.sum p (disj q q) q) (Derives.taut q)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) contractRight) exchange
 
+-- With distinct atoms, reassociation cannot stand in for the printed exchange.
+example : disj (disj (var 1) (var 0)) (var 1) ≠ disj (var 0) (disj (var 1) (var 1)) := by
+  intro h
+  cases h
+
+/-- Vol. I p. 111, ∗2·42. Substitute ¬p for p in ∗2·4 and fold ∗1·01. -/
 theorem Principia.PM_2_42 (p q : Formula) :
     Derives (imp (disj (neg p) (imp p q)) (imp p q)) := PM_2_4 (neg p) q
 
+/-- Vol. I p. 111, ∗2·43. One more fold of ∗1·01 in the antecedent. -/
 theorem Principia.PM_2_43 (p q : Formula) :
     Derives (imp (imp p (imp p q)) (imp p q)) := PM_2_42 p q
 
+/-- Vol. I p. 111. Transp here takes the direction of ∗2·16. -/
 theorem Principia.PM_2_45 (p q : Formula) :
     Derives (imp (neg (disj p q)) (neg p)) :=
-  Derives.mp (PM_2_16 _ _) (PM_2_2 p q)
+  Derives.mp (PM_2_16 p (disj p q)) (PM_2_2 p q)
 
+/-- ∗2·46 uses Add directly, so the projection now ends with ¬q. -/
 theorem Principia.PM_2_46 (p q : Formula) :
     Derives (imp (neg (disj p q)) (neg q)) :=
-  Derives.mp (PM_2_16 _ _) (Derives.add p q)
+  Derives.mp (PM_2_16 q (disj p q)) (Derives.add p q)
 
+/-- Vol. I p. 112. Insert ¬p only in ∗2·2 before composing with ∗2·45. -/
 theorem Principia.PM_2_47 (p q : Formula) :
-    Derives (imp (neg (disj p q)) (disj (neg p) q)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_2 (neg p) q)) (PM_2_45 p q)
+    Derives (imp (neg (disj p q)) (disj (neg p) q)) := by
+  have step : Derives (imp (neg p) (disj (neg p) q)) := PM_2_2 (neg p) q
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) step) (PM_2_45 p q)
 
+/-- ∗2·48 starts with the other projection and substitutes ¬q in Add. -/
 theorem Principia.PM_2_48 (p q : Formula) :
-    Derives (imp (neg (disj p q)) (disj p (neg q))) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.add p (neg q))) (PM_2_46 p q)
+    Derives (imp (neg (disj p q)) (disj p (neg q))) := by
+  have step : Derives (imp (neg q) (disj p (neg q))) := Derives.add p (neg q)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) step) (PM_2_46 p q)
 
+/-- ∗2·49 returns to ∗2·45 and substitutes both arguments of ∗2·2. -/
 theorem Principia.PM_2_49 (p q : Formula) :
-    Derives (imp (neg (disj p q)) (disj (neg p) (neg q))) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_2 (neg p) (neg q))) (PM_2_45 p q)
+    Derives (imp (neg (disj p q)) (disj (neg p) (neg q))) := by
+  have step : Derives (imp (neg p) (disj (neg p) (neg q))) := PM_2_2 (neg p) (neg q)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) step) (PM_2_45 p q)
 
+-- Expose the three consequents before folding implication by ∗1·01.
 theorem Principia.PM_2_5 (p q : Formula) :
-    Derives (imp (neg (imp p q)) (imp (neg p) q)) :=
-  PM_2_47 (neg p) q
+    Derives (imp (neg (imp p q)) (imp (neg p) q)) := by
+  have h : Derives (imp (neg (disj (neg p) q)) (disj (neg (neg p)) q)) :=
+    PM_2_47 (neg p) q
+  exact h
 
 theorem Principia.PM_2_51 (p q : Formula) :
-    Derives (imp (neg (imp p q)) (imp p (neg q))) :=
-  PM_2_48 (neg p) q
+    Derives (imp (neg (imp p q)) (imp p (neg q))) := by
+  have h : Derives (imp (neg (disj (neg p) q)) (disj (neg p) (neg q))) :=
+    PM_2_48 (neg p) q
+  exact h
+
+-- Both readings are derivable. They differ as syntax for every finite p.
+example (p q : Formula) : imp (neg p) (neg q) ≠ imp p (neg q) := by
+  have ne : ∀ a : Formula, neg a ≠ a := by
+    intro p
+    induction p with
+    | var _ => intro h; cases h
+    | disj _ _ _ _ => intro h; cases h
+    | neg _ ih => intro h; exact ih (Formula.neg.inj h)
+  intro h
+  exact ne (neg p) (Formula.disj.inj h).1
 
 theorem Principia.PM_2_52 (p q : Formula) :
     Derives (imp (neg (imp p q)) (imp (neg p) (neg q))) :=
-  PM_2_49 (neg p) q
+  by
+    have h : Derives (imp (neg (disj (neg p) q)) (disj (neg (neg p)) (neg q))) :=
+      PM_2_49 (neg p) q
+    exact h
 
+-- Semantic audit of the isolated link in ∗2·521 (see the review in #43).
+-- The valuation makes p false and q true. This excludes an unrestricted
+-- bridge from the short consequent, not the full implication of ∗2·51.
+example : ¬ Derives (imp (imp (var 0) (neg (var 1))) (imp (var 1) (var 0))) := by
+  intro d
+  let v : Nat → Prop := fun i => i = 1
+  have step := (Principia.bridge v _ _).mp (Principia.sound v d)
+  have left : holds v (imp (var 0) (neg (var 1))) := by
+    apply (Principia.bridge v _ _).mpr
+    intro hp
+    change (0 : Nat) = 1 at hp
+    cases hp
+  have bad := (Principia.bridge v _ _).mp (step left) (show holds v (var 1) from rfl)
+  change (0 : Nat) = 1 at bad
+  cases bad
+
+/-- ∗2·521. The two negative arguments are required for this use of ∗2·17. -/
 theorem Principia.PM_2_521 (p q : Formula) :
     Derives (imp (neg (imp p q)) (imp q p)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_17 q p)) (PM_2_52 p q)
+  by
+    have link : Derives (imp (imp (neg p) (neg q)) (imp q p)) := PM_2_17 q p
+    exact Derives.mp (Derives.mp (PM_2_05 _ _ _) link) (PM_2_52 p q)
 
-theorem Principia.PM_2_53 (p q : Formula) : Derives (imp (disj p q) (imp (neg p) q)) :=
-  Derives.mp (PM_2_38 q _ _) (PM_2_12 p)
+/-- ∗2·53. Vol. I p. 112. ∗2·12 and ∗2·38 insert double negation before folding ∗1·01. -/
+theorem Principia.PM_2_53 (p q : Formula) : Derives (imp (disj p q) (imp (neg p) q)) := by
+  have step : Derives (imp (disj p q) (disj (neg (neg p)) q)) :=
+    Derives.mp (PM_2_38 q p (neg (neg p))) (PM_2_12 p)
+  exact step
 
+/-- ∗2·54. ∗2·14 reverses the double negation step with q still fixed. -/
 theorem Principia.PM_2_54 (p q : Formula) : Derives (imp (imp (neg p) q) (disj p q)) :=
-  Derives.mp (PM_2_38 q _ _) (PM_2_14 p)
+  Derives.mp (PM_2_38 q (neg (neg p)) p) (PM_2_14 p)
 
+/-- ∗2·55. Comm exchanges the hypotheses of ∗2·53. -/
 theorem Principia.PM_2_55 (p q : Formula) : Derives (imp (neg p) (imp (disj p q) q)) :=
-  Derives.mp (PM_2_04 _ _ _) (PM_2_53 p q)
+  Derives.mp (PM_2_04 (disj p q) (neg p) q) (PM_2_53 p q)
 
-theorem Principia.PM_2_56 (p q : Formula) : Derives (imp (neg q) (imp (disj p q) p)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (PM_2_06 _ _ p) (Derives.perm p q))) (PM_2_55 q p)
+/-- ∗2·56. Use ∗2·55 with q,p. Supply Syll to carry Perm under the hypothesis ¬q. -/
+theorem Principia.PM_2_56 (p q : Formula) : Derives (imp (neg q) (imp (disj p q) p)) := by
+  have pre : Derives (imp (imp (disj q p) p) (imp (disj p q) p)) :=
+    Derives.mp (PM_2_06 (disj p q) (disj q p) p) (Derives.perm p q)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) pre) (PM_2_55 q p)
 
+/-- ∗2·6. Keep the two numbered lines separate until the final Syll. -/
 theorem Principia.PM_2_6 (p q : Formula) :
-    Derives (imp (imp (neg p) q) (imp (imp p q) q)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (PM_2_05 (imp p q) _ _) (Derives.taut q))) (PM_2_38 q (neg p) q)
+    Derives (imp (imp (neg p) q) (imp (imp p q) q)) := by
+  have l1 : Derives (imp (imp (neg p) q) (imp (disj (neg p) q) (disj q q))) :=
+    PM_2_38 q (neg p) q
+  have l2 : Derives (imp (imp (disj (neg p) q) (disj q q)) (imp (disj (neg p) q) q)) :=
+    Derives.mp (PM_2_05 (disj (neg p) q) (disj q q) q) (Derives.taut q)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) l2) l1
 
+/-- ∗2·61. Comm reverses the two hypotheses of ∗2·6. -/
 theorem Principia.PM_2_61 (p q : Formula) :
     Derives (imp (imp p q) (imp (imp (neg p) q) q)) :=
-  Derives.mp (PM_2_04 _ _ _) (PM_2_6 p q)
+  Derives.mp (PM_2_04 (imp (neg p) q) (imp p q) q) (PM_2_6 p q)
 
+/-- ∗2·62. The middle formula of Syll is ¬p ⊃ q. -/
 theorem Principia.PM_2_62 (p q : Formula) :
     Derives (imp (disj p q) (imp (imp p q) q)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_6 p q)) (PM_2_53 p q)
+  Derives.mp (Derives.mp (PM_2_05 (disj p q) (imp (neg p) q) (imp (imp p q) q))
+    (PM_2_6 p q)) (PM_2_53 p q)
 
+/-- ∗2·621. Comm interchanges the premises of ∗2·62. -/
 theorem Principia.PM_2_621 (p q : Formula) :
     Derives (imp (imp p q) (imp (disj p q) q)) :=
-  Derives.mp (PM_2_04 _ _ _) (PM_2_62 p q)
+  Derives.mp (PM_2_04 (disj p q) (imp p q) q) (PM_2_62 p q)
 
+/-- ∗2·63. Expand the inner implication of ∗2·62 by ∗1·01. -/
 theorem Principia.PM_2_63 (p q : Formula) :
     Derives (imp (disj p q) (imp (disj (neg p) q) q)) :=
   PM_2_62 p q
 
+/-- ∗2·64. After ∗2·63 with q,p, Perm restores both disjunctions. The order is editorial. -/
 theorem Principia.PM_2_64 (p q : Formula) :
-    Derives (imp (disj p q) (imp (disj p (neg q)) p)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.mp (PM_2_06 _ _ p) (Derives.perm p (neg q)))) (Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_63 q p)) (Derives.perm p q))
+    Derives (imp (disj p q) (imp (disj p (neg q)) p)) := by
+  have outerStep : Derives (imp (disj p q) (imp (disj (neg q) p) p)) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_63 q p)) (Derives.perm p q)
+  have innerStep : Derives (imp (imp (disj (neg q) p) p) (imp (disj p (neg q)) p)) :=
+    Derives.mp (PM_2_06 _ _ p) (Derives.perm p (neg q))
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) innerStep) outerStep
 
+-- Alternate order. This example adds no historical theorem.
+example (p q : Formula) : Derives (imp (disj p q) (imp (disj p (neg q)) p)) := by
+  have pre := Derives.mp (PM_2_06 _ _ p) (Derives.perm p (neg q))
+  have innerFirst : Derives (imp (disj q p) (imp (disj p (neg q)) p)) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) pre) (PM_2_63 q p)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) innerFirst) (Derives.perm p q)
+
+/-- ∗2·65. Substitute ¬p for p in both disjunctions and fold ∗1·01. -/
 theorem Principia.PM_2_65 (p q : Formula) :
     Derives (imp (imp p q) (imp (imp p (neg q)) (neg p))) :=
   PM_2_64 (neg p) q
@@ -434,13 +549,23 @@ theorem Principia.PM_2_67 (p q : Formula) :
   -- (3) (1), (2), Syll
   exact Derives.mp (Derives.mp (PM_2_05 (imp (disj p q) q) _ _) l2) l1
 
+/-- Vol. I, p. 113. In (1) the antecedent ¬p ∨ q of the inner
+    implication in ∗2·67[¬p/p] is definitionally p ⊃ q. -/
 theorem Principia.PM_2_68 (p q : Formula) :
     Derives (imp (imp (imp p q) q) (disj p q)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_54 p q)) (PM_2_67 (neg p) q)
+  by
+    have line1 : Derives (imp (imp (imp p q) q) (imp (neg p) q)) :=
+      PM_2_67 (neg p) q
+    exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_54 p q)) line1
 
+/-- ∗2·69. The two compositions expand the bracketed chain.
+    Perm acts on the consequent of ∗2·68 before ∗2·62[q,p/p,q]. -/
 theorem Principia.PM_2_69 (p q : Formula) :
     Derives (imp (imp (imp p q) q) (imp (imp q p) p)) :=
-  Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_62 q p)) (Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.perm p q)) (PM_2_68 p q))
+  by
+    have exchanged : Derives (imp (imp (imp p q) q) (disj q p)) :=
+      Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.perm p q)) (PM_2_68 p q)
+    exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_62 q p)) exchanged
 
 #print axioms Principia.PM_2_36
 #print axioms Principia.PM_2_37
@@ -491,13 +616,35 @@ theorem Principia.PM_2_74 (p q r : Formula) :
   have pre := Derives.mp (PM_2_06 _ _ (disj p r)) swap
   exact Derives.mp (Derives.mp (PM_2_05 (imp q p) _ _) pre) (PM_2_73 q p r)
 
+-- Comparison only. With left grouping, ∗2·38 transports Perm across
+-- the final disjunct directly. Keep the cited Assoc in the named proof.
+example (p q r : Formula) :
+    Derives (imp (imp q p) (imp (disj (disj p q) r) (disj p r))) := by
+  have swap : Derives (imp (disj (disj p q) r) (disj (disj q p) r)) :=
+    Derives.mp (PM_2_38 r (disj p q) (disj q p)) (Derives.perm p q)
+  have pre := Derives.mp (PM_2_06 _ _ (disj p r)) swap
+  exact Derives.mp (Derives.mp (PM_2_05 (imp q p) _ _) pre) (PM_2_73 q p r)
+
 #print axioms Principia.PM_2_74
 
-/-- Vol. I, ∗2·75, p. 113. To apply ∗2·53 at q,p, first exchange
-    the disjuncts. Regroup p ∨ (¬q ∨ r) by ∗2·31 before ∗2·74. -/
+/-- Vol. I, ∗2·75, p. 113. The bracket cites ∗2·74[¬q/q], ∗2·53 and
+    ∗2·31. The first needs ¬q ⊃ p, whereas ∗2·53 at p,q gives ¬p ⊃ q.
+    Supply Perm as in the nearby ∗2·8. The bracket leaves this choice open. -/
 theorem Principia.PM_2_75 (p q r : Formula) :
     Derives (imp (disj p q) (imp (disj p (imp q r)) (disj p r))) := by
-  have h := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_53 q p)) (Derives.perm p q)
+  have h : Derives (imp (disj p q) (imp (neg q) p)) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_53 q p)) (Derives.perm p q)
+  have k : Derives (imp (disj p q) (imp (disj (disj p (neg q)) r) (disj p r))) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_74 p (neg q) r)) h
+  have pre := Derives.mp (PM_2_06 _ _ (disj p r)) (PM_2_31 p (neg q) r)
+  exact Derives.mp (Derives.mp (PM_2_05 (disj p q) _ _) pre) k
+
+-- Comparison. Use ∗2·53 in the original order and apply ∗2·15
+-- to its consequent. This supplies the same premise after ∗2·53.
+example (p q r : Formula) :
+    Derives (imp (disj p q) (imp (disj p (imp q r)) (disj p r))) := by
+  have h : Derives (imp (disj p q) (imp (neg q) p)) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_15 p q)) (PM_2_53 p q)
   have k := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_74 p (neg q) r)) h
   have pre := Derives.mp (PM_2_06 _ _ (disj p r)) (PM_2_31 p (neg q) r)
   exact Derives.mp (Derives.mp (PM_2_05 (disj p q) _ _) pre) k
@@ -519,15 +666,19 @@ theorem Principia.PM_2_77 (p q r : Formula) :
 /-- Vol. I, ∗2·8, p. 113. Perm and ∗2·53 give ¬r ⊃ q, then use ∗2·38. -/
 theorem Principia.PM_2_8 (q r s : Formula) :
     Derives (imp (disj q r) (imp (disj (neg r) s) (disj q s))) := by
-  have h := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_53 r q)) (Derives.perm q r)
+  have h : Derives (imp (disj q r) (imp (neg r) q)) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_53 r q)) (Derives.perm q r)
   exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_38 s (neg r) q)) h
 
 /-- Vol. I, ∗2·81, p. 113. Sum gives line (1). Apply Syll to ∗2·76 for line (2). -/
 theorem Principia.PM_2_81 (p q r s : Formula) :
     Derives (imp (imp q (imp r s))
       (imp (disj p q) (imp (disj p r) (disj p s)))) := by
-  have h := Derives.sum p q (imp r s)
-  have k := Derives.mp (PM_2_05 (disj p q) _ _) (PM_2_76 p r s)
+  have h : Derives (imp (imp q (imp r s)) (imp (disj p q) (disj p (imp r s)))) :=
+    Derives.sum p q (imp r s)
+  have k : Derives (imp (imp (disj p q) (disj p (imp r s)))
+      (imp (disj p q) (imp (disj p r) (disj p s)))) :=
+    Derives.mp (PM_2_05 (disj p q) _ _) (PM_2_76 p r s)
   exact Derives.mp (Derives.mp (PM_2_05 _ _ _) k) h
 
 /-- Vol. I, ∗2·82, p. 113. The printed substitution gives right grouping.
@@ -535,7 +686,9 @@ theorem Principia.PM_2_81 (p q r s : Formula) :
 theorem Principia.PM_2_82 (p q r s : Formula) :
     Derives (imp (disj (disj p q) r)
       (imp (disj (disj p (neg r)) s) (disj (disj p q) s))) := by
-  have h := Derives.mp (PM_2_81 p (disj q r) (disj (neg r) s) (disj q s)) (PM_2_8 q r s)
+  have h : Derives (imp (disj p (disj q r))
+      (imp (disj p (disj (neg r) s)) (disj p (disj q s)))) :=
+    Derives.mp (PM_2_81 p (disj q r) (disj (neg r) s) (disj q s)) (PM_2_8 q r s)
   have a := Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (PM_2_32 p q r)
   have b := Derives.mp (PM_2_06 _ _ (disj p (disj q s))) (PM_2_32 p (neg r) s)
   have c := Derives.mp (Derives.mp (PM_2_05 _ _ _) b) a
@@ -550,12 +703,21 @@ theorem Principia.PM_2_82 (p q r s : Formula) :
     the grouping of ∗2·33 to nested implications. -/
 theorem Principia.PM_2_83 (p q r s : Formula) :
     Derives (imp (imp p (imp q r)) (imp (imp p (imp r s)) (imp p (imp q s)))) := by
-  have h := PM_2_82 (neg p) (neg q) r s
+  have h : Derives (imp (disj (disj (neg p) (neg q)) r)
+      (imp (disj (disj (neg p) (neg r)) s) (disj (disj (neg p) (neg q)) s))) :=
+    PM_2_82 (neg p) (neg q) r s
   have a := Derives.mp (Derives.mp (PM_2_05 _ _ _) h) (PM_2_31 (neg p) (neg q) r)
   have b := Derives.mp (PM_2_06 _ _ (disj (disj (neg p) (neg q)) s)) (PM_2_31 (neg p) (neg r) s)
   have c := Derives.mp (Derives.mp (PM_2_05 _ _ _) b) a
   have d := Derives.mp (PM_2_05 (imp p (imp r s)) _ _) (PM_2_32 (neg p) (neg q) s)
   exact Derives.mp (Derives.mp (PM_2_05 _ _ _) d) c
+
+-- Comparison for ∗2·83. Specialize the intermediate, right-grouped
+-- result of ∗2·82 before applying the ∗2·33 convention. All three
+-- occurrences then unfold directly. The named proof keeps the ∗2·82 citation.
+example (p q r s : Formula) :
+    Derives (imp (imp p (imp q r)) (imp (imp p (imp r s)) (imp p (imp q s)))) :=
+  Derives.mp (PM_2_81 (neg p) (imp q r) (imp r s) (imp q s)) (PM_2_8 (neg q) r s)
 
 /-- Vol. I, ∗2·85, p. 113. Lift line (1) under ¬p by Add to supply
     the second premise of ∗2·83. Comm and ∗2·54 finish the argument. -/
@@ -567,11 +729,26 @@ theorem Principia.PM_2_85 (p q r : Formula) :
     Derives.mp (PM_2_06 q (disj p q) r) (Derives.add p q)
   have h : Derives (imp (neg p) (imp a b)) :=
     Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_05 (disj p q) (disj p r) r)) (PM_2_55 p r)
+  -- The printed [(1).∗2·83] leaves the lift implicit. With ¬p as
+  -- common antecedent, ∗2·83 needs ¬p ⊃ (b ⊃ (q ⊃ r)), not (1) alone.
   have k : Derives (imp (neg p) (imp b (imp q r))) :=
     Derives.mp (Derives.add (neg (neg p)) (imp b (imp q r))) line1
-  have line2 := Derives.mp (Derives.mp (PM_2_83 (neg p) a b (imp q r)) h) k
-  have comm := Derives.mp (PM_2_04 _ _ _) line2
+  have step : Derives (imp (imp (neg p) (imp b (imp q r)))
+      (imp (neg p) (imp a (imp q r)))) :=
+    Derives.mp (PM_2_83 (neg p) a b (imp q r)) h
+  have line2 : Derives (imp (neg p) (imp a (imp q r))) := Derives.mp step k
+  have comm : Derives (imp a (imp (neg p) (imp q r))) :=
+    Derives.mp (PM_2_04 _ _ _) line2
   exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_54 p (imp q r))) comm
+
+-- Comparison for the inference to (2). With d = ¬p, a and b as
+-- above and c = q ⊃ r, two uses of Syll suffice. This route bypasses
+-- the printed ∗2·83 citation, so it stays separate from the numbered proof.
+example (d a b c : Formula) (h : Derives (imp d (imp a b)))
+    (line1 : Derives (imp b c)) : Derives (imp d (imp a c)) := by
+  have post : Derives (imp (imp a b) (imp a c)) :=
+    Derives.mp (PM_2_05 a b c) line1
+  exact Derives.mp (Derives.mp (PM_2_05 d _ _) post) h
 
 /-- Vol. I, ∗2·86, p. 113. Substitute ¬p for p in ∗2·85. -/
 theorem Principia.PM_2_86 (p q r : Formula) :
@@ -609,14 +786,40 @@ theorem Principia.PM_3_03 (p q : Formula)
   have line4 : Derives (imp q (PM_3_01 p q)) := Derives.mp line3 hp
   exact Derives.mp line4 hq
 
+-- E-003. Keep the citation issue separate from the repeated ψ in
+-- the Gutenberg demonstration. The repeated product fits the target
+-- as a formula exactly when the two arguments coincide.
+example (p q : Formula) : PM_3_01 p q = PM_3_01 q q ↔ p = q := by
+  constructor
+  · intro h
+    exact Formula.neg.inj (Formula.disj.inj (Formula.neg.inj h)).1
+  · intro h
+    cases h
+    rfl
+
+-- Both inputs are asserted and have distinct syntax. A diagonal test
+-- alone would fail to distinguish the two transcriptions.
+example (p : Formula) :
+    Derives (PM_3_01 (imp p p) (disj p (neg p))) ∧
+    PM_3_01 (imp p p) (disj p (neg p)) ≠ PM_3_01 (disj p (neg p)) (disj p (neg p)) := by
+  refine ⟨PM_3_03 _ _ (PM_2_08 p) (PM_2_11 p), ?_⟩
+  intro h
+  have e : neg p = p := (Formula.disj.inj
+    (Formula.neg.inj (Formula.disj.inj (Formula.neg.inj h)).1)).1
+  clear h
+  induction p with
+  | var => cases e
+  | disj => cases e
+  | neg a ih => exact ih (Formula.neg.inj e)
+
 #print axioms Principia.PM_3_01
 #print axioms Principia.PM_3_02
 #print axioms Principia.PM_3_03
 
 /-! ## ∗3 · The logical product of two propositions, pp. 116–119
 
-`PM_3_01 p q` is the printed p.q. Every statement below uses it rather than its expansion,
-so the comparator checks the defined form. "Syll" steps are ∗2·05 or ∗2·06; PM's
+`PM_3_01 p q` is the printed p.q. The statements of ∗3·1 and ∗3·11 display
+its expansion on one side. "Syll" steps are ∗2·05 or ∗2·06; PM's
 "Transp" is the instance of ∗2·03 or ∗2·15–∗2·17 that fits the formula. -/
 
 /-- Vol. I, ∗3·1, p. 116. ∗2·08 read through ∗3·01. -/
@@ -644,10 +847,24 @@ theorem Principia.PM_3_14 (p q : Formula) :
     Derives (imp (disj (neg p) (neg q)) (neg (PM_3_01 p q))) :=
   Derives.mp (PM_2_03 (PM_3_01 p q) (disj (neg p) (neg q))) (PM_3_1 p q)
 
+-- Check the direction of both Transp readings independently. On
+-- unfolding ∗3·01, ∗3·13 eliminates a double negation and ∗3·14
+-- introduces it. The numbered proofs retain ∗3·11 and ∗3·1 respectively.
+example (p q : Formula) :
+    Derives (imp (neg (PM_3_01 p q)) (disj (neg p) (neg q))) ∧
+    Derives (imp (disj (neg p) (neg q)) (neg (PM_3_01 p q))) :=
+  ⟨PM_2_14 (disj (neg p) (neg q)), PM_2_12 (disj (neg p) (neg q))⟩
+
 /-- Vol. I, ∗3·2, p. 116. ∗3·12 regrouped by ∗2·32 and read through ∗1·01. -/
 theorem Principia.PM_3_2 (p q : Formula) :
     Derives (imp p (imp q (PM_3_01 p q))) :=
   Derives.mp (PM_2_32 (neg p) (neg q) (PM_3_01 p q)) (PM_3_12 p q)
+
+-- Recover the *form* of ∗3·03 from the later ∗3·2 by detaching
+-- twice. This comparison cannot supply a historical premise at ∗3·03.
+example (p q : Formula) (hp : Derives p) (hq : Derives q) :
+    Derives (PM_3_01 p q) :=
+  Derives.mp (Derives.mp (PM_3_2 p q) hp) hq
 
 /-- Vol. I, ∗3·21, p. 116. Comm (∗2·04) on ∗3·2. -/
 theorem Principia.PM_3_21 (p q : Formula) :
@@ -657,12 +874,33 @@ theorem Principia.PM_3_21 (p q : Formula) :
 /-- Vol. I, ∗3·22, p. 116. ∗3·13, Perm and ∗3·14 give ¬(q.p) ⊃ ¬(p.q); Transp (∗2·17). -/
 theorem Principia.PM_3_22 (p q : Formula) :
     Derives (imp (PM_3_01 p q) (PM_3_01 q p)) := by
-  -- (1) ∗3·13, Perm: ¬(q.p) ⊃ ¬p ∨ ¬q
-  have l1 := Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.perm (neg q) (neg p))) (PM_3_13 q p)
-  -- (2) (1), ∗3·14: ¬(q.p) ⊃ ¬(p.q)
-  have l2 := Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_3_14 p q)) l1
-  -- (3) Transp
-  exact Derives.mp (PM_2_17 (PM_3_01 p q) (PM_3_01 q p)) l2
+  have exchanged : Derives (imp (neg (PM_3_01 q p)) (disj (neg p) (neg q))) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (Derives.perm (neg q) (neg p))) (PM_3_13 q p)
+  -- The printed (1) ends after ∗3·14. Transp then reverses the products.
+  have line1 : Derives (imp (neg (PM_3_01 q p)) (neg (PM_3_01 p q))) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_3_14 p q)) exchanged
+  exact Derives.mp (PM_2_17 (PM_3_01 p q) (PM_3_01 q p)) line1
+
+-- Ledger comparison for ∗3·22(1), pp. 103, 108 and 116. Transp
+-- names a family. The ledger's ∗2·03 is the first step inside ∗2·17.
+-- Check its actual output before using ∗2·14 and Syll.
+example (p q : Formula)
+    (line1 : Derives (imp (neg (PM_3_01 q p)) (neg (PM_3_01 p q)))) :
+    Derives (imp (PM_3_01 p q) (PM_3_01 q p)) := by
+  let a := PM_3_01 p q
+  let b := PM_3_01 q p
+  have via03 : Derives (imp a (neg (neg b))) :=
+    Derives.mp (PM_2_03 (neg b) a) line1
+  fail_if_success exact via03
+  have finish : Derives (imp (imp a (neg (neg b))) (imp a b)) :=
+    Derives.mp (PM_2_05 a (neg (neg b)) b) (PM_2_14 b)
+  exact Derives.mp finish via03
+
+-- Comparison. Unfold both products and contrapose Perm directly.
+-- This bypasses the cited ∗3·13 and ∗3·14 and does not replace them.
+example (p q : Formula) : Derives (imp (PM_3_01 p q) (PM_3_01 q p)) :=
+  Derives.mp (PM_2_16 (disj (neg q) (neg p)) (disj (neg p) (neg q)))
+    (Derives.perm (neg q) (neg p))
 
 /-- Vol. I, ∗3·24, p. 117. Law of contradiction: ∗2·11 at ¬p, then ∗3·14 with q := ¬p. -/
 theorem Principia.PM_3_24 (p : Formula) : Derives (neg (PM_3_01 p (neg p))) :=
@@ -670,18 +908,30 @@ theorem Principia.PM_3_24 (p : Formula) : Derives (neg (PM_3_01 p (neg p))) :=
 
 /-- Vol. I, ∗3·26 (Simp), p. 117. ∗2·02, ∗2·31 and ∗2·53, then ∗3·01. -/
 theorem Principia.PM_3_26 (p q : Formula) : Derives (imp (PM_3_01 p q) p) := by
-  -- (1) ∗2·02 with q, p: p ⊃ (q ⊃ p), that is ¬p ∨ (¬q ∨ p)
-  have l1 := PM_2_02 q p
-  -- (2) ∗2·31: (¬p ∨ ¬q) ∨ p
-  have l2 := Derives.mp (PM_2_31 (neg p) (neg q) p) l1
-  -- (3) ∗2·53: ¬(¬p ∨ ¬q) ⊃ p
-  exact Derives.mp (PM_2_53 (disj (neg p) (neg q)) p) l2
+  have line1 : Derives (imp p (imp q p)) := PM_2_02 q p
+  have expanded : Derives (disj (neg p) (disj (neg q) p)) := line1
+  have grouped : Derives (disj (disj (neg p) (neg q)) p) :=
+    Derives.mp (PM_2_31 (neg p) (neg q) p) expanded
+  -- Printed (2) includes ∗2·53. Only the fold by ∗3·01 remains.
+  have line2 : Derives (imp (neg (disj (neg p) (neg q))) p) :=
+    Derives.mp (PM_2_53 (disj (neg p) (neg q)) p) grouped
+  exact line2
 
 /-- Vol. I, ∗3·27 (Simp), p. 117. ∗3·22, ∗3·26 and Syll. -/
 theorem Principia.PM_3_27 (p q : Formula) : Derives (imp (PM_3_01 p q) q) :=
   Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_3_26 q p)) (PM_3_22 p q)
 
-/-- Vol. I, ∗3·3 (Exp), p. 117. Keep both printed identity steps. -/
+-- Comparison for ∗3·27. Project the second factor directly from
+-- excluded middle, without the product exchange used in the book.
+example (p q : Formula) : Derives (imp (PM_3_01 p q) q) := by
+  have expanded : Derives (disj (neg p) (disj (neg q) q)) :=
+    Derives.mp (Derives.add (neg p) (disj (neg q) q)) (PM_2_1 q)
+  have grouped := Derives.mp (PM_2_31 (neg p) (neg q) q) expanded
+  exact Derives.mp (PM_2_53 (disj (neg p) (neg q)) q) grouped
+
+/-- Vol. I, ∗3·3 (Exp), p. 117. Keep both printed identity steps. Id (∗2·08) read through
+    ∗3·01, then Transp (∗2·15); Id read through ∗1·01, then Comm (∗2·04); then Transp (∗2·17)
+    under p. Syll (∗2·05) joins every step under the hypothesis p.q ⊃ r. -/
 theorem Principia.PM_3_3 (p q r : Formula) :
     Derives (imp (imp (PM_3_01 p q) r) (imp p (imp q r))) := by
   let h := imp (PM_3_01 p q) r
@@ -718,6 +968,32 @@ theorem Principia.PM_3_34 (p q r : Formula) :
     Derives (imp (PM_3_01 (imp q r) (imp p q)) (imp p r)) :=
   Derives.mp (PM_3_31 (imp q r) (imp p q) (imp p r)) (PM_2_05 p q r)
 
+-- Both ledger rows list ∗2·05. Importation preserves the order of
+-- its arguments. Test both mismatches only after the inputs elaborate.
+example (p q r : Formula) :
+    Derives (imp (PM_3_01 (imp p q) (imp q r)) (imp p r)) ∧
+    Derives (imp (PM_3_01 (imp q r) (imp p q)) (imp p r)) := by
+  let a := imp p q
+  let b := imp q r
+  let c := imp p r
+  have ba : Derives (imp b (imp a c)) := PM_2_05 p q r
+  have ab : Derives (imp a (imp b c)) := Derives.mp (PM_2_04 b a c) ba
+  have left := Derives.mp (PM_3_31 a b c) ab
+  have right := Derives.mp (PM_3_31 b a c) ba
+  constructor
+  · fail_if_success exact right
+    exact left
+  · fail_if_success exact left
+    exact right
+
+-- Alternatively exchange the product after importing ∗2·05.
+-- This uses ∗3·22 rather than Comm and adds no numbered theorem.
+example (p q r : Formula) :
+    Derives (imp (PM_3_01 (imp p q) (imp q r)) (imp p r)) := by
+  have swapped := PM_3_22 (imp p q) (imp q r)
+  have imported := Derives.mp (PM_3_31 (imp q r) (imp p q) (imp p r)) (PM_2_05 p q r)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) imported) swapped
+
 /-- Vol. I, ∗3·35 (Ass), p. 118. Imp on ∗2·27. -/
 theorem Principia.PM_3_35 (p q : Formula) :
     Derives (imp (PM_3_01 p (imp p q)) q) :=
@@ -726,16 +1002,44 @@ theorem Principia.PM_3_35 (p q : Formula) :
 /-- Vol. I, ∗3·37 (Transp), p. 118. Transp (∗2·16) lifted under p by Syll, between Exp and Imp. -/
 theorem Principia.PM_3_37 (p q r : Formula) :
     Derives (imp (imp (PM_3_01 p q) r) (imp (PM_3_01 p (neg r)) (neg q))) := by
-  -- (1) Transp under p: (p ⊃ (q ⊃ r)) ⊃ (p ⊃ (¬r ⊃ ¬q))
-  have l1 := Derives.mp (PM_2_05 p _ _) (PM_2_16 q r)
-  -- (2) Exp, (1)
-  have l2 := Derives.mp (Derives.mp (PM_2_05 _ _ _) l1) (PM_3_3 p q r)
-  -- (3) (2), Imp
-  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_3_31 p (neg r) (neg q))) l2
+  have transp : Derives (imp (imp q r) (imp (neg r) (neg q))) := PM_2_16 q r
+  -- (1) Syll carries Transp under the common hypothesis p.
+  have line1 : Derives (imp (imp p (imp q r)) (imp p (imp (neg r) (neg q)))) :=
+    Derives.mp (PM_2_05 p _ _) transp
+  -- (2) Exp and (3) Imp are separate premises of the final Syll.
+  have line2 : Derives (imp (imp (PM_3_01 p q) r) (imp p (imp q r))) :=
+    PM_3_3 p q r
+  have line3 : Derives (imp (imp p (imp (neg r) (neg q)))
+      (imp (PM_3_01 p (neg r)) (neg q))) := PM_3_31 p (neg r) (neg q)
+  -- (2), (1), (3). The intermediate association is editorial.
+  have first := Derives.mp (Derives.mp (PM_2_05 _ _ _) line1) line2
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) line3) first
+
+-- Ledger comparison. ∗2·03 at q, ¬r requires q ⊃ ¬¬r.
+-- Test that this extra premise cannot be omitted, then expand ∗2·16.
+example (q r : Formula) : Derives (imp (imp q r) (imp (neg r) (neg q))) := by
+  have via03 : Derives (imp (imp q (neg (neg r))) (imp (neg r) (neg q))) :=
+    PM_2_03 q (neg r)
+  fail_if_success exact via03
+  have lift := Derives.mp (PM_2_05 q r (neg (neg r))) (PM_2_12 r)
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) via03) lift
 
 /-- Vol. I, ∗3·4, p. 118. Transp on ∗2·51. The form that applies is ∗2·15. -/
 theorem Principia.PM_3_4 (p q : Formula) : Derives (imp (PM_3_01 p q) (imp p q)) :=
   Derives.mp (PM_2_15 (imp p q) (imp p (neg q))) (PM_2_51 p q)
+
+-- ∗3·4. Expand the imported ∗2·03 route alongside the direct ∗2·15.
+-- The input is ¬A ⊃ B. Both B and A need a double-negation step.
+example (p q : Formula) : Derives (imp (PM_3_01 p q) (imp p q)) := by
+  let a := imp p q
+  let b := imp p (neg q)
+  have premise : Derives (imp (neg a) b) := PM_2_51 p q
+  have lifted : Derives (imp (neg a) (neg (neg b))) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_12 b)) premise
+  have mid : Derives (imp (neg b) (neg (neg a))) :=
+    Derives.mp (PM_2_03 (neg a) (neg b)) lifted
+  fail_if_success exact mid
+  exact Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_14 a)) mid
 
 /-- Vol. I, ∗3·41, p. 118. ∗3·26 and Syll (∗2·06). -/
 theorem Principia.PM_3_41 (p q r : Formula) :
@@ -747,17 +1051,30 @@ theorem Principia.PM_3_42 (p q r : Formula) :
     Derives (imp (imp q r) (imp (PM_3_01 p q) r)) :=
   Derives.mp (PM_2_06 (PM_3_01 p q) q r) (PM_3_27 p q)
 
+-- ∗3·41–42. The ledger records ∗2·05. Comm puts the projection
+-- first so that it can be detached without assuming the other premise.
+example (p q r : Formula) :
+    Derives (imp (imp p r) (imp (PM_3_01 p q) r)) ∧
+    Derives (imp (imp q r) (imp (PM_3_01 p q) r)) := by
+  let a := PM_3_01 p q
+  have project (s : Formula) (h : Derives (imp a s)) :
+      Derives (imp (imp s r) (imp a r)) := by
+    have raw := PM_2_05 a s r
+    have ordered := Derives.mp (PM_2_04 (imp s r) (imp a s) (imp a r)) raw
+    exact Derives.mp ordered h
+  exact ⟨project p (PM_3_26 p q), project q (PM_3_27 p q)⟩
+
 /-- Vol. I, ∗3·43 (Comp), p. 118. ∗3·2 lifted by Syll, ∗2·77 and Imp. -/
 theorem Principia.PM_3_43 (p q r : Formula) :
     Derives (imp (PM_3_01 (imp p q) (imp p r)) (imp p (PM_3_01 q r))) := by
-  -- (1) ∗3·2, Syll: (p ⊃ q) ⊃ (p ⊃ (r ⊃ q.r))
-  have l1 := Derives.mp (PM_2_05 p _ _) (PM_3_2 q r)
-  -- (2) ∗2·77: (p ⊃ (r ⊃ q.r)) ⊃ ((p ⊃ r) ⊃ (p ⊃ q.r))
-  have l2 := PM_2_77 p r (PM_3_01 q r)
-  -- (3) (1), (2), Syll
-  have l3 := Derives.mp (Derives.mp (PM_2_05 _ _ _) l2) l1
-  -- (4) Imp
-  exact Derives.mp (PM_3_31 (imp p q) (imp p r) (imp p (PM_3_01 q r))) l3
+  -- Printed (1) is ∗3·2 alone. Syll begins the next inference.
+  have line1 : Derives (imp q (imp r (PM_3_01 q r))) := PM_3_2 q r
+  have syllStep43 : Derives (imp (imp p q) (imp p (imp r (PM_3_01 q r)))) :=
+    Derives.mp (PM_2_05 p _ _) line1
+  -- (2) ends after the instance of ∗2·77, before Imp.
+  have line2 : Derives (imp (imp p q) (imp (imp p r) (imp p (PM_3_01 q r)))) :=
+    Derives.mp (Derives.mp (PM_2_05 _ _ _) (PM_2_77 p r (PM_3_01 q r))) syllStep43
+  exact Derives.mp (PM_3_31 (imp p q) (imp p r) (imp p (PM_3_01 q r))) line2
 
 /-- Vol. I, ∗3·44, p. 118. Preserve both numbered lines before ∗2·53. -/
 theorem Principia.PM_3_44 (p q r : Formula) :
@@ -911,7 +1228,7 @@ theorem disjCongr {a a' b b' : Formula} (ha : Derives (imp a a')) (hb : Derives 
   syll (Derives.mp (PM_2_38 b a a') ha) (Derives.mp (Derives.sum a' b b') hb)
 
 /-- From ⊢ a ≡ a′ and ⊢ b ≡ b′ infer ⊢ ¬(a ∨ b) ≡ ¬(a′ ∨ b′): replacement of equivalents
-    inside a negated disjunction, by the two congruences and Transp (∗2·16). -/
+    inside a negated disjunction, by disjCongr in each direction, Transp (∗2·16) and eqv. -/
 theorem negDisjCongr {a a' b b' : Formula} (ha : Derives (PM_4_01 a a')) (hb : Derives (PM_4_01 b b')) :
     Derives (PM_4_01 (neg (disj a b)) (neg (disj a' b'))) :=
   eqv (Derives.mp (PM_2_16 _ _) (disjCongr (mpr_of ha) (mpr_of hb)))
@@ -1202,12 +1519,18 @@ theorem Principia.PM_4_7 (p q : Formula) :
       (PM_2_08 p))
     (Derives.mp (PM_2_05 p (PM_3_01 p q) q) (PM_3_27 p q))
 
-/-- Vol. I, ∗4·71, p. 126. ∗3·21 on ∗3·26 gives (p ⊃ p.q) ≡ (p ≡ p.q); ∗4·22 chains it
-    with ∗4·7. -/
+/-- Vol. I, ∗4·71, p. 126. In this reconstruction ∗3·21 applied to ∗3·26
+    supplies the forward implication. A second instance of ∗3·26 projects
+    the converse. Combine them by eqv and chain with ∗4·7 by ∗4·22. -/
 theorem Principia.PM_4_71 (p q : Formula) :
-    Derives (PM_4_01 (imp p q) (PM_4_01 p (PM_3_01 p q))) :=
-  Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (PM_4_7 p q)
-    (eqv (Derives.mp (PM_3_21 _ _) (PM_3_26 p q)) (PM_3_26 _ _)))
+    Derives (PM_4_01 (imp p q) (PM_4_01 p (PM_3_01 p q))) := by
+  let a := imp p (PM_3_01 p q)
+  let b := imp (PM_3_01 p q) p
+  have fwd : Derives (imp a (PM_4_01 p (PM_3_01 p q))) :=
+    Derives.mp (PM_3_21 a b) (PM_3_26 p q)
+  have back : Derives (imp (PM_4_01 p (PM_3_01 p q)) a) :=
+    PM_3_26 a b
+  exact Derives.mp (PM_4_22 _ _ _) (PM_3_03 _ _ (PM_4_7 p q) (eqv fwd back))
 
 /-- Vol. I, ∗4·72, p. 126. ∗4·1, ∗4·71, ∗4·12, ∗4·57 and ∗4·31.
     Supply symmetry before reading ∗4·12 backwards and expand replacement under q ≡ _. -/
