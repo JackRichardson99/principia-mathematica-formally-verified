@@ -24,6 +24,17 @@ class Investigation(unittest.TestCase):
             for tok in re.findall(r"\b(step\w+|prem\w+|syll333)\b", r["lean_evidence"]):
                 self.assertTrue(any(n.startswith(tok) for n in names), (r["pm_id"], tok))
 
+    def test_decisions_cl161(self):
+        by = {r["pm_id"]: r for r in self.rows}
+        self.assertEqual(sum(r["classification"] == "CONFIRMED-CORRECTION" for r in self.rows), 8)
+        self.assertEqual(by["*3.22"]["classification"], "CONFIRMED-CORRECTION")
+        self.assertIn("∗2·17", by["*3.22"]["recommendation"])
+        self.assertEqual(by["*5.54"]["classification"], "ALTERNATIVE-PROOF-ROUTE")
+        self.assertIn("retain ∗2·03", by["*5.54"]["recommendation"])
+        src = open(LEAN, encoding="utf-8").read()
+        for n in ("pm322_printed_route", "step322_17_args", "route554_by_2_03", "step554b_not_2_03"):
+            self.assertIn("#print axioms Principia.SectionAProposals." + n, src)
+
     def test_ledger_not_changed_here(self):
         raw = open(os.path.join(ROOT, "ledger", "ledger-m1.csv"), "rb").read().decode("utf-8")
         led = {r["pm_id"]: r for r in csv.DictReader(io.StringIO(raw))}
