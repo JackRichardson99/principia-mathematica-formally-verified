@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Compile the CC-002 to CC-010 modules and compare every axiom report with
-handover/cc-012/VERIFIED-DECLARATIONS.csv (exactly, in both directions).
+"""Compile the modules of the CC programme and compare every axiom report with
+the records in handover/cc-012 and handover/cc-027 (exactly, in both directions).
 
 Fails on an error, warning or sorry, on a theorem without a report, on a report
 that differs from the record, and on `axiom`, `sorry` or `admit` in a source.
@@ -10,20 +10,26 @@ import csv, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, "Research", "M2")
-OUT = os.path.join(ROOT, ".lake", "build", "lib", "lean", "Research", "M2")
-RECORD = os.path.join(ROOT, "handover", "cc-012", "VERIFIED-DECLARATIONS.csv")
+SRC = os.path.join(ROOT, "Research")
+OUT = os.path.join(ROOT, ".lake", "build", "lib", "lean", "Research")
+RECORDS = [os.path.join(ROOT, "handover", d, "VERIFIED-DECLARATIONS.csv") for d in ("cc-012", "cc-027")]
 
 
 def imports(m):
     with open(os.path.join(SRC, m + ".lean"), encoding="utf8") as f:
-        return re.findall(r"^import Research\.M2\.(\w+)", f.read(), re.M)
+        return ["/".join(p) for p in re.findall(r"^import Research\.(M\d)\.(\w+)", f.read(), re.M)]
 
 
 def main():
-    with open(RECORD, encoding="utf8", newline="") as f:
-        record = {r["declaration"]: r for r in csv.DictReader(f)}
-    mods = sorted({os.path.basename(r["file"])[:-5] for r in record.values()})
+    record = {}
+    for path in RECORDS:
+        with open(path, encoding="utf8", newline="") as f:
+            for r in csv.DictReader(f):
+                if r["declaration"] in record:
+                    print(f"{r['declaration']}: recorded twice")
+                    return 1
+                record[r["declaration"]] = r
+    mods = sorted({r["file"][len("Research/"):-5] for r in record.values()})
     level = {}
 
     def depth(m):
@@ -33,7 +39,8 @@ def main():
 
     for m in mods:
         depth(m)
-    os.makedirs(OUT, exist_ok=True)
+    for m in level:
+        os.makedirs(os.path.dirname(os.path.join(OUT, m)), exist_ok=True)
     logs, bad = {}, []
 
     def build(m):

@@ -449,7 +449,16 @@ deleted; nothing published. Files in `handover/cl-175/`; start with
 
 All provisional, pending review by Codex; draft only. Files in
 `handover/cc-012/`; start with `CLAUDE-CODE-HANDOVER.md`. ∗10·5 does not bind a
-function, so ramified orders are deferred. ∗10 is derived in full, replacement
+function, so ramified orders are deferred. ∗10 is derived in `XTrace` and `GTrace`
+(limits: `handover/cc-027/STAR-10-AUDIT-NOTE.md`), replacement
 under quantifiers is a derived rule, ∗10·1 at compound terms is proved
 underivable, and the unrestricted calculi are sound for `evalF` at conclusions
 that bind individuals only.
+
+## CC-013 to CC-027 (23 Dec, second instruction)
+
+All provisional, pending review by Codex; draft only. Files in
+`handover/cc-027/`; start with `CC-027-HANDOVER.md`. ∗11 is derived without a new
+primitive. A ramified calculus with restricted comprehension stands apart from
+M2; ∗12·1 is stated, not assumed. CL-176 to CL-193 now have their own rows in
+`CLAUDE-TASK-REGISTER.csv`.
