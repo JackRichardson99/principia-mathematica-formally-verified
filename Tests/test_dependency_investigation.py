@@ -24,13 +24,19 @@ class Investigation(unittest.TestCase):
             for tok in re.findall(r"\b(step\w+|prem\w+|syll333)\b", r["lean_evidence"]):
                 self.assertTrue(any(n.startswith(tok) for n in names), (r["pm_id"], tok))
 
-    def test_ledger_not_changed_here(self):
+    def test_ledger_matches_classification(self):
+        """On the proposals branch: confirmed rows carry the proposed member and
+        a 'not approved' note; the two others are unchanged."""
         raw = open(os.path.join(ROOT, "ledger", "ledger-m1.csv"), "rb").read().decode("utf-8")
         led = {r["pm_id"]: r for r in csv.DictReader(io.StringIO(raw))}
         for r in self.rows:
-            fam = "*2.05" if r["pm_id"] in ("*3.33", "*3.41", "*3.42") else "*2.03"
-            self.assertIn(fam, led[r["pm_id"]]["deps_pm"].split(), r["pm_id"])
-
+            old = "*2.05" if r["pm_id"] in ("*3.33", "*3.41", "*3.42") else "*2.03"
+            deps = led[r["pm_id"]]["deps_pm"].split()
+            if r["classification"] == "CONFIRMED-CORRECTION":
+                self.assertNotIn(old, deps, r["pm_id"])
+                self.assertIn("not approved", led[r["pm_id"]]["errata"], r["pm_id"])
+            else:
+                self.assertIn(old, deps, r["pm_id"])
 
 if __name__ == "__main__":
     unittest.main()

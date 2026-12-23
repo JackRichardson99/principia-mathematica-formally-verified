@@ -1,2 +1,9 @@
 date,cl,pm_id,field,before,after,evidence,status
 2026-12-23,CL-127,*3.3,deps_pm,*1.01 *1.11 *2.03 *2.04 *2.05 *2.08 *3.01,*1.01 *1.11 *2.04 *2.05 *2.08 *2.15 *2.17 *3.01,Research/SectionA/Star33Dependencies.lean; ledger/corrections/STAR-3-3-DEPENDENCIES.md,provisional pending Codex review
+2026-12-23,CL-147,*3.13,deps_pm,*2.03 *3.11,*2.15 *3.11,"Research/SectionA/DependencyProposals.lean; ledger/corrections/CL-147-DEPENDENCY-INVESTIGATION.md","proposed, not approved: pending individual review by Codex and Jack"
+2026-12-23,CL-147,*3.33,deps_pm,*2.05 *3.31,*2.06 *3.31,"Research/SectionA/DependencyProposals.lean; ledger/corrections/CL-147-DEPENDENCY-INVESTIGATION.md","proposed, not approved: pending individual review by Codex and Jack"
+2026-12-23,CL-147,*3.4,deps_pm,*1.01 *2.03 *2.51 *3.01,*1.01 *2.15 *2.51 *3.01,"Research/SectionA/DependencyProposals.lean; ledger/corrections/CL-147-DEPENDENCY-INVESTIGATION.md","proposed, not approved: pending individual review by Codex and Jack"
+2026-12-23,CL-147,*3.41,deps_pm,*2.05 *3.26,*2.06 *3.26,"Research/SectionA/DependencyProposals.lean; ledger/corrections/CL-147-DEPENDENCY-INVESTIGATION.md","proposed, not approved: pending individual review by Codex and Jack"
+2026-12-23,CL-147,*3.42,deps_pm,*2.05 *3.27,*2.06 *3.27,"Research/SectionA/DependencyProposals.lean; ledger/corrections/CL-147-DEPENDENCY-INVESTIGATION.md","proposed, not approved: pending individual review by Codex and Jack"
+2026-12-23,CL-147,*3.45,deps_pm,*1.01 *1.11 *2.03 *2.05 *2.08 *3.01,*1.01 *1.11 *2.05 *2.08 *2.16 *3.01,"Research/SectionA/DependencyProposals.lean; ledger/corrections/CL-147-DEPENDENCY-INVESTIGATION.md","proposed, not approved: pending individual review by Codex and Jack"
+2026-12-23,CL-147,*5.14,deps_pm,*2.02 *2.03 *2.21,*2.02 *2.16 *2.21,"Research/SectionA/DependencyProposals.lean; ledger/corrections/CL-147-DEPENDENCY-INVESTIGATION.md","proposed, not approved: pending individual review by Codex and Jack"
