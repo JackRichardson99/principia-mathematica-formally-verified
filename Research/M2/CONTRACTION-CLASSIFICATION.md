@@ -126,3 +126,5 @@ on their matrices.
 | Needs ∗1·2 | 65 | 69 |
 | Undetermined | 38 | 0 |
 | The rule ∗3·03 | free | free |
+
+The first three rows count the 188 proposition schemata; the rule ∗3·03 is counted separately (CL-129). Over all 189 entries that makes 120 without ∗1·2 (119 schemata and the rule) and 69 needing it. See `CONTRACTION-PACKAGE.md`.

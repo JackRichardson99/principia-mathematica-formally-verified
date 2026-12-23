@@ -13,6 +13,8 @@ formulas built from variables, ∼ and ∨, with ⊃, ., ≡ defined by ∗1·01
 
 For each of the 188 numbered schemata of Section A this file states the classification
 against the schema's own Lean statement, as recorded in `ledger/ledger-m1.csv`:
+The rule ∗3·03 is not a schema. It is counted separately and stated as a rule:
+`free_3_03` says that `DerivesC` is closed under ∗3·03.
 `free_*` is `∀ p …, DerivesC (statement)`; `needs_*` is `¬ ∀ p …, DerivesC (statement)`.
 A derivation found at distinct variables is generalized by `DerivesC.instantiate`. A
 refutation at distinct variables refutes the schema. Nothing here depends on the

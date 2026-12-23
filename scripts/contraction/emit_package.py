@@ -92,6 +92,8 @@ lean=['import Research.M2.AffineFree','import Research.M2.ContractionMatrix6',''
 'formulas built from variables, ∼ and ∨, with ⊃, ., ≡ defined by ∗1·01, ∗3·01, ∗4·01.','',
 'For each of the 188 numbered schemata of Section A this file states the classification',
 'against the schema\'s own Lean statement, as recorded in `ledger/ledger-m1.csv`:',
+'The rule ∗3·03 is not a schema. It is counted separately and stated as a rule:',
+'`free_3_03` says that `DerivesC` is closed under ∗3·03.',
 '`free_*` is `∀ p …, DerivesC (statement)`; `needs_*` is `¬ ∀ p …, DerivesC (statement)`.',
 'A derivation found at distinct variables is generalized by `DerivesC.instantiate`. A',
 'refutation at distinct variables refutes the schema. Nothing here depends on the',
@@ -115,7 +117,7 @@ for r in C:
     name=r['lean_name'].replace('Principia.',''); pm=r['proposition']
     led=L[name]; ev_names=[e.strip() for e in r['evidence'].split(';')]
     primary=ev_names[0]; f,body,ns=find_decl(primary)
-    row=dict(identifier=pm,lean_name=r['lean_name'],page=led['page'],printed_statement=led['statement_pm'],lean_statement=led['lean_statement'],
+    row=dict(identifier=pm,entry_type=('rule' if 'Derives p →' in led['lean_statement'] else 'schema'),lean_name=r['lean_name'],page=led['page'],printed_statement=led['statement_pm'],lean_statement=led['lean_statement'],
              classification=('free of ∗1·2' if r['classification'].startswith('free') else 'needs ∗1·2'),method=r['classification'],
              evidence=r['evidence'],matrix='',values='',neg_table='',disj_table='',designated='',matrix_validates_primitives='',refuting_assignment='',target_value='',package_theorem='')
     if 'Derives p →' in led['lean_statement']:
@@ -156,4 +158,4 @@ open(P('Research','M2','ContractionPackage.lean'),'w').write('\n'.join(lean))
 with open(P('Research','M2','CONTRACTION-COMPLETE-CLASSIFICATION.csv'),'w',newline='') as fh:
     w=csv.DictWriter(fh,fieldnames=list(rows[0]),lineterminator='\n'); w.writeheader(); w.writerows(rows)
 from collections import Counter
-print(len(rows),Counter(r['classification'] for r in rows),len(prints))
+print(len(rows),Counter((r['entry_type'],r['classification']) for r in rows),len(prints))

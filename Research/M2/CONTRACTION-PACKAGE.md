@@ -4,15 +4,28 @@
 
 ## Result
 
-Each of the 188 numbered schemata of Section A (∗2 to ∗5 of Vol. I, as listed in `ledger/ledger-m1.csv`) is classified relative to the calculus without ∗1·2 (Taut, `p ∨ p .⊃. p`):
+Two denominators are kept apart throughout (CL-129). Section A's 189 theorem entries are 188 proposition schemata and one rule, ∗3·03. The classification is of schemata; the rule is settled separately.
+
+**The 188 proposition schemata** (∗2 to ∗5 of Vol. I, as listed in `ledger/ledger-m1.csv`), relative to the calculus without ∗1·2 (Taut, `p ∨ p .⊃. p`):
 
 | Class | Schemata | Evidence in Lean |
 | --- | --- | --- |
 | Derivable without ∗1·2 | 119 | a derivation in `DerivesC` |
 | Not derivable without ∗1·2 | 69 | a finite matrix that validates every primitive of `DerivesC` and refutes the schema |
 | Undetermined | 0 | |
+| Total | 188 | |
 
-The rule ∗3·03 is also derivable without ∗1·2. Every row is restated in `Research/M2/ContractionPackage.lean` against the schema's own Lean statement and checked by Lean. The per-schema record is `Research/M2/CONTRACTION-COMPLETE-CLASSIFICATION.csv`.
+**The rule ∗3·03** (p. 116: from ⊢ p and ⊢ q, infer ⊢ p.q) is not a schema, so it is not one of the 188. It is shown separately to hold without ∗1·2: `Principia.NoTaut.Package.free_3_03` proves `∀ p q, DerivesC p → DerivesC q → DerivesC (p.q)`, that is, `DerivesC` is closed under the rule. This is a derived rule, built from the printed demonstration by `Lift.D_PM_3_03`, and uses no axiom. A matrix cannot refute a rule in the same way, so "needs ∗1·2" has no counterpart for it.
+
+**All 189 entries together**, where a count of this kind is wanted:
+
+| Class | Entries |
+| --- | --- |
+| Without ∗1·2 | 120 (119 schemata and the rule ∗3·03) |
+| Needs ∗1·2 | 69 (all schemata) |
+| Undetermined | 0 |
+
+Every row is restated in `Research/M2/ContractionPackage.lean` against the entry's own Lean statement and checked by Lean. The per-entry record is `Research/M2/CONTRACTION-COMPLETE-CLASSIFICATION.csv`; its `entry_type` column is `schema` for the 188 and `rule` for ∗3·03.
 
 ## Exact deductive basis
 
@@ -135,7 +148,7 @@ python3 scripts/contraction/emit_package.py .
 lake env lean Research/M2/ContractionPackage.lean
 ```
 
-The CI step "Check the self-contained contraction classification (CL-116)" runs exactly this, regenerates the package and the CSV and requires both to be unchanged, checks all 190 axiom lines, rejects errors, `sorry` and warnings, and checks the counts 120 and 69 (119 schemata and the rule, and 69).
+The CI step "Check the self-contained contraction classification (CL-116)" runs exactly this, regenerates the package and the CSV and requires both to be unchanged, checks all 190 axiom lines, rejects errors, `sorry` and warnings, and checks the counts separately: 119 schemata free and 69 needing ∗1·2, by `entry_type` `schema`, and the one `rule` entry free.
 
 ## Limits
 

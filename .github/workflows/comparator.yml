@@ -236,7 +236,7 @@ jobs:
           grep -Fx "'Principia.NoTaut.Package.needs_5_75' depends on axioms: [propext]" "$RUNNER_TEMP/ContractionPackage.log"
           grep -Fx "'Principia.NoTaut.Package.free_3_03' does not depend on any axioms" "$RUNNER_TEMP/ContractionPackage.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/ContractionPackage.log"
-          python3 -c "import csv,collections; c=collections.Counter(r['classification'] for r in csv.DictReader(open('Research/M2/CONTRACTION-COMPLETE-CLASSIFICATION.csv'))); print(c); assert c=={'free of ∗1·2':120,'needs ∗1·2':69}"
+          python3 -c "import csv,collections; c=collections.Counter((r['entry_type'],r['classification']) for r in csv.DictReader(open('Research/M2/CONTRACTION-COMPLETE-CLASSIFICATION.csv'))); print(c); assert c=={('schema','free of ∗1·2'):119,('schema','needs ∗1·2'):69,('rule','free of ∗1·2'):1}"
       - name: Check the Bernays ∗1·5 research proof
         run: |
           lake build Calculus
