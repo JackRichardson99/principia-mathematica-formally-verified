@@ -895,6 +895,86 @@ jobs:
           grep -Fx "'M2.SectionB.Levels.depth_vs_type' does not depend on any axioms" "$RUNNER_TEMP/SuccessiveExtension.log"
           grep -Fx "'M2.SectionB.Levels.count0_not_plain' does not depend on any axioms" "$RUNNER_TEMP/SuccessiveExtension.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/SuccessiveExtension.log"
+      - name: Check six-valued matrices for four Section A schemata (CL-104)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          lake env lean -o .lake/build/lib/lean/Research/M2/ContractionFree.olean Research/M2/ContractionFree.lean > /dev/null
+          lake env lean Research/M2/ContractionMatrix6.lean | tee "$RUNNER_TEMP/ContractionMatrix6.log"
+          test "$(grep -c '^#print axioms' Research/M2/ContractionMatrix6.lean)" -eq 12
+          grep -Fx "'Principia.NoTaut.M6.N1.sound' depends on axioms: [propext]" "$RUNNER_TEMP/ContractionMatrix6.log"
+          grep -Fx "'Principia.NoTaut.M6.N1.needs_taut_4_86' depends on axioms: [propext]" "$RUNNER_TEMP/ContractionMatrix6.log"
+          grep -Fx "'Principia.NoTaut.M6.N1.derivable_4_86' does not depend on any axioms" "$RUNNER_TEMP/ContractionMatrix6.log"
+          grep -Fx "'Principia.NoTaut.M6.N2.sound' depends on axioms: [propext]" "$RUNNER_TEMP/ContractionMatrix6.log"
+          grep -Fx "'Principia.NoTaut.M6.N2.needs_taut_5_15' depends on axioms: [propext]" "$RUNNER_TEMP/ContractionMatrix6.log"
+          grep -Fx "'Principia.NoTaut.M6.N2.derivable_5_15' does not depend on any axioms" "$RUNNER_TEMP/ContractionMatrix6.log"
+          grep -Fx "'Principia.NoTaut.M6.N3.sound' depends on axioms: [propext]" "$RUNNER_TEMP/ContractionMatrix6.log"
+          grep -Fx "'Principia.NoTaut.M6.N3.needs_taut_5_35' depends on axioms: [propext]" "$RUNNER_TEMP/ContractionMatrix6.log"
+          grep -Fx "'Principia.NoTaut.M6.N3.derivable_5_35' does not depend on any axioms" "$RUNNER_TEMP/ContractionMatrix6.log"
+          grep -Fx "'Principia.NoTaut.M6.N4.sound' depends on axioms: [propext]" "$RUNNER_TEMP/ContractionMatrix6.log"
+          grep -Fx "'Principia.NoTaut.M6.N4.needs_taut_5_501' depends on axioms: [propext]" "$RUNNER_TEMP/ContractionMatrix6.log"
+          grep -Fx "'Principia.NoTaut.M6.N4.derivable_5_501' does not depend on any axioms" "$RUNNER_TEMP/ContractionMatrix6.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/ContractionMatrix6.log"
+      - name: Check the affine sequent embedding (CL-104)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in ContractionFree ContractionClassification ContractionLift ContractionSearch2 ContractionLift2; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/AffineSequent.lean | tee "$RUNNER_TEMP/AffineSequent.log"
+          test "$(grep -c '^#print axioms' Research/M2/AffineSequent.lean)" -eq 3
+          grep -Fx "'Principia.NoTaut.Affine.perm_imp' depends on axioms: [propext]" "$RUNNER_TEMP/AffineSequent.log"
+          grep -Fx "'Principia.NoTaut.Affine.app_imp' depends on axioms: [propext]" "$RUNNER_TEMP/AffineSequent.log"
+          grep -Fx "'Principia.NoTaut.Affine.ASeq.sound' depends on axioms: [propext]" "$RUNNER_TEMP/AffineSequent.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/AffineSequent.log"
+      - name: Check affine proofs of 34 Section A schemata (CL-104)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in ContractionFree ContractionClassification ContractionLift ContractionSearch2 ContractionLift2 AffineSequent; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/AffineFree.lean | tee "$RUNNER_TEMP/AffineFree.log"
+          test "$(grep -c '^#print axioms' Research/M2/AffineFree.lean)" -eq 34
+          grep -Fx "'Principia.NoTaut.Affine.free_2_85' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_2_86' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_3_47' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_3_48' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_11' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_12' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_14' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_15' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_22' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_32' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_36' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_37' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_38' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_39' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_52' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_53' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_54' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_55' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_56' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_57' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_61' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_65' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_73' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_74' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_84' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_4_85' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_5_17' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_5_21' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_5_22' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_5_5' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_5_54' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_5_55' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          grep -Fx "'Principia.NoTaut.Affine.free_5_6' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/AffineFree.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/AffineFree.log"
       - name: Check soundness of the ∗9 proof trace
         run: |
           set -o pipefail
