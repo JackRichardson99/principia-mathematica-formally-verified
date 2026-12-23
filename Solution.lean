@@ -1469,14 +1469,16 @@ theorem Principia.PM_5_16 (p q : Formula) :
   have xp := syll (comp xqp xnqp) (mp_of (PM_4_83 q p))
   exact Derives.mp (Derives.mp (PM_2_65 x p) xp) xnp
 
-/-- Vol. I, ∗5·17, p. 129. p ∨ q ≡ ¬q ⊃ p (Perm, ∗2·53, ∗2·54) and ¬(p.q) ≡ p ⊃ ¬q (∗4·51),
-    combined by ∗4·38 and reordered by ∗4·3. -/
+/-- Vol. I, ∗5·17, p. 129. Supply ∗4·31 in (1) to align the disjuncts.
+    In (2) read Transp as ∗4·12 between two uses of symmetry. -/
 theorem Principia.PM_5_17 (p q : Formula) :
     Derives (PM_4_01 (PM_3_01 (disj p q) (neg (PM_3_01 p q))) (PM_4_01 p (neg q))) := by
-  have e1 : Derives (PM_4_01 (disj p q) (imp (neg q) p)) :=
-    eqv (syll (Derives.perm p q) (PM_2_53 q p)) (syll (PM_2_54 q p) (Derives.perm q p))
-  have e3 := Derives.mp (PM_4_38 _ _ _ _) (PM_3_03 _ _ e1 (PM_4_51 p q))
-  exact etrans e3 (PM_4_3 _ _)
+  have line1 : Derives (PM_4_01 (disj p q) (imp (neg q) p)) :=
+    etrans (PM_4_31 p q) (esymm (PM_4_64 q p))
+  have line2 : Derives (PM_4_01 (neg (PM_3_01 p q)) (imp p (neg q))) :=
+    esymm (mpe (PM_4_12 (PM_3_01 p q) (imp p (neg q))) (esymm (PM_4_63 p q)))
+  have paired := Derives.mp (PM_4_38 _ _ _ _) (PM_3_03 _ _ line1 line2)
+  exact etrans paired (PM_4_21 (neg q) p)
 
 /-- Vol. I, ∗5·18, p. 130. Apply ∗5·17 to the disjunction of ∗5·15 and the exclusion of ∗5·16. -/
 theorem Principia.PM_5_18 (p q : Formula) :
