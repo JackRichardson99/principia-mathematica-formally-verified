@@ -29,7 +29,7 @@ Each rule is proved, not assumed. None adds a constructor to `Derives`, and none
 
 ## How to read the classifications
 
-The categories are those of [CHAPTER-3.md](CHAPTER-3.md). In ∗4 a proof counts as **cited** when it uses every printed citation and adds only the unnumbered steps above: Syll, combining or reading an equivalence, or chaining and reversing equivalences by ∗4·22 and ∗4·21. **Expanded** proofs spell out a replacement of equivalents, or add a lemma, that the printed citations leave implicit. **Reconstruction** marks a different route. In ∗4·72, ∗4·78 and ∗4·79 the printed demonstrations run through long chains of earlier equivalences; the Lean proofs are shorter direct derivations, and the printed routes remain to be reconstructed.
+The categories are those of [CHAPTER-3.md](CHAPTER-3.md). In ∗4 a proof counts as **cited** when it uses every printed citation and adds only the unnumbered steps above: Syll, combining or reading an equivalence, or chaining and reversing equivalences by ∗4·22 and ∗4·21. **Expanded** proofs spell out a replacement of equivalents, or add a lemma, that the printed citations leave implicit. **Reconstruction** marks a different route. In ∗4·78 and ∗4·79 the printed demonstrations run through long chains of earlier equivalences; the Lean proofs are shorter direct derivations, and the printed routes remain to be reconstructed.
 
 ## Proposition register
 
@@ -80,7 +80,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·67 | 126 |  | `⊢: ∼(∼p⊃∼q) .≡. ∼p.q` | ∗3·03, ∗3·26, ∗4·11, ∗4·21, ∗4·22, ∗4·54, ∗4·66 | ∗4·11, ∗4·54, ∗4·66 | Cited |
 | ∗4·7 | 126 |  | `⊢:. p⊃q .≡: p .⊃. p.q` | ∗2·05, ∗2·08, ∗3·03, ∗3·27, ∗3·3, ∗3·43 | ∗2·05, ∗2·08, ∗3·27, ∗3·3, ∗3·43 | Cited |
 | ∗4·71 | 126 |  | `⊢:. p⊃q .≡: p .≡. p.q` | ∗3·03, ∗3·21, ∗3·26, ∗4·22, ∗4·7 | ∗3·21, ∗3·26, ∗4·22, ∗4·7 | Cited |
-| ∗4·72 | 126 |  | `⊢:. p⊃q .≡: q .≡. p∨q` | ∗1·3, ∗2·02, ∗2·05, ∗2·621, ∗2·67, ∗3·03, ∗3·27, ∗3·43 | ∗4·1, ∗4·12, ∗4·22, ∗4·31, ∗4·57, ∗4·71 | Reconstruction (Add, ∗2·621 and ∗2·67, not the printed chain of equivalences) |
+| ∗4·72 | 126 |  | `⊢:. p⊃q .≡: q .≡. p∨q` | ∗2·05, ∗3·03, ∗3·21, ∗3·26, ∗4·1, ∗4·12, ∗4·21, ∗4·22, ∗4·31, ∗4·57, ∗4·71 | ∗4·1, ∗4·12, ∗4·22, ∗4·31, ∗4·57, ∗4·71 | Expanded (symmetry before ∗4·12 and replacement under q ≡ _) |
 | ∗4·73 | 127 |  | `⊢:. q .⊃: p .≡. p.q` | ∗2·02, ∗2·05, ∗3·26, ∗4·71 | ∗3·31, ∗4·71 | Reconstruction (∗2·02 in place of ∗3·31) |
 | ∗4·74 | 127 |  | `⊢:. ∼p .⊃: q .≡. p∨q` | ∗2·05, ∗2·21, ∗3·26, ∗4·72 | ∗2·21, ∗4·72 | Cited |
 | ∗4·76 | 127 |  | `⊢:. p⊃q . p⊃r .≡: p .⊃. q.r` | ∗3·26, ∗4·21, ∗4·41 | ∗4·41 | Cited |
@@ -96,7 +96,9 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·86 | 127 |  | `⊢:. p≡q .⊃: p≡r .≡. q≡r` | ∗2·05, ∗3·03, ∗3·26, ∗3·3, ∗3·43, ∗4·21, ∗4·22 | ∗4·21, ∗4·22 | Cited |
 | ∗4·87 | 127 |  | `⊢:. p.q .⊃. r :≡: p .⊃. q⊃r :≡: q .⊃. p⊃r :≡: q.p .⊃. r` | ∗2·04, ∗3·03, ∗3·3, ∗3·31 | ∗2·04, ∗3·3, ∗3·31 | Cited |
 
-**Summary.** 42 cited, 8 expanded, 1 variant, 7 reconstruction.
+**Summary.** 42 cited, 9 expanded, 1 variant, 6 reconstruction.
+
+**∗4·72.** On [p. 126](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/148), let M = ∼q.∼p. The first two steps give ∼q ≡ M inside the chain. Lean turns this into M ≡ ∼q by ∗4·21 before using ∗4·12 backwards to obtain q ≡ ∼M. The last two replacements keep q fixed. ∗4·57 with q, p gives q∨p, so ∗4·31 is still necessary. The local rule `underQ` derives replacement in both directions from ∗3·21 and ∗4·22.
 
 ## Notes on particular entries
 
@@ -106,8 +108,8 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 
 ## Follow-up
 
-- [ ] Collate pp. 122–127 of the 1910 edition and pp. 117–122 of the second edition, where the numbered entries stand, starting with the seven reconstructions.
-- [ ] Reconstruct the printed chains of equivalences for ∗4·72, ∗4·78 and ∗4·79.
+- [ ] Collate pp. 122–127 of the 1910 edition and pp. 117–122 of the second edition, where the numbered entries stand, starting with the six reconstructions.
+- [ ] Reconstruct the printed chains of equivalences for ∗4·78 and ∗4·79.
 - [ ] Independent review. The chapter is tracked in [issue #6](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/6).
 
 **AI assistance.** Claude (Claude Code) wrote the proofs, the derived rules and this report at Jack Richardson's request.
