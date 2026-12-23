@@ -1606,11 +1606,18 @@ theorem Principia.PM_5_42 (p q r : Formula) :
   etrans (etrans (eqv (PM_3_31 p q r) (PM_3_3 p q r)) (PM_5_3 p q r))
     (eqv (PM_3_3 p q (PM_3_01 p r)) (PM_3_31 p q (PM_3_01 p r)))
 
-/-- Vol. I, ∗5·44, p. 130. Comp (∗3·43) exported by ∗3·3 one way; ∗3·27 and Syll the other. -/
+/-- Vol. I, ∗5·44, p. 130. ∗4·76 gives h.b ≡ c. Apply ∗5·3 to
+    its forward direction and use ∗5·32 backwards to discharge h. -/
 theorem Principia.PM_5_44 (p q r : Formula) :
-    Derives (imp (imp p q) (PM_4_01 (imp p r) (imp p (PM_3_01 q r)))) :=
-  comp (Derives.mp (PM_3_3 _ _ _) (PM_3_43 p q r))
-    (lift (Derives.mp (PM_2_05 p _ r) (PM_3_27 q r)))
+    Derives (imp (imp p q) (PM_4_01 (imp p r) (imp p (PM_3_01 q r)))) := by
+  let h := imp p q
+  let b := imp p r
+  let c := imp p (PM_3_01 q r)
+  have split := PM_4_76 p q r
+  have fwd := mpe (PM_5_3 h b c) (mp_of split)
+  have cb : Derives (imp c b) := syll (mpr_of split) (PM_3_27 h b)
+  have back := fact (PM_2_08 h) cb
+  exact Derives.mp (mpr_of (PM_5_32 h b c)) (eqv fwd back)
 
 /-- Vol. I, ∗5·5, p. 130. Ass (∗3·35) exported by ∗3·3 gives p ⊃ ((p ⊃ q) ⊃ q); ∗2·02 gives
     q ⊃ (p ⊃ q); Comp. -/
@@ -1632,14 +1639,19 @@ theorem Principia.PM_5_53 (p q r s : Formula) :
     Derives (PM_4_01 (imp (disj (disj p q) r) s) (PM_4_34 (imp p s) (imp q s) (imp r s))) :=
   etrans (esymm (PM_4_77 s (disj p q) r)) (conjCongr (esymm (PM_4_77 s p q)) (PM_4_2 _))
 
-/-- Vol. I, ∗5·54, p. 130. Reconstruction: ∗5·13, with ∗4·71 taking each disjunct to an
-    equivalence, ∗4·21 and ∗4·3 reordering. -/
+/-- Vol. I, ∗5·54, p. 130. Transpose ∗4·73 after reversing the
+    equivalence. Absorption (∗4·44) supplies the other negated factor. -/
 theorem Principia.PM_5_54 (p q : Formula) :
     Derives (disj (PM_4_01 (PM_3_01 p q) p) (PM_4_01 (PM_3_01 p q) q)) := by
-  have a := syll (mp_of (PM_4_71 p q)) (mp_of (PM_4_21 p (PM_3_01 p q)))
-  have swap := Derives.mp (Derives.mp (PM_3_3 _ _ _) (PM_4_22 (PM_3_01 p q) (PM_3_01 q p) q)) (PM_4_3 p q)
-  have b := syll (syll (mp_of (PM_4_71 q p)) (mp_of (PM_4_21 q (PM_3_01 q p)))) swap
-  exact Derives.mp (disjCongr a b) (PM_5_13 p q)
+  let m := PM_3_01 p q
+  let a := PM_4_01 m p
+  have qa : Derives (imp q a) := syll (PM_4_73 p q) (mp_of (PM_4_21 p m))
+  have mq : Derives (imp m q) :=
+    syll (PM_3_22 p q) (syll (Derives.add q (PM_3_01 q p)) (mpr_of (PM_4_44 q p)))
+  have nq := Derives.mp (PM_2_16 q a) qa
+  have nm := syll nq (Derives.mp (PM_2_16 m q) mq)
+  have both := syll (comp nm nq) (PM_5_1 (neg m) (neg q))
+  exact Derives.mp (PM_2_54 a (PM_4_01 m q)) (syll both (mpr_of (PM_4_11 m q)))
 
 /-- Vol. I, ∗5·55, p. 130. Under q, Add (∗1·3) and ∗5·1 give p ∨ q ≡ q. Under ∼q, ∗4·74 gives
     p ≡ q ∨ p, turned by ∗4·21, ∗4·31 and ∗4·22 into p ∨ q ≡ p. ∗2·54 and Sum combine the cases. -/
