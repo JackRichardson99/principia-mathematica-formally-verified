@@ -1,4 +1,5 @@
 import Research.M2.Recover137
+import Research.M2.SupportedSoundness
 import Research.M2.StepsHoldDefect
 
 /-
@@ -35,13 +36,15 @@ theorem guard_ctxO_hypothesis_false (RA RB : Nat → Nat → Prop) : ¬ StepsHol
 theorem guard_sound_assert : ∃ σ : Nat → Val Nat, ModelOf ctxO (fun _ => False) σ :=
   ⟨σO (fun _ _ => True) (fun _ _ => True), σO_models _ _, fun _ h => h.elim⟩
 
-/-- `Recover137.soundS` (#145), applied to a real derivation in a real model. -/
+/-- The supported calculus's soundness, applied to a real derivation in a real
+    model. On the quantified chain this is #145's copy; in the integrated
+    branch the copy is retired (CL-132) and this is #144's `SupS.soundS`. -/
 theorem guard_recover_soundS_applied :
     ∃ σ : Nat → Val Nat, Models ctxO σ ∧ ∀ ρ, evalF σ (disj (.neg Z) Z) ρ := by
   have rZ : Ready ctxO Z := by unfold Ready; rd
-  have d : Recover137.TraceS ctxO .original (disj (.neg Z) Z) := Recover137.TraceS.pm21 (by pl) rZ
+  have d : SupS.TraceS ctxO .original (disj (.neg Z) Z) := SupS.TraceS.pm21 (by pl) rZ
   exact ⟨_, σO_models (fun _ _ => True) (fun _ _ => True),
-    fun ρ => Recover137.soundS (0 : Nat) d _ (σO_models _ _) ρ⟩
+    fun ρ => SupS.soundS (0 : Nat) d _ (σO_models _ _) ρ⟩
 
 /-! ## 3. Known controls still hold -/
 

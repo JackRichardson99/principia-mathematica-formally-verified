@@ -1,4 +1,5 @@
 import Research.M2.ExtendedScope
+import Research.M2.StepsHoldDefect
 
 /-
 CL-081 · The vacuity defect, formalized with its exact generality.
@@ -24,31 +25,28 @@ namespace M2.SectionB.Defect
 open T F Q Scope921 M2.TwoBinder M2.Soundness M2.ExpandsSemantics M2.ExistentialImport
   M2.TraceSoundness XScope
 
-/-- An elementary formula true in every model: `p ∨ ∼p` with `p` the name 0. -/
-abbrev em0 : F := disj (.atom (free 0)) (.neg (.atom (free 0)))
+-- CL-132 (integrated rehearsal): the StepsHold half is proved once, in
+-- `StepsHoldDefect.lean` (#168), from the quantified modules. The names below
+-- are kept for the declarations of #143 and later that use them.
 
-theorem em0_true {α : Type} (σ ρ : Nat → Val α) : evalF σ em0 ρ :=
-  Classical.em _
+/-- An elementary formula true in every model: `p ∨ ∼p` with `p` the name 0. -/
+abbrev em0 : F := QDefect.em0
+
+theorem em0_true {α : Type} (σ ρ : Nat → Val α) : evalF σ em0 ρ := QDefect.em0_true σ ρ
 
 /-- The offending step: ∗9·05 at a binder of type `ind → ind`. -/
 theorem bad_step : AtStep (disj (.bind exist (.arr .ind .ind) (.atom (free 0))) em0)
-    (.bind exist (.arr .ind .ind) (disj (.atom (free 0)) (shift em0))) :=
-  .root (.d05 ⟨True.intro, True.intro⟩)
+    (.bind exist (.arr .ind .ind) (disj (.atom (free 0)) (shift em0))) := QDefect.bad_step
 
 /-- Its source is true and its target false, in every environment at every domain. -/
 theorem bad_step_fails {α : Type} (σ ρ : Nat → Val α) :
     evalF σ (disj (.bind exist (.arr .ind .ind) (.atom (free 0))) em0) ρ ∧
     ¬ evalF σ (.bind exist (.arr .ind .ind) (disj (.atom (free 0)) (shift em0))) ρ :=
-  ⟨.inr (em0_true σ ρ), fun ⟨v, hv, _⟩ => no_function α ⟨v, hv⟩⟩
+  QDefect.bad_step_fails σ ρ
 
 /-- **Exact generality.** The step hypothesis holds iff the context has no model. -/
-theorem stepsHold_iff {G : Ctx} {α : Type} : StepsHold G α ↔ ∀ σ : Nat → Val α, ¬ Models G σ := by
-  constructor
-  · intro hs σ m
-    exact (bad_step_fails σ (fun _ => .invalid)).2
-      ((hs bad_step σ m _).mp (bad_step_fails σ (fun _ => .invalid)).1)
-  · intro h _ _ _ σ m
-    exact absurd m (h σ)
+theorem stepsHold_iff {G : Ctx} {α : Type} : StepsHold G α ↔ ∀ σ : Nat → Val α, ¬ Models G σ :=
+  QDefect.stepsHold_iff
 
 theorem xstepsHold_iff {G : Ctx} {α : Type} : XStepsHold G α ↔ ∀ σ : Nat → Val α, ¬ Models G σ := by
   constructor
