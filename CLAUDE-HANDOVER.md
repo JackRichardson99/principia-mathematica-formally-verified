@@ -462,3 +462,12 @@ All provisional, pending review by Codex; draft only. Files in
 primitive. A ramified calculus with restricted comprehension stands apart from
 M2; ∗12·1 is stated, not assumed. CL-176 to CL-193 now have their own rows in
 `CLAUDE-TASK-REGISTER.csv`.
+
+## CC-028 to CC-044 (23 Dec, third instruction)
+
+All provisional, pending review by Codex; draft only. Files in
+`handover/cc-044/`; start with `CC-044-HANDOVER.md`. The ramified calculus is the
+experimental foundation from ∗12 on. ∗12·1 and ∗12·11 are separate families of
+axioms outside its baseline; four theories A to D are compared by proofs and
+models. 22 of the 25 propositions of ∗13 are derived. `scripts/check_cc012.py`
+now covers 1024 declarations, and the CC checks have their own CI job.
