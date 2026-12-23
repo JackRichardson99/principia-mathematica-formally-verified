@@ -25,6 +25,17 @@ jobs:
           use-mathlib-cache: false
       - name: Verify detachment and reject a changed conclusion
         run: bash verify.sh
+      - name: Check the Section A reconciliation alternatives (CL-114)
+        run: |
+          lake build Solution
+          audit=$(lake env lean Research/SectionA/Alternatives.lean)
+          echo "$audit"
+          mapfile -t decls < <(sed -n 's/^#print axioms //p' Research/SectionA/Alternatives.lean)
+          test "${#decls[@]}" -eq 3
+          for decl in "${decls[@]}"; do
+            grep -Fx "'$decl' does not depend on any axioms" <<< "$audit"
+          done
+          ! grep -E "error|sorry|warning" <<< "$audit"
       - name: Check the Bernays ∗1·5 research proof
         run: |
           lake build Calculus
