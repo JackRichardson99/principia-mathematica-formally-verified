@@ -192,6 +192,101 @@ theorem step342_is_2_06 (p q r : Formula) :
 theorem step342_not_2_05 (p q r d e f : Formula) : S06 (PM_3_01 p q) q r ≠ S05 d e f := fun h =>
   prod_ne_right p q ((syll_overlap _ _ _ _ _ _).mp h).1
 
+/-! ## ∗3·22: the printed demonstration (CL-161, Decision 3)
+
+Spook's examination of the 1910 printing (pp. 116–117) and the 1963 reprint
+(p. 111) reports the demonstration as ∗3·13 with the arguments exchanged, Perm,
+∗3·14, the line marker (1), then Transp, with (1) printed as ∼(q.p).⊃.∼(p.q).
+The theorems below take that report as given: (1) follows from the three
+citations before it, and the only Transp proposition of ∗2 whose instance is
+the step from (1) to ∗3·22 is ∗2·17, with its arguments fixed. The later
+propositions also named Transp (∗3·37, ∗4·1, ∗4·11) are numbered after ∗3·22
+and cannot be cited there. -/
+
+/-- The printed line (1) of ∗3·22. -/
+abbrev line322 (p q : Formula) : Formula := imp (neg (PM_3_01 q p)) (neg (PM_3_01 p q))
+
+theorem step322_from_line1 (p q : Formula) :
+    step322 p q = imp (line322 p q) (imp (PM_3_01 p q) (PM_3_01 q p)) := rfl
+
+/-- (1) from ∗3·13 at q, p, then Perm, then ∗3·14, chained by Syll. -/
+theorem line322_derived (p q : Formula) : Derives (line322 p q) :=
+  Rule.syll (Rule.syll (PM_3_13 q p) (Derives.perm (neg q) (neg p))) (PM_3_14 p q)
+
+/-- An instance of ∗2·17 equal to the step has arguments p.q and q.p. -/
+theorem step322_17_args (p q a b : Formula) (h : T17 a b = step322 p q) :
+    a = PM_3_01 p q ∧ b = PM_3_01 q p := by
+  simp only [T17, step322, imp, disj.injEq, neg.injEq] at h
+  exact ⟨h.2.1, h.2.2⟩
+
+/-- ∗3·22 by the printed route: (1), then Transp as ∗2·17. -/
+theorem pm322_printed_route (p q : Formula) : Derives (imp (PM_3_01 p q) (PM_3_01 q p)) :=
+  Derives.mp (PM_2_17 (PM_3_01 p q) (PM_3_01 q p)) (line322_derived p q)
+
+/-! ## ∗5·54: does the expansion of ≡ account for ∗2·03? (CL-161, Decision 4)
+
+The bracket on p. 130 cites ∗4·44, ∗4·73, ∗5·1 and Transp, with no
+intermediate lines. Write M = p.q and A = (M ≡ p). By ∗4·01 and ∗3·01, A is
+∼X with X = ∼(M ⊃ p) ∨ ∼(p ⊃ M). So:
+
+* step (a), from q ⊃ A, is ∗2·16 exactly (∼A ⊃ ∼q), and is also ∗2·03 exactly,
+  with conclusion X ⊃ ∼q. The two conclusions differ by a double negation.
+* by ∗1·01, ∗5·54 itself is the formula X ⊃ (M ≡ q). With ∗2·03 at step (a),
+  the route ends there and needs no ∗2·54; with ∗2·16 it needs ∗2·54 (as the
+  Lean proof `PM_5_54` does) or a double negation step.
+* step (b), from M ⊃ q to ∼q ⊃ ∼M, is ∗2·16 in both routes. ∗2·03 cannot take
+  the premise M ⊃ q unless q is a negation.
+
+So the expansion of ≡ does account for ∗2·03 at step (a), but no single
+Transp member covers every contraposition of either route, and both routes use
+propositions the bracket does not cite (∗3·22, ∗1·3, ∗4·21, ∗4·11). Nothing
+here decides which route the authors meant. -/
+
+abbrev M554 (p q : Formula) : Formula := PM_3_01 p q
+abbrev A554 (p q : Formula) : Formula := PM_4_01 (M554 p q) p
+abbrev X554 (p q : Formula) : Formula := disj (neg (imp (M554 p q) p)) (neg (imp p (M554 p q)))
+
+theorem A554_eq (p q : Formula) : A554 p q = neg (X554 p q) := rfl
+
+/-- ∗5·54 is, read through ∗1·01, the implication X ⊃ (p.q ≡ q). -/
+theorem pm554_is_imp (p q : Formula) :
+    disj (A554 p q) (PM_4_01 (M554 p q) q) = imp (X554 p q) (PM_4_01 (M554 p q) q) := rfl
+
+theorem step554a_by_2_03 (p q : Formula) :
+    T03 q (X554 p q) = imp (imp q (A554 p q)) (imp (X554 p q) (neg q)) := rfl
+
+theorem step554a_by_2_16 (p q : Formula) :
+    T16 q (A554 p q) = imp (imp q (A554 p q)) (imp (neg (A554 p q)) (neg q)) := rfl
+
+/-- The ∗2·16 conclusion's antecedent ∼A is ∼∼X, not X. -/
+theorem step554a_conclusions_differ (p q : Formula) : neg (A554 p q) ≠ X554 p q := by
+  rw [A554_eq]; exact fun h => (neg_neg_eq_self _).mp h
+
+theorem step554b_by_2_16 (p q : Formula) :
+    T16 (M554 p q) q = imp (imp (M554 p q) q) (imp (neg q) (neg (M554 p q))) := rfl
+
+theorem step554b_not_2_03 (p q a b c : Formula) (hq : ∀ d, q ≠ neg d) :
+    T03 a b ≠ imp (imp (M554 p q) q) c := by
+  intro h
+  simp only [T03, imp, disj.injEq, neg.injEq] at h
+  exact hq b h.1.2.symm
+
+/-- The route with ∗2·03 at step (a): ∗4·73, ∗4·21, ∗3·22, ∗1·3, ∗4·44,
+    ∗2·03, ∗2·16, ∗5·1 (by Comp) and ∗4·11. It ends at X ⊃ (M ≡ q), which is
+    ∗5·54, and uses no ∗2·54. -/
+theorem route554_by_2_03 (p q : Formula) :
+    Derives (disj (PM_4_01 (PM_3_01 p q) p) (PM_4_01 (PM_3_01 p q) q)) := by
+  have qa : Derives (imp q (A554 p q)) :=
+    Rule.syll (PM_4_73 p q) (Rule.mp_of (PM_4_21 p (M554 p q)))
+  have mq : Derives (imp (M554 p q) q) :=
+    Rule.syll (PM_3_22 p q) (Rule.syll (Derives.add q (PM_3_01 q p)) (Rule.mpr_of (PM_4_44 q p)))
+  have xq : Derives (imp (X554 p q) (neg q)) := Derives.mp (PM_2_03 q (X554 p q)) qa
+  have xm : Derives (imp (X554 p q) (neg (M554 p q))) :=
+    Rule.syll xq (Derives.mp (PM_2_16 (M554 p q) q) mq)
+  have both := Rule.syll (Rule.comp xm xq) (PM_5_1 (neg (M554 p q)) (neg q))
+  exact Rule.syll both (Rule.mpr_of (PM_4_11 (M554 p q) q))
+
+
 end Principia.SectionAProposals
 
 #print axioms Principia.SectionAProposals.t03_ne_t15
@@ -225,3 +320,15 @@ end Principia.SectionAProposals
 #print axioms Principia.SectionAProposals.step341_not_2_05
 #print axioms Principia.SectionAProposals.step342_is_2_06
 #print axioms Principia.SectionAProposals.step342_not_2_05
+#print axioms Principia.SectionAProposals.line322_derived
+#print axioms Principia.SectionAProposals.step322_from_line1
+#print axioms Principia.SectionAProposals.step322_17_args
+#print axioms Principia.SectionAProposals.pm322_printed_route
+#print axioms Principia.SectionAProposals.A554_eq
+#print axioms Principia.SectionAProposals.pm554_is_imp
+#print axioms Principia.SectionAProposals.step554a_by_2_03
+#print axioms Principia.SectionAProposals.step554a_by_2_16
+#print axioms Principia.SectionAProposals.step554a_conclusions_differ
+#print axioms Principia.SectionAProposals.step554b_by_2_16
+#print axioms Principia.SectionAProposals.step554b_not_2_03
+#print axioms Principia.SectionAProposals.route554_by_2_03
