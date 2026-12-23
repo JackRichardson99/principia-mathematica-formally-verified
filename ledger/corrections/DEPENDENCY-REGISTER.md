@@ -31,6 +31,27 @@ Only two, each with a Lean check of the printed step and with the PM-MATS value 
 
 The reference count stays 561, because ∗3·37 swaps one number for another.
 
+## Decisions of 23 December (CL-161)
+
+Codex and Jack adopted this register as the canonical consolidated reference
+for Section A dependency corrections, to take effect when #159 and the two
+research branches (`research/quantified-logic`, `research/generalized-logic`)
+meet (Decision 8). The detailed case records stay where they are:
+
+- ∗3·37: `ledger/corrections/STAR-3-37-DEPENDENCIES.md` on the research
+  branches (integrated by #171 and #172).
+- ∗3·13, ∗3·22, ∗3·4, ∗3·45, ∗5·14, ∗3·33, ∗3·41, ∗3·42, ∗5·54:
+  `ledger/corrections/CL-147-DEPENDENCY-INVESTIGATION.md` on #173.
+
+Of the nine "proposed" entries above, eight were approved: ∗3·13 and ∗3·4
+(∗2·15), ∗3·45 and ∗5·14 (∗2·16), ∗3·33, ∗3·41 and ∗3·42 (∗2·06) (Decision 2),
+and ∗3·22 (∗2·17), on Spook's reading of the printed line (1) (Decision 3).
+They are applied on the research-branch side by draft PR #174 and its
+generalized-branch counterpart, not on this branch. ∗5·54 keeps ∗2·03
+provisionally (Decision 4). This branch's ledger and the generated CSV are not
+changed here; when the branches meet, the register should be regenerated from
+the merged ledger.
+
 ## The printed-citation layer (private)
 
 CL-012 compared the printed citations, from a transcription kept privately, with the Lean proofs on main and listed 26 entries with an unused printed citation. On #159's proofs, after #69, #125 and #159, the same private comparison leaves four. Three are the cases CL-027 already left open (∗3·48 Perm, ∗4·37 Sum, ∗4·32 ∗4·12 with ∗2·31), and the fourth is an extraction artefact at ∗2·08. The per-entry record is private (`pm-claude/private/CL-136/`).
