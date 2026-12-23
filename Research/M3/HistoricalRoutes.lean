@@ -20,7 +20,7 @@ proposition itself *needs* (`HistoricalStar13`).
   ∗13·101 as PM proves it, ∗12·1 is used at those *expressions*, even where φ is
   elementary.
 * That is a cost of the route. Replacement in φ(z,w) gives replacement in those
-  two (`inner_21`, `inner_22`), so the propositions follow from ∗13·16 and
+  two (`inner_steps`), so the propositions follow from ∗13·16 and
   ∗13·101 at φ alone, and for a matrix φ from strict comprehension without ∗12·1
   (`star13_21_strict`).
 -/
