@@ -839,3 +839,39 @@ jobs:
           grep -Fx "'M2.SectionB.ContextMeta.Candidate.generalize_zero_differs' does not depend on any axioms" "$RUNNER_TEMP/ContextMeta.log"
           grep -Fx "'M2.SectionB.ContextMeta.Candidate.one_no_supply' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/ContextMeta.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/ContextMeta.log"
+      - name: Check substitution for proposition and predicate names (CL-150, CL-151)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in Binding SectionB Rename9 RenameGen; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/PredSubst.lean | tee "$RUNNER_TEMP/PredSubst.log"
+          test "$(grep -c '^#print axioms' Research/M2/PredSubst.lean)" -eq 25
+          grep -Fx "'M2.SectionB.PredSubst.act_under_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_lift' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_applyF_occ' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_shift' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_insertOuter' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_instantiate' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_abstract' depends on axioms: [propext]" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.plain_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.occurs_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.expands_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.atStep_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.has_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.typed_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.ready_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.bodyAt_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.fits911_sb' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.sb_comp_act' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.TraceW.erase' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.TraceW.ofTrace' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.trace_iff_traceW' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.TraceW.subst' depends on axioms: [propext]" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.subst_propositional' depends on axioms: [propext]" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.Examples.lem_fx' depends on axioms: [propext]" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.Examples.all_lem_R' depends on axioms: [propext]" "$RUNNER_TEMP/PredSubst.log"
+          grep -Fx "'M2.SectionB.PredSubst.Examples.capture_breaks' does not depend on any axioms" "$RUNNER_TEMP/PredSubst.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/PredSubst.log"
