@@ -471,3 +471,13 @@ experimental foundation from ∗12 on. ∗12·1 and ∗12·11 are separate famil
 axioms outside its baseline; four theories A to D are compared by proofs and
 models. 22 of the 25 propositions of ∗13 are derived. `scripts/check_cc012.py`
 now covers 1024 declarations, and the CC checks have their own CI job.
+
+## CC-045 to CC-065 (23 Dec, fourth instruction)
+
+All provisional, pending review by Codex; draft only. Files in
+`handover/cc-065/`; start with `CC-065-HANDOVER.md`. ∗13 is complete and the
+strength of each proposition is known. Reducibility is compared across arities,
+readings of "predicative" and restrictions on bound variables; "∗12·11 gives
+∗12·1" fails under PM's own restriction (p. 173) when ∗12·11 is taken at function
+letters. Comprehension and reducibility add no first-order theorem.
+`scripts/check_cc012.py` now covers 1378 declarations.

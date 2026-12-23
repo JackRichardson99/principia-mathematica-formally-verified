@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression controls for the ramified calculus M3 (CC-043).
+"""Regression controls for the ramified calculus M3 (CC-043, CC-065).
 
 Each control names a defect D as a Lean proposition and checks two things:
   baseline  the calculus as it stands proves ¬ D;
@@ -64,6 +64,24 @@ CONTROLS = [
      "∀ σ, ¬ RMod (α := Bool) (fun _ _ => True) (G0 1) σ",
      "fun h => (full_model (G := G0 1) true).elim fun σ m => h σ fun i b e => (m i b e).imp fun _ k => ⟨trivial, k.2⟩",
      "fun _ m => m.2"),
+    ("non-predicative apparent variable in the restricted fragment", "RestrictedVariables",
+     "  | .bind _ a p => Predicative a ∧ PBound p\n", "  | .bind _ a p => WF a ∧ PBound p\n",
+     "PBound (.bind exist (one .ind 2) (.atom (app (bound 0) (free 0))))",
+     "fun h => absurd h.1.2 (by decide)",
+     "⟨⟨⟨trivial, trivial⟩, by decide⟩, trivial⟩"),
+    ("quantified expression counted as a matrix", "MatrixPredicativity",
+     "  | .bind _ _ _ => False\n\n/-- Strict", "  | .bind _ _ p => Matrix p\n\n/-- Strict",
+     "Matrix (.bind exist .ind (.atom (bound 0)))",
+     "id", "trivial"),
+    ("reducibility hidden in comprehension at every arity", "Symmetry",
+     "ord : ordF G (pushN as rnil) p ≤ n\n", "ord : ordF G (pushN as rnil) p ≤ n + 1\n",
+     "AdmissibleN (G0 2) (.cons .ind .nil) 1 (.atom (app (free 0) (bound 0)))",
+     "fun h => absurd h.ord (by decide)",
+     "⟨⟨⟨trivial, trivial⟩, by decide⟩, ⟨2, .ap (.var rfl) (.idx rfl)⟩, by decide⟩"),
+    ("function variable bound in the first-order language", "FirstOrder",
+     "  | .bind _ a p => a = .ind ∧ IndB p\n", "  | .bind _ _ p => IndB p\n",
+     "IndB (.bind univ (one .ind 1) (.atom (bound 0)))",
+     "fun h => by cases h.1", "trivial"),
 ]
 
 
@@ -90,7 +108,7 @@ def control(c):
         return [f"{name}: the guarded definition is no longer found once in {module}.lean; review the control"]
     ctx = CTX if module != "RamifiedTypes" else ""
     head = src if module != "RamifiedTypes" else src + "\nabbrev M3.one (a : M3.RTy) (n : Nat) : M3.RTy := .pred (.cons a .nil) n\nabbrev M3.RCtx := Nat → Option M3.RTy\n"
-    good, out = lean(result("import Research.M3.Audit\n", f"¬ ({defect})", guard))
+    good, out = lean(result("import Research.M3.Audit\nimport Research.M3.ModelAudit\n", f"¬ ({defect})", guard))
     bad = [] if good else [f"{name}: the baseline no longer refutes the defect\n{out[:1500]}"]
     if lean(result(head, defect, exploit))[0]:
         bad.append(f"{name}: the defect is provable in the calculus as it stands")
