@@ -142,11 +142,17 @@ check_definitions Challenge
 check_definitions Solution
 echo 'Six definition equations checked in each module.'
 
+# ∗5·53 scope readings (moved from Solution.lean, CL-006). Must pass here.
+lake env lean Tests/Lean/GroupingReadings.lean
+echo 'The ∗5·53 grouping readings hold against Solution.'
+
 # ∗2·33, Vol. I p. 110. Same type, different syntax tree. The positive
 # comparison above uses the original Solution. Change only its unused body.
 (
   mkdir "$tmp/grouping33"
   cp lean-toolchain lakefile.toml lake-manifest.json Calculus.lean Challenge.lean Solution.lean "$tmp/grouping33/"
+  mkdir -p "$tmp/grouping33/Tests/Lean"
+  cp Tests/Lean/GroupingReadings.lean "$tmp/grouping33/Tests/Lean/"
   cd "$tmp/grouping33"
   python3 - "$tmp/check.json" <<'PY'
 from pathlib import Path
@@ -173,6 +179,18 @@ PY
   grep -F 'PM_2_33' "$tmp/grouping33.log"
   grep -F 'rfl' "$tmp/grouping33.log"
   echo 'Definition check rejected the changed body of Principia.PM_2_33.'
+  # Second, independent detection: the relocated ∗5·53 example must fail
+  # on the right-grouped Solution with one type mismatch at `exact printed`.
+  line=$(grep -n '^  exact printed$' Tests/Lean/GroupingReadings.lean | cut -d: -f1)
+  test -n "$line"
+  if lake env lean Tests/Lean/GroupingReadings.lean > "$tmp/grouping53.log" 2>&1; then
+    echo 'The ∗5·53 example accepted right-grouped ∗2·33' >&2
+    exit 1
+  fi
+  cat "$tmp/grouping53.log"
+  grep -E "GroupingReadings.lean:$line:[0-9]+: error: Type mismatch" "$tmp/grouping53.log"
+  test "$(grep -c 'error:' "$tmp/grouping53.log")" -eq 1
+  echo 'The ∗5·53 example rejected right-grouped ∗2·33 by a type mismatch.'
 )
 
 # Each pair uses the same term. Only the expected type changes.

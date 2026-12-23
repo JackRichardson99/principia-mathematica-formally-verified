@@ -2214,20 +2214,6 @@ theorem Principia.class_limits :
 
 #print axioms Principia.class_limits
 
--- The two scope conventions in ∗5·53 are definitional. A right-nested
--- tree needs an associativity proof and cannot pass this literal check.
-example (p q r s : Formula) :
-    Derives (PM_4_01 (imp (PM_2_33 p q r) s)
-      (PM_3_01 (PM_3_01 (imp p s) (imp q s)) (imp r s))) := by
-  have printed := PM_5_53 p q r s
-  fail_if_success
-    have wrong : Derives (PM_4_01 (imp (disj p (disj q r)) s)
-      (PM_4_34 (imp p s) (imp q s) (imp r s))) := printed
-  fail_if_success
-    have wrong : Derives (PM_4_01 (imp (PM_2_33 p q r) s)
-      (PM_3_01 (imp p s) (PM_3_01 (imp q s) (imp r s)))) := printed
-  exact printed
-
 /-- Modern scope check, not a numbered PM theorem. Holding p ≡ q∨r
     fixed, the first assumption in ∗5·75 is necessary as well as sufficient. -/
 theorem Principia.scope_575 (p q r : Formula) :
