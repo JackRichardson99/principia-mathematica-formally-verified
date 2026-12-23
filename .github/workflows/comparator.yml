@@ -1017,3 +1017,5 @@ jobs:
         run: bash scripts/check_calculus_spec.sh
       - name: Check the carried-over Section A controls
         run: bash scripts/check_section_a_controls.sh
+      - name: Require negative tests to fail by type mismatch
+        run: bash scripts/check_negative_tests.sh
