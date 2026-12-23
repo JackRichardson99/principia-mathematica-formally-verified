@@ -257,6 +257,34 @@ theorem nested_example : XTrace ctxO
   have a : Fine ctxO (atA (free 3) (free 4)) := ⟨by rd, goodB_ok rfl⟩
   exact kitX.iff_symm supplyO (by fine) (by fine) (kitX.pc supplyO a a a a (free_4_13 v0))
 
+/-! ## Certificates that the replacement theorems are not vacuous
+
+Registered in `NONVACUITY-REGISTRY.csv`. Each applies one theorem to a concrete
+replacement between two different formulas. -/
+
+abbrev A3 : F := atA (bound 0) (free 3)
+theorem A3_body : Body ctxO A3 := ⟨by unfold BodyAt; rd, goodB_ok rfl⟩
+theorem A34 : Fine ctxO (atA (free 3) (free 4)) := ⟨by rd, goodB_ok rfl⟩
+
+theorem replH_example : GTrace ctxO (every (A3 ⇔ .neg (.neg A3)) ⇒
+    ((at' 4 A3 ∨' atA (free 3) (free 4)) ⇔ (at' 4 (.neg (.neg A3)) ∨' atA (free 3) (free 4)))) := by
+  have a := A3_body; have b := A34
+  have o : GenX.Uses 0 A3 := usesB_ok rfl
+  have h4 : ctxO 4 = some .ind := rfl
+  have c := a.at' h4; have d := a.neg.neg.at' h4
+  exact ReplH.sound supplyO (by fine) (.disj (ReplH.point supplyO a a.neg.neg o h4) (.same _))
+    (c.disj b) (d.disj b)
+
+theorem mono1_example : XTrace ctxO (atA (free 3) (free 4) ⇒
+    .neg (atA (free 3) (free 4)) ⇒ .neg (atA (free 4) (free 3))) := by
+  have a := A34
+  have b : Fine ctxO (atA (free 4) (free 3)) := ⟨by rd, goodB_ok rfl⟩
+  exact Mono1.sound supplyO a (.neg (.leaf (kitX.pc supplyO b a a a (free_2_02 v0 v1)))) a.neg b.neg
+
+theorem srepl_example : SEq (σB (fun a b => a = b) (fun _ _ => False) (fun _ => true))
+    (every (.neg (.neg A3))) (every A3) :=
+  SRepl.sound (.bind univ .ind (.leaf fun _ => Classical.not_not))
+
 end M2.SectionB.Quant
 
 #print axioms M2.SectionB.Quant.fine_neg_inv
@@ -278,3 +306,8 @@ end M2.SectionB.Quant
 #print axioms M2.SectionB.Quant.pm105_countermodel
 #print axioms M2.SectionB.Quant.pm105_converse_one_individual
 #print axioms M2.SectionB.Quant.nested_example
+#print axioms M2.SectionB.Quant.A3_body
+#print axioms M2.SectionB.Quant.A34
+#print axioms M2.SectionB.Quant.replH_example
+#print axioms M2.SectionB.Quant.mono1_example
+#print axioms M2.SectionB.Quant.srepl_example
