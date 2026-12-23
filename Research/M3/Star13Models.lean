@@ -137,6 +137,19 @@ theorem star13_191_needs (sp : Sup G (one .ind 1)) : ¬ RTrace G (ThA G)
   exact gives_101 hx hy hz hn ne (.mp (star13_16 (a := .ind) trivial sp hx hy) (.mp i (tautL [ident' .ind x y, ident' .ind y x, .atom (app (free z) (free x)),
     .atom (app (free z) (free y)), .all .ind (.imp (identT .ind (bound 0) (free x)) (.atom (app (free z) (bound 0))))]
     (.i (.i (.v 4) (.i (.v 1) (.v 3))) (.i (.i (.v 0) (.v 1)) (.i (.e (.v 4) (.v 2)) (.i (.v 0) (.i (.v 2) (.v 3)))))) (by oks) px (by table))))
+theorem star13_196_needs : ¬ RTrace G (ThA G) (.iff (.neg (.atom (app (free z) (free y))))
+    (.all .ind (.imp (.atom (app (free z) (bound 0))) (.neg (identT .ind (bound 0) (free y)))))) := by
+  have oI : Ok G (ident' .ind x y) := identT_ok (a := .ind) trivial (.var hx) (.var hy)
+  have px : Ok G (.atom (app (free z) (free x))) := ⟨n, .ap (.var hz) (.var hx)⟩
+  have py : Ok G (.atom (app (free z) (free y))) := ⟨n, .ap (.var hz) (.var hy)⟩
+  have tb : RTyped G (rpush .ind rnil) (.imp (.atom (app (free z) (bound 0))) (.neg (identT .ind (bound 0) (free y)))) :=
+    ⟨⟨n, .ap (.var hz) (.idx rfl)⟩, identT_ok (a := .ind) trivial (.idx rfl) (.var hy)⟩
+  have oL : Ok G (.all .ind (.imp (.atom (app (free z) (bound 0))) (.neg (identT .ind (bound 0) (free y))))) := ⟨trivial, tb⟩
+  have i : RTrace G (ThA G) (.imp (.all .ind (.imp (.atom (app (free z) (bound 0))) (.neg (identT .ind (bound 0) (free y)))))
+    (.imp (.atom (app (free z) (free x))) (.neg (ident' .ind x y)))) := .inst hx tb
+  exact gives_101 hx hy hz hn ne (.mp i (tautL [ident' .ind x y, .atom (app (free z) (free x)), .atom (app (free z) (free y)),
+    .all .ind (.imp (.atom (app (free z) (bound 0))) (.neg (identT .ind (bound 0) (free y))))]
+    (.i (.i (.v 3) (.i (.v 1) (.n (.v 0)))) (.i (.e (.n (.v 2)) (.v 3)) (.i (.v 0) (.i (.v 1) (.v 2))))) (by oks) px (by table)))
 end Needs
 
 /-- Yet every instance with ψ of order 1 is a theorem, for any two individuals. -/
@@ -228,6 +241,7 @@ end M3
 #print axioms M3.star13_194_needs
 #print axioms M3.star13_195_needs
 #print axioms M3.star13_191_needs
+#print axioms M3.star13_196_needs
 #print axioms M3.star13_101_order_one
 #print axioms M3.ram_subst
 #print axioms M3.star13_101_not_reducibility

@@ -356,6 +356,56 @@ theorem star13_194 {p : RF} (tp : RTyped G (rpush a rnil) p) (r : Rep G Ax a p) 
   exact .mp (substitution wa hp tp r hx hy) (tautL [ident' a x y, rat x p, rat y p]
     (.i (.i (.v 0) (.i (.v 1) (.v 2))) (.e (.c (.v 1) (.v 0)) (.c (.c (.v 1) (.v 2)) (.v 0)))) (by oks) px (by table))
 
+include hp in
+/-- ∗13·183. PM: ∗13·182, ∗10·11·21·1, ∗13·15. -/
+theorem star13_183 (sa : Sup G a) {x y : Nat} (hx : G x = some a) (hy : G y = some a) :
+    RTrace G (ThA G) (.iff (ident' a x y) (.all a (.iff (identT a (bound 0) (free x)) (identT a (bound 0) (free y))))) := by
+  obtain ⟨z, z1, hz⟩ := sa (x + y + 1)
+  have n : x ≠ z ∧ y ≠ z := ⟨by omega, by omega⟩
+  have oxy : Ok G (ident' a x y) := identT_ok wa (.var hx) (.var hy)
+  have oxx : Ok G (ident' a x x) := identT_ok wa (.var hx) (.var hx)
+  have b1 : RTyped G (rpush a rnil) (identT a (bound 0) (free x)) := identT_ok wa (.idx rfl) (.var hx)
+  have b2 : RTyped G (rpush a rnil) (identT a (bound 0) (free y)) := identT_ok wa (.idx rfl) (.var hy)
+  have tb : RTyped G (rpush a rnil) (.iff (identT a (bound 0) (free x)) (identT a (bound 0) (free y))) := ⟨⟨b1, b2⟩, b2, b1⟩
+  have oL : Ok G (.all a (.iff (identT a (bound 0) (free x)) (identT a (bound 0) (free y)))) := ⟨wa, tb⟩
+  refine iff_mk oxy oL ?_ ?_
+  · exact gen_imp hz wa oxy tb (by simp [mentions, FV, liftT, ren, n]) (by simp [mentions, FV, liftT, ren, n]) (star13_182 wa hp hx hy hz)
+  · have i : RTrace G (ThA G) (.imp (.all a (.iff (identT a (bound 0) (free x)) (identT a (bound 0) (free y))))
+      (.iff (ident' a x x) (ident' a x y))) := .inst hx tb
+    exact .mp (star13_15 hp hx) (.mp i (tautL [.all a (.iff (identT a (bound 0) (free x)) (identT a (bound 0) (free y))),
+      ident' a x x, ident' a x y] (.i (.i (.v 0) (.e (.v 1) (.v 2))) (.i (.v 1) (.i (.v 0) (.v 2)))) (by oks) oxx (by table)))
+
+include hp in
+/-- ∗13·196 for a represented matrix: ∼φx .≡: φy .⊃. y ≠ x, for every y. -/
+theorem star13_196 (sa : Sup G a) {p : RF} (tp : RTyped G (rpush a rnil) p) (r : Rep G Ax a p) {x : Nat} (hx : G x = some a) :
+    RTrace G Ax (.iff (.neg (rat x p)) (.all a (.imp p (.neg (identT a (bound 0) (free x)))))) := by
+  obtain ⟨y, y1, hy⟩ := sa (x + top p + 1)
+  have ne : x ≠ y := by omega
+  have yp : ¬ mentions y p := top_fresh (by omega)
+  have px := rat_ok hx tp; have py := rat_ok hy tp
+  have tb : RTyped G (rpush a rnil) (.imp p (.neg (identT a (bound 0) (free x)))) := ⟨tp, identT_ok wa (.idx rfl) (.var hx)⟩
+  have oL : Ok G (.all a (.imp p (.neg (identT a (bound 0) (free x))))) := ⟨wa, tb⟩
+  have oxx : Ok G (ident' a x x) := identT_ok wa (.var hx) (.var hx)
+  have oyx : Ok G (ident' a y x) := identT_ok wa (.var hy) (.var hx)
+  have on : Ok G (.neg (rat x p)) := px
+  refine iff_mk on oL ?_ ?_
+  · refine gen_imp hy wa on tb (rat_fresh ne yp) (by simp [mentions, FV, liftT, ren, ne, yp]) ?_
+    show RTrace G Ax (.imp (.neg (rat x p)) (.imp (rat y p) (.neg (ident' a y x))))
+    exact .mp (substitution wa hp tp r hy hx) (tautL [ident' a y x, rat y p, rat x p]
+      (.i (.i (.v 0) (.i (.v 1) (.v 2))) (.i (.n (.v 2)) (.i (.v 1) (.n (.v 0))))) (by oks) px (by table))
+  · have i : RTrace G Ax (.imp (.all a (.imp p (.neg (identT a (bound 0) (free x))))) (.imp (rat x p) (.neg (ident' a x x)))) := .inst hx tb
+    exact .mp (star13_15 hp hx) (.mp i (tautL [ident' a x x, rat x p, .all a (.imp p (.neg (identT a (bound 0) (free x))))]
+      (.i (.i (.v 2) (.i (.v 1) (.n (.v 0)))) (.i (.v 0) (.i (.v 2) (.n (.v 1))))) (by oks) px (by table)))
+
+omit wa in
+/-- ∗13·3 in fixed types is a tautology. PM states it for its bearing on
+    significance, which a typed language settles in advance. -/
+theorem star13_3 (wa : WF a) {p : RF} (tp : RTyped G (rpush a rnil) p) {x b : Nat} (hx : G x = some a) (hb : G b = some a) :
+    RTrace G Ax (.imp (.disj (rat b p) (.neg (rat b p))) (.iff (.disj (rat x p) (.neg (rat x p))) (.disj (ident' a x b) (.neg (ident' a x b))))) := by
+  have px := rat_ok hx tp; have pb := rat_ok hb tp
+  have oI : Ok G (ident' a x b) := identT_ok wa (.var hx) (.var hb)
+  exact tautL [rat b p, rat x p, ident' a x b] (.i (.d (.v 0) (.n (.v 0))) (.e (.d (.v 1) (.n (.v 1))) (.d (.v 2) (.n (.v 2))))) (by oks) px (by table)
+
 /-! ### ∗12·1 supplies the hypothesis: theory B, ψ a function of any order -/
 
 omit wa in
@@ -388,6 +438,9 @@ theorem pm13_194 {x y : Nat} (hx : G x = some a) (hy : G y = some a) : RTrace G 
 theorem pm13_195 (sa : Sup G a) {x : Nat} (hx : G x = some a) : RTrace G (ThB G)
     (.iff (.ex a (.conj (identT a (bound 0) (free x)) (.atom (app (free z) (bound 0))))) (.atom (app (free z) (free x)))) :=
   star13_195 wa hp sa (tyName hz) (rep_name hz) hx
+theorem pm13_196 (sa : Sup G a) {x : Nat} (hx : G x = some a) : RTrace G (ThB G)
+    (.iff (.neg (.atom (app (free z) (free x)))) (.all a (.imp (.atom (app (free z) (bound 0))) (.neg (identT a (bound 0) (free x)))))) :=
+  star13_196 wa hp sa (tyName hz) (rep_name hz) hx
 end Any
 
 end M3
@@ -424,6 +477,9 @@ end M3
 #print axioms M3.star13_195
 #print axioms M3.star13_193
 #print axioms M3.star13_194
+#print axioms M3.star13_183
+#print axioms M3.star13_196
+#print axioms M3.star13_3
 #print axioms M3.A_in_B
 #print axioms M3.tyName
 #print axioms M3.pm13_12
@@ -433,3 +489,4 @@ end M3
 #print axioms M3.pm13_193
 #print axioms M3.pm13_194
 #print axioms M3.pm13_195
+#print axioms M3.pm13_196
