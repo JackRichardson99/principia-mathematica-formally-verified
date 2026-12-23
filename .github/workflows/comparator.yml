@@ -657,6 +657,138 @@ jobs:
           grep -Fx "'M2.SectionB.Cons911.gtrace_iff_xc' does not depend on any axioms" "$RUNNER_TEMP/Conservativity911.log"
           grep -Fx "'M2.SectionB.Cons911.plain_conservative' does not depend on any axioms" "$RUNNER_TEMP/Conservativity911.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Conservativity911.log"
+      - name: Check the contraction classification, searched derivations and lifted proofs (CL-094)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in ContractionFree; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/ContractionClassification.lean | tee "$RUNNER_TEMP/ContractionClassification.log"
+          test "$(grep -c '^#print axioms' Research/M2/ContractionClassification.lean)" -eq 26
+          grep -Fx "'Principia.NoTaut.Search.free_2_08' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_1' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_11' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_12' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_16' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_25' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_26' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_27' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_47' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_48' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_49' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_5' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_51' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_52' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_2_521' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_3_1' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_3_11' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_3_12' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_3_14' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_3_2' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_3_21' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_3_4' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_5_11' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_5_12' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_5_13' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          grep -Fx "'Principia.NoTaut.Search.free_5_14' does not depend on any axioms" "$RUNNER_TEMP/ContractionClassification.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/ContractionClassification.log"
+      - name: Check the first lifting of printed proofs without ∗1·2 (CL-094)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in ContractionFree ContractionClassification; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/ContractionLift.lean | tee "$RUNNER_TEMP/ContractionLift.log"
+          test "$(grep -c '^#print axioms' Research/M2/ContractionLift.lean)" -eq 46
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_05' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_07' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_04' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_06' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_02' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_13' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_14' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_2' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_21' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_24' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_3' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_31' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_32' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_36' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_37' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_38' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_45' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_46' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_53' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_54' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_55' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_56' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_67' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_68' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_2_8' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_3_03' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_3_24' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_3_26' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_3_31' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_3_33' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_3_34' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_3_35' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_3_41' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_3_45' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_syll' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_eqv' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_4_13' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_4_2' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_4_31' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_4_33' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_4_5' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_4_6' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_4_62' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_4_64' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_4_66' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          grep -Fx "'Principia.NoTaut.Lift.D_PM_5_31' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/ContractionLift.log"
+      - name: Check the second searched derivations without ∗1·2 (CL-094)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in ContractionFree ContractionClassification ContractionLift; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/ContractionSearch2.lean | tee "$RUNNER_TEMP/ContractionSearch2.log"
+          test "$(grep -c '^#print axioms' Research/M2/ContractionSearch2.lean)" -eq 11
+          grep -Fx "'Principia.NoTaut.Search2.free_2_03' does not depend on any axioms" "$RUNNER_TEMP/ContractionSearch2.log"
+          grep -Fx "'Principia.NoTaut.Search2.free_2_15' does not depend on any axioms" "$RUNNER_TEMP/ContractionSearch2.log"
+          grep -Fx "'Principia.NoTaut.Search2.free_2_17' does not depend on any axioms" "$RUNNER_TEMP/ContractionSearch2.log"
+          grep -Fx "'Principia.NoTaut.Search2.free_3_13' does not depend on any axioms" "$RUNNER_TEMP/ContractionSearch2.log"
+          grep -Fx "'Principia.NoTaut.Search2.free_3_22' does not depend on any axioms" "$RUNNER_TEMP/ContractionSearch2.log"
+          grep -Fx "'Principia.NoTaut.Search2.free_3_27' does not depend on any axioms" "$RUNNER_TEMP/ContractionSearch2.log"
+          grep -Fx "'Principia.NoTaut.Search2.free_3_3' does not depend on any axioms" "$RUNNER_TEMP/ContractionSearch2.log"
+          grep -Fx "'Principia.NoTaut.Search2.free_3_42' does not depend on any axioms" "$RUNNER_TEMP/ContractionSearch2.log"
+          grep -Fx "'Principia.NoTaut.Search2.free_4_51' does not depend on any axioms" "$RUNNER_TEMP/ContractionSearch2.log"
+          grep -Fx "'Principia.NoTaut.Search2.free_4_63' does not depend on any axioms" "$RUNNER_TEMP/ContractionSearch2.log"
+          grep -Fx "'Principia.NoTaut.Search2.free_4_67' does not depend on any axioms" "$RUNNER_TEMP/ContractionSearch2.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/ContractionSearch2.log"
+      - name: Check the second lifting of printed proofs without ∗1·2 (CL-094)
+        run: |
+          set -o pipefail
+          lake build Solution
+          mkdir -p .lake/build/lib/lean/Research/M2
+          for m in ContractionFree ContractionClassification ContractionLift ContractionSearch2; do
+            lake env lean -o .lake/build/lib/lean/Research/M2/$m.olean Research/M2/$m.lean > /dev/null
+          done
+          lake env lean Research/M2/ContractionLift2.lean | tee "$RUNNER_TEMP/ContractionLift2.log"
+          test "$(grep -c '^#print axioms' Research/M2/ContractionLift2.lean)" -eq 5
+          grep -Fx "'Principia.NoTaut.Lift2.D_PM_3_37' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift2.log"
+          grep -Fx "'Principia.NoTaut.Lift2.D_PM_4_1' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift2.log"
+          grep -Fx "'Principia.NoTaut.Lift2.D_PM_4_21' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift2.log"
+          grep -Fx "'Principia.NoTaut.Lift2.D_PM_4_3' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift2.log"
+          grep -Fx "'Principia.NoTaut.Lift2.D_PM_4_87' does not depend on any axioms" "$RUNNER_TEMP/ContractionLift2.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/ContractionLift2.log"
       - name: Check soundness of the ∗9 proof trace
         run: |
           set -o pipefail
