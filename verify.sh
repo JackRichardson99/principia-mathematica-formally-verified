@@ -3,6 +3,17 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 lean --version
+# Section A baseline at 18a14c9. The prefix comparison alone accepts
+# coordinated edits to all three copies. A change here needs explicit
+# review of the Calculus.lean diff, including presentation-only changes.
+check_basis() {
+  printf '%s  %s\n' '05d1e27e6b61e53e4e160757b22e94cbb2e0e44b384a513781aef8fe8a5dad55' "$1" |
+    sha256sum --check --status -
+}
+if ! check_basis Calculus.lean; then
+  echo 'Section A basis differs from 18a14c9. Review the Calculus.lean diff before changing the baseline.' >&2
+  exit 1
+fi
 # The hosted file slots require standalone modules. Reject any drift.
 for file in Challenge.lean Solution.lean; do
   head -n "$(wc -l < Calculus.lean)" "$file" | cmp Calculus.lean -
