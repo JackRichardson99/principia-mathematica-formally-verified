@@ -14,6 +14,8 @@ With it, `Generalize9` proves 25 of the 26 entries for arbitrary distinct names 
 
 ∗9·31 is not generalized, because its only unconditional proof uses #132's extended ∗9·03, now closed as superseded.
 
+**CL-133 update (23 Dec).** The four levels of generality are now kept apart in `STAR-9-GENERALITY-LEVELS.md`. 11 entries reach level 3 (any names of the right types), 14 stay at level 2 because they have two names of the same type, and ∗9·31 has no unconditional proof. None reaches level 4.
+
 ## What is still not general
 
 These are **not** schemata over formulas, and are not counted as general. The proposition is still a name, and the predicate is still a name applied to an individual. PM's ∗9 asserts the propositions for any elementary proposition p and any elementary function φx̂. Two substitution theorems would be needed:
