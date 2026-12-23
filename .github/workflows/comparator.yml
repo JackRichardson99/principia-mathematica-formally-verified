@@ -1011,3 +1011,5 @@ jobs:
             grep -Fx "'M2.TraceSoundness.$decl' depends on axioms: [propext, Classical.choice, Quot.sound]" "$RUNNER_TEMP/trace-sound.log"
           done
           ! grep -E "error|sorry" "$RUNNER_TEMP/trace-sound.log"
+      - name: Check the calculus against its proposed specification
+        run: bash scripts/check_calculus_spec.sh
