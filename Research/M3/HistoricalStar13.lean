@@ -267,6 +267,33 @@ theorem twelve_back (s : HSymm G Ax a) {p : RF} (tp : RTyped G (rpush a rnil) p)
     fun d => to_h rich cl hG (subst_of_194 wa tp hx hy (of_h d)) b, fun d => to_h rich cl hG (subst_of_195 wa tp hx hy (of_h d)) b,
     fun d => to_h rich cl hG (subst_of_196 wa tp hx hy (of_h d)) b⟩
 
+omit hG cl in
+/-- Replacement in both places of a formula with two loose variables. -/
+theorem subs_two_sem (pb : Predicative b) {p : RF}
+    (r1 : ∀ w, G w = some b → HSubs G Ax a (rat w p)) (r2 : ∀ z, G z = some a → HSubs G Ax b (rapply (under (openA (free z))) p))
+    (v : ∀ w, HTrace G Ax w → M.Valid G w) {σ : Nat → M.D} (m : M.Mod G σ) (ρ : Nat → M.D) {u u' w w' : M.D} (hu : M.S a u) (hu' : M.S a u') (hw : M.S b w) (hw' : M.S b w')
+    (e1 : M.same a u u') (e2 : M.same b w w') (h : M.tru σ p (scons w (scons u ρ))) : M.tru σ p (scons w' (scons u' ρ)) := by
+  have wa := predicative_wf a pa; have wb := predicative_wf b pb
+  obtain ⟨n, n1, hn⟩ := rich b wb (top p)
+  have fn : ¬ mentions n p := top_fresh (by omega)
+  have aw : ∀ {t : M.D} {r : Nat → M.D}, M.tru (fun i => if i = n then t else σ i) p r ↔ M.tru σ p r := tru_away fun z hz => by
+    have : z ≠ n := fun q => fn (q ▸ hz)
+    simp [this]
+  have h1 := subs_sem rich pa (r1 n hn) v (mod_update m hn hw) ρ hu hu' e1
+  rw [tru_open, tru_open, aw, aw] at h1
+  simp only [ite_true] at h1
+  have h1 := h1 h
+  obtain ⟨n, n1, hn⟩ := rich a wa (top p)
+  have fn : ¬ mentions n p := top_fresh (by omega)
+  have aw : ∀ {t : M.D} {r : Nat → M.D}, M.tru (fun i => if i = n then t else σ i) p r ↔ M.tru σ p r := tru_away fun z hz => by
+    have : z ≠ n := fun q => fn (q ▸ hz)
+    simp [this]
+  have slot : ∀ {t : M.D} {σ' : Nat → M.D}, M.tru σ' (rapply (under (openA (free n))) p) (scons t ρ) ↔ M.tru σ' p (scons t (scons (σ' n) ρ)) := fun {t σ'} =>
+    tru_apply (SRep.under ⟨fun _ => rfl, fun i => by cases i <;> rfl⟩ t)
+  have h2 := subs_sem rich pb (r2 n hn) v (mod_update m hn hu') ρ hw hw' e2
+  rw [slot, slot, aw, aw] at h2
+  simp only [ite_true] at h2
+  exact h2 h1
 /-- **∗13·21 and ∗13·22**, from ∗13·16 and ∗13·101 in each place. -/
 theorem twelve_two (pb : Predicative b) (sa : HSymm G Ax a) (sb : HSymm G Ax b) {p : RF} (tp : RTyped G (rpush b (rpush a rnil)) p) (pp : PBound p)
     (r1 : ∀ w, G w = some b → HSubs G Ax a (rat w p)) (r2 : ∀ z, G z = some a → HSubs G Ax b (rapply (under (openA (free z))) p))
@@ -279,30 +306,7 @@ theorem twelve_two (pb : Predicative b) (sa : HSymm G Ax a) (sb : HSymm G Ax b) 
     cases h with | mk wa hx hy hz => exact ⟨identT_ok wa (.var hx) (.var hy), ⟨_, .ap (.var hz) (.var hx)⟩, _, .ap (.var hz) (.var hy)⟩
   have q : PBound (rat2 x y p) := pbound_apply (pbound_apply pp)
   have at' : PBound (at2 a b x y) := ⟨pb_ident pa _ _, pb_ident pb _ _⟩
-  -- replacement in both places, in a structure
-  have key : ∀ M : Str, (∀ w, HTrace G Ax w → M.Valid G w) → ∀ σ, M.Mod G σ → ∀ ρ, ∀ {u u' w w'}, M.S a u → M.S a u' → M.S b w → M.S b w' →
-      M.same a u u' → M.same b w w' → M.tru σ p (scons w (scons u ρ)) → M.tru σ p (scons w' (scons u' ρ)) := by
-    intro M v σ m ρ u u' w w' hu hu' hw hw' e1 e2 h
-    obtain ⟨n, n1, hn⟩ := rich b wb (top p)
-    have fn : ¬ mentions n p := top_fresh (by omega)
-    have aw : ∀ {t : M.D} {r : Nat → M.D}, M.tru (fun i => if i = n then t else σ i) p r ↔ M.tru σ p r := tru_away fun z hz => by
-      have : z ≠ n := fun q => fn (q ▸ hz)
-      simp [this]
-    have h1 := subs_sem rich pa (r1 n hn) v (mod_update m hn hw) ρ hu hu' e1
-    rw [tru_open, tru_open, aw, aw] at h1
-    simp only [ite_true] at h1
-    have h1 := h1 h
-    obtain ⟨n, n1, hn⟩ := rich a wa (top p)
-    have fn : ¬ mentions n p := top_fresh (by omega)
-    have aw : ∀ {t : M.D} {r : Nat → M.D}, M.tru (fun i => if i = n then t else σ i) p r ↔ M.tru σ p r := tru_away fun z hz => by
-      have : z ≠ n := fun q => fn (q ▸ hz)
-      simp [this]
-    have slot : ∀ {t : M.D} {σ' : Nat → M.D}, M.tru σ' (rapply (under (openA (free n))) p) (scons t ρ) ↔ M.tru σ' p (scons t (scons (σ' n) ρ)) := fun {t σ'} =>
-      tru_apply (SRep.under ⟨fun _ => rfl, fun i => by cases i <;> rfl⟩ t)
-    have h2 := subs_sem rich pb (r2 n hn) v (mod_update m hn hu') ρ hw hw' e2
-    rw [slot, slot, aw, aw] at h2
-    simp only [ite_true] at h2
-    exact h2 h1
+  have key := fun (M : Str) v σ m ρ => fun {u u' w w'} => subs_two_sem (M := M) (σ := σ) (u := u) (u' := u') (w := w) (w' := w') rich pa pb r1 r2 v m ρ
   have two : ∀ M : Str, ∀ σ ρ, M.tru σ (rat2 x y p) ρ ↔ M.tru σ p (scons (σ y) (scons (σ x) ρ)) := fun M σ ρ => by
     rw [← open_swap, tru_open, tru_open]
   have at2' : ∀ M : Str, ∀ σ ρ u w, M.tru σ (at2 a b x y) (scons w (scons u ρ)) ↔ (M.same a u (σ x) ∧ M.same b w (σ y)) := fun M σ ρ u w => by
@@ -498,6 +502,7 @@ end M3
 #print axioms M3.subs_sem
 #print axioms M3.twelve
 #print axioms M3.twelve_back
+#print axioms M3.subs_two_sem
 #print axioms M3.twelve_two
 #print axioms M3.subs_of_comp
 #print axioms M3.symm_of_comp
