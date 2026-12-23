@@ -111,6 +111,7 @@ jobs:
           python3 Research/M2/section_b_ledger.py "$RUNNER_TEMP/section-b.log" | diff -u Research/M2/section-b-ledger.csv -
           python3 Research/M2/section_b_ledger.py --by-number | diff -u Research/M2/section-b-citations.csv -
       - name: Check the unconditional ∗9·3 trace
+      - name: Check the ∗9·51 to ∗9·521 traces
         run: |
           set -o pipefail
           mkdir -p .lake/build/lib/lean/Research/M2
@@ -122,6 +123,12 @@ jobs:
             grep -Fx "'M2.SectionB.Star93.$decl' does not depend on any axioms" "$RUNNER_TEMP/star93.log"
           done
           ! grep -E "error|sorry" "$RUNNER_TEMP/star93.log"
+          lake env lean Research/M2/Star951.lean | tee "$RUNNER_TEMP/star951.log"
+          test "$(grep -c '^#print axioms' Research/M2/Star951.lean)" -eq 5
+          for decl in fv_of occurs_of elem_atoms routes51 routes52; do
+            grep -Fx "'M2.SectionB.Star951.$decl' does not depend on any axioms" "$RUNNER_TEMP/star951.log"
+          done
+          ! grep -E "error|sorry" "$RUNNER_TEMP/star951.log"
       - name: Verify detachment and reject a changed conclusion
         run: bash verify.sh
       - name: Check the unexpanded statements of ∗3·1 and ∗3·11
