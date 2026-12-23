@@ -107,6 +107,9 @@ jobs:
                       Scope95.selective_sum Scope95.sum_routes; do
             grep -Fx "'M2.SectionB.$decl' does not depend on any axioms" "$RUNNER_TEMP/section-b.log"
           done
+          # CL-018 ledger: regenerate from the source and this run's axiom lines.
+          python3 Research/M2/section_b_ledger.py "$RUNNER_TEMP/section-b.log" | diff -u Research/M2/section-b-ledger.csv -
+          python3 Research/M2/section_b_ledger.py --by-number | diff -u Research/M2/section-b-citations.csv -
       - name: Verify detachment and reject a changed conclusion
         run: bash verify.sh
       - name: Check the unexpanded statements of ∗3·1 and ∗3·11
