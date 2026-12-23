@@ -43,3 +43,6 @@ nothing.
    Of the 38 undetermined it found no proof for ∗4·86, ∗5·15, ∗5·35 and
    ∗5·501. `matrix_sat.py 6` then found six-valued matrices refuting those
    four, checked in `ContractionMatrix6.lean`.
+10. **Affine proofs (CL-104).** `emit_aseq.py STMTS NAMES OUT` writes cut-free
+   affine proofs as `ASeq` terms. `AffineFree.lean` is built from its output,
+   and Lean checks each proof through `ASeq.sound`.

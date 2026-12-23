@@ -64,8 +64,8 @@ proposition,lean_name,classification,evidence
 ∗2·81,Principia.PM_2_81,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_81
 ∗2·82,Principia.PM_2_82,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_82
 ∗2·83,Principia.PM_2_83,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_2_83
-∗2·85,Principia.PM_2_85,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗2·86,Principia.PM_2_86,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗2·85,Principia.PM_2_85,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_2_85; Principia.NoTaut.Affine.ASeq.sound
+∗2·86,Principia.PM_2_86,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_2_86; Principia.NoTaut.Affine.ASeq.sound
 ∗3·1,Principia.PM_3_1,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_3_1
 ∗3·11,Principia.PM_3_11,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_3_11
 ∗3·12,Principia.PM_3_12,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_3_12
@@ -89,27 +89,27 @@ proposition,lean_name,classification,evidence
 ∗3·43,Principia.PM_3_43,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_3_43
 ∗3·44,Principia.PM_3_44,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_3_44
 ∗3·45,Principia.PM_3_45,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_3_45
-∗3·47,Principia.PM_3_47,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗3·48,Principia.PM_3_48,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗3·47,Principia.PM_3_47,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_3_47; Principia.NoTaut.Affine.ASeq.sound
+∗3·48,Principia.PM_3_48,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_3_48; Principia.NoTaut.Affine.ASeq.sound
 ∗4·1,Principia.PM_4_1,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift2.D_PM_4_1
-∗4·11,Principia.PM_4_11,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗4·12,Principia.PM_4_12,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗4·11,Principia.PM_4_11,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_11; Principia.NoTaut.Affine.ASeq.sound
+∗4·12,Principia.PM_4_12,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_12; Principia.NoTaut.Affine.ASeq.sound
 ∗4·13,Principia.PM_4_13,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_13
-∗4·14,Principia.PM_4_14,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗4·15,Principia.PM_4_15,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗4·14,Principia.PM_4_14,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_14; Principia.NoTaut.Affine.ASeq.sound
+∗4·15,Principia.PM_4_15,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_15; Principia.NoTaut.Affine.ASeq.sound
 ∗4·2,Principia.PM_4_2,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_2
 ∗4·21,Principia.PM_4_21,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift2.D_PM_4_21
-∗4·22,Principia.PM_4_22,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗4·22,Principia.PM_4_22,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_22; Principia.NoTaut.Affine.ASeq.sound
 ∗4·24,Principia.PM_4_24,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_24
 ∗4·25,Principia.PM_4_25,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_25
 ∗4·3,Principia.PM_4_3,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift2.D_PM_4_3
 ∗4·31,Principia.PM_4_31,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_31
-∗4·32,Principia.PM_4_32,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗4·32,Principia.PM_4_32,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_32; Principia.NoTaut.Affine.ASeq.sound
 ∗4·33,Principia.PM_4_33,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_33
-∗4·36,Principia.PM_4_36,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗4·37,Principia.PM_4_37,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗4·38,Principia.PM_4_38,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗4·39,Principia.PM_4_39,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗4·36,Principia.PM_4_36,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_36; Principia.NoTaut.Affine.ASeq.sound
+∗4·37,Principia.PM_4_37,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_37; Principia.NoTaut.Affine.ASeq.sound
+∗4·38,Principia.PM_4_38,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_38; Principia.NoTaut.Affine.ASeq.sound
+∗4·39,Principia.PM_4_39,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_39; Principia.NoTaut.Affine.ASeq.sound
 ∗4·4,Principia.PM_4_4,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_4
 ∗4·41,Principia.PM_4_41,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_41
 ∗4·42,Principia.PM_4_42,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_42
@@ -118,25 +118,25 @@ proposition,lean_name,classification,evidence
 ∗4·45,Principia.PM_4_45,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_45
 ∗4·5,Principia.PM_4_5,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_5
 ∗4·51,Principia.PM_4_51,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_4_51
-∗4·52,Principia.PM_4_52,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗4·53,Principia.PM_4_53,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗4·54,Principia.PM_4_54,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗4·55,Principia.PM_4_55,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗4·56,Principia.PM_4_56,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗4·57,Principia.PM_4_57,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗4·52,Principia.PM_4_52,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_52; Principia.NoTaut.Affine.ASeq.sound
+∗4·53,Principia.PM_4_53,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_53; Principia.NoTaut.Affine.ASeq.sound
+∗4·54,Principia.PM_4_54,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_54; Principia.NoTaut.Affine.ASeq.sound
+∗4·55,Principia.PM_4_55,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_55; Principia.NoTaut.Affine.ASeq.sound
+∗4·56,Principia.PM_4_56,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_56; Principia.NoTaut.Affine.ASeq.sound
+∗4·57,Principia.PM_4_57,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_57; Principia.NoTaut.Affine.ASeq.sound
 ∗4·6,Principia.PM_4_6,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_6
-∗4·61,Principia.PM_4_61,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗4·61,Principia.PM_4_61,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_61; Principia.NoTaut.Affine.ASeq.sound
 ∗4·62,Principia.PM_4_62,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_62
 ∗4·63,Principia.PM_4_63,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_4_63
 ∗4·64,Principia.PM_4_64,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_64
-∗4·65,Principia.PM_4_65,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗4·65,Principia.PM_4_65,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_65; Principia.NoTaut.Affine.ASeq.sound
 ∗4·66,Principia.PM_4_66,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift.D_PM_4_66
 ∗4·67,Principia.PM_4_67,"free of ∗1·2 (search derivation, second round)",Principia.NoTaut.Search2.free_4_67
 ∗4·7,Principia.PM_4_7,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_7
 ∗4·71,Principia.PM_4_71,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_71
 ∗4·72,Principia.PM_4_72,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_72
-∗4·73,Principia.PM_4_73,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗4·74,Principia.PM_4_74,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗4·73,Principia.PM_4_73,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_73; Principia.NoTaut.Affine.ASeq.sound
+∗4·74,Principia.PM_4_74,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_74; Principia.NoTaut.Affine.ASeq.sound
 ∗4·76,Principia.PM_4_76,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_76
 ∗4·77,Principia.PM_4_77,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_77
 ∗4·78,Principia.PM_4_78,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_78
@@ -145,22 +145,22 @@ proposition,lean_name,classification,evidence
 ∗4·81,Principia.PM_4_81,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_81
 ∗4·82,Principia.PM_4_82,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_82
 ∗4·83,Principia.PM_4_83,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_4_83
-∗4·84,Principia.PM_4_84,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗4·85,Principia.PM_4_85,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗4·84,Principia.PM_4_84,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_84; Principia.NoTaut.Affine.ASeq.sound
+∗4·85,Principia.PM_4_85,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_4_85; Principia.NoTaut.Affine.ASeq.sound
 ∗4·86,Principia.PM_4_86,needs ∗1·2 (six-valued matrix refutes it without ∗1·2; CL-104),Principia.NoTaut.M6.N1.needs_taut_4_86; Principia.NoTaut.M6.N1.derivable_4_86
 ∗4·87,Principia.PM_4_87,"free of ∗1·2 (printed proof, re-checked)",Principia.NoTaut.Lift2.D_PM_4_87
-∗5·1,Principia.PM_5_1,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗5·1,Principia.PM_5_1,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_1; Principia.NoTaut.Affine.ASeq.sound
 ∗5·11,Principia.PM_5_11,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_5_11
 ∗5·12,Principia.PM_5_12,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_5_12
 ∗5·13,Principia.PM_5_13,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_5_13
 ∗5·14,Principia.PM_5_14,free of ∗1·2 (search derivation),Principia.NoTaut.Search.free_5_14
 ∗5·15,Principia.PM_5_15,needs ∗1·2 (six-valued matrix refutes it without ∗1·2; CL-104),Principia.NoTaut.M6.N2.needs_taut_5_15; Principia.NoTaut.M6.N2.derivable_5_15
 ∗5·16,Principia.PM_5_16,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_16
-∗5·17,Principia.PM_5_17,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗5·17,Principia.PM_5_17,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_17; Principia.NoTaut.Affine.ASeq.sound
 ∗5·18,Principia.PM_5_18,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_18
 ∗5·19,Principia.PM_5_19,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_19
-∗5·21,Principia.PM_5_21,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗5·22,Principia.PM_5_22,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗5·21,Principia.PM_5_21,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_21; Principia.NoTaut.Affine.ASeq.sound
+∗5·22,Principia.PM_5_22,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_22; Principia.NoTaut.Affine.ASeq.sound
 ∗5·23,Principia.PM_5_23,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_23
 ∗5·24,Principia.PM_5_24,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_24
 ∗5·25,Principia.PM_5_25,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_25
@@ -174,12 +174,12 @@ proposition,lean_name,classification,evidence
 ∗5·41,Principia.PM_5_41,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_41
 ∗5·42,Principia.PM_5_42,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_42
 ∗5·44,Principia.PM_5_44,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_44
-∗5·5,Principia.PM_5_5,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗5·5,Principia.PM_5_5,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_5; Principia.NoTaut.Affine.ASeq.sound
 ∗5·501,Principia.PM_5_501,needs ∗1·2 (six-valued matrix refutes it without ∗1·2; CL-104),Principia.NoTaut.M6.N4.needs_taut_5_501; Principia.NoTaut.M6.N4.derivable_5_501
 ∗5·53,Principia.PM_5_53,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_53
-∗5·54,Principia.PM_5_54,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗5·55,Principia.PM_5_55,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
-∗5·6,Principia.PM_5_6,undetermined,"no 3-, 4- or 5-valued matrix refutes it; no derivation without ∗1·2 found; affine multiplicative linear logic proof search finds a cut-free proof (untrusted, not a derivation in DerivesC; CL-104)"
+∗5·54,Principia.PM_5_54,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_54; Principia.NoTaut.Affine.ASeq.sound
+∗5·55,Principia.PM_5_55,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_55; Principia.NoTaut.Affine.ASeq.sound
+∗5·6,Principia.PM_5_6,free of ∗1·2 (cut-free affine proof; CL-104),Principia.NoTaut.Affine.free_5_6; Principia.NoTaut.Affine.ASeq.sound
 ∗5·61,Principia.PM_5_61,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_61
 ∗5·62,Principia.PM_5_62,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_62
 ∗5·63,Principia.PM_5_63,needs ∗1·2 (finite matrix refutes it without ∗1·2),Principia.NoTaut.M3.needs_taut_5_63
