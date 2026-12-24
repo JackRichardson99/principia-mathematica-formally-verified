@@ -9,8 +9,9 @@ import csv, glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIRS = [os.path.join(ROOT, "handover", d) for d in ("cc-065", "cc-090")]
 NAME = re.compile(r"[A-Za-z][\w'.]*")
-# keywords, Lean's own axioms, a file, and the variable for a set of axioms
-WORDS = {"sorry", "admit", "axiom", "propext", "Classical.choice", "Quot.sound", "SHA256SUMS", "Ax"}
+# keywords, Lean's own axioms, a file, the variable for a set of axioms, values of
+# `CompMode` and `RedMode`, a column of a table, words of Lean and Coq
+WORDS = {"off", "strict", "order", "letters", "expressions", "evidence_class", "Prop", "Admitted", "native_decide", "sorry", "admit", "axiom", "propext", "Classical.choice", "Quot.sound", "SHA256SUMS", "Ax"}
 
 
 def declared():

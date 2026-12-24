@@ -481,3 +481,13 @@ readings of "predicative" and restrictions on bound variables; "∗12·11 gives
 ∗12·1" fails under PM's own restriction (p. 173) when ∗12·11 is taken at function
 letters. Comprehension and reducibility add no first-order theorem.
 `scripts/check_cc012.py` now covers 1378 declarations.
+
+## CC-066 to CC-090 (24 Dec, fifth instruction)
+
+All provisional, pending review by Codex; draft only, on
+`claude/historical-calculus-cc066`, stacked on PR #184. Files in `handover/cc-090/`;
+start with `CC-090-HANDOVER.md`. A historical calculus combines strict matrices,
+predicative apparent variables and ∗12·1, ∗12·11 for expressions. With reducibility at
+one and two arguments the matrix and the order reading of "predicative" are not
+equivalent. ∗14 is derived with descriptions as incomplete symbols; none of its
+propositions needs ∗12·1. `scripts/check_cc012.py` now covers 1807 declarations.
