@@ -21,7 +21,8 @@ provisionally on Jack's instruction. No theorem below is a theorem about PM itse
 6. **The classes of ∗13 stand**: six, seven, twelve.
 7. **∗14:** a language of descriptions as incomplete symbols, with a correct elimination.
    All 47 propositions are derived. 25 need no axiom, 8 need ∗13·16, 12 ∗13·101, 2
-   ∗13·16 with the existence of a predicative function. **None needs ∗12·1.**
+   ∗13·16 with the existence of a predicative function. **None needs ∗12·1 itself**; but
+   ∗13·101, which the twelve need, is beyond comprehension too.
 8. **Functions of functions need not be extensional**: not derivable in any theory here.
 9. **`XTrace` and `GTrace`:** open still. A natural kind of separating model is excluded.
 

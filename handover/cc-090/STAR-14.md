@@ -59,6 +59,10 @@ the theory in question.
 | **∗13·16, and (∃ψ).ψ!b** (2) | ·17 ·171 |
 | ∗12·1 itself | none |
 
+∗13·101 is weaker than ∗12·1 (`subs_not_reducibility`) but not a theorem of A. So the
+twelve do depend on an assumption beyond comprehension, unless the condition is a
+matrix of lowest order.
+
 *Necessity.* For the second row `need_symm`: each gives ∗13·16 back. For ·122, ·15, ·203,
 ·242, ·25, ·32, ·331, ·332 `need_subs`: each gives ∗13·101 back, with ∗13·16. For ·123,
 ·124, ·26 and ·3 only sufficiency is shown; the first half of ·26 needs ∗13·16 only

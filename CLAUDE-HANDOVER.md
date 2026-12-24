@@ -489,5 +489,5 @@ All provisional, pending review by Codex; draft only, on
 start with `CC-090-HANDOVER.md`. A historical calculus combines strict matrices,
 predicative apparent variables and ∗12·1, ∗12·11 for expressions. With reducibility at
 one and two arguments the matrix and the order reading of "predicative" are not
-equivalent. ∗14 is derived with descriptions as incomplete symbols; none of its
-propositions needs ∗12·1. `scripts/check_cc012.py` now covers 1807 declarations.
+equivalent. ∗14 is derived with descriptions as incomplete symbols; ∗13·101, weaker
+than ∗12·1, is the most that any of its propositions needs. `scripts/check_cc012.py` now covers 1807 declarations.

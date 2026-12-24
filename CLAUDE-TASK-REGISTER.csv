@@ -273,7 +273,7 @@ CC-082,XV,Descriptions,Incomplete symbols; no operator,drafted,claude/historical
 CC-083,XV,Scope,Primary and secondary occurrence; nonexistence; nonuniqueness,drafted,claude/historical-calculus-cc066,Descriptions.lean,Review,
 CC-084,XV,Elimination,"Substitution, typing and truth",drafted,claude/historical-calculus-cc066,Descriptions.lean,Review,
 CC-085,XV,∗14 derivations,All 47; printed route for 13,drafted,claude/historical-calculus-cc066,Star14.lean; Star14Routes.lean,Printed routes for the rest,
-CC-086,XV,∗14 dependencies,None needs ∗12·1,drafted,claude/historical-calculus-cc066,Star14Strength.lean; handover/cc-090/STAR-14.md,"Necessity for ·123, ·124, ·26, ·3",
+CC-086,XV,∗14 dependencies,∗13·101 is the most any needs,drafted,claude/historical-calculus-cc066,Star14Strength.lean; handover/cc-090/STAR-14.md,"Necessity for ·123, ·124, ·26, ·3",
 CC-087,XV,M2 questions,Algebras with full quantifiers do not separate XTrace from GTrace,partial,claude/historical-calculus-cc066,MedialModels.lean; handover/cc-090/OPEN-MATHEMATICAL-QUESTIONS.md,All four open,
 CC-088,XV,Literature and other formalizations,Elkind and Naguib examined at source,partial,claude/historical-calculus-cc066,handover/cc-090/LITERATURE-COMPARISON.md,"Church, Landini, Mares, Peressini in full",
 CC-089,XV,Revised memoranda,Private; not in the repository,drafted,claude/historical-calculus-cc066,held privately,Review,
