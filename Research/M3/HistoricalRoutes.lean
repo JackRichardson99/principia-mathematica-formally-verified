@@ -178,6 +178,21 @@ theorem star13_21_strict (hG : WFC G) (rich : Rich G) (pa : Predicative a) {f x 
     refine .ax (.inl (.mk (as := .cons a .nil) ⟨⟨predicativeA_wf _ (pa_one pa), Nat.lt_succ_self _⟩, ⟨_, .ap (.ap (.var hf) (.var hz)) (.idx rfl)⟩, ?_⟩ (pa_one pa) trivial))
     show max (max (look G f) (look G z)) (order a) ≤ max (order a) 0 + 1
     simp only [look, hf, hz]; show max (max (order a + 1) (order a)) (order a) ≤ _; omega
+/-- **∗13·21 and ∗13·22 give ∗13·101 back**, at a function letter of any order, for
+    any closed theory of the historical calculus (∗13·21 with ∗13·16). By CC-058
+    and the conservativity of the logic. -/
+theorem two_back {G : RCtx} {Ax : RF → Prop} {a b : RTy} {n x y v f : Nat} (hG : WFC G) (rich : Rich G) (cl : Closed Predicative G Ax) (pa : Predicative a) (pb : Predicative b)
+    (s : HSymm G Ax a) (hx : G x = some a) (hy : G y = some a) (hv : G v = some b) (hf : G f = some (one a n)) :
+    (HTrace G Ax (.iff (.all a (.all b (.imp (at2 a b x v) (.atom (app (free f) (bound 1)))))) (.atom (app (free f) (free x)))) →
+      HTrace G Ax (.imp (ident' a x y) (.imp (.atom (app (free f) (free x))) (.atom (app (free f) (free y)))))) ∧
+    (HTrace G Ax (.iff (.ex a (.ex b (.conj (at2 a b y v) (.atom (app (free f) (bound 1)))))) (.atom (app (free f) (free y)))) →
+      HTrace G Ax (.imp (ident' a x y) (.imp (.atom (app (free f) (free x))) (.atom (app (free f) (free y)))))) := by
+  have b0 : PBound (.imp (ident' a x y) (.imp (.atom (app (free f) (free x))) (.atom (app (free f) (free y))))) := ⟨pb_ident pa _ _, trivial, trivial⟩
+  have sb := rich _ (predicative_wf _ (pred_one pb))
+  constructor <;> intro d <;> refine to_h rich cl hG ?_ b0
+  · exact subst_of_21 (predicative_wf _ pa) (predicative_wf _ pb) sb hf hx hy hv (of_h (s hx hy)) (of_h d)
+  · exact subst_of_22 (predicative_wf _ pa) (predicative_wf _ pb) sb hf hx hy hv (of_h d)
+
 end M3
 
 #print axioms M3.ok_body
@@ -191,3 +206,4 @@ end M3
 #print axioms M3.printed_22
 #print axioms M3.inner_steps
 #print axioms M3.star13_21_strict
+#print axioms M3.two_back
