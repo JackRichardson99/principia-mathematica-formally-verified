@@ -380,7 +380,9 @@ end M3
 #print axioms M3.fresh_list
 #print axioms M3.fresh_below
 #print axioms M3.misses_one
+#print axioms M3.psi_small
 #print axioms M3.psi_admitted
+#print axioms M3.initial_small
 #print axioms M3.initial_admitted
 #print axioms M3.even_refused
 #print axioms M3.proj_typed
