@@ -69,7 +69,7 @@ theorem need_subs (s : HSymm G Ax a) {p : RF} (hp : QTyped Predicative G (rpush 
     (DThm G Ax (.iff (.E a (.base (.conj p (eqz a x)))) (.base (.conj (.ex a (.conj p (eqz a x))) (uniq a (.conj p (eqz a x)))))) → HTrace G Ax (sub101 a p x y)) ∧
     (DThm G Ax (.imp (.base (isN a (eqz a y) y)) (.iff (.base (rat y p)) (.scope a (.base (eqz a y)) (.base p)))) → HTrace G Ax (sub101 a p x y)) ∧
     (DThm G Ax (.imp (.E a (.base (eqz a x))) (.iff (.base (.all a (.imp (eqz a x) p))) (.scope a (.base (eqz a x)) (.base p)))) → HTrace G Ax (sub101 a p x y)) ∧
-    (DThm G Ax (.imp (.E a (.base (eqz a y))) (.iff (.scope a (.base (eqz a y)) (.neg (.base p))) (.neg (.scope a (.base (eqz a y)) (.base p))))) → HTrace G Ax (sub101 a p x y)) ∧
+    (DThm G Ax (.iff (.E a (.base (eqz a y))) (.iff (.scope a (.base (eqz a y)) (.neg (.base p))) (.neg (.scope a (.base (eqz a y)) (.base p))))) → HTrace G Ax (sub101 a p x y)) ∧
     (DThm G Ax (.imp (.E a (.base (eqz a y))) (.iff (.scope a (.base (eqz a y)) (.imp (.base p) (.base (rshift (.neg (ident' a x x)))))) (.imp (.scope a (.base (eqz a y)) (.base p)) (.base (.neg (ident' a x x)))))) → HTrace G Ax (sub101 a p x y)) ∧
     (DThm G Ax (.imp (.E a (.base (eqz a y))) (.iff (.scope a (.base (eqz a y)) (.iff (.base (rshift (.neg (ident' a x x)))) (.base p))) (.iff (.base (.neg (ident' a x x))) (.scope a (.base (eqz a y)) (.base p))))) → HTrace G Ax (sub101 a p x y)) := by
   have o : DTyped G rnil (.base (sub101 a p x y)) := by typ
@@ -83,7 +83,7 @@ theorem need_subs (s : HSymm G Ax a) {p : RF} (hp : QTyped Predicative G (rpush 
     exact ((k _ y').2 (t (S x' y' h) ((k _ x').1 ⟨q, r _⟩))).1
   · exact (e fun _ _ => ⟨id, id⟩).2 ⟨_, x', fun z hz => ⟨fun k => t k (S x' y' h), fun k => t k h⟩, q⟩
   · exact (e ⟨_, x', fun _ _ => .rfl⟩).2 ⟨_, x', fun _ _ => .rfl, q⟩ _ y' (S x' y' h)
-  · refine Classical.byContradiction fun n => (e ⟨_, y', fun _ _ => .rfl⟩).1 ⟨_, y', fun _ _ => .rfl, n⟩ ?_
+  · refine Classical.byContradiction fun n => (e.1 ⟨_, y', fun _ _ => .rfl⟩).1 ⟨_, y', fun _ _ => .rfl, n⟩ ?_
     exact ⟨_, x', fun z hz => ⟨fun k => t k (S x' y' h), fun k => t k h⟩, q⟩
   · refine Classical.byContradiction fun n => (e ⟨_, y', fun _ _ => .rfl⟩).1 ⟨_, y', fun _ _ => .rfl, fun k => (n k).elim⟩ ?_ (r _)
     exact ⟨_, x', fun z hz => ⟨fun k => t k (S x' y' h), fun k => t k h⟩, q⟩

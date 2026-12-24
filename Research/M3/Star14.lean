@@ -344,8 +344,10 @@ theorem star14_26 (hφ : QTyped Predicative G (rpush a rnil) φ) (hψ : QTyped P
   have S := fun {u w} => @symm_sem G Ax a M rich pa s v σ m ρ u w
   have R := fun {u w} => @subs_sem G Ax a M rich pa _ sψ v σ m ρ u w
   sem; grind
-/-- ∗14·32: under existence the two readings of "∼χ(ιx)(φx)" agree. -/
-theorem star14_32 (hφ : QTyped Predicative G (rpush a rnil) φ) (hχ : QTyped Predicative G (rpush a rnil) χ) (sχ : HSubs G Ax a χ) : DThm G Ax (.imp (.E a (.base φ)) (.iff (.scope a (.base φ) (.neg (.base χ))) (.neg (.scope a (.base φ) (.base χ))))) := by
+/-- ∗14·32, as printed an equivalence: the two readings of "∼χ(ιx)(φx)" agree
+    *exactly* when there is such a term. If there is none, the first is false and the
+    second true. -/
+theorem star14_32 (hφ : QTyped Predicative G (rpush a rnil) φ) (hχ : QTyped Predicative G (rpush a rnil) χ) (sχ : HSubs G Ax a χ) : DThm G Ax (.iff (.E a (.base φ)) (.iff (.scope a (.base φ) (.neg (.base χ))) (.neg (.scope a (.base φ) (.base χ))))) := by
   refine d_valid rich cl (by typ) fun M v σ m ρ => ?_
   have t := @same_trans a M; have r := @same_refl a M
   have S := fun {u w} => @symm_sem G Ax a M rich pa s v σ m ρ u w
