@@ -63,4 +63,26 @@ The reconstruction, x = b after φ and x = c after ψ, is unaffected: the statem
 
 p. 184 of any first-edition Volume I other than the Michigan copy, last line of the demonstration of ∗14·111.
 
+## 4. Further places read for CC-127 and CC-128
+
+Read by Claude only, on the Commons scan, at 1280 pixels' width; the citations of ∗20·703 also at 1920. In every place
+below the page agrees with the Project Gutenberg transcription. Agreement is with the print; it does not say that a
+citation suffices for its step.
+
+| Page (leaf) | Place | Printed |
+|---|---|---|
+| 204 (226) | ∗20·41 | [∗20·4·151] |
+| 204 | ∗20·51, Dem. | ∗20·5·3; [∗10·11]; [∗14·17] |
+| 204 | ∗20·52, Dem. | ∗20·51.∗10·11·281; (1).∗14·204 |
+| 205 (227) | ∗20·56 | [∗20·55.∗14·21] |
+| 207 (229) | ∗20·633 | wording as transcribed |
+| 208 (230) | ∗20·701 | statement; [The proof proceeds as in ∗20·112, using ∗12·11 instead of ∗12·1.] |
+| 208 | ∗20·702 | statement; [Proof as in ∗20·701.] |
+| 208 | ∗20·703, Dem. | ∗10·311 at the start; (1).∗11·11·3·341; [∗20·1.∗10·35]; (2).∗10·11·**281** before line (3); (3).∗12·11 |
+| 215 (237) | ∗21·41 | [∗21·4·151] |
+| 215 | ∗21·56 | [∗21·55.∗14·21] |
+| 216 (238) | ∗21·633 | [Proof as in ∗20·633] |
+| 216 | ∗21·701 | f(R, x) .≡. g!(R, x); [Proof as in ∗20·701] |
+| 216 | ∗21·703, ·704, ·705 | f and g! have the same order: (R, S), (R, α), (α, R); [Proof as in ∗20·703] for all three |
+
 No Lean file is changed.
