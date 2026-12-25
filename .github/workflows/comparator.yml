@@ -2035,8 +2035,8 @@ jobs:
         run: python3 scripts/reducibility_dependencies.py --check
       - name: Check the regression controls of the ramified calculus (CC-043, CC-065, CC-090, CC-120)
         run: python3 scripts/ramified_regression.py
-      - name: Check the Lean names cited in the handovers (CC-065, CC-090, CC-120)
+      - name: Check the Lean names cited in the handovers (CC-065, CC-090, CC-120, CC-116)
         run: python3 scripts/check_handover_names.py
       - name: Check the handover file hashes
         run: |
-          for d in cc-012 cc-027 cc-044 cc-065 cc-090 cc-120; do (cd "handover/$d" && sha256sum --quiet -c SHA256SUMS); done
+          for d in cc-012 cc-027 cc-044 cc-065 cc-090 cc-120 cc-116; do (cd "handover/$d" && sha256sum --quiet -c SHA256SUMS); done
