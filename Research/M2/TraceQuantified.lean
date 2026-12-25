@@ -1,4 +1,5 @@
 import Research.M2.Trace931
+import Research.M2.Star9Quantified
 
 /-
 CC-123 · ∗9·2 to ∗9·521 in the original calculus `Trace` at quantified matrices.
@@ -97,7 +98,6 @@ theorem ASteps.ready (s : ASteps u v) (h : Ready G u) : Ready G v := by
   | refl => exact h
   | step e _ ih => exact ih (step_ready e h.1 h.2)
 
-theorem good_neg' (h : Good a) : Good (.neg a) := ⟨h.adm, h.nonvac, h.ind⟩
 /-- Every admissible formula with a quantifier begins with one, after steps that `Trace` has. -/
 theorem first (p : F) (g : Good p) (h : 0 < qc p) : ∃ q w, ASteps p (.bind q .ind w) ∧ Good (.bind q .ind w) ∧ qc w + 1 = qc p := by
   induction p with
@@ -488,4 +488,72 @@ include hR in
 theorem trace_9521 : Tr G (((ex u) ⇒ p) ⇒ (((ex u) ∨' r) ⇒ (p ∨' r))) := t_sum3 sup (.bind exist hu ou) hP hR
 end
 end
+/-- **The instance of ∗9·21 studied in `Obstruction921.lean`** is a theorem of `Trace`. Its
+    prenex forms there are not reached by the scope definitions alone; ∗9·1 is needed. -/
+theorem mono_traced : Tr Obs.ctxO Obs.mono :=
+  trace_921 (u := Obs.u) (v := Obs.v) supplyO ⟨by unfold BodyAt; rd, by exact goodB_ok rfl⟩ ⟨by unfold BodyAt; rd, by exact goodB_ok rfl⟩ (usesB_ok rfl) (usesB_ok rfl)
+/-- The statements are not vacuous: φ(x) = (∃z).A(x, z) for ∗9·21, ∗9·22, ∗9·25. -/
+theorem trace_example : Tr Obs.ctxO (every (S9Q.Uq ⇒ S9Q.Uq) ⇒ every S9Q.Uq ⇒ every S9Q.Uq) ∧
+    Tr Obs.ctxO (every (S9Q.Uq ⇒ S9Q.Uq) ⇒ ex S9Q.Uq ⇒ ex S9Q.Uq) ∧ Tr Obs.ctxO (every S9Q.Uq ⇒ every S9Q.Uq) :=
+  have o : GenX.Uses 0 S9Q.Uq := usesB_ok rfl
+  ⟨trace_921 supplyO S9Q.Uq_body S9Q.Uq_body o o, trace_922 supplyO S9Q.Uq_body S9Q.Uq_body o o, trace_923 supplyO S9Q.Uq_body o⟩
 end M2.SectionB.TRules
+
+#print axioms M2.SectionB.TRules.core
+#print axioms M2.SectionB.TRules.trace_921
+#print axioms M2.SectionB.TRules.core'
+#print axioms M2.SectionB.TRules.trace_922
+#print axioms M2.SectionB.TRules.ASteps.trans
+#print axioms M2.SectionB.TRules.ASteps.map
+#print axioms M2.SectionB.TRules.ASteps.fold
+#print axioms M2.SectionB.TRules.ASteps.ready
+#print axioms M2.SectionB.TRules.first
+#print axioms M2.SectionB.TRules.Hole.step
+#print axioms M2.SectionB.TRules.Hole.pull
+#print axioms M2.SectionB.TRules.Hole.at_up
+#print axioms M2.SectionB.TRules.Hole.body_up
+#print axioms M2.SectionB.TRules.Hole.uses_up
+#print axioms M2.SectionB.TRules.Hole.occ_up
+#print axioms M2.SectionB.TRules.Hole.put_pf
+#print axioms M2.SectionB.TRules.Hole.gen_in
+#print axioms M2.SectionB.TRules.Hole.exi_in
+#print axioms M2.SectionB.TRules.fine_first
+#print axioms M2.SectionB.TRules.single
+#print axioms M2.SectionB.TRules.pair
+#print axioms M2.SectionB.TRules.trace_id
+#print axioms M2.SectionB.TRules.trace_92
+#print axioms M2.SectionB.TRules.t_addB
+#print axioms M2.SectionB.TRules.t_Badd
+#print axioms M2.SectionB.TRules.t_perm1
+#print axioms M2.SectionB.TRules.t_perm2
+#print axioms M2.SectionB.TRules.t_assoc1
+#print axioms M2.SectionB.TRules.t_assoc2
+#print axioms M2.SectionB.TRules.t_assoc3
+#print axioms M2.SectionB.TRules.t_sum1
+#print axioms M2.SectionB.TRules.t_sum2
+#print axioms M2.SectionB.TRules.t_sum3
+#print axioms M2.SectionB.TRules.trace_923
+#print axioms M2.SectionB.TRules.trace_924
+#print axioms M2.SectionB.TRules.trace_925
+#print axioms M2.SectionB.TRules.trace_932
+#print axioms M2.SectionB.TRules.trace_933
+#print axioms M2.SectionB.TRules.trace_934
+#print axioms M2.SectionB.TRules.trace_935
+#print axioms M2.SectionB.TRules.trace_936
+#print axioms M2.SectionB.TRules.trace_9361
+#print axioms M2.SectionB.TRules.trace_937
+#print axioms M2.SectionB.TRules.trace_9371
+#print axioms M2.SectionB.TRules.trace_94
+#print axioms M2.SectionB.TRules.trace_9401
+#print axioms M2.SectionB.TRules.trace_941
+#print axioms M2.SectionB.TRules.trace_9411
+#print axioms M2.SectionB.TRules.trace_942
+#print axioms M2.SectionB.TRules.trace_9421
+#print axioms M2.SectionB.TRules.trace_95
+#print axioms M2.SectionB.TRules.trace_9501
+#print axioms M2.SectionB.TRules.trace_951
+#print axioms M2.SectionB.TRules.trace_9511
+#print axioms M2.SectionB.TRules.trace_952
+#print axioms M2.SectionB.TRules.trace_9521
+#print axioms M2.SectionB.TRules.mono_traced
+#print axioms M2.SectionB.TRules.trace_example

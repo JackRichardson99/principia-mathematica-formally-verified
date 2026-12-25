@@ -56,10 +56,6 @@ theorem kalmar {h : Formula} (b : Nat → Bool) : ∀ p : Formula, (∀ k, k < t
       · exact link c (.add p q)
     · exact link a (Principia.PM_2_2 p q)
 
-/-- The first k signed letters imply p. -/
-def given (b : Nat → Bool) (p : Formula) : Nat → Formula
-  | 0 => p
-  | k+1 => Principia.imp (sgn (b k) (.var k)) (given b p k)
 /-- The same signed letters as one hypothesis. -/
 def hyp (b : Nat → Bool) : Nat → Formula
   | 0 => Principia.imp (.var 0) (.var 0)
@@ -203,3 +199,34 @@ theorem mono_all (hz : G z = some .ind) (fa : ¬ Occurs z a) (fb : ¬ Occurs z b
   show Tr G (disj (.neg (at' z a)) (at' z (shift (at' z b))))
   rw [show at' z (shift (at' z b)) = at' z b from open_shift _ _]; exact h
 end M2.SectionB.TRules
+
+#print axioms M2.SectionB.TRules.link
+#print axioms M2.SectionB.TRules.link2
+#print axioms M2.SectionB.TRules.kalmar
+#print axioms M2.SectionB.TRules.hyp_has
+#print axioms M2.SectionB.TRules.hyp_congr
+#print axioms M2.SectionB.TRules.unhyp
+#print axioms M2.SectionB.TRules.derives_complete
+#print axioms M2.SectionB.TRules.PF.neg
+#print axioms M2.SectionB.TRules.PF.disj
+#print axioms M2.SectionB.TRules.pick_ok
+#print axioms M2.SectionB.TRules.tr_pf
+#print axioms M2.SectionB.TRules.ptaut
+#print axioms M2.SectionB.TRules.gen
+#print axioms M2.SectionB.TRules.exi
+#print axioms M2.SectionB.TRules.exi2
+#print axioms M2.SectionB.TRules.open_ins
+#print axioms M2.SectionB.TRules.open_sh
+#print axioms M2.SectionB.TRules.occ_sh
+#print axioms M2.SectionB.TRules.occ_ins
+#print axioms M2.SectionB.TRules.uses_sh
+#print axioms M2.SectionB.TRules.neg_all
+#print axioms M2.SectionB.TRules.neg_ex
+#print axioms M2.SectionB.TRules.all_ex
+#print axioms M2.SectionB.TRules.ex_all
+#print axioms M2.SectionB.TRules.all_all
+#print axioms M2.SectionB.TRules.ex_ex
+#print axioms M2.SectionB.TRules.all_p
+#print axioms M2.SectionB.TRules.p_all
+#print axioms M2.SectionB.TRules.mono_ex
+#print axioms M2.SectionB.TRules.mono_all

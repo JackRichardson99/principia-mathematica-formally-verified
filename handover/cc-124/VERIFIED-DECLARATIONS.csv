@@ -1,0 +1,132 @@
+declaration,file,axioms,assignment
+M2.SectionB.TRules.link,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.link2,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.kalmar,Research/M2/TraceRules.lean,propext,CC-121
+M2.SectionB.TRules.hyp_has,Research/M2/TraceRules.lean,"propext, Quot.sound",CC-121
+M2.SectionB.TRules.hyp_congr,Research/M2/TraceRules.lean,"propext, Quot.sound",CC-121
+M2.SectionB.TRules.unhyp,Research/M2/TraceRules.lean,"propext, Quot.sound",CC-121
+M2.SectionB.TRules.derives_complete,Research/M2/TraceRules.lean,"propext, Quot.sound",CC-121
+M2.SectionB.TRules.PF.neg,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.PF.disj,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.pick_ok,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.tr_pf,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.ptaut,Research/M2/TraceRules.lean,"propext, Quot.sound",CC-121
+M2.SectionB.TRules.gen,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.exi,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.exi2,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.open_ins,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.open_sh,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.occ_sh,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.occ_ins,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.uses_sh,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.neg_all,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.neg_ex,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.all_ex,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.ex_all,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.all_all,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.ex_ex,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.all_p,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.p_all,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.mono_ex,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.mono_all,Research/M2/TraceRules.lean,none,CC-121
+M2.SectionB.TRules.body2,Research/M2/Trace931.lean,none,CC-122
+M2.SectionB.TRules.body2',Research/M2/Trace931.lean,none,CC-122
+M2.SectionB.TRules.at_below,Research/M2/Trace931.lean,none,CC-122
+M2.SectionB.TRules.at_none,Research/M2/Trace931.lean,none,CC-122
+M2.SectionB.TRules.pf_at,Research/M2/Trace931.lean,none,CC-122
+M2.SectionB.TRules.plain_sh,Research/M2/Trace931.lean,none,CC-122
+M2.SectionB.TRules.reorder,Research/M2/Trace931.lean,"propext, Quot.sound",CC-122
+M2.SectionB.TRules.trace_931,Research/M2/Trace931.lean,"propext, Quot.sound",CC-122
+M2.SectionB.TRules.core,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.trace_921,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.core',Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.trace_922,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.ASteps.trans,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.ASteps.map,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.ASteps.fold,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.ASteps.ready,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.first,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.Hole.step,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.Hole.pull,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.Hole.at_up,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.Hole.body_up,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.Hole.uses_up,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.Hole.occ_up,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.Hole.put_pf,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.Hole.gen_in,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.Hole.exi_in,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.fine_first,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.single,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.pair,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_id,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_92,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.t_addB,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.t_Badd,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.t_perm1,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.t_perm2,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.t_assoc1,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.t_assoc2,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.t_assoc3,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.t_sum1,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.t_sum2,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.t_sum3,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_923,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_924,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_925,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_932,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_933,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_934,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_935,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_936,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_9361,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_937,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_9371,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_94,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_9401,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_941,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_9411,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_942,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_9421,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_95,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_9501,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_951,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_9511,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_952,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.trace_9521,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M2.SectionB.TRules.mono_traced,Research/M2/TraceQuantified.lean,none,CC-123
+M2.SectionB.TRules.trace_example,Research/M2/TraceQuantified.lean,"propext, Quot.sound",CC-123
+M3.InM2.El.neg,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.Log.syl,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.Log.comm,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.Log.weak,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.Log.id,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.Log.post,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.Log.mono_disj,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.Log.both,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.Log.of,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.Log.under,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.dupD,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.hypD,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.Cases.under,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.unfold_ex,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.unfold_ex',Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.drink_all,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.drink_ex,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.estep_apply,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.esteps_apply,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.esteps_body,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.esteps_qc,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.foldX,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.steps_to,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.body_in,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.sep,Research/M3/CaseRule.lean,"propext, Quot.sound",CC-124
+M3.InM2.sep_two,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.act_same,Research/M3/CaseRule.lean,Quot.sound,CC-124
+M3.InM2.apply_same,Research/M3/CaseRule.lean,Quot.sound,CC-124
+M3.InM2.idle_same,Research/M3/CaseRule.lean,Quot.sound,CC-124
+M3.InM2.two_of_cases,Research/M3/CaseRule.lean,"propext, Classical.choice, Quot.sound",CC-124
+M3.InM2.taut_of_cases,Research/M3/CaseRule.lean,"propext, Classical.choice, Quot.sound",CC-124
+M3.InM2.cases_of_taut,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.known_of_taut,Research/M3/CaseRule.lean,none,CC-124
+M3.InM2.cases_of_known,Research/M3/CaseRule.lean,"propext, Quot.sound",CC-124
+M3.InM2.case_forms,Research/M3/CaseRule.lean,"propext, Classical.choice, Quot.sound",CC-124

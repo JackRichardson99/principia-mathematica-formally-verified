@@ -170,4 +170,12 @@ theorem trace_931 : Tr G (disj (ex U) (ex U) ⇒ ex U) := by
       (.disj (.neg (.disj (.var 2) (.neg (.var 1)))) (.disj (.neg (.disj (.var 0) (.var 1))) (.var 2)))) (by table)
 end
 end M2.SectionB.TRules
+
+#print axioms M2.SectionB.TRules.body2
+#print axioms M2.SectionB.TRules.body2'
+#print axioms M2.SectionB.TRules.at_below
+#print axioms M2.SectionB.TRules.at_none
+#print axioms M2.SectionB.TRules.pf_at
+#print axioms M2.SectionB.TRules.plain_sh
+#print axioms M2.SectionB.TRules.reorder
 #print axioms M2.SectionB.TRules.trace_931
