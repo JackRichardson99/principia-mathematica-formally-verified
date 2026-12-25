@@ -36,6 +36,7 @@ CALCULI = {
     "M2.SectionB.Quant.Kit": ("ext", "any calculus with the rules of XTrace: XTrace, GTrace, TTrace"),
     "M2.SectionB.G911X.GTrace": ("ext", "XTrace with ∗9·11 at every matrix"),
     "M2.SectionB.TermSpec.TTrace": ("ext", "GTrace with ∗9·1 at compound terms"),
+    "M2.SectionB.Hist.HTrace": ("hist", "∗9 with the matrices of ∗9·1 as a parameter: Hist (elementary only), Stage, HistX"),
     "M3.HTrace": ("recon", "ramified; apparent variables predicative (p. 173)"),
     "M3.QTrace": ("recon", "HTrace with the set of types of apparent variables as a parameter"),
     "M3.RTrace": ("ext", "ramified; apparent variables of every order (register A30)"),
@@ -426,6 +427,57 @@ def readings(root):
                     yield ("reading", r["number"], f"∗{m[1]}·{k}", path.split("/")[1], "", "", how, r[col])
 
 
+# What the restricted calculus of CC-129 does not prove. The table of CC-134 says it; the
+# statement of the Lean theorem it names must say the same.
+RESTRICTED = "handover/cc-135/STAR-9-10-11-DEPENDENCIES.csv"
+VERDICTS = {  # words of the table -> (verdict, what the statement must mention, what it must not)
+    "no": ("in Hist", {"Hist"}, {"Not", "Stage", "HistX"}),
+    "yes; at (∃y).elementary suffices": ("∗9·1 at (∃y).elementary", {"Not", "Hist", "Stage"}, {"HistX"}),
+    "yes; at (∃y).elementary does not suffice": ("∗9·1 at further quantified matrices", {"Not", "Stage"}, {"Hist", "HistX"})}
+OUTSIDE = ("9.21", "9.22", "9.3", "9.31")       # the propositions of ∗9 that are not in Hist
+
+
+def says(L, d):
+    """The calculi of CC-129, and negation, in the statement of d as written."""
+    return {k if isinstance(k, str) else k[0].split(".")[-1] for k in L.info[d]["ty"]} & {"Not", "Hist", "Stage", "HistX"}
+
+
+def printed_routes(rows):
+    """number -> which of OUTSIDE its printed proof goes back to, itself included.
+    Second demonstrations are left out: in ∗10 they belong to the alternative method. So are names such as *Syll*."""
+    g = defaultdict(set)
+    for r in rows:
+        if r["place"] in ("demonstration", "definition") and "." in r["citation"]:
+            g[r["entry"]].add(r["citation"])
+    def back(n):
+        seen, todo = {n}, [n]
+        while todo:
+            new = g[todo.pop()] - seen
+            seen |= new
+            todo += new
+        return seen & set(OUTSIDE)
+    return {n: back(n) for n in list(g)}
+
+
+def strength(root, L, reached):
+    """One row for each proposition of the table of CC-134, checked against Lean."""
+    out = []
+    for r in table(root, RESTRICTED):
+        if r["needs_generalized_9_1"] == "—":
+            continue
+        verdict, must, never = VERDICTS[r["needs_generalized_9_1"]]
+        names = re.split(r";\s*", r["lean_verdicts"])
+        d = L.only("M2.SectionB.Hist." + names[0])
+        if not must <= says(L, d) or never & says(L, d) or L.info[d]["kind"] != "theorem":
+            sys.exit(f"{r['entry']}: the table says {verdict}, {d[0]} says {sorted(says(L, d))}")
+        for x in names[1:]:                      # the other results named: they must exist
+            L.only("M2.SectionB.Hist." + x)
+        n = num(r["entry"])
+        out.append([r["entry"], verdict, d[0], {"yes": "yes", "no": "no"}.get(r["scope_definitions_alone_suffice"], ""),
+                    r["in_XTrace_at_quantified_letters"], " ".join(star(m) for m in sorted(reached.get(n.rstrip("ab"), ()), key=order)) or "none", r["printed_route_reaches"]])
+    return out
+
+
 # ---------------------------------------------------------------- the graph
 
 def build(root, raw):
@@ -564,6 +616,10 @@ def build(root, raw):
         status.append([star(n), star(c) if "." in c else c, r["place"], s])
 
     edges += readings(root)
+    reached = printed_routes(table(HERE, "printed-citations.csv"))
+    strong = strength(root, L, reached)
+    edges += [("strength", r[0].rstrip("ab"), r[1], "elementary letters", r[2], "", "not derivable in Hist: proved in Lean",
+               "wider scope definitions suffice instead" if r[3] == "yes" else "") for r in strong if r[1] != "in Hist"]
     nodes = []
     for n in sorted(E.kind, key=order):
         ds = E.results[n]
@@ -571,7 +627,7 @@ def build(root, raw):
         classes = {CALCULI[p][0] for p in calc}
         nodes.append([star(n), n.split(".")[0], E.kind[n], E.page.get(n, ""), E.route.get(n, ""), E.fidelity.get(n, ""), len(ds),
                       sum(v == "printed route" for v in ds.values()), " ".join(sorted(calc)), " ".join(sorted(classes))])
-    return L, E, ax, nodes, decls, edges, status, unknown
+    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached
 
 
 # ---------------------------------------------------------------- checks
@@ -619,7 +675,7 @@ def cross_check(root):
     return out
 
 
-def summary(root, nodes, decls, edges, status, checked, cross):
+def summary(root, nodes, decls, edges, status, checked, cross, strong, reached):
     """GRAPH.md. Every figure is counted from the tables."""
     secs = [str(x) for x in SECTIONS if any(r[1] == str(x) for r in nodes)]
     sec = lambda n: n[1:].split("·")[0]
@@ -699,6 +755,26 @@ def summary(root, nodes, decls, edges, status, checked, cross):
     for (i, what, cls), ns in sorted(ext.items(), key=lambda x: (-len(x[1]), x[0])):
         only = sum(all(i in uses[n, d] for d in byn[n]) for n in ns if byn[n])
         out.append(row([f"`{i}`", what, cls, len(ns), only]))
+    v = Counter((r[0][1:].split("·")[0], r[1]) for r in strong)
+    kinds = [x[0] for x in VERDICTS.values()]
+    down = [n for n in reached if reached[n] and n not in OUTSIDE]
+    ds = Counter(n.split(".")[0] for n in down)
+    un = [r[0] for r in strong if r[1] == "in Hist" and r[6] != "none"]
+    apart = [r[0] for r in strong if (r[5] == "none") != (r[6] == "none")]
+    out += ["", "## ∗9·1 for elementary functions only (CC-129 to CC-135)", "",
+            "`Hist` has ∗9·1 at elementary functions only. Each verdict is a Lean theorem about that calculus, for elementary letters,",
+            "and not about PM itself. It concerns ∗10 and ∗11 as derived from ∗9, not the alternative method of ∗10.", "",
+            row(["Section"] + kinds), "|---|---|---|---|"]
+    out += [row(["∗" + s] + [v[s, k] for k in kinds]) for s in ("9", "10", "11")]
+    out += [row(["all"] + [sum(v[s, k] for s in ("9", "10", "11")) for k in kinds]), "",
+            f"Printed proofs that go back to one of {', '.join(star(n) for n in OUTSIDE)}, none of which is in `Hist`: " +
+            ", ".join(f"∗{s} {ds[s]}" for s in sorted(ds, key=int)) + ".",
+            "Numbers cited in first demonstrations and definitions are followed; second demonstrations and names such as *Syll* are not.",
+            "From ∗12 on the counts say what the print goes back to. The Lean proofs there are in another object language and do not",
+            f"depend on these results. By CC-134, {len(un)} propositions are in `Hist` although their printed proof goes this way.", "",
+            f"The two readings of the printed routes differ at {len(apart)} numbers: {', '.join(apart) or 'none'}. CC-134 reads \"similar proof\" as",
+            "the citations of the proof it points to; the index of the transcription has only what is printed at the entry.",
+            "At ∗10·34, ·36 and ·37 PM print a second method inside the entry, which the index cannot tell apart and CC-134 leaves out."]
     out += ["", f"## Check of the hand-made citation tables", "",
             f"{len(cross)} rows of `citation-crosscheck.csv` differ from the transcription. Most add citations from comments,",
             "which the tables leave out on purpose. Rows where the table has a citation that the entry does not: " +
@@ -721,16 +797,17 @@ def main():
     p.add_argument("--out", type=Path, default=HERE)
     p.add_argument("--check", action="store_true")
     a = p.parse_args()
-    L, E, ax, nodes, decls, edges, status, unknown = build(a.root, a.raw)
+    L, E, ax, nodes, decls, edges, status, unknown, strong, reached = build(a.root, a.raw)
     checked = check_axioms(a.root, L, ax)
     files = {
         "nodes.csv": text(["number", "section", "kind", "page", "route_older_wording", "class_cc126", "lean_results", "printed_route_results", "calculi", "calculus_classes"], nodes),
         "declarations.csv": text(["number", "declaration", "module", "role", "kind", "calculi", "axioms", "proof_stops_at", "uses_numbers"], decls),
         "edges.csv": text(["layer", "source", "target", "role_or_place", "declaration", "through", "how", "note"], sorted(set(edges))),
         "citation-status.csv": text(["number", "citation", "place", "status"], status),
+        "restricted-star9.csv": text(["number", "verdict", "lean_theorem", "wider_scope_definitions_suffice", "at_quantified_letters", "printed_route_reaches", "printed_route_reaches_cc134"], strong),
         "citation-crosscheck.csv": text(["number", "table", "only_in_table", "only_in_transcription"], cross_check(a.root)),
     }
-    files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root))
+    files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached)
     print(f"{checked} axiom reports recomputed, all as recorded")
     print("calculi outside the classification (metatheory only):", " ".join(unknown))
     print("nodes", len(nodes), "| declarations", len(decls), "| edges", dict(Counter(e[0] for e in set(edges))))

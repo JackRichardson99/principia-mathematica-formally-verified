@@ -7,11 +7,12 @@ independently verified. Read `README.md` first: it says what each layer means an
 
 - base `803c297`: PR #186, claude/historical-classes-cc091
 - `0a7ae8a`: PR #191 on #187, readings (CC-125)
-- `01a4ce9`: PR #192 on #188, M2 questions (CC-121 to CC-124, CC-136, CC-137)
-- `e1a5444`: PR #193 on #189, routes of ∗20 and ∗21 and their classes (CC-112, CC-116, CC-126 to CC-128)
+- `ad5fc30`: PR #192 on #188, M2 questions (CC-121 to CC-124, CC-136, CC-137)
+- `af09d9c`: PR #193 on #189, routes of ∗20 and ∗21 and their classes (CC-112, CC-116, CC-126 to CC-128)
 - `a74fe86`: PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)
+- `da0372d`: PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)
 
-2729 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
+3219 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
 ## By section
 
@@ -195,6 +196,27 @@ no other Lean result avoids it.
 | `M2.SectionB.G911X.GTrace` | XTrace with ∗9·11 at every matrix | ext | 25 | 0 |
 | `M3.RTrace` | ramified; apparent variables of every order (register A30) | ext | 25 | 0 |
 | `M2.SectionB.Quant.Kit` | any calculus with the rules of XTrace: XTrace, GTrace, TTrace | ext | 11 | 0 |
+
+## ∗9·1 for elementary functions only (CC-129 to CC-135)
+
+`Hist` has ∗9·1 at elementary functions only. Each verdict is a Lean theorem about that calculus, for elementary letters,
+and not about PM itself. It concerns ∗10 and ∗11 as derived from ∗9, not the alternative method of ∗10.
+
+| Section | in Hist | ∗9·1 at (∃y).elementary | ∗9·1 at further quantified matrices |
+|---|---|---|---|
+| ∗9 | 25 | 3 | 1 |
+| ∗10 | 7 | 18 | 24 |
+| ∗11 | 0 | 4 | 48 |
+| all | 32 | 25 | 73 |
+
+Printed proofs that go back to one of ∗9·21, ∗9·22, ∗9·3, ∗9·31, none of which is in `Hist`: ∗9 9, ∗10 37, ∗11 48, ∗13 22, ∗14 42, ∗20 47, ∗21 40, ∗22 39.
+Numbers cited in first demonstrations and definitions are followed; second demonstrations and names such as *Syll* are not.
+From ∗12 on the counts say what the print goes back to. The Lean proofs there are in another object language and do not
+depend on these results. By CC-134, 25 propositions are in `Hist` although their printed proof goes this way.
+
+The two readings of the printed routes differ at 15 numbers: ∗9·33, ∗9·35, ∗9·361, ∗9·37, ∗9·371, ∗9·401, ∗9·41, ∗9·411, ∗9·42, ∗9·421, ∗9·511, ∗9·521, ∗10·34, ∗10·36, ∗10·37. CC-134 reads "similar proof" as
+the citations of the proof it points to; the index of the transcription has only what is printed at the entry.
+At ∗10·34, ·36 and ·37 PM print a second method inside the entry, which the index cannot tell apart and CC-134 leaves out.
 
 ## Check of the hand-made citation tables
 

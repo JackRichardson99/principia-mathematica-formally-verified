@@ -1,0 +1,131 @@
+number,verdict,lean_theorem,wider_scope_definitions_suffice,at_quantified_letters,printed_route_reaches,printed_route_reaches_cc134
+∗9·1,in Hist,M2.SectionB.Hist.t9_1,,yes,none,none
+∗9·2,in Hist,M2.SectionB.Hist.t9_2,,yes,none,none
+∗9·21,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t9_21,no,yes,∗9·21,∗9·21
+∗9·22,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t9_22,no,yes,∗9·22,∗9·22
+∗9·23,in Hist,M2.SectionB.Hist.t9_23,,yes,∗9·21,∗9·21
+∗9·24,in Hist,M2.SectionB.Hist.t9_24,,yes,∗9·22,∗9·22
+∗9·25,in Hist,M2.SectionB.Hist.t9_25,,yes,∗9·21,∗9·21
+∗9·3,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t9_3,no,open; GTrace,∗9·21 ∗9·3,"∗9·21, ∗9·3"
+∗9·31,∗9·1 at further quantified matrices,M2.SectionB.Hist.t9_31,yes,open; GTrace,∗9·31,∗9·31
+∗9·32,in Hist,M2.SectionB.Hist.t9_32,,yes,∗9·21,∗9·21
+∗9·33,in Hist,M2.SectionB.Hist.t9_33,,yes,none,∗9·21
+∗9·34,in Hist,M2.SectionB.Hist.t9_34,,yes,∗9·21,∗9·21
+∗9·35,in Hist,M2.SectionB.Hist.t9_35,,yes,none,∗9·21
+∗9·36,in Hist,M2.SectionB.Hist.t9_36,,yes,∗9·21,∗9·21
+∗9·361,in Hist,M2.SectionB.Hist.t9_361,,yes,none,∗9·21
+∗9·37,in Hist,M2.SectionB.Hist.t9_37,,yes,none,∗9·21
+∗9·371,in Hist,M2.SectionB.Hist.t9_371,,yes,none,∗9·21
+∗9·4,in Hist,M2.SectionB.Hist.t9_4,,yes,∗9·21,∗9·21
+∗9·401,in Hist,M2.SectionB.Hist.t9_401,,yes,none,∗9·21
+∗9·41,in Hist,M2.SectionB.Hist.t9_41,,yes,none,∗9·21
+∗9·411,in Hist,M2.SectionB.Hist.t9_411,,yes,none,∗9·21
+∗9·42,in Hist,M2.SectionB.Hist.t9_42,,yes,none,∗9·21
+∗9·421,in Hist,M2.SectionB.Hist.t9_421,,yes,none,∗9·21
+∗9·5,in Hist,M2.SectionB.Hist.t9_5,,yes,none,none
+∗9·501,in Hist,M2.SectionB.Hist.t9_501,,yes,none,none
+∗9·51,in Hist,M2.SectionB.Hist.t9_51,,yes,∗9·21,∗9·21
+∗9·511,in Hist,M2.SectionB.Hist.t9_511,,yes,none,∗9·21
+∗9·52,in Hist,M2.SectionB.Hist.t9_52,,yes,∗9·22,∗9·22
+∗9·521,in Hist,M2.SectionB.Hist.t9_521,,yes,none,∗9·22
+∗10·01,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_01,no,yes,none,none
+∗10·1,in Hist,M2.SectionB.Hist.t10_1,,yes,none,none
+∗10·12,in Hist,M2.SectionB.Hist.t10_12,,yes,∗9·21,∗9·21
+∗10·14,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_14,no,yes,none,none
+∗10·2,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_2,no,yes,∗9·21,∗9·21
+∗10·21,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_21,no,yes,∗9·21,∗9·21
+∗10·22,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_22,no,GTrace only,∗9·21,∗9·21
+∗10·23,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_23,no,yes,none,none
+∗10·24,in Hist,M2.SectionB.Hist.t10_24,,yes,none,none
+∗10·25,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_25,no,yes,none,none
+∗10·251,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_251,no,yes,none,none
+∗10·252,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_252,no,yes,none,none
+∗10·253,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_253,no,yes,none,none
+∗10·26,in Hist,M2.SectionB.Hist.t10_26,,yes,none,none
+∗10·27,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_27,no,yes,∗9·21,∗9·21
+∗10·271,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_271,no,GTrace only,∗9·21,∗9·21
+∗10·28,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_28,no,yes,∗9·21,∗9·21
+∗10·281,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_281,no,GTrace only,∗9·21,∗9·21
+∗10·29,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_29,no,GTrace only,∗9·21,∗9·21
+∗10·3,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_3,no,yes,∗9·21,∗9·21
+∗10·301,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_301,no,yes,∗9·21,∗9·21
+∗10·31,in Hist,M2.SectionB.Hist.t10_31,,yes,∗9·21,∗9·21
+∗10·311,in Hist,M2.SectionB.Hist.t10_311,,yes,∗9·21,∗9·21
+∗10·32,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_32,no,yes,∗9·21,∗9·21
+∗10·321,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_321,no,yes,∗9·21,∗9·21
+∗10·322,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_322,no,yes,∗9·21,∗9·21
+∗10·33,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_33,no,GTrace only,∗9·21,∗9·21
+∗10·34,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_34,no,yes,∗9·21,none
+∗10·35,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_35,no,yes,∗9·21,∗9·21
+∗10·36,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_36,no,yes,∗9·21,none
+∗10·37,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_37,no,yes,∗9·21,none
+∗10·39,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_39,no,yes,∗9·21,∗9·21
+∗10·4,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_4,no,yes,∗9·21,∗9·21
+∗10·41,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_41,no,yes,∗9·21,∗9·21
+∗10·411,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_411,no,yes,∗9·21,∗9·21
+∗10·412,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_412,no,yes,∗9·21,∗9·21
+∗10·413,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_413,no,yes,∗9·21,∗9·21
+∗10·414,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_414,no,GTrace only,∗9·21,∗9·21
+∗10·42,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_42,no,GTrace only,∗9·21,∗9·21
+∗10·43,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_43,no,GTrace only,none,none
+∗10·5,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_5,no,yes,∗9·21,∗9·21
+∗10·51,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_51,no,yes,∗9·21,∗9·21
+∗10·52,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_52,yes,yes,none,none
+∗10·53,in Hist,M2.SectionB.Hist.t10_53,,yes,∗9·21,∗9·21
+∗10·541,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_541,no,yes,∗9·21,∗9·21
+∗10·542,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_542,no,yes,∗9·21,∗9·21
+∗10·55,∗9·1 at further quantified matrices,M2.SectionB.Hist.t10_55,no,GTrace only,∗9·21,∗9·21
+∗10·56,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_56,no,yes,∗9·21,∗9·21
+∗10·57,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t10_57,no,GTrace only,∗9·21,∗9·21
+∗11·1,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t11_1,no,yes,none,none
+∗11·12,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_12,no,yes,∗9·21,∗9·21
+∗11·14,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_14,no,yes,none,none
+∗11·2,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_2,no,yes,∗9·21,∗9·21
+∗11·21,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_21,no,yes,∗9·21,∗9·21
+∗11·22,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_22,no,yes,∗9·21,∗9·21
+∗11·23,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_23,no,yes,∗9·21,∗9·21
+∗11·24,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_24,no,yes,∗9·21,∗9·21
+∗11·25,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_25,no,yes,∗9·21,∗9·21
+∗11·26,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t11_26,no,yes,∗9·21,∗9·21
+∗11·27,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_27,no,yes,∗9·21,∗9·21
+∗11·3,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_3,no,yes,∗9·21,∗9·21
+∗11·31,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_31,no,GTrace,∗9·21,∗9·21
+∗11·32,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_32,no,yes,∗9·21,∗9·21
+∗11·33,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_33,no,GTrace,∗9·21,∗9·21
+∗11·34,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_34,no,yes,∗9·21,∗9·21
+∗11·341,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_341,no,GTrace,∗9·21,∗9·21
+∗11·35,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_35,no,yes,∗9·21,∗9·21
+∗11·36,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t11_36,no,yes,none,none
+∗11·37,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_37,no,yes,∗9·21,∗9·21
+∗11·371,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_371,no,yes,∗9·21,∗9·21
+∗11·38,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_38,no,yes,∗9·21,∗9·21
+∗11·39,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_39,no,yes,∗9·21,∗9·21
+∗11·391,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_391,no,GTrace,∗9·21,∗9·21
+∗11·4,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_4,no,yes,∗9·21,∗9·21
+∗11·401,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_401,no,yes,∗9·21,∗9·21
+∗11·41,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_41,no,GTrace,∗9·21,∗9·21
+∗11·42,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_42,no,yes,∗9·21,∗9·21
+∗11·421,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_421,no,yes,∗9·21,∗9·21
+∗11·43,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_43,no,yes,∗9·21,∗9·21
+∗11·44,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_44,no,yes,∗9·21,∗9·21
+∗11·45,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_45,no,yes,∗9·21,∗9·21
+∗11·46,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_46,no,yes,∗9·21,∗9·21
+∗11·47,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_47,no,GTrace,∗9·21,∗9·21
+∗11·51,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_51,no,yes,∗9·21,∗9·21
+∗11·52,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_52,no,yes,∗9·21,∗9·21
+∗11·521,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_521,no,yes,∗9·21,∗9·21
+∗11·53,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_53,no,yes,∗9·21,∗9·21
+∗11·54,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_54,no,yes,∗9·21,∗9·21
+∗11·55,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_55,no,yes,∗9·21,∗9·21
+∗11·56,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_56,no,GTrace,∗9·21,∗9·21
+∗11·57,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_57,no,GTrace,∗9·21,∗9·21
+∗11·58,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_58,no,GTrace,∗9·21,∗9·21
+∗11·59,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_59,no,GTrace,∗9·21,∗9·21
+∗11·5a,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_5a,no,yes,∗9·21,∗9·21
+∗11·5b,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_5b,no,yes,∗9·21,∗9·21
+∗11·6,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_6,no,yes,∗9·21,∗9·21
+∗11·61,∗9·1 at (∃y).elementary,M2.SectionB.Hist.t11_61,no,yes,∗9·21,∗9·21
+∗11·62,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_62,no,yes,∗9·21,∗9·21
+∗11·63,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_63,no,yes,∗9·21,∗9·21
+∗11·7,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_7,no,GTrace,∗9·21,∗9·21
+∗11·71,∗9·1 at further quantified matrices,M2.SectionB.Hist.t11_71,no,GTrace,∗9·21,∗9·21

@@ -9,16 +9,20 @@
       "what": "PR #191 on #187, readings (CC-125)"
     },
     {
-      "commit": "01a4ce9dc12476c1c3a14500ec7d1b9ea73f993c",
+      "commit": "ad5fc30f52b0f3c40cc0beac605fefbc499ed37e",
       "what": "PR #192 on #188, M2 questions (CC-121 to CC-124, CC-136, CC-137)"
     },
     {
-      "commit": "e1a5444d99e72b148bff958ddc2e21e498f32e56",
+      "commit": "af09d9c079e39c804a50840a14bc42c939bdb2fd",
       "what": "PR #193 on #189, routes of ∗20 and ∗21 and their classes (CC-112, CC-116, CC-126 to CC-128)"
     },
     {
       "commit": "a74fe8680866942cef2ad82b946590a359e08d3b",
       "what": "PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)"
+    },
+    {
+      "commit": "da0372d9faa7e0805d0a9147eb4dad05983b2f09",
+      "what": "PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)"
     }
   ]
 }

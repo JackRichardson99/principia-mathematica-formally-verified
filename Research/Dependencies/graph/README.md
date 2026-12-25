@@ -6,7 +6,7 @@ the ∗22 pilot of PR #195. All 79 numbers of ∗22 are entries; 30 propositions
 
 `GRAPH.md` gives the figures. This file says what they mean.
 
-## 1. Five layers, never mixed
+## 1. Six layers, never mixed
 
 | `layer` in `edges.csv` | An edge from n says | Read from |
 |---|---|---|
@@ -15,8 +15,9 @@ the ∗22 pilot of PR #195. All 79 numbers of ∗22 are entries; 30 propositions
 | `reading` | in our reading, the printed proof of n uses this number and does not cite it | hand-made tables: `cc-126/ROUTE-CLASSES.csv`, `cc-142/STAR-22-INVENTORY.csv`. Only those 25 routes and ∗22 |
 | `assumption` | the *statement* of a result for n mentions a reconstruction assumption (`handover/cc-120/ASSUMPTION-REGISTER.csv`) or states a premiss | the compiled statement, definitions written out |
 | `extension` | a result for n is stated for a calculus, or with an assumption, that goes beyond the text | the same, with the table `CALCULI` in `build_graph.py` |
+| `strength` | n is not derivable in the calculus with ∗9·1 at elementary functions only, for elementary letters; the target says what ∗9·1 would have to allow. ∗9 to ∗11 only | `cc-135/STAR-9-10-11-DEPENDENCIES.csv`, checked against the statement of the Lean theorem it names |
 
-`citation-status.csv` sets `printed` and `lean` side by side. That is a comparison, not a fifth layer.
+`citation-status.csv` sets `printed` and `lean` side by side. That is a comparison, not a further layer.
 
 ## 2. How the Lean layer is read
 
@@ -45,7 +46,9 @@ the ∗22 pilot of PR #195. All 79 numbers of ∗22 are entries; 30 propositions
 4. M3 takes detachment and ∗1·2 to ∗1·6 as rules, and tautologies are proved in one step. A cited proposition of ∗2 to ∗5
    then has no trace: "propositional step, not under its number".
 5. The class `broad` for `Trace` says that the calculus *allows* ∗9·1 at a matrix with quantifiers. Which results use it
-   there is the subject of CC-134, not of this table.
+   there is the subject of CC-134: the layer `strength` and `restricted-star9.csv`. A verdict is about the calculus `Hist`
+   as defined in Lean. Whether `Hist` is what PM intend is a matter of reading: p. 134 states the convention that single letters are
+   elementary, p. 136 introduces ∗9·1 as the passage from elementary to first-order propositions, and line (3) of ∗9·21, p. 139, goes beyond both.
 6. The transcription is Project Gutenberg no. 78050, not page images. A family name such as *Transp* is kept as a
    name, with its members beside it; PM do not say which is meant. "Comment" takes in remarks on later sections.
 7. The premisses are those listed in `PREMISSES` and the register. A condition of another kind, such as a typing
@@ -61,6 +64,7 @@ the ∗22 pilot of PR #195. All 79 numbers of ∗22 are entries; 30 propositions
 | `printed_citations.py`, `printed-citations.csv` | index of the printed citations of ∗1 to ∗14 and ∗20 to ∗22 |
 | `build_graph.py` | builds the tables below, and runs the checks of §5 |
 | `nodes.csv`, `edges.csv`, `declarations.csv`, `citation-status.csv` | the graph |
+| `restricted-star9.csv` | one row for each of the 130 verdicts of CC-134, with the printed route followed twice |
 | `citation-crosscheck.csv` | where the hand-made citation tables differ from the transcription |
 | `GRAPH.md` | figures |
 
@@ -70,6 +74,7 @@ the ∗22 pilot of PR #195. All 79 numbers of ∗22 are entries; 30 propositions
   tests the extraction: one missed use of an axiom would show.
 - It stops if a declaration is an axiom, if a name in a table is not declared, and if a numbered result is stated for a
   calculus that is not classified.
+- It stops if a verdict of CC-134 and the statement of its Lean theorem disagree: which calculus is named, and whether it is denied.
 - `Tests/test_dependency_graph.py` has the negative controls.
 
 ## 6. Reproduction

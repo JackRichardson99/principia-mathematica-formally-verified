@@ -90,6 +90,26 @@ class LeanSide(unittest.TestCase):
                         bg.check_axioms(Path(t), L, L.axioms())
 
 
+    def test_a_wrong_verdict_is_refused(self):
+        """The table of CC-134 and the statement of its Lean theorem must agree."""
+        P = "M2.SectionB.Hist."
+        rows = [("M", "A", ""), C("D", "inductive"), C(P + "Hist", "def", "Nat"), C(P + "Stage", "def", "Nat"), ("X", "Not", "-"), ("X", "Nat", "-"),
+                C(P + "t9_1", "theorem", P + "Hist"), C(P + "t9_31", "theorem", f"Not {P}Stage")]
+        L = lean(rows, ["D"])
+        for name, words, good in (("t9_1", "no", True), ("t9_31", "yes; at (∃y).elementary does not suffice", True), ("t9_31", "no", False),
+                                  ("t9_1", "yes; at (∃y).elementary suffices", False)):
+            with tempfile.TemporaryDirectory() as t:
+                f = Path(t) / bg.RESTRICTED
+                f.parent.mkdir(parents=True)
+                f.write_text("entry,needs_generalized_9_1,scope_definitions_alone_suffice,in_XTrace_at_quantified_letters,printed_route_reaches,lean_verdicts\n"
+                             f"∗9·1,{words},—,yes,none,{name}\n", encoding="utf8")
+                if good:
+                    self.assertEqual(len(bg.strength(Path(t), L, {})), 1)
+                else:
+                    with self.assertRaises(SystemExit):
+                        bg.strength(Path(t), L, {})
+
+
 class Committed(unittest.TestCase):
     """The committed tables agree with one another."""
 
@@ -98,7 +118,7 @@ class Committed(unittest.TestCase):
         cls.t = {f: bg.table(GRAPH, f + ".csv") for f in ("nodes", "declarations", "edges", "citation-status", "printed-citations")}
 
     def test_layers(self):
-        self.assertEqual({e["layer"] for e in self.t["edges"]}, {"printed", "lean", "reading", "assumption", "extension"})
+        self.assertEqual({e["layer"] for e in self.t["edges"]}, {"printed", "lean", "reading", "assumption", "extension", "strength"})
 
     def test_ends_are_nodes(self):
         nodes = {n["number"] for n in self.t["nodes"]}
@@ -107,6 +127,11 @@ class Committed(unittest.TestCase):
                 self.assertIn(e["source"], nodes)
             if e["layer"] == "lean":
                 self.assertTrue(e["target"] in nodes, e)
+
+    def test_no_proof_is_claimed_for_an_underivable_proposition(self):
+        """An underivability result is in its own layer; it is never a Lean result for the number."""
+        self.assertFalse([d for d in self.t["declarations"] if d["declaration"].startswith("M2.SectionB.Hist.")])
+        self.assertEqual(sum(e["layer"] == "strength" for e in self.t["edges"]), 98)
 
     def test_lean_edges_repeat_the_declarations(self):
         a, b = defaultdict(set), {}
