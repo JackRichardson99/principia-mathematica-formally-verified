@@ -1,0 +1,19 @@
+declaration,file,axioms,assignment
+M3.InM2.law_of_cases,Research/M3/CaseRuleForms.lean,none,CC-136
+M3.InM2.cases_of_law,Research/M3/CaseRuleForms.lean,none,CC-136
+M3.InM2.join_of_cases,Research/M3/CaseRuleForms.lean,none,CC-136
+M3.InM2.cases_of_join,Research/M3/CaseRuleForms.lean,none,CC-136
+M3.InM2.known_of_mix,Research/M3/CaseRuleForms.lean,none,CC-136
+M3.InM2.mix_exists,Research/M3/CaseRuleForms.lean,"propext, Quot.sound",CC-136
+M3.InM2.case_law_forms,Research/M3/CaseRuleForms.lean,"propext, Classical.choice, Quot.sound",CC-136
+M2.SectionB.TRules.Mat.at,Research/M2/TracePerm.lean,none,CC-137
+M2.SectionB.TRules.swap_quant,Research/M2/TracePerm.lean,"propext, Quot.sound",CC-137
+M2.SectionB.TRules.p_ex,Research/M2/TracePerm.lean,none,CC-137
+M2.SectionB.TRules.perm_all_all,Research/M2/TracePerm.lean,"propext, Quot.sound",CC-137
+M2.SectionB.TRules.perm_ex_ex,Research/M2/TracePerm.lean,"propext, Quot.sound",CC-137
+M2.SectionB.TRules.d07_body,Research/M2/TracePerm.lean,none,CC-137
+M2.SectionB.TRules.d08_body,Research/M2/TracePerm.lean,none,CC-137
+M2.SectionB.TRules.perm_all_ex,Research/M2/TracePerm.lean,none,CC-137
+M2.SectionB.TRules.perm_ex_all,Research/M2/TracePerm.lean,none,CC-137
+M2.SectionB.TRules.trace_perm,Research/M2/TracePerm.lean,"propext, Quot.sound",CC-137
+M2.SectionB.TRules.perm_example,Research/M2/TracePerm.lean,"propext, Quot.sound",CC-137

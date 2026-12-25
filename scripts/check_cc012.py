@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Compile the modules of the CC programme and compare every axiom report with
-the records in handover/cc-012, cc-027, cc-044, cc-065, cc-090, cc-120 and cc-124 (exactly, in both directions).
+the records in handover/cc-012, cc-027, cc-044, cc-065, cc-090, cc-120, cc-124 and cc-137 (exactly, in both directions).
 
 Fails on an error, warning or sorry, on a theorem without a report, on a report
 that differs from the record, and on `axiom`, `sorry` or `admit` in a source.
@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "Research")
 OUT = os.path.join(ROOT, ".lake", "build", "lib", "lean", "Research")
-RECORDS = [os.path.join(ROOT, "handover", d, "VERIFIED-DECLARATIONS.csv") for d in ("cc-012", "cc-027", "cc-044", "cc-065", "cc-090", "cc-120", "cc-124")]
+RECORDS = [os.path.join(ROOT, "handover", d, "VERIFIED-DECLARATIONS.csv") for d in ("cc-012", "cc-027", "cc-044", "cc-065", "cc-090", "cc-120", "cc-124", "cc-137")]
 
 
 def imports(m):
