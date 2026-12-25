@@ -1,0 +1,77 @@
+use,declaration,module,constructor,function
+direct,M2.SectionB.Cons911.plain_conservative,Research.M2.Conservativity911,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.ContextMeta.TraceR.rename_local,Research.M2.ContextMeta,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.FSubst.subst_aux,Research.M2.FormulaSubst,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.G911S.GTraceS.toG,Research.M2.Generalized911Soundness,M2.SectionB.G911X.GTrace.g911,any admissible function
+direct,M2.SectionB.G911S.instM_derived,Research.M2.Generalized911Soundness,M2.SectionB.G911S.GTraceS.g911,any admissible function
+direct,M2.SectionB.G911S.instN_derived,Research.M2.Generalized911Soundness,M2.SectionB.G911S.GTraceS.g911,any admissible function
+direct,M2.SectionB.G911X.con_existG,Research.M2.Generalized911,M2.SectionB.G911X.GTrace.g911,any admissible function
+direct,M2.SectionB.G911X.g911_obligation,Research.M2.Generalized911,M2.SectionB.G911X.GTrace.g911,any admissible function
+direct,M2.SectionB.G911X.relative_discharged,Research.M2.Generalized911,M2.SectionB.G911X.GTrace.g911,any admissible function
+direct,M2.SectionB.GenC.g911_plain,Research.M2.GeneralizedContraction,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.Hist.HTrace.mono,Research.M2.HistTrace,M2.SectionB.Hist.HTrace.pm911,elementary function
+direct,M2.SectionB.Hist.histX_931,Research.M2.HistStage,M2.SectionB.Hist.HTrace.pm911,elementary function
+direct,M2.SectionB.Hist.trace_iff,Research.M2.HistTrace,M2.SectionB.Hist.HTrace.pm911,elementary function
+direct,M2.SectionB.Hist.trace_iff,Research.M2.HistTrace,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.IndRecord.Scope931.start911,Research.M2.TraceIStar9,M2.SectionB.IndRecord.TraceI.pm911,elementary function
+direct,M2.SectionB.IndRecord.Trace.lift_finite,Research.M2.TraceI,M2.SectionB.PredSubst.TraceW.pm911,elementary function
+direct,M2.SectionB.IndRecord.TraceI.freshen_rn,Research.M2.TraceI,M2.SectionB.PredSubst.TraceW.pm911,elementary function
+direct,M2.SectionB.IndRecord.TraceI.rename,Research.M2.TraceI,M2.SectionB.IndRecord.TraceI.pm911,elementary function
+direct,M2.SectionB.IndRecord.TraceI.subst,Research.M2.TraceI,M2.SectionB.IndRecord.TraceI.pm911,elementary function
+direct,M2.SectionB.IndRecord.TraceI.toTrace,Research.M2.TraceI,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.IndRecord.TraceI.toTraceW,Research.M2.TraceI,M2.SectionB.PredSubst.TraceW.pm911,elementary function
+direct,M2.SectionB.IndRecord.TraceW.toTraceI,Research.M2.TraceI,M2.SectionB.IndRecord.TraceI.pm911,elementary function
+direct,M2.SectionB.IndRecord.wfreshen_rn,Research.M2.TraceI,M2.SectionB.PredSubst.TraceW.pm911,elementary function
+direct,M2.SectionB.IndRecord.wmono,Research.M2.TraceI,M2.SectionB.PredSubst.TraceW.pm911,elementary function
+direct,M2.SectionB.Levels.GTrace.level,Research.M2.SuccessiveExtension,M2.SectionB.Levels.GTraceL.g911,any admissible function
+direct,M2.SectionB.Levels.GTraceL.mono,Research.M2.SuccessiveExtension,M2.SectionB.Levels.GTraceL.g911,any admissible function
+direct,M2.SectionB.Levels.GTraceL.toG,Research.M2.SuccessiveExtension,M2.SectionB.G911X.GTrace.g911,any admissible function
+direct,M2.SectionB.Levels.con_existL,Research.M2.SuccessiveExtension,M2.SectionB.Levels.GTraceL.g911,any admissible function
+direct,M2.SectionB.Levels.level0_plain,Research.M2.SuccessiveExtension,M2.SectionB.Cons911.GTraceP.g911,elementary function
+direct,M2.SectionB.Multi.con_exs,Research.M2.MultiQuant,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.PredSubst.TraceW.erase,Research.M2.PredSubst,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.PredSubst.TraceW.ofTrace,Research.M2.PredSubst,M2.SectionB.PredSubst.TraceW.pm911,elementary function
+direct,M2.SectionB.PredSubst.TraceW.subst,Research.M2.PredSubst,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.Rename9.Trace.rename,Research.M2.Rename9,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.RenameGen.Trace.rename_any,Research.M2.RenameGen,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.RenameGen.TraceR.erase,Research.M2.RenameGen,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.RenameGen.TraceR.mono,Research.M2.RenameGen,M2.SectionB.RenameGen.TraceR.pm911,elementary function
+direct,M2.SectionB.RenameGen.TraceR.ofTrace,Research.M2.RenameGen,M2.SectionB.RenameGen.TraceR.pm911,elementary function
+direct,M2.SectionB.RenameGen.TraceR.rename,Research.M2.RenameGen,M2.SectionB.RenameGen.TraceR.pm911,elementary function
+direct,M2.SectionB.Scope931.start911,Research.M2.SectionB,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.SupS.TraceS.toTrace,Research.M2.SupportedSoundness,M2.SectionB.Trace.pm911,elementary function
+direct,M2.SectionB.TRules.exi2,Research.M2.TraceRules,M2.SectionB.Trace.pm911,elementary function
+direct,M3.FGTrace.toGTrace,Research.M3.Embedding,M2.SectionB.G911X.GTrace.g911,any admissible function
+direct,M3.FTrace.toTrace,Research.M3.Embedding,M2.SectionB.Trace.pm911,elementary function
+direct,M3.InM2.gtrace_sub,Research.M3.TermConservative,M2.SectionB.G911X.GTrace.g911,any admissible function
+direct,M3.InM2.trace_sub,Research.M3.TermConservative,M2.SectionB.Trace.pm911,elementary function
+direct,M3.InM2.two_plain,Research.M3.ContractExists,M2.SectionB.Trace.pm911,elementary function
+transitive,M2.SectionB.S10.caseG,Research.M2.Star10Full,g911,any admissible function
+transitive,M2.SectionB.S10.compG,Research.M2.Star10Full,g911,any admissible function
+transitive,M2.SectionB.S10.pm1022,Research.M2.Star10Full,g911,any admissible function
+transitive,M2.SectionB.S10.pm10271,Research.M2.Star10Full,g911,any admissible function
+transitive,M2.SectionB.S10.pm10281,Research.M2.Star10Full,g911,any admissible function
+transitive,M2.SectionB.S10.pm1029,Research.M2.Star10Full,g911,any admissible function
+transitive,M2.SectionB.S10.pm1033,Research.M2.Star10Full,g911,any admissible function
+transitive,M2.SectionB.S10.pm10414,Research.M2.Star10Full,g911,any admissible function
+transitive,M2.SectionB.S10.pm1042,Research.M2.Star10Full,g911,any admissible function
+transitive,M2.SectionB.S10.pm1043,Research.M2.Star10Full,g911,any admissible function
+transitive,M2.SectionB.S10.pm1055,Research.M2.Star10Full,g911,any admissible function
+transitive,M2.SectionB.S10.pm1057,Research.M2.Star10Full,g911,any admissible function
+transitive,M2.SectionB.S10.pm105_printed,Research.M2.Star10Full,g911,any admissible function
+transitive,M2.SectionB.S11.conG,Research.M2.Star11Full,g911,any admissible function
+transitive,M2.SectionB.S11.pm1131_printed,Research.M2.Star11Full,g911,any admissible function
+transitive,M2.SectionB.S11.pm1133G,Research.M2.Star11Full,g911,any admissible function
+transitive,M2.SectionB.S11.pm11341G,Research.M2.Star11Full,g911,any admissible function
+transitive,M2.SectionB.S11.pm11391G,Research.M2.Star11Full,g911,any admissible function
+transitive,M2.SectionB.S11.pm1141G,Research.M2.Star11Full,g911,any admissible function
+transitive,M2.SectionB.S11.pm1147G,Research.M2.Star11Full,g911,any admissible function
+transitive,M2.SectionB.S11.pm1156G,Research.M2.Star11Full,g911,any admissible function
+transitive,M2.SectionB.S11.pm1157G,Research.M2.Star11Full,g911,any admissible function
+transitive,M2.SectionB.S11.pm1158G,Research.M2.Star11Full,g911,any admissible function
+transitive,M2.SectionB.S11.pm1159G,Research.M2.Star11Full,g911,any admissible function
+transitive,M2.SectionB.S11.pm1171G,Research.M2.Star11Full,g911,any admissible function
+transitive,M2.SectionB.S11.pm117G,Research.M2.Star11Full,g911,any admissible function
+transitive,M2.SectionB.S9Q.pm93,Research.M2.Star9Quantified,g911,any admissible function
+transitive,M2.SectionB.S9Q.pm931,Research.M2.Star9Quantified,g911,any admissible function
+transitive,M2.SectionB.S9Q.quantified_example,Research.M2.Star9Quantified,g911,any admissible function

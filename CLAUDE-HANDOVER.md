@@ -509,3 +509,11 @@ stacked on PR #186. Files in `handover/cc-124/`; start with `CC-124-HANDOVER.md`
 derivable in `Trace` at elementary matrices, and ∗9·2 to ∗9·521 except ∗9·3 and ∗9·31 at
 quantified φ, ψ. `XTrace` against `GTrace` is still open: it is equivalent to proof by cases
 on an elementary proposition in `XTrace`. `scripts/check_cc012.py` now covers 2529 declarations.
+
+## CC-129 to CC-135 (25 Dec, a restricted calculus of ∗9)
+
+All provisional, pending review by Codex; draft only, on `claude/project-thread-xq531t`,
+stacked on PR #188. Files in `handover/cc-135/`; start with `CC-135-HANDOVER.md`. With ∗9·1 for
+elementary functions only, ∗9·21, ∗9·22, ∗9·3 and ∗9·31 are not derivable, and generalized ∗9·1 is not admissible;
+the extension is conservative exactly for the prefixes ∀…∀ and ∀…∀∃. 98 of 130 propositions of ∗9 to ∗11
+need more. `Trace` is unchanged. `scripts/check_cc012.py` now covers 3019 declarations.
