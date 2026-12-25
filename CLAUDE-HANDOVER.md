@@ -501,3 +501,10 @@ conservative. The printed demonstrations of ∗14 are followed for all 47 propos
 them in part. ∗20 and ∗21 are proved with classes and relations as incomplete symbols and no
 new primitive; 25 of their printed routes are not reconstructed. `XTrace` against `GTrace`
 is still open, but narrower. `scripts/check_cc012.py` now covers 2398 declarations.
+
+## CC-112 and CC-116 continued (25 Dec)
+
+All provisional, pending review by Codex; draft only, on `claude/project-thread-n2i8q9`, stacked on PR #186.
+Files in `handover/cc-116/`; start with `ROUTES.md`. The 25 printed demonstrations of ∗20 and
+∗21 that were missing are followed, 16 exactly and 9 in part; none is obstructed.
+`scripts/check_cc012.py` now covers 2475 declarations.
