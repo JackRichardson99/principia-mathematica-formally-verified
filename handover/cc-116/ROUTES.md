@@ -4,7 +4,8 @@
 **Nothing here has been independently verified.** Draft only, stacked on PR #186 at `803c297`.
 No existing Lean file is changed, and the earlier proofs stay beside the new ones. The theorems
 are about the calculus and the reading of classes in `handover/cc-120/CLASSES.md`, not about PM
-itself. Text used: Project Gutenberg no. 78050; no page image was seen.
+itself. Text used: Project Gutenberg no. 78050. No page image was seen for this record; for two lines
+of ∗20·703 see §4.
 
 This record supersedes the entries "none" in the column "route" of `STAR-20-INVENTORY.csv` and
 `STAR-21-INVENTORY.csv` in `handover/cc-120/`, and §7, point 1 of `CLASSES.md` there. Those
@@ -59,12 +60,18 @@ One theorem serves both numbers, for a list of one argument type or of two.
 `Star20PrintedE.lean` §5 checks that the formulas are those of the earlier theorems, for all but
 ∗20·633, whose statement is written the same.
 
-## 4. Readings to be checked against page images
+## 4. Two lines of ∗20·703 (p. 208)
 
-| No. | Page | Transcription | Taken as |
-|---|---|---|---|
-| ∗20·703 (2) | 208 | … ≡_{φ,ψ} . g!{φ!ẑ, ψ!ẑ} | g!{ẑ(φ!z), ẑ(ψ!z)}, as in line (3) |
-| ∗20·703, line before (2) | 208 | (∃χ,θ) … ≡_{φ,ψ} … with φ, ψ in it | φ, ψ as free letters; the generalization is made in line (3) |
+| Line | Printed | Taken here as |
+|---|---|---|
+| (2) | … ≡_{φ,ψ} . g!{φ!ẑ, ψ!ẑ} | g!{ẑ(φ!z), ẑ(ψ!z)}, as in line (3) and the proposition |
+| before (2) | (∃χ,θ) … ≡_{φ,ψ} … with φ, ψ in it | φ, ψ as free letters; the generalization is made in line (3) |
+
+The left column agrees with the page, according to a reading of the scan made in another thread of
+this project (draft PR #187, `handover/page-readings/SEVEN-READINGS.md`), one reader only. So these
+are PM's print and not slips of the transcription, and the right column is our reconstruction.
+∗20·703 is called exact with these two lines so read. Line (2) as printed does not follow from
+the line before it by ∗20·1, which gives the classes and not the functions on the right.
 
 ## 5. Files and checks
 

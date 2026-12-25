@@ -11,7 +11,7 @@ number,page,printed_citations,route,departure,uncited_or_note,reducibility_on_ro
 ∗20·633,207,∗11·07,exact,,∗11·07 is primitive in PM (p. 159) and is derived here from ∗10·1 and ∗10·11·21,none,none,cite11_07 p20_633 p20_633c,g_633
 ∗20·701,208,∗20·112 ∗12·11,exact,,,∗12·11 at f,∗12·11 at f,p20_701,g_701
 ∗20·702,208,∗20·701,exact,,,∗12·11 at f,∗12·11 at f,p20_702,g_702
-∗20·703,208,∗10·311 ∗11·11 ∗11·3 ∗11·341 ∗20·1 ∗10·35 ∗10·11 ∗10·281 ∗12·11,exact,,,∗12·11 at f,∗12·11 at f,p20_703_1 p20_703a p20_703b p20_703c p20_703_3 p20_703,g_703
+∗20·703,208,∗10·311 ∗11·11 ∗11·3 ∗11·341 ∗20·1 ∗10·35 ∗10·11 ∗10·281 ∗12·11,exact,,"line (2) is printed with g!{φ!ẑ, ψ!ẑ} and read with the classes; ROUTES.md §4",∗12·11 at f,∗12·11 at f,p20_703_1 p20_703a p20_703b p20_703c p20_703_3 p20_703,g_703
 ∗21·4,215,∗20·3 ∗21·03,in part,"∗20·3 is wanted one type up, for a class of classes. Its proof is repeated there, with ∗20·7 for ∗12·1 and ∗10·1 at a class; PM allow this on p. 209","∗11·23, to bring the class inside (∃φ)","∗12·1 at ""(∃φ).α = ẑ(φ!z)""",the same,p20_4 up3 isCls_swap,g_4
 ∗21·41,215,∗21·4 ∗21·151,exact,,,"∗12·11 at ψ; ∗12·1 at ""(∃φ).α = ẑ(φ!z)""",the same,p20_41,m_41
 ∗21·55,215,∗21·33 ∗21·54 ∗14·1,in part,∗21·54 leaves the class with the scope of the whole line; it is brought inside by ∗12·11,"∗21·21, for α = β against β = α",∗12·11 at ψ,"∗12·11 at ψ; ∗13·101 for classes, which Leib gives",p20_55a p20_55 p20_55' iota_line,m_55
@@ -21,6 +21,6 @@ number,page,printed_citations,route,departure,uncited_or_note,reducibility_on_ro
 ∗21·633,216,∗11·07,exact,,∗11·07 is primitive in PM (p. 159) and is derived here from ∗10·1 and ∗10·11·21,none,none,cite11_07 p20_633 p20_633c,g_633
 ∗21·701,216,∗20·701,exact,,,∗12·11 at f,∗12·11 at f,p20_701,g_701
 ∗21·702,216,∗20·702,exact,,,∗12·11 at f,∗12·11 at f,p20_702,g_702
-∗21·703,216,∗20·703,exact,,,∗12·11 at f,∗12·11 at f,p20_703_1 p20_703a p20_703b p20_703c p20_703_3 p20_703,g_703
+∗21·703,216,∗20·703,exact,,"line (2) is printed with g!{φ!ẑ, ψ!ẑ} and read with the classes; ROUTES.md §4",∗12·11 at f,∗12·11 at f,p20_703_1 p20_703a p20_703b p20_703c p20_703_3 p20_703,g_703
 ∗21·704,216,∗20·703,exact,,,∗12·11 at f,∗12·11 at f,p20_703,g_703
 ∗21·705,216,∗20·703,exact,,,∗12·11 at f,∗12·11 at f,p20_703,g_703
