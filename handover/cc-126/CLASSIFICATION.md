@@ -28,6 +28,12 @@ proofs and not the class.
 | T1 | tautologies, ∗1 to ∗5, and detachment | "we shall omit the reference to ∗1·11" (p. 105); p. 107 |
 | T2 | putting definiens for definiendum | the definitions ∗14·01, ∗20·01, ∗20·07 and so on |
 | T3 | carrying an implication or equivalence, already had for any x, through (x) or (∃x): ∗10·1, ·11, ·21, ·23, ·24, ·27, ·271, ·28, ·281, and the like in ∗11; so also ∗10·32, which turns an equivalence round under (x) | the pattern stated on pp. 161–162; "the proofs are gradually compressed" (Preface) |
+| T4 | a proposition that PM have said, earlier in the text, they will leave out of references | the notice itself: after ∗22·52, for ∗22·33·34·35 and ∗20·43 (p. 221); after ∗22·63 (pp. 222–223) |
+
+T4 begins at its notice, does not reach back, and lasts as long as the notice says. The one after
+∗22·63 is for ∗22·63 itself and "later propositions in this number", so it ends with ∗22. It covers the
+propositions the notice names. Where a notice names only a number ("such further propositions of ∗10 as may be required"), each one used is
+recorded, and it covers nothing outside that number. No notice before ∗22 bears on ∗20 or ∗21.
 
 T3 is allowed only where the printed lines before and after leave no other step. Every use is
 recorded. **Not** tacit, whatever their premisses: ∗10·35 and the exchange of quantifiers (∗11·2,
@@ -56,6 +62,10 @@ recorded.
 7. **Earlier records stay.** "exact", "in part" and "none" in `cc-120` and `cc-116` keep the meaning
    they had there. A new class is given only where a route has been audited under this page. No old
    word is translated into a new one without that.
+8. **A citation with nothing left to do.** If a cited equation has the same formula on both sides once
+   its definition is unfolded, using the definition counts as using the citation (T2). Lean must
+   check that the two sides are the same, and the table must say so. The case is ∗22·2, cited for
+   ∗22·33. It depends on the no-class reading and is a fact about that reading, not about PM.
 
 ## 5. Columns of a classified table
 

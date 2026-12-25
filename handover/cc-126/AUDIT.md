@@ -77,6 +77,7 @@ The page readings are those of draft PRs #187 and #191. They were not made here.
 
 1. Is a misprint enough to deny "exact" (∗20·703), or should there be a separate mark for it?
 2. Is T3 of `CLASSIFICATION.md` §3 too generous? Without it ∗20·51 and the ∗20·701 group would be PARTIAL.
+   Is T4, added for ∗22 and used by none of these 25, right?
 3. ∗20·56 cites ∗14·21 for a class before p. 206 gives leave to quote analogues by the old number.
    Is that EXACT-ANALOGUE or PARTIAL?
 4. Is E5 rightly called a slip? PM might have meant ∗10·28·281 together.
