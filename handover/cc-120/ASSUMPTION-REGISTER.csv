@@ -1,0 +1,38 @@
+id,assumption,kind,pm_number,textual_evidence,evidence_grade,lean_declarations,remark
+A01,∨ and ∼ (or generalized forms) as primitive,Explicitly printed primitive,"∗1, ∗9",pp. 95-98; 133-135,explicit,RF; RTrace,
+A02,elementary propositions: ∗1·1 to ∗1·6,Explicitly printed primitive,∗1,pp. 98-100,explicit,RTrace.taut,taken as all tautologies in M3; M2 keeps the single propositions
+A03,(x).φx and (∃x).φx as primitive ideas,Explicitly printed primitive,∗9,pp. 132-134,explicit,RF.bind,
+A04,"∗9·1, ∗9·11, ∗9·13 and rules for quantifiers",Explicitly printed primitive,∗9,pp. 136-138,explicit,RTrace,∗9·12 for all formulas is a rule here
+A05,"∗12·1, one argument",Explicitly printed primitive,∗12·1,p. 174,explicit,HRed; ERed,marked Pp
+A06,"∗12·11, two arguments",Explicitly printed primitive,∗12·11,p. 174,explicit,HRed; ERed,marked Pp
+A07,matrix or predicative function,Explicitly printed primitive,∗12,"p. 172 ""is a primitive idea""",explicit,Matrix; Predicative,"a primitive idea, not a definition; our predicate is a model of it"
+A08,identity ∗13·01,Explicitly printed definition,∗13·01,pp. 176-177,explicit,identT,the bound function is predicative
+A09,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",Explicitly printed definition,∗14,pp. 182-184,explicit,elim; DF,
+A10,classes ∗20·01 to ∗20·081,Explicitly printed definition,∗20,pp. 197-199,explicit,see CLASSES.md,
+A11,relations ∗21·01 to ∗21·083,Explicitly printed definition,∗21,pp. 211-213,explicit,see CLASSES.md,
+A12,the exclamation mark shows that a function is predicative,Explicitly stated convention,∗12,p. 172,explicit,Predicative,
+A13,only predicative functions are apparent variables,Explicitly stated convention,∗12,p. 173,explicit,PBound,speaks of the bound function
+A14,no axiom of reducibility for three or more arguments,Explicitly stated convention,∗12,"p. 174 ""not made in this work""",explicit,"Hist, list ks",
+A15,types are relative; systematic ambiguity,Explicitly stated convention,∗12,p. 172,explicit,schemata over types,represented by one instance for each choice of types
+A16,scope of a description is the smallest proposition unless marked,Explicitly stated convention,∗14,p. 181,explicit,elim,
+A17,scope of class symbols likewise,Explicitly stated convention,∗20,p. 197,explicit,see CLASSES.md,
+A18,a proved proposition may be used at an expression in place of a function letter,Implicit historical practice,∗9-∗21,"∗13·101, ∗14·17 step (4), ∗20·3",implicit,rapply,PM has no printed rule of substitution for functions
+A19,"∗12·1 used at expressions, not only at letters",Implicit historical practice,∗12·1,"∗14·17 step (4), p. 188, confirmed by Codex on the page image",implicit,ERed,provisionally authorized for ∗20 and ∗21
+A20,a function exists for each expression of lowest order,Implicit historical practice,∗12,p. 172: predicative when a matrix,implicit,HMat,nowhere stated as a principle
+A21,strict comprehension: witnesses for matrices only,Modern reconstruction assumption,—,p. 172,interpretation,HMat; NMat,adopted baseline
+A22,order comprehension,Modern reconstruction assumption,—,Introduction: lowest order,interpretation,HComp; NComp,kept independently
+A23,simultaneous capture-avoiding substitution,Modern reconstruction assumption,—,none,none,rapply,
+A24,orders are numbers; order of an expression computed from its variables,Modern reconstruction assumption,—,"p. 175 (1), (2)",partial,ordF; order,
+A25,the order of a function is part of its type; no cumulativity,Modern reconstruction assumption,—,p. 175,partial,RTy,
+A26,types of real variables fixed by a context,Modern reconstruction assumption,—,none,none,RCtx,
+A27,formulas identified up to names of apparent variables,Modern reconstruction assumption,—,none,none,bound indices,
+A28,hereditary predicativity,Experimental extension,—,"pp. 172, 175 for; p. 174 against",disputed,Predicative; Hist,configurable; not an established requirement
+A29,predicativity at the top only,Experimental extension,—,p. 173,disputed,TopPred; NHist,
+A30,apparent variables of all orders,Experimental extension,—,contrary to p. 173,contrary,RTrace,
+A31,reducibility at every number of arguments,Experimental extension,—,contrary to p. 174,contrary,SRed; VComp,
+A32,literal reading: every matrix has a predicative witness,Experimental extension,—,p. 172,interpretation,LitComp,contains reducibility
+A33,propositions as values of apparent variables (∗14·3),Explicitly stated convention,∗14·3,"p. 194; p. 172 ""a few isolated cases""",explicit,PF,the calculus has no such variables: treated as a schema
+A34,the context has names enough of every type,Metatheoretical assumption,—,none,none,Rich,satisfiable: GR_ok
+A35,the context is well formed,Metatheoretical assumption,—,none,none,WFC,satisfiable: GR_ok
+A36,classical logic and choice in Lean,Metatheoretical assumption,—,none,none,propext; Quot.sound; Classical.choice,"about the calculus, not in it"
+A37,structures with prescribed domains of functions,Metatheoretical assumption,—,none,none,Str; RPart,used for non-derivability; each shown to exist
