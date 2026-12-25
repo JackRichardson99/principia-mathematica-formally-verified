@@ -1,0 +1,46 @@
+number,step,printed,printed_citation,lean,form,note
+∗20·41,1,ẑ(ψz) ∈ Cls .≡. (∃φ) . ẑ(ψz) = ẑ(φ!z),∗20·4,p20_4,supplied,the bracket has no lines; this is what the citation says at the class concerned
+∗20·41,2,(∃φ) . ẑ(ψz) = ẑ(φ!z),∗20·151,p20_151,supplied,as above
+∗20·41,Prop,ẑ(ψz) ∈ Cls,,p20_41,as printed,
+∗20·51,1,(ιx)(φx) ∈ ẑ(ψ!z) .≡. b ∈ ẑ(ψ!z) :≡: ψ!(ιx)(φx) .≡. ψ!b,∗20·5·3,p20_51a,as printed,no ∗12·1: ψ!ẑ is predicative
+∗20·51,2,(ιx)(φx) ∈ α .≡_α. b ∈ α :≡: ψ!(ιx)(φx) .≡_ψ. ψ!b,∗10·11,p20_51b,as printed,tacit ∗10·271; α for ẑ(ψ!z) by ∗20·07
+∗20·51,3,≡: (ιx)(φx) = b,∗14·17,p20_51,as printed,∗14·17 brings ∗12·1 at x = b and ∗13·16
+∗20·51,Prop,(ιx)(φx) = b .≡: (ιx)(φx) ∈ α .≡_α. b ∈ α,,p20_51,as printed,
+∗20·52,(1),(∃b) . (ιx)(φx) = b .≡: (∃b) : (ιx)(φx) ∈ α .≡_α. b ∈ α,∗20·51 . ∗10·11·281,p20_52a,as printed,
+∗20·52,Prop,E!(ιx)(φx) .≡: (∃b) : (ιx)(φx) ∈ α .≡_α. b ∈ α,(1) . ∗14·204,p20_52,as printed,
+∗20·56,1,ẑ(φz) = (ια)(x ∈ α .≡ₓ. φx),∗20·55,p20_55,supplied,the bracket has no lines
+∗20·56,2,ẑ(φz) = (ια)(x ∈ α .≡ₓ. φx) .⊃. E!(ια)(x ∈ α .≡ₓ. φx),∗14·21,p14_21_class,supplied,∗14·21 at a class or relation
+∗20·56,Prop,E!(ια)(x ∈ α .≡ₓ. φx),,p20_56_cited,as printed,"""x ∈ α"" written out; p20_56' is for the other reading"
+∗20·633,1,"(in words) ∗11·07 at a function of the defining functions of α, β",∗11·07,cite11_07,supplied (E6),∗11·07 is a primitive proposition in PM and is derived here
+∗20·633,Prop,"(in words) whatever possible class … may be, f(α, β) is true whatever possible class … may be, implies the same with the two interchanged",,p20_633 p20_633c,formula supplied (E6),"""whatever possible"" is read as (φ), (ψ) and ""implies"" as derivability of the one from the other; cite11_07 has the implication itself"
+∗20·701,(1),"(∃g) : f(φ!ẑ, x) .≡_{φ,x}. g!(φ!ẑ, x)",∗12·11,RedAt,as in ∗20·112 (1),a hypothesis of the theorem: ∗12·11 at f
+∗20·701,2,(1) .⊃. Prop,∗20·111,p20_701b,as in ∗20·112,"tacit ∗11·1, ∗10·11·21, ∗10·28; forced ∗11·2"
+∗20·701,Prop,"(∃g) : f{ẑ(φ!z), x} .≡_{φ,x}. g!{ẑ(φ!z), x}",,p20_701_lines,as printed,
+∗20·702,(1),"(∃g) : f(x, φ!ẑ) .≡_{x,φ}. g!(x, φ!ẑ)",∗12·11,RedAt,as in ∗20·112 (1),a hypothesis of the theorem: ∗12·11 at f
+∗20·702,2,(1) .⊃. Prop,∗20·111,p20_702b,as in ∗20·112,"tacit ∗11·1, ∗10·11·21, ∗10·28; forced ∗11·2"
+∗20·702,Prop,"(∃g) : f{x, ẑ(φ!z)} .≡_{φ,x}. g!{x, ẑ(φ!z)}",,p20_702_lines,as printed,
+∗20·703,(1),"f{χ!ẑ, θ!ẑ} .≡_{χ,θ}. g!{χ!ẑ, θ!ẑ} :⊃: φ!x ≡ₓ χ!x . ψ!x ≡ₓ θ!x . f{χ!ẑ, θ!ẑ} .≡_{χ,θ}. φ!x ≡ₓ χ!x . ψ!x ≡ₓ θ!x . g!{χ!ẑ, θ!ẑ}",∗10·311,p20_703_1,"as printed, ≡ turned","∗10·311 is for one variable; here for the pair. Lean has χ!x ≡ φ!x, the order of ∗20·01"
+∗20·703,after (1),"Hp (1) .⊃: (∃χ,θ) . φ!x ≡ₓ χ!x . ψ!x ≡ₓ θ!x . f{χ!ẑ, θ!ẑ} .≡_{φ,ψ}. (∃χ,θ) . φ!x ≡ₓ χ!x . ψ!x ≡ₓ θ!x . g!{χ!ẑ, θ!ẑ}",(1) . ∗11·11·3·341,p20_703_1b,"as printed, ≡ turned","∗11·341 for χ, θ (cite11_341); ∗11·11·3 bind φ, ψ"
+∗20·703,(2),"⊃: f{ẑ(φ!z), ẑ(ψ!z)} .≡_{φ,ψ}. g!{φ!ẑ, ψ!ẑ}",∗20·1 . ∗10·35,p20_703_2,emended (E4),"Lean has g!{ẑ(φ!z), ẑ(ψ!z)}. p20_703b is ∗20·1.∗10·35 at names, p20_703_1c the same under (φ,ψ)"
+∗20·703,(3),"(∃g) : f{χ!ẑ, θ!ẑ} .≡_{χ,θ}. g!{χ!ẑ, θ!ẑ} :⊃: (∃g) : f{ẑ(φ!z), ẑ(ψ!z)} .≡_{φ,ψ}. g!{ẑ(φ!z), ẑ(ψ!z)}",(2) . ∗10·11·281,p20_703_3b,as printed; citation emended (E5),∗10·28 for ∗10·281
+∗20·703,Prop,"(∃g) : f{ẑ(φ!z), ẑ(ψ!z)} .≡_{φ,ψ}. g!{ẑ(φ!z), ẑ(ψ!z)}",(3) . ∗12·11,p20_703_lines,as printed,∗12·11 at f is a hypothesis
+∗21·41,1,"x̂ŷφ(x, y) ∈ Rel .≡. (∃φ) . x̂ŷφ(x, y) = x̂ŷφ!(x, y)",∗21·4,p20_4,supplied,the bracket has no lines; this is what the citation says at the class concerned
+∗21·41,2,"(∃φ) . x̂ŷφ(x, y) = x̂ŷφ!(x, y)",∗21·151,p20_151,supplied,as above
+∗21·41,Prop,"x̂ŷφ(x, y) ∈ Rel",,p20_41,as printed,
+∗21·56,1,"x̂ŷφ(x, y) = (ιR){xRy .≡_{x,y}. φ(x, y)}",∗21·55,p20_55,supplied,the bracket has no lines
+∗21·56,2,"x̂ŷφ(x, y) = (ιR){xRy .≡_{x,y}. φ(x, y)} .⊃. E!(ιR){xRy .≡_{x,y}. φ(x, y)}",∗14·21,p14_21_class,supplied,∗14·21 at a class or relation
+∗21·56,Prop,"E!(ιR){xRy .≡_{x,y}. φ(x, y)}",,p20_56_cited,as printed,"""x ∈ α"" written out; p20_56' is for the other reading"
+∗21·633,1,[Proof as in ∗20·633],∗20·633,cite11_07,supplied (E6),∗11·07 is a primitive proposition in PM and is derived here
+∗21·633,Prop,"(in words) whatever possible relation … may be, f(R, S) is true whatever possible relation … may be, implies the same with the two interchanged",,p20_633 p20_633c,formula supplied (E6),"""whatever possible"" is read as (φ), (ψ) and ""implies"" as derivability of the one from the other; cite11_07 has the implication itself"
+∗21·701,(1),"(∃g) : f(φ!(x̂, ŷ), z) .≡_{φ,z}. g!(φ!(x̂, ŷ), z)",∗12·11,RedAt,as in ∗20·112 (1),a hypothesis of the theorem: ∗12·11 at f
+∗21·701,2,(1) .⊃. Prop,∗21·111,p20_701b,as in ∗20·112,"tacit ∗11·1, ∗10·11·21, ∗10·28; forced ∗11·2"
+∗21·701,Prop,"(∃g) : f(R, x) .≡_{R,x}. g!(R, x)",,p20_701_lines,as printed,
+∗21·702,(1),"(∃g) : f(z, φ!(x̂, ŷ)) .≡_{z,φ}. g!(z, φ!(x̂, ŷ))",∗12·11,RedAt,as in ∗20·112 (1),a hypothesis of the theorem: ∗12·11 at f
+∗21·702,2,(1) .⊃. Prop,∗21·111,p20_702b,as in ∗20·112,"tacit ∗11·1, ∗10·11·21, ∗10·28; forced ∗11·2"
+∗21·702,Prop,"(∃g) : f(x, R) .≡_{R,x}. g!(R, x)",,p20_702_lines,emended (E3),"Lean has g!(x, R)"
+∗21·703,(1) to (3),[Proof as in ∗20·703],∗20·703,p20_703_1 p20_703_1b p20_703_2 p20_703_3b,"as in ∗20·703, with E4 and E5",for the types of R and S
+∗21·703,Prop,"(∃g) : f(R, S) .≡_{R,S}. g!(R, S)",,p20_703_lines,as printed,
+∗21·704,(1) to (3),[Proof as in ∗20·703],∗20·703,p20_703_1 p20_703_1b p20_703_2 p20_703_3b,"as in ∗20·703, with E4 and E5",for the types of R and α
+∗21·704,Prop,"(∃g) : f(R, α) .≡_{R,α}. g!(R, α)",,p20_703_lines,as printed,
+∗21·705,(1) to (3),[Proof as in ∗20·703],∗20·703,p20_703_1 p20_703_1b p20_703_2 p20_703_3b,"as in ∗20·703, with E4 and E5",for the types of α and R
+∗21·705,Prop,"(∃g) : f(α, R) .≡_{α,R}. g!(α, R)",,p20_703_lines,as printed,

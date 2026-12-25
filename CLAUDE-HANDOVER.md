@@ -508,3 +508,10 @@ All provisional, pending review by Codex; draft only, on `claude/project-thread-
 Files in `handover/cc-116/`; start with `ROUTES.md`. The 25 printed demonstrations of ∗20 and
 ∗21 that were missing are followed, 16 exactly and 9 in part; none is obstructed.
 `scripts/check_cc012.py` now covers 2475 declarations.
+
+## CC-126 to CC-128 (25 Dec)
+
+All provisional, pending review by Codex; draft only, on `claude/route-fidelity-cc126`, stacked on PR #189. Files in
+`handover/cc-126/`; start with `AUDIT.md`. Six classes of historical fidelity are defined. Of the sixteen
+routes called exact in PR #189, 4 are EXACT, 5 EXACT-ANALOGUE and 7 RECONSTRUCTED. Six editorial
+corrections are listed. `scripts/check_cc012.py` now covers 2497 declarations.

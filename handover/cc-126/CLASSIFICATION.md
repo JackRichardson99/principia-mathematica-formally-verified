@@ -16,8 +16,8 @@ proofs and not the class.
 |---|---|
 | **EXACT** | derives PM's proposition as printed, through every printed line in the printed order, using each cited proposition where it is cited, and nothing else but the tacit steps of §3. |
 | **EXACT-ANALOGUE** | does the same for a demonstration that PM give *by reference to another*: "Proof as in …", or a cited proposition used for classes, relations or one type up where PM say that it may be. What is added is only what the substitution named by PM forces. |
-| **RECONSTRUCTED** | follows the printed route, but something printed had to be emended or supplied by us to do so: a formula, a citation, or a formal statement where PM have words. Each such place is listed. |
-| **PARTIAL** | follows the printed route in part. A printed line is missing, a citation is replaced by something else, or a step needs a numbered proposition that PM do not cite and §3 does not cover. |
+| **RECONSTRUCTED** | follows the printed route, but something printed had to be emended or supplied by us to do so: a formula, a citation that cannot do its step where a neighbouring one does, or a formal statement where PM have words. Each such place is listed. |
+| **PARTIAL** | follows the printed route in part. A printed line is missing, a citation is replaced because the Lean proof goes another way, or a step needs a numbered proposition that PM do not cite and §3 does not cover. |
 | **ALTERNATIVE** | proves the proposition by another route. |
 | **UNRESOLVED** | does not exist, or cannot be judged because what is printed or meant is not settled. |
 
@@ -27,7 +27,7 @@ proofs and not the class.
 |---|---|---|
 | T1 | tautologies, ∗1 to ∗5, and detachment | "we shall omit the reference to ∗1·11" (p. 105); p. 107 |
 | T2 | putting definiens for definiendum | the definitions ∗14·01, ∗20·01, ∗20·07 and so on |
-| T3 | carrying an implication or equivalence, already had for any x, through (x) or (∃x): ∗10·1, ·11, ·21, ·23, ·24, ·27, ·271, ·28, ·281, and the like in ∗11 | the pattern stated on pp. 161–162; "the proofs are gradually compressed" (Preface) |
+| T3 | carrying an implication or equivalence, already had for any x, through (x) or (∃x): ∗10·1, ·11, ·21, ·23, ·24, ·27, ·271, ·28, ·281, and the like in ∗11; so also ∗10·32, which turns an equivalence round under (x) | the pattern stated on pp. 161–162; "the proofs are gradually compressed" (Preface) |
 
 T3 is allowed only where the printed lines before and after leave no other step. Every use is
 recorded. **Not** tacit, whatever their premisses: ∗10·35 and the exchange of quantifiers (∗11·2,

@@ -308,3 +308,6 @@ CC-117,XVI,M2 questions,∗1·2 in XTrace at ∀…∃… formulas; TTrace conse
 CC-118,XVI,Literature,Holmes draft read,partial,claude/historical-classes-cc091,handover/cc-120/LITERATURE-COMPARISON.md,"Church, Landini, Mares, Peressini, Klement in full",
 CC-119,XVI,Contribution memorandum,Private; not in the repository,drafted,claude/historical-classes-cc091,held privately,Review,
 CC-120,XVI,Review package,,drafted,claude/historical-classes-cc091,handover/cc-120/CC-120-HANDOVER.md,Review,
+CC-126,XVII,Historical fidelity classes,Six classes defined,drafted,claude/route-fidelity-cc126,handover/cc-126/CLASSIFICATION.md,Review,
+CC-127,XVII,Sixteen exact routes reassessed,"4 EXACT, 5 EXACT-ANALOGUE, 7 RECONSTRUCTED",drafted,claude/route-fidelity-cc126,Star20Audited.lean; handover/cc-126/AUDIT.md,Review,
+CC-128,XVII,Inherited discrepancies,Six emendations and what they carry to,drafted,claude/route-fidelity-cc126,handover/cc-126/EMENDATIONS.csv,Review,
