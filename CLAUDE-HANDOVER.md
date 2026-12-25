@@ -491,3 +491,13 @@ predicative apparent variables and ∗12·1, ∗12·11 for expressions. With red
 one and two arguments the matrix and the order reading of "predicative" are not
 equivalent. ∗14 is derived with descriptions as incomplete symbols; ∗13·101, weaker
 than ∗12·1, is the most that any of its propositions needs. `scripts/check_cc012.py` now covers 1807 declarations.
+
+## CC-091 to CC-120 (25 Dec, sixth instruction)
+
+All provisional, pending review by Codex; draft only, on
+`claude/historical-classes-cc091`, stacked on PR #185. Files in `handover/cc-120/`;
+start with `CC-120-HANDOVER.md`. Order comprehension with apparent variables of all types is
+conservative. The printed demonstrations of ∗14 are followed for all 47 propositions, 9 of
+them in part. ∗20 and ∗21 are proved with classes and relations as incomplete symbols and no
+new primitive; 25 of their printed routes are not reconstructed. `XTrace` against `GTrace`
+is still open, but narrower. `scripts/check_cc012.py` now covers 2398 declarations.

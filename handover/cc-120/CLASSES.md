@@ -15,7 +15,7 @@ the first edition. Page images have not been seen for ∗20 and ∗21.
 | … in part, the departure being stated | 8 | 6 |
 | … not reconstructed | 13 | 12 |
 
-One Lean theorem usually serves both numbers: `as` is the list of argument types, with one
+One Lean theorem usually serves both numbers: "as" is the list of argument types, with one
 member for a class and two for a relation. PM say the same (p. 212): the proofs of ∗21 come
 from those of ∗20 by substituting ∗12·11 for ∗12·1 and ∗11 for ∗10.
 
@@ -24,7 +24,7 @@ what holds "whatever" an argument may be. They are proved of the typing judgment
 derivability (`g_631`, `g_632`, `g_633`), which is a reading.
 
 "Exact" has the meaning given in `STAR-14.md`, section 1. Tautologies are again one step.
-"Printed" in the column `reducibility_on_printed_route` includes what a cited proposition
+"Printed" in the column "reducibility_on_printed_route" includes what a cited proposition
 needs in its turn.
 
 ## 2. Specification (CC-109, CC-110, CC-114)
@@ -54,7 +54,7 @@ calculus: no comprehension, no extensionality, no powerset.
 arguments (`cl as`). So a class has the type its members give it, as PM say on p. 202.
 
 **Scope.** PM's convention (p. 197) gives a class symbol the smallest scope, and
-in ẑ(ψz) = ẑ(χz) the first the larger (p. 201). `cls` states the scope, so that a formula
+in ẑ(ψz) = ẑ(χz) the first the larger (p. 201). The constructor "cls" of `CF` states the scope, so that a formula
 of this file has one meaning only. PM also say that, unlike a description, the condition
 of existence is always met, by ∗12·1. It is; but scope still matters. For a function f of
 functions that is not extensional, f{ẑ(ψz)} and ∼f{ẑ(ψz)} may both be true when the class

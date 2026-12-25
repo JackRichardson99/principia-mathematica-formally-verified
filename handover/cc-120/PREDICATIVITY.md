@@ -64,7 +64,7 @@ extension is to blame?
 |---|---|---|
 | arguments of any type, bound functions predicative at the top | yes | `nonhereditary_conservative` |
 | functions of all types and orders; witnesses for *matrices* | yes | `matrix_conservative_all` |
-| functions of all types and orders; at the higher orders witnesses for *any* expression (`MatComp`, clause `higher`) | **no** | `strict_not_conservative` |
+| functions of all types and orders; at the higher orders witnesses for *any* expression (`MatComp`, clause "higher") | **no** | `strict_not_conservative` |
 
 *Correction of emphasis.* CC-090 put the failure down to wider apparent variables. It
 is due to comprehension for expressions that are no matrices, at the higher orders:

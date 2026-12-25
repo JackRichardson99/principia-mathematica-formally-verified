@@ -22,7 +22,7 @@ different throughout and are not counted as departures:
 1. Citations of ∗2 to ∗5 are replaced by the tautology theorem of the calculus.
 2. ∗14·01 and ∗14·02 are identities, since a description is not a term here.
 3. ∗13·16 is used where PM write a = x for x = a and do not cite it. The column
-   `uncited_or_note` says where.
+   "uncited_or_note" says where.
 
 "Exact" is a statement about lines and citations. It is not a claim that PM's own
 system is the calculus used here.
