@@ -1,0 +1,829 @@
+#!/usr/bin/env python3
+"""Cross-section dependency graph of the formalized material (CC-143).
+
+    build_graph.py --root TREE --raw RAW [--out DIR] [--check]
+
+TREE  a checkout that holds the sources and the hand-made tables (see assemble.py)
+RAW   the output of ExtractDeps.lean on the compiled modules of TREE
+--check   write nothing; fail if a committed file differs
+
+Five layers are kept apart. None is inferred from another.
+  printed       what PM cites (printed-citations.csv, from the transcription)
+  lean          what the elaborated Lean proof uses
+  reading       what a printed proof uses without citing it, in our reading (hand-made tables)
+  assumption    reconstruction assumptions and premisses that occur in a Lean statement
+  extension     calculi and rules that go beyond the text, used by a Lean result
+The rules are explained in README.md. The program stops, and guesses nothing, when a name in
+a table has no declaration, when a calculus is not classified below, when a declaration is an
+axiom, or when an axiom report differs from the record.
+AI-drafted research tooling, pending review.
+"""
+import argparse, csv, glob, io, re, sys
+from collections import Counter, defaultdict, deque
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22]
+
+# Derivability predicates. (full name, class, what it is)
+#   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
+#   broad  allows more than the text of ∗9 states  ext    an experimental extension
+CALCULI = {
+    "Principia.Derives": ("base", "∗1, elementary propositions"),
+    "M2.SectionB.Trace": ("broad", "∗9; allows ∗9·1 at a matrix with quantifiers (CC-129)"),
+    "M2.SectionB.IndRecord.TraceI": ("broad", "Trace with individual witnesses recorded"),
+    "M2.SectionB.XScope.XTrace": ("ext", "Trace with the scope definitions at every formula"),
+    "M2.SectionB.Quant.Kit": ("ext", "any calculus with the rules of XTrace: XTrace, GTrace, TTrace"),
+    "M2.SectionB.G911X.GTrace": ("ext", "XTrace with ∗9·11 at every matrix"),
+    "M2.SectionB.TermSpec.TTrace": ("ext", "GTrace with ∗9·1 at compound terms"),
+    "M2.SectionB.Hist.HTrace": ("hist", "∗9 with the matrices of ∗9·1 as a parameter: Hist (elementary only), Stage, HistX"),
+    "M3.HTrace": ("recon", "ramified; apparent variables predicative (p. 173)"),
+    "M3.QTrace": ("recon", "HTrace with the set of types of apparent variables as a parameter"),
+    "M3.RTrace": ("ext", "ramified; apparent variables of every order (register A30)"),
+}
+# Theorems that give a derivation from truth in all models. A proof through one of them is
+# not built from earlier propositions, so nothing behind it is counted as used.
+COMPLETENESS = """M3.complete M3.fo_complete M3.InM2.complete""".split()
+# Rules and axioms of the calculi that PM number. Several PM numbers may state one rule.
+RULES = {
+    "taut": "1.2", "add": "1.3", "perm": "1.4", "assoc": "1.5", "sum": "1.6",
+    "pm12": "1.2", "pm13": "1.3", "pm14": "1.4", "pm15": "1.5", "pm16": "1.6", "pm21": "2.1",
+    "pm91": "9.1", "pm911": "9.11", "g911": "9.11", "pm101": "10.1", "exT": "9.1",
+    "mp": "1.1 1.11 9.12", "detach": "1.1 1.11 9.12", "generalize": "9.13 10.11", "gen": "9.13 10.11",
+    "inst": "10.1", "exI": "9.1 10.24", "dist": "10.12", "exDef": "10.01"}
+# A premiss that a theorem states instead of an axiom of reducibility, or a condition on names.
+# When PM cite the number and the theorem states the premiss, the citation is not lost.
+PREMISS_FOR = {"M3.RedAt": "12.1 12.11", "M3.comp": "12.1", "M3.compN": "12.1 12.11", "M3.HSymm": "13.16",
+               "M3.HSubs": "13.101", "M3.Subs": "13.101", "M3.Leib": "13.101"}
+PREMISSES = {
+    "M3.RedAt": "∗12·1 (∗12·11) at one expression", "M3.HSymm": "∗13·16", "M3.HSubs": "∗13·101 at one expression",
+    "M3.Subs": "∗13·101 at one expression", "M3.Leib": "∗13·101 for classes", "M3.Mem": "comprehension for membership",
+    "M3.Has3": "∗20·3 one type up", "M3.BoolAt": "∗12·1 at the functions of ∗22·02 to ∗22·04",
+    "M3.Closed": "the axioms are closed under change of names",
+    "M3.Rich": "names enough of every type", "M3.WFC": "the context is well formed",
+    "M2.SectionB.GenX.Supply": "a name of an individual not in a given formula",
+    "M2.SectionB.RenameGen.Supply": "names enough of one type"}
+# ∗13 has theorems that state several propositions together.
+STAR13 = {
+    "six": "13.1 13.15 13.17 13.18 13.19 13.3", "seven": "13.11 13.171 13.172 13.181 13.182 13.183",
+    "strict_symm": "13.16", "expressions_subs": "13.101",
+    "twelve": "13.12 13.13 13.14 13.191 13.192 13.193 13.194 13.195 13.196", "twelve_two": "13.21 13.22"}
+STAR13_PRINTED = {"printed_192": "13.192", "printed_21": "13.21", "printed_22": "13.22"}
+DERIVED = {"rec", "recOn", "casesOn", "brecOn", "below", "noConfusion", "noConfusionType", "injEq", "inj",
+           "sizeOf_spec", "elim", "ctorIdx", "toCtorIdx", "ctorElim", "ctorElimType", "ndrec", "ndrecOn", "ext", "ext_iff"}
+KIND_ORDER = ["definition", "primitive", "proposition"]
+
+
+def num(s):
+    return s.strip().lstrip("*∗").replace("·", ".")
+
+
+def star(n):
+    return "∗" + n.replace(".", "·")
+
+
+def order(n):
+    a, _, b = n.partition(".")
+    return (int(a), "." + b, n)
+
+
+def table(root, path):
+    with open(root / path, encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+# ---------------------------------------------------------------- Lean side
+
+class Lean:
+    def __init__(self, raw):
+        self.imports, self.info, owners, self.core = {}, {}, defaultdict(list), {}
+        for line in Path(raw).read_text(encoding="utf8").split("\n"):
+            p = line.rstrip("\n").split("\t")
+            if p[0] == "M":
+                self.imports[p[1]] = p[2].split()
+            elif p[0] == "C":
+                _, mod, name, kind, parent, aux, ty, val = p
+                owners[name].append(mod)
+                self.info[name, mod] = dict(name=name, mod=mod, kind=kind, parent=parent, aux=aux == "aux", ty=ty, val=val)
+            elif p[0] == "X":
+                self.core[p[1]] = set() if p[2] == "-" else set(p[2].split())
+        self.closure = {}
+        for m in self.imports:
+            self._close(m)
+        self.owners = owners
+        self.children = defaultdict(list)
+        for k, c in self.info.items():
+            if c["kind"] == "constructor":
+                self.children[c["parent"], k[1]].append(k)
+        for k, c in self.info.items():
+            for f in ("ty", "val"):
+                c[f] = [] if c[f] == "-" else [self.find(n, k[1]) for n in c[f].split()]
+        bad = [k[0] for k, c in self.info.items() if c["kind"] == "axiom"]
+        if bad:
+            sys.exit(f"declared as axioms: {bad[:10]}")
+        self.preds = {n: self.only(n) for n in CALCULI}
+        self._memo = {}
+
+    def _close(self, m):
+        if m not in self.closure:
+            self.closure[m] = {m}
+            for i in self.imports[m]:
+                if i in self.imports:
+                    self.closure[m] |= self._close(i)
+        return self.closure[m]
+
+    def find(self, name, mod):
+        """The declaration `name` that module `mod` sees; a library name stays a string."""
+        have = [m for m in self.owners.get(name, ()) if m in self.closure[mod]]
+        # Lean may make the same equation lemma in two modules; a source name must be unique
+        if len(have) > 1 and not self.info[name, have[0]]["aux"] and not re.search(r"\.eq_(\d+|def)$", name):
+            sys.exit(f"{name}: declared twice in the imports of {mod}")
+        if have:
+            return name, have[0]
+        if name not in self.core:
+            sys.exit(f"{name}: unknown in {mod}")
+        return name
+
+    def only(self, name):
+        have = self.owners.get(name, [])
+        have = [m for m in have if m != "Calculus"] if len(have) > 1 else have
+        if len(have) != 1:
+            sys.exit(f"{name}: expected one declaration, found {have}")
+        return name, have[0]
+
+    # Lean makes further constants for one source declaration. They are not nodes.
+    def made(self, k):
+        c = self.info[k]
+        return c["aux"] or c["kind"] == "recursor" or self.derived(k)
+
+    def derived(self, k):
+        """Made for an inductive type (`T.casesOn`, `T.below.c`); `M3.elim` is a source name."""
+        return bool(set(k[0].split(".")[1:]) & DERIVED) and self.inductive_of(k) is not None
+
+    def inductive_of(self, k):
+        parts = k[0].split(".")
+        for i in range(len(parts) - 1, 0, -1):
+            p = (".".join(parts[:i]), k[1])
+            if p in self.info and self.info[p]["kind"] == "inductive":
+                return p
+        return None
+
+    def fold(self, ks):
+        """Replace constants made by Lean by the declarations they stand for."""
+        out, seen, todo = set(), set(), list(ks)
+        while todo:
+            k = todo.pop()
+            if isinstance(k, str) or k in seen:
+                continue
+            seen.add(k)
+            if not self.made(k):
+                out.add(k)
+                continue
+            last = k[0].split(".")
+            if self.derived(k) or self.info[k]["kind"] == "recursor":
+                i = self.inductive_of(k)
+                if i:
+                    out.add(i)
+            elif any(s.startswith("match_") for s in last):
+                # patterns name every constructor; naming one is not using it as a rule
+                todo += [d for d in self.info[k]["val"] if not isinstance(d, str) and (self.derived(d) or self.info[d]["kind"] == "recursor")]
+            elif re.fullmatch(r"eq_\w+|eq_def|_sunfold|_unsafe_rec", last[-1]):
+                p = (".".join(last[:-1]), k[1])
+                out.update([p] if p in self.info else [])
+            else:
+                todo += self.info[k]["val"] + self.info[k]["ty"]
+        return out
+
+    def uses(self, k, part):
+        if (k, part) not in self._memo:
+            self._memo[k, part] = self.fold(self.info[k][part]) - {k}
+        return self._memo[k, part]
+
+    def statement(self, k):
+        """What the statement says once definitions are written out."""
+        seen, todo = set(), list(self.uses(k, "ty"))
+        while todo:
+            d = todo.pop()
+            if d not in seen:
+                seen.add(d)
+                if self.info[d]["kind"] == "def":
+                    todo += self.uses(d, "val")
+        return seen
+
+    def transfers(self, k):
+        """A theorem proved by induction on derivations: its proof names every rule of the
+        calculus, once for each case. That is not a use of those rules."""
+        if self.info[k]["kind"] != "theorem":
+            return False
+        todo, seen = list(self.info[k]["val"]), set()
+        while todo:
+            d = todo.pop()
+            if isinstance(d, str) or d in seen or not self.made(d):
+                continue
+            seen.add(d)
+            if self.derived(d) or self.info[d]["kind"] == "recursor":
+                if self.is_calculus(self.inductive_of(d)):
+                    return True
+            else:
+                todo += self.info[d]["val"]
+        return False
+
+    def is_calculus(self, k):
+        """A family of propositions whose constructors include detachment."""
+        if k is None or self.info[k]["kind"] != "inductive":
+            return False
+        return any((f"{k[0]}.{c}", k[1]) in self.info for c in ("mp", "detach", "cut")) or k in self.preds.values()
+
+    def axioms(self):
+        """Axioms of every constant, from the whole graph, nothing folded."""
+        done = {k: set() for k in self.info}
+        deps = {}
+        for k, c in self.info.items():
+            ds = set(c["ty"] + c["val"])
+            if c["kind"] == "inductive":  # its constructors, as `#print axioms` does
+                ds |= {j for j in self.children.get(k, ())}
+            deps[k] = [d for d in ds if not isinstance(d, str)]
+            for d in ds:
+                if isinstance(d, str):
+                    done[k] |= self.core[d]
+        # a type and its constructors refer to one another, so repeat until nothing changes
+        change = True
+        while change:
+            change = False
+            for k, ds in deps.items():
+                new = set().union(done[k], *(done[d] for d in ds))
+                if new != done[k]:
+                    done[k], change = new, True
+        return done
+
+
+# ---------------------------------------------------------------- PM numbers and their Lean results
+
+class Entries:
+    """PM number -> kind, page, and the Lean results a table gives for it, with a role."""
+
+    def __init__(self, root, lean):
+        self.lean, self.kind, self.page = lean, {}, {}
+        self.results = defaultdict(dict)          # number -> {declaration: role}
+        self.route, self.fidelity, self.missing = {}, {}, []
+        self.by_last = defaultdict(list)
+        for k in lean.info:
+            if not lean.made(k):
+                self.by_last[k[0].split(".")[-1]].append(k)
+        self.section_a(root)
+        self.star9(root)
+        self.star10_11(root)
+        self.star12_13(root)
+        self.star14(root)
+        self.star20_21(root)
+        self.star22(root)
+        if self.missing:
+            sys.exit("named in a table, not declared in Lean:\n  " + "\n  ".join(self.missing))
+
+    def entry(self, n, kind, page=""):
+        self.kind.setdefault(n, kind)
+        if page:
+            self.page.setdefault(n, re.sub(r"^p\.\s*", "", page))
+
+    def add(self, n, token, role, within):
+        """`within`: prefix of the modules in which the table's names are to be looked up."""
+        token = token.strip()
+        have = [k for k in self.by_last.get(token.split(".")[-1], []) if k[1].startswith(within)
+                and (k[0] == token or k[0].endswith("." + token))]
+        if token in [k[0] for k in have]:
+            have = [k for k in have if k[0] == token]
+        if len(have) > 1:
+            shallow = min(k[0].count(".") for k in have)
+            have = [k for k in have if k[0].count(".") == shallow]
+        if len(have) != 1:
+            self.missing.append(f"{star(n)}: {token} ({within}…): {[k[0] for k in have] or 'none'}")
+        else:
+            self.results[n].setdefault(have[0], role)
+
+    def section_a(self, root):
+        for r in table(root, "ledger/ledger-m1.csv"):
+            n = num(r["pm_id"])
+            self.entry(n, {"theorem": "proposition"}.get(r["kind"], r["kind"]), r["page"])
+            if r["kind"] == "theorem" or ("Principia." + r["lean_name"], "Solution") in self.lean.info:
+                self.add(n, "Principia." + r["lean_name"], "definition" if r["kind"] == "definition" else "proof", "Solution")
+        self.add("1.01", "Principia.imp", "definition", "Solution")
+        for c in ("taut", "add", "perm", "assoc", "sum"):
+            self.add(RULES[c], "Principia.Derives." + c, "rule", "Solution")
+
+    def star9(self, root):
+        kinds = {"Df": "definition", "Pp": "primitive", "verbal definition": "definition"}
+        for r in table(root, "Research/M2/STAR-9-AUDIT.csv"):
+            n = num(r["entry"])
+            self.entry(n, kinds.get(r["historical_class"], "proposition"), r["page_1910"])
+        for d in range(1, 9):
+            self.add(f"9.0{d}", f"M2.SectionB.Expands.d0{d}", "definition", "Research.M2") if d <= 8 else None
+        for c in ("pm91", "pm911", "detach", "generalize"):
+            for n in RULES[c].split():
+                if n in self.kind and n.startswith("9."):
+                    self.add(n, "M2.SectionB.Trace." + c, "rule", "Research.M2")
+        shapes = [("M2.SectionB.S9Q.pm9", ""), ("M2.SectionB.Compound9.pm9", ""), ("M2.SectionB.IndRecord.Subst9.pm9", "_subst"), ("trace_9", "")]
+        for k in sorted(self.lean.info):
+            if self.lean.made(k) or self.lean.info[k]["kind"] != "theorem" or not k[1].startswith("Research.M2"):
+                continue
+            for pre, suf in shapes:
+                name = k[0] if "." in pre else k[0].split(".")[-1]
+                m = re.fullmatch(re.escape(pre) + r"(\d+)(_plain)?" + suf, name)
+                if m and "9." + m[1] in self.kind:
+                    self.results["9." + m[1]].setdefault(k, "proof")
+        self.add("9.2", "pm92_derived", "proof", "Research.M2.SectionB")
+
+    def star10_11(self, root):
+        for path, pg, kindcol in (("handover/cc-012/STAR-10-LEDGER.csv", "printed_page", None), ("handover/cc-027/STAR-11-LEDGER.csv", "printed_page", "kind")):
+            for r in table(root, path):
+                n, st = num(r["entry"]), r["printed_statement"]
+                kind = r[kindcol] if kindcol else "definition" if re.search(r"\bDf\s*$", st) else "primitive" if n in ("10.121", "10.122") else "proposition"
+                self.entry(n, {"theorem": "proposition", "primitive proposition": "primitive"}.get(kind, kind), r[pg])
+                for t in r["lean_declaration"].split(";"):
+                    t = t.strip()
+                    if re.fullmatch(r"S1[01]E?\.\w+", t):
+                        self.add(n, "M2.SectionB." + t, "printed route" if t.endswith("_printed") else "proof", "Research.M2")
+                    elif kind == "definition" and "A2" in t:
+                        self.add(n, "M2.SectionB.S11." + ("E2" if n in ("11.03", "11.04") else "A2"), "definition", "Research.M2")
+
+    def star12_13(self, root):
+        for n, a, b in (("12.1", "M3.Red", "M3.pm121_all"), ("12.11", "M3.Red2", "M3.pm1211_all")):
+            self.entry(n, "primitive", "174")
+            self.add(n, a, "rule", "Research.M3")
+        self.add("12.1", "M3.HRed", "rule", "Research.M3")
+        self.add("12.1", "M3.ERed", "rule", "Research.M3")
+        self.add("12.11", "M3.HRed", "rule", "Research.M3")
+        self.add("12.11", "M3.ERed", "rule", "Research.M3")
+        self.entry("13.01", "definition", "176")
+        self.entry("13.02", "definition", "176")
+        self.entry("13.03", "definition", "176")
+        self.add("13.01", "M3.identT", "definition", "Research.M3")
+        for r in table(root, "handover/cc-065/STAR-13-STRENGTH.csv"):
+            n = num(r["proposition"].split(",")[0])
+            self.entry(n, "proposition")
+            for t in r["lean_positive"].split(";"):
+                self.add(n, "M3." + t.strip(), "proof", "Research.M3")
+        for names, role in ((STAR13, "proof"), (STAR13_PRINTED, "printed route")):
+            for t, ns in names.items():
+                for n in ns.split():
+                    self.add(n, "M3." + t, role, "Research.M3")
+
+    def star14(self, root):
+        self.entry("14.01", "definition", "184")
+        for r in table(root, "handover/cc-090/STAR-14-INVENTORY.csv"):
+            self.entry(num(r["number"]), r["kind"].split(" ")[0] if r["kind"].startswith("def") else "proposition", r["page"])
+        for n in ("14.01", "14.02", "14.03", "14.04"):
+            self.entry(n, "definition")
+            self.add(n, "M3.elim", "definition", "Research.M3")
+        for r in table(root, "handover/cc-120/STAR-14-ROUTES.csv"):
+            n = num(r["number"])
+            self.route[n] = r["route"]
+            for col, role in (("lean_route", "printed route"), ("lean_other_proof", "proof")):
+                for t in r[col].split():
+                    self.add(n, "M3." + t.strip(";,"), role, "Research.M3")
+
+    def star20_21(self, root):
+        newer = ("handover/cc-116/STAR-20-21-ROUTES.csv", "handover/cc-126/ROUTE-CLASSES.csv")
+        for path in ("handover/cc-120/STAR-20-INVENTORY.csv", "handover/cc-120/STAR-21-INVENTORY.csv", *newer):
+            if not (root / path).exists():
+                continue
+            for r in table(root, path):
+                n = num(r["number"])
+                if path not in newer:
+                    self.entry(n, r["kind"], r["page"])
+                if "class" in r:            # CC-126: the older word is kept beside the class
+                    self.fidelity[n] = r["class"]
+                else:
+                    self.route[n] = r["route"]
+                d = self.kind[n] == "definition"
+                for col, role in (("lean_route", "printed route"), ("lean_proof", "proof"), ("lean_other_proof", "proof")):
+                    for t in re.split(r"[;\s]+", r.get(col) or ""):
+                        if t:
+                            self.add(n, "M3." + t, "definition" if d else role, "Research.M3")
+
+    def star22(self, root):
+        """The pilot. All numbers of ∗22 are entries; only the first have Lean results."""
+        for r in table(root, "handover/cc-142/STAR-22-INVENTORY.csv"):
+            n = num(r["number"])
+            self.entry(n, r["kind"], r["page"])
+            if r["kind"] == "definition":
+                for t in r["lean"].split():
+                    self.add(n, "M3." + t, "definition", "Research.M3")
+        for r in table(root, "handover/cc-142/STAR-22-ROUTES.csv"):
+            n = num(r["number"])
+            self.fidelity[n] = r["class"]
+            for col, role in (("lean_route", "printed route"), ("lean_other_proof", "proof")):
+                for t in r[col].split():
+                    self.add(n, "M3." + t, role, "Research.M3")
+
+
+def readings(root):
+    """What the hand-made tables say a printed proof uses without citing it: our reading."""
+    for path, col, how in (("handover/cc-126/ROUTE-CLASSES.csv", "uncited", "used, not cited"),
+                           ("handover/cc-142/STAR-22-INVENTORY.csv", "used_not_cited", "used, not cited"),
+                           ("handover/cc-142/STAR-22-INVENTORY.csv", "omitted_but_announced", "left out, as PM announce")):
+        for r in table(root, path):
+            for m in re.finditer(r"∗(\d+)((?:·\d+)+)", r[col]):
+                for k in re.findall(r"\d+", m[2]):
+                    yield ("reading", r["number"], f"∗{m[1]}·{k}", path.split("/")[1], "", "", how, r[col])
+
+
+# What the restricted calculus of CC-129 does not prove. The table of CC-134 says it; the
+# statement of the Lean theorem it names must say the same.
+RESTRICTED = "handover/cc-135/STAR-9-10-11-DEPENDENCIES.csv"
+VERDICTS = {  # words of the table -> (verdict, what the statement must mention, what it must not)
+    "no": ("in Hist", {"Hist"}, {"Not", "Stage", "HistX"}),
+    "yes; at (∃y).elementary suffices": ("∗9·1 at (∃y).elementary", {"Not", "Hist", "Stage"}, {"HistX"}),
+    "yes; at (∃y).elementary does not suffice": ("∗9·1 at further quantified matrices", {"Not", "Stage"}, {"Hist", "HistX"})}
+OUTSIDE = ("9.21", "9.22", "9.3", "9.31")       # the propositions of ∗9 that are not in Hist
+
+
+def says(L, d):
+    """The calculi of CC-129, and negation, in the statement of d as written."""
+    return {k if isinstance(k, str) else k[0].split(".")[-1] for k in L.info[d]["ty"]} & {"Not", "Hist", "Stage", "HistX"}
+
+
+def printed_routes(rows):
+    """number -> which of OUTSIDE its printed proof goes back to, itself included.
+    Second demonstrations are left out: in ∗10 they belong to the alternative method. So are names such as *Syll*."""
+    g = defaultdict(set)
+    for r in rows:
+        if r["place"] in ("demonstration", "definition") and "." in r["citation"]:
+            g[r["entry"]].add(r["citation"])
+    def back(n):
+        seen, todo = {n}, [n]
+        while todo:
+            new = g[todo.pop()] - seen
+            seen |= new
+            todo += new
+        return seen & set(OUTSIDE)
+    return {n: back(n) for n in list(g)}
+
+
+def strength(root, L, reached):
+    """One row for each proposition of the table of CC-134, checked against Lean."""
+    out = []
+    for r in table(root, RESTRICTED):
+        if r["needs_generalized_9_1"] == "—":
+            continue
+        verdict, must, never = VERDICTS[r["needs_generalized_9_1"]]
+        names = re.split(r";\s*", r["lean_verdicts"])
+        d = L.only("M2.SectionB.Hist." + names[0])
+        if not must <= says(L, d) or never & says(L, d) or L.info[d]["kind"] != "theorem":
+            sys.exit(f"{r['entry']}: the table says {verdict}, {d[0]} says {sorted(says(L, d))}")
+        for x in names[1:]:                      # the other results named: they must exist
+            L.only("M2.SectionB.Hist." + x)
+        n = num(r["entry"])
+        out.append([r["entry"], verdict, d[0], {"yes": "yes", "no": "no"}.get(r["scope_definitions_alone_suffice"], ""),
+                    r["in_XTrace_at_quantified_letters"], " ".join(star(m) for m in sorted(reached.get(n.rstrip("ab"), ()), key=order)) or "none", r["printed_route_reaches"]])
+    return out
+
+
+# ---------------------------------------------------------------- the graph
+
+def build(root, raw):
+    L = Lean(raw)
+    E = Entries(root, L)
+    ax = L.axioms()
+    numbers_of = defaultdict(set)
+    for n, ds in E.results.items():
+        for d in ds:
+            numbers_of[d].add(n)
+    for pred in L.preds.values():
+        for c, ns in RULES.items():
+            k = (f"{pred[0]}.{c}", pred[1])
+            if k in L.info:
+                numbers_of[k] |= set(ns.split())
+    complete = {L.only(n) for n in COMPLETENESS}
+    premisses = {L.only(n): (n, t) for n, t in PREMISSES.items()}
+    register = defaultdict(set)
+    reg = {r["id"]: r for r in table(root, "handover/cc-120/ASSUMPTION-REGISTER.csv")}
+    for i, r in reg.items():
+        for t in re.split(r"[;,]\s*", r["lean_declarations"]):
+            t = t.strip()
+            if re.fullmatch(r"[A-Za-z][\w.']*", t):
+                for k in ((f"M3.{t}", m) for m in L.owners.get("M3." + t, [])):
+                    if i != "A36":
+                        register[k].add(i)
+
+    unknown = sorted(k[0] for k in L.info if L.info[k]["kind"] == "inductive" and not L.made(k) and L.is_calculus(k) and k[0] not in CALCULI)
+
+    def walk(d, n):
+        """Numbered results that the proof of d uses, and the shortest way to each."""
+        found, stop, dist, todo = {}, set(), {d: 0}, deque([d])
+        while todo:
+            k = todo.popleft()
+            for u in L.uses(k, "val"):
+                if u in dist:
+                    continue
+                dist[u] = dist[k] + 1
+                if u in complete:
+                    stop.add("completeness")
+                elif n not in numbers_of.get(u, ()) and numbers_of.get(u):
+                    found[u] = dist[u]
+                elif n in numbers_of.get(u, ()) and L.info[u]["kind"] == "theorem":
+                    todo.append(u)          # another result for n itself: look behind it
+                elif L.transfers(u):
+                    stop.add("transfer")
+                elif L.info[u]["kind"] in ("theorem", "def"):
+                    todo.append(u)
+        return found, stop
+
+    decls, edges = [], []
+    stated = defaultdict(set)                       # number -> numbers stated as premisses
+    stands = {L.only(k): v.split() for k, v in PREMISS_FOR.items()}
+    reach = defaultdict(lambda: defaultdict(set))   # number -> target -> roles
+    for n in sorted(E.kind, key=order):
+        for d, role in sorted(E.results[n].items()):
+            c = L.info[d]
+            st = L.statement(d)
+            calc = sorted(p for p, k in L.preds.items() if k in st)
+            for k in st:
+                if k[0] in unknown:
+                    sys.exit(f"{star(n)}: {d[0]} is stated for {k[0]}; put it in CALCULI")
+            found, stop = ({}, set()) if c["kind"] != "theorem" else walk(d, n)
+            targets = defaultdict(list)
+            for u, far in found.items():
+                ns = numbers_of[u] - {n}
+                same = {m for m in ns if m.split(".")[0] == n.split(".")[0]}
+                for m in same or ns:
+                    targets[m].append((far, u[0], len(same or ns)))
+            for m, ways in targets.items():
+                far, via, shared = min(ways)
+                reach[n][m].add(role)
+                note = [] if shared == 1 else [f"one of {shared} numbers for this result"]
+                if d[0].split(".")[-1] in STAR13:
+                    note.append("this theorem states several numbers together")
+                if E.kind.get(m) == "definition":
+                    note.append("definition")
+                elif via.rsplit(".", 1)[0] in {q for q, _ in L.preds.values()}:
+                    note.append("rule of the calculus")
+                if order(m) > order(n):
+                    note.append("a later number")
+                edges.append(("lean", star(n), star(m), role, d[0], via, "direct" if far == 1 else "through unnumbered lemmas", "; ".join(note)))
+            for k in sorted(st & set(premisses)):
+                nm, text = premisses[k]
+                edges.append(("assumption", star(n), "premiss: " + text, role, d[0], nm, "in the statement", ""))
+            if c["kind"] == "theorem":
+                stated[n] |= {m for k in st & set(stands) for m in stands[k]}
+            for i in sorted({i for k in st for i in register.get(k, ())}):
+                edges.append(("assumption", star(n), i, role, d[0], reg[i]["assumption"], "in the statement", reg[i]["kind"]))
+            if ax[d]:
+                edges.append(("assumption", star(n), "A36", role, d[0], reg["A36"]["assumption"], ", ".join(sorted(ax[d])), reg["A36"]["kind"]))
+            for p in calc:
+                if CALCULI[p][0] in ("ext", "broad"):
+                    edges.append(("extension", star(n), p, role, d[0], CALCULI[p][1], "in the statement", CALCULI[p][0]))
+            for i in sorted({i for k in st for i in register.get(k, ())}):
+                if reg[i]["kind"] == "Experimental extension":
+                    edges.append(("extension", star(n), i, role, d[0], reg[i]["assumption"], "in the statement", "ext"))
+            decls.append([star(n), d[0], d[1], role, c["kind"], " ".join(calc), " ".join(sorted(ax[d])) or "none", " ".join(sorted(stop)),
+                          " ".join(star(m) for m in sorted(targets, key=order))])
+
+    def world(d):  # M2 and M3 are separate object languages; a theorem of one is no premiss in the other
+        return d[1].split(".")[1] if d[1].startswith("Research.") else "Section A"
+
+    cites, status = [r for r in table(HERE, "printed-citations.csv")], []
+    for r in cites:
+        n, c = r["entry"], r["citation"]
+        if not c or n not in E.kind:
+            continue
+        edges.append(("printed", star(n), star(c) if "." in c else c, r["place"], "", "", f"p. {r['page']}", " ".join(star(x) for x in r["family"].split())))
+        members = r["family"].split() or [c]
+        got = set().union(*(reach[n][m] for m in members))
+        roles = set(E.results[n].values())
+        mine = set(E.results[n])
+        if E.kind[n] != "proposition":
+            s = "nothing to prove: definition or primitive"
+        elif not roles - {"definition", "rule"}:
+            s = "no Lean proof"
+        elif "printed route" in got:
+            s = "used on the printed route"
+        elif got:
+            s = "used in a proof"
+        elif stated[n] & set(members):
+            s = "stated in the theorem, as a premiss"
+        elif any(mine & set(E.results[m]) for m in members if m in E.results):
+            s = "one Lean theorem serves both"
+        elif all(E.kind.get(m) == "definition" for m in members):
+            s = "definition: written out"
+        elif all(int(m.split(".")[0]) <= 5 for m in members):
+            s = "propositional step, not under its number"
+        elif not any(E.results.get(m) for m in members):
+            s = "cited entry has no Lean result"
+        elif not {world(d) for m in members for d in E.results.get(m, ())} & {world(d) for d in mine}:
+            s = "cited entry formalized only in the other calculus"
+        else:
+            s = "not used under its number"
+        status.append([star(n), star(c) if "." in c else c, r["place"], s])
+
+    edges += readings(root)
+    reached = printed_routes(table(HERE, "printed-citations.csv"))
+    strong = strength(root, L, reached)
+    edges += [("strength", r[0].rstrip("ab"), r[1], "elementary letters", r[2], "", "not derivable in Hist: proved in Lean",
+               "wider scope definitions suffice instead" if r[3] == "yes" else "") for r in strong if r[1] != "in Hist"]
+    nodes = []
+    for n in sorted(E.kind, key=order):
+        ds = E.results[n]
+        calc = set().union(*(set(x[5].split()) for x in decls if x[0] == star(n)))
+        classes = {CALCULI[p][0] for p in calc}
+        nodes.append([star(n), n.split(".")[0], E.kind[n], E.page.get(n, ""), E.route.get(n, ""), E.fidelity.get(n, ""), len(ds),
+                      sum(v == "printed route" for v in ds.values()), " ".join(sorted(calc)), " ".join(sorted(classes))])
+    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached
+
+
+# ---------------------------------------------------------------- checks
+
+def check_axioms(root, L, ax):
+    """Every record in handover/*/VERIFIED-DECLARATIONS.csv that names a file."""
+    n, bad = 0, []
+    for path in sorted(glob.glob(str(root / "handover" / "cc-*" / "VERIFIED-DECLARATIONS.csv"))):
+        for r in table(root, path):
+            k = (r["declaration"], r["file"][:-5].replace("/", "."))
+            if k not in L.info:
+                bad.append(f"{k}: recorded, not found")
+                continue
+            n += 1
+            want = set() if r["axioms"] == "none" else set(r["axioms"].split(", "))
+            if want != ax[k]:
+                bad.append(f"{k[0]}: recorded {sorted(want)}, computed {sorted(ax[k])}")
+    if bad:
+        sys.exit("\n".join(bad[:20]))
+    return n
+
+
+def cross_check(root):
+    """The hand-made citation columns against the index of the transcription."""
+    mine = defaultdict(set)
+    for r in table(HERE, "printed-citations.csv"):
+        if r["citation"]:
+            mine[r["entry"]].add(r["citation"])
+    names = {r["citation"]: set(r["family"].split()) for r in table(HERE, "printed-citations.csv") if r["family"]}
+    out = []
+    for path, a, b in (("handover/cc-012/STAR-10-LEDGER.csv", "entry", "printed_citations"), ("handover/cc-027/STAR-11-LEDGER.csv", "entry", "printed_citations"),
+                       ("handover/cc-120/HISTORICAL-DEPENDENCIES.csv", "number", "printed_citations"), ("handover/cc-116/STAR-20-21-ROUTES.csv", "number", "printed_citations"),
+                       ("handover/cc-142/STAR-22-INVENTORY.csv", "number", "printed_citations")):
+        if not (root / path).exists():
+            continue
+        for r in table(root, path):
+            n, text = num(r[a]), r[b]
+            hand = {f"{m[1]}.{k}" for m in re.finditer(r"∗(\d+)((?:·\d+)+)", text) for k in re.findall(r"\d+", m[2])}
+            hand |= {w for w in names if re.search(rf"\b{w}\b", text)}
+            seen = mine.get(n, set())
+            only = {x for x in hand - seen - {n}}
+            more = {x for x in seen - hand}
+            if only or more:
+                out.append([star(n), Path(path).parent.name + "/" + Path(path).name, " ".join(star(x) if "." in x else x for x in sorted(only)), " ".join(star(x) if "." in x else x for x in sorted(more))])
+    return out
+
+
+def summary(root, nodes, decls, edges, status, checked, cross, strong, reached):
+    """GRAPH.md. Every figure is counted from the tables."""
+    secs = [str(x) for x in SECTIONS if any(r[1] == str(x) for r in nodes)]
+    sec = lambda n: n[1:].split("·")[0]
+    row = lambda xs: "| " + " | ".join(str(x) for x in xs) + " |"
+    out = ["# Dependency graph, in figures", "",
+           "Generated by `build_graph.py`; do not edit. Provisional, pending review by Codex. Nothing here has been",
+           "independently verified. Read `README.md` first: it says what each layer means and what it cannot show.", "",
+           "## Sources", ""]
+    out += [f"- {l}" for l in (root / "SOURCES.txt").read_text(encoding="utf8").splitlines()]
+    out += ["", f"{checked} recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.", "",
+            "## By section", "", row(["Section", "Definitions", "Primitives", "Propositions", "… with a Lean proof", "Class of the calculi used"]), "|---|---|---|---|---|---|"]
+    proved = {d[0] for d in decls if d[4] == "theorem"}
+    for s in secs:
+        ns = [r for r in nodes if r[1] == s]
+        k = Counter(r[2] for r in ns)
+        cl = Counter(r[9] or "none" for r in ns if r[2] == "proposition")
+        out.append(row(["∗" + s, k["definition"], k["primitive"], k["proposition"], sum(r[2] == "proposition" and r[0] in proved for r in ns),
+                        "; ".join(f"{a}: {b}" for a, b in cl.most_common())]))
+    none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
+    out += ["", "Propositions without a Lean proof of their own, ∗22 apart: " + (", ".join(n for n in none if sec(n) != "22") or "none") + ".",
+            f"In ∗22, the pilot, {sum(sec(n) == '22' for n in none)} propositions are not begun.",
+            "", "## What becomes of the printed citations", "",
+            "One count for each citation of an entry through ∗22, by place in the text. \"Demonstration\" takes in second",
+            "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
+            row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
+    c = Counter((r[3], r[2] == "prose") for r in status)
+    for s, _ in Counter(r[3] for r in status).most_common():
+        out.append(row([s, c[s, False], c[s, True]]))
+    out += ["", "## From section to section", "",
+            "Printed: pairs of numbers, demonstrations only, families such as *Syll* left out. Lean: pairs of numbers, definitions",
+            "and rules of the calculus left out. Rows depend on columns; an empty cell is 0.", ""]
+    printed = {(e[1], e[2]) for e in edges if e[0] == "printed" and e[3] != "prose" and e[2].startswith("∗")}
+    lean = {(e[1], e[2]) for e in edges if e[0] == "lean" and "definition" not in e[7] and "rule of" not in e[7] and "together" not in e[7]}
+    for title, pairs in (("Printed", printed), ("Lean", lean)):
+        k = Counter((sec(a), sec(b)) for a, b in pairs)
+        out += [row([title] + ["∗" + s for s in secs]), "|---" * (len(secs) + 1) + "|"]
+        out += [row(["**∗" + a + "**"] + [k[a, b] or "" for b in secs]) for a in secs if any(k[a, b] for b in secs)] + [""]
+    route = {r[0]: r[4] for r in nodes}
+    miss = defaultdict(list)
+    for n, ci, place, st in status:
+        if route.get(n) == "exact" and place in ("demonstration", "second demonstration") and st == "not used under its number":
+            miss[n].append(ci)
+    ex = sum(v == "exact" for v in route.values())
+    fid = Counter(r[5] for r in nodes if r[5])
+    refs = Counter(r["class"] for p in ("handover/cc-126/ROUTE-CLASSES.csv", "handover/cc-142/STAR-22-ROUTES.csv") for r in table(root, p) if r["basis"] == "references")
+    out += ["## Classes of CC-126", "",
+            f"{sum(fid.values())} routes have been classified: {'; '.join(f'{k} {v}' for k, v in fid.most_common())}. The definitions await approval by",
+            f"Jack and Codex. Of those called EXACT, {refs['EXACT']} rest on references alone: PM print no lines to compare.",
+            "Every other route keeps the older word, which has a looser sense and must not be read as EXACT.", "",
+            "## Routes called \"exact\" in the older sense, and what their Lean proofs use", "",
+            f"Of {ex} routes that the tables of CC-120 and CC-116 call exact, {ex - len(miss)} have no citation of the kind",
+            "\"not used under its number\". For the others, the Lean proof takes the step from an unnumbered lemma instead of",
+            "the Lean result for the number cited. This does not show that the route is wrong: it lists steps to look at.", ""]
+    now = {r[0]: r[5] for r in nodes}
+    out += [f"- {n}{' (now ' + now[n] + ')' if now[n] else ''}: {', '.join(miss[n])}" for n in sorted(miss, key=lambda n: order(num(n)))]
+    prem = defaultdict(set)
+    for e in edges:
+        if e[0] == "assumption" and e[2].startswith("premiss: "):
+            prem[e[2][9:]].add(e[1])
+    out += ["", "## Premisses stated in the theorems", "", row(["Premiss", "Numbers with a result that states it"]), "|---|---|"]
+    out += [row([p, len(ns)]) for p, ns in sorted(prem.items(), key=lambda x: (-len(x[1]), x[0]))]
+    ext = defaultdict(set)
+    for e in edges:
+        if e[0] == "extension":
+            ext[e[2], e[5], e[7]].add(e[1])
+    out += ["", "## Calculi and assumptions beyond the text", "",
+            "`broad`: allows more than ∗9 states. `ext`: an experimental extension. The last column counts numbers for which",
+            "no other Lean result avoids it.", "", row(["", "What it is", "Class", "Numbers", "… with no result that avoids it"]), "|---|---|---|---|---|"]
+    uses = defaultdict(set)
+    for e in edges:
+        if e[0] == "extension":
+            uses[e[1], e[4]].add(e[2])
+    byn = defaultdict(list)
+    for d in decls:
+        if d[4] == "theorem":
+            byn[d[0]].append(d[1])
+    for (i, what, cls), ns in sorted(ext.items(), key=lambda x: (-len(x[1]), x[0])):
+        only = sum(all(i in uses[n, d] for d in byn[n]) for n in ns if byn[n])
+        out.append(row([f"`{i}`", what, cls, len(ns), only]))
+    v = Counter((r[0][1:].split("·")[0], r[1]) for r in strong)
+    kinds = [x[0] for x in VERDICTS.values()]
+    down = [n for n in reached if reached[n] and n not in OUTSIDE]
+    ds = Counter(n.split(".")[0] for n in down)
+    un = [r[0] for r in strong if r[1] == "in Hist" and r[6] != "none"]
+    apart = [r[0] for r in strong if (r[5] == "none") != (r[6] == "none")]
+    out += ["", "## ∗9·1 for elementary functions only (CC-129 to CC-135)", "",
+            "`Hist` has ∗9·1 at elementary functions only. Each verdict is a Lean theorem about that calculus, for elementary letters,",
+            "and not about PM itself. It concerns ∗10 and ∗11 as derived from ∗9, not the alternative method of ∗10.", "",
+            row(["Section"] + kinds), "|---|---|---|---|"]
+    out += [row(["∗" + s] + [v[s, k] for k in kinds]) for s in ("9", "10", "11")]
+    out += [row(["all"] + [sum(v[s, k] for s in ("9", "10", "11")) for k in kinds]), "",
+            f"Printed proofs that go back to one of {', '.join(star(n) for n in OUTSIDE)}, none of which is in `Hist`: " +
+            ", ".join(f"∗{s} {ds[s]}" for s in sorted(ds, key=int)) + ".",
+            "Numbers cited in first demonstrations and definitions are followed; second demonstrations and names such as *Syll* are not.",
+            "From ∗12 on the counts say what the print goes back to. The Lean proofs there are in another object language and do not",
+            f"depend on these results. By CC-134, {len(un)} propositions are in `Hist` although their printed proof goes this way.", "",
+            f"The two readings of the printed routes differ at {len(apart)} numbers: {', '.join(apart) or 'none'}. CC-134 reads \"similar proof\" as",
+            "the citations of the proof it points to; the index of the transcription has only what is printed at the entry.",
+            "At ∗10·34, ·36 and ·37 PM print a second method inside the entry, which the index cannot tell apart and CC-134 leaves out."]
+    out += ["", f"## Check of the hand-made citation tables", "",
+            f"{len(cross)} rows of `citation-crosscheck.csv` differ from the transcription. Most add citations from comments,",
+            "which the tables leave out on purpose. Rows where the table has a citation that the entry does not: " +
+            ("; ".join(f"{r[0]} ({r[2]})" for r in cross if r[2]) or "none") + ".", ""]
+    return "\n".join(out)
+
+
+def text(header, rows):
+    b = io.StringIO()
+    w = csv.writer(b, lineterminator="\n")
+    w.writerow(header)
+    w.writerows(rows)
+    return b.getvalue()
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--root", type=Path, required=True)
+    p.add_argument("--raw", type=Path, required=True)
+    p.add_argument("--out", type=Path, default=HERE)
+    p.add_argument("--check", action="store_true")
+    a = p.parse_args()
+    L, E, ax, nodes, decls, edges, status, unknown, strong, reached = build(a.root, a.raw)
+    checked = check_axioms(a.root, L, ax)
+    files = {
+        "nodes.csv": text(["number", "section", "kind", "page", "route_older_wording", "class_cc126", "lean_results", "printed_route_results", "calculi", "calculus_classes"], nodes),
+        "declarations.csv": text(["number", "declaration", "module", "role", "kind", "calculi", "axioms", "proof_stops_at", "uses_numbers"], decls),
+        "edges.csv": text(["layer", "source", "target", "role_or_place", "declaration", "through", "how", "note"], sorted(set(edges))),
+        "citation-status.csv": text(["number", "citation", "place", "status"], status),
+        "restricted-star9.csv": text(["number", "verdict", "lean_theorem", "wider_scope_definitions_suffice", "at_quantified_letters", "printed_route_reaches", "printed_route_reaches_cc134"], strong),
+        "citation-crosscheck.csv": text(["number", "table", "only_in_table", "only_in_transcription"], cross_check(a.root)),
+    }
+    files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached)
+    print(f"{checked} axiom reports recomputed, all as recorded")
+    print("calculi outside the classification (metatheory only):", " ".join(unknown))
+    print("nodes", len(nodes), "| declarations", len(decls), "| edges", dict(Counter(e[0] for e in set(edges))))
+    for s, c in Counter((x[3]) for x in status).most_common():
+        print(f"  {c:5d}  {s}")
+    bad = []
+    for f, t in files.items():
+        path = a.out / f
+        if a.check:
+            if not path.exists() or path.read_text(encoding="utf8") != t:
+                bad.append(f)
+        else:
+            path.write_text(t, encoding="utf8")
+    if bad:
+        sys.exit(f"differ from the committed files: {', '.join(bad)}")
+
+
+if __name__ == "__main__":
+    main()

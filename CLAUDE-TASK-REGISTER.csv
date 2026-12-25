@@ -308,3 +308,8 @@ CC-117,XVI,M2 questions,∗1·2 in XTrace at ∀…∃… formulas; TTrace conse
 CC-118,XVI,Literature,Holmes draft read,partial,claude/historical-classes-cc091,handover/cc-120/LITERATURE-COMPARISON.md,"Church, Landini, Mares, Peressini, Klement in full",
 CC-119,XVI,Contribution memorandum,Private; not in the repository,drafted,claude/historical-classes-cc091,held privately,Review,
 CC-120,XVI,Review package,,drafted,claude/historical-classes-cc091,handover/cc-120/CC-120-HANDOVER.md,Review,
+CC-125,XVII,Readings reconciled,Seven confirmed by a second reader; ∗14·111 not closed,partial,claude/readings-cc125,handover/page-readings/CC-125-RECONCILIATION.md,p. 184 in another first-edition copy,
+CC-138,XVII,Literature,Five works not read in full,partial,held privately,,"Peressini, Mares, Church, Landini 1998 and 2000",
+CC-139,XVII,Comparison of formalizations,,drafted,held privately,,Review,
+CC-143,XVII,Dependency graph,∗1 to ∗22; six layers,drafted,claude/project-thread-g8fakf,Research/Dependencies/graph/README.md,Review,
+CC-145,XVII,Consolidated handover,Draft pull requests #191 to #196,drafted,claude/project-thread-g8fakf,handover/cc-145/CC-145-HANDOVER.md,Review,

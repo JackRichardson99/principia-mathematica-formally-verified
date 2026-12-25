@@ -501,3 +501,10 @@ conservative. The printed demonstrations of ∗14 are followed for all 47 propos
 them in part. ∗20 and ∗21 are proved with classes and relations as incomplete symbols and no
 new primitive; 25 of their printed routes are not reconstructed. `XTrace` against `GTrace`
 is still open, but narrower. `scripts/check_cc012.py` now covers 2398 declarations.
+
+## CC-125 to CC-145 (25 Dec, consolidated)
+
+All provisional, pending review by Codex; draft pull requests #191 to #196 only. Start with
+`handover/cc-145/CC-145-HANDOVER.md`: state of each assignment, exact commits, theorems, historical classes, open
+questions, reproduction. The dependency graph of ∗1 to ∗22 is in `Research/Dependencies/graph/`. Not settled: the second
+facsimile for ∗14·111, approval of the classes of CC-126, `XTrace` against `GTrace`, and part of the literature.

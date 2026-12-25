@@ -1,0 +1,166 @@
+"""Controls for the cross-section dependency graph (CC-143). No Lean needed."""
+import sys, tempfile, unittest
+from collections import defaultdict
+from pathlib import Path
+
+GRAPH = Path(__file__).resolve().parents[1] / "Research" / "Dependencies" / "graph"
+sys.path.insert(0, str(GRAPH))
+import build_graph as bg          # noqa: E402
+import printed_citations as pc    # noqa: E402
+
+
+def lean(lines, calculi):
+    """A Lean side made of the given records, with its own list of calculi."""
+    with tempfile.NamedTemporaryFile("w", suffix=".txt", encoding="utf8") as f:
+        f.write("\n".join("\t".join(x) for x in lines) + "\n")
+        f.flush()
+        old, bg.CALCULI = bg.CALCULI, {c: ("base", "") for c in calculi}
+        try:
+            return bg.Lean(f.name)
+        finally:
+            bg.CALCULI = old
+
+
+C = lambda name, kind, ty="-", val="-", parent="-", aux="-", mod="A": ("C", mod, name, kind, parent, aux, ty, val)
+BASE = [("M", "A", ""), C("D", "inductive"), C("D.mp", "constructor", "D", parent="D"), C("D.r", "constructor", "D", parent="D"),
+        C("D.rec", "recursor", "D D.mp D.r", parent="D"), C("D.casesOn", "def", "D D.mp D.r", "D.rec"),
+        ("X", "propext", "propext"), ("X", "Nat", "-")]
+
+
+class Citations(unittest.TestCase):
+    def cite(self, text):
+        return set(pc.cite(text))
+
+    def test_contracted_numbers(self):
+        self.assertEqual(self.cite(r"⟦\text{*10·11·21}⟧"), {("10.11", "demonstration"), ("10.21", "demonstration")})
+
+    def test_round_brackets_are_definitions(self):
+        self.assertEqual(self.cite(r"⟦\text{*4·2.(*14·01)}⟧"), {("4.2", "demonstration"), ("14.01", "definition")})
+
+    def test_line_numbers_are_not_citations(self):
+        self.assertEqual(self.cite(r"⟦\text{(1).(2)}. \supset ⟧"), set())
+
+    def test_prose_is_kept_apart(self):
+        self.assertEqual(self.cite("This is used in *37·65."), {("37.65", "prose")})
+
+    def test_names(self):
+        self.assertIn(("Transp", "demonstration"), self.cite(r"⟦[\text{Transp}] \supset⟧"))
+        self.assertEqual(self.cite("We call this Syll in what follows."), set())
+
+    def test_summary_is_not_the_entry(self):
+        page = "<h2>*9. X</h2><p><b>*9·1.</b> claim</p><p>as in *9·9</p><p><b>*9·1.</b> claim [*1·2]</p><p><b>*9·1.</b> claim [*1·3]</p>"
+        times = pc.entries(page)["9.1"]
+        self.assertEqual(len(times), 3)
+
+
+class LeanSide(unittest.TestCase):
+    def test_an_axiom_is_refused(self):
+        with self.assertRaises(SystemExit):
+            lean(BASE + [C("hidden", "axiom", "D")], ["D"])
+
+    def test_axioms_go_through_every_lemma(self):
+        L = lean(BASE + [C("a", "theorem", "D", "propext"), C("a._proof_1", "theorem", "D", "a", aux="aux"), C("b", "theorem", "D", "a._proof_1")], ["D"])
+        self.assertEqual(L.axioms()["b", "A"], {"propext"})
+
+    def test_made_constants_are_looked_through(self):
+        L = lean(BASE + [C("a", "theorem", "D", "D.r"), C("b._proof_1", "theorem", "D", "a", aux="aux"), C("b", "theorem", "D", "b._proof_1")], ["D"])
+        self.assertIn(("a", "A"), L.uses(("b", "A"), "val"))
+
+    def test_induction_on_derivations_is_not_use_of_the_rules(self):
+        L = lean(BASE + [C("t", "theorem", "D", "D.rec D.mp D.r"), C("u", "theorem", "D", "D.r")], ["D"])
+        self.assertTrue(L.transfers(("t", "A")))
+        self.assertFalse(L.transfers(("u", "A")))
+
+    def test_same_name_in_two_modules(self):
+        rows = BASE + [("M", "B", ""), ("M", "Z", "B"), C("n", "theorem", "Nat", "Nat"), C("n", "theorem", "Nat", "propext", mod="B"), C("z", "theorem", "Nat", "n", mod="Z")]
+        self.assertEqual(lean(rows, ["D"]).info["z", "Z"]["val"], [("n", "B")])
+
+    def test_wrong_axiom_record_is_refused(self):
+        L = lean([("M", "Research.A", ""), C("D", "inductive", mod="Research.A"), C("a", "theorem", "Nat", "propext", mod="Research.A"),
+                  ("X", "propext", "propext"), ("X", "Nat", "-")], ["D"])
+        for axioms, good in (("propext", True), ("none", False), ("propext, Quot.sound", False)):
+            with tempfile.TemporaryDirectory() as t:
+                d = Path(t) / "handover" / "cc-001"
+                d.mkdir(parents=True)
+                (d / "VERIFIED-DECLARATIONS.csv").write_text(f'declaration,file,axioms\na,Research/A.lean,"{axioms}"\n', encoding="utf8")
+                if good:
+                    self.assertEqual(bg.check_axioms(Path(t), L, L.axioms()), 1)
+                else:
+                    with self.assertRaises(SystemExit):
+                        bg.check_axioms(Path(t), L, L.axioms())
+
+
+    def test_a_wrong_verdict_is_refused(self):
+        """The table of CC-134 and the statement of its Lean theorem must agree."""
+        P = "M2.SectionB.Hist."
+        rows = [("M", "A", ""), C("D", "inductive"), C(P + "Hist", "def", "Nat"), C(P + "Stage", "def", "Nat"), ("X", "Not", "-"), ("X", "Nat", "-"),
+                C(P + "t9_1", "theorem", P + "Hist"), C(P + "t9_31", "theorem", f"Not {P}Stage")]
+        L = lean(rows, ["D"])
+        for name, words, good in (("t9_1", "no", True), ("t9_31", "yes; at (∃y).elementary does not suffice", True), ("t9_31", "no", False),
+                                  ("t9_1", "yes; at (∃y).elementary suffices", False)):
+            with tempfile.TemporaryDirectory() as t:
+                f = Path(t) / bg.RESTRICTED
+                f.parent.mkdir(parents=True)
+                f.write_text("entry,needs_generalized_9_1,scope_definitions_alone_suffice,in_XTrace_at_quantified_letters,printed_route_reaches,lean_verdicts\n"
+                             f"∗9·1,{words},—,yes,none,{name}\n", encoding="utf8")
+                if good:
+                    self.assertEqual(len(bg.strength(Path(t), L, {})), 1)
+                else:
+                    with self.assertRaises(SystemExit):
+                        bg.strength(Path(t), L, {})
+
+
+class Committed(unittest.TestCase):
+    """The committed tables agree with one another."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.t = {f: bg.table(GRAPH, f + ".csv") for f in ("nodes", "declarations", "edges", "citation-status", "printed-citations")}
+
+    def test_layers(self):
+        self.assertEqual({e["layer"] for e in self.t["edges"]}, {"printed", "lean", "reading", "assumption", "extension", "strength"})
+
+    def test_ends_are_nodes(self):
+        nodes = {n["number"] for n in self.t["nodes"]}
+        for e in self.t["edges"]:
+            if e["layer"] not in ("printed", "reading"):
+                self.assertIn(e["source"], nodes)
+            if e["layer"] == "lean":
+                self.assertTrue(e["target"] in nodes, e)
+
+    def test_no_proof_is_claimed_for_an_underivable_proposition(self):
+        """An underivability result is in its own layer; it is never a Lean result for the number."""
+        self.assertFalse([d for d in self.t["declarations"] if d["declaration"].startswith("M2.SectionB.Hist.")])
+        self.assertEqual(sum(e["layer"] == "strength" for e in self.t["edges"]), 98)
+
+    def test_lean_edges_repeat_the_declarations(self):
+        a, b = defaultdict(set), {}
+        for e in self.t["edges"]:
+            if e["layer"] == "lean":
+                a[e["source"], e["declaration"]].add(e["target"])
+        for d in self.t["declarations"]:
+            b[d["number"], d["declaration"]] = set(d["uses_numbers"].split())
+        self.assertEqual({k: v for k, v in b.items() if v}, dict(a))
+
+    def test_no_theorem_rests_on_itself(self):
+        """Theorems only: a definition may be shared by several numbers."""
+        theorem = {d["declaration"] for d in self.t["declarations"] if d["kind"] == "theorem"}
+        after = defaultdict(set)
+        for e in self.t["edges"]:
+            if e["layer"] == "lean" and e["through"] in theorem:
+                after[e["declaration"]].add(e["through"])
+        state = {}
+
+        def visit(k):
+            self.assertNotEqual(state.get(k), 1, k)
+            if k not in state:
+                state[k] = 1
+                for j in after[k]:
+                    visit(j)
+                state[k] = 2
+        for k in list(after):
+            visit(k)
+
+
+if __name__ == "__main__":
+    unittest.main()

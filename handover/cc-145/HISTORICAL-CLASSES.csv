@@ -1,0 +1,56 @@
+number,page,class,basis,class_before,emendations,uncited,inherits,lean_route,lean_other_proof,reason,pull_request,commit
+∗20·4,204,PARTIAL,references,in part,,∗11·23,∗20·3 not audited,p20_4 up3 isCls_swap,g_4,∗11·23 is not cited; ∗20·3 is used one type up,#193,af09d9c
+∗20·41,204,EXACT,references,exact,,,∗20·4 PARTIAL; ∗20·151 not audited,p20_41,m_41,the two citations and detachment,#193,af09d9c
+∗20·51,204,EXACT,lines,exact,,,"∗14·17 not audited, and uses ∗13·16 uncited; ∗20·5 and ∗20·3 not audited",p20_51a p20_51b p20_51,star20_51,"three printed lines, each with its citations",#193,af09d9c
+∗20·52,204,EXACT,lines,exact,,,"∗20·51 EXACT; ∗14·204 not audited, and uses ∗13·16 uncited",p20_52a p20_52,star20_52,"line (1) and the conclusion, each with its citations",#193,af09d9c
+∗20·55,205,PARTIAL,lines,in part,,∗20·21; a change of scope by ∗12·1,∗20·33 and ∗20·54 not audited,p20_55a p20_55 p20_55' iota_line,m_55,see cc-116/ROUTES.md §2,#193,af09d9c
+∗20·56,205,EXACT-ANALOGUE,references,exact,,,∗20·55 PARTIAL,p20_56_cited p14_21_class,m_56,∗14·21 is for descriptions of individuals and is cited for a class. PM say on p. 206 that analogues are quoted by the number of the original; ∗20·56 comes just before that sentence,#193,af09d9c
+∗20·57,205,PARTIAL,lines,in part,,∗20·21; ∗20·25 for ∗13·183; a change of scope by ∗12·1,∗20·54 not audited,p20_57 iota_line,g_57,see cc-116/ROUTES.md §2,#193,af09d9c
+∗20·58,205,PARTIAL,lines,in part,,∗20·21; a change of scope by ∗12·1,∗20·54 not audited,p20_58 iota_line,g_58,see cc-116/ROUTES.md §2,#193,af09d9c
+∗20·59,206,PARTIAL,lines,in part,,"∗11·23, twice",∗14·13 not audited,p20_59_lines p20_59,g_59,see cc-116/ROUTES.md §2,#193,af09d9c
+∗20·633,207,RECONSTRUCTED,references,exact,E6,,none,cite11_07 p20_633 p20_633c,g_633,"the proposition is in words, and so is its reason. The formula, two orders of (φ), (ψ), is ours, and ∗11·07, primitive in PM, is derived",#193,af09d9c
+∗20·701,208,EXACT-ANALOGUE,as in,exact,,"∗11·2, twice; forced by the second variable x",∗20·111 not audited,p20_701b p20_701_lines,g_701,"∗20·112 with ∗12·11 for ∗12·1, as PM direct",#193,af09d9c
+∗20·702,208,EXACT-ANALOGUE,as in,exact,,"an exchange of (x) and (φ), as ∗20·701",∗20·111 not audited,p20_702b p20_702_lines,g_702,as ∗20·701,#193,af09d9c
+∗20·703,208,RECONSTRUCTED,lines,exact,E4; E5,,∗20·1 not audited,p20_703_1 p20_703_1b p20_703b p20_703_1c p20_703_2 p20_703_3b p20_703_lines,g_703,"line (2) does not come from the line before it as printed, and ∗10·281 cannot give line (3)",#193,af09d9c
+∗21·4,215,PARTIAL,references,in part,,∗11·23,∗20·3 not audited,p20_4 up3 isCls_swap,g_4,∗11·23 is not cited; ∗20·3 is used one type up,#193,af09d9c
+∗21·41,215,EXACT,references,exact,,,∗21·4 PARTIAL; ∗21·151 not audited,p20_41,m_41,the two citations and detachment,#193,af09d9c
+∗21·55,215,PARTIAL,references,in part,,∗21·21; a change of scope by ∗12·11,∗21·33 and ∗21·54 not audited,p20_55a p20_55 p20_55' iota_line,m_55,see cc-116/ROUTES.md §2,#193,af09d9c
+∗21·56,215,EXACT-ANALOGUE,references,exact,,,∗21·55 PARTIAL,p20_56_cited p14_21_class,m_56,"as ∗20·56, for a description of a relation",#193,af09d9c
+∗21·57,215,PARTIAL,references,in part,,∗21·21; ∗21·25 for ∗13·183; a change of scope by ∗12·11,∗21·54 not audited,p20_57 iota_line,g_57,see cc-116/ROUTES.md §2,#193,af09d9c
+∗21·58,215,PARTIAL,references,in part,,∗21·21; a change of scope by ∗12·11,∗21·54 not audited,p20_58 iota_line,g_58,see cc-116/ROUTES.md §2,#193,af09d9c
+∗21·633,216,RECONSTRUCTED,as in,exact,E6,,none,cite11_07 p20_633 p20_633c,g_633,"as ∗20·633, to which PM refer",#193,af09d9c
+∗21·701,216,EXACT-ANALOGUE,as in,exact,,"∗11·2, as ∗20·701","∗21·111, whose statement is emended (E2)",p20_701b p20_701_lines,g_701,"as ∗20·701, for a relation",#193,af09d9c
+∗21·702,216,RECONSTRUCTED,as in,exact,E3,"an exchange of (x) and (R), as ∗20·701","∗21·111, whose statement is emended (E2)",p20_702b p20_702_lines,g_702,"the statement is printed with g!(R, x) for f(x, R)",#193,af09d9c
+∗21·703,216,RECONSTRUCTED,as in,exact,E4; E5,,∗21·1 and ∗20·1 not audited,p20_703_1 p20_703_1b p20_703b p20_703_1c p20_703_2 p20_703_3b p20_703_lines,g_703,"the demonstration referred to is that of ∗20·703, with its emendations. The statement is as printed",#193,af09d9c
+∗21·704,216,RECONSTRUCTED,as in,exact,E4; E5,,∗21·1 and ∗20·1 not audited,p20_703_1 p20_703_1b p20_703b p20_703_1c p20_703_2 p20_703_3b p20_703_lines,g_703,"the demonstration referred to is that of ∗20·703, with its emendations. The statement is as printed",#193,af09d9c
+∗21·705,216,RECONSTRUCTED,as in,exact,E4; E5,,∗21·1 and ∗20·1 not audited,p20_703_1 p20_703_1b p20_703b p20_703_1c p20_703_2 p20_703_3b p20_703_lines,g_703,"the demonstration referred to is that of ∗20·703, with its emendations. The statement is as printed",#193,af09d9c
+∗22·1,220,EXACT,references,,,,,p22_1,,both sides are one formula by ∗22·01,#195,a74fe86
+∗22·2,220,EXACT,references,,,,∗20·2 not audited,p22_2,,∗20·2 at the function of ∗22·02,#195,a74fe86
+∗22·3,220,EXACT,references,,,,∗20·2 not audited,p22_3,,∗20·2 at the function of ∗22·03,#195,a74fe86
+∗22·31,220,EXACT,references,,,,∗20·2 not audited,p22_31,,∗20·2 at the function of ∗22·04,#195,a74fe86
+∗22·32,220,PARTIAL,references,,,∗20·3; ∗20·15 (∗20·13),∗20·3 not audited,p22_32,,"the references give x̂(x∈α . x∈−β); x∼∈β for x∈−β under the circumflex is not among them. ∗20·32 is not used, for it does not do this step",#195,a74fe86
+∗22·33,220,EXACT,references,,,,∗20·3 not audited,p22_33,s22_33,"∗22·2 has one formula on both sides here, checked by `rfl` in Star22.lean; so ∗22·02 serves for it. A fact about the no-class reading, not about PM",#195,a74fe86
+∗22·34,220,EXACT,references,,,,∗20·3 not audited,p22_34,s22_34,"as for ∗22·33, with ∗22·3",#195,a74fe86
+∗22·35,220,EXACT,references,,,,∗20·3 not audited,p22_35,s22_35,"as for ∗22·33, with ∗22·31",#195,a74fe86
+∗22·351,220,EXACT,lines,,,,∗22·35 EXACT; ∗20·43 not audited,p22_351,,"three theorems for the printed lines. The first two printed lines differ only by ""(x)"" and are one theorem",#195,a74fe86
+∗22·36,220,EXACT,references,,,,"∗20·41 EXACT, from ∗20·4 PARTIAL",p22_36,,∗20·41 at the function of ∗22·02,#195,a74fe86
+∗22·37,220,EXACT,references,,,,"∗20·41 EXACT, from ∗20·4 PARTIAL",p22_37,,∗20·41 at the function of ∗22·03,#195,a74fe86
+∗22·38,220,EXACT,references,,,,"∗20·41 EXACT, from ∗20·4 PARTIAL",p22_38,,∗20·41 at the function of ∗22·04,#195,a74fe86
+∗22·39,220,EXACT,lines,,,,∗22·33 EXACT; ∗20·3 ∗20·33 not audited,p22_39,,"each printed line is a theorem. ∗10·11, between (1) and ∗20·33, is not cited: the class turns on T3",#195,a74fe86
+∗22·391,220,EXACT-ANALOGUE,as in,,,,∗22·34 EXACT; ∗20·3 ∗20·33 not audited,p22_391,,"""Similar proof"": the lines of ∗22·39 with ∗22·34. Turns on T3 as ∗22·39 does",#195,a74fe86
+∗22·392,220,EXACT-ANALOGUE,as in,,,,∗22·35 EXACT; ∗20·3 ∗20·33 not audited,p22_392,,"""Similar proof"": the lines of ∗22·39 with ∗22·35. Turns on T3 as ∗22·39 does",#195,a74fe86
+∗22·4,220,EXACT,lines,,,,∗22·1 EXACT,p22_4 p22_4_lines,,"three printed lines; ∗22·1 and ∗4·38 say little here, both sides being one formula",#195,a74fe86
+∗22·41,220,EXACT,references,,,,∗22·4 EXACT; ∗20·43 not audited,p22_41,,the two references and detachment,#195,a74fe86
+∗22·42,221,EXACT,references,,,,,p22_42,,Id under (x),#195,a74fe86
+∗22·43,221,PARTIAL,references,,,∗22·33,∗22·33 EXACT,p22_43,s22_43,"∗3·26 is about x∈α . x∈β; to have x∈α∩β wants ∗22·33. The notice that this will be left out comes later (p. 221), so T4 does not reach it. Lean adds it by ∗10·413",#195,a74fe86
+∗22·44,221,EXACT,references,,,,,p22_44,,∗10·3 itself,#195,a74fe86
+∗22·441,221,EXACT,references,,,,,p22_441,p23_441,"∗10·1 at the name x, then Imp",#195,a74fe86
+∗22·45,221,EXACT,lines,,,,∗22·1 ∗22·33 EXACT,p22_45,,"three printed lines, three theorems",#195,a74fe86
+∗22·46,221,EXACT,references,,,,∗22·441 EXACT,p22_46,p23_46,∗22·441 and Perm,#195,a74fe86
+∗22·47,221,EXACT,references,,,,∗22·43 PARTIAL; ∗22·44 EXACT,p22_47,,"the two references, at α∩β, α, γ",#195,a74fe86
+∗22·48,221,PARTIAL,references,,,∗22·33; ∗10·413,∗22·33 EXACT,p22_48,s22_48,"∗10·31 is about products of propositions; to have α∩γ and β∩γ wants ∗22·33 and ∗10·413, as PM cite them for ∗22·45",#195,a74fe86
+∗22·481,221,EXACT,lines,,,,∗22·41 EXACT; ∗22·48 PARTIAL,p22_481,,"three printed lines, three theorems; ∗22·48 twice, once with α and β exchanged",#195,a74fe86
+∗22·49,221,PARTIAL,references,,,∗22·33; ∗10·413,∗22·33 EXACT,p22_49,s22_49,"as ∗22·48, with ∗10·39",#195,a74fe86
+∗22·5,221,EXACT,lines,,,,∗22·33 EXACT; ∗20·43 not audited,p22_5a p22_5,s22_5_iff,line (1) and the conclusion are two theorems,#195,a74fe86
+∗22·51,221,EXACT,references,,,,∗22·33 EXACT; ∗20·43 not audited,p22_51,s22_51,the four references in order; ∗22·33 twice,#195,a74fe86
+∗22·52,221,EXACT,references,,,,∗22·33 EXACT; ∗20·43 not audited,p22_52,s22_52,the four references in order; ∗22·33 four times,#195,a74fe86
