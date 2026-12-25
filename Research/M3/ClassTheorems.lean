@@ -495,7 +495,39 @@ theorem g_59 (mm : Leib G Ax as) : CThm G Ax (.iff (iotaC as (.base f) (eqC as (
   · rintro ⟨u, su, c, w, sw, q, s⟩; exact ⟨w, sw, q, w, sw, co_trans c (E su sw s), same_refl w⟩
 end Alone
 
-/-- ∗20·701·702·703, ∗21·701–705: two variable classes, of any two kinds. ∗12·11 is taken at f. -/
+/-- ∗20·701, ∗21·701: a variable class and a variable of any type b. ∗12·11 at f. -/
+theorem g_701 {b : RTy} (qb : Predicative b) (hf : TY G (rpush b (rpush (cl as) rnil)) f) (r : RedAt G Ax (.cons (cl as) (.cons b .nil)) f) :
+    CThm G Ax (.ex (cl (.cons (cl as) (.cons b .nil))) (.all (cl as) (.all b (.iff
+      (.cls as (.base (lN as (cv as))) (.base (rapply ⟨free, fun i => match i with | 0 => bound 1 | 1 => bound 0 | i+2 => bound (i+4)⟩ f)))
+      (.cls as (.base (lN as (cv as))) (.base (.atom (app (app (bound 3) (bound 0)) (bound 1))))))))) := by
+  have qa := cl_pred pa
+  have a1 : TY G (pushN as (rpush b (rpush (cl as) (rpush (cl (.cons (cl as) (.cons b .nil))) rnil)))) (lN as (cv as)) := q_lN (cv_typed as _) _
+  have f1 : TY G (rpush (cl as) (rpush b (rpush (cl as) (rpush (cl (.cons (cl as) (.cons b .nil))) rnil)))) (rapply ⟨free, fun i => match i with | 0 => bound 1 | 1 => bound 0 | i+2 => bound (i+4)⟩ f) :=
+    qtyped_apply ⟨fun _ _ e => .var e, fun i c e => by match i with | 0 => exact .idx e | 1 => exact .idx e | i+2 => cases e⟩ hf
+  refine c_valid rich cc ⟨cl_pred ⟨qa, qb, trivial⟩, qa, qb, t_iff ⟨pa, a1, f1⟩ ⟨pa, a1, _, .ap (.ap (.idx rfl) (.idx rfl)) (.idx rfl)⟩⟩ fun M v σ m ρ => ?_
+  obtain ⟨F, sF, k⟩ := (tru_compN (as := .cons (cl as) (.cons b .nil)) σ ρ).mp (v _ r σ m ρ)
+  rw [c_ex]; refine ⟨F, sF, ?_⟩
+  rw [c_all]; intro u _
+  rw [c_all]; intro w sw
+  rw [c_iff]
+  exact exists_congr fun u' => and_congr_right fun su' => and_congr .rfl ((tru_apply ⟨fun _ => rfl, fun i => by match i with | 0 => rfl | 1 => rfl | i+2 => rfl⟩).trans (k u' su' w sw))
+/-- ∗20·702, ∗21·702: the variable of type b first. -/
+theorem g_702 {b : RTy} (qb : Predicative b) (hf : TY G (rpush (cl as) (rpush b rnil)) f) (r : RedAt G Ax (.cons b (.cons (cl as) .nil)) f) :
+    CThm G Ax (.ex (cl (.cons b (.cons (cl as) .nil))) (.all (cl as) (.all b (.iff
+      (.cls as (.base (lN as (cv as))) (.base (rapply ⟨free, fun i => match i with | 0 => bound 0 | 1 => bound 1 | i+2 => bound (i+4)⟩ f)))
+      (.cls as (.base (lN as (cv as))) (.base (.atom (app (app (bound 3) (bound 1)) (bound 0))))))))) := by
+  have qa := cl_pred pa
+  have a1 : TY G (pushN as (rpush b (rpush (cl as) (rpush (cl (.cons b (.cons (cl as) .nil))) rnil)))) (lN as (cv as)) := q_lN (cv_typed as _) _
+  have f1 : TY G (rpush (cl as) (rpush b (rpush (cl as) (rpush (cl (.cons b (.cons (cl as) .nil))) rnil)))) (rapply ⟨free, fun i => match i with | 0 => bound 0 | 1 => bound 1 | i+2 => bound (i+4)⟩ f) :=
+    qtyped_apply ⟨fun _ _ e => .var e, fun i c e => by match i with | 0 => exact .idx e | 1 => exact .idx e | i+2 => cases e⟩ hf
+  refine c_valid rich cc ⟨cl_pred ⟨qb, qa, trivial⟩, qa, qb, t_iff ⟨pa, a1, f1⟩ ⟨pa, a1, _, .ap (.ap (.idx rfl) (.idx rfl)) (.idx rfl)⟩⟩ fun M v σ m ρ => ?_
+  obtain ⟨F, sF, k⟩ := (tru_compN (as := .cons b (.cons (cl as) .nil)) σ ρ).mp (v _ r σ m ρ)
+  rw [c_ex]; refine ⟨F, sF, ?_⟩
+  rw [c_all]; intro u _
+  rw [c_all]; intro w sw
+  rw [c_iff]
+  exact exists_congr fun u' => and_congr_right fun su' => and_congr .rfl ((tru_apply ⟨fun _ => rfl, fun i => by match i with | 0 => rfl | 1 => rfl | i+2 => rfl⟩).trans (k w sw u' su'))
+/-- ∗20·703, ∗21·703·704·705: two variable classes or relations, of any two kinds. ∗12·11 is taken at f. -/
 theorem g_703 (hf : TY G (rpush (cl bs) (rpush (cl as) rnil)) f) (pb : PredicativeA bs) (r : RedAt G Ax (.cons (cl as) (.cons (cl bs) .nil)) f) :
     CThm G Ax (.ex (cl (.cons (cl as) (.cons (cl bs) .nil))) (.all (cl as) (.all (cl bs) (.iff
       (.cls as (.base (lN as (cv as))) (.cls bs (.base (rapply (undN (lenA bs) weak) (cv bs))) (.base (rapply (under (under ⟨free, fun i => bound (i+3)⟩)) f))))
@@ -605,6 +637,8 @@ end M3
 #print axioms M3.g_58
 #print axioms M3.g_57
 #print axioms M3.g_59
+#print axioms M3.g_701
+#print axioms M3.g_702
 #print axioms M3.g_703
 #print axioms M3.g_62
 #print axioms M3.g_631
