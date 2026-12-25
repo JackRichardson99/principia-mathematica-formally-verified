@@ -49,3 +49,12 @@ has it as a definition. `Trace` puts ∀ first and has it only through ∗9·1 a
 
 Review first: `cases_of_join`, which is short, then `swap_quant`. To reproduce, see
 `handover/cc-120/REPRODUCTION-INSTRUCTIONS.md`; the same checks now read this directory too.
+
+## 4. Other work on ∗9·31
+
+`swap_quant` rests on `reorder` from PR #188, as `trace_931` does. No novelty is claimed for either. The
+public Lean project willmcginnis/principia-mathematica-lean (commit 2cb3fd4, `docs/STAR9_FOUNDATION.md`)
+reports a derivation of ∗9·31 by ∗9·1 at a function that already contains an apparent variable. That
+looks like the same idea. It is the author's report, passed on by our literature review. We have not
+built it or compared it line by line. Where `handover/cc-124/CC-124-HANDOVER.md` §5 calls `reorder` "the
+one new idea", read: new in this repository.
