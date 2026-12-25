@@ -308,3 +308,6 @@ CC-117,XVI,M2 questions,∗1·2 in XTrace at ∀…∃… formulas; TTrace conse
 CC-118,XVI,Literature,Holmes draft read,partial,claude/historical-classes-cc091,handover/cc-120/LITERATURE-COMPARISON.md,"Church, Landini, Mares, Peressini, Klement in full",
 CC-119,XVI,Contribution memorandum,Private; not in the repository,drafted,claude/historical-classes-cc091,held privately,Review,
 CC-120,XVI,Review package,,drafted,claude/historical-classes-cc091,handover/cc-120/CC-120-HANDOVER.md,Review,
+CC-140,XVI,∗22 inventory,"7 definitions, 72 propositions; pages 217-225 read once on the 1910 scan",drafted,claude/project-thread-7wx1sf,handover/cc-142/INVENTORY.md; handover/cc-142/STAR-22-INVENTORY.csv,Review; second reader for ∗22·84 and ·85,
+CC-141,XVI,∗22 formalization specification,No new primitive; premisses compared with those of PM's route,drafted,claude/project-thread-7wx1sf,handover/cc-142/SPECIFICATION.md; Star22Premisses.lean,Review,
+CC-142,XVI,∗22 pilot,"∗22·01 to ·53; of 30 routes 24 EXACT, 2 EXACT-ANALOGUE, 4 PARTIAL",drafted,claude/project-thread-7wx1sf,Star22.lean; handover/cc-142/PILOT.md,Review; ∗22·54 to ·95 not begun,
