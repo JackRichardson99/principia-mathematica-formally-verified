@@ -42,9 +42,9 @@ theorem ls_len : ∀ {as : Args} {l : List M.D}, M.Ls as l → l.length = lenA a
 theorem allS_list {P : (Nat → M.D) → Prop} : ∀ (as : Args) (ρ : Nat → M.D), M.allS as P ρ ↔ ∀ l, M.Ls as l → P (pushL l ρ)
   | .nil, ρ => ⟨fun h l => by match l with | [] => exact fun _ => h | _ :: _ => exact fun k => k.elim, fun h => h [] trivial⟩
   | .cons a r, ρ => ⟨fun h l => by match l with | [] => exact fun k => k.elim | v :: l => exact fun k => (allS_list r _).mp (h v k.1) l k.2, fun h v s => (allS_list r _).mpr fun l k => h (v :: l) ⟨s, k⟩⟩
-theorem agS_list {P : (Nat → M.D) → Prop} : ∀ (as : Args) (g : M.D) (ρ : Nat → M.D), M.agS as P g ρ ↔ ∀ l, M.Ls as l → (P (pushL l ρ) ↔ M.tr (M.apL g l))
+theorem agS_args {P : (Nat → M.D) → Prop} : ∀ (as : Args) (g : M.D) (ρ : Nat → M.D), M.agS as P g ρ ↔ ∀ l, M.Ls as l → (P (pushL l ρ) ↔ M.tr (M.apL g l))
   | .nil, g, ρ => ⟨fun h l => by match l with | [] => exact fun _ => h | _ :: _ => exact fun k => k.elim, fun h => h [] trivial⟩
-  | .cons a r, g, ρ => ⟨fun h l => by match l with | [] => exact fun k => k.elim | v :: l => exact fun k => (agS_list r _ _).mp (h v k.1) l k.2, fun h v s => (agS_list r _ _).mpr fun l k => h (v :: l) ⟨s, k⟩⟩
+  | .cons a r, g, ρ => ⟨fun h l => by match l with | [] => exact fun k => k.elim | v :: l => exact fun k => (agS_args r _ _).mp (h v k.1) l k.2, fun h v s => (agS_args r _ _).mpr fun l k => h (v :: l) ⟨s, k⟩⟩
 
 /-! ## 2. Membership -/
 
@@ -79,7 +79,7 @@ theorem tru_in {as : Args} {l : List M.D} (h : M.Ls as l) (σ ρ : Nat → M.D) 
   exact and_congr a1 (Iff.of_eq (congrArg M.tr a2))
 /-- With ∗12·1 at ψ, membership is ψ. -/
 theorem in_iff {as : Args} {l : List M.D} (h : M.Ls as l) {σ ρ : Nat → M.D} {ψ : RF} (r : ∃ g, M.S (cl as) g ∧ M.agS as (M.tru σ ψ) g ρ) : M.tru σ (inC as ψ) (pushL l ρ) ↔ M.tru σ ψ (pushL l ρ) :=
-  (tru_in h σ ρ ψ).trans ⟨fun ⟨g, _, k, t⟩ => ((agS_list as g ρ).mp k l h).mpr t, fun t => by obtain ⟨g, s, k⟩ := r; exact ⟨g, s, k, ((agS_list as g ρ).mp k l h).mp t⟩⟩
+  (tru_in h σ ρ ψ).trans ⟨fun ⟨g, _, k, t⟩ => ((agS_args as g ρ).mp k l h).mpr t, fun t => by obtain ⟨g, s, k⟩ := r; exact ⟨g, s, k, ((agS_args as g ρ).mp k l h).mp t⟩⟩
 theorem in_all {as : Args} {σ ρ : Nat → M.D} {ψ : RF} (r : ∃ g, M.S (cl as) g ∧ M.agS as (M.tru σ ψ) g ρ) : M.allS as (fun ρ => M.tru σ (inC as ψ) ρ ↔ M.tru σ ψ ρ) ρ :=
   (allS_list as ρ).mpr fun _ h => in_iff h r
 
@@ -128,7 +128,7 @@ theorem m_3_iff : HTrace G Ax (allN as (.iff (inC as ψ) ψ)) ↔ HTrace G Ax (.
   · refine d_valid (d := .base (allN as (.iff (inC as ψ) ψ))) rich cc (allN_q pa ⟨⟨t, hψ⟩, hψ, t⟩) fun M v σ m ρ => (tru_co as ρ _ _).mpr ((allS_list as ρ).mpr fun l h => ?_)
     constructor
     · intro k; obtain ⟨g, _, a, t⟩ := (tru_in h σ ρ ψ).mp k
-      exact ((agS_list as g ρ).mp a l h).mpr t
+      exact ((agS_args as g ρ).mp a l h).mpr t
     · intro e
       exact (in_iff h ((tru_compN σ ρ).mp ((tru_imp _ _ _ _).mp (v _ d σ m ρ) ((tru_exN as ρ).mpr ⟨l, h, e⟩)))).mpr e
 /-- **∗20·32 ·42, ∗21·32 ·42**: x̂{x ∈ ẑ(φz)} = ẑ(φz). -/
@@ -338,7 +338,7 @@ end M3
 
 #print axioms M3.ls_len
 #print axioms M3.allS_list
-#print axioms M3.agS_list
+#print axioms M3.agS_args
 #print axioms M3.star20_02
 #print axioms M3.star21_02
 #print axioms M3.agS_lNs

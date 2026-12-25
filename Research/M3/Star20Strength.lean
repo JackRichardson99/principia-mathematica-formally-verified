@@ -61,10 +61,10 @@ theorem neg_sem (rich : Rich G) {as : Args} (pa : PredicativeA as) {ψ : RF} (n 
   rintro ⟨g, sg, k⟩
   obtain ⟨z, _, hz⟩ := rich _ (predicative_wf _ (cl_pred pa)) 0
   obtain ⟨u, su, l⟩ := red_sem (n z hz) v (mod_update m hz sg) ρ
-  refine ⟨u, su, (agS_list as u ρ).mpr fun x hx => ?_⟩
-  have k := (agS_list as g ρ).mp k x hx
-  have l := (agS_list as u ρ).mp l x hx
-  have e := (agS_list as g ρ).mp ((agS_sp (M := M) (σ := fun i => if i = z then g else σ i) as (still_free _ ρ _ z)).mpr (by simp only [↓reduceIte]; exact co_refl _ _)) x hx
+  refine ⟨u, su, (agS_args as u ρ).mpr fun x hx => ?_⟩
+  have k := (agS_args as g ρ).mp k x hx
+  have l := (agS_args as u ρ).mp l x hx
+  have e := (agS_args as g ρ).mp ((agS_sp (M := M) (σ := fun i => if i = z then g else σ i) as (still_free _ ρ _ z)).mpr (by simp only [↓reduceIte]; exact co_refl _ _)) x hx
   have k' : ¬ M.tru σ ψ (pushL x ρ) ↔ M.tr (M.apL g x) := k
   exact Classical.not_not.symm.trans ((not_congr (k'.trans e.symm)).trans l)
 /-- **∗20·3 (∗21·3, …) likewise**: it fails for the letter or for its negation. -/
@@ -99,7 +99,7 @@ theorem membership_not_free (hG : WFC G) (rich : Rich G) {c : CompMode} {r : Red
     · obtain ⟨l, h⟩ := w
       exact (tru_compN σ ρ).mp ((tru_imp _ _ _ _).mp (v _ d σ m ρ) ((tru_exN _ ρ).mpr ⟨l, h, Classical.byContradiction fun n => x ⟨l, h, n⟩⟩))
     · obtain ⟨z, _, hz⟩ := rich _ (predicative_wf _ (cl_pred pa)) 0
-      exact ⟨_, m z _ hz, (agS_list _ _ ρ).mpr fun l h => (w ⟨l, h⟩).elim⟩
+      exact ⟨_, m z _ hz, (agS_args _ _ ρ).mpr fun l h => (w ⟨l, h⟩).elim⟩
 
 /-! ## 3. Identical functions that are not coextensive -/
 

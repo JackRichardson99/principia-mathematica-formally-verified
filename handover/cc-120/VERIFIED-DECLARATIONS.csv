@@ -439,7 +439,7 @@ M3.need_leib,Research/M3/ClassPremisses.lean,"propext, Classical.choice, Quot.so
 M3.need_leib_18,Research/M3/ClassPremisses.lean,"propext, Classical.choice, Quot.sound",CC-111; CC-113; CC-115
 M3.ls_len,Research/M3/Membership.lean,propext,CC-112; CC-116
 M3.allS_list,Research/M3/Membership.lean,propext,CC-112; CC-116
-M3.agS_list,Research/M3/Membership.lean,propext,CC-112; CC-116
+M3.agS_args,Research/M3/Membership.lean,propext,CC-112; CC-116
 M3.star20_02,Research/M3/Membership.lean,none,CC-112; CC-116
 M3.star21_02,Research/M3/Membership.lean,none,CC-112; CC-116
 M3.agS_lNs,Research/M3/Membership.lean,propext,CC-112; CC-116
