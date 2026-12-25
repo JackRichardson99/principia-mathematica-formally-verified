@@ -7,9 +7,10 @@ TREE  a checkout that holds the sources and the hand-made tables (see assemble.p
 RAW   the output of ExtractDeps.lean on the compiled modules of TREE
 --check   write nothing; fail if a committed file differs
 
-Four layers are kept apart. None is inferred from another.
+Five layers are kept apart. None is inferred from another.
   printed       what PM cites (printed-citations.csv, from the transcription)
   lean          what the elaborated Lean proof uses
+  reading       what a printed proof uses without citing it, in our reading (hand-made tables)
   assumption    reconstruction assumptions and premisses that occur in a Lean statement
   extension     calculi and rules that go beyond the text, used by a Lean result
 The rules are explained in README.md. The program stops, and guesses nothing, when a name in
@@ -56,7 +57,8 @@ PREMISS_FOR = {"M3.RedAt": "12.1 12.11", "M3.comp": "12.1", "M3.compN": "12.1 12
 PREMISSES = {
     "M3.RedAt": "∗12·1 (∗12·11) at one expression", "M3.HSymm": "∗13·16", "M3.HSubs": "∗13·101 at one expression",
     "M3.Subs": "∗13·101 at one expression", "M3.Leib": "∗13·101 for classes", "M3.Mem": "comprehension for membership",
-    "M3.Has3": "∗20·3 one type up", "M3.Closed": "the axioms are closed under change of names",
+    "M3.Has3": "∗20·3 one type up", "M3.BoolAt": "∗12·1 at the functions of ∗22·02 to ∗22·04",
+    "M3.Closed": "the axioms are closed under change of names",
     "M3.Rich": "names enough of every type", "M3.WFC": "the context is well formed",
     "M2.SectionB.GenX.Supply": "a name of an individual not in a given formula",
     "M2.SectionB.RenameGen.Supply": "names enough of one type"}
@@ -398,9 +400,30 @@ class Entries:
                             self.add(n, "M3." + t, "definition" if d else role, "Research.M3")
 
     def star22(self, root):
-        """The pilot, when its inventory is there. Nothing is entered for ∗22 before that."""
-        for path in glob.glob(str(root / "handover" / "*" / "STAR-22-INVENTORY.csv")):
-            sys.exit(f"{path}: the ∗22 inventory has arrived; write its reader")
+        """The pilot. All numbers of ∗22 are entries; only the first have Lean results."""
+        for r in table(root, "handover/cc-142/STAR-22-INVENTORY.csv"):
+            n = num(r["number"])
+            self.entry(n, r["kind"], r["page"])
+            if r["kind"] == "definition":
+                for t in r["lean"].split():
+                    self.add(n, "M3." + t, "definition", "Research.M3")
+        for r in table(root, "handover/cc-142/STAR-22-ROUTES.csv"):
+            n = num(r["number"])
+            self.fidelity[n] = r["class"]
+            for col, role in (("lean_route", "printed route"), ("lean_other_proof", "proof")):
+                for t in r[col].split():
+                    self.add(n, "M3." + t, role, "Research.M3")
+
+
+def readings(root):
+    """What the hand-made tables say a printed proof uses without citing it: our reading."""
+    for path, col, how in (("handover/cc-126/ROUTE-CLASSES.csv", "uncited", "used, not cited"),
+                           ("handover/cc-142/STAR-22-INVENTORY.csv", "used_not_cited", "used, not cited"),
+                           ("handover/cc-142/STAR-22-INVENTORY.csv", "omitted_but_announced", "left out, as PM announce")):
+        for r in table(root, path):
+            for m in re.finditer(r"∗(\d+)((?:·\d+)+)", r[col]):
+                for k in re.findall(r"\d+", m[2]):
+                    yield ("reading", r["number"], f"∗{m[1]}·{k}", path.split("/")[1], "", "", how, r[col])
 
 
 # ---------------------------------------------------------------- the graph
@@ -509,11 +532,9 @@ def build(root, raw):
     cites, status = [r for r in table(HERE, "printed-citations.csv")], []
     for r in cites:
         n, c = r["entry"], r["citation"]
-        if not c or n not in E.kind and n.split(".")[0] != "22":
+        if not c or n not in E.kind:
             continue
         edges.append(("printed", star(n), star(c) if "." in c else c, r["place"], "", "", f"p. {r['page']}", " ".join(star(x) for x in r["family"].split())))
-        if n not in E.kind:
-            continue
         members = r["family"].split() or [c]
         got = set().union(*(reach[n][m] for m in members))
         roles = set(E.results[n].values())
@@ -542,6 +563,7 @@ def build(root, raw):
             s = "not used under its number"
         status.append([star(n), star(c) if "." in c else c, r["place"], s])
 
+    edges += readings(root)
     nodes = []
     for n in sorted(E.kind, key=order):
         ds = E.results[n]
@@ -581,7 +603,8 @@ def cross_check(root):
     names = {r["citation"]: set(r["family"].split()) for r in table(HERE, "printed-citations.csv") if r["family"]}
     out = []
     for path, a, b in (("handover/cc-012/STAR-10-LEDGER.csv", "entry", "printed_citations"), ("handover/cc-027/STAR-11-LEDGER.csv", "entry", "printed_citations"),
-                       ("handover/cc-120/HISTORICAL-DEPENDENCIES.csv", "number", "printed_citations"), ("handover/cc-116/STAR-20-21-ROUTES.csv", "number", "printed_citations")):
+                       ("handover/cc-120/HISTORICAL-DEPENDENCIES.csv", "number", "printed_citations"), ("handover/cc-116/STAR-20-21-ROUTES.csv", "number", "printed_citations"),
+                       ("handover/cc-142/STAR-22-INVENTORY.csv", "number", "printed_citations")):
         if not (root / path).exists():
             continue
         for r in table(root, path):
@@ -616,9 +639,10 @@ def summary(root, nodes, decls, edges, status, checked, cross):
         out.append(row(["∗" + s, k["definition"], k["primitive"], k["proposition"], sum(r[2] == "proposition" and r[0] in proved for r in ns),
                         "; ".join(f"{a}: {b}" for a, b in cl.most_common())]))
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
-    out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
+    out += ["", "Propositions without a Lean proof of their own, ∗22 apart: " + (", ".join(n for n in none if sec(n) != "22") or "none") + ".",
+            f"In ∗22, the pilot, {sum(sec(n) == '22' for n in none)} propositions are not begun.",
             "", "## What becomes of the printed citations", "",
-            "One count for each citation of an entry through ∗21, by place in the text. \"Demonstration\" takes in second",
+            "One count for each citation of an entry through ∗22, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
             row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
     c = Counter((r[3], r[2] == "prose") for r in status)
@@ -640,9 +664,11 @@ def summary(root, nodes, decls, edges, status, checked, cross):
             miss[n].append(ci)
     ex = sum(v == "exact" for v in route.values())
     fid = Counter(r[5] for r in nodes if r[5])
+    refs = Counter(r["class"] for p in ("handover/cc-126/ROUTE-CLASSES.csv", "handover/cc-142/STAR-22-ROUTES.csv") for r in table(root, p) if r["basis"] == "references")
     out += ["## Classes of CC-126", "",
             f"{sum(fid.values())} routes have been classified: {'; '.join(f'{k} {v}' for k, v in fid.most_common())}. The definitions await approval by",
-            "Jack and Codex. Every other route keeps the older word, which has a looser sense and must not be read as EXACT.", "",
+            f"Jack and Codex. Of those called EXACT, {refs['EXACT']} rest on references alone: PM print no lines to compare.",
+            "Every other route keeps the older word, which has a looser sense and must not be read as EXACT.", "",
             "## Routes called \"exact\" in the older sense, and what their Lean proofs use", "",
             f"Of {ex} routes that the tables of CC-120 and CC-116 call exact, {ex - len(miss)} have no citation of the kind",
             "\"not used under its number\". For the others, the Lean proof takes the step from an unnumbered lemma instead of",

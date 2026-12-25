@@ -9,8 +9,9 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `0a7ae8a`: PR #191 on #187, readings (CC-125)
 - `01a4ce9`: PR #192 on #188, M2 questions (CC-121 to CC-124, CC-136, CC-137)
 - `e1a5444`: PR #193 on #189, routes of ∗20 and ∗21 and their classes (CC-112, CC-116, CC-126 to CC-128)
+- `a74fe86`: PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)
 
-2646 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
+2729 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
 ## By section
 
@@ -29,65 +30,70 @@ independently verified. Read `README.md` first: it says what each layer means an
 | ∗14 | 4 | 0 | 47 | 47 | recon: 47 |
 | ∗20 | 11 | 0 | 55 | 55 | recon: 53; none: 2 |
 | ∗21 | 10 | 0 | 48 | 48 | recon: 46; none: 2 |
+| ∗22 | 7 | 0 | 72 | 30 | none: 42; recon: 30 |
 
-Propositions without a Lean proof of their own: ∗9·6, ∗9·61, ∗9·62, ∗9·63, ∗10·221.
+Propositions without a Lean proof of their own, ∗22 apart: ∗9·6, ∗9·61, ∗9·62, ∗9·63, ∗10·221.
+In ∗22, the pilot, 42 propositions are not begun.
 
 ## What becomes of the printed citations
 
-One count for each citation of an entry through ∗21, by place in the text. "Demonstration" takes in second
+One count for each citation of an entry through ∗22, by place in the text. "Demonstration" takes in second
 demonstrations and definitions cited in a proof; "comment" is the running text, which is often no proof.
 
 | Status | Demonstration | Comment |
 |---|---|---|
 | used in a proof | 736 | 24 |
-| not used under its number | 267 | 58 |
-| propositional step, not under its number | 189 | 28 |
-| used on the printed route | 168 | 20 |
-| cited entry formalized only in the other calculus | 124 | 6 |
+| not used under its number | 278 | 60 |
+| used on the printed route | 206 | 22 |
+| propositional step, not under its number | 199 | 28 |
+| cited entry formalized only in the other calculus | 131 | 6 |
+| no Lean proof | 94 | 24 |
 | definition: written out | 30 | 14 |
-| cited entry has no Lean result | 6 | 19 |
+| cited entry has no Lean result | 6 | 20 |
 | one Lean theorem serves both | 22 | 1 |
 | nothing to prove: definition or primitive | 4 | 18 |
 | stated in the theorem, as a premiss | 15 | 7 |
-| no Lean proof | 1 | 7 |
 
 ## From section to section
 
 Printed: pairs of numbers, demonstrations only, families such as *Syll* left out. Lean: pairs of numbers, definitions
 and rules of the calculus left out. Rows depend on columns; an empty cell is 0.
 
-| Printed | ∗1 | ∗2 | ∗3 | ∗4 | ∗5 | ∗9 | ∗10 | ∗11 | ∗12 | ∗13 | ∗14 | ∗20 | ∗21 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **∗2** | 18 | 82 |  |  |  |  |  |  |  |  |  |  |  |
-| **∗3** | 9 | 16 | 25 |  |  |  |  |  |  |  |  |  |  |
-| **∗4** | 4 | 32 | 40 | 60 |  |  |  |  |  |  |  |  |  |
-| **∗5** | 3 | 12 | 8 | 43 | 24 |  |  |  |  |  |  |  |  |
-| **∗9** | 12 | 3 |  |  |  | 61 |  |  |  |  |  |  |  |
-| **∗10** | 6 | 5 | 12 | 23 | 5 | 10 | 110 |  |  |  |  |  |  |
-| **∗11** |  | 1 | 4 | 11 |  |  | 77 | 60 |  |  |  |  |  |
-| **∗13** | 1 | 1 | 2 | 8 | 2 |  | 26 | 2 | 1 | 34 |  |  |  |
-| **∗14** |  |  | 4 | 23 | 4 |  | 68 | 19 | 2 | 26 | 76 |  |  |
-| **∗20** |  |  | 1 | 10 |  |  | 51 | 3 | 9 | 6 | 8 | 75 |  |
-| **∗21** |  |  |  | 5 |  |  | 18 | 2 | 5 | 3 | 4 | 17 | 50 |
+| Printed | ∗1 | ∗2 | ∗3 | ∗4 | ∗5 | ∗9 | ∗10 | ∗11 | ∗12 | ∗13 | ∗14 | ∗20 | ∗21 | ∗22 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **∗2** | 18 | 82 |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗3** | 9 | 16 | 25 |  |  |  |  |  |  |  |  |  |  |  |
+| **∗4** | 4 | 32 | 40 | 60 |  |  |  |  |  |  |  |  |  |  |
+| **∗5** | 3 | 12 | 8 | 43 | 24 |  |  |  |  |  |  |  |  |  |
+| **∗9** | 12 | 3 |  |  |  | 61 |  |  |  |  |  |  |  |  |
+| **∗10** | 6 | 5 | 12 | 23 | 5 | 10 | 110 |  |  |  |  |  |  |  |
+| **∗11** |  | 1 | 4 | 11 |  |  | 77 | 60 |  |  |  |  |  |  |
+| **∗13** | 1 | 1 | 2 | 8 | 2 |  | 26 | 2 | 1 | 34 |  |  |  |  |
+| **∗14** |  |  | 4 | 23 | 4 |  | 68 | 19 | 2 | 26 | 76 |  |  |  |
+| **∗20** |  |  | 1 | 10 |  |  | 51 | 3 | 9 | 6 | 8 | 75 |  |  |
+| **∗21** |  |  |  | 5 |  |  | 18 | 2 | 5 | 3 | 4 | 17 | 50 |  |
+| **∗22** | 1 | 3 | 3 | 27 | 4 |  | 30 |  |  |  |  | 26 |  | 57 |
 
-| Lean | ∗1 | ∗2 | ∗3 | ∗4 | ∗5 | ∗9 | ∗10 | ∗11 | ∗12 | ∗13 | ∗14 | ∗20 | ∗21 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **∗2** |  | 135 |  |  |  |  |  |  |  |  |  |  |  |
-| **∗3** |  | 50 | 28 |  |  |  |  |  |  |  |  |  |  |
-| **∗4** |  | 77 | 138 | 87 |  |  |  |  |  |  |  |  |  |
-| **∗5** |  | 56 | 102 | 95 | 24 |  |  |  |  |  |  |  |  |
-| **∗9** |  |  |  |  |  |  | 3 |  |  |  |  |  |  |
-| **∗10** |  |  | 7 | 4 | 4 |  | 49 |  |  |  |  |  |  |
-| **∗11** |  |  |  | 1 |  |  | 44 | 13 |  |  |  |  |  |
-| **∗13** |  |  |  |  |  |  |  |  | 38 | 56 |  |  |  |
-| **∗14** |  |  |  |  |  |  |  |  | 4 | 6 | 38 |  |  |
-| **∗20** |  |  |  |  |  |  |  |  |  |  | 2 | 88 |  |
-| **∗21** |  |  |  |  |  |  |  |  |  |  |  | 1 | 76 |
+| Lean | ∗1 | ∗2 | ∗3 | ∗4 | ∗5 | ∗9 | ∗10 | ∗11 | ∗12 | ∗13 | ∗14 | ∗20 | ∗21 | ∗22 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **∗2** |  | 135 |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗3** |  | 50 | 28 |  |  |  |  |  |  |  |  |  |  |  |
+| **∗4** |  | 77 | 138 | 87 |  |  |  |  |  |  |  |  |  |  |
+| **∗5** |  | 56 | 102 | 95 | 24 |  |  |  |  |  |  |  |  |  |
+| **∗9** |  |  |  |  |  |  | 3 |  |  |  |  |  |  |  |
+| **∗10** |  |  | 7 | 4 | 4 |  | 49 |  |  |  |  |  |  |  |
+| **∗11** |  |  |  | 1 |  |  | 44 | 13 |  |  |  |  |  |  |
+| **∗13** |  |  |  |  |  |  |  |  | 38 | 56 |  |  |  |  |
+| **∗14** |  |  |  |  |  |  |  |  | 4 | 6 | 38 |  |  |  |
+| **∗20** |  |  |  |  |  |  |  |  |  |  | 2 | 88 |  |  |
+| **∗21** |  |  |  |  |  |  |  |  |  |  |  | 1 | 76 |  |
+| **∗22** |  |  |  |  |  |  |  |  |  |  |  | 23 | 23 | 18 |
 
 ## Classes of CC-126
 
-25 routes have been classified: PARTIAL 9; RECONSTRUCTED 7; EXACT-ANALOGUE 5; EXACT 4. The definitions await approval by
-Jack and Codex. Every other route keeps the older word, which has a looser sense and must not be read as EXACT.
+55 routes have been classified: EXACT 28; PARTIAL 13; EXACT-ANALOGUE 7; RECONSTRUCTED 7. The definitions await approval by
+Jack and Codex. Of those called EXACT, 20 rest on references alone: PM print no lines to compare.
+Every other route keeps the older word, which has a looser sense and must not be read as EXACT.
 
 ## Routes called "exact" in the older sense, and what their Lean proofs use
 
@@ -161,15 +167,16 @@ the Lean result for the number cited. This does not show that the route is wrong
 
 | Premiss | Numbers with a result that states it |
 |---|---|
-| names enough of every type | 171 |
-| the axioms are closed under change of names | 161 |
+| names enough of every type | 198 |
+| the axioms are closed under change of names | 189 |
 | a name of an individual not in a given formula | 133 |
-| ∗12·1 (∗12·11) at one expression | 72 |
+| ∗12·1 (∗12·11) at one expression | 96 |
 | ∗13·101 at one expression | 69 |
 | ∗13·16 | 51 |
-| ∗13·101 for classes | 33 |
+| ∗13·101 for classes | 45 |
 | the context is well formed | 29 |
 | names enough of one type | 26 |
+| ∗12·1 at the functions of ∗22·02 to ∗22·04 | 9 |
 | comprehension for membership | 6 |
 | ∗20·3 one type up | 4 |
 
@@ -180,7 +187,7 @@ no other Lean result avoids it.
 
 |  | What it is | Class | Numbers | … with no result that avoids it |
 |---|---|---|---|---|
-| `A28` | hereditary predicativity | ext | 173 | 146 |
+| `A28` | hereditary predicativity | ext | 203 | 176 |
 | `M2.SectionB.XScope.XTrace` | Trace with the scope definitions at every formula | ext | 132 | 77 |
 | `M2.SectionB.Trace` | ∗9; allows ∗9·1 at a matrix with quantifiers (CC-129) | broad | 37 | 2 |
 | `M2.SectionB.IndRecord.TraceI` | Trace with individual witnesses recorded | broad | 26 | 0 |
@@ -191,5 +198,5 @@ no other Lean result avoids it.
 
 ## Check of the hand-made citation tables
 
-68 rows of `citation-crosscheck.csv` differ from the transcription. Most add citations from comments,
-which the tables leave out on purpose. Rows where the table has a citation that the entry does not: ∗21·633 (∗11·07).
+78 rows of `citation-crosscheck.csv` differ from the transcription. Most add citations from comments,
+which the tables leave out on purpose. Rows where the table has a citation that the entry does not: ∗21·633 (∗11·07); ∗22·59 (∗10·22); ∗22·61 (∗22·44 ∗22·58).

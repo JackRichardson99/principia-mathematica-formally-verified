@@ -1,21 +1,22 @@
 # Cross-section dependency graph (CC-143)
 
 25 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** Covers the formalized material through ∗21. The
-∗22 pilot is not in it yet: its citations are indexed, its Lean results are not there.
+**Nothing here has been independently verified.** Covers the formalized material through ∗21 and
+the ∗22 pilot of PR #195. All 79 numbers of ∗22 are entries; 30 propositions, ∗22·1 to ·52, have Lean results.
 
 `GRAPH.md` gives the figures. This file says what they mean.
 
-## 1. Four layers, never mixed
+## 1. Five layers, never mixed
 
 | `layer` in `edges.csv` | An edge from n says | Read from |
 |---|---|---|
 | `printed` | PM cite this number or name in the entry n | the transcription (`printed-citations.csv`) |
 | `lean` | the elaborated Lean proof of a result for n uses the result or rule for that number | the compiled modules |
+| `reading` | in our reading, the printed proof of n uses this number and does not cite it | hand-made tables: `cc-126/ROUTE-CLASSES.csv`, `cc-142/STAR-22-INVENTORY.csv`. Only those 25 routes and ∗22 |
 | `assumption` | the *statement* of a result for n mentions a reconstruction assumption (`handover/cc-120/ASSUMPTION-REGISTER.csv`) or states a premiss | the compiled statement, definitions written out |
 | `extension` | a result for n is stated for a calculus, or with an assumption, that goes beyond the text | the same, with the table `CALCULI` in `build_graph.py` |
 
-`citation-status.csv` sets the first two side by side. That is a comparison, not a fifth layer.
+`citation-status.csv` sets `printed` and `lean` side by side. That is a comparison, not a fifth layer.
 
 ## 2. How the Lean layer is read
 
@@ -35,10 +36,11 @@
 
 1. "Not used under its number" does not mean that the step is missing or that the route is wrong. The Lean proof may
    prove the step again in an unnumbered lemma. It marks a place to look at. Whether a route follows PM is a
-   judgement. The classes of CC-126 (`class_cc126`) cover the 25 routes of PR #189 only; "exact" in
+   judgement. The classes of CC-126 (`class_cc126`) cover the 25 routes of PR #189 and the
+   30 of ∗22 only; "exact" in
    `route_older_wording` has the older, looser sense and is not EXACT.
 2. A number used by Lean need not be *needed*. For necessity see `handover/cc-120/MINIMAL-DEPENDENCIES.csv`.
-3. M2 (∗9 to ∗11) and M3 (∗12 to ∗21) are separate object languages. A theorem of one is not a premiss in the other,
+3. M2 (∗9 to ∗11) and M3 (∗12 to ∗22) are separate object languages. A theorem of one is not a premiss in the other,
    so where ∗14 cites ∗10·35 there can be no Lean edge, and the status says so.
 4. M3 takes detachment and ∗1·2 to ∗1·6 as rules, and tautologies are proved in one step. A cited proposition of ∗2 to ∗5
    then has no trace: "propositional step, not under its number".

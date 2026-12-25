@@ -98,12 +98,12 @@ class Committed(unittest.TestCase):
         cls.t = {f: bg.table(GRAPH, f + ".csv") for f in ("nodes", "declarations", "edges", "citation-status", "printed-citations")}
 
     def test_layers(self):
-        self.assertEqual({e["layer"] for e in self.t["edges"]}, {"printed", "lean", "assumption", "extension"})
+        self.assertEqual({e["layer"] for e in self.t["edges"]}, {"printed", "lean", "reading", "assumption", "extension"})
 
     def test_ends_are_nodes(self):
         nodes = {n["number"] for n in self.t["nodes"]}
         for e in self.t["edges"]:
-            if e["layer"] != "printed":
+            if e["layer"] not in ("printed", "reading"):
                 self.assertIn(e["source"], nodes)
             if e["layer"] == "lean":
                 self.assertTrue(e["target"] in nodes, e)
