@@ -13,12 +13,12 @@
 
 ---
 
-> **Review update · 18 December 2026** — [PR #13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13) includes the ∗3 pilot and all 122 entries beyond ∗2. The [candidate passed CI for 189/189](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50407403189). The [review queue](VOLUME-I-TRACKER.md#review-queue) lists 24 reconstructions and 13 variants. The progress and next steps below describe the merged branch.
+> **Section A · 19 December 2026** — [PR #13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13) merged all 189 numbered theorem entries, including the ∗3 pilot. [Run 83](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50407403189) checked the candidate before merge. Independent historical review remains open. The [review queue](VOLUME-I-TRACKER.md#review-queue) lists 24 reconstructions and 13 variants.
 
 **Can we reconstruct the arguments of *Principia Mathematica* using the rules Whitehead and Russell gave their readers?** This project follows the first edition page by page. For every numbered item, the aim is to connect the printed text to a precise statement, a record of its dependencies and a proof that another reader can check.
 
 > **Volume I  ·  The theory of deduction**  
-> **All 189 Section A theorem entries verified in Lean 4 (100%).** The [ledger](ledger/ledger-m1.csv) maps 206 entries on pages 95–131 and records 560 dependency references. The other 17 entries are definitions, primitive propositions and rules.
+> **All 189 Section A theorem entries verified in Lean 4 (100%).** The [ledger](ledger/ledger-m1.csv) maps 206 entries on pages 95–131 and records 561 dependency references (560 as filled from PM-MATS, with the ∗3·3 entry corrected on 23 December 2026; see [ledger/corrections](ledger/corrections/STAR-3-3-DEPENDENCIES.md)). The other 17 entries are definitions, primitive propositions and rules.
 
 ## Verification status · 18 December 2026
 

@@ -36,6 +36,38 @@ def load(path=ROOT / "Solution.lean"):
     return bodies, rules
 
 
+def rule_uses(body, rules):
+    """Track simple layout-style have/let bindings in the project proofs.
+
+    A binding is visible after its initializer, until a dedent. Explicit
+    qualification still reaches the rule. This scanner is not a Lean parser.
+    """
+    uses = set()
+    bindings = []  # indentation, name, initializer still open
+    for raw in body.splitlines():
+        code = raw.partition("--")[0].rstrip()
+        if not code:
+            continue
+        line = code.lstrip()
+        indent = len(code) - len(line)
+        bindings = [(level, name, pending and indent > level)
+                    for level, name, pending in bindings if level <= indent]
+        local = {name for _, name, pending in bindings if not pending}
+        decl = re.match(r"(?:have|let)\s+(\w+)\b", line)
+        if decl:
+            line = line[decl.end():]
+        for token in re.findall(r"[\w.']+", line):
+            if token in rules and token not in local:
+                uses.add(token)
+            elif token.startswith(("Principia.Rule.", "Rule.")):
+                name = token.split(".")[-1]
+                if name in rules:
+                    uses.add(name)
+        if decl and decl[1] in rules:
+            bindings.append((indent, decl[1], True))
+    return uses
+
+
 def references(name, bodies, rules, memo=None):
     memo = {} if memo is None else memo
     if name in memo:
@@ -43,9 +75,8 @@ def references(name, bodies, rules, memo=None):
     body = bodies[name]
     out = {f"∗{a}·{b}" for a, b in re.findall(r"\bPM_(\d+)_(\d+)\b", body) if f"{a}_{b}" not in DEFINITIONS}
     out |= {v for k, v in PRIMITIVES.items() if re.search(rf"\bDerives\.{k}\b", body)}
-    for rule in rules:
-        if rule != name and re.search(rf"(?<![\w.]){rule}\b", body):
-            out |= references(rule, bodies, rules, memo)
+    for rule in rule_uses(body, rules) - {name}:
+        out |= references(rule, bodies, rules, memo)
     memo[name] = out
     return out
 

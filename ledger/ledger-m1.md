@@ -58,16 +58,35 @@ deps_pm, status, errata`
 - `deps_pm`: PM numbers cited in the original demonstration. **Filled
   2026-12-16 from PM-MATS** (`fill_deps_pm_mats.py`; source
   `pm-mats-repo/src/pmdata.json`, github.com/ui-libraries/principia):
-  all 189 theorems have deps (560 citation edges), the 17 definitions /
+  all 189 theorems have deps (560 citation edges as filled; 561 after the CL-127 correction of ∗3·3 recorded in `ledger/corrections/`), the 17 definitions /
   primitives / rules have none, no self- or forward-citations, no deps
   outside *1–*5, and PM names match our transcription throughout.
-  **This column records the printed citations, not the Lean proof terms.**
+  **Abbreviated citations can have several numerical readings.**
   The Lean derivations routinely use more: ∗2·05 or ∗2·06 wherever the
   authors compose implications by an unnumbered Syll, ∗2·31 and ∗2·32 to
   regroup the three-term disjunctions of ∗2·33, and sometimes Perm or an
   intermediate lemma that a demonstration leaves implicit. The distinct
   references actually used by each Lean proof are listed in the "Direct
   references" column of the [∗2 chapter report](../CHAPTER-2.md).
+  **Reading an abbreviated citation.** At [∗3·22, p. 116](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/138)
+  the last instruction is *Transp*. The imported edge ∗2·03 is one
+  member of the [family on p. 103](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/125).
+  Write A = p.q and B = q.p. Line (1) is ¬B ⊃ ¬A. Applying ∗2·03
+  yields A ⊃ ¬¬B. The [proof of ∗2·17 on p. 108](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/130)
+  uses ∗2·14 and Syll to remove the double negation. Accordingly
+  [the Lean proof](../Solution.lean) applies ∗2·17 directly. Its
+  companion test checks the intermediate formula and rejects it as
+  a final answer. Retain ∗2·03 as imported metadata. The printed
+  abbreviation alone does not specify that number.
+
+  **Order matters at [∗3·33 and ∗3·34, p. 118](https://www.gutenberg.org/files/78050/78050-src/78050-src.htm#Page_118).**
+  Both rows import ∗2·05 and ∗3·31 from PM-MATS. Both demonstrations
+  cite Syll and Imp. With A = p ⊃ q, B = q ⊃ r and C = p ⊃ r, ∗2·05
+  gives B ⊃ (A ⊃ C). Imp yields ∗3·34 directly. For ∗3·33, Comm
+  exchanges the premises before Imp, as in ∗2·06. The comparison in
+  [Lean](../Solution.lean) also checks exchange by ∗3·22 after Imp.
+  These are distinct expansions of the shorthand. The imported
+  numbers alone do not determine the order.
 - `page`: 1910 printed page of the formal statement/definition/rule in the
   body (not the chapter-summary listing), pinned 2026-12-16 — see below.
 - `page_pm_mats`: PM-MATS page numbers, which track the reset
@@ -82,8 +101,8 @@ images (printed page P = djvu page P+22) for every item, with Project
 Gutenberg #78050 as an independent transcription. Caution: Gutenberg
 silently applies the printed Errata (its transcriber's note says so) and
 gives intended readings elsewhere, so Gutenberg alone cannot distinguish
-a print error from a Wikisource slip — E-001/E-002 below were initially
-misread that way. The Wikisource scan copy also carries hand corrections
+a print error from a Wikisource slip. E-001 and E-002 illustrate why
+the evidence for each reading must be recorded separately. The Wikisource scan copy also carries hand corrections
 (ink), noted where relevant. Page numbers below are 1910.
 
 - E-001 *2.06 summary: **genuine 1910 print error.** Summary p.103 prints
@@ -93,14 +112,18 @@ misread that way. The Wikisource scan copy also carries hand corrections
   q read r" (same page, line 7: "assumption" → "assertion", also
   hand-corrected in the scan). Gutenberg applies the Errata and prints
   `p⊃r`. Formal statement p.104 is correct.
-- E-002 *2.51/*2.52 identical: **genuine 1910 print error, ledger fixed.**
-  Print p.112 gives *2.52 the same statement as *2.51,
-  `∼(p⊃q) .⊃. p⊃∼q`; the intended `∼(p⊃q) .⊃. ∼p⊃∼q` is required by
-  the derivation from *2.49 (substituting ∼p for p) and by *2.521
-  (`[*2·52·17]` yielding `q⊃p`). In the scan the missing `∼` before `p`
-  is hand-inserted (squeezed over the dot); Gutenberg gives the intended
-  reading. Not in the printed Errata. Ledger statement for *2.52
-  corrected to the intended form 2026-12-16.
+- E-002 ∗2·52. **Mathematical reading settled. Origin of the mark open.**
+  The [Wikisource text of p. 112](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/134)
+  repeats the consequent of ∗2·51. The scan has a mark before the second
+  `p`, previously classified here as a handwritten correction. Establishing
+  what the unmarked setting contained requires another 1910 witness.
+  [Gutenberg](https://www.gutenberg.org/files/78050/78050-src/78050-src.htm#Page_112)
+  gives `∼(p⊃q) .⊃. ∼p⊃∼q`, the reading adopted on 2026-12-16.
+  Substitution of ∼p for p in ∗2·49 yields that formula and ∗2·17 then
+  gives the link needed in ∗2·521. With p false and q true the shorter
+  consequent alone cannot imply q⊃p. Both full formulas are derivable.
+  See [the edition comparison](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/43)
+  and [the Lean checks](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/88).
 - E-003 *3.03 Dem. cites `(*3·03)` for `(*3·01)`: **genuine 1910 print
   error, confirmed on the page image** (p.116, Dem. step (3):
   `⊢.(2).(*3·03).⊃…`; compare `(*3·01)` in *3.1/*3.11 on the same page).
