@@ -11,8 +11,8 @@ Experimental, AI-drafted, pending review by Codex. No existing file is changed.
 * `RedAt as ψ`: ∗12·1 for expressions if as has one member, ∗12·11 if it has two
   (`red_expressions`). For function letters and for matrices see `red_letter`, `red_matrix`.
 
-Needed: `need_red` takes RedAt ψ back from ∗20·12 ·13 ·15 ·151 ·2 ·54, and `need_leib` takes
-Leib back from ∗20·14 ·18 (and so ·15).
+Needed: `need_red` takes RedAt ψ back from ∗20·12 ·13 ·15 ·151 ·2, and `need_leib` takes
+Leib back from ∗20·14 (and so ·15), `need_leib_18` from ∗20·18.
 -/
 namespace M3
 open M2 M2.SectionB M2.SectionB.RouteA M2.SectionB.Typed M2.SectionB.TermSpec
@@ -123,7 +123,7 @@ section Needed
 variable (rich : Rich G) (cc : Closed Predicative G Ax) {as : Args} (pa : PredicativeA as) {ψ : RF} (hψ : TY G (pushN as rnil) ψ)
 include rich cc pa
 include hψ in
-/-- ∗12·1 (or ∗12·11) at ψ from ∗20·12, ·13, ·15, ·151, ·2, ·54 at ψ (∗21·…, for two arguments). -/
+/-- ∗12·1 (or ∗12·11) at ψ from ∗20·12, ·13, ·15, ·151, ·2 at ψ (∗21·…, for two arguments). -/
 theorem need_red :
     (∀ f, CThm G Ax (.ex (cl as) (.conj (.base (fitF as ψ)) f)) → RedAt G Ax as ψ) ∧
     (CThm G Ax (.imp (.base (allN as (.iff ψ ψ))) (eqC as ψ ψ)) → RedAt G Ax as ψ) ∧
@@ -145,7 +145,7 @@ theorem need_red :
   · obtain ⟨g, _, k⟩ := h
     obtain ⟨u, su, k, _⟩ := (sem_eqC as σ _ _ _).mp k
     exact ⟨u, su, (agS_lN as σ ρ g u ψ).mp k⟩
-/-- φ = θ .⊃. φ!x ≡ₓ θ!x from ∗20·14 and from ∗20·18, taken at predicative functions. -/
+/-- φ = θ .⊃. φ!x ≡ₓ θ!x from ∗20·14, taken at predicative functions. -/
 theorem need_leib (h : ∀ x y, G x = some (cl as) → G y = some (cl as) →
       CThm G Ax (.imp (eqC as (.atom (sp (lenA as) (free x))) (.atom (sp (lenA as) (free y)))) (.base (allN as (.iff (.atom (sp (lenA as) (free x))) (.atom (sp (lenA as) (free y)))))))) : Leib G Ax as :=
   c_valid (c := .base (leibF as)) rich cc (leibF_typed pa) fun M v σ m ρ => (tru_leib as σ ρ).mpr fun f sf g sg s => by
@@ -163,6 +163,19 @@ theorem need_leib (h : ∀ x y, G x = some (cl as) → G y = some (cl as) →
     have a1 : M.agS as (M.tru τ (.atom (sp (lenA as) (free x)))) f ρ := (agS_sp as (still_free τ ρ _ x)).mpr (by rw [ex]; exact co_refl _ _)
     have r : M.coS as (τ y) f := (agS_sp as (still_free τ ρ _ y)).mp (ag_change k a1)
     rw [ey] at r; exact co_symm r
+/-- The same from ∗20·18, taken at the function "φ!x .≡ₓ. θ!x" of φ̂. -/
+theorem need_leib_18 (h : ∀ x y, G x = some (cl as) → G y = some (cl as) →
+      CThm G Ax (.imp (eqC as (.atom (sp (lenA as) (free x))) (.atom (sp (lenA as) (free y))))
+        (.iff (.cls as (.base (.atom (sp (lenA as) (free x)))) (.base (fitF as (.atom (sp (lenA as) (free x))))))
+              (.cls as (.base (.atom (sp (lenA as) (free y)))) (.base (fitF as (.atom (sp (lenA as) (free x))))))))) : Leib G Ax as :=
+  need_leib rich cc pa fun x y hx hy => by
+    have tx : TY G (pushN as rnil) (.atom (sp (lenA as) (free x))) := ⟨_, sp_has as (.var hx)⟩
+    have ty : TY G (pushN as rnil) (.atom (sp (lenA as) (free y))) := ⟨_, sp_has as (.var hy)⟩
+    refine c_valid rich cc ⟨t_eqC pa tx ty, q_co pa tx ty⟩ fun M v σ m ρ => (c_imp _ _ _ _).mpr fun e => ?_
+    have k := (c_iff _ _ _ _).mp ((c_imp _ _ _ _).mp (c_sound (h x y hx hy) (fun w a => v w (.ax a)) m ρ) e)
+    obtain ⟨f, sf, kf, _⟩ := (sem_eqC as σ ρ _ _).mp e
+    obtain ⟨g, sg, kg, kg'⟩ := (sem_cl as σ ρ _ _).mp (k.mp ((sem_cl as σ ρ _ _).mpr ⟨f, sf, kf, (tru_fit as σ ρ f _).mpr kf⟩))
+    exact (tru_co as ρ _ _).mpr (ag_two ((tru_fit as σ ρ g _).mp kg') kg)
 end Needed
 end M3
 
@@ -183,3 +196,4 @@ end M3
 #print axioms M3.mem_strict_2
 #print axioms M3.need_red
 #print axioms M3.need_leib
+#print axioms M3.need_leib_18
