@@ -1,6 +1,6 @@
 import Research.M3.Star20Printed
 /-
-CC-112, CC-116 · Further printed demonstrations of ∗20 and ∗21: ·112 ·191 ·35 ·53 ·54 ·63 ·7.
+CC-112, CC-116 · Further printed demonstrations of ∗20 and ∗21: ·112 ·191 ·35 ·53 ·54 ·63 ·7, and ·5 ·8 ·81.
 Experimental, AI-drafted, pending review by Codex. No existing file is changed.
 
 As in `Star20Printed`. ∗20·112 is the one place in ∗21 where the relations need ∗12·1 and not
@@ -153,6 +153,56 @@ theorem p20_35 {a : RTy} (rich : Rich G) (cc : Closed Predicative G Ax) (pa : Pr
   have h1 := t1 hx; have h2 := t1 hy
   have o5 : OK G (.all (cl (A1 a)) (.iff (cel (memV a (free x))) (cel (memV a (free y))))) := ⟨pc, tI hx hy, tI hy hx⟩
   exact line [p20_34 (Ax := Ax) rich cc pa hx hy, p20_34 (Ax := Ax) rich cc pa hy hx, qtrace_predicative.mpr (sy hx hy), all_conj (Ax := Ax) rich cc pc (tI hx hy) (tI hy hx)]
+section Rest
+variable {a : RTy} (rich : Rich G) (cc : Closed Predicative G Ax) (pa : Predicative a) {φ ψ : RF} (hφ : TY G (rpush a rnil) φ) (hψ : TY G (rpush a rnil) ψ)
+include rich cc pa hφ
+include hψ in
+/-- **∗20·5** [∗14·1 . ∗20·3 . ∗14·1]. -/
+theorem p20_5 (r : RedAt G Ax (A1 a) ψ) : Pr G Ax (.iff (cel (.scope a (.base φ) (mem1 a (lN (A1 a) ψ) (bound 0)))) (cel (.scope a (.base φ) (.base ψ)))) := by
+  have tT : TY G (rpush a rnil) (isThe a φ) := q_isThe pa hφ
+  have tM : TY G (rpush a rnil) (cel (mem1 a (lN (A1 a) ψ) (bound 0))) := cel_typed (mem1_typed (q_lN (as := A1 a) hψ a) (.idx rfl) pa)
+  show Pr G Ax (.iff (.ex a (.conj (isThe a φ) (cel (mem1 a (lN (A1 a) ψ) (bound 0))))) (.ex a (.conj (isThe a φ) ψ)))
+  refine ex_iff rich cc pa ⟨tT, tM⟩ ⟨tT, hψ⟩ fun y hy => ?_
+  have k := qtrace_predicative.mpr (p20_3 rich cc pa hψ hy r).five
+  have e : rat y (cel (mem1 a (lN (A1 a) ψ) (bound 0))) = Cl0 (A1 a) ψ (.atom (app (bound 0) (free y))) := by
+    show rapply _ _ = _
+    rw [show cel (mem1 a (lN (A1 a) ψ) (bound 0)) = Cl0 (A1 a) (lN (A1 a) ψ) (.atom (app (bound 0) (bound 1))) from p20_1 _ _ _, apply_Cl0, open_lN]; rfl
+  show Pr G Ax (.iff (.conj (rat y (isThe a φ)) (rat y (cel (mem1 a (lN (A1 a) ψ) (bound 0))))) (.conj (rat y (isThe a φ)) (rat y ψ)))
+  rw [e]
+  have o1 := qrat_ok hy tT; have o2 := qrat_ok hy hψ
+  have o3 : OK G (Cl0 (A1 a) ψ (.atom (app (bound 0) (free y)))) := q_Cl0 (as := A1 a) (pa1 pa) hψ ⟨_, .ap (.idx rfl) (.var hy)⟩
+  have k : Pr G Ax (.iff (Cl0 (A1 a) ψ (.atom (app (bound 0) (free y)))) (rat y ψ)) := k
+  exact line [k]
+/-- **∗20·8** [∗13·3 . ∗10·11·21 . ∗20·15]. -/
+theorem p20_8 {x : Nat} (hx : G x = some a) (r : RedAt G Ax (A1 a) (.disj φ (.neg φ))) :
+    Pr G Ax (.imp (rat x (.disj φ (.neg φ))) (Eq0 (A1 a) (.disj φ (.neg φ)) (.disj (eqz a x) (.neg (eqz a x))))) := by
+  have tz : TY G (rpush a rnil) (eqz a x) := q_ident pa (.idx rfl) (.var hx)
+  have t1 : TY G (rpush a rnil) (.disj φ (.neg φ)) := ⟨hφ, hφ⟩
+  have t2 : TY G (rpush a rnil) (.disj (eqz a x) (.neg (eqz a x))) := ⟨tz, tz⟩
+  have t : TY G (rpush a rnil) (.iff (.disj φ (.neg φ)) (.disj (eqz a x) (.neg (eqz a x)))) := ⟨⟨t1, t2⟩, t2, t1⟩
+  have oH : OK G (rat x (.disj φ (.neg φ))) := qrat_ok hx t1
+  have one : Pr G Ax (.imp (rat x (.disj φ (.neg φ))) (Coex (A1 a) (.disj φ (.neg φ)) (.disj (eqz a x) (.neg (eqz a x))))) := genC rich pa oH t fun y hy => by
+    have o1 := qrat_ok hy hφ; have o2 := qrat_ok hy tz; have o3 := qrat_ok hx hφ
+    show Pr G Ax (.imp (.disj (rat x φ) (.neg (rat x φ))) (.iff (.disj (rat y φ) (.neg (rat y φ))) (.disj (rat y (eqz a x)) (.neg (rat y (eqz a x))))))
+    exact line []
+  have o4 := ok_same (as := A1 a) (pa1 pa) t1 t2; have o5 := ok_Eq0 (as := A1 a) (pa1 pa) t1 t2
+  exact line [one, p20_13 (Ax := Ax) rich cc (as := A1 a) (pa1 pa) t1 t2 r]
+include hψ
+/-- **∗20·81** [∗20·8 twice . ∗10·13·121 . ∗20·24]. The route wants ∗12·1 at the third function also,
+    "x = a .∨. x ≠ a"; `star20_81` wants it at the first alone. -/
+theorem p20_81 (mm : Leib G Ax (A1 a)) {x : Nat} (hx : G x = some a) (r : RedAt G Ax (A1 a) (.disj φ (.neg φ))) (r' : RedAt G Ax (A1 a) (.disj ψ (.neg ψ))) (r'' : RedAt G Ax (A1 a) (.disj (eqz a x) (.neg (eqz a x)))) :
+    Pr G Ax (.imp (.conj (rat x (.disj φ (.neg φ))) (rat x (.disj ψ (.neg ψ)))) (Eq0 (A1 a) (.disj φ (.neg φ)) (.disj ψ (.neg ψ)))) := by
+  have tz : TY G (rpush a rnil) (eqz a x) := q_ident pa (.idx rfl) (.var hx)
+  have t1 : TY G (rpush a rnil) (.disj φ (.neg φ)) := ⟨hφ, hφ⟩
+  have t2 : TY G (rpush a rnil) (.disj ψ (.neg ψ)) := ⟨hψ, hψ⟩
+  have t3 : TY G (rpush a rnil) (.disj (eqz a x) (.neg (eqz a x))) := ⟨tz, tz⟩
+  have p1 := pa1 pa
+  have o1 : OK G (rat x (.disj φ (.neg φ))) := qrat_ok hx t1
+  have o2 : OK G (rat x (.disj ψ (.neg ψ))) := qrat_ok hx t2
+  have e1 := ok_Eq0 (as := A1 a) p1 t1 t3; have e2 := ok_Eq0 (as := A1 a) p1 t2 t3; have e3 := ok_Eq0 (as := A1 a) p1 t1 t2
+  have L : ∀ p, TY G (rpush a rnil) p → HSubs G Ax (cl (A1 a)) (fitF (A1 a) p) := fun p h => leib_subs rich cc (as := A1 a) p1 h mm
+  exact line [p20_8 (Ax := Ax) rich cc pa hφ hx r, p20_8 (Ax := Ax) rich cc pa hψ hx r', p20_24 (Ax := Ax) rich cc (as := A1 a) p1 (φ := .disj (eqz a x) (.neg (eqz a x))) t1 t2 t3 r'' r r' (L _ t3) (L _ t1) (L _ t2)]
+end Rest
 end M3
 
 #print axioms M3.open_under_clv
@@ -163,3 +213,6 @@ end M3
 #print axioms M3.p20_53
 #print axioms M3.p20_54
 #print axioms M3.p20_35
+#print axioms M3.p20_5
+#print axioms M3.p20_8
+#print axioms M3.p20_81
