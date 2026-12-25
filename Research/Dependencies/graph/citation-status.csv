@@ -1,0 +1,1765 @@
+number,citation,place,status
+∗1·11,∗1·72,prose,nothing to prove: definition or primitive
+∗1·11,∗2·06,prose,nothing to prove: definition or primitive
+∗1·11,∗2·05,prose,nothing to prove: definition or primitive
+∗1·11,∗2·04,prose,nothing to prove: definition or primitive
+∗1·4,∗1·5,prose,nothing to prove: definition or primitive
+∗2·01,∗1·01,definition,definition: written out
+∗2·01,Taut,demonstration,used in a proof
+∗2·02,∗1·01,definition,definition: written out
+∗2·02,Add,demonstration,used in a proof
+∗2·03,∗1·01,definition,used in a proof
+∗2·03,Perm,demonstration,used in a proof
+∗2·04,∗1·01,definition,definition: written out
+∗2·04,Assoc,demonstration,used in a proof
+∗2·05,∗1·01,definition,definition: written out
+∗2·05,Sum,demonstration,used in a proof
+∗2·06,Comm,demonstration,used in a proof
+∗2·06,∗2·05,demonstration,used in a proof
+∗2·06,∗1·11,demonstration,used in a proof
+∗2·06,∗1·11,prose,used in a proof
+∗2·07,∗1·3,demonstration,used in a proof
+∗2·07,∗1·3,prose,used in a proof
+∗2·08,Taut,demonstration,used in a proof
+∗2·08,∗2·05,demonstration,used in a proof
+∗2·08,∗1·11,demonstration,used in a proof
+∗2·08,∗2·07,demonstration,used in a proof
+∗2·1,∗1·01,definition,definition: written out
+∗2·1,Id,demonstration,used in a proof
+∗2·11,Perm,demonstration,used in a proof
+∗2·11,∗2·1,demonstration,used in a proof
+∗2·11,∗1·11,demonstration,used in a proof
+∗2·12,∗1·01,definition,definition: written out
+∗2·12,∗2·11,demonstration,used in a proof
+∗2·13,∗2·14,prose,"propositional step, not under its number"
+∗2·13,∗2·12,prose,used in a proof
+∗2·13,Sum,demonstration,used in a proof
+∗2·13,∗2·12,demonstration,used in a proof
+∗2·13,∗1·11,demonstration,used in a proof
+∗2·13,∗2·11,demonstration,used in a proof
+∗2·14,∗1·01,definition,used in a proof
+∗2·14,Perm,demonstration,used in a proof
+∗2·14,∗2·13,demonstration,used in a proof
+∗2·14,∗1·11,demonstration,used in a proof
+∗2·15,∗2·05,demonstration,used in a proof
+∗2·15,∗2·12,demonstration,used in a proof
+∗2·15,∗1·11,demonstration,used in a proof
+∗2·15,∗2·03,demonstration,used in a proof
+∗2·15,∗2·14,demonstration,used in a proof
+∗2·15,∗2·05,prose,used in a proof
+∗2·15,∗2·06,prose,"propositional step, not under its number"
+∗2·15,Syll,demonstration,used in a proof
+∗2·15,∗1·11,prose,used in a proof
+∗2·15,∗1·1,prose,used in a proof
+∗2·16,Syll,demonstration,used in a proof
+∗2·16,∗2·12,demonstration,used in a proof
+∗2·16,∗2·05,demonstration,used in a proof
+∗2·16,∗2·03,demonstration,used in a proof
+∗2·17,Syll,demonstration,used in a proof
+∗2·17,∗2·03,demonstration,used in a proof
+∗2·17,∗2·14,demonstration,used in a proof
+∗2·17,∗2·05,demonstration,used in a proof
+∗2·17,∗2·15,prose,"propositional step, not under its number"
+∗2·17,∗2·16,prose,"propositional step, not under its number"
+∗2·18,Syll,demonstration,used in a proof
+∗2·18,∗2·12,demonstration,used in a proof
+∗2·18,∗2·05,demonstration,used in a proof
+∗2·18,∗2·01,demonstration,used in a proof
+∗2·18,∗2·14,demonstration,used in a proof
+∗2·2,Add,demonstration,used in a proof
+∗2·2,Perm,demonstration,used in a proof
+∗2·2,Syll,demonstration,used in a proof
+∗2·21,∗2·2,demonstration,used in a proof
+∗2·24,Comm,demonstration,used in a proof
+∗2·24,∗2·21,demonstration,used in a proof
+∗2·25,Assoc,demonstration,used in a proof
+∗2·25,∗2·1,demonstration,used in a proof
+∗2·26,∗2·25,demonstration,used in a proof
+∗2·27,∗2·26,demonstration,used in a proof
+∗2·3,Perm,demonstration,used in a proof
+∗2·3,Sum,demonstration,used in a proof
+∗2·31,∗2·32,prose,"propositional step, not under its number"
+∗2·31,Syll,demonstration,used in a proof
+∗2·31,∗1·11,demonstration,used in a proof
+∗2·31,Assoc,demonstration,used in a proof
+∗2·31,Perm,demonstration,used in a proof
+∗2·31,∗2·3,demonstration,used in a proof
+∗2·32,Perm,demonstration,used in a proof
+∗2·32,Assoc,demonstration,used in a proof
+∗2·32,∗2·3,demonstration,used in a proof
+∗2·36,Perm,demonstration,used in a proof
+∗2·36,Syll,demonstration,used in a proof
+∗2·36,Sum,demonstration,used in a proof
+∗2·37,Syll,demonstration,used in a proof
+∗2·37,Perm,demonstration,used in a proof
+∗2·37,Sum,demonstration,used in a proof
+∗2·38,Syll,demonstration,used in a proof
+∗2·38,Perm,demonstration,used in a proof
+∗2·38,Sum,demonstration,used in a proof
+∗2·38,∗2·37,prose,"propositional step, not under its number"
+∗2·38,∗2·36,prose,"propositional step, not under its number"
+∗2·4,Taut,demonstration,used in a proof
+∗2·4,∗2·31,demonstration,used in a proof
+∗2·4,∗2·38,demonstration,used in a proof
+∗2·41,Assoc,demonstration,used in a proof
+∗2·41,Taut,demonstration,used in a proof
+∗2·41,Sum,demonstration,used in a proof
+∗2·42,∗2·4,demonstration,used in a proof
+∗2·43,∗2·42,demonstration,used in a proof
+∗2·45,Transp,demonstration,used in a proof
+∗2·45,∗2·2,demonstration,used in a proof
+∗2·46,Transp,demonstration,used in a proof
+∗2·46,∗1·3,demonstration,used in a proof
+∗2·47,Syll,demonstration,used in a proof
+∗2·47,∗2·45,demonstration,used in a proof
+∗2·47,∗2·2,demonstration,used in a proof
+∗2·48,Syll,demonstration,used in a proof
+∗2·48,∗2·46,demonstration,used in a proof
+∗2·48,∗1·3,demonstration,used in a proof
+∗2·49,Syll,demonstration,used in a proof
+∗2·49,∗2·45,demonstration,used in a proof
+∗2·49,∗2·2,demonstration,used in a proof
+∗2·5,∗2·47,demonstration,used in a proof
+∗2·51,∗2·48,demonstration,used in a proof
+∗2·52,∗2·49,demonstration,used in a proof
+∗2·521,∗2·52,demonstration,used in a proof
+∗2·521,∗2·17,demonstration,used in a proof
+∗2·53,∗2·12,demonstration,used in a proof
+∗2·53,∗2·38,demonstration,used in a proof
+∗2·54,∗2·14,demonstration,used in a proof
+∗2·54,∗2·38,demonstration,used in a proof
+∗2·55,Comm,demonstration,used in a proof
+∗2·55,∗2·53,demonstration,used in a proof
+∗2·56,Perm,demonstration,used in a proof
+∗2·56,∗2·55,demonstration,used in a proof
+∗2·6,Taut,demonstration,used in a proof
+∗2·6,Syll,demonstration,used in a proof
+∗2·6,∗2·38,demonstration,used in a proof
+∗2·61,Comm,demonstration,used in a proof
+∗2·61,∗2·6,demonstration,used in a proof
+∗2·62,Syll,demonstration,used in a proof
+∗2·62,∗2·53,demonstration,used in a proof
+∗2·62,∗2·6,demonstration,used in a proof
+∗2·621,Comm,demonstration,used in a proof
+∗2·621,∗2·62,demonstration,used in a proof
+∗2·63,∗2·62,demonstration,used in a proof
+∗2·64,Perm,demonstration,used in a proof
+∗2·64,∗2·63,demonstration,used in a proof
+∗2·65,∗2·64,demonstration,used in a proof
+∗2·67,Syll,demonstration,used in a proof
+∗2·67,∗2·54,demonstration,used in a proof
+∗2·67,∗2·24,demonstration,used in a proof
+∗2·68,∗2·67,demonstration,used in a proof
+∗2·68,∗2·54,demonstration,used in a proof
+∗2·69,Perm,demonstration,used in a proof
+∗2·69,∗2·68,demonstration,used in a proof
+∗2·69,∗2·62,demonstration,used in a proof
+∗2·73,∗2·621,demonstration,used in a proof
+∗2·73,∗2·38,demonstration,used in a proof
+∗2·74,Assoc,demonstration,used in a proof
+∗2·74,Syll,demonstration,used in a proof
+∗2·74,∗2·73,demonstration,used in a proof
+∗2·75,∗2·74,demonstration,used in a proof
+∗2·75,∗2·53,demonstration,used in a proof
+∗2·75,∗2·31,demonstration,used in a proof
+∗2·76,Comm,demonstration,used in a proof
+∗2·76,∗2·75,demonstration,used in a proof
+∗2·77,∗2·76,demonstration,used in a proof
+∗2·8,Perm,demonstration,used in a proof
+∗2·8,∗2·53,demonstration,used in a proof
+∗2·8,∗2·38,demonstration,used in a proof
+∗2·81,Sum,demonstration,used in a proof
+∗2·81,Syll,demonstration,used in a proof
+∗2·81,∗2·76,demonstration,used in a proof
+∗2·82,∗2·8,demonstration,used in a proof
+∗2·82,∗2·81,demonstration,used in a proof
+∗2·83,∗2·82,demonstration,used in a proof
+∗2·85,Add,demonstration,used in a proof
+∗2·85,Syll,demonstration,used in a proof
+∗2·85,Comm,demonstration,used in a proof
+∗2·85,∗2·55,demonstration,used in a proof
+∗2·85,∗2·83,demonstration,used in a proof
+∗2·85,∗2·54,demonstration,used in a proof
+∗2·86,∗2·85,demonstration,used in a proof
+∗3·03,∗1·01,definition,used in a proof
+∗3·03,∗1·7,demonstration,"propositional step, not under its number"
+∗3·03,∗1·72,demonstration,"propositional step, not under its number"
+∗3·03,∗2·11,demonstration,used in a proof
+∗3·03,∗2·32,demonstration,used in a proof
+∗3·03,∗1·11,demonstration,used in a proof
+∗3·1,∗3·01,definition,definition: written out
+∗3·1,Id,demonstration,used in a proof
+∗3·11,∗3·01,definition,definition: written out
+∗3·11,Id,demonstration,used in a proof
+∗3·12,∗2·11,demonstration,used in a proof
+∗3·13,Transp,demonstration,used in a proof
+∗3·13,∗3·11,demonstration,used in a proof
+∗3·14,Transp,demonstration,used in a proof
+∗3·14,∗3·1,demonstration,used in a proof
+∗3·2,∗3·12,demonstration,used in a proof
+∗3·21,Comm,demonstration,used in a proof
+∗3·21,∗3·2,demonstration,used in a proof
+∗3·22,∗4·3,prose,"propositional step, not under its number"
+∗3·22,Perm,demonstration,used in a proof
+∗3·22,Transp,demonstration,used in a proof
+∗3·22,∗3·13,demonstration,used in a proof
+∗3·22,∗3·14,demonstration,used in a proof
+∗3·22,∗2·31,prose,"propositional step, not under its number"
+∗3·24,∗2·11,demonstration,used in a proof
+∗3·24,∗3·14,demonstration,used in a proof
+∗3·26,∗2·02,demonstration,used in a proof
+∗3·26,∗1·01,demonstration,used in a proof
+∗3·26,∗2·31,demonstration,used in a proof
+∗3·26,∗2·53,demonstration,used in a proof
+∗3·26,∗3·01,demonstration,definition: written out
+∗3·27,∗3·22,demonstration,used in a proof
+∗3·27,∗3·26,demonstration,used in a proof
+∗3·27,∗3·26,prose,used in a proof
+∗3·27,∗2·02,prose,"propositional step, not under its number"
+∗3·3,Id,demonstration,used in a proof
+∗3·3,Transp,demonstration,used in a proof
+∗3·3,Comm,demonstration,used in a proof
+∗3·3,Syll,demonstration,used in a proof
+∗3·3,∗3·01,demonstration,used in a proof
+∗3·3,∗1·01,demonstration,used in a proof
+∗3·31,∗3·01,definition,used in a proof
+∗3·31,Id,demonstration,used in a proof
+∗3·31,∗1·01,demonstration,used in a proof
+∗3·31,∗2·31,demonstration,used in a proof
+∗3·31,∗2·53,demonstration,used in a proof
+∗3·33,Syll,demonstration,used in a proof
+∗3·33,Imp,demonstration,used in a proof
+∗3·34,Syll,demonstration,used in a proof
+∗3·34,Imp,demonstration,used in a proof
+∗3·34,∗2·05,prose,used in a proof
+∗3·34,∗2·06,prose,"propositional step, not under its number"
+∗3·35,Imp,demonstration,used in a proof
+∗3·35,∗2·27,demonstration,used in a proof
+∗3·37,Transp,demonstration,used in a proof
+∗3·37,Syll,demonstration,used in a proof
+∗3·37,Exp,demonstration,used in a proof
+∗3·37,Imp,demonstration,used in a proof
+∗3·4,∗1·01,definition,used in a proof
+∗3·4,∗3·01,definition,used in a proof
+∗3·4,Transp,demonstration,used in a proof
+∗3·4,∗2·51,demonstration,used in a proof
+∗3·41,Syll,demonstration,used in a proof
+∗3·41,∗3·26,demonstration,used in a proof
+∗3·42,Syll,demonstration,used in a proof
+∗3·42,∗3·27,demonstration,used in a proof
+∗3·43,Syll,demonstration,used in a proof
+∗3·43,Imp,demonstration,used in a proof
+∗3·43,∗3·2,demonstration,used in a proof
+∗3·43,∗2·77,demonstration,used in a proof
+∗3·44,∗3·43,prose,"propositional step, not under its number"
+∗3·44,Syll,demonstration,used in a proof
+∗3·44,Exp,demonstration,used in a proof
+∗3·44,Comm,demonstration,used in a proof
+∗3·44,Imp,demonstration,used in a proof
+∗3·44,∗2·6,demonstration,used in a proof
+∗3·44,∗2·53,demonstration,used in a proof
+∗3·45,∗1·6,prose,"propositional step, not under its number"
+∗3·45,∗1·01,definition,used in a proof
+∗3·45,∗3·01,definition,used in a proof
+∗3·45,Syll,demonstration,used in a proof
+∗3·45,Transp,demonstration,used in a proof
+∗3·45,Id,demonstration,used in a proof
+∗3·47,Fact,demonstration,used in a proof
+∗3·47,∗3·26,demonstration,used in a proof
+∗3·47,∗3·22,demonstration,used in a proof
+∗3·47,∗3·27,demonstration,used in a proof
+∗3·47,∗3·03,demonstration,used in a proof
+∗3·47,∗2·83,demonstration,used in a proof
+∗3·48,∗3·47,prose,"propositional step, not under its number"
+∗3·48,Sum,demonstration,used in a proof
+∗3·48,Perm,demonstration,"propositional step, not under its number"
+∗3·48,∗3·26,demonstration,used in a proof
+∗3·48,∗3·27,demonstration,used in a proof
+∗3·48,∗2·83,demonstration,used in a proof
+∗4·1,∗2·16,demonstration,used in a proof
+∗4·1,∗2·17,demonstration,used in a proof
+∗4·11,∗2·16,demonstration,used in a proof
+∗4·11,∗2·17,demonstration,used in a proof
+∗4·11,∗3·47,demonstration,used in a proof
+∗4·11,∗3·22,demonstration,used in a proof
+∗4·12,∗2·03,demonstration,used in a proof
+∗4·12,∗2·15,demonstration,used in a proof
+∗4·13,∗2·12,demonstration,used in a proof
+∗4·13,∗2·14,demonstration,used in a proof
+∗4·14,∗3·37,demonstration,used in a proof
+∗4·14,∗4·13,demonstration,used in a proof
+∗4·15,∗3·22,demonstration,used in a proof
+∗4·15,∗4·13,demonstration,used in a proof
+∗4·15,∗4·14,demonstration,used in a proof
+∗4·2,Id,demonstration,used in a proof
+∗4·2,∗3·2,demonstration,used in a proof
+∗4·21,∗3·22,demonstration,used in a proof
+∗4·22,Comp,demonstration,used in a proof
+∗4·22,∗3·26,demonstration,used in a proof
+∗4·22,∗3·27,demonstration,used in a proof
+∗4·22,∗2·83,demonstration,used in a proof
+∗4·22,∗4·2,prose,"propositional step, not under its number"
+∗4·22,∗4·21,prose,"propositional step, not under its number"
+∗4·24,∗3·26,demonstration,used in a proof
+∗4·24,∗3·2,demonstration,used in a proof
+∗4·24,∗2·43,demonstration,used in a proof
+∗4·25,Taut,demonstration,used in a proof
+∗4·25,Add,demonstration,used in a proof
+∗4·25,∗4·24,prose,"propositional step, not under its number"
+∗4·3,∗3·22,demonstration,used in a proof
+∗4·31,Perm,demonstration,used in a proof
+∗4·32,∗1·01,definition,used in a proof
+∗4·32,∗3·01,definition,used in a proof
+∗4·32,∗4·15,demonstration,used in a proof
+∗4·32,∗4·12,demonstration,"propositional step, not under its number"
+∗4·32,∗4·11,demonstration,used in a proof
+∗4·32,∗4·22,prose,used in a proof
+∗4·32,∗2·31,prose,"propositional step, not under its number"
+∗4·33,∗2·31,demonstration,used in a proof
+∗4·33,∗2·32,demonstration,used in a proof
+∗4·36,Fact,demonstration,used in a proof
+∗4·36,∗3·47,demonstration,used in a proof
+∗4·37,Sum,demonstration,"propositional step, not under its number"
+∗4·37,∗3·47,demonstration,used in a proof
+∗4·38,∗3·47,demonstration,used in a proof
+∗4·38,∗4·32,demonstration,used in a proof
+∗4·38,∗3·22,demonstration,used in a proof
+∗4·39,∗3·48,demonstration,used in a proof
+∗4·39,∗3·47,demonstration,used in a proof
+∗4·39,∗4·32,demonstration,used in a proof
+∗4·39,∗3·22,demonstration,used in a proof
+∗4·4,Comp,demonstration,used in a proof
+∗4·4,Imp,demonstration,used in a proof
+∗4·4,∗3·2,demonstration,used in a proof
+∗4·4,∗3·48,demonstration,used in a proof
+∗4·4,∗3·26,demonstration,used in a proof
+∗4·4,∗3·44,demonstration,used in a proof
+∗4·4,∗3·27,demonstration,used in a proof
+∗4·41,Sum,demonstration,used in a proof
+∗4·41,Comp,demonstration,used in a proof
+∗4·41,∗3·26,demonstration,used in a proof
+∗4·41,∗3·27,demonstration,used in a proof
+∗4·41,∗2·53,demonstration,used in a proof
+∗4·41,∗3·47,demonstration,used in a proof
+∗4·41,∗2·54,demonstration,used in a proof
+∗4·42,∗3·21,demonstration,used in a proof
+∗4·42,∗2·11,demonstration,used in a proof
+∗4·42,∗4·4,demonstration,used in a proof
+∗4·43,Comp,demonstration,used in a proof
+∗4·43,Imp,demonstration,used in a proof
+∗4·43,∗2·2,demonstration,used in a proof
+∗4·43,∗2·65,demonstration,used in a proof
+∗4·43,∗2·53,demonstration,used in a proof
+∗4·43,∗3·47,demonstration,used in a proof
+∗4·44,Id,demonstration,used in a proof
+∗4·44,∗2·2,demonstration,used in a proof
+∗4·44,∗3·26,demonstration,used in a proof
+∗4·44,∗3·44,demonstration,used in a proof
+∗4·45,∗3·26,demonstration,used in a proof
+∗4·45,∗2·2,demonstration,used in a proof
+∗4·5,∗3·01,definition,definition: written out
+∗4·5,∗4·2,demonstration,used in a proof
+∗4·51,∗4·5,demonstration,used in a proof
+∗4·51,∗4·12,demonstration,used in a proof
+∗4·52,∗4·5,demonstration,used in a proof
+∗4·52,∗4·13,demonstration,used in a proof
+∗4·53,∗4·52,demonstration,used in a proof
+∗4·53,∗4·12,demonstration,used in a proof
+∗4·54,∗4·5,demonstration,used in a proof
+∗4·54,∗4·13,demonstration,used in a proof
+∗4·55,∗4·54,demonstration,used in a proof
+∗4·55,∗4·12,demonstration,used in a proof
+∗4·56,∗4·54,demonstration,used in a proof
+∗4·56,∗4·13,demonstration,used in a proof
+∗4·57,∗4·56,demonstration,used in a proof
+∗4·57,∗4·12,demonstration,used in a proof
+∗4·57,∗1·01,prose,used in a proof
+∗4·6,∗1·01,definition,used in a proof
+∗4·6,∗4·2,demonstration,used in a proof
+∗4·61,∗4·6,demonstration,used in a proof
+∗4·61,∗4·11,demonstration,used in a proof
+∗4·61,∗4·52,demonstration,used in a proof
+∗4·62,∗4·6,demonstration,used in a proof
+∗4·63,∗4·62,demonstration,used in a proof
+∗4·63,∗4·11,demonstration,used in a proof
+∗4·63,∗4·5,demonstration,used in a proof
+∗4·64,∗2·53,demonstration,used in a proof
+∗4·64,∗2·54,demonstration,used in a proof
+∗4·65,∗4·64,demonstration,used in a proof
+∗4·65,∗4·11,demonstration,used in a proof
+∗4·65,∗4·56,demonstration,used in a proof
+∗4·66,∗4·64,demonstration,used in a proof
+∗4·67,∗4·66,demonstration,used in a proof
+∗4·67,∗4·11,demonstration,used in a proof
+∗4·67,∗4·54,demonstration,used in a proof
+∗4·7,Syll,demonstration,used in a proof
+∗4·7,Comp,demonstration,used in a proof
+∗4·7,Exp,demonstration,used in a proof
+∗4·7,Id,demonstration,used in a proof
+∗4·7,∗3·27,demonstration,used in a proof
+∗4·71,∗3·21,demonstration,used in a proof
+∗4·71,∗3·26,demonstration,used in a proof
+∗4·71,∗4·7,demonstration,used in a proof
+∗4·71,∗4·22,demonstration,used in a proof
+∗4·72,∗4·1,demonstration,used in a proof
+∗4·72,∗4·71,demonstration,used in a proof
+∗4·72,∗4·12,demonstration,used in a proof
+∗4·72,∗4·57,demonstration,used in a proof
+∗4·72,∗4·31,demonstration,used in a proof
+∗4·73,Simp,demonstration,used in a proof
+∗4·73,∗4·71,demonstration,used in a proof
+∗4·74,∗2·21,demonstration,used in a proof
+∗4·74,∗4·72,demonstration,used in a proof
+∗4·76,∗1·01,definition,used in a proof
+∗4·76,∗4·41,demonstration,used in a proof
+∗4·77,Add,demonstration,used in a proof
+∗4·77,∗3·44,demonstration,used in a proof
+∗4·77,∗2·2,demonstration,used in a proof
+∗4·78,∗1·01,definition,used in a proof
+∗4·78,∗4·2,demonstration,used in a proof
+∗4·78,∗4·33,demonstration,used in a proof
+∗4·78,∗4·31,demonstration,used in a proof
+∗4·78,∗4·37,demonstration,used in a proof
+∗4·78,∗4·25,demonstration,used in a proof
+∗4·79,∗3·01,definition,used in a proof
+∗4·79,∗4·1,demonstration,used in a proof
+∗4·79,∗4·39,demonstration,used in a proof
+∗4·79,∗4·78,demonstration,used in a proof
+∗4·79,∗2·15,demonstration,used in a proof
+∗4·79,∗4·2,demonstration,used in a proof
+∗4·79,∗4·78,prose,used in a proof
+∗4·8,Simp,demonstration,used in a proof
+∗4·8,∗2·01,demonstration,used in a proof
+∗4·81,Simp,demonstration,used in a proof
+∗4·81,∗2·18,demonstration,used in a proof
+∗4·82,Imp,demonstration,used in a proof
+∗4·82,Comp,demonstration,used in a proof
+∗4·82,∗2·65,demonstration,used in a proof
+∗4·82,∗2·21,demonstration,used in a proof
+∗4·83,Imp,demonstration,used in a proof
+∗4·83,Simp,demonstration,used in a proof
+∗4·83,Comp,demonstration,used in a proof
+∗4·83,∗2·61,demonstration,used in a proof
+∗4·83,∗4·82,prose,"propositional step, not under its number"
+∗4·83,∗4·43,prose,"propositional step, not under its number"
+∗4·84,∗2·06,demonstration,used in a proof
+∗4·84,∗3·47,demonstration,used in a proof
+∗4·85,∗2·05,demonstration,used in a proof
+∗4·85,∗3·47,demonstration,used in a proof
+∗4·86,∗4·21,demonstration,used in a proof
+∗4·86,∗4·22,demonstration,used in a proof
+∗4·87,Exp,demonstration,used in a proof
+∗4·87,Comm,demonstration,used in a proof
+∗4·87,Imp,demonstration,used in a proof
+∗5·1,∗3·4,demonstration,used in a proof
+∗5·1,∗3·22,demonstration,used in a proof
+∗5·11,∗2·5,demonstration,used in a proof
+∗5·11,∗2·54,demonstration,used in a proof
+∗5·12,∗2·51,demonstration,used in a proof
+∗5·12,∗2·54,demonstration,used in a proof
+∗5·13,∗2·521,demonstration,used in a proof
+∗5·14,Simp,demonstration,used in a proof
+∗5·14,Transp,demonstration,used in a proof
+∗5·14,∗2·21,demonstration,used in a proof
+∗5·15,∗4·61,demonstration,used in a proof
+∗5·15,∗5·1,demonstration,used in a proof
+∗5·15,∗2·54,demonstration,used in a proof
+∗5·15,∗4·12,demonstration,used in a proof
+∗5·15,∗4·41,demonstration,used in a proof
+∗5·16,∗1·01,definition,used in a proof
+∗5·16,∗4·01,definition,used in a proof
+∗5·16,Syll,demonstration,used in a proof
+∗5·16,Abs,demonstration,used in a proof
+∗5·16,Comp,demonstration,used in a proof
+∗5·16,Exp,demonstration,used in a proof
+∗5·16,Id,demonstration,used in a proof
+∗5·16,∗3·26,demonstration,used in a proof
+∗5·16,∗4·82,demonstration,used in a proof
+∗5·16,∗3·27,demonstration,used in a proof
+∗5·16,∗4·65,demonstration,used in a proof
+∗5·16,∗4·51,demonstration,used in a proof
+∗5·17,Transp,demonstration,"propositional step, not under its number"
+∗5·17,∗4·64,demonstration,used in a proof
+∗5·17,∗4·21,demonstration,used in a proof
+∗5·17,∗4·63,demonstration,used in a proof
+∗5·17,∗4·38,demonstration,used in a proof
+∗5·18,∗5·15,demonstration,used in a proof
+∗5·18,∗5·16,demonstration,used in a proof
+∗5·18,∗5·17,demonstration,used in a proof
+∗5·19,∗5·18,demonstration,used in a proof
+∗5·19,∗4·2,demonstration,used in a proof
+∗5·21,∗5·1,demonstration,used in a proof
+∗5·21,∗4·11,demonstration,used in a proof
+∗5·22,∗4·61,demonstration,used in a proof
+∗5·22,∗4·51,demonstration,used in a proof
+∗5·22,∗4·39,demonstration,used in a proof
+∗5·23,∗5·18,demonstration,used in a proof
+∗5·23,∗5·22,demonstration,used in a proof
+∗5·23,∗4·13,demonstration,used in a proof
+∗5·23,∗4·36,demonstration,used in a proof
+∗5·24,∗5·22,demonstration,used in a proof
+∗5·24,∗5·23,demonstration,used in a proof
+∗5·25,∗2·62,demonstration,used in a proof
+∗5·25,∗2·68,demonstration,used in a proof
+∗5·3,Simp,demonstration,used in a proof
+∗5·3,Comp,demonstration,used in a proof
+∗5·3,Syll,demonstration,used in a proof
+∗5·31,Simp,demonstration,used in a proof
+∗5·31,Comp,demonstration,used in a proof
+∗5·32,∗4·76,demonstration,used in a proof
+∗5·32,∗3·3,demonstration,used in a proof
+∗5·32,∗3·31,demonstration,used in a proof
+∗5·32,∗5·3,demonstration,used in a proof
+∗5·33,∗4·73,demonstration,used in a proof
+∗5·33,∗4·84,demonstration,used in a proof
+∗5·33,∗5·32,demonstration,used in a proof
+∗5·35,Comp,demonstration,used in a proof
+∗5·35,∗5·1,demonstration,used in a proof
+∗5·36,Ass,demonstration,used in a proof
+∗5·36,∗4·38,demonstration,used in a proof
+∗5·4,Simp,demonstration,used in a proof
+∗5·4,∗2·43,demonstration,used in a proof
+∗5·41,∗2·77,demonstration,used in a proof
+∗5·41,∗2·86,demonstration,used in a proof
+∗5·42,∗5·3,demonstration,used in a proof
+∗5·42,∗4·87,demonstration,used in a proof
+∗5·44,∗4·76,demonstration,used in a proof
+∗5·44,∗5·3,demonstration,used in a proof
+∗5·44,∗5·32,demonstration,used in a proof
+∗5·5,Ass,demonstration,used in a proof
+∗5·5,Exp,demonstration,used in a proof
+∗5·5,Simp,demonstration,used in a proof
+∗5·501,Exp,demonstration,used in a proof
+∗5·501,Ass,demonstration,used in a proof
+∗5·501,∗5·1,demonstration,used in a proof
+∗5·53,∗4·77,demonstration,used in a proof
+∗5·54,Transp,demonstration,used in a proof
+∗5·54,∗4·73,demonstration,used in a proof
+∗5·54,∗4·44,demonstration,used in a proof
+∗5·54,∗5·1,demonstration,used in a proof
+∗5·55,∗1·3,demonstration,used in a proof
+∗5·55,∗5·1,demonstration,used in a proof
+∗5·55,∗4·74,demonstration,used in a proof
+∗5·6,∗4·87,demonstration,used in a proof
+∗5·6,∗4·64,demonstration,used in a proof
+∗5·6,∗4·85,demonstration,used in a proof
+∗5·61,∗4·74,demonstration,used in a proof
+∗5·61,∗5·32,demonstration,used in a proof
+∗5·62,∗4·7,demonstration,used in a proof
+∗5·63,∗5·62,demonstration,used in a proof
+∗5·7,∗4·74,demonstration,used in a proof
+∗5·7,∗1·3,demonstration,used in a proof
+∗5·7,∗5·1,demonstration,used in a proof
+∗5·7,∗4·37,demonstration,used in a proof
+∗5·71,∗4·4,demonstration,used in a proof
+∗5·71,∗4·62,demonstration,used in a proof
+∗5·71,∗4·51,demonstration,used in a proof
+∗5·71,∗4·74,demonstration,used in a proof
+∗5·71,∗4·22,demonstration,used in a proof
+∗5·74,∗5·41,demonstration,used in a proof
+∗5·74,∗4·38,demonstration,used in a proof
+∗5·74,∗4·76,demonstration,used in a proof
+∗5·75,Comp,demonstration,used in a proof
+∗5·75,∗5·6,demonstration,used in a proof
+∗5·75,∗3·27,demonstration,used in a proof
+∗5·75,∗4·77,demonstration,used in a proof
+∗5·75,∗3·26,demonstration,used in a proof
+∗9·08,∗9·07,prose,nothing to prove: definition or primitive
+∗9·11,∗120·03,prose,nothing to prove: definition or primitive
+∗9·11,∗1·2,prose,nothing to prove: definition or primitive
+∗9·11,∗9·1,prose,nothing to prove: definition or primitive
+∗9·11,∗4·77,prose,nothing to prove: definition or primitive
+∗9·11,∗1·1,prose,nothing to prove: definition or primitive
+∗9·12,∗1·11,prose,nothing to prove: definition or primitive
+∗9·14,∗10·121,prose,nothing to prove: definition or primitive
+∗9·15,∗1·2,prose,nothing to prove: definition or primitive
+∗9·2,∗9·05,definition,used in a proof
+∗9·2,∗9·01,definition,used in a proof
+∗9·2,∗1·01,definition,definition: written out
+∗9·2,∗2·1,demonstration,used in a proof
+∗9·2,∗9·1,demonstration,used in a proof
+∗9·2,∗1·11,demonstration,"propositional step, not under its number"
+∗9·2,∗9·1,prose,used in a proof
+∗9·2,∗1·11,prose,"propositional step, not under its number"
+∗9·21,∗9·06,definition,used in a proof
+∗9·21,∗1·01,definition,definition: written out
+∗9·21,∗9·08,definition,used in a proof
+∗9·21,∗2·08,demonstration,"propositional step, not under its number"
+∗9·21,∗9·1,demonstration,used in a proof
+∗9·21,∗9·13,demonstration,used in a proof
+∗9·22,∗9·21,prose,not used under its number
+∗9·22,∗9·06,definition,used in a proof
+∗9·22,∗1·01,definition,definition: written out
+∗9·22,∗9·08,definition,used in a proof
+∗9·22,∗9·07,definition,used in a proof
+∗9·22,∗9·01,definition,used in a proof
+∗9·22,∗9·02,definition,used in a proof
+∗9·22,∗2·08,demonstration,"propositional step, not under its number"
+∗9·22,∗9·1,demonstration,used in a proof
+∗9·22,∗9·13,demonstration,used in a proof
+∗9·23,Id,demonstration,"propositional step, not under its number"
+∗9·23,∗9·13,demonstration,used in a proof
+∗9·23,∗9·21,demonstration,not used under its number
+∗9·24,Id,demonstration,"propositional step, not under its number"
+∗9·24,∗9·13,demonstration,used in a proof
+∗9·24,∗9·22,demonstration,not used under its number
+∗9·25,∗9·04,definition,used in a proof
+∗9·25,∗9·23,demonstration,not used under its number
+∗9·25,∗1·2,prose,"propositional step, not under its number"
+∗9·3,∗9·05,definition,used in a proof
+∗9·3,∗9·01,definition,used in a proof
+∗9·3,∗9·04,definition,used in a proof
+∗9·3,∗9·03,definition,used in a proof
+∗9·3,∗1·2,demonstration,used in a proof
+∗9·3,∗9·1,demonstration,used in a proof
+∗9·3,∗9·13,demonstration,used in a proof
+∗9·3,∗9·21,demonstration,not used under its number
+∗9·31,∗9·11,prose,used in a proof
+∗9·31,∗9·03,definition,used in a proof
+∗9·31,∗9·02,definition,used in a proof
+∗9·31,∗9·05,definition,definition: written out
+∗9·31,∗9·06,definition,used in a proof
+∗9·31,∗9·11,demonstration,used in a proof
+∗9·31,∗9·13,demonstration,used in a proof
+∗9·32,∗9·03,definition,used in a proof
+∗9·32,∗1·3,demonstration,used in a proof
+∗9·32,∗9·13,demonstration,used in a proof
+∗9·32,∗9·25,demonstration,not used under its number
+∗9·34,∗9·04,definition,used in a proof
+∗9·34,∗1·3,demonstration,used in a proof
+∗9·34,∗9·13,demonstration,used in a proof
+∗9·34,∗9·21,demonstration,not used under its number
+∗9·36,∗9·03,definition,used in a proof
+∗9·36,∗9·04,definition,used in a proof
+∗9·36,∗1·4,demonstration,used in a proof
+∗9·36,∗9·13,demonstration,used in a proof
+∗9·36,∗9·21,demonstration,not used under its number
+∗9·4,∗9·04,definition,used in a proof
+∗9·4,∗1·5,demonstration,used in a proof
+∗9·4,∗9·21,demonstration,not used under its number
+∗9·5,∗9·06,definition,used in a proof
+∗9·5,∗9·04,definition,used in a proof
+∗9·5,∗9·08,definition,used in a proof
+∗9·5,∗9·01,definition,used in a proof
+∗9·5,∗1·6,demonstration,used in a proof
+∗9·5,∗9·1,demonstration,used in a proof
+∗9·5,∗9·13,demonstration,used in a proof
+∗9·51,∗9·03,definition,used in a proof
+∗9·51,∗9·04,definition,used in a proof
+∗9·51,∗1·6,demonstration,used in a proof
+∗9·51,∗9·13,demonstration,used in a proof
+∗9·51,∗9·21,demonstration,not used under its number
+∗9·52,∗9·05,definition,used in a proof
+∗9·52,∗9·01,definition,used in a proof
+∗9·52,∗9·03,definition,used in a proof
+∗9·52,∗1·6,demonstration,used in a proof
+∗9·52,∗9·13,demonstration,used in a proof
+∗9·52,∗9·22,demonstration,not used under its number
+∗9·6,∗9·131,demonstration,no Lean proof
+∗9·61,∗9·14,prose,no Lean proof
+∗9·61,∗9·15,prose,no Lean proof
+∗9·62,∗9·15,prose,no Lean proof
+∗9·62,∗9·14,prose,no Lean proof
+∗9·62,∗9·03,prose,no Lean proof
+∗10·1,∗9·2,demonstration,not used under its number
+∗10·11,∗9·13,demonstration,not used under its number
+∗10·11,∗10·1,prose,not used under its number
+∗10·12,∗9·25,demonstration,not used under its number
+∗10·121,∗9·14,demonstration,nothing to prove: definition or primitive
+∗10·122,∗9·15,demonstration,nothing to prove: definition or primitive
+∗10·13,∗9·61,prose,cited entry has no Lean result
+∗10·13,∗9·62,prose,cited entry has no Lean result
+∗10·13,∗9·63,prose,cited entry has no Lean result
+∗10·13,∗9·131,prose,definition: written out
+∗10·13,∗2·11,prose,"propositional step, not under its number"
+∗10·13,∗3·01,prose,used in a proof
+∗10·13,∗1·01,definition,used in a proof
+∗10·13,∗2·32,demonstration,"propositional step, not under its number"
+∗10·13,∗9·12,demonstration,used in a proof
+∗10·14,∗10·1,demonstration,used in a proof
+∗10·14,∗10·13,demonstration,not used under its number
+∗10·14,∗3·47,demonstration,"propositional step, not under its number"
+∗10·2,∗10·1,demonstration,used in a proof
+∗10·2,∗1·6,demonstration,"propositional step, not under its number"
+∗10·2,∗10·11,demonstration,used in a proof
+∗10·2,∗10·12,demonstration,used in a proof
+∗10·21,∗10·2,demonstration,used in a proof
+∗10·21,∗10·2,prose,used in a proof
+∗10·22,Comp,demonstration,used in a proof
+∗10·22,∗10·1,demonstration,not used under its number
+∗10·22,∗3·26,demonstration,"propositional step, not under its number"
+∗10·22,∗10·11,demonstration,used in a proof
+∗10·22,∗10·21,demonstration,not used under its number
+∗10·22,∗3·27,demonstration,"propositional step, not under its number"
+∗10·22,∗10·14,demonstration,used in a proof
+∗10·22,∗10·14,prose,used in a proof
+∗10·221,∗9·14,prose,no Lean proof
+∗10·221,∗9·15,prose,no Lean proof
+∗10·23,∗9·03,definition,definition: written out
+∗10·23,∗9·02,definition,used in a proof
+∗10·23,∗1·01,definition,used in a proof
+∗10·23,∗4·2,demonstration,"propositional step, not under its number"
+∗10·23,∗10·01,prose,definition: written out
+∗10·23,∗10·01,second demonstration,definition: written out
+∗10·23,Transp,second demonstration,"propositional step, not under its number"
+∗10·23,∗10·21,second demonstration,not used under its number
+∗10·23,∗10·1,second demonstration,not used under its number
+∗10·23,∗10·11,second demonstration,used in a proof
+∗10·23,∗10·11,prose,used in a proof
+∗10·23,∗10·21,prose,not used under its number
+∗10·24,∗9·1,prose,used in a proof
+∗10·24,∗10·01,definition,definition: written out
+∗10·24,Transp,demonstration,"propositional step, not under its number"
+∗10·24,∗10·1,demonstration,not used under its number
+∗10·25,∗10·1,demonstration,used in a proof
+∗10·25,∗10·24,demonstration,used in a proof
+∗10·251,Transp,demonstration,"propositional step, not under its number"
+∗10·251,∗10·25,demonstration,used in a proof
+∗10·252,∗9·02,definition,used in a proof
+∗10·252,∗4·2,demonstration,"propositional step, not under its number"
+∗10·252,∗10·01,second demonstration,definition: written out
+∗10·252,∗4·13,second demonstration,"propositional step, not under its number"
+∗10·253,∗9·01,definition,used in a proof
+∗10·253,∗4·2,demonstration,"propositional step, not under its number"
+∗10·253,∗10·01,prose,definition: written out
+∗10·253,∗10·252,prose,not used under its number
+∗10·253,∗10·01,second demonstration,definition: written out
+∗10·253,Transp,second demonstration,"propositional step, not under its number"
+∗10·253,∗10·1,second demonstration,not used under its number
+∗10·253,∗2·12,second demonstration,"propositional step, not under its number"
+∗10·253,∗10·11,second demonstration,used in a proof
+∗10·253,∗10·21,second demonstration,not used under its number
+∗10·253,∗2·14,second demonstration,"propositional step, not under its number"
+∗10·26,Imp,demonstration,"propositional step, not under its number"
+∗10·26,∗10·1,demonstration,used in a proof
+∗10·26,∗10·3,prose,not used under its number
+∗10·27,∗9·21,prose,not used under its number
+∗10·27,Ass,demonstration,"propositional step, not under its number"
+∗10·27,Exp,demonstration,"propositional step, not under its number"
+∗10·27,∗10·14,demonstration,not used under its number
+∗10·27,∗10·1,demonstration,not used under its number
+∗10·27,∗10·21,demonstration,not used under its number
+∗10·271,Comp,demonstration,used in a proof
+∗10·271,∗10·22,demonstration,not used under its number
+∗10·271,∗10·27,demonstration,used in a proof
+∗10·28,∗9·22,prose,not used under its number
+∗10·28,Transp,demonstration,"propositional step, not under its number"
+∗10·28,∗10·1,demonstration,used in a proof
+∗10·28,∗10·11,demonstration,used in a proof
+∗10·28,∗10·21,demonstration,not used under its number
+∗10·28,∗10·27,demonstration,not used under its number
+∗10·281,Comp,demonstration,used in a proof
+∗10·281,∗10·22,demonstration,not used under its number
+∗10·281,∗10·28,demonstration,used in a proof
+∗10·29,∗10·22,demonstration,used in a proof
+∗10·29,∗4·76,demonstration,used in a proof
+∗10·29,∗10·11,demonstration,used in a proof
+∗10·29,∗10·271,demonstration,not used under its number
+∗10·3,Syll,demonstration,"propositional step, not under its number"
+∗10·3,∗10·22,demonstration,not used under its number
+∗10·3,∗10·221,demonstration,cited entry has no Lean result
+∗10·3,∗10·27,demonstration,not used under its number
+∗10·301,∗10·22,demonstration,not used under its number
+∗10·301,∗10·221,demonstration,cited entry has no Lean result
+∗10·301,∗4·22,demonstration,"propositional step, not under its number"
+∗10·301,∗10·27,demonstration,not used under its number
+∗10·301,∗10·3,prose,not used under its number
+∗10·301,Syll,demonstration,"propositional step, not under its number"
+∗10·301,∗10·11,demonstration,used in a proof
+∗10·31,Fact,demonstration,"propositional step, not under its number"
+∗10·31,∗10·11,demonstration,used in a proof
+∗10·31,∗10·27,demonstration,not used under its number
+∗10·311,∗4·36,demonstration,"propositional step, not under its number"
+∗10·311,∗10·11,demonstration,used in a proof
+∗10·311,∗10·27,demonstration,not used under its number
+∗10·32,∗10·22,demonstration,not used under its number
+∗10·32,∗4·3,demonstration,"propositional step, not under its number"
+∗10·321,Fact,demonstration,"propositional step, not under its number"
+∗10·321,∗10·32,demonstration,not used under its number
+∗10·321,∗10·301,demonstration,used in a proof
+∗10·322,∗10·32,demonstration,not used under its number
+∗10·322,∗10·301,demonstration,used in a proof
+∗10·33,Fact,demonstration,"propositional step, not under its number"
+∗10·33,∗10·1,demonstration,used in a proof
+∗10·33,∗3·27,demonstration,"propositional step, not under its number"
+∗10·33,∗3·26,demonstration,"propositional step, not under its number"
+∗10·33,∗10·11,demonstration,used in a proof
+∗10·33,∗10·21,demonstration,not used under its number
+∗10·34,∗9·05,prose,definition: written out
+∗10·34,∗9·01,prose,used in a proof
+∗10·34,∗1·01,prose,used in a proof
+∗10·34,∗10·01,definition,definition: written out
+∗10·34,∗4·2,demonstration,"propositional step, not under its number"
+∗10·34,∗4·61,demonstration,"propositional step, not under its number"
+∗10·34,∗10·271,demonstration,not used under its number
+∗10·34,∗10·33,demonstration,not used under its number
+∗10·34,∗4·53,demonstration,"propositional step, not under its number"
+∗10·34,∗4·6,demonstration,"propositional step, not under its number"
+∗10·35,Imp,demonstration,"propositional step, not under its number"
+∗10·35,∗3·26,demonstration,"propositional step, not under its number"
+∗10·35,∗10·11,demonstration,used in a proof
+∗10·35,∗10·23,demonstration,not used under its number
+∗10·35,∗3·27,demonstration,"propositional step, not under its number"
+∗10·35,∗10·28,demonstration,not used under its number
+∗10·35,∗3·2,demonstration,"propositional step, not under its number"
+∗10·35,∗10·21,demonstration,not used under its number
+∗10·36,∗9·05,prose,definition: written out
+∗10·36,∗10·01,definition,definition: written out
+∗10·36,∗4·64,demonstration,"propositional step, not under its number"
+∗10·36,∗10·11,demonstration,used in a proof
+∗10·36,∗10·281,demonstration,not used under its number
+∗10·36,∗10·34,demonstration,not used under its number
+∗10·36,∗4·6,demonstration,"propositional step, not under its number"
+∗10·37,∗10·36,demonstration,not used under its number
+∗10·39,∗10·22,demonstration,not used under its number
+∗10·39,∗3·47,demonstration,"propositional step, not under its number"
+∗10·39,∗10·27,demonstration,not used under its number
+∗10·39,∗10·4,prose,not used under its number
+∗10·4,Comp,demonstration,"propositional step, not under its number"
+∗10·4,∗10·22,demonstration,not used under its number
+∗10·4,∗10·39,demonstration,not used under its number
+∗10·4,∗10·39,prose,not used under its number
+∗10·4,∗10·221,prose,cited entry has no Lean result
+∗10·41,∗10·1,demonstration,used in a proof
+∗10·41,∗2·2,demonstration,"propositional step, not under its number"
+∗10·41,∗1·3,demonstration,"propositional step, not under its number"
+∗10·41,∗10·13,demonstration,not used under its number
+∗10·41,∗3·44,demonstration,"propositional step, not under its number"
+∗10·41,∗10·11,demonstration,used in a proof
+∗10·41,∗10·21,demonstration,not used under its number
+∗10·41,∗2·2,prose,"propositional step, not under its number"
+∗10·41,∗1·3,prose,"propositional step, not under its number"
+∗10·411,∗10·14,demonstration,used in a proof
+∗10·411,∗4·39,demonstration,"propositional step, not under its number"
+∗10·411,∗10·11,demonstration,used in a proof
+∗10·411,∗10·21,demonstration,not used under its number
+∗10·412,∗4·11,demonstration,"propositional step, not under its number"
+∗10·412,∗10·11,demonstration,used in a proof
+∗10·412,∗10·271,demonstration,not used under its number
+∗10·413,∗1·01,definition,used in a proof
+∗10·413,∗10·411,demonstration,used in a proof
+∗10·413,∗10·412,demonstration,used in a proof
+∗10·414,∗10·413,demonstration,used in a proof
+∗10·414,∗10·32,demonstration,not used under its number
+∗10·414,∗10·4,demonstration,used in a proof
+∗10·414,∗10·413,prose,used in a proof
+∗10·414,∗4·2,prose,"propositional step, not under its number"
+∗10·42,∗10·22,demonstration,not used under its number
+∗10·42,∗4·11,demonstration,"propositional step, not under its number"
+∗10·42,∗4·51,demonstration,"propositional step, not under its number"
+∗10·42,∗4·56,demonstration,"propositional step, not under its number"
+∗10·42,∗10·271,demonstration,not used under its number
+∗10·42,∗10·253,demonstration,not used under its number
+∗10·42,∗10·5,prose,not used under its number
+∗10·43,∗10·1,demonstration,used in a proof
+∗10·43,∗5·32,demonstration,used in a proof
+∗10·5,Comp,demonstration,used on the printed route
+∗10·5,∗3·26,demonstration,"propositional step, not under its number"
+∗10·5,∗10·11,demonstration,used on the printed route
+∗10·5,∗10·28,demonstration,used on the printed route
+∗10·5,∗3·27,demonstration,"propositional step, not under its number"
+∗10·5,∗10·42,prose,not used under its number
+∗10·51,∗10·252,demonstration,used in a proof
+∗10·51,∗4·51,demonstration,"propositional step, not under its number"
+∗10·51,∗4·62,demonstration,"propositional step, not under its number"
+∗10·51,∗10·271,demonstration,not used under its number
+∗10·52,∗5·5,demonstration,"propositional step, not under its number"
+∗10·52,∗10·23,demonstration,used in a proof
+∗10·53,∗2·21,demonstration,"propositional step, not under its number"
+∗10·53,∗10·11,demonstration,used in a proof
+∗10·53,∗10·27,demonstration,not used under its number
+∗10·53,∗10·252,demonstration,used in a proof
+∗10·541,∗1·01,definition,used in a proof
+∗10·541,Assoc,demonstration,"propositional step, not under its number"
+∗10·541,∗4·2,demonstration,"propositional step, not under its number"
+∗10·541,∗10·271,demonstration,not used under its number
+∗10·541,∗10·2,demonstration,used in a proof
+∗10·542,∗10·541,demonstration,used in a proof
+∗10·542,∗84·43,prose,cited entry has no Lean result
+∗10·55,∗4·71,demonstration,used in a proof
+∗10·55,∗10·11,demonstration,used in a proof
+∗10·55,∗10·27,demonstration,not used under its number
+∗10·55,∗10·281,demonstration,used in a proof
+∗10·55,∗5·32,demonstration,used in a proof
+∗10·55,∗117·12,prose,cited entry has no Lean result
+∗10·55,∗117·121,prose,cited entry has no Lean result
+∗10·56,Imp,demonstration,"propositional step, not under its number"
+∗10·56,∗10·31,demonstration,used in a proof
+∗10·56,∗10·28,demonstration,used in a proof
+∗10·56,∗10·57,prose,not used under its number
+∗10·57,Fact,demonstration,"propositional step, not under its number"
+∗10·57,∗10·51,demonstration,used in a proof
+∗10·57,∗10·29,demonstration,used in a proof
+∗10·57,∗5·61,demonstration,used in a proof
+∗10·57,∗5·6,demonstration,used in a proof
+∗11·1,∗10·1,demonstration,used in a proof
+∗11·11,∗10·11,prose,nothing to prove: definition or primitive
+∗11·12,∗10·12,demonstration,used in a proof
+∗11·12,∗10·11,demonstration,used in a proof
+∗11·12,∗10·27,demonstration,not used under its number
+∗11·12,∗11·2,prose,not used under its number
+∗11·13,∗10·13,demonstration,nothing to prove: definition or primitive
+∗11·14,∗10·14,demonstration,used in a proof
+∗11·14,∗10·14,prose,used in a proof
+∗11·14,∗11·13,prose,not used under its number
+∗11·2,∗11·1,demonstration,not used under its number
+∗11·2,∗11·07,demonstration,cited entry has no Lean result
+∗11·2,∗11·11,demonstration,not used under its number
+∗11·2,∗11·12,demonstration,not used under its number
+∗11·21,∗11·01,definition,definition: written out
+∗11·21,∗11·02,definition,definition: written out
+∗11·21,∗11·2,demonstration,not used under its number
+∗11·21,∗10·271,demonstration,not used under its number
+∗11·22,∗11·03,definition,used in a proof
+∗11·22,∗11·01,definition,used in a proof
+∗11·22,Transp,demonstration,"propositional step, not under its number"
+∗11·22,∗10·252,demonstration,used in a proof
+∗11·22,∗10·271,demonstration,not used under its number
+∗11·23,Transp,demonstration,"propositional step, not under its number"
+∗11·23,∗11·22,demonstration,used in a proof
+∗11·23,∗11·2,demonstration,used in a proof
+∗11·24,∗11·03,definition,definition: written out
+∗11·24,∗11·04,definition,definition: written out
+∗11·24,∗11·23,demonstration,not used under its number
+∗11·24,∗10·281,demonstration,not used under its number
+∗11·25,Transp,demonstration,"propositional step, not under its number"
+∗11·25,∗11·22,demonstration,used in a proof
+∗11·26,∗10·1,demonstration,used in a proof
+∗11·26,∗10·28,demonstration,not used under its number
+∗11·26,∗10·11,demonstration,used in a proof
+∗11·26,∗10·21,demonstration,not used under its number
+∗11·27,∗11·03,definition,used in a proof
+∗11·27,∗11·04,definition,used in a proof
+∗11·27,∗4·2,demonstration,"propositional step, not under its number"
+∗11·27,∗10·11,demonstration,used in a proof
+∗11·27,∗10·281,demonstration,not used under its number
+∗11·3,∗10·21,demonstration,used in a proof
+∗11·3,∗10·271,demonstration,not used under its number
+∗11·31,∗10·22,demonstration,used on the printed route
+∗11·31,∗10·271,demonstration,not used under its number
+∗11·31,∗11·3,prose,not used under its number
+∗11·31,∗10·27,prose,not used under its number
+∗11·31,∗10·271,prose,not used under its number
+∗11·31,∗10·28,prose,not used under its number
+∗11·31,∗10·281,prose,not used under its number
+∗11·311,∗10·13,demonstration,nothing to prove: definition or primitive
+∗11·32,∗10·27,demonstration,used in a proof
+∗11·33,∗10·271,demonstration,not used under its number
+∗11·34,∗10·27,demonstration,not used under its number
+∗11·34,∗10·28,demonstration,used in a proof
+∗11·341,∗10·271,demonstration,not used under its number
+∗11·341,∗10·281,demonstration,not used under its number
+∗11·35,∗10·23,demonstration,used in a proof
+∗11·35,∗10·271,demonstration,not used under its number
+∗11·36,Transp,demonstration,"propositional step, not under its number"
+∗11·36,∗11·1,demonstration,used in a proof
+∗11·37,Syll,demonstration,"propositional step, not under its number"
+∗11·37,∗11·31,demonstration,not used under its number
+∗11·37,∗11·11,demonstration,not used under its number
+∗11·37,∗11·32,demonstration,not used under its number
+∗11·371,∗11·31,demonstration,not used under its number
+∗11·371,∗11·11,demonstration,not used under its number
+∗11·371,∗11·33,demonstration,not used under its number
+∗11·38,Fact,demonstration,"propositional step, not under its number"
+∗11·38,∗11·11,demonstration,not used under its number
+∗11·38,∗11·32,demonstration,not used under its number
+∗11·39,∗3·47,demonstration,"propositional step, not under its number"
+∗11·39,∗11·11,demonstration,not used under its number
+∗11·39,∗11·32,demonstration,not used under its number
+∗11·391,∗4·76,demonstration,used in a proof
+∗11·391,∗11·11,demonstration,not used under its number
+∗11·391,∗11·33,demonstration,not used under its number
+∗11·391,∗11·31,demonstration,used in a proof
+∗11·4,∗11·31,demonstration,not used under its number
+∗11·4,∗4·38,demonstration,"propositional step, not under its number"
+∗11·4,∗11·11,demonstration,not used under its number
+∗11·4,∗11·32,demonstration,not used under its number
+∗11·401,Id,demonstration,"propositional step, not under its number"
+∗11·401,∗11·4,demonstration,not used under its number
+∗11·41,∗10·42,demonstration,not used under its number
+∗11·41,∗10·281,demonstration,not used under its number
+∗11·42,∗10·5,demonstration,used in a proof
+∗11·421,Transp,demonstration,"propositional step, not under its number"
+∗11·421,∗11·42,demonstration,not used under its number
+∗11·421,∗4·56,demonstration,"propositional step, not under its number"
+∗11·43,∗10·34,demonstration,used in a proof
+∗11·43,∗10·281,demonstration,not used under its number
+∗11·44,∗10·2,demonstration,used in a proof
+∗11·44,∗10·271,demonstration,not used under its number
+∗11·45,∗10·35,demonstration,used in a proof
+∗11·45,∗10·281,demonstration,not used under its number
+∗11·46,∗10·37,demonstration,used in a proof
+∗11·46,∗10·281,demonstration,not used under its number
+∗11·47,∗10·33,demonstration,not used under its number
+∗11·47,∗10·271,demonstration,not used under its number
+∗11·5,∗11·01,definition,used in a proof
+∗11·5,∗11·03,definition,used in a proof
+∗11·5,∗10·253,demonstration,used in a proof
+∗11·5,∗10·11,demonstration,used in a proof
+∗11·5,∗10·281,demonstration,not used under its number
+∗11·51,Transp,demonstration,"propositional step, not under its number"
+∗11·51,∗10·252,demonstration,not used under its number
+∗11·51,∗10·253,demonstration,used in a proof
+∗11·51,∗10·11,demonstration,used in a proof
+∗11·51,∗10·271,demonstration,not used under its number
+∗11·52,Transp,demonstration,"propositional step, not under its number"
+∗11·52,∗4·51,demonstration,"propositional step, not under its number"
+∗11·52,∗4·62,demonstration,"propositional step, not under its number"
+∗11·52,∗11·11,demonstration,not used under its number
+∗11·52,∗11·33,demonstration,not used under its number
+∗11·52,∗11·22,demonstration,used in a proof
+∗11·521,Transp,demonstration,"propositional step, not under its number"
+∗11·521,∗11·52,demonstration,not used under its number
+∗11·53,∗10·21,demonstration,used in a proof
+∗11·53,∗10·271,demonstration,not used under its number
+∗11·53,∗10·23,demonstration,used in a proof
+∗11·54,∗10·35,demonstration,used in a proof
+∗11·54,∗10·11,demonstration,used in a proof
+∗11·54,∗10·281,demonstration,not used under its number
+∗11·55,∗10·35,demonstration,used in a proof
+∗11·55,∗10·11,demonstration,used in a proof
+∗11·55,∗10·281,demonstration,not used under its number
+∗11·56,∗11·01,definition,used in a proof
+∗11·56,∗10·33,demonstration,not used under its number
+∗11·56,∗10·11,demonstration,used in a proof
+∗11·56,∗10·271,demonstration,not used under its number
+∗11·57,∗11·56,demonstration,not used under its number
+∗11·57,∗4·24,demonstration,"propositional step, not under its number"
+∗11·57,∗4·24,prose,"propositional step, not under its number"
+∗11·58,∗11·54,demonstration,not used under its number
+∗11·58,∗4·24,demonstration,"propositional step, not under its number"
+∗11·59,∗11·57,demonstration,not used under its number
+∗11·59,∗3·47,demonstration,"propositional step, not under its number"
+∗11·59,∗11·32,demonstration,not used under its number
+∗11·59,∗11·1,demonstration,not used under its number
+∗11·59,∗4·24,demonstration,"propositional step, not under its number"
+∗11·59,∗10·11,demonstration,used in a proof
+∗11·59,∗10·21,demonstration,not used under its number
+∗11·6,Perm,demonstration,"propositional step, not under its number"
+∗11·6,∗10·35,demonstration,used in a proof
+∗11·6,∗10·11,demonstration,used in a proof
+∗11·6,∗10·281,demonstration,not used under its number
+∗11·6,∗11·23,demonstration,used in a proof
+∗11·6,∗11·341,demonstration,not used under its number
+∗11·61,∗11·26,demonstration,used in a proof
+∗11·61,∗10·37,demonstration,used in a proof
+∗11·61,∗10·11,demonstration,used in a proof
+∗11·61,∗10·27,demonstration,not used under its number
+∗11·62,∗4·87,demonstration,"propositional step, not under its number"
+∗11·62,∗11·11,demonstration,not used under its number
+∗11·62,∗11·33,demonstration,not used under its number
+∗11·62,∗10·21,demonstration,used in a proof
+∗11·62,∗10·11,demonstration,used in a proof
+∗11·62,∗10·271,demonstration,not used under its number
+∗11·63,∗2·21,demonstration,"propositional step, not under its number"
+∗11·63,∗11·11,demonstration,not used under its number
+∗11·63,∗11·32,demonstration,not used under its number
+∗11·63,∗11·25,demonstration,used in a proof
+∗11·7,∗11·41,demonstration,not used under its number
+∗11·7,∗11·23,demonstration,not used under its number
+∗11·7,∗4·25,demonstration,"propositional step, not under its number"
+∗11·7,∗234·12,prose,cited entry has no Lean result
+∗11·71,Comm,demonstration,"propositional step, not under its number"
+∗11·71,Comp,demonstration,"propositional step, not under its number"
+∗11·71,∗10·1,demonstration,used in a proof
+∗11·71,∗3·47,demonstration,"propositional step, not under its number"
+∗11·71,∗11·11,demonstration,not used under its number
+∗11·71,∗11·3,demonstration,not used under its number
+∗11·71,∗10·28,demonstration,not used under its number
+∗11·71,∗10·35,demonstration,not used under its number
+∗11·71,∗3·26,demonstration,"propositional step, not under its number"
+∗11·71,∗10·11,demonstration,used in a proof
+∗11·71,∗10·21,demonstration,not used under its number
+∗12·11,∗13·01,prose,nothing to prove: definition or primitive
+∗12·11,∗13·101,prose,nothing to prove: definition or primitive
+∗13·1,∗13·01,definition,used in a proof
+∗13·1,∗10·02,definition,definition: written out
+∗13·1,∗4·2,demonstration,"propositional step, not under its number"
+∗13·101,∗12·1,demonstration,used in a proof
+∗13·101,∗13·1,demonstration,not used under its number
+∗13·101,∗4·84,demonstration,"propositional step, not under its number"
+∗13·101,∗4·85,demonstration,"propositional step, not under its number"
+∗13·101,∗10·27,demonstration,cited entry formalized only in the other calculus
+∗13·101,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗13·101,∗12·1,prose,used in a proof
+∗13·101,∗13·15,prose,not used under its number
+∗13·101,∗13·16,prose,not used under its number
+∗13·101,∗13·17,prose,not used under its number
+∗13·11,Transp,demonstration,"propositional step, not under its number"
+∗13·11,Comp,demonstration,"propositional step, not under its number"
+∗13·11,∗10·22,demonstration,cited entry formalized only in the other calculus
+∗13·11,∗13·1,demonstration,not used under its number
+∗13·11,∗13·101,demonstration,used in a proof
+∗13·11,∗1·7,demonstration,"propositional step, not under its number"
+∗13·11,∗10·11,demonstration,used in a proof
+∗13·11,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗13·12,Comp,demonstration,"propositional step, not under its number"
+∗13·12,Transp,demonstration,"propositional step, not under its number"
+∗13·12,∗13·101,demonstration,used in a proof
+∗13·13,Comm,demonstration,"propositional step, not under its number"
+∗13·13,Imp,demonstration,"propositional step, not under its number"
+∗13·13,∗13·101,demonstration,used in a proof
+∗13·14,∗13·13,demonstration,used in a proof
+∗13·14,∗4·14,demonstration,"propositional step, not under its number"
+∗13·15,Id,demonstration,"propositional step, not under its number"
+∗13·15,∗10·11,demonstration,used in a proof
+∗13·15,∗13·1,demonstration,one Lean theorem serves both
+∗13·16,∗13·11,demonstration,not used under its number
+∗13·16,∗10·32,demonstration,cited entry formalized only in the other calculus
+∗13·17,∗13·1,demonstration,one Lean theorem serves both
+∗13·17,∗10·3,demonstration,cited entry formalized only in the other calculus
+∗13·17,∗10·3,prose,cited entry formalized only in the other calculus
+∗13·17,∗13·15,prose,used in a proof
+∗13·17,∗13·16,prose,not used under its number
+∗13·171,∗13·16,demonstration,used in a proof
+∗13·171,∗13·17,demonstration,used in a proof
+∗13·172,∗13·16,demonstration,used in a proof
+∗13·172,∗13·17,demonstration,used in a proof
+∗13·18,∗13·17,demonstration,used in a proof
+∗13·18,∗4·14,demonstration,"propositional step, not under its number"
+∗13·181,∗13·171,demonstration,used in a proof
+∗13·181,∗4·14,demonstration,"propositional step, not under its number"
+∗13·182,Exp,demonstration,"propositional step, not under its number"
+∗13·182,Comp,demonstration,"propositional step, not under its number"
+∗13·182,∗13·17,demonstration,used in a proof
+∗13·182,∗13·172,demonstration,used in a proof
+∗13·183,∗13·182,demonstration,used in a proof
+∗13·183,∗10·11,demonstration,used in a proof
+∗13·183,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗13·183,∗10·1,demonstration,used in a proof
+∗13·183,∗13·15,demonstration,used in a proof
+∗13·19,∗13·15,demonstration,used in a proof
+∗13·19,∗10·24,demonstration,used in a proof
+∗13·191,Comm,demonstration,"propositional step, not under its number"
+∗13·191,∗10·1,demonstration,used in a proof
+∗13·191,∗13·15,demonstration,used in a proof
+∗13·191,∗13·12,demonstration,used in a proof
+∗13·191,∗10·11,demonstration,used in a proof
+∗13·191,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗13·192,∗4·2,demonstration,"propositional step, not under its number"
+∗13·192,∗3·2,demonstration,"propositional step, not under its number"
+∗13·192,∗10·24,demonstration,used on the printed route
+∗13·192,∗10·1,demonstration,used on the printed route
+∗13·192,∗5·501,demonstration,"propositional step, not under its number"
+∗13·192,∗13·15,demonstration,used in a proof
+∗13·192,∗13·13,demonstration,used in a proof
+∗13·192,∗10·11,demonstration,used on the printed route
+∗13·192,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗13·193,Simp,demonstration,"propositional step, not under its number"
+∗13·193,Comp,demonstration,"propositional step, not under its number"
+∗13·193,Fact,demonstration,"propositional step, not under its number"
+∗13·193,∗13·13,demonstration,used in a proof
+∗13·193,∗13·16,demonstration,used in a proof
+∗13·194,∗13·13,demonstration,used in a proof
+∗13·194,∗4·71,demonstration,"propositional step, not under its number"
+∗13·194,∗37·65,prose,cited entry has no Lean result
+∗13·194,∗101·14,prose,cited entry has no Lean result
+∗13·195,∗3·2,demonstration,"propositional step, not under its number"
+∗13·195,∗13·15,demonstration,used in a proof
+∗13·195,∗10·24,demonstration,used in a proof
+∗13·195,∗13·13,demonstration,used in a proof
+∗13·195,∗10·11,demonstration,used in a proof
+∗13·195,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗13·196,Transp,demonstration,"propositional step, not under its number"
+∗13·196,∗13·195,demonstration,used in a proof
+∗13·196,∗10·51,demonstration,cited entry formalized only in the other calculus
+∗13·21,∗11·62,demonstration,cited entry formalized only in the other calculus
+∗13·21,∗13·191,demonstration,used on the printed route
+∗13·21,∗13·191,prose,used on the printed route
+∗13·22,∗11·55,demonstration,cited entry formalized only in the other calculus
+∗13·22,∗13·195,demonstration,used on the printed route
+∗13·22,∗13·195,prose,used on the printed route
+∗13·22,∗20·81,prose,not used under its number
+∗13·22,∗10·221,prose,cited entry has no Lean result
+∗13·3,Simp,demonstration,"propositional step, not under its number"
+∗13·3,Comm,demonstration,"propositional step, not under its number"
+∗13·3,∗2·11,demonstration,"propositional step, not under its number"
+∗13·3,∗13·101,demonstration,used in a proof
+∗13·3,∗10·13,demonstration,cited entry formalized only in the other calculus
+∗13·3,∗10·221,demonstration,cited entry has no Lean result
+∗13·3,∗5·35,demonstration,"propositional step, not under its number"
+∗14·1,∗14·01,definition,used on the printed route
+∗14·1,∗4·2,demonstration,"propositional step, not under its number"
+∗14·101,∗14·1,demonstration,one Lean theorem serves both
+∗14·11,∗14·02,definition,used on the printed route
+∗14·11,∗4·2,demonstration,"propositional step, not under its number"
+∗14·111,∗14·04,definition,used on the printed route
+∗14·111,∗14·03,definition,used on the printed route
+∗14·111,∗4·2,demonstration,"propositional step, not under its number"
+∗14·111,∗14·1,demonstration,not used under its number
+∗14·111,∗11·55,demonstration,cited entry formalized only in the other calculus
+∗14·112,∗14·111,demonstration,not used under its number
+∗14·112,∗14·03,prose,used on the printed route
+∗14·113,∗14·111,demonstration,used on the printed route
+∗14·113,∗14·112,demonstration,used on the printed route
+∗14·12,∗14·11,demonstration,not used under its number
+∗14·12,∗4·38,demonstration,"propositional step, not under its number"
+∗14·12,∗10·1,demonstration,used on the printed route
+∗14·12,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗14·12,∗11·3,demonstration,cited entry formalized only in the other calculus
+∗14·12,∗13·172,demonstration,not used under its number
+∗14·12,∗10·11,demonstration,used on the printed route
+∗14·12,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗14·121,Ass,demonstration,"propositional step, not under its number"
+∗14·121,∗10·1,demonstration,used on the printed route
+∗14·121,∗13·15,demonstration,not used under its number
+∗14·122,∗10·22,demonstration,cited entry formalized only in the other calculus
+∗14·122,∗13·191,demonstration,not used under its number
+∗14·122,∗4·71,demonstration,"propositional step, not under its number"
+∗14·122,∗10·11,demonstration,used on the printed route
+∗14·122,∗10·27,demonstration,cited entry formalized only in the other calculus
+∗14·122,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗14·122,∗13·195,demonstration,not used under its number
+∗14·122,∗5·32,demonstration,"propositional step, not under its number"
+∗14·122,∗14·123,prose,not used under its number
+∗14·122,∗14·124,prose,not used under its number
+∗14·123,∗11·31,demonstration,cited entry formalized only in the other calculus
+∗14·123,∗13·21,demonstration,used on the printed route
+∗14·123,∗4·71,demonstration,"propositional step, not under its number"
+∗14·123,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗14·123,∗11·32,demonstration,cited entry formalized only in the other calculus
+∗14·123,∗11·341,demonstration,cited entry formalized only in the other calculus
+∗14·123,∗13·22,demonstration,used on the printed route
+∗14·123,∗5·32,demonstration,"propositional step, not under its number"
+∗14·124,∗14·123,demonstration,used on the printed route
+∗14·124,∗3·27,demonstration,"propositional step, not under its number"
+∗14·124,∗11·1,demonstration,cited entry formalized only in the other calculus
+∗14·124,∗3·47,demonstration,"propositional step, not under its number"
+∗14·124,∗13·172,demonstration,not used under its number
+∗14·124,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗14·124,∗11·35,demonstration,cited entry formalized only in the other calculus
+∗14·124,∗11·3,demonstration,cited entry formalized only in the other calculus
+∗14·124,∗5·33,demonstration,"propositional step, not under its number"
+∗14·124,∗11·34,demonstration,cited entry formalized only in the other calculus
+∗14·124,∗11·45,demonstration,cited entry formalized only in the other calculus
+∗14·13,∗14·1,demonstration,not used under its number
+∗14·13,∗13·16,demonstration,"stated in the theorem, as a premiss"
+∗14·13,∗4·36,demonstration,"propositional step, not under its number"
+∗14·13,∗10·11,demonstration,used on the printed route
+∗14·13,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗14·13,∗13·16,prose,"stated in the theorem, as a premiss"
+∗14·131,∗14·1,demonstration,not used under its number
+∗14·131,∗11·6,demonstration,cited entry formalized only in the other calculus
+∗14·131,∗14·13,demonstration,used on the printed route
+∗14·131,∗14·113,prose,used on the printed route
+∗14·131,∗14·111,demonstration,not used under its number
+∗14·131,∗4·3,demonstration,"propositional step, not under its number"
+∗14·131,∗13·6,demonstration,cited entry has no Lean result
+∗14·131,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗14·131,∗11·341,demonstration,cited entry formalized only in the other calculus
+∗14·131,∗11·2,demonstration,cited entry formalized only in the other calculus
+∗14·14,∗13·13,demonstration,not used under its number
+∗14·142,∗14·1,demonstration,not used under its number
+∗14·142,∗13·195,demonstration,not used under its number
+∗14·142,∗10·35,demonstration,cited entry formalized only in the other calculus
+∗14·142,∗14·121,demonstration,used on the printed route
+∗14·142,∗3·27,demonstration,"propositional step, not under its number"
+∗14·144,∗14·111,demonstration,not used under its number
+∗14·144,∗13·195,demonstration,not used under its number
+∗14·144,∗11·54,demonstration,cited entry formalized only in the other calculus
+∗14·144,∗14·121,demonstration,used on the printed route
+∗14·144,∗11·42,demonstration,cited entry formalized only in the other calculus
+∗14·145,∗14·1,demonstration,not used under its number
+∗14·145,∗13·195,demonstration,not used under its number
+∗14·145,∗10·35,demonstration,cited entry formalized only in the other calculus
+∗14·145,∗14·111,demonstration,not used under its number
+∗14·15,∗14·1,demonstration,not used under its number
+∗14·15,∗13·195,demonstration,not used under its number
+∗14·15,∗13·192,demonstration,used on the printed route
+∗14·16,∗14·1,demonstration,not used under its number
+∗14·16,∗13·192,demonstration,used on the printed route
+∗14·16,∗14·13,demonstration,used on the printed route
+∗14·16,∗14·15,demonstration,used on the printed route
+∗14·16,∗10·1,demonstration,used on the printed route
+∗14·16,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗14·17,Exp,demonstration,"propositional step, not under its number"
+∗14·17,∗14·15,demonstration,used on the printed route
+∗14·17,∗10·11,demonstration,used on the printed route
+∗14·17,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗14·17,∗10·1,demonstration,used on the printed route
+∗14·17,∗4·22,demonstration,"propositional step, not under its number"
+∗14·17,∗13·15,demonstration,not used under its number
+∗14·17,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗14·17,∗12·1,demonstration,used on the printed route
+∗14·171,∗14·17,demonstration,not used under its number
+∗14·171,∗10·1,demonstration,used on the printed route
+∗14·171,∗12·1,demonstration,used on the printed route
+∗14·171,∗13·15,demonstration,not used under its number
+∗14·18,Fact,demonstration,"propositional step, not under its number"
+∗14·18,∗10·1,demonstration,used on the printed route
+∗14·18,∗10·11,demonstration,used on the printed route
+∗14·18,∗10·28,demonstration,cited entry formalized only in the other calculus
+∗14·18,∗10·35,demonstration,cited entry formalized only in the other calculus
+∗14·18,∗14·1,demonstration,not used under its number
+∗14·18,∗14·11,demonstration,not used under its number
+∗14·2,Id,demonstration,"propositional step, not under its number"
+∗14·2,∗14·101,demonstration,not used under its number
+∗14·2,∗13·195,demonstration,not used under its number
+∗14·201,∗14·11,demonstration,not used under its number
+∗14·201,∗10·1,demonstration,used on the printed route
+∗14·201,∗13·15,demonstration,not used under its number
+∗14·202,∗14·1,demonstration,not used under its number
+∗14·202,∗13·195,demonstration,not used under its number
+∗14·203,∗14·12,demonstration,used on the printed route
+∗14·203,∗14·201,demonstration,used on the printed route
+∗14·203,∗10·1,demonstration,used on the printed route
+∗14·203,∗5·33,demonstration,"propositional step, not under its number"
+∗14·203,∗13·191,demonstration,not used under its number
+∗14·203,∗10·22,demonstration,cited entry formalized only in the other calculus
+∗14·203,∗10·28,demonstration,cited entry formalized only in the other calculus
+∗14·203,∗10·35,demonstration,cited entry formalized only in the other calculus
+∗14·203,∗14·11,demonstration,not used under its number
+∗14·204,∗14·202,demonstration,used on the printed route
+∗14·204,∗10·11,demonstration,used on the printed route
+∗14·204,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗14·204,∗14·11,demonstration,not used under its number
+∗14·205,∗14·202,demonstration,used on the printed route
+∗14·205,∗14·1,demonstration,not used under its number
+∗14·21,∗14·1,demonstration,not used under its number
+∗14·21,∗10·5,demonstration,cited entry formalized only in the other calculus
+∗14·21,∗14·11,demonstration,not used under its number
+∗14·22,∗14·122,demonstration,not used under its number
+∗14·22,∗4·71,demonstration,"propositional step, not under its number"
+∗14·22,∗10·11,demonstration,used on the printed route
+∗14·22,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗14·22,∗14·11,demonstration,not used under its number
+∗14·22,∗14·101,demonstration,not used under its number
+∗14·23,∗14·22,demonstration,used on the printed route
+∗14·23,∗10·5,demonstration,cited entry formalized only in the other calculus
+∗14·23,∗3·26,demonstration,"propositional step, not under its number"
+∗14·23,∗14·21,demonstration,used on the printed route
+∗14·23,∗10·5,prose,cited entry formalized only in the other calculus
+∗14·23,∗3·26,prose,"propositional step, not under its number"
+∗14·23,∗14·1,prose,not used under its number
+∗14·24,∗14·1,demonstration,not used under its number
+∗14·24,∗4·24,demonstration,"propositional step, not under its number"
+∗14·24,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗14·24,∗14·11,demonstration,not used under its number
+∗14·24,∗14·241,prose,not used under its number
+∗14·241,Exp,demonstration,"propositional step, not under its number"
+∗14·241,∗14·203,demonstration,used on the printed route
+∗14·241,∗10·11,demonstration,used on the printed route
+∗14·241,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗14·241,∗4·71,demonstration,"propositional step, not under its number"
+∗14·241,∗13·191,demonstration,not used under its number
+∗14·241,∗10·22,demonstration,cited entry formalized only in the other calculus
+∗14·241,∗14·202,demonstration,used on the printed route
+∗14·242,∗14·202,demonstration,used on the printed route
+∗14·242,∗14·15,demonstration,used on the printed route
+∗14·25,∗4·84,demonstration,"propositional step, not under its number"
+∗14·25,∗10·27,demonstration,cited entry formalized only in the other calculus
+∗14·25,∗10·271,demonstration,cited entry formalized only in the other calculus
+∗14·25,∗13·191,demonstration,not used under its number
+∗14·25,∗14·242,demonstration,used on the printed route
+∗14·25,∗10·11,demonstration,used on the printed route
+∗14·25,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗14·25,∗14·11,demonstration,not used under its number
+∗14·26,∗14·11,demonstration,not used under its number
+∗14·26,∗10·311,demonstration,cited entry formalized only in the other calculus
+∗14·26,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗14·26,∗13·195,demonstration,not used under its number
+∗14·26,∗14·242,demonstration,used on the printed route
+∗14·26,∗10·11,demonstration,used on the printed route
+∗14·26,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗14·26,∗14·25,demonstration,used on the printed route
+∗14·27,∗4·86,demonstration,"propositional step, not under its number"
+∗14·27,∗4·21,demonstration,"propositional step, not under its number"
+∗14·27,∗10·11,demonstration,used on the printed route
+∗14·27,∗10·27,demonstration,cited entry formalized only in the other calculus
+∗14·27,∗10·271,demonstration,cited entry formalized only in the other calculus
+∗14·27,∗14·202,demonstration,used on the printed route
+∗14·27,∗14·242,demonstration,used on the printed route
+∗14·27,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗14·27,∗14·11,demonstration,not used under its number
+∗14·271,∗4·86,demonstration,"propositional step, not under its number"
+∗14·271,∗10·11,demonstration,used on the printed route
+∗14·271,∗10·27,demonstration,cited entry formalized only in the other calculus
+∗14·271,∗10·271,demonstration,cited entry formalized only in the other calculus
+∗14·271,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗14·271,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗14·272,Fact,demonstration,"propositional step, not under its number"
+∗14·272,∗4·86,demonstration,"propositional step, not under its number"
+∗14·272,∗10·11,demonstration,used on the printed route
+∗14·272,∗10·414,demonstration,cited entry formalized only in the other calculus
+∗14·272,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗14·272,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗14·272,∗14·101,demonstration,not used under its number
+∗14·28,∗13·15,demonstration,not used under its number
+∗14·28,∗4·73,demonstration,"propositional step, not under its number"
+∗14·28,∗10·11,demonstration,used on the printed route
+∗14·28,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗14·28,∗14·1,demonstration,not used under its number
+∗14·28,∗14·11,demonstration,not used under its number
+∗14·28,∗14·242,prose,not used under its number
+∗14·28,∗10·23,prose,cited entry formalized only in the other calculus
+∗14·28,∗14·11,prose,not used under its number
+∗14·3,∗14·242,demonstration,used on the printed route
+∗14·3,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗14·3,∗14·11,demonstration,not used under its number
+∗14·3,∗12·1,prose,not used under its number
+∗14·31,∗14·242,demonstration,used on the printed route
+∗14·31,∗4·37,demonstration,"propositional step, not under its number"
+∗14·31,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗14·31,∗14·11,demonstration,not used under its number
+∗14·32,∗14·242,demonstration,used on the printed route
+∗14·32,∗4·11,demonstration,"propositional step, not under its number"
+∗14·32,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗14·32,∗14·11,demonstration,not used under its number
+∗14·33,∗14·242,demonstration,used on the printed route
+∗14·33,∗4·85,demonstration,"propositional step, not under its number"
+∗14·33,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗14·33,∗14·11,demonstration,not used under its number
+∗14·331,∗4·84,demonstration,"propositional step, not under its number"
+∗14·331,∗14·242,demonstration,used on the printed route
+∗14·331,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗14·331,∗14·11,demonstration,not used under its number
+∗14·332,∗4·86,demonstration,"propositional step, not under its number"
+∗14·332,∗14·242,demonstration,used on the printed route
+∗14·332,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗14·332,∗14·11,demonstration,not used under its number
+∗14·34,∗14·1,demonstration,not used under its number
+∗14·34,∗10·35,demonstration,cited entry formalized only in the other calculus
+∗14·34,∗14·21,prose,not used under its number
+∗20·1,∗20·01,definition,used on the printed route
+∗20·1,∗4·2,demonstration,"propositional step, not under its number"
+∗20·11,∗4·86,demonstration,"propositional step, not under its number"
+∗20·11,∗4·36,demonstration,"propositional step, not under its number"
+∗20·11,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗20·11,∗20·1,demonstration,not used under its number
+∗20·111,Fact,demonstration,"propositional step, not under its number"
+∗20·111,∗10·11,demonstration,used on the printed route
+∗20·111,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗20·111,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗20·111,∗20·1,demonstration,used on the printed route
+∗20·112,∗12·1,demonstration,"stated in the theorem, as a premiss"
+∗20·112,∗20·111,demonstration,used on the printed route
+∗20·12,∗20·11,demonstration,used on the printed route
+∗20·12,∗12·1,demonstration,"stated in the theorem, as a premiss"
+∗20·13,∗20·01,prose,definition: written out
+∗20·13,∗13·01,prose,used on the printed route
+∗20·13,∗20·1,demonstration,not used under its number
+∗20·13,∗12·1,demonstration,"stated in the theorem, as a premiss"
+∗20·13,∗10·321,demonstration,cited entry formalized only in the other calculus
+∗20·13,∗13·195,demonstration,not used under its number
+∗20·14,∗20·1,demonstration,not used under its number
+∗20·14,∗13·195,demonstration,not used under its number
+∗20·14,∗10·322,demonstration,cited entry formalized only in the other calculus
+∗20·14,∗20·13,prose,not used under its number
+∗20·15,∗20·13,demonstration,used on the printed route
+∗20·15,∗20·14,demonstration,used on the printed route
+∗20·15,∗20·01,prose,definition: written out
+∗20·151,∗20·15,demonstration,not used under its number
+∗20·151,∗10·11,demonstration,used on the printed route
+∗20·151,∗10·28,demonstration,cited entry formalized only in the other calculus
+∗20·151,∗12·1,demonstration,"stated in the theorem, as a premiss"
+∗20·151,∗20·07,prose,definition: written out
+∗20·151,∗20·071,prose,definition: written out
+∗20·16,∗20·12,demonstration,used on the printed route
+∗20·17,∗20·16,demonstration,used on the printed route
+∗20·17,∗10·1,demonstration,used on the printed route
+∗20·18,∗20·11,demonstration,used on the printed route
+∗20·18,∗20·15,demonstration,not used under its number
+∗20·19,∗20·18,demonstration,used on the printed route
+∗20·19,∗10·11,demonstration,used on the printed route
+∗20·19,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗20·19,∗20·15,demonstration,not used under its number
+∗20·19,∗10·27,demonstration,cited entry formalized only in the other calculus
+∗20·19,∗10·33,demonstration,cited entry formalized only in the other calculus
+∗20·19,∗20·112,demonstration,not used under its number
+∗20·19,∗10·1,demonstration,used on the printed route
+∗20·19,∗4·2,demonstration,"propositional step, not under its number"
+∗20·19,∗10·301,demonstration,cited entry formalized only in the other calculus
+∗20·19,∗10·32,demonstration,cited entry formalized only in the other calculus
+∗20·19,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗20·19,∗10·35,demonstration,cited entry formalized only in the other calculus
+∗20·19,∗12·1,demonstration,"stated in the theorem, as a premiss"
+∗20·191,∗20·18,demonstration,used on the printed route
+∗20·191,∗20·19,demonstration,used on the printed route
+∗20·191,∗10·22,demonstration,cited entry formalized only in the other calculus
+∗20·2,∗20·15,demonstration,used on the printed route
+∗20·2,∗4·2,demonstration,"propositional step, not under its number"
+∗20·2,∗10·11,demonstration,used on the printed route
+∗20·21,∗20·15,demonstration,used on the printed route
+∗20·21,∗10·32,demonstration,cited entry formalized only in the other calculus
+∗20·22,∗20·15,demonstration,not used under its number
+∗20·22,∗10·301,demonstration,cited entry formalized only in the other calculus
+∗20·22,∗13·15,prose,not used under its number
+∗20·22,∗13·16,prose,not used under its number
+∗20·22,∗13·17,prose,not used under its number
+∗20·22,∗14·13,prose,not used under its number
+∗20·23,∗20·21,demonstration,used on the printed route
+∗20·23,∗20·22,demonstration,used on the printed route
+∗20·24,∗20·21,demonstration,used on the printed route
+∗20·24,∗20·22,demonstration,used on the printed route
+∗20·25,Exp,demonstration,"propositional step, not under its number"
+∗20·25,Comm,demonstration,"propositional step, not under its number"
+∗20·25,∗10·1,demonstration,used on the printed route
+∗20·25,∗20·2,demonstration,not used under its number
+∗20·25,∗20·22,demonstration,used on the printed route
+∗20·25,∗20·24,demonstration,not used under its number
+∗20·25,∗10·11,demonstration,used on the printed route
+∗20·25,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗20·3,∗20·02,definition,definition: written out
+∗20·3,∗20·1,demonstration,not used under its number
+∗20·3,∗10·43,demonstration,cited entry formalized only in the other calculus
+∗20·3,∗10·35,demonstration,cited entry formalized only in the other calculus
+∗20·3,∗12·1,demonstration,"stated in the theorem, as a premiss"
+∗20·31,∗20·15,demonstration,used in a proof
+∗20·31,∗20·3,demonstration,not used under its number
+∗20·32,∗20·3,demonstration,not used under its number
+∗20·32,∗20·15,demonstration,not used under its number
+∗20·33,∗20·31,demonstration,not used under its number
+∗20·33,∗20·3,demonstration,not used under its number
+∗20·34,∗20·07,definition,definition: written out
+∗20·34,∗4·2,demonstration,"propositional step, not under its number"
+∗20·34,∗20·3,demonstration,used on the printed route
+∗20·34,∗13·1,demonstration,not used under its number
+∗20·34,∗20·25,prose,not used under its number
+∗20·35,∗20·3,demonstration,not used under its number
+∗20·35,∗13·11,demonstration,not used under its number
+∗20·4,∗20·03,definition,used on the printed route
+∗20·4,∗20·3,demonstration,not used under its number
+∗20·41,∗20·4,demonstration,used on the printed route
+∗20·41,∗20·151,demonstration,used on the printed route
+∗20·42,∗20·32,prose,one Lean theorem serves both
+∗20·42,∗20·3,demonstration,not used under its number
+∗20·42,∗10·11,demonstration,cited entry formalized only in the other calculus
+∗20·42,∗20·15,demonstration,not used under its number
+∗20·43,∗20·31,demonstration,one Lean theorem serves both
+∗20·43,∗14·01,prose,used on the printed route
+∗20·43,∗20·01,prose,used on the printed route
+∗20·5,∗14·1,demonstration,not used under its number
+∗20·5,∗20·3,demonstration,used on the printed route
+∗20·51,∗20·5,demonstration,used on the printed route
+∗20·51,∗20·3,demonstration,used on the printed route
+∗20·51,∗10·11,demonstration,used on the printed route
+∗20·51,∗14·17,demonstration,used on the printed route
+∗20·52,∗20·51,demonstration,used on the printed route
+∗20·52,∗10·11,demonstration,used on the printed route
+∗20·52,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗20·52,∗14·204,demonstration,used on the printed route
+∗20·53,∗13·191,prose,not used under its number
+∗20·53,Comm,demonstration,"propositional step, not under its number"
+∗20·53,∗10·1,demonstration,used on the printed route
+∗20·53,∗20·2,demonstration,not used under its number
+∗20·53,∗20·18,demonstration,used on the printed route
+∗20·53,∗20·21,demonstration,not used under its number
+∗20·53,∗10·11,demonstration,used on the printed route
+∗20·53,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗20·54,∗13·195,prose,not used under its number
+∗20·54,∗20·18,demonstration,used on the printed route
+∗20·54,∗10·11,demonstration,used on the printed route
+∗20·54,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗20·54,∗20·2,demonstration,not used under its number
+∗20·54,∗3·2,demonstration,"propositional step, not under its number"
+∗20·54,∗10·24,demonstration,used on the printed route
+∗20·55,∗20·33,demonstration,used on the printed route
+∗20·55,∗20·54,demonstration,used on the printed route
+∗20·55,∗14·1,demonstration,not used under its number
+∗20·56,∗20·55,demonstration,used on the printed route
+∗20·56,∗14·21,demonstration,not used under its number
+∗20·57,∗14·1,demonstration,not used under its number
+∗20·57,∗20·54,demonstration,used on the printed route
+∗20·57,∗13·183,demonstration,not used under its number
+∗20·58,∗4·2,demonstration,"propositional step, not under its number"
+∗20·58,∗10·11,demonstration,used on the printed route
+∗20·58,∗20·54,demonstration,used on the printed route
+∗20·58,∗14·1,demonstration,not used under its number
+∗20·59,∗20·1,demonstration,used on the printed route
+∗20·59,∗14·13,demonstration,not used under its number
+∗20·59,∗10·1,prose,cited entry formalized only in the other calculus
+∗20·59,∗10·11,prose,used on the printed route
+∗20·59,∗10·12,prose,used on the printed route
+∗20·59,∗10·121,prose,cited entry has no Lean result
+∗20·59,∗10·122,prose,cited entry has no Lean result
+∗20·59,∗10·01,prose,used on the printed route
+∗20·59,∗20·01,prose,used on the printed route
+∗20·59,∗20·02,prose,definition: written out
+∗20·59,∗14·01,prose,used on the printed route
+∗20·59,∗13·01,prose,used on the printed route
+∗20·59,∗9·131,prose,definition: written out
+∗20·59,∗11·07,prose,cited entry has no Lean result
+∗20·59,∗12·1,prose,not used under its number
+∗20·59,∗12·11,prose,not used under its number
+∗20·6,∗20·071,definition,used in a proof
+∗20·6,∗10·01,definition,used on the printed route
+∗20·6,∗20·07,definition,definition: written out
+∗20·6,∗4·2,demonstration,"propositional step, not under its number"
+∗20·6,∗10·01,prose,used on the printed route
+∗20·61,∗20·07,definition,used in a proof
+∗20·61,∗10·1,demonstration,used on the printed route
+∗20·61,∗10·1,prose,used on the printed route
+∗20·61,∗20·17,prose,not used under its number
+∗20·61,∗20·41,prose,not used under its number
+∗20·62,∗10·11,prose,used on the printed route
+∗20·62,∗10·11,demonstration,used on the printed route
+∗20·62,∗20·07,prose,used on the printed route
+∗20·63,∗10·12,prose,used on the printed route
+∗20·63,∗20·07,definition,used in a proof
+∗20·63,∗4·2,demonstration,"propositional step, not under its number"
+∗20·63,∗10·12,demonstration,used on the printed route
+∗20·631,∗10·121,prose,cited entry has no Lean result
+∗20·631,∗20·151,prose,not used under its number
+∗20·631,∗20·01,prose,definition: written out
+∗20·632,∗20·01,prose,definition: written out
+∗20·632,∗10·122,prose,cited entry has no Lean result
+∗20·633,∗11·07,prose,cited entry has no Lean result
+∗20·64,∗20·07,definition,used in a proof
+∗20·64,∗4·2,demonstration,"propositional step, not under its number"
+∗20·64,∗10·14,demonstration,cited entry formalized only in the other calculus
+∗20·64,∗10·14,prose,cited entry formalized only in the other calculus
+∗20·7,∗20·112,demonstration,one Lean theorem serves both
+∗20·7,∗12·1,prose,"stated in the theorem, as a premiss"
+∗20·701,∗20·112,demonstration,not used under its number
+∗20·701,∗12·11,demonstration,"stated in the theorem, as a premiss"
+∗20·701,∗12·1,demonstration,"stated in the theorem, as a premiss"
+∗20·702,∗20·701,demonstration,not used under its number
+∗20·703,∗10·311,demonstration,cited entry formalized only in the other calculus
+∗20·703,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗20·703,∗11·3,demonstration,cited entry formalized only in the other calculus
+∗20·703,∗11·341,demonstration,cited entry formalized only in the other calculus
+∗20·703,∗20·1,demonstration,used on the printed route
+∗20·703,∗10·35,demonstration,cited entry formalized only in the other calculus
+∗20·703,∗10·11,demonstration,used on the printed route
+∗20·703,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗20·703,∗12·11,demonstration,"stated in the theorem, as a premiss"
+∗20·703,∗20·701,prose,not used under its number
+∗20·703,∗20·702,prose,not used under its number
+∗20·703,∗12·11,prose,"stated in the theorem, as a premiss"
+∗20·71,∗20·19,demonstration,one Lean theorem serves both
+∗20·71,∗13·01,prose,used on the printed route
+∗20·71,∗20·8,prose,not used under its number
+∗20·71,∗20·81,prose,not used under its number
+∗20·71,∗13·3,prose,not used under its number
+∗20·71,∗63·11,prose,cited entry has no Lean result
+∗20·8,∗13·3,demonstration,not used under its number
+∗20·8,∗10·11,demonstration,used on the printed route
+∗20·8,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗20·8,∗20·15,demonstration,not used under its number
+∗20·81,Comp,demonstration,"propositional step, not under its number"
+∗20·81,∗20·8,demonstration,used on the printed route
+∗20·81,∗10·121,demonstration,cited entry has no Lean result
+∗20·81,∗10·13,demonstration,cited entry formalized only in the other calculus
+∗20·81,∗20·24,demonstration,used on the printed route
+∗20·81,∗10·121,prose,cited entry has no Lean result
+∗20·81,∗10·13,prose,cited entry formalized only in the other calculus
+∗20·81,∗20·8,prose,used on the printed route
+∗21·01,∗21·02,prose,nothing to prove: definition or primitive
+∗21·1,∗21·01,definition,used on the printed route
+∗21·1,∗4·2,demonstration,"propositional step, not under its number"
+∗21·11,∗4·86,demonstration,"propositional step, not under its number"
+∗21·11,∗4·36,demonstration,"propositional step, not under its number"
+∗21·11,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗21·11,∗21·1,demonstration,not used under its number
+∗21·111,Fact,demonstration,"propositional step, not under its number"
+∗21·111,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗21·111,∗11·3,demonstration,cited entry formalized only in the other calculus
+∗21·111,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗21·111,∗21·1,demonstration,used on the printed route
+∗21·112,∗12·1,demonstration,"stated in the theorem, as a premiss"
+∗21·112,∗21·111,demonstration,used on the printed route
+∗21·112,∗12·1,prose,"stated in the theorem, as a premiss"
+∗21·112,∗12·11,prose,"stated in the theorem, as a premiss"
+∗21·12,∗21·11,demonstration,used on the printed route
+∗21·12,∗12·11,demonstration,"stated in the theorem, as a premiss"
+∗21·12,∗12·11,prose,"stated in the theorem, as a premiss"
+∗21·12,∗20·701,prose,not used under its number
+∗21·12,∗20·702,prose,not used under its number
+∗21·12,∗20·703,prose,not used under its number
+∗21·13,∗21·1,demonstration,not used under its number
+∗21·13,∗12·11,demonstration,"stated in the theorem, as a premiss"
+∗21·13,∗13·195,demonstration,not used under its number
+∗21·14,∗20·14,demonstration,one Lean theorem serves both
+∗21·15,∗21·13,demonstration,used on the printed route
+∗21·15,∗21·14,demonstration,used on the printed route
+∗21·15,∗21·01,prose,definition: written out
+∗21·151,∗21·15,demonstration,not used under its number
+∗21·151,∗12·11,demonstration,"stated in the theorem, as a premiss"
+∗21·16,∗21·12,demonstration,used on the printed route
+∗21·17,∗21·16,demonstration,used on the printed route
+∗21·17,∗10·1,demonstration,used on the printed route
+∗21·18,∗21·11,demonstration,used on the printed route
+∗21·18,∗21·15,demonstration,not used under its number
+∗21·19,∗13·01,definition,used on the printed route
+∗21·19,∗21·18,demonstration,used on the printed route
+∗21·19,∗10·11,demonstration,used on the printed route
+∗21·19,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗21·19,∗21·1,demonstration,not used under its number
+∗21·19,∗10·35,demonstration,cited entry formalized only in the other calculus
+∗21·19,∗21·112,demonstration,not used under its number
+∗21·19,∗10·301,demonstration,cited entry formalized only in the other calculus
+∗21·191,∗21·18,demonstration,used on the printed route
+∗21·191,∗21·19,demonstration,used on the printed route
+∗21·2,∗21·15,demonstration,used on the printed route
+∗21·2,∗4·2,demonstration,"propositional step, not under its number"
+∗21·21,∗21·15,demonstration,used on the printed route
+∗21·21,∗10·32,demonstration,cited entry formalized only in the other calculus
+∗21·22,∗21·15,demonstration,not used under its number
+∗21·22,∗10·301,demonstration,cited entry formalized only in the other calculus
+∗21·23,∗21·21,demonstration,used on the printed route
+∗21·23,∗21·22,demonstration,used on the printed route
+∗21·24,∗21·21,demonstration,used on the printed route
+∗21·24,∗21·22,demonstration,used on the printed route
+∗21·3,∗21·1,demonstration,not used under its number
+∗21·3,∗21·02,demonstration,definition: written out
+∗21·3,∗10·43,demonstration,cited entry formalized only in the other calculus
+∗21·3,∗10·35,demonstration,cited entry formalized only in the other calculus
+∗21·3,∗12·11,demonstration,"stated in the theorem, as a premiss"
+∗21·3,∗12·11,prose,"stated in the theorem, as a premiss"
+∗21·31,∗21·15,demonstration,used in a proof
+∗21·31,∗21·3,demonstration,not used under its number
+∗21·32,∗21·3,demonstration,not used under its number
+∗21·32,∗21·15,demonstration,not used under its number
+∗21·33,∗21·31,demonstration,not used under its number
+∗21·33,∗21·3,demonstration,not used under its number
+∗21·4,∗21·03,definition,used on the printed route
+∗21·4,∗20·3,demonstration,not used under its number
+∗21·41,∗21·4,demonstration,used on the printed route
+∗21·41,∗21·151,demonstration,used on the printed route
+∗21·42,∗21·3,demonstration,not used under its number
+∗21·42,∗21·15,demonstration,not used under its number
+∗21·43,∗21·15,demonstration,used in a proof
+∗21·43,∗21·3,demonstration,not used under its number
+∗21·43,∗20·5,prose,not used under its number
+∗21·43,∗20·51,prose,not used under its number
+∗21·43,∗20·52,prose,not used under its number
+∗21·53,Comm,demonstration,"propositional step, not under its number"
+∗21·53,∗10·1,demonstration,used on the printed route
+∗21·53,∗21·2,demonstration,not used under its number
+∗21·53,∗21·18,demonstration,used on the printed route
+∗21·53,∗21·21,demonstration,not used under its number
+∗21·53,∗10·11,demonstration,used on the printed route
+∗21·53,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗21·54,∗21·18,demonstration,used on the printed route
+∗21·54,∗10·11,demonstration,used on the printed route
+∗21·54,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗21·54,∗21·2,demonstration,not used under its number
+∗21·54,∗10·24,demonstration,used on the printed route
+∗21·55,∗21·33,demonstration,used on the printed route
+∗21·55,∗21·54,demonstration,used on the printed route
+∗21·55,∗14·1,demonstration,not used under its number
+∗21·56,∗21·55,demonstration,used on the printed route
+∗21·56,∗14·21,demonstration,not used under its number
+∗21·57,∗14·1,demonstration,not used under its number
+∗21·57,∗21·54,demonstration,used on the printed route
+∗21·57,∗13·183,demonstration,not used under its number
+∗21·58,∗4·2,demonstration,"propositional step, not under its number"
+∗21·58,∗10·11,demonstration,used on the printed route
+∗21·58,∗21·54,demonstration,used on the printed route
+∗21·58,∗14·1,demonstration,not used under its number
+∗21·58,∗20·6,prose,not used under its number
+∗21·6,∗20·6,demonstration,one Lean theorem serves both
+∗21·61,∗20·61,demonstration,one Lean theorem serves both
+∗21·62,∗20·62,demonstration,one Lean theorem serves both
+∗21·63,∗20·63,demonstration,one Lean theorem serves both
+∗21·631,∗20·631,demonstration,one Lean theorem serves both
+∗21·632,∗20·632,demonstration,one Lean theorem serves both
+∗21·633,∗20·633,demonstration,one Lean theorem serves both
+∗21·64,∗20·64,demonstration,one Lean theorem serves both
+∗21·7,∗20·7,demonstration,one Lean theorem serves both
+∗21·701,∗20·701,demonstration,one Lean theorem serves both
+∗21·702,∗20·702,demonstration,one Lean theorem serves both
+∗21·703,∗20·703,demonstration,one Lean theorem serves both
+∗21·704,∗20·703,demonstration,one Lean theorem serves both
+∗21·705,∗20·703,demonstration,one Lean theorem serves both
+∗21·71,∗20·71,demonstration,one Lean theorem serves both

@@ -37,3 +37,5 @@ The textual scanner and the elaborated terms agree on 188 of 189 theorems. For �
 ## Limits
 
 The citation graph is PM-MATS's, not a reading of the 1910 pages; differences here locate candidates for CL-008, they do not establish historical discrepancies. A citation "not used" can still be honoured by an equivalent step under another number. AI-assisted, pending review.
+
+The graph across sections, ∗1 to ∗21 (CC-143), is in `graph/`. It has four layers and its own `README.md`.

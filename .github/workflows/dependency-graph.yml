@@ -1,0 +1,27 @@
+name: Dependency graph
+on:
+  push:
+    paths: ["Research/Dependencies/graph/**", "Tests/test_dependency_graph.py", ".github/workflows/dependency-graph.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  graph:
+    name: Rebuild and compare
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          build: false
+          use-mathlib-cache: false
+      - name: Controls
+        run: python3 -m unittest Tests.test_dependency_graph
+      - name: Compile the pinned checkpoints together
+        run: python3 Research/Dependencies/graph/assemble.py "$RUNNER_TEMP/tree"
+      - name: The committed graph is the one that Lean gives
+        run: python3 Research/Dependencies/graph/build_graph.py --root "$RUNNER_TEMP/tree" --raw "$RUNNER_TEMP/tree/raw.txt" --check

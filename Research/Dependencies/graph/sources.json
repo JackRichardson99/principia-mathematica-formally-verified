@@ -1,0 +1,20 @@
+{
+  "base": {
+    "commit": "803c29707b554fcd26032a94b035c5934353e9f8",
+    "what": "PR #186, claude/historical-classes-cc091"
+  },
+  "overlays": [
+    {
+      "commit": "0a7ae8afaef1cad0b0c681e264337bbbff8962fd",
+      "what": "PR #191 on #187, readings (CC-125)"
+    },
+    {
+      "commit": "01a4ce9dc12476c1c3a14500ec7d1b9ea73f993c",
+      "what": "PR #192 on #188, M2 questions (CC-121 to CC-124, CC-136, CC-137)"
+    },
+    {
+      "commit": "e1a5444d99e72b148bff958ddc2e21e498f32e56",
+      "what": "PR #193 on #189, routes of ∗20 and ∗21 and their classes (CC-112, CC-116, CC-126 to CC-128)"
+    }
+  ]
+}

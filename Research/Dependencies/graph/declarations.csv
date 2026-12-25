@@ -1,0 +1,955 @@
+number,declaration,module,role,kind,calculi,axioms,proof_stops_at,uses_numbers
+∗1·01,Principia.imp,Solution,definition,def,,none,,
+∗1·2,Principia.Derives.taut,Solution,rule,constructor,Principia.Derives,none,,
+∗1·3,Principia.Derives.add,Solution,rule,constructor,Principia.Derives,none,,
+∗1·4,Principia.Derives.perm,Solution,rule,constructor,Principia.Derives,none,,
+∗1·5,Principia.Derives.assoc,Solution,rule,constructor,Principia.Derives,none,,
+∗1·6,Principia.Derives.sum,Solution,rule,constructor,Principia.Derives,none,,
+∗2·01,Principia.PM_2_01,Solution,proof,theorem,Principia.Derives,none,,∗1·2
+∗2·02,Principia.PM_2_02,Solution,proof,theorem,Principia.Derives,none,,∗1·3
+∗2·03,Principia.PM_2_03,Solution,proof,theorem,Principia.Derives,none,transfer,∗1·01 ∗1·4
+∗2·04,Principia.PM_2_04,Solution,proof,theorem,Principia.Derives,none,,∗1·5
+∗2·05,Principia.PM_2_05,Solution,proof,theorem,Principia.Derives,none,,∗1·6
+∗2·06,Principia.PM_2_06,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·04 ∗2·05 ∗9·12
+∗2·07,Principia.PM_2_07,Solution,proof,theorem,Principia.Derives,none,,∗1·3
+∗2·08,Principia.PM_2_08,Solution,proof,theorem,Principia.Derives,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·05 ∗2·07 ∗9·12
+∗2·1,Principia.PM_2_1,Solution,proof,theorem,Principia.Derives,none,,∗2·08
+∗2·11,Principia.PM_2_11,Solution,proof,theorem,Principia.Derives,none,,∗1·1 ∗1·11 ∗1·4 ∗2·1 ∗9·12
+∗2·12,Principia.PM_2_12,Solution,proof,theorem,Principia.Derives,none,,∗2·11
+∗2·13,Principia.PM_2_13,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·6 ∗2·11 ∗2·12 ∗9·12
+∗2·14,Principia.PM_2_14,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗2·13 ∗9·12
+∗2·15,Principia.PM_2_15,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·03 ∗2·05 ∗2·12 ∗2·14 ∗9·12
+∗2·16,Principia.PM_2_16,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·03 ∗2·05 ∗2·12 ∗9·12
+∗2·17,Principia.PM_2_17,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·03 ∗2·05 ∗2·14 ∗9·12
+∗2·18,Principia.PM_2_18,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·01 ∗2·05 ∗2·12 ∗2·14 ∗9·12
+∗2·2,Principia.PM_2_2,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·3 ∗1·4 ∗2·05 ∗9·12
+∗2·21,Principia.PM_2_21,Solution,proof,theorem,Principia.Derives,none,,∗2·2
+∗2·24,Principia.PM_2_24,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·04 ∗2·21 ∗9·12
+∗2·25,Principia.PM_2_25,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·5 ∗2·1 ∗9·12
+∗2·26,Principia.PM_2_26,Solution,proof,theorem,Principia.Derives,none,,∗2·25
+∗2·27,Principia.PM_2_27,Solution,proof,theorem,Principia.Derives,none,,∗2·26
+∗2·3,Principia.PM_2_3,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗1·6 ∗9·12
+∗2·31,Principia.PM_2_31,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗1·5 ∗2·05 ∗2·3 ∗9·12
+∗2·32,Principia.PM_2_32,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗1·5 ∗2·05 ∗2·3 ∗9·12
+∗2·33,Principia.PM_2_33,Solution,definition,def,,none,,
+∗2·36,Principia.PM_2_36,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗1·6 ∗2·05 ∗9·12
+∗2·37,Principia.PM_2_37,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗1·6 ∗2·05 ∗2·06 ∗9·12
+∗2·38,Principia.PM_2_38,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗1·6 ∗2·05 ∗2·06 ∗9·12
+∗2·4,Principia.PM_2_4,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·05 ∗2·31 ∗2·38 ∗9·12
+∗2·41,Principia.PM_2_41,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗1·5 ∗1·6 ∗2·05 ∗9·12
+∗2·42,Principia.PM_2_42,Solution,proof,theorem,Principia.Derives,none,,∗2·4
+∗2·43,Principia.PM_2_43,Solution,proof,theorem,Principia.Derives,none,,∗2·42
+∗2·45,Principia.PM_2_45,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·16 ∗2·2 ∗9·12
+∗2·46,Principia.PM_2_46,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·3 ∗2·16 ∗9·12
+∗2·47,Principia.PM_2_47,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·2 ∗2·45 ∗9·12
+∗2·48,Principia.PM_2_48,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·3 ∗2·05 ∗2·46 ∗9·12
+∗2·49,Principia.PM_2_49,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·2 ∗2·45 ∗9·12
+∗2·5,Principia.PM_2_5,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗2·47
+∗2·51,Principia.PM_2_51,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗2·48
+∗2·52,Principia.PM_2_52,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗2·49
+∗2·521,Principia.PM_2_521,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·17 ∗2·52 ∗9·12
+∗2·53,Principia.PM_2_53,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·12 ∗2·38 ∗9·12
+∗2·54,Principia.PM_2_54,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·14 ∗2·38 ∗9·12
+∗2·55,Principia.PM_2_55,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·04 ∗2·53 ∗9·12
+∗2·56,Principia.PM_2_56,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗2·05 ∗2·06 ∗2·55 ∗9·12
+∗2·6,Principia.PM_2_6,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·05 ∗2·38 ∗9·12
+∗2·61,Principia.PM_2_61,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·04 ∗2·6 ∗9·12
+∗2·62,Principia.PM_2_62,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·53 ∗2·6 ∗9·12
+∗2·621,Principia.PM_2_621,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·04 ∗2·62 ∗9·12
+∗2·63,Principia.PM_2_63,Solution,proof,theorem,Principia.Derives,none,,∗2·62
+∗2·64,Principia.PM_2_64,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗2·05 ∗2·06 ∗2·63 ∗9·12
+∗2·65,Principia.PM_2_65,Solution,proof,theorem,Principia.Derives,none,,∗2·64
+∗2·67,Principia.PM_2_67,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·06 ∗2·24 ∗2·54 ∗9·12
+∗2·68,Principia.PM_2_68,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·54 ∗2·67 ∗9·12
+∗2·69,Principia.PM_2_69,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗2·05 ∗2·62 ∗2·68 ∗9·12
+∗2·73,Principia.PM_2_73,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·38 ∗2·621 ∗9·12
+∗2·74,Principia.PM_2_74,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·5 ∗2·05 ∗2·06 ∗2·31 ∗2·32 ∗2·73 ∗9·12
+∗2·75,Principia.PM_2_75,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗2·05 ∗2·06 ∗2·31 ∗2·53 ∗2·74 ∗9·12
+∗2·76,Principia.PM_2_76,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·04 ∗2·75 ∗9·12
+∗2·77,Principia.PM_2_77,Solution,proof,theorem,Principia.Derives,none,,∗2·76
+∗2·8,Principia.PM_2_8,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗2·05 ∗2·38 ∗2·53 ∗9·12
+∗2·81,Principia.PM_2_81,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·6 ∗2·05 ∗2·76 ∗9·12
+∗2·82,Principia.PM_2_82,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·06 ∗2·31 ∗2·32 ∗2·8 ∗2·81 ∗9·12
+∗2·83,Principia.PM_2_83,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·06 ∗2·31 ∗2·32 ∗2·82 ∗9·12
+∗2·85,Principia.PM_2_85,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·3 ∗2·04 ∗2·05 ∗2·06 ∗2·54 ∗2·55 ∗2·83 ∗9·12
+∗2·86,Principia.PM_2_86,Solution,proof,theorem,Principia.Derives,none,,∗2·85
+∗3·01,Principia.PM_3_01,Solution,definition,def,,none,,
+∗3·02,Principia.PM_3_02,Solution,definition,def,,none,,
+∗3·03,Principia.PM_3_03,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·11 ∗2·32 ∗3·01 ∗9·12
+∗3·1,Principia.PM_3_1,Solution,proof,theorem,Principia.Derives,none,,∗2·08
+∗3·11,Principia.PM_3_11,Solution,proof,theorem,Principia.Derives,none,,∗2·08
+∗3·12,Principia.PM_3_12,Solution,proof,theorem,Principia.Derives,none,,∗2·11
+∗3·13,Principia.PM_3_13,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·15 ∗3·01 ∗3·11 ∗9·12
+∗3·14,Principia.PM_3_14,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·03 ∗3·01 ∗3·1 ∗9·12
+∗3·2,Principia.PM_3_2,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·32 ∗3·01 ∗3·12 ∗9·12
+∗3·21,Principia.PM_3_21,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·04 ∗3·01 ∗3·2 ∗9·12
+∗3·22,Principia.PM_3_22,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗2·05 ∗2·17 ∗3·01 ∗3·13 ∗3·14 ∗9·12
+∗3·24,Principia.PM_3_24,Solution,proof,theorem,Principia.Derives,none,,∗1·1 ∗1·11 ∗2·11 ∗3·01 ∗3·14 ∗9·12
+∗3·26,Principia.PM_3_26,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·02 ∗2·31 ∗2·53 ∗9·12
+∗3·27,Principia.PM_3_27,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗3·01 ∗3·22 ∗3·26 ∗9·12
+∗3·3,Principia.PM_3_3,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·04 ∗2·05 ∗2·08 ∗2·15 ∗2·17 ∗3·01 ∗9·12
+∗3·31,Principia.PM_3_31,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·08 ∗2·31 ∗2·53 ∗3·01 ∗9·12
+∗3·33,Principia.PM_3_33,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·06 ∗3·01 ∗3·31 ∗9·12
+∗3·34,Principia.PM_3_34,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗3·01 ∗3·31 ∗9·12
+∗3·35,Principia.PM_3_35,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·27 ∗3·01 ∗3·31 ∗9·12
+∗3·37,Principia.PM_3_37,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·16 ∗3·01 ∗3·3 ∗3·31 ∗9·12
+∗3·4,Principia.PM_3_4,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·15 ∗2·51 ∗3·01 ∗9·12
+∗3·41,Principia.PM_3_41,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·06 ∗3·01 ∗3·26 ∗9·12
+∗3·42,Principia.PM_3_42,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·06 ∗3·01 ∗3·27 ∗9·12
+∗3·43,Principia.PM_3_43,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·77 ∗3·01 ∗3·2 ∗3·31 ∗9·12
+∗3·44,Principia.PM_3_44,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·04 ∗2·05 ∗2·06 ∗2·53 ∗2·6 ∗3·01 ∗3·3 ∗3·31 ∗9·12
+∗3·45,Principia.PM_3_45,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·06 ∗2·08 ∗2·16 ∗3·01 ∗9·12
+∗3·47,Principia.PM_3_47,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·83 ∗3·01 ∗3·03 ∗3·22 ∗3·26 ∗3·27 ∗3·31 ∗3·45 ∗9·12
+∗3·48,Principia.PM_3_48,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·6 ∗2·05 ∗2·38 ∗2·83 ∗3·01 ∗3·26 ∗3·27 ∗9·12
+∗4·01,Principia.PM_4_01,Solution,definition,def,,none,,
+∗4·02,Principia.PM_4_02,Solution,definition,def,,none,,
+∗4·1,Principia.PM_4_1,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗2·16 ∗2·17 ∗3·03
+∗4·11,Principia.PM_4_11,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·16 ∗2·17 ∗3·01 ∗3·03 ∗3·22 ∗3·47 ∗4·01 ∗9·12
+∗4·12,Principia.PM_4_12,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·03 ∗2·15 ∗3·01 ∗3·03 ∗3·47 ∗4·01 ∗9·12
+∗4·13,Principia.PM_4_13,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗2·12 ∗2·14 ∗3·03
+∗4·14,Principia.PM_4_14,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·06 ∗2·08 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗3·37 ∗3·47 ∗4·01 ∗4·13 ∗9·12
+∗4·15,Principia.PM_4_15,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·06 ∗2·08 ∗3·01 ∗3·03 ∗3·22 ∗3·26 ∗3·27 ∗3·47 ∗4·01 ∗4·13 ∗4·14 ∗9·12
+∗4·2,Principia.PM_4_2,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·08 ∗3·2 ∗4·01 ∗9·12
+∗4·21,Principia.PM_4_21,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗3·03 ∗3·22 ∗4·01
+∗4·22,Principia.PM_4_22,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·83 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗3·43 ∗4·01 ∗9·12
+∗4·24,Principia.PM_4_24,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·43 ∗3·01 ∗3·03 ∗3·2 ∗3·26 ∗9·12
+∗4·25,Principia.PM_4_25,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·2 ∗1·3 ∗3·03
+∗4·3,Principia.PM_4_3,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗3·01 ∗3·03 ∗3·22
+∗4·31,Principia.PM_4_31,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·4 ∗3·03
+∗4·32,Principia.PM_4_32,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·03 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·11 ∗4·15 ∗4·22 ∗9·12
+∗4·33,Principia.PM_4_33,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗2·31 ∗2·32 ∗3·03
+∗4·34,Principia.PM_4_34,Solution,definition,def,,none,,
+∗4·36,Principia.PM_4_36,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·45 ∗3·47 ∗9·12
+∗4·37,Principia.PM_4_37,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·38 ∗3·01 ∗3·03 ∗3·47 ∗9·12
+∗4·38,Principia.PM_4_38,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·08 ∗3·01 ∗3·03 ∗3·22 ∗3·26 ∗3·27 ∗3·47 ∗4·01 ∗4·32 ∗9·12
+∗4·39,Principia.PM_4_39,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·08 ∗3·01 ∗3·03 ∗3·22 ∗3·26 ∗3·27 ∗3·47 ∗3·48 ∗4·01 ∗4·32 ∗9·12
+∗4·4,Principia.PM_4_4,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·3 ∗2·05 ∗2·2 ∗3·01 ∗3·03 ∗3·2 ∗3·26 ∗3·27 ∗3·31 ∗3·43 ∗3·44 ∗3·48 ∗9·12
+∗4·41,Principia.PM_4_41,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·6 ∗2·05 ∗2·53 ∗2·54 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗3·43 ∗3·47 ∗9·12
+∗4·42,Principia.PM_4_42,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·11 ∗3·01 ∗3·03 ∗3·21 ∗3·26 ∗3·44 ∗4·01 ∗4·4 ∗9·12
+∗4·43,Principia.PM_4_43,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·14 ∗2·2 ∗2·53 ∗2·65 ∗3·01 ∗3·03 ∗3·31 ∗3·43 ∗3·47 ∗9·12
+∗4·44,Principia.PM_4_44,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·08 ∗2·2 ∗3·01 ∗3·03 ∗3·26 ∗3·44 ∗9·12
+∗4·45,Principia.PM_4_45,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·08 ∗2·2 ∗3·01 ∗3·03 ∗3·26 ∗3·43 ∗9·12
+∗4·5,Principia.PM_4_5,Solution,proof,theorem,Principia.Derives,none,,∗4·2
+∗4·51,Principia.PM_4_51,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·26 ∗4·01 ∗4·12 ∗4·21 ∗4·5 ∗9·12
+∗4·52,Principia.PM_4_52,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·6 ∗2·05 ∗2·16 ∗2·38 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗4·01 ∗4·13 ∗4·2 ∗4·21 ∗4·22 ∗4·5 ∗9·12
+∗4·53,Principia.PM_4_53,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·26 ∗4·01 ∗4·12 ∗4·21 ∗4·52 ∗9·12
+∗4·54,Principia.PM_4_54,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·6 ∗2·05 ∗2·16 ∗2·38 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗4·01 ∗4·13 ∗4·2 ∗4·21 ∗4·22 ∗4·5 ∗9·12
+∗4·55,Principia.PM_4_55,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·26 ∗4·01 ∗4·12 ∗4·21 ∗4·54 ∗9·12
+∗4·56,Principia.PM_4_56,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·6 ∗2·05 ∗2·16 ∗2·38 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗4·01 ∗4·13 ∗4·2 ∗4·21 ∗4·22 ∗4·54 ∗9·12
+∗4·57,Principia.PM_4_57,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·26 ∗4·01 ∗4·12 ∗4·21 ∗4·56 ∗9·12
+∗4·6,Principia.PM_4_6,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗4·2
+∗4·61,Principia.PM_4_61,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·11 ∗4·21 ∗4·22 ∗4·52 ∗4·6 ∗9·12
+∗4·62,Principia.PM_4_62,Solution,proof,theorem,Principia.Derives,none,,∗4·6
+∗4·63,Principia.PM_4_63,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·11 ∗4·21 ∗4·22 ∗4·5 ∗4·62 ∗9·12
+∗4·64,Principia.PM_4_64,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗2·53 ∗2·54 ∗3·03
+∗4·65,Principia.PM_4_65,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·11 ∗4·21 ∗4·22 ∗4·56 ∗4·64 ∗9·12
+∗4·66,Principia.PM_4_66,Solution,proof,theorem,Principia.Derives,none,,∗4·64
+∗4·67,Principia.PM_4_67,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·11 ∗4·21 ∗4·22 ∗4·54 ∗4·66 ∗9·12
+∗4·7,Principia.PM_4_7,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·08 ∗3·01 ∗3·03 ∗3·27 ∗3·3 ∗3·43 ∗9·12
+∗4·71,Principia.PM_4_71,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·21 ∗3·26 ∗4·01 ∗4·22 ∗4·7 ∗9·12
+∗4·72,Principia.PM_4_72,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗3·01 ∗3·03 ∗3·21 ∗3·26 ∗4·01 ∗4·1 ∗4·12 ∗4·21 ∗4·22 ∗4·31 ∗4·57 ∗4·71 ∗9·12
+∗4·73,Principia.PM_4_73,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·02 ∗2·05 ∗3·01 ∗3·26 ∗4·01 ∗4·71 ∗9·12
+∗4·74,Principia.PM_4_74,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·21 ∗3·01 ∗3·26 ∗4·01 ∗4·72 ∗9·12
+∗4·76,Principia.PM_4_76,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·26 ∗4·01 ∗4·21 ∗4·41 ∗9·12
+∗4·77,Principia.PM_4_77,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·3 ∗2·06 ∗2·2 ∗3·01 ∗3·03 ∗3·43 ∗3·44 ∗9·12
+∗4·78,Principia.PM_4_78,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·2 ∗4·21 ∗4·22 ∗4·25 ∗4·31 ∗4·33 ∗4·37 ∗9·12
+∗4·79,Principia.PM_4_79,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·15 ∗3·01 ∗3·03 ∗4·01 ∗4·1 ∗4·2 ∗4·22 ∗4·39 ∗4·78 ∗9·12
+∗4·8,Principia.PM_4_8,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗2·01 ∗2·02 ∗3·03
+∗4·81,Principia.PM_4_81,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗2·02 ∗2·18 ∗3·03
+∗4·82,Principia.PM_4_82,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·21 ∗2·65 ∗3·01 ∗3·03 ∗3·31 ∗3·43 ∗9·12
+∗4·83,Principia.PM_4_83,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·02 ∗2·61 ∗3·01 ∗3·03 ∗3·31 ∗3·43 ∗9·12
+∗4·84,Principia.PM_4_84,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·06 ∗3·01 ∗3·03 ∗3·22 ∗3·47 ∗4·01 ∗9·12
+∗4·85,Principia.PM_4_85,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗3·01 ∗3·03 ∗3·47 ∗9·12
+∗4·86,Principia.PM_4_86,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗3·01 ∗3·03 ∗3·26 ∗3·3 ∗3·43 ∗4·01 ∗4·21 ∗4·22 ∗9·12
+∗4·87,Principia.PM_4_87,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗2·04 ∗3·01 ∗3·03 ∗3·3 ∗3·31 ∗4·01
+∗5·1,Principia.PM_5_1,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗3·01 ∗3·03 ∗3·22 ∗3·4 ∗3·43 ∗9·12
+∗5·11,Principia.PM_5_11,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·5 ∗2·54 ∗9·12
+∗5·12,Principia.PM_5_12,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·51 ∗2·54 ∗9·12
+∗5·13,Principia.PM_5_13,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·521 ∗2·54 ∗9·12
+∗5·14,Principia.PM_5_14,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·02 ∗2·05 ∗2·16 ∗2·21 ∗2·54 ∗9·12
+∗5·15,Principia.PM_5_15,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·4 ∗2·05 ∗2·54 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗4·01 ∗4·12 ∗4·41 ∗4·61 ∗5·1 ∗9·12
+∗5·16,Principia.PM_5_16,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·01 ∗2·05 ∗2·08 ∗3·01 ∗3·03 ∗3·22 ∗3·26 ∗3·27 ∗3·3 ∗3·33 ∗3·43 ∗3·47 ∗4·01 ∗4·51 ∗4·65 ∗4·82 ∗9·12
+∗5·17,Principia.PM_5_17,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·12 ∗4·21 ∗4·22 ∗4·31 ∗4·38 ∗4·63 ∗4·64 ∗9·12
+∗5·18,Principia.PM_5_18,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗5·15 ∗5·16 ∗5·17 ∗9·12
+∗5·19,Principia.PM_5_19,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·26 ∗4·01 ∗4·2 ∗5·18 ∗9·12
+∗5·21,Principia.PM_5_21,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗3·01 ∗3·27 ∗4·01 ∗4·11 ∗5·1 ∗9·12
+∗5·22,Principia.PM_5_22,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗4·01 ∗4·22 ∗4·39 ∗4·51 ∗4·61 ∗9·12
+∗5·23,Principia.PM_5_23,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·13 ∗4·21 ∗4·22 ∗4·3 ∗4·36 ∗4·39 ∗5·18 ∗5·22 ∗9·12
+∗5·24,Principia.PM_5_24,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·11 ∗4·21 ∗4·22 ∗5·22 ∗5·23 ∗9·12
+∗5·25,Principia.PM_5_25,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗2·62 ∗2·68 ∗3·03
+∗5·3,Principia.PM_5_3,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·02 ∗2·05 ∗2·08 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗3·43 ∗9·12
+∗5·31,Principia.PM_5_31,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·02 ∗2·05 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗3·43 ∗9·12
+∗5·32,Principia.PM_5_32,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗3·3 ∗3·31 ∗4·01 ∗4·21 ∗4·22 ∗4·38 ∗4·76 ∗5·3 ∗9·12
+∗5·33,Principia.PM_5_33,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·02 ∗2·05 ∗3·01 ∗3·03 ∗3·26 ∗3·43 ∗4·01 ∗4·22 ∗4·3 ∗4·73 ∗4·84 ∗5·32 ∗9·12
+∗5·35,Principia.PM_5_35,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗3·01 ∗3·43 ∗4·01 ∗5·1 ∗9·12
+∗5·36,Principia.PM_5_36,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·02 ∗2·05 ∗2·08 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗3·35 ∗3·43 ∗4·01 ∗4·2 ∗4·38 ∗9·12
+∗5·4,Principia.PM_5_4,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗2·02 ∗2·43 ∗3·03
+∗5·41,Principia.PM_5_41,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗2·77 ∗2·86 ∗3·03
+∗5·42,Principia.PM_5_42,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·21 ∗4·22 ∗4·87 ∗5·3 ∗9·12
+∗5·44,Principia.PM_5_44,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗4·01 ∗4·76 ∗5·3 ∗5·32 ∗9·12
+∗5·5,Principia.PM_5_5,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·02 ∗3·01 ∗3·03 ∗3·3 ∗3·35 ∗3·43 ∗9·12
+∗5·501,Principia.PM_5_501,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗2·08 ∗3·01 ∗3·03 ∗3·26 ∗3·3 ∗3·35 ∗3·43 ∗3·47 ∗4·01 ∗5·1 ∗9·12
+∗5·53,Principia.PM_5_53,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗3·47 ∗4·01 ∗4·2 ∗4·21 ∗4·22 ∗4·34 ∗4·77 ∗9·12
+∗5·54,Principia.PM_5_54,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·3 ∗2·05 ∗2·16 ∗2·54 ∗3·01 ∗3·03 ∗3·22 ∗3·26 ∗3·27 ∗3·43 ∗4·01 ∗4·11 ∗4·21 ∗4·44 ∗4·73 ∗5·1 ∗9·12
+∗5·55,Principia.PM_5_55,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·3 ∗1·4 ∗1·6 ∗2·02 ∗2·05 ∗2·08 ∗2·38 ∗2·54 ∗3·01 ∗3·03 ∗3·26 ∗3·43 ∗4·01 ∗4·21 ∗4·22 ∗4·31 ∗4·74 ∗5·1 ∗9·12
+∗5·6,Principia.PM_5_6,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·22 ∗4·64 ∗4·85 ∗4·87 ∗9·12
+∗5·61,Principia.PM_5_61,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·02 ∗2·05 ∗2·08 ∗3·01 ∗3·03 ∗3·26 ∗3·43 ∗4·01 ∗4·21 ∗4·22 ∗4·3 ∗4·31 ∗4·74 ∗5·32 ∗9·12
+∗5·62,Principia.PM_5_62,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·21 ∗4·22 ∗4·3 ∗4·31 ∗4·7 ∗4·85 ∗9·12
+∗5·63,Principia.PM_5_63,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·13 ∗4·2 ∗4·21 ∗4·22 ∗4·3 ∗4·31 ∗4·39 ∗5·62 ∗9·12
+∗5·7,Principia.PM_5_7,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗1·3 ∗2·02 ∗2·05 ∗2·54 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗3·3 ∗3·43 ∗3·44 ∗4·01 ∗4·21 ∗4·22 ∗4·31 ∗4·37 ∗4·74 ∗5·1 ∗9·12
+∗5·71,Principia.PM_5_71,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·02 ∗2·05 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗3·43 ∗4·01 ∗4·21 ∗4·22 ∗4·3 ∗4·31 ∗4·39 ∗4·4 ∗4·51 ∗4·62 ∗4·74 ∗9·12
+∗5·74,Principia.PM_5_74,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·03 ∗3·26 ∗4·01 ∗4·21 ∗4·22 ∗4·38 ∗4·76 ∗5·41 ∗9·12
+∗5·75,Principia.PM_5_75,Solution,proof,theorem,Principia.Derives,none,,∗1·01 ∗1·1 ∗1·11 ∗2·05 ∗3·01 ∗3·03 ∗3·26 ∗3·27 ∗3·43 ∗4·01 ∗4·77 ∗5·6 ∗9·12
+∗9·01,M2.SectionB.Expands.d01,Research.M2.SectionB,definition,constructor,,none,,
+∗9·02,M2.SectionB.Expands.d02,Research.M2.SectionB,definition,constructor,,none,,
+∗9·03,M2.SectionB.Expands.d03,Research.M2.SectionB,definition,constructor,,none,,
+∗9·04,M2.SectionB.Expands.d04,Research.M2.SectionB,definition,constructor,,none,,
+∗9·05,M2.SectionB.Expands.d05,Research.M2.SectionB,definition,constructor,,none,,
+∗9·06,M2.SectionB.Expands.d06,Research.M2.SectionB,definition,constructor,,none,,
+∗9·07,M2.SectionB.Expands.d07,Research.M2.SectionB,definition,constructor,,none,,
+∗9·08,M2.SectionB.Expands.d08,Research.M2.SectionB,definition,constructor,,none,,
+∗9·1,M2.SectionB.S9Q.pm91,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.Trace,none,,
+∗9·1,M2.SectionB.Trace.pm91,Research.M2.SectionB,rule,constructor,M2.SectionB.Trace,none,,
+∗9·11,M2.SectionB.Trace.pm911,Research.M2.SectionB,rule,constructor,M2.SectionB.Trace,none,,
+∗9·12,M2.SectionB.Trace.detach,Research.M2.SectionB,rule,constructor,M2.SectionB.Trace,none,,
+∗9·13,M2.SectionB.Trace.generalize,Research.M2.SectionB,rule,constructor,M2.SectionB.Trace,none,,
+∗9·2,M2.SectionB.S9Q.pm92,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,,∗2·1 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13
+∗9·2,M2.SectionB.TRules.trace_92,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,,∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·2,M2.SectionB.pm92_derived,Research.M2.SectionB,proof,theorem,M2.SectionB.Trace,none,,∗2·1 ∗9·01 ∗9·05 ∗9·1 ∗9·12
+∗9·21,M2.SectionB.Compound9.pm921,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗2·1 ∗9·01 ∗9·06 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·21,M2.SectionB.IndRecord.Subst9.pm921_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗2·1 ∗9·01 ∗9·06 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·21,M2.SectionB.S9Q.pm921,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,,∗10·27
+∗9·21,M2.SectionB.TRules.trace_921,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,none,,∗9·01 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·22,M2.SectionB.Compound9.pm922,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·22,M2.SectionB.IndRecord.Subst9.pm922_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·22,M2.SectionB.S9Q.pm922,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,,∗10·28
+∗9·22,M2.SectionB.TRules.trace_922,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,none,,∗9·01 ∗9·02 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·23,M2.SectionB.Compound9.pm923,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗2·1 ∗9·01 ∗9·06 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·23,M2.SectionB.IndRecord.Subst9.pm923_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗2·1 ∗9·01 ∗9·06 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·23,M2.SectionB.S9Q.pm923,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,,∗2·1 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13
+∗9·23,M2.SectionB.TRules.trace_923,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,,∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·24,M2.SectionB.Compound9.pm924,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·24,M2.SectionB.IndRecord.Subst9.pm924_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·24,M2.SectionB.S9Q.pm924,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,,∗2·1 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13
+∗9·24,M2.SectionB.TRules.trace_924,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,,∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·25,M2.SectionB.Compound9.pm925,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·25,M2.SectionB.IndRecord.Subst9.pm925_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·25,M2.SectionB.S9Q.pm925,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,,∗10·12
+∗9·25,M2.SectionB.TRules.trace_925,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,,∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·3,M2.SectionB.Compound9.pm93,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·2 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·3,M2.SectionB.IndRecord.Subst9.pm93_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·2 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·3,M2.SectionB.S9Q.pm93,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.G911X.GTrace,none,,∗1·2 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13
+∗9·3,M2.SectionB.S9Q.pm93_plain,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,,∗1·2 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13
+∗9·31,M2.SectionB.S9Q.pm931,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.G911X.GTrace,none,,∗1·2 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13
+∗9·31,M2.SectionB.S9Q.pm931_plain,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,,∗1·2 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13
+∗9·31,M2.SectionB.TRules.trace_931,Research.M2.Trace931,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13
+∗9·32,M2.SectionB.Compound9.pm932,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·3 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·32,M2.SectionB.IndRecord.Subst9.pm932_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·3 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·32,M2.SectionB.S9Q.pm932,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·32,M2.SectionB.TRules.trace_932,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·33,M2.SectionB.Compound9.pm933,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·3 ∗9·05 ∗9·06 ∗9·1 ∗9·12
+∗9·33,M2.SectionB.IndRecord.Subst9.pm933_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·3 ∗9·05 ∗9·06 ∗9·1 ∗9·12
+∗9·33,M2.SectionB.S9Q.pm933,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·33,M2.SectionB.TRules.trace_933,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·34,M2.SectionB.Compound9.pm934,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·3 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·34,M2.SectionB.IndRecord.Subst9.pm934_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·3 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·34,M2.SectionB.S9Q.pm934,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·34,M2.SectionB.TRules.trace_934,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·35,M2.SectionB.Compound9.pm935,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·3 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·35,M2.SectionB.IndRecord.Subst9.pm935_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·3 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·35,M2.SectionB.S9Q.pm935,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·35,M2.SectionB.TRules.trace_935,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·36,M2.SectionB.Compound9.pm936,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·4 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·36,M2.SectionB.IndRecord.Subst9.pm936_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·4 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·36,M2.SectionB.S9Q.pm936,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·36,M2.SectionB.TRules.trace_936,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·361,M2.SectionB.Compound9.pm9361,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·4 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·361,M2.SectionB.IndRecord.Subst9.pm9361_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·4 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·361,M2.SectionB.S9Q.pm9361,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·361,M2.SectionB.TRules.trace_9361,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·37,M2.SectionB.Compound9.pm937,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·4 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·37,M2.SectionB.IndRecord.Subst9.pm937_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·4 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·37,M2.SectionB.S9Q.pm937,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·37,M2.SectionB.TRules.trace_937,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·371,M2.SectionB.Compound9.pm9371,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·4 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·371,M2.SectionB.IndRecord.Subst9.pm9371_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·4 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·371,M2.SectionB.S9Q.pm9371,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·371,M2.SectionB.TRules.trace_9371,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·4,M2.SectionB.Compound9.pm94,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·5 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·4,M2.SectionB.IndRecord.Subst9.pm94_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·5 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·4,M2.SectionB.S9Q.pm94,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·4,M2.SectionB.TRules.trace_94,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·401,M2.SectionB.Compound9.pm9401,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·5 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·401,M2.SectionB.IndRecord.Subst9.pm9401_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·5 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·401,M2.SectionB.S9Q.pm9401,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·401,M2.SectionB.TRules.trace_9401,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·41,M2.SectionB.Compound9.pm941,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·5 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·41,M2.SectionB.IndRecord.Subst9.pm941_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·5 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·41,M2.SectionB.S9Q.pm941,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·41,M2.SectionB.TRules.trace_941,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·411,M2.SectionB.Compound9.pm9411,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·5 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·411,M2.SectionB.IndRecord.Subst9.pm9411_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·5 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·411,M2.SectionB.S9Q.pm9411,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·411,M2.SectionB.TRules.trace_9411,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·42,M2.SectionB.Compound9.pm942,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·5 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·42,M2.SectionB.IndRecord.Subst9.pm942_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·5 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·42,M2.SectionB.S9Q.pm942,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·42,M2.SectionB.TRules.trace_942,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·421,M2.SectionB.Compound9.pm9421,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·5 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·421,M2.SectionB.IndRecord.Subst9.pm9421_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·5 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·421,M2.SectionB.S9Q.pm9421,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·421,M2.SectionB.TRules.trace_9421,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·5,M2.SectionB.Compound9.pm95,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·4 ∗1·5 ∗1·6 ∗9·01 ∗9·02 ∗9·04 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·5,M2.SectionB.IndRecord.Subst9.pm95_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·4 ∗1·5 ∗1·6 ∗9·01 ∗9·02 ∗9·04 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·5,M2.SectionB.S9Q.pm95,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·5,M2.SectionB.TRules.trace_95,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·501,M2.SectionB.Compound9.pm9501,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·4 ∗1·5 ∗1·6 ∗9·01 ∗9·02 ∗9·04 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·501,M2.SectionB.IndRecord.Subst9.pm9501_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·4 ∗1·5 ∗1·6 ∗9·01 ∗9·02 ∗9·04 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·501,M2.SectionB.S9Q.pm9501,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·501,M2.SectionB.TRules.trace_9501,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·51,M2.SectionB.Compound9.pm951,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·4 ∗1·5 ∗1·6 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·51,M2.SectionB.IndRecord.Subst9.pm951_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·4 ∗1·5 ∗1·6 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·51,M2.SectionB.S9Q.pm951,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·51,M2.SectionB.TRules.trace_951,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·511,M2.SectionB.Compound9.pm9511,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·4 ∗1·5 ∗1·6 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·511,M2.SectionB.IndRecord.Subst9.pm9511_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·4 ∗1·5 ∗1·6 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·511,M2.SectionB.S9Q.pm9511,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·511,M2.SectionB.TRules.trace_9511,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·52,M2.SectionB.Compound9.pm952,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·4 ∗1·5 ∗1·6 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·52,M2.SectionB.IndRecord.Subst9.pm952_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·4 ∗1·5 ∗1·6 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·52,M2.SectionB.S9Q.pm952,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·52,M2.SectionB.TRules.trace_952,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·521,M2.SectionB.Compound9.pm9521,Research.M2.Star9Compound,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗1·4 ∗1·5 ∗1·6 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·521,M2.SectionB.IndRecord.Subst9.pm9521_subst,Research.M2.TraceIStar9Subst,proof,theorem,M2.SectionB.IndRecord.TraceI,propext,transfer,∗1·4 ∗1·5 ∗1·6 ∗2·1 ∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗9·521,M2.SectionB.S9Q.pm9521,Research.M2.Star9Quantified,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗9·12 ∗9·13
+∗9·521,M2.SectionB.TRules.trace_9521,Research.M2.TraceQuantified,proof,theorem,M2.SectionB.Trace,Quot.sound propext,transfer,∗9·01 ∗9·02 ∗9·03 ∗9·04 ∗9·05 ∗9·06 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗9·13
+∗10·01,M2.SectionB.S10.pm1001,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·24
+∗10·1,M2.SectionB.S10.pm101,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,,∗1·1 ∗1·11 ∗2·1 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11
+∗10·11,M2.SectionB.S10.pm1011,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,,∗1·1 ∗1·11 ∗9·12
+∗10·12,M2.SectionB.S10.pm1012,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,,∗1·1 ∗1·11 ∗2·1 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11
+∗10·13,M2.SectionB.S10.pm1013,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗9·12 ∗10·11
+∗10·13,M2.SectionB.S10E.pm1013_trace,Research.M2.Star10Elementary,proof,theorem,M2.SectionB.Trace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗9·12
+∗10·14,M2.SectionB.S10.pm1014,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗9·12 ∗10·1 ∗10·11
+∗10·2,M2.SectionB.S10.pm102,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·1 ∗10·11 ∗10·12
+∗10·21,M2.SectionB.S10.pm1021,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,,∗10·2
+∗10·22,M2.SectionB.S10.pm1022,Research.M2.Star10Full,proof,theorem,M2.SectionB.G911X.GTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗3·43 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·14
+∗10·22,M2.SectionB.S10E.pm1022,Research.M2.Star10Elementary,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗10·11 ∗10·14
+∗10·23,M2.SectionB.S10.pm1023,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11
+∗10·24,M2.SectionB.S10.pm1024,Research.M2.Star10Full,proof,theorem,M2.SectionB.Trace,none,,∗9·1
+∗10·25,M2.SectionB.S10.pm1025,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗9·12 ∗10·1 ∗10·11 ∗10·24
+∗10·25,M2.SectionB.S10E.pm1025_trace,Research.M2.Star10Elementary,proof,theorem,M2.SectionB.Trace,none,,∗1·1 ∗1·11 ∗2·1 ∗9·01 ∗9·06 ∗9·1 ∗9·12
+∗10·251,M2.SectionB.S10.pm10251,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗9·12 ∗10·11 ∗10·25 ∗10·253
+∗10·252,M2.SectionB.S10.pm10252,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11
+∗10·253,M2.SectionB.S10.pm10253,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11
+∗10·26,M2.SectionB.S10.pm1026,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗9·12 ∗10·1 ∗10·11
+∗10·27,M2.SectionB.S10.pm1027,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,,∗1·1 ∗1·11 ∗2·1 ∗9·01 ∗9·02 ∗9·07 ∗9·08 ∗9·1 ∗9·12 ∗10·11
+∗10·271,M2.SectionB.S10.pm10271,Research.M2.Star10Full,proof,theorem,M2.SectionB.G911X.GTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗3·43 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·27
+∗10·271,M2.SectionB.S10E.pm10271,Research.M2.Star10Elementary,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗10·11 ∗10·27
+∗10·28,M2.SectionB.S10.pm1028,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗9·02 ∗9·12 ∗10·1 ∗10·11 ∗10·24
+∗10·281,M2.SectionB.S10.pm10281,Research.M2.Star10Full,proof,theorem,M2.SectionB.G911X.GTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗3·43 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·28
+∗10·281,M2.SectionB.S10E.pm10281,Research.M2.Star10Elementary,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗10·11 ∗10·28
+∗10·29,M2.SectionB.S10.pm1029,Research.M2.Star10Full,proof,theorem,M2.SectionB.G911X.GTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗4·76 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·22 ∗10·24
+∗10·29,M2.SectionB.S10E.pm1029,Research.M2.Star10Elementary,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗4·76 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·22 ∗10·24
+∗10·3,M2.SectionB.S10.pm103,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·14
+∗10·301,M2.SectionB.S10.pm10301,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·14
+∗10·31,M2.SectionB.S10.pm1031,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11
+∗10·311,M2.SectionB.S10.pm10311,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11
+∗10·32,M2.SectionB.S10.pm1032,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11
+∗10·321,M2.SectionB.S10.pm10321,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·301
+∗10·322,M2.SectionB.S10.pm10322,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·301
+∗10·33,M2.SectionB.S10.pm1033,Research.M2.Star10Full,proof,theorem,M2.SectionB.G911X.GTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗3·43 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·1 ∗10·11
+∗10·33,M2.SectionB.S10E.pm1033,Research.M2.Star10Elementary,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗10·1 ∗10·11
+∗10·34,M2.SectionB.S10.pm1034,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11
+∗10·35,M2.SectionB.S10.pm1035,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·24
+∗10·36,M2.SectionB.S10.pm1036,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11
+∗10·37,M2.SectionB.S10.pm1037,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11
+∗10·39,M2.SectionB.S10.pm1039,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·14
+∗10·4,M2.SectionB.S10.pm104,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·14
+∗10·41,M2.SectionB.S10.pm1041,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗9·12 ∗10·1 ∗10·11
+∗10·411,M2.SectionB.S10.pm10411,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗4·01 ∗9·12 ∗10·11 ∗10·14
+∗10·412,M2.SectionB.S10.pm10412,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·24
+∗10·413,M2.SectionB.S10.pm10413,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·411 ∗10·412
+∗10·414,M2.SectionB.S10.pm10414,Research.M2.Star10Full,proof,theorem,M2.SectionB.G911X.GTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·43 ∗9·12 ∗10·11 ∗10·4 ∗10·413
+∗10·414,M2.SectionB.S10E.pm10414,Research.M2.Star10Elementary,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗10·11 ∗10·14
+∗10·42,M2.SectionB.S10.pm1042,Research.M2.Star10Full,proof,theorem,M2.SectionB.G911X.GTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·44 ∗9·02 ∗9·12 ∗10·11 ∗10·24
+∗10·42,M2.SectionB.S10E.pm1042,Research.M2.Star10Elementary,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗10·11 ∗10·24
+∗10·43,M2.SectionB.S10.pm1043,Research.M2.Star10Full,proof,theorem,M2.SectionB.G911X.GTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗4·01 ∗5·32 ∗9·12 ∗10·1 ∗10·11
+∗10·43,M2.SectionB.S10E.pm1043,Research.M2.Star10Elementary,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗10·1 ∗10·11
+∗10·5,M2.SectionB.S10.pm105,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗9·02 ∗9·12 ∗10·11 ∗10·24
+∗10·5,M2.SectionB.S10.pm105_printed,Research.M2.Star10Full,printed route,theorem,M2.SectionB.G911X.GTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗3·43 ∗9·12 ∗10·11 ∗10·28
+∗10·51,M2.SectionB.S10.pm1051,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·24 ∗10·252
+∗10·52,M2.SectionB.S10.pm1052,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·23
+∗10·53,M2.SectionB.S10.pm1053,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·252
+∗10·541,M2.SectionB.S10.pm10541,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·2 ∗10·24
+∗10·542,M2.SectionB.S10.pm10542,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,,∗10·541
+∗10·55,M2.SectionB.S10.pm1055,Research.M2.Star10Full,proof,theorem,M2.SectionB.G911X.GTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗4·3 ∗4·71 ∗5·32 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·281
+∗10·55,M2.SectionB.S10E.pm1055,Research.M2.Star10Elementary,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗4·01 ∗4·7 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗10·11 ∗10·28
+∗10·56,M2.SectionB.S10.pm1056,Research.M2.Star10Full,proof,theorem,M2.SectionB.XScope.XTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗9·12 ∗10·11 ∗10·28 ∗10·31
+∗10·57,M2.SectionB.S10.pm1057,Research.M2.Star10Full,proof,theorem,M2.SectionB.G911X.GTrace,none,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗5·6 ∗5·61 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗10·11 ∗10·29 ∗10·51
+∗10·57,M2.SectionB.S10E.pm1057,Research.M2.Star10Elementary,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗10·1 ∗10·11 ∗10·24
+∗11·01,M2.SectionB.S11.A2,Research.M2.Star11Full,definition,def,,none,,
+∗11·02,M2.SectionB.S11.A2,Research.M2.Star11Full,definition,def,,none,,
+∗11·03,M2.SectionB.S11.E2,Research.M2.Star11Full,definition,def,,none,,
+∗11·04,M2.SectionB.S11.E2,Research.M2.Star11Full,definition,def,,none,,
+∗11·05,M2.SectionB.S11.A2,Research.M2.Star11Full,definition,def,,none,,
+∗11·06,M2.SectionB.S11.A2,Research.M2.Star11Full,definition,def,,none,,
+∗11·1,M2.SectionB.S11.pm111,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗9·12 ∗9·13 ∗10·1 ∗10·11
+∗11·1,M2.SectionB.S11.pm111_trace,Research.M2.Star11Full,proof,theorem,M2.SectionB.Trace,Classical.choice Quot.sound propext,,∗1·1 ∗1·11 ∗2·1 ∗9·01 ∗9·05 ∗9·1 ∗9·12 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·11,M2.SectionB.S11.pm1111,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,none,,∗10·11
+∗11·12,M2.SectionB.S11.pm1112,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·12 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·13,M2.SectionB.S11.pm1113,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗9·12 ∗9·13 ∗10·11
+∗11·14,M2.SectionB.S11.pm1114,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗9·12 ∗9·13 ∗10·11 ∗10·14 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·2,M2.SectionB.S11.pm112,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗9·12 ∗9·13 ∗10·1 ∗10·11
+∗11·21,M2.SectionB.S11.allsPerm,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11
+∗11·21,M2.SectionB.S11.pm1121,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11
+∗11·22,M2.SectionB.S11.pm1122,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·24 ∗10·252 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06
+∗11·23,M2.SectionB.S11.pm1123,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗9·12 ∗9·13 ∗10·11 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06 ∗11·2 ∗11·22
+∗11·24,M2.SectionB.S11.exsPerm,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24
+∗11·24,M2.SectionB.S11.pm1124,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24
+∗11·25,M2.SectionB.S11.pm1125,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗4·01 ∗9·12 ∗9·13 ∗10·11 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06 ∗11·22
+∗11·26,M2.SectionB.S11.pm1126,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗9·02 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·24
+∗11·27,M2.SectionB.S11.pm1127,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗11·03 ∗11·04
+∗11·3,M2.SectionB.S11.pm113,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·21 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·31,M2.SectionB.S11.pm1131,Research.M2.Star11Full,proof,theorem,M2.SectionB.Quant.Kit,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·14 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·31,M2.SectionB.S11.pm1131E,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·11 ∗10·14 ∗10·24 ∗10·253 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06
+∗11·31,M2.SectionB.S11.pm1131_printed,Research.M2.Star11Full,printed route,theorem,M2.SectionB.G911X.GTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·22 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·311,M2.SectionB.S11.pm1113,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗9·12 ∗9·13 ∗10·11
+∗11·32,M2.SectionB.S11.pm1132,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·27 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·33,M2.SectionB.S11.pm1133,Research.M2.Star11Full,proof,theorem,M2.SectionB.Quant.Kit,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06 ∗11·32
+∗11·33,M2.SectionB.S11.pm1133E,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗10·253 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06 ∗11·32
+∗11·33,M2.SectionB.S11.pm1133G,Research.M2.Star11Full,proof,theorem,M2.SectionB.G911X.GTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06 ∗11·32
+∗11·34,M2.SectionB.S11.pm1134,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·28 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06
+∗11·341,M2.SectionB.S11.pm11341,Research.M2.Star11Full,proof,theorem,M2.SectionB.Quant.Kit,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06 ∗11·34
+∗11·341,M2.SectionB.S11.pm11341E,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗10·253 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06 ∗11·34
+∗11·341,M2.SectionB.S11.pm11341G,Research.M2.Star11Full,proof,theorem,M2.SectionB.G911X.GTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06 ∗11·34
+∗11·35,M2.SectionB.S11.pm1135,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·23 ∗10·24 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06
+∗11·36,M2.SectionB.S11.pm1136,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗9·12 ∗9·13 ∗10·11 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06 ∗11·1 ∗11·22
+∗11·36,M2.SectionB.S11.pm1136_trace,Research.M2.Star11Full,proof,theorem,M2.SectionB.Trace,Classical.choice Quot.sound propext,,∗1·1 ∗1·11 ∗2·1 ∗9·06 ∗9·1 ∗9·12 ∗11·03 ∗11·04
+∗11·37,M2.SectionB.S11.pm1137,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·14 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·371,M2.SectionB.S11.pm11371,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·14 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·38,M2.SectionB.S11.pm1138,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24
+∗11·39,M2.SectionB.S11.pm1139,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·14 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·391,M2.SectionB.S11.pm11391E,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗4·76 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06 ∗11·31
+∗11·391,M2.SectionB.S11.pm11391G,Research.M2.Star11Full,proof,theorem,M2.SectionB.G911X.GTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗4·76 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06 ∗11·31
+∗11·4,M2.SectionB.S11.pm114,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·14 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·401,M2.SectionB.S11.pm11401,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24
+∗11·41,M2.SectionB.S11.pm1141,Research.M2.Star11Full,proof,theorem,M2.SectionB.Quant.Kit,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·03 ∗11·04
+∗11·41,M2.SectionB.S11.pm1141E,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·03 ∗11·04
+∗11·41,M2.SectionB.S11.pm1141G,Research.M2.Star11Full,proof,theorem,M2.SectionB.G911X.GTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·03 ∗11·04
+∗11·42,M2.SectionB.S11.pm1142,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗10·5 ∗11·03 ∗11·04
+∗11·421,M2.SectionB.S11.pm11421,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·41 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·43,M2.SectionB.S11.pm1143,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗10·34 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06
+∗11·44,M2.SectionB.S11.pm1144,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·2 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·45,M2.SectionB.S11.pm1145,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗10·35 ∗11·03 ∗11·04
+∗11·46,M2.SectionB.S11.pm1146,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗10·37 ∗11·03 ∗11·04
+∗11·47,M2.SectionB.S11.pm1147,Research.M2.Star11Full,proof,theorem,M2.SectionB.Quant.Kit,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·47,M2.SectionB.S11.pm1147E,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·24 ∗10·253 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06
+∗11·47,M2.SectionB.S11.pm1147G,Research.M2.Star11Full,proof,theorem,M2.SectionB.G911X.GTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·5,M2.SectionB.S11.pm115a,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗3·01 ∗9·12 ∗9·13 ∗10·11 ∗10·253 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·5,M2.SectionB.S11.pm115b,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗10·253 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06
+∗11·51,M2.SectionB.S11.pm1151,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·24 ∗10·253
+∗11·52,M2.SectionB.S11.pm1152,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06 ∗11·22
+∗11·521,M2.SectionB.S11.pm11521,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06 ∗11·25
+∗11·53,M2.SectionB.S11.pm1153,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·21 ∗10·23 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·54,M2.SectionB.S11.pm1154,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗10·35 ∗11·03 ∗11·04
+∗11·55,M2.SectionB.S11.pm1155,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗10·35
+∗11·56,M2.SectionB.S11.pm1156,Research.M2.Star11Full,proof,theorem,M2.SectionB.Quant.Kit,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·56,M2.SectionB.S11.pm1156E,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·24 ∗10·253 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06
+∗11·56,M2.SectionB.S11.pm1156G,Research.M2.Star11Full,proof,theorem,M2.SectionB.G911X.GTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·57,M2.SectionB.S11.pm1157,Research.M2.Star11Full,proof,theorem,M2.SectionB.Quant.Kit,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·57,M2.SectionB.S11.pm1157E,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·57,M2.SectionB.S11.pm1157G,Research.M2.Star11Full,proof,theorem,M2.SectionB.G911X.GTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·58,M2.SectionB.S11.pm1158,Research.M2.Star11Full,proof,theorem,M2.SectionB.Quant.Kit,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·03 ∗11·04
+∗11·58,M2.SectionB.S11.pm1158E,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·03 ∗11·04
+∗11·58,M2.SectionB.S11.pm1158G,Research.M2.Star11Full,proof,theorem,M2.SectionB.G911X.GTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·03 ∗11·04
+∗11·59,M2.SectionB.S11.pm1159,Research.M2.Star11Full,proof,theorem,M2.SectionB.Quant.Kit,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·59,M2.SectionB.S11.pm1159E,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·59,M2.SectionB.S11.pm1159G,Research.M2.Star11Full,proof,theorem,M2.SectionB.G911X.GTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·6,M2.SectionB.S11.pm116,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗4·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗10·35 ∗11·03 ∗11·04 ∗11·23
+∗11·61,M2.SectionB.S11.pm1161,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·37 ∗11·26
+∗11·62,M2.SectionB.S11.pm1162,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·21 ∗10·24 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·63,M2.SectionB.S11.pm1163,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06 ∗11·25
+∗11·7,M2.SectionB.S11.pm117,Research.M2.Star11Full,proof,theorem,M2.SectionB.Quant.Kit,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·03 ∗11·04
+∗11·7,M2.SectionB.S11.pm117E,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·03 ∗11·04
+∗11·7,M2.SectionB.S11.pm117G,Research.M2.Star11Full,proof,theorem,M2.SectionB.G911X.GTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·11 ∗10·24 ∗11·03 ∗11·04
+∗11·71,M2.SectionB.S11.pm1171,Research.M2.Star11Full,proof,theorem,M2.SectionB.Quant.Kit,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·71,M2.SectionB.S11.pm1171E,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·24 ∗10·253 ∗11·01 ∗11·02 ∗11·03 ∗11·04 ∗11·05 ∗11·06
+∗11·71,M2.SectionB.S11.pm1171G,Research.M2.Star11Full,proof,theorem,M2.SectionB.G911X.GTrace,Classical.choice Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗1·2 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·08 ∗9·1 ∗9·11 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗11·71,M2.SectionB.S11.pm1171_half,Research.M2.Star11Full,proof,theorem,M2.SectionB.XScope.XTrace,Quot.sound propext,transfer,∗1·01 ∗1·1 ∗1·11 ∗2·1 ∗3·01 ∗9·01 ∗9·02 ∗9·1 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗11·01 ∗11·02 ∗11·05 ∗11·06
+∗12·1,M3.ERed,Research.M3.Historical,rule,inductive,,none,,
+∗12·1,M3.HRed,Research.M3.RestrictedVariables,rule,inductive,,none,,
+∗12·1,M3.Red,Research.M3.RamifiedCalculus,rule,inductive,,none,,
+∗12·11,M3.ERed,Research.M3.Historical,rule,inductive,,none,,
+∗12·11,M3.HRed,Research.M3.RestrictedVariables,rule,inductive,,none,,
+∗12·11,M3.Red2,Research.M3.Reducibility,rule,inductive,,none,,
+∗13·01,M3.identT,Research.M3.Star13,definition,def,,none,,
+∗13·1,M3.six,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗13·101 ∗13·15 ∗13·17 ∗13·18 ∗13·19 ∗13·3
+∗13·1,M3.star13_1,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01
+∗13·101,M3.expressions_subs,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01
+∗13·101,M3.star13_101,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01
+∗13·101,M3.star13_101_binary,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01
+∗13·101,M3.star13_101_predicative,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗10·1
+∗13·11,M3.seven,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗13·101 ∗13·171 ∗13·172 ∗13·181 ∗13·182 ∗13·183
+∗13·11,M3.star13_11,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·101 ∗13·16
+∗13·11,M3.star13_11_sym,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗13·101
+∗13·12,M3.pm13_12,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·101 ∗13·16
+∗13·12,M3.star13_12_sub,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗12·1 ∗12·11 ∗13·01 ∗13·16
+∗13·12,M3.twelve,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·13 ∗13·14 ∗13·16 ∗13·191 ∗13·192 ∗13·193 ∗13·194 ∗13·195 ∗13·196
+∗13·13,M3.pm13_13,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·101
+∗13·13,M3.star13_13_sub,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01
+∗13·13,M3.twelve,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·12 ∗13·14 ∗13·191 ∗13·192 ∗13·193 ∗13·194 ∗13·195 ∗13·196
+∗13·14,M3.pm13_14,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·101
+∗13·14,M3.star13_14_sub,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01
+∗13·14,M3.twelve,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·12 ∗13·13 ∗13·191 ∗13·192 ∗13·193 ∗13·194 ∗13·195 ∗13·196
+∗13·15,M3.six,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·6 ∗9·12 ∗9·13 ∗10·11 ∗13·01 ∗13·101 ∗13·17 ∗13·18 ∗13·19 ∗13·3
+∗13·15,M3.star13_15,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·6 ∗9·12 ∗9·13 ∗10·11 ∗13·01
+∗13·16,M3.star13_16,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·101
+∗13·16,M3.strict_symm,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·101
+∗13·17,M3.six,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·11 ∗10·12 ∗13·01 ∗13·101 ∗13·15 ∗13·18 ∗13·19 ∗13·3
+∗13·17,M3.star13_17,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·11 ∗10·12 ∗13·01 ∗13·101
+∗13·171,M3.seven,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗13·11 ∗13·17 ∗13·172 ∗13·181 ∗13·182 ∗13·183
+∗13·171,M3.star13_171,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗12·1 ∗12·11 ∗13·01 ∗13·16 ∗13·17
+∗13·171,M3.star13_171_sym,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗13·17
+∗13·172,M3.seven,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗13·11 ∗13·17 ∗13·171 ∗13·181 ∗13·182 ∗13·183
+∗13·172,M3.star13_172,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗12·1 ∗12·11 ∗13·01 ∗13·16 ∗13·17
+∗13·172,M3.star13_172_sym,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗13·17
+∗13·18,M3.six,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗13·101 ∗13·15 ∗13·17 ∗13·19 ∗13·3
+∗13·18,M3.star13_18,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗13·17
+∗13·181,M3.seven,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗13·11 ∗13·171 ∗13·172 ∗13·182 ∗13·183
+∗13·181,M3.star13_181,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗12·1 ∗12·11 ∗13·01 ∗13·171
+∗13·181,M3.star13_181_sym,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗13·171
+∗13·182,M3.seven,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗13·11 ∗13·17 ∗13·171 ∗13·172 ∗13·181 ∗13·183
+∗13·182,M3.star13_182,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗12·1 ∗12·11 ∗13·01 ∗13·17 ∗13·172
+∗13·182,M3.star13_182_sym,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗13·17 ∗13·172
+∗13·183,M3.seven,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗13·11 ∗13·15 ∗13·171 ∗13·172 ∗13·181 ∗13·182
+∗13·183,M3.star13_183,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·15 ∗13·182
+∗13·183,M3.star13_183_sym,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗13·15 ∗13·182
+∗13·19,M3.six,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗9·1 ∗9·12 ∗10·24 ∗13·01 ∗13·101 ∗13·15 ∗13·17 ∗13·18 ∗13·3
+∗13·19,M3.star13_19,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗9·1 ∗9·12 ∗10·24 ∗13·01 ∗13·15
+∗13·191,M3.pm13_191,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·101 ∗13·15 ∗13·16
+∗13·191,M3.star13_191_sub,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·15 ∗13·16
+∗13·191,M3.twelve,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·12 ∗13·13 ∗13·14 ∗13·15 ∗13·16 ∗13·192 ∗13·193 ∗13·194 ∗13·195 ∗13·196
+∗13·192,M3.pm13_192,Research.M3.Star13Complete,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗12·1 ∗12·11 ∗13·01 ∗13·101 ∗13·15
+∗13·192,M3.printed_192,Research.M3.HistoricalRoutes,printed route,theorem,M3.HTrace,Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01
+∗13·192,M3.star13_192_sub,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗13·13 ∗13·15
+∗13·192,M3.twelve,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗12·1 ∗12·11 ∗13·01 ∗13·12 ∗13·13 ∗13·14 ∗13·15 ∗13·191 ∗13·193 ∗13·194 ∗13·195 ∗13·196
+∗13·193,M3.pm13_193,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·101 ∗13·16
+∗13·193,M3.star13_193_sub,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗12·1 ∗12·11 ∗13·01 ∗13·12
+∗13·193,M3.twelve,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·12 ∗13·13 ∗13·14 ∗13·191 ∗13·192 ∗13·194 ∗13·195 ∗13·196
+∗13·194,M3.pm13_194,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·101
+∗13·194,M3.star13_194_sub,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01
+∗13·194,M3.twelve,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·12 ∗13·13 ∗13·14 ∗13·191 ∗13·192 ∗13·193 ∗13·195 ∗13·196
+∗13·195,M3.pm13_195,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗12·1 ∗12·11 ∗13·01 ∗13·101 ∗13·15
+∗13·195,M3.star13_195_sub,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗13·15
+∗13·195,M3.twelve,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗12·1 ∗12·11 ∗13·01 ∗13·12 ∗13·13 ∗13·14 ∗13·15 ∗13·191 ∗13·192 ∗13·193 ∗13·194 ∗13·196
+∗13·196,M3.pm13_196,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·101 ∗13·15
+∗13·196,M3.star13_196_sub,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗13·15
+∗13·196,M3.twelve,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·12 ∗13·13 ∗13·14 ∗13·15 ∗13·191 ∗13·192 ∗13·193 ∗13·194 ∗13·195
+∗13·21,M3.pm13_21,Research.M3.Star13Complete,proof,theorem,M3.RTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗12·1 ∗12·11 ∗13·01 ∗13·101 ∗13·15 ∗13·16
+∗13·21,M3.printed_21,Research.M3.HistoricalRoutes,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗13·12 ∗13·13 ∗13·14 ∗13·191 ∗13·192 ∗13·193 ∗13·194 ∗13·195 ∗13·196 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗13·21,M3.star13_21_sub,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·15 ∗13·16
+∗13·21,M3.twelve_two,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗12·1 ∗12·11 ∗13·01 ∗13·15 ∗13·16 ∗13·22
+∗13·22,M3.pm13_22,Research.M3.Star13Complete,proof,theorem,M3.RTrace,Classical.choice Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗12·1 ∗12·11 ∗13·01 ∗13·101 ∗13·15
+∗13·22,M3.printed_22,Research.M3.HistoricalRoutes,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗13·12 ∗13·13 ∗13·14 ∗13·191 ∗13·192 ∗13·193 ∗13·194 ∗13·195 ∗13·196 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗13·22,M3.star13_22_sub,Research.M3.Star13Sufficiency,proof,theorem,M3.RTrace,Classical.choice Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗13·15
+∗13·22,M3.twelve_two,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗12·1 ∗12·11 ∗13·01 ∗13·15 ∗13·21
+∗13·3,M3.six,Research.M3.HistoricalStar13,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗13·101 ∗13·15 ∗13·17 ∗13·18 ∗13·19
+∗13·3,M3.star13_3,Research.M3.Star13,proof,theorem,M3.RTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01
+∗14·01,M3.elim,Research.M3.Descriptions,definition,def,,none,,
+∗14·02,M3.elim,Research.M3.Descriptions,definition,def,,none,,
+∗14·03,M3.elim,Research.M3.Descriptions,definition,def,,none,,
+∗14·04,M3.elim,Research.M3.Descriptions,definition,def,,none,,
+∗14·1,M3.route_1,Research.M3.Star14Routes,printed route,theorem,M3.QTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·1,M3.star14_1,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·101,M3.route_1,Research.M3.Star14Routes,printed route,theorem,M3.QTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·101,M3.star14_1,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·11,M3.route_1,Research.M3.Star14Routes,printed route,theorem,M3.QTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·11,M3.star14_11,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·111,M3.p14_111,Research.M3.Star14PrintedPairs,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·112
+∗14·111,M3.star14_111,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·112,M3.p14_112,Research.M3.Star14PrintedPairs,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·112,M3.star14_112,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·113,M3.p14_113,Research.M3.Star14PrintedPairs,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·111 ∗14·112
+∗14·113,M3.star14_113,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·12,M3.route_12,Research.M3.Star14Routes,printed route,theorem,M3.HTrace M3.QTrace,Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·12,M3.star14_12,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·121,M3.route_121,Research.M3.Star14Routes,printed route,theorem,M3.QTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗13·01
+∗14·121,M3.star14_121,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·122,M3.p14_122,Research.M3.Star14Complete,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01
+∗14·122,M3.star14_122,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·123,M3.p14_123,Research.M3.Star14PrintedTwo,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗13·21 ∗13·22 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·123,M3.star14_123,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·124,M3.p14_124,Research.M3.Star14PrintedTwo,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·123
+∗14·124,M3.star14_124,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·13,M3.route_13,Research.M3.Star14Routes,printed route,theorem,M3.HTrace M3.QTrace,Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·13,M3.star14_13,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·131,M3.p14_131,Research.M3.Star14PrintedPairs,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·113 ∗14·13
+∗14·131,M3.p14_131',Research.M3.Star14PrintedPairs,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·112
+∗14·131,M3.star14_131,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·14,M3.p14_14,Research.M3.Star14PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·14,M3.star14_14,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·142,M3.p14_142,Research.M3.Star14PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·121
+∗14·142,M3.star14_142,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·144,M3.p14_144,Research.M3.Star14PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·121
+∗14·144,M3.star14_144,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·145,M3.p14_145,Research.M3.Star14PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·145,M3.star14_145,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·15,M3.p14_15,Research.M3.Star14Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗13·192 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·15,M3.star14_15,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·16,M3.p14_16,Research.M3.Star14Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗13·192 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·13 ∗14·15
+∗14·16,M3.star14_16,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·17,M3.lines17,Research.M3.Star14Complete,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·15
+∗14·17,M3.p14_17,Research.M3.Star14Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·15
+∗14·17,M3.printed_14_17,Research.M3.Star14Complete,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗12·1 ∗12·11 ∗13·01 ∗13·101 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·15
+∗14·17,M3.star14_17,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·171,M3.p14_171,Research.M3.Star14Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·15
+∗14·171,M3.printed_14_171,Research.M3.Star14Complete,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗12·1 ∗12·11 ∗13·01 ∗13·101 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·15
+∗14·171,M3.star14_171,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·18,M3.p14_18,Research.M3.Star14Complete,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·18,M3.star14_18,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·2,M3.p14_2,Research.M3.Star14Printed,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·2,M3.star14_2,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·201,M3.route_201,Research.M3.Star14Routes,printed route,theorem,M3.QTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·201,M3.star14_201,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·202,M3.p14_202,Research.M3.Star14Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·202,M3.star14_202,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·203,M3.p14_203,Research.M3.Star14Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·12 ∗14·201
+∗14·203,M3.star14_203,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·204,M3.p14_204,Research.M3.Star14Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·202
+∗14·204,M3.star14_204,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·205,M3.p14_205,Research.M3.Star14Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·202
+∗14·205,M3.star14_205,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·21,M3.route_21,Research.M3.Star14Routes,printed route,theorem,M3.QTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·21,M3.star14_21,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·22,M3.route_22,Research.M3.Star14Routes,printed route,theorem,M3.QTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·22,M3.star14_22,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·23,M3.p14_23,Research.M3.Star14Printed,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·21 ∗14·22
+∗14·23,M3.star14_23,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·24,M3.p14_24,Research.M3.Star14Printed,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·24,M3.star14_24,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·241,M3.p14_241,Research.M3.Star14Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·202 ∗14·203
+∗14·241,M3.star14_241,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·242,M3.p14_242,Research.M3.Star14Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·15 ∗14·202
+∗14·242,M3.star14_242,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·25,M3.p14_25,Research.M3.Star14PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·242
+∗14·25,M3.star14_25,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·26,M3.p14_26,Research.M3.Star14PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·242 ∗14·25
+∗14·26,M3.star14_26,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·27,M3.p14_27,Research.M3.Star14PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·202 ∗14·242
+∗14·27,M3.star14_27,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·271,M3.p14_271,Research.M3.Star14PrintedB,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·271,M3.star14_271,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·272,M3.p14_272,Research.M3.Star14PrintedB,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·272,M3.star14_272,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·28,M3.route_28,Research.M3.Star14Routes,printed route,theorem,M3.QTrace,Quot.sound propext,,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·28,M3.star14_28,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·3,M3.p14_3,Research.M3.Star14PrintedScope,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·242
+∗14·3,M3.star14_3,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·3,M3.star14_3_letter,Research.M3.PropositionVariables,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·3,M3.star14_3_mutual,Research.M3.Star14Necessity,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·3,M3.star14_3_put,Research.M3.PropositionVariables,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·31,M3.p14_31,Research.M3.Star14PrintedScope,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·242
+∗14·31,M3.star14_31,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·32,M3.p14_32,Research.M3.Star14PrintedScope,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·21 ∗14·242
+∗14·32,M3.scope_mutual,Research.M3.Star14Necessity,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·3
+∗14·32,M3.star14_32,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·33,M3.p14_33,Research.M3.Star14PrintedScope,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·242
+∗14·33,M3.star14_33,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·331,M3.p14_331,Research.M3.Star14PrintedScope,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·242
+∗14·331,M3.scope_mutual,Research.M3.Star14Necessity,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·3
+∗14·331,M3.star14_331,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·332,M3.p14_332,Research.M3.Star14PrintedScope,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·242
+∗14·332,M3.scope_mutual,Research.M3.Star14Necessity,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·3
+∗14·332,M3.star14_332,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·34,M3.p14_34,Research.M3.Star14PrintedScope,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗14·34,M3.star14_34,Research.M3.Star14,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗20·01,M3.cel,Research.M3.Classes,definition,def,,none,,
+∗20·01,M3.star20_01,Research.M3.Classes,definition,theorem,,none,,∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·02,M3.star20_02,Research.M3.Membership,definition,theorem,,none,,∗20·01 ∗21·08 ∗21·081
+∗20·03,M3.isCls,Research.M3.ClassTheorems,definition,def,,none,,
+∗20·07,M3.allC,Research.M3.Classes,definition,def,,none,,
+∗20·071,M3.exC,Research.M3.Classes,definition,def,,none,,
+∗20·072,M3.iotaC,Research.M3.Classes,definition,def,,none,,
+∗20·08,M3.cls2,Research.M3.Classes,definition,def,,none,,
+∗20·081,M3.cls2,Research.M3.Classes,definition,def,,none,,
+∗20·1,M3.g_1,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·1,M3.p20_1,Research.M3.Star20Printed,printed route,theorem,,none,,∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·11,M3.g_11,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·11,M3.p20_11,Research.M3.Star20Printed,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24
+∗20·111,M3.g_111,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·111,M3.p20_111,Research.M3.Star20Printed,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗21·08 ∗21·081
+∗20·112,M3.g_112,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·112,M3.p20_112,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·111 ∗21·08 ∗21·081
+∗20·12,M3.g_12,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·12,M3.p20_12,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·11 ∗21·08 ∗21·081
+∗20·13,M3.g_13,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·13,M3.p20_13,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01
+∗20·14,M3.g_14,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·14,M3.p20_14,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗13·01
+∗20·15,M3.g_15,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·15,M3.p20_15,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗20·13 ∗20·14
+∗20·151,M3.g_151,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·151,M3.p20_151,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·13 ∗21·08 ∗21·081
+∗20·16,M3.g_16,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·16,M3.p20_16,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·12 ∗21·08 ∗21·081
+∗20·17,M3.g_17,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·07 ∗21·08 ∗21·081
+∗20·17,M3.p20_17,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·16 ∗21·08 ∗21·081
+∗20·18,M3.g_18,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·18,M3.p20_18,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗20·11 ∗20·14
+∗20·19,M3.g_19,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·19,M3.p20_19,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗20·13 ∗20·18
+∗20·191,M3.g_191,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·191,M3.p20_191,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗20·18 ∗20·19 ∗20·71
+∗20·2,M3.g_2,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·2,M3.p20_2,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·11 ∗13·01 ∗20·15
+∗20·21,M3.g_21,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·21,M3.p20_21,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗20·15
+∗20·22,M3.g_22,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·22,M3.p20_22,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗20·13 ∗20·14
+∗20·23,M3.g_22,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·23,M3.p20_23,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗20·21 ∗20·22
+∗20·24,M3.g_22,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·24,M3.p20_24,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗20·21 ∗20·22
+∗20·25,M3.g_25,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·25,M3.p20_25,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·13 ∗20·21 ∗20·22 ∗20·23 ∗21·08 ∗21·081
+∗20·3,M3.m_3,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·3,M3.p20_3,Research.M3.Star20Printed,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24
+∗20·31,M3.m_31,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·15 ∗21·08 ∗21·081
+∗20·31,M3.p20_31,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·33 ∗21·08 ∗21·081
+∗20·32,M3.m_32,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·32,M3.p20_32,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·13 ∗21·08 ∗21·081
+∗20·33,M3.m_33,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·15 ∗21·08 ∗21·081
+∗20·33,M3.p20_33,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·15 ∗21·08 ∗21·081
+∗20·34,M3.p20_34,Research.M3.Star20Printed,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·3 ∗21·08 ∗21·081
+∗20·34,M3.star20_34,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·35,M3.p20_35,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·34 ∗21·08 ∗21·081
+∗20·35,M3.star20_35,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·4,M3.g_4,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·03 ∗20·08 ∗20·081 ∗21·08 ∗21·081
+∗20·4,M3.isCls_swap,Research.M3.Star20PrintedC,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·03 ∗20·1 ∗21·08 ∗21·081
+∗20·4,M3.p20_4,Research.M3.Star20PrintedC,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·03 ∗20·08 ∗20·081 ∗20·1 ∗20·11 ∗20·112 ∗20·7 ∗21·08 ∗21·081
+∗20·4,M3.up3,Research.M3.Star20PrintedC,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·08 ∗20·081 ∗20·1 ∗20·11 ∗20·112 ∗20·7 ∗21·08 ∗21·081
+∗20·41,M3.m_41,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·03 ∗20·08 ∗20·081 ∗20·151 ∗20·4 ∗21·08 ∗21·081
+∗20·41,M3.p20_41,Research.M3.Star20PrintedC,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗20·01 ∗20·03 ∗20·08 ∗20·081 ∗20·151 ∗20·4 ∗21·08 ∗21·081
+∗20·42,M3.m_32,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·42,M3.p20_32,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·13 ∗21·08 ∗21·081
+∗20·43,M3.m_31,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·15 ∗21·08 ∗21·081
+∗20·43,M3.p20_31,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·33 ∗21·08 ∗21·081
+∗20·5,M3.p20_5,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·3 ∗21·08 ∗21·081
+∗20·5,M3.star20_5,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·51,M3.p20_51,Research.M3.Star20PrintedC,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·17 ∗20·01 ∗20·3 ∗20·5 ∗21·08 ∗21·081
+∗20·51,M3.p20_51a,Research.M3.Star20PrintedC,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·3 ∗20·5 ∗21·08 ∗21·081
+∗20·51,M3.p20_51b,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·3 ∗20·5 ∗21·08 ∗21·081
+∗20·51,M3.star20_51,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·52,M3.p20_52,Research.M3.Star20PrintedC,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗14·204 ∗20·01 ∗20·51 ∗21·08 ∗21·081
+∗20·52,M3.p20_52a,Research.M3.Star20Audited,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·51 ∗21·08 ∗21·081
+∗20·52,M3.star20_52,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·53,M3.g_53,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·53,M3.p20_53,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·11 ∗20·13 ∗20·18 ∗21·08 ∗21·081
+∗20·54,M3.g_54,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·54,M3.p20_54,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·11 ∗20·13 ∗20·18 ∗21·08 ∗21·081
+∗20·55,M3.iota_line,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·15 ∗20·21 ∗20·54 ∗21·08 ∗21·081
+∗20·55,M3.m_55,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·072 ∗21·08 ∗21·081
+∗20·55,M3.p20_55,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·15 ∗20·21 ∗20·33 ∗20·54 ∗21·08 ∗21·081
+∗20·55,M3.p20_55',Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·072 ∗20·1 ∗20·15 ∗20·21 ∗20·54 ∗21·08 ∗21·081
+∗20·55,M3.p20_55a,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·11 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·33 ∗21·08 ∗21·081
+∗20·56,M3.m_56,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·072 ∗20·55 ∗21·08 ∗21·081
+∗20·56,M3.p14_21_class,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·56,M3.p20_56,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·55 ∗21·08 ∗21·081
+∗20·56,M3.p20_56',Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·072 ∗20·1 ∗20·55 ∗21·08 ∗21·081
+∗20·56,M3.p20_56_cited,Research.M3.Star20Audited,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·55 ∗21·08 ∗21·081
+∗20·57,M3.g_57,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·072 ∗21·08 ∗21·081
+∗20·57,M3.iota_line,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·15 ∗20·21 ∗20·54 ∗21·08 ∗21·081
+∗20·57,M3.p20_57,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·072 ∗20·1 ∗20·15 ∗20·21 ∗20·25 ∗20·54 ∗21·08 ∗21·081
+∗20·58,M3.g_58,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·58,M3.iota_line,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·15 ∗20·21 ∗20·54 ∗21·08 ∗21·081
+∗20·58,M3.p20_58,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·15 ∗20·21 ∗20·54 ∗21·08 ∗21·081
+∗20·59,M3.g_59,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·072 ∗21·08 ∗21·081
+∗20·59,M3.p20_59,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·072 ∗20·1 ∗21·08 ∗21·081
+∗20·59,M3.p20_59_lines,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗21·08 ∗21·081
+∗20·6,M3.g_6,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·071 ∗21·08 ∗21·081
+∗20·6,M3.p20_6,Research.M3.Star20Printed,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·61,M3.g_61,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·07 ∗21·08 ∗21·081
+∗20·61,M3.p20_61,Research.M3.Star20Printed,printed route,theorem,M3.QTrace,Quot.sound propext,,∗10·1 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗21·08 ∗21·081
+∗20·62,M3.g_62,Research.M3.ClassTheorems,printed route,theorem,M3.HTrace,Quot.sound propext,transfer,∗9·13 ∗10·11 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·07 ∗21·08 ∗21·081
+∗20·63,M3.g_63,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·07 ∗21·08 ∗21·081
+∗20·63,M3.p20_63,Research.M3.Star20PrintedB,printed route,theorem,M3.QTrace,Quot.sound propext,,∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·631,M3.g_631,Research.M3.ClassTheorems,printed route,theorem,,none,,∗21·08 ∗21·081
+∗20·632,M3.g_632,Research.M3.ClassTheorems,printed route,theorem,,none,,∗21·08 ∗21·081
+∗20·633,M3.cite11_07,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12
+∗20·633,M3.g_633,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗20·633,M3.p20_633,Research.M3.Star20PrintedE,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12
+∗20·633,M3.p20_633c,Research.M3.Star20PrintedE,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·64,M3.g_64,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·07 ∗21·08 ∗21·081
+∗20·64,M3.p20_64,Research.M3.Star20Printed,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·61 ∗21·08 ∗21·081
+∗20·7,M3.g_112,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·08 ∗21·081
+∗20·7,M3.p20_112,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·111 ∗21·08 ∗21·081
+∗20·701,M3.g_701,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·701,M3.p20_701,Research.M3.Star20PrintedE,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·111 ∗21·08 ∗21·081
+∗20·701,M3.p20_701_lines,Research.M3.Star20Audited,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·111 ∗21·08 ∗21·081
+∗20·701,M3.p20_701b,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·111 ∗21·08 ∗21·081
+∗20·702,M3.g_702,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·702,M3.p20_702,Research.M3.Star20PrintedE,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·111 ∗21·08 ∗21·081
+∗20·702,M3.p20_702_lines,Research.M3.Star20Audited,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·111 ∗21·08 ∗21·081
+∗20·702,M3.p20_702b,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗20·111 ∗21·08 ∗21·081
+∗20·703,M3.g_703,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·703,M3.p20_703,Research.M3.Star20PrintedE,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗21·08 ∗21·081
+∗20·703,M3.p20_703_1,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12
+∗20·703,M3.p20_703_1b,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24
+∗20·703,M3.p20_703_1c,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗21·08 ∗21·081
+∗20·703,M3.p20_703_2,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗21·08 ∗21·081
+∗20·703,M3.p20_703_3,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗21·08 ∗21·081
+∗20·703,M3.p20_703_3b,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗21·08 ∗21·081
+∗20·703,M3.p20_703_lines,Research.M3.Star20Audited,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·1 ∗21·08 ∗21·081
+∗20·703,M3.p20_703a,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24
+∗20·703,M3.p20_703b,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24
+∗20·703,M3.p20_703c,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24
+∗20·71,M3.g_19,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·71,M3.p20_19,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗20·13 ∗20·18
+∗20·8,M3.p20_8,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·11 ∗10·12 ∗13·01 ∗20·13
+∗20·8,M3.star20_8,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗20·81,M3.p20_81,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·24 ∗20·8
+∗20·81,M3.star20_81,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·01,M3.cel,Research.M3.Classes,definition,def,,none,,
+∗21·01,M3.star21_01,Research.M3.Classes,definition,theorem,,none,,∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·02,M3.star21_02,Research.M3.Membership,definition,theorem,,none,,∗21·01 ∗21·08 ∗21·081
+∗21·03,M3.isCls,Research.M3.ClassTheorems,definition,def,,none,,
+∗21·07,M3.allC,Research.M3.Classes,definition,def,,none,,
+∗21·071,M3.exC,Research.M3.Classes,definition,def,,none,,
+∗21·072,M3.iotaC,Research.M3.Classes,definition,def,,none,,
+∗21·08,M3.CF.cls,Research.M3.Classes,definition,constructor,,none,,
+∗21·081,M3.CF.cls,Research.M3.Classes,definition,constructor,,none,,
+∗21·082,M3.cls2,Research.M3.Classes,definition,def,,none,,
+∗21·083,M3.cls2,Research.M3.Classes,definition,def,,none,,
+∗21·1,M3.g_1,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·1,M3.p20_1,Research.M3.Star20Printed,printed route,theorem,,none,,∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·11,M3.g_11,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·11,M3.p20_11,Research.M3.Star20Printed,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24
+∗21·111,M3.g_111,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·111,M3.p20_111,Research.M3.Star20Printed,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1
+∗21·112,M3.g_112,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·112,M3.p20_112,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·111
+∗21·12,M3.g_12,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·12,M3.p20_12,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·11
+∗21·13,M3.g_13,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·13,M3.p20_13,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01
+∗21·14,M3.g_14,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·14,M3.p20_14,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗13·01
+∗21·15,M3.g_15,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·15,M3.p20_15,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗21·13 ∗21·14
+∗21·151,M3.g_151,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·151,M3.p20_151,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·13
+∗21·16,M3.g_16,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·16,M3.p20_16,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·12
+∗21·17,M3.g_17,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·07 ∗21·08 ∗21·081
+∗21·17,M3.p20_17,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·16
+∗21·18,M3.g_18,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·18,M3.p20_18,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗21·11 ∗21·14
+∗21·19,M3.g_19,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·19,M3.p20_19,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗21·13 ∗21·18
+∗21·191,M3.g_191,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·191,M3.p20_191,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗21·18 ∗21·19 ∗21·71
+∗21·2,M3.g_2,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·2,M3.p20_2,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·11 ∗13·01 ∗21·15
+∗21·21,M3.g_21,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·21,M3.p20_21,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗21·15
+∗21·22,M3.g_22,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·22,M3.p20_22,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗21·13 ∗21·14
+∗21·23,M3.g_22,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·23,M3.p20_23,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗21·21 ∗21·22
+∗21·24,M3.g_22,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·24,M3.p20_24,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗21·21 ∗21·22
+∗21·3,M3.m_3,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·3,M3.p21_3,Research.M3.Star20Printed,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24
+∗21·31,M3.m_31,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·15
+∗21·31,M3.p20_31,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·33
+∗21·32,M3.m_32,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·32,M3.p20_32,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·13
+∗21·33,M3.m_33,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·15
+∗21·33,M3.p20_33,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·15
+∗21·4,M3.g_4,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·03 ∗21·08 ∗21·081 ∗21·082 ∗21·083
+∗21·4,M3.isCls_swap,Research.M3.Star20PrintedC,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·03 ∗21·08 ∗21·081 ∗21·1
+∗21·4,M3.p20_4,Research.M3.Star20PrintedC,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·03 ∗21·08 ∗21·081 ∗21·082 ∗21·083 ∗21·1 ∗21·11 ∗21·112 ∗21·7
+∗21·4,M3.up3,Research.M3.Star20PrintedC,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·082 ∗21·083 ∗21·1 ∗21·11 ∗21·112 ∗21·7
+∗21·41,M3.m_41,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·03 ∗21·08 ∗21·081 ∗21·082 ∗21·083 ∗21·151 ∗21·4
+∗21·41,M3.p20_41,Research.M3.Star20PrintedC,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗21·01 ∗21·03 ∗21·08 ∗21·081 ∗21·082 ∗21·083 ∗21·151 ∗21·4
+∗21·42,M3.m_32,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·42,M3.p20_32,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·13
+∗21·43,M3.m_31,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·15
+∗21·43,M3.p20_31,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·33
+∗21·53,M3.g_53,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·53,M3.p20_53,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·11 ∗21·13 ∗21·18
+∗21·54,M3.g_54,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·54,M3.p20_54,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·11 ∗21·13 ∗21·18
+∗21·55,M3.iota_line,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·15 ∗21·21 ∗21·54
+∗21·55,M3.m_55,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·072 ∗21·08 ∗21·081
+∗21·55,M3.p20_55,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·15 ∗21·21 ∗21·33 ∗21·54
+∗21·55,M3.p20_55',Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·072 ∗21·08 ∗21·081 ∗21·1 ∗21·15 ∗21·21 ∗21·54
+∗21·55,M3.p20_55a,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·11 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·33
+∗21·56,M3.m_56,Research.M3.Membership,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·072 ∗21·08 ∗21·081 ∗21·55
+∗21·56,M3.p14_21_class,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·56,M3.p20_56,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·55
+∗21·56,M3.p20_56',Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·072 ∗21·08 ∗21·081 ∗21·1 ∗21·55
+∗21·56,M3.p20_56_cited,Research.M3.Star20Audited,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·55
+∗21·57,M3.g_57,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·072 ∗21·08 ∗21·081
+∗21·57,M3.iota_line,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·15 ∗21·21 ∗21·54
+∗21·57,M3.p20_57,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·25 ∗21·01 ∗21·072 ∗21·08 ∗21·081 ∗21·1 ∗21·15 ∗21·21 ∗21·54
+∗21·58,M3.g_58,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·58,M3.iota_line,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·15 ∗21·21 ∗21·54
+∗21·58,M3.p20_58,Research.M3.Star20PrintedD,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·15 ∗21·21 ∗21·54
+∗21·6,M3.g_6,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·071 ∗21·08 ∗21·081
+∗21·6,M3.p20_6,Research.M3.Star20Printed,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·61,M3.g_61,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·07 ∗21·08 ∗21·081
+∗21·61,M3.p20_61,Research.M3.Star20Printed,printed route,theorem,M3.QTrace,Quot.sound propext,,∗10·1 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1
+∗21·62,M3.g_62,Research.M3.ClassTheorems,printed route,theorem,M3.HTrace,Quot.sound propext,transfer,∗9·13 ∗10·11 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·07 ∗21·08 ∗21·081
+∗21·63,M3.g_63,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·07 ∗21·08 ∗21·081
+∗21·63,M3.p20_63,Research.M3.Star20PrintedB,printed route,theorem,M3.QTrace,Quot.sound propext,,∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·631,M3.g_631,Research.M3.ClassTheorems,printed route,theorem,,none,,∗21·08 ∗21·081
+∗21·632,M3.g_632,Research.M3.ClassTheorems,printed route,theorem,,none,,∗21·08 ∗21·081
+∗21·633,M3.cite11_07,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12
+∗21·633,M3.g_633,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04
+∗21·633,M3.p20_633,Research.M3.Star20PrintedE,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12
+∗21·633,M3.p20_633c,Research.M3.Star20PrintedE,printed route,theorem,M3.HTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·64,M3.g_64,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·07 ∗21·08 ∗21·081
+∗21·64,M3.p20_64,Research.M3.Star20Printed,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·61
+∗21·7,M3.g_112,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081
+∗21·7,M3.p20_112,Research.M3.Star20PrintedB,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·111
+∗21·701,M3.g_701,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·701,M3.p20_701,Research.M3.Star20PrintedE,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·111
+∗21·701,M3.p20_701_lines,Research.M3.Star20Audited,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·111
+∗21·701,M3.p20_701b,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·111
+∗21·702,M3.g_702,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·702,M3.p20_702,Research.M3.Star20PrintedE,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·111
+∗21·702,M3.p20_702_lines,Research.M3.Star20Audited,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·111
+∗21·702,M3.p20_702b,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·111
+∗21·703,M3.g_703,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·703,M3.p20_703,Research.M3.Star20PrintedE,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1
+∗21·703,M3.p20_703_1,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12
+∗21·703,M3.p20_703_1b,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24
+∗21·703,M3.p20_703_1c,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1
+∗21·703,M3.p20_703_2,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1
+∗21·703,M3.p20_703_3,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1
+∗21·703,M3.p20_703_3b,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1
+∗21·703,M3.p20_703_lines,Research.M3.Star20Audited,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1
+∗21·703,M3.p20_703a,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24
+∗21·703,M3.p20_703b,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24
+∗21·703,M3.p20_703c,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24
+∗21·704,M3.g_703,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·704,M3.p20_703,Research.M3.Star20PrintedE,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗9·12 ∗21·01 ∗21·08 ∗21·081 ∗21·703
+∗21·704,M3.p20_703_1,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12
+∗21·704,M3.p20_703_1b,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗1·1 ∗1·11 ∗9·12 ∗9·13 ∗10·11 ∗10·12 ∗21·703
+∗21·704,M3.p20_703_1c,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1
+∗21·704,M3.p20_703_2,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·703
+∗21·704,M3.p20_703_3b,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·703
+∗21·704,M3.p20_703_lines,Research.M3.Star20Audited,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·703
+∗21·704,M3.p20_703b,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24
+∗21·705,M3.g_703,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·705,M3.p20_703,Research.M3.Star20PrintedE,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗9·12 ∗21·01 ∗21·08 ∗21·081 ∗21·703
+∗21·705,M3.p20_703_1,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12
+∗21·705,M3.p20_703_1b,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗1·1 ∗1·11 ∗9·12 ∗9·13 ∗10·11 ∗10·12 ∗21·703
+∗21·705,M3.p20_703_1c,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1
+∗21·705,M3.p20_703_2,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·703
+∗21·705,M3.p20_703_3b,Research.M3.Star20Audited,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·703
+∗21·705,M3.p20_703_lines,Research.M3.Star20Audited,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·01 ∗21·08 ∗21·081 ∗21·1 ∗21·703
+∗21·705,M3.p20_703b,Research.M3.Star20PrintedE,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·11 ∗10·12 ∗10·24
+∗21·71,M3.g_19,Research.M3.ClassTheorems,proof,theorem,M3.HTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗21·08 ∗21·081
+∗21·71,M3.p20_19,Research.M3.Star20Printed,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗21·13 ∗21·18
