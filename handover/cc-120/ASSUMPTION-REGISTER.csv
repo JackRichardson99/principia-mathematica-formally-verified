@@ -8,14 +8,14 @@ A06,"∗12·11, two arguments",Explicitly printed primitive,∗12·11,p. 174,exp
 A07,matrix or predicative function,Explicitly printed primitive,∗12,"p. 172 ""is a primitive idea""",explicit,Matrix; Predicative,"a primitive idea, not a definition; our predicate is a model of it"
 A08,identity ∗13·01,Explicitly printed definition,∗13·01,pp. 176-177,explicit,identT,the bound function is predicative
 A09,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",Explicitly printed definition,∗14,pp. 182-184,explicit,elim; DF,
-A10,classes ∗20·01 to ∗20·081,Explicitly printed definition,∗20,pp. 197-199,explicit,see CLASSES.md,
-A11,relations ∗21·01 to ∗21·083,Explicitly printed definition,∗21,pp. 211-213,explicit,see CLASSES.md,
+A10,classes ∗20·01 to ∗20·081,Explicitly printed definition,∗20,pp. 197-199,explicit,celim; star20_01; star20_02; allC; exC; iotaC; cls2,∗20·04·05·06 are not used; see CLASSES.md
+A11,relations ∗21·01 to ∗21·083,Explicitly printed definition,∗21,pp. 211-213,explicit,celim; star21_01; star21_02; allC; exC; iotaC; cls2,see CLASSES.md
 A12,the exclamation mark shows that a function is predicative,Explicitly stated convention,∗12,p. 172,explicit,Predicative,
 A13,only predicative functions are apparent variables,Explicitly stated convention,∗12,p. 173,explicit,PBound,speaks of the bound function
 A14,no axiom of reducibility for three or more arguments,Explicitly stated convention,∗12,"p. 174 ""not made in this work""",explicit,"Hist, list ks",
 A15,types are relative; systematic ambiguity,Explicitly stated convention,∗12,p. 172,explicit,schemata over types,represented by one instance for each choice of types
 A16,scope of a description is the smallest proposition unless marked,Explicitly stated convention,∗14,p. 181,explicit,elim,
-A17,scope of class symbols likewise,Explicitly stated convention,∗20,p. 197,explicit,see CLASSES.md,
+A17,scope of class symbols likewise,Explicitly stated convention,∗20,p. 197,explicit,CF.cls; class_scope_matters,"scope is written out, not left to convention; it matters although existence is always met"
 A18,a proved proposition may be used at an expression in place of a function letter,Implicit historical practice,∗9-∗21,"∗13·101, ∗14·17 step (4), ∗20·3",implicit,rapply,PM has no printed rule of substitution for functions
 A19,"∗12·1 used at expressions, not only at letters",Implicit historical practice,∗12·1,"∗14·17 step (4), p. 188, confirmed by Codex on the page image",implicit,ERed,provisionally authorized for ∗20 and ∗21
 A20,a function exists for each expression of lowest order,Implicit historical practice,∗12,p. 172: predicative when a matrix,implicit,HMat,nowhere stated as a principle
