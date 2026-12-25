@@ -509,3 +509,10 @@ stacked on PR #186. Files in `handover/cc-124/`; start with `CC-124-HANDOVER.md`
 derivable in `Trace` at elementary matrices, and ∗9·2 to ∗9·521 except ∗9·3 and ∗9·31 at
 quantified φ, ψ. `XTrace` against `GTrace` is still open: it is equivalent to proof by cases
 on an elementary proposition in `XTrace`. `scripts/check_cc012.py` now covers 2529 declarations.
+
+## CC-136, CC-137 (25 Dec, seventh instruction)
+
+Provisional, pending review by Codex; draft only, on `claude/m2-cases-cc136`, stacked on
+PR #188. Files in `handover/cc-137/`. `XTrace` against `GTrace` is still open, with two more
+equivalents. In `Trace`, ∗1·4 holds with p and q both quantified, one quantifier each.
+`scripts/check_cc012.py` now covers 2547 declarations.
