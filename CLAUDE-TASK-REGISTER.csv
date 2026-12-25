@@ -308,3 +308,7 @@ CC-117,XVI,M2 questions,∗1·2 in XTrace at ∀…∃… formulas; TTrace conse
 CC-118,XVI,Literature,Holmes draft read,partial,claude/historical-classes-cc091,handover/cc-120/LITERATURE-COMPARISON.md,"Church, Landini, Mares, Peressini, Klement in full",
 CC-119,XVI,Contribution memorandum,Private; not in the repository,drafted,claude/historical-classes-cc091,held privately,Review,
 CC-120,XVI,Review package,,drafted,claude/historical-classes-cc091,handover/cc-120/CC-120-HANDOVER.md,Review,
+CC-121,XVI,Rules for Trace,Tautologies at elementary formulas; prefixes,drafted,claude/project-thread-3xl266,TraceRules.lean,Review,
+CC-122,XVI,∗9·31 in Trace,Derived at every elementary matrix,drafted,claude/project-thread-3xl266,Trace931.lean,Review; the reading of ∗9·1 at quantified matrices,
+CC-123,XVI,∗9·2 to ∗9·521 in Trace,"Quantified φ, ψ; elementary p, q, r",drafted,claude/project-thread-3xl266,TraceQuantified.lean,"Quantified p, q, r",
+CC-124,XVI,XTrace against GTrace,Equivalent to proof by cases on an elementary proposition,partial,claude/project-thread-3xl266,CaseRule.lean; handover/cc-124/OPEN-AND-FAILED.md,Whether XTrace has Cases,

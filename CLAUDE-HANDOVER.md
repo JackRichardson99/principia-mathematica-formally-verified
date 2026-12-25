@@ -501,3 +501,11 @@ conservative. The printed demonstrations of ∗14 are followed for all 47 propos
 them in part. ∗20 and ∗21 are proved with classes and relations as incomplete symbols and no
 new primitive; 25 of their printed routes are not reconstructed. `XTrace` against `GTrace`
 is still open, but narrower. `scripts/check_cc012.py` now covers 2398 declarations.
+
+## CC-121 to CC-124 (25 Dec, continuing CC-117)
+
+All provisional, pending review by Codex; draft only, on `claude/project-thread-3xl266`,
+stacked on PR #186. Files in `handover/cc-124/`; start with `CC-124-HANDOVER.md`. ∗9·31 is
+derivable in `Trace` at elementary matrices, and ∗9·2 to ∗9·521 except ∗9·3 and ∗9·31 at
+quantified φ, ψ. `XTrace` against `GTrace` is still open: it is equivalent to proof by cases
+on an elementary proposition in `XTrace`. `scripts/check_cc012.py` now covers 2529 declarations.
