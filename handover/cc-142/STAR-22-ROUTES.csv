@@ -1,0 +1,31 @@
+number,page,basis,class,class_before,printed_citations,tacit_steps,emendations,uncited,inherits,lean_route,lean_other_proof,reason,premisses_on_route,premisses_enough
+∗22·1,220,references,EXACT,,∗4·2 ∗22·01,T1; T2,,,,p22_1,,both sides are one formula by ∗22·01,none,none
+∗22·2,220,references,EXACT,,∗20·2 ∗22·02,T2,,,∗20·2 not audited,p22_2,,∗20·2 at the function of ∗22·02,∗12·1 at x∈α . x∈β; Leib,"Leib, with BoolAt"
+∗22·3,220,references,EXACT,,∗20·2 ∗22·03,T2,,,∗20·2 not audited,p22_3,,∗20·2 at the function of ∗22·03,∗12·1 at x∈α ∨ x∈β; Leib,"Leib, with BoolAt"
+∗22·31,220,references,EXACT,,∗20·2 ∗22·04,T2,,,∗20·2 not audited,p22_31,,∗20·2 at the function of ∗22·04,∗12·1 at x∼∈α; Leib,"Leib, with BoolAt"
+∗22·32,220,references,PARTIAL,,∗20·2 ∗22·05 ∗22·2 ∗20·32,T1; T2; T3 ∗10·27,,∗20·3; ∗20·15 (∗20·13),∗20·3 not audited,p22_32,,"the references give x̂(x∈α . x∈−β); x∼∈β for x∈−β under the circumflex is not among them. ∗20·32 is not used, for it does not do this step",∗12·1 at x∼∈β and x∈α . x∈−β,"none, with BoolAt"
+∗22·33,220,references,EXACT,,∗20·3 ∗22·2,T2 (rule 8),,,∗20·3 not audited,p22_33,s22_33,"∗22·2 has one formula on both sides here, checked by `rfl` in Star22.lean; so ∗22·02 serves for it. A fact about the no-class reading, not about PM",∗12·1 at x∈α . x∈β,"none, with BoolAt"
+∗22·34,220,references,EXACT,,∗20·3 ∗22·3,T2 (rule 8),,,∗20·3 not audited,p22_34,s22_34,"as for ∗22·33, with ∗22·3",∗12·1 at x∈α ∨ x∈β,"none, with BoolAt"
+∗22·35,220,references,EXACT,,∗20·3 ∗22·31,T2 (rule 8),,,∗20·3 not audited,p22_35,s22_35,"as for ∗22·33, with ∗22·31",∗12·1 at x∼∈α,"none, with BoolAt"
+∗22·351,220,lines,EXACT,,∗22·35 ∗5·19 ∗10·11 ∗10·251 ∗20·43 Transp,T1; T3 ∗10·27,,,∗22·35 EXACT; ∗20·43 not audited,p22_351,,"three theorems for the printed lines. The first two printed lines differ only by ""(x)"" and are one theorem",∗12·1 at α and x∼∈α; Leib,not studied
+∗22·36,220,references,EXACT,,∗20·41,T2,,,"∗20·41 EXACT, from ∗20·4 PARTIAL",p22_36,,∗20·41 at the function of ∗22·02,∗12·1 at x∈α . x∈β; ∗12·1 at (∃φ).α=ẑ(φ!z),"the second, with BoolAt"
+∗22·37,220,references,EXACT,,∗20·41,T2,,,"∗20·41 EXACT, from ∗20·4 PARTIAL",p22_37,,∗20·41 at the function of ∗22·03,∗12·1 at x∈α ∨ x∈β; ∗12·1 at (∃φ).α=ẑ(φ!z),"the second, with BoolAt"
+∗22·38,220,references,EXACT,,∗20·41,T2,,,"∗20·41 EXACT, from ∗20·4 PARTIAL",p22_38,,∗20·41 at the function of ∗22·04,∗12·1 at x∼∈α; ∗12·1 at (∃φ).α=ẑ(φ!z),"the second, with BoolAt"
+∗22·39,220,lines,EXACT,,∗22·33 ∗20·3 ∗20·33,T1; T3 ∗10·11·27,,,∗22·33 EXACT; ∗20·3 ∗20·33 not audited,p22_39,,"each printed line is a theorem. ∗10·11, between (1) and ∗20·33, is not cited: the class turns on T3","∗12·1 at φ, ψ and x∈α . x∈β; Leib",not studied
+∗22·391,220,as in,EXACT-ANALOGUE,,Similar proof,T1; T3 ∗10·11·27,,,∗22·34 EXACT; ∗20·3 ∗20·33 not audited,p22_391,,"""Similar proof"": the lines of ∗22·39 with ∗22·34. Turns on T3 as ∗22·39 does","∗12·1 at φ, ψ and x∈α ∨ x∈β; Leib",not studied
+∗22·392,220,as in,EXACT-ANALOGUE,,Similar proof,T1; T3 ∗10·11·27,,,∗22·35 EXACT; ∗20·3 ∗20·33 not audited,p22_392,,"""Similar proof"": the lines of ∗22·39 with ∗22·35. Turns on T3 as ∗22·39 does",∗12·1 at φ and x∼∈α; Leib,not studied
+∗22·4,220,lines,EXACT,,∗22·1 ∗4·38 ∗10·22,T1; T2,,,∗22·1 EXACT,p22_4 p22_4_lines,,"three printed lines; ∗22·1 and ∗4·38 say little here, both sides being one formula",none,none
+∗22·41,220,references,EXACT,,∗22·4 ∗20·43,T1,,,∗22·4 EXACT; ∗20·43 not audited,p22_41,,the two references and detachment,"∗12·1 at α, β; Leib",not studied
+∗22·42,221,references,EXACT,,Id ∗10·11,T1,,,,p22_42,,Id under (x),none,none
+∗22·43,221,references,PARTIAL,,∗3·26 ∗10·11,T1; T3 ∗10·271,,∗22·33,∗22·33 EXACT,p22_43,s22_43,"∗3·26 is about x∈α . x∈β; to have x∈α∩β wants ∗22·33. The notice that this will be left out comes later (p. 221), so T4 does not reach it. Lean adds it by ∗10·413",∗12·1 at x∈α . x∈β,"none, with BoolAt"
+∗22·44,221,references,EXACT,,∗10·3,T2,,,,p22_44,,∗10·3 itself,none,none
+∗22·441,221,references,EXACT,,∗10·1 Imp,T1; T2,,,,p22_441,p23_441,"∗10·1 at the name x, then Imp",none,none
+∗22·45,221,lines,EXACT,,∗22·1 ∗10·29 ∗22·33 ∗10·413,T1; T2; T3,,,∗22·1 ∗22·33 EXACT,p22_45,,"three printed lines, three theorems",∗12·1 at x∈β . x∈γ,"none, with BoolAt"
+∗22·46,221,references,EXACT,,∗22·441 Perm,T1,,,∗22·441 EXACT,p22_46,p23_46,∗22·441 and Perm,none,none
+∗22·47,221,references,EXACT,,∗22·43 ∗22·44,T1,,,∗22·43 PARTIAL; ∗22·44 EXACT,p22_47,,"the two references, at α∩β, α, γ",∗12·1 at x∈α . x∈β,"none, with BoolAt"
+∗22·48,221,references,PARTIAL,,∗10·31,T1,,∗22·33; ∗10·413,∗22·33 EXACT,p22_48,s22_48,"∗10·31 is about products of propositions; to have α∩γ and β∩γ wants ∗22·33 and ∗10·413, as PM cite them for ∗22·45",∗12·1 at x∈α . x∈γ and x∈β . x∈γ,"none, with BoolAt"
+∗22·481,221,lines,EXACT,,∗22·41 ∗22·48,T1,,,∗22·41 EXACT; ∗22·48 PARTIAL,p22_481,,"three printed lines, three theorems; ∗22·48 twice, once with α and β exchanged","∗12·1 at α, β, x∈α . x∈γ, x∈β . x∈γ; Leib",not studied
+∗22·49,221,references,PARTIAL,,∗10·39,T1,,∗22·33; ∗10·413,∗22·33 EXACT,p22_49,s22_49,"as ∗22·48, with ∗10·39",∗12·1 at x∈α . x∈γ and x∈β . x∈δ,"none, with BoolAt"
+∗22·5,221,lines,EXACT,,∗22·33 ∗4·24 ∗10·11 ∗20·43,T1; T3 ∗10·27,,,∗22·33 EXACT; ∗20·43 not audited,p22_5a p22_5,s22_5_iff,line (1) and the conclusion are two theorems,∗12·1 at α and x∈α . x∈α; Leib,"exactly ∗12·1 at α, given BoolAt and Leib"
+∗22·51,221,references,EXACT,,∗22·33 ∗4·3 ∗10·11 ∗20·43,T1; T3 ∗10·27,,,∗22·33 EXACT; ∗20·43 not audited,p22_51,s22_51,the four references in order; ∗22·33 twice,∗12·1 at x∈α . x∈β and x∈β . x∈α; Leib,"Leib, with BoolAt"
+∗22·52,221,references,EXACT,,∗22·33 ∗4·32 ∗10·11 ∗20·43,T1; T3 ∗10·27,,,∗22·33 EXACT; ∗20·43 not audited,p22_52,s22_52,the four references in order; ∗22·33 four times,∗12·1 at the four products; Leib,"Leib, with BoolAt"

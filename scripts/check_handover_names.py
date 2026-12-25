@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check that every Lean name cited in handover/cc-065, cc-090, cc-120 and cc-116 exists in the sources.
+"""Check that every Lean name cited in handover/cc-065, cc-090, cc-120, cc-116 and cc-142 exists in the sources.
 
 A citation is a word in backquotes in a Markdown file there, or a word with an
 underscore in a column of a CSV table there whose name begins with `lean`. File names, commit hashes and WORDS are left out. Says nothing about whether the prose describes the theorem rightly.
@@ -7,7 +7,7 @@ underscore in a column of a CSV table there whose name begins with `lean`. File 
 import csv, glob, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DIRS = [os.path.join(ROOT, "handover", d) for d in ("cc-065", "cc-090", "cc-120", "cc-116")]
+DIRS = [os.path.join(ROOT, "handover", d) for d in ("cc-065", "cc-090", "cc-120", "cc-116", "cc-142")]
 NAME = re.compile(r"[A-Za-z][\w'.]*")
 # keywords, Lean's own axioms, a file, the variable for a set of axioms, values of
 # `CompMode` and `RedMode`, a column of a table, words of Lean and Coq
