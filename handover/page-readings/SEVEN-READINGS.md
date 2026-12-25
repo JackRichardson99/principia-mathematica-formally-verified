@@ -32,8 +32,20 @@ None remains uncertain as to what is printed.
 * **Lean.** No statement or proof changes. The comment on `p14_131'` said that the page has "∗13·6"; it is corrected.
 * **∗14·32.** The main sign is ≡. The citations give ⊃ only, so the route stays "in part".
 * **∗14·111.** The statement and the line before the last have x = b; hence the reconstruction.
-* **∗21·111, ∗21·702.** The reconstructions are editorial. They follow the transcription of ∗20·111 and ∗20·702,
-  which were not checked on the page.
+* **∗21·111, ∗21·702.** The reconstructions are editorial. They follow ∗20·111 and ∗20·702, now checked on
+  the page: p. 200 (leaf 222) has f(φ!ẑ) .≡. g(φ!ẑ), and p. 208 (leaf 230) has f{x, ẑ(φ!z)} .≡. g!{x, ẑ(φ!z)}.
+
+## Added: ∗20·703, p. 208 (leaf 230)
+
+Two lines of the demonstration, asked about from the work on the printed routes of ∗20 and ∗21. Read at 1280 and
+1920 pixels' width.
+
+| Line | Transcription | Printed page (diplomatic) | Result |
+|---|---|---|---|
+| (2) | ⊃ : f{ẑ(φ!z), ẑ(ψ!z)} .≡ . g!{φ!ẑ, ψ!ẑ}, with φ, ψ under ≡ | the same: **g!{φ!ẑ, ψ!ẑ}** | transcription confirmed |
+| before (2) | (∃χ, θ) … ≡ … (∃χ, θ) …, with φ, ψ under ≡ | the same | transcription confirmed |
+
+Line (3) and the proposition have g!{ẑ(φ!z), ẑ(ψ!z)}. Reading that in line (2) is a reconstruction, not the print.
 
 ## Entries of `cc-120` to be read with this page
 
