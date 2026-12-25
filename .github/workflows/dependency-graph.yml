@@ -1,7 +1,7 @@
 name: Dependency graph
 on:
   push:
-    paths: ["Research/Dependencies/graph/**", "Tests/test_dependency_graph.py", ".github/workflows/dependency-graph.yml"]
+    paths: ["Research/Dependencies/graph/**", "Tests/test_dependency_graph.py", "handover/cc-145/**", "scripts/round_inventory.py", ".github/workflows/dependency-graph.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -25,3 +25,5 @@ jobs:
         run: python3 Research/Dependencies/graph/assemble.py "$RUNNER_TEMP/tree"
       - name: The committed graph is the one that Lean gives
         run: python3 Research/Dependencies/graph/build_graph.py --root "$RUNNER_TEMP/tree" --raw "$RUNNER_TEMP/tree/raw.txt" --check
+      - name: The inventories of the handover are what the commits say (CC-145)
+        run: python3 scripts/round_inventory.py --check
