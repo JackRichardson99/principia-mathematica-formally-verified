@@ -463,6 +463,7 @@ def readings(root):
 # statement of the Lean theorem it names must say the same.
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
+CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22]
 RESTRICTED = "handover/cc-135/STAR-9-10-11-DEPENDENCIES.csv"
 VERDICTS = {  # words of the table -> (verdict, what the statement must mention, what it must not)
     "no": ("in Hist", {"Hist"}, {"Not", "Stage", "HistX"}),
@@ -476,21 +477,61 @@ def says(L, d):
     return {k if isinstance(k, str) else k[0].split(".")[-1] for k in L.info[d]["ty"]} & {"Not", "Hist", "Stage", "HistX"}
 
 
-def printed_routes(rows):
-    """number -> which of OUTSIDE its printed proof goes back to, itself included.
-    Second demonstrations are left out: in ∗10 they belong to the alternative method. So are names such as *Syll*."""
+# Weakest first: the precedence of CC-126, which Jack and Codex approved.
+PRECEDENCE = ["UNRESOLVED", "ALTERNATIVE", "PARTIAL", "RECONSTRUCTED", "EXACT-ANALOGUE", "EXACT"]
+
+
+def class_rows(root):
+    """number -> what the class tables say of its route. A later table replaces an earlier one.
+    Tables older than the approved standard have one class, "class", which was local."""
+    out = {}
+    for path in CLASS_TABLES:
+        for r in table(root, path):
+            local = r.get("local_class") or r.get("class")
+            if local not in PRECEDENCE or (r.get("inherited_class") or local) not in PRECEDENCE:
+                sys.exit(f"{path}: {r['number']} has no class of CC-126")
+            out[num(r["number"])] = dict(
+                local=local, inherited=r.get("inherited_class") or "", basis=r["basis"], standard=r.get("standard") or "as proposed",
+                discharged={num(x) for x in cited_numbers(r.get("discharged_by_definition") or "")})
+    return out
+
+
+def inheritance(rows, local):
+    """number -> (weakest local class behind it, who has it, numbers behind it with no class).
+    Follows the numbers cited in first demonstrations and definitions, all the way back. A number
+    without a class is reported and never counts as one."""
+    g = cited_by(rows)
+    out = {}
+    for n in local:
+        behind = back(g, n) - {n}
+        have = [m for m in behind if m in local]
+        low = min((PRECEDENCE.index(local[m]) for m in have), default=None)
+        out[n] = ("" if low is None else PRECEDENCE[low], [m for m in have if PRECEDENCE.index(local[m]) == low], [m for m in behind if m not in local])
+    return out
+
+
+def cited_by(rows):
+    """Second demonstrations are left out: in ∗10 they belong to the alternative method. So are names such as *Syll*."""
     g = defaultdict(set)
     for r in rows:
         if r["place"] in ("demonstration", "definition") and "." in r["citation"]:
             g[r["entry"]].add(r["citation"])
-    def back(n):
-        seen, todo = {n}, [n]
-        while todo:
-            new = g[todo.pop()] - seen
-            seen |= new
-            todo += new
-        return seen & set(OUTSIDE)
-    return {n: back(n) for n in list(g)}
+    return g
+
+
+def back(g, n):
+    seen, todo = {n}, [n]
+    while todo:
+        new = g.get(todo.pop(), set()) - seen
+        seen |= new
+        todo += new
+    return seen
+
+
+def printed_routes(rows):
+    """number -> which of OUTSIDE its printed proof goes back to, itself included."""
+    g = cited_by(rows)
+    return {n: back(g, n) & set(OUTSIDE) for n in g}
 
 
 def strength(root, L, reached):
@@ -615,6 +656,7 @@ def build(root, raw):
     def world(d):  # M2 and M3 are separate object languages; a theorem of one is no premiss in the other
         return d[1].split(".")[1] if d[1].startswith("Research.") else "Section A"
 
+    judged = class_rows(root)
     cites, status = [r for r in table(HERE, "printed-citations.csv")], []
     for r in cites:
         n, c = r["entry"], r["citation"]
@@ -633,6 +675,8 @@ def build(root, raw):
             s = "used on the printed route"
         elif got:
             s = "used in a proof"
+        elif n in judged and judged[n]["discharged"] & set(members):
+            s = "discharged by definition (T2), not used"
         elif stated[n] & set(members):
             s = "stated in the theorem, as a premiss"
         elif any(mine & set(E.results[m]) for m in members if m in E.results):
@@ -661,7 +705,13 @@ def build(root, raw):
         classes = {CALCULI[p][0] for p in calc}
         nodes.append([star(n), n.split(".")[0], E.kind[n], E.page.get(n, ""), E.route.get(n, ""), E.fidelity.get(n, ""), len(ds),
                       sum(v == "printed route" for v in ds.values()), " ".join(sorted(calc)), " ".join(sorted(classes))])
-    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached
+    kin = inheritance(cites, {n: c["local"] for n, c in judged.items()})
+    prop = lambda ms: [m for m in sorted(ms, key=order) if E.kind.get(m) == "proposition"]
+    fidelity = [[star(n), c["local"], c["inherited"], c["basis"], c["standard"], kin[n][0],
+                 " ".join(star(m) for m in sorted(kin[n][1], key=order)) if kin[n][0] not in ("", "EXACT") else "",
+                 " ".join(star(m) for m in prop(kin[n][2]) if order(m)[0] >= 14), sum(order(m)[0] < 14 for m in prop(kin[n][2]))]
+                for n, c in sorted(judged.items(), key=lambda x: order(x[0]))]
+    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity
 
 
 # ---------------------------------------------------------------- checks
@@ -833,13 +883,15 @@ def main():
     p.add_argument("--out", type=Path, default=HERE)
     p.add_argument("--check", action="store_true")
     a = p.parse_args()
-    L, E, ax, nodes, decls, edges, status, unknown, strong, reached = build(a.root, a.raw)
+    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity = build(a.root, a.raw)
     checked = check_axioms(a.root, L, ax)
     files = {
         "nodes.csv": text(["number", "section", "kind", "page", "route_older_wording", "class_cc126", "lean_results", "printed_route_results", "calculi", "calculus_classes"], nodes),
         "declarations.csv": text(["number", "declaration", "module", "role", "kind", "calculi", "axioms", "proof_stops_at", "uses_numbers"], decls),
         "edges.csv": text(["layer", "source", "target", "role_or_place", "declaration", "through", "how", "note"], sorted(set(edges))),
         "citation-status.csv": text(["number", "citation", "place", "status"], status),
+        "fidelity.csv": text(["number", "local_class", "inherited_class", "basis", "standard", "inherited_from_printed_citations", "decided_by",
+                              "behind_it_without_a_class", "earlier_sections_behind_it"], fidelity),
         "restricted-star9.csv": text(["number", "verdict", "lean_theorem", "wider_scope_definitions_suffice", "at_quantified_letters", "printed_route_reaches", "printed_route_reaches_cc134"], strong),
         "citation-crosscheck.csv": text(["number", "table", "only_in_table", "only_in_transcription"], cross_check(a.root)),
     }

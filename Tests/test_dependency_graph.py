@@ -110,6 +110,34 @@ class LeanSide(unittest.TestCase):
                         bg.strength(Path(t), L, {})
 
 
+class Fidelity(unittest.TestCase):
+    def rows(self, *pairs):
+        return [dict(entry=a, citation=b, place=c) for a, b, c in pairs]
+
+    def test_the_weakest_class_is_inherited_all_the_way(self):
+        rows = self.rows(("3", "2.1", "demonstration"), ("2.1", "1.1", "definition"), ("3", "9.9", "prose"), ("3", "8.8", "second demonstration"))
+        local = {"3": "EXACT", "2.1": "EXACT", "1.1": "PARTIAL", "9.9": "UNRESOLVED", "8.8": "UNRESOLVED"}
+        self.assertEqual(bg.inheritance(rows, local)["3"], ("PARTIAL", ["1.1"], []))
+        self.assertEqual(bg.inheritance(rows, local)["1.1"][0], "")
+
+    def test_a_number_without_a_class_is_reported_and_is_not_exact(self):
+        rows = self.rows(("3", "2.1", "demonstration"))
+        self.assertEqual(bg.inheritance(rows, {"3": "EXACT"})["3"], ("", [], ["2.1"]))
+
+    def test_an_unknown_class_is_refused(self):
+        with tempfile.TemporaryDirectory() as t:
+            f = Path(t) / "x.csv"
+            old, bg.CLASS_TABLES = bg.CLASS_TABLES, ["x.csv"]
+            try:
+                f.write_text("number,basis,local_class,discharged_by_definition\n∗22·33,references,EXACT,∗22·2 (rfl)\n", encoding="utf8")
+                self.assertEqual(bg.class_rows(Path(t))["22.33"]["discharged"], {"22.2"})
+                f.write_text("number,basis,local_class\n∗22·33,references,exact\n", encoding="utf8")
+                with self.assertRaises(SystemExit):
+                    bg.class_rows(Path(t))
+            finally:
+                bg.CLASS_TABLES = old
+
+
 class Committed(unittest.TestCase):
     """The committed tables agree with one another."""
 
