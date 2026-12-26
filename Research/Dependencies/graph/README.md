@@ -12,7 +12,7 @@ which PR #198 completes: all 72 propositions of ∗22 have Lean results.
 |---|---|---|
 | `printed` | PM cite this number or name in the entry n | the transcription (`printed-citations.csv`) |
 | `lean` | the elaborated Lean proof of a result for n uses the result or rule for that number | the compiled modules |
-| `reading` | in our reading, the printed proof of n uses this number and does not cite it | hand-made tables: `cc-126/ROUTE-CLASSES.csv`, `cc-142/STAR-22-INVENTORY.csv`, and from ∗22·54 on `cc-142-rest/STAR-22-REST-ROUTES.csv`, which replaces the forecasts of the inventory. Only those 25 routes and ∗22 |
+| `reading` | in our reading, the printed proof of n uses this number and does not cite it | hand-made tables: `cc-126/ROUTE-CLASSES.csv`, `audit-186/ROUTE-CLASSES.csv`, `cc-142/STAR-22-INVENTORY.csv`, and from ∗22·54 on `cc-142-rest/STAR-22-REST-ROUTES.csv`, which replaces the forecasts of the inventory. Only for the routes that have a class |
 | `assumption` | the *statement* of a result for n mentions a reconstruction assumption (`handover/cc-120/ASSUMPTION-REGISTER.csv`) or states a premiss | the compiled statement, definitions written out |
 | `extension` | a result for n is stated for a calculus, or with an assumption, that goes beyond the text | the same, with the table `CALCULI` in `build_graph.py` |
 | `strength` | n is not derivable in the calculus with ∗9·1 at elementary functions only, for elementary letters; the target says what ∗9·1 would have to allow. ∗9 to ∗11 only | `cc-135/STAR-9-10-11-DEPENDENCIES.csv`, checked against the statement of the Lean theorem it names |
@@ -37,9 +37,10 @@ which PR #198 completes: all 72 propositions of ∗22 have Lean results.
 
 1. "Not used under its number" does not mean that the step is missing or that the route is wrong. The Lean proof may
    prove the step again in an unnumbered lemma. It marks a place to look at. Whether a route follows PM is a
-   judgement. The classes of CC-126 (`class_cc126`) cover the 25 routes of PR #189 and the
-   72 of ∗22 only; "exact" in
-   `route_older_wording` has the older, looser sense and is not EXACT.
+   judgement. The classes of CC-126 (`class_cc126`) cover 199 routes: the 25 of PR #189, the
+   102 that PR #186 called exact, and the 72 of ∗22. The other words, in `route_older_wording`, are older and looser and are
+   not classes. Where the audit of PR #200 proved a route again as printed, the new proof is the "printed route" and the
+   older one is only a "proof".
 2. A number used by Lean need not be *needed*. For necessity see `handover/cc-120/MINIMAL-DEPENDENCIES.csv`.
 3. M2 (∗9 to ∗11) and M3 (∗12 to ∗22) are separate object languages. A theorem of one is not a premiss in the other,
    so where ∗14 cites ∗10·35 there can be no Lean edge, and the status says so.
@@ -70,7 +71,7 @@ which PR #198 completes: all 72 propositions of ∗22 have Lean results.
 
 ## 5. Checks
 
-- Every axiom report recorded in `handover/cc-*/VERIFIED-DECLARATIONS.csv` is recomputed from the graph and compared. This
+- Every axiom report recorded in `handover/*/VERIFIED-DECLARATIONS.csv` for this stack (not those of the older CL programme, on other branches) is recomputed from the graph and compared. This
   tests the extraction: one missed use of an axiom would show.
 - It stops if a declaration is an axiom, if a name in a table is not declared, and if a numbered result is stated for a
   calculus that is not classified.

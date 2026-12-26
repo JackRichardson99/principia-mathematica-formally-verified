@@ -9,12 +9,13 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `0a7ae8a`: PR #191 on #187, readings (CC-125)
 - `ad5fc30`: PR #192 on #188, M2 questions (CC-121 to CC-124, CC-136, CC-137)
 - `af09d9c`: PR #193 on #189, routes of ∗20 and ∗21 and their classes (CC-112, CC-116, CC-126 to CC-128)
+- `86469d5`: PR #200 on #193, the 102 routes that #186 calls exact, audited (CC-126, continued)
 - `a74fe86`: PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)
 - `da0372d`: PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)
 - `0bbd9a5`: PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)
 - `7678bde`: PR #198 on #195, the rest of ∗22 (CC-142, continued)
 
-3331 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
+3433 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
 ## By section
 
@@ -44,14 +45,14 @@ demonstrations and definitions cited in a proof; "comment" is the running text, 
 
 | Status | Demonstration | Comment |
 |---|---|---|
-| used in a proof | 736 | 24 |
-| not used under its number | 280 | 67 |
-| used on the printed route | 256 | 26 |
+| used in a proof | 735 | 24 |
+| not used under its number | 244 | 65 |
+| used on the printed route | 277 | 27 |
 | propositional step, not under its number | 232 | 31 |
-| cited entry formalized only in the other calculus | 138 | 7 |
-| definition: written out | 30 | 14 |
+| cited entry formalized only in the other calculus | 137 | 7 |
+| definition: written out | 30 | 13 |
+| one Lean theorem serves both | 39 | 3 |
 | cited entry has no Lean result | 7 | 22 |
-| one Lean theorem serves both | 22 | 1 |
 | nothing to prove: definition or primitive | 4 | 18 |
 | stated in the theorem, as a premiss | 15 | 7 |
 | no Lean proof | 1 | 7 |
@@ -86,84 +87,85 @@ and rules of the calculus left out. Rows depend on columns; an empty cell is 0.
 | **∗10** |  |  | 7 | 4 | 4 |  | 49 |  |  |  |  |  |  |  |
 | **∗11** |  |  |  | 1 |  |  | 44 | 13 |  |  |  |  |  |  |
 | **∗13** |  |  |  |  |  |  |  |  | 38 | 56 |  |  |  |  |
-| **∗14** |  |  |  |  |  |  |  |  | 4 | 6 | 38 |  |  |  |
-| **∗20** |  |  |  |  |  |  |  |  |  |  | 2 | 88 |  |  |
-| **∗21** |  |  |  |  |  |  |  |  |  |  |  | 1 | 76 |  |
-| **∗22** |  |  |  |  |  |  |  |  |  |  |  | 80 | 80 | 94 |
+| **∗14** |  |  |  |  |  |  |  |  | 4 | 6 | 44 |  |  |  |
+| **∗20** |  |  |  |  |  |  |  |  |  |  | 2 | 172 |  |  |
+| **∗21** |  |  |  |  |  |  |  |  |  |  |  | 11 | 86 |  |
+| **∗22** |  |  |  |  |  |  |  |  |  |  |  | 93 | 80 | 94 |
 
 ## Classes of CC-126
 
-97 routes have been classified: EXACT 62; PARTIAL 17; EXACT-ANALOGUE 9; RECONSTRUCTED 9. The definitions await approval by
-Jack and Codex. Of those called EXACT, 46 rest on references alone: PM print no lines to compare.
-Every other route keeps the older word, which has a looser sense and must not be read as EXACT.
+199 routes have been classified: EXACT 136; PARTIAL 29; EXACT-ANALOGUE 18; RECONSTRUCTED 16. The definitions await approval by
+Jack and Codex. Of those called EXACT, 84 rest on references alone: PM print no lines to compare.
+Of the 102 routes audited in PR #200, 44 would be PARTIAL if an uncited step of ∗10 or ∗11 under a quantifier
+(T3 of CC-126) were not allowed as tacit. The same question touches some of the other routes.
+23 routes are not audited. They keep the older word, "partial" or "in part", which is not a class.
 
-## Routes called "exact" in the older sense, and what their Lean proofs use
+## Classified routes with a citation that the Lean proofs do not use under its number
 
-Of 118 routes that the tables of CC-120 and CC-116 call exact, 57 have no citation of the kind
-"not used under its number". For the others, the Lean proof takes the step from an unnumbered lemma instead of
+61 of the 199. For these the Lean proof takes the step from an unnumbered lemma instead of
 the Lean result for the number cited. This does not show that the route is wrong: it lists steps to look at.
 
-- ∗14·112: ∗14·111
-- ∗14·12: ∗14·11, ∗13·172
-- ∗14·121: ∗13·15
-- ∗14·122: ∗13·191, ∗13·195
-- ∗14·13: ∗14·1
-- ∗14·142: ∗14·1, ∗13·195
-- ∗14·145: ∗14·1, ∗13·195, ∗14·111
-- ∗14·15: ∗14·1, ∗13·195
-- ∗14·16: ∗14·1
-- ∗14·17: ∗13·15
-- ∗14·171: ∗14·17, ∗13·15
-- ∗14·18: ∗14·1, ∗14·11
-- ∗14·2: ∗14·101, ∗13·195
-- ∗14·201: ∗14·11, ∗13·15
-- ∗14·202: ∗14·1, ∗13·195
-- ∗14·204: ∗14·11
-- ∗14·205: ∗14·1
-- ∗14·21: ∗14·1, ∗14·11
-- ∗14·22: ∗14·122, ∗14·11, ∗14·101
-- ∗14·24: ∗14·1, ∗14·11
-- ∗14·241: ∗13·191
-- ∗14·25: ∗13·191, ∗14·11
-- ∗14·26: ∗14·11, ∗13·195
-- ∗14·27: ∗14·11
-- ∗14·272: ∗14·101
-- ∗14·28: ∗13·15, ∗14·1, ∗14·11
-- ∗14·31: ∗14·11
-- ∗14·33: ∗14·11
-- ∗14·331: ∗14·11
-- ∗14·332: ∗14·11
-- ∗14·34: ∗14·1
-- ∗20·11: ∗20·1
-- ∗20·13: ∗20·1, ∗13·195
-- ∗20·14: ∗20·1, ∗13·195
-- ∗20·151: ∗20·15
-- ∗20·18: ∗20·15
-- ∗20·22: ∗20·15
-- ∗20·3: ∗20·1
-- ∗20·31: ∗20·3
-- ∗20·32: ∗20·3, ∗20·15
-- ∗20·33: ∗20·31, ∗20·3
-- ∗20·34: ∗13·1
-- ∗20·35: ∗20·3, ∗13·11
-- ∗20·42: ∗20·3, ∗20·15
-- ∗20·5: ∗14·1
-- ∗20·56 (now EXACT-ANALOGUE): ∗14·21
-- ∗20·701 (now EXACT-ANALOGUE): ∗20·112
-- ∗20·702 (now EXACT-ANALOGUE): ∗20·701
-- ∗20·8: ∗13·3, ∗20·15
-- ∗21·11: ∗21·1
-- ∗21·13: ∗21·1, ∗13·195
-- ∗21·151: ∗21·15
-- ∗21·18: ∗21·15
-- ∗21·22: ∗21·15
-- ∗21·3: ∗21·1
-- ∗21·31: ∗21·3
-- ∗21·32: ∗21·3, ∗21·15
-- ∗21·33: ∗21·31, ∗21·3
-- ∗21·42: ∗21·3, ∗21·15
-- ∗21·43: ∗21·3
-- ∗21·56 (now EXACT-ANALOGUE): ∗14·21
+- ∗14·112 (RECONSTRUCTED): ∗14·111
+- ∗14·12 (EXACT): ∗13·172
+- ∗14·121 (EXACT): ∗13·15
+- ∗14·122 (EXACT): ∗13·191, ∗13·195
+- ∗14·142 (PARTIAL): ∗13·195
+- ∗14·145 (PARTIAL): ∗14·1, ∗13·195, ∗14·111
+- ∗14·15 (EXACT): ∗13·195
+- ∗14·17 (EXACT): ∗13·15
+- ∗14·171 (EXACT): ∗14·17, ∗13·15
+- ∗14·18 (EXACT): ∗14·1, ∗14·11
+- ∗14·2 (EXACT): ∗14·101, ∗13·195
+- ∗14·201 (EXACT): ∗13·15
+- ∗14·202 (PARTIAL): ∗13·195
+- ∗14·204 (EXACT): ∗14·11
+- ∗14·205 (EXACT): ∗14·1
+- ∗14·22 (EXACT): ∗14·11, ∗14·101
+- ∗14·241 (PARTIAL): ∗13·191
+- ∗14·25 (EXACT): ∗13·191, ∗14·11
+- ∗14·26 (EXACT): ∗13·195
+- ∗14·27 (EXACT): ∗14·11
+- ∗14·272 (EXACT): ∗14·101
+- ∗14·28 (EXACT): ∗13·15, ∗14·1, ∗14·11
+- ∗14·31 (EXACT): ∗14·11
+- ∗14·33 (EXACT-ANALOGUE): ∗14·11
+- ∗14·331 (EXACT-ANALOGUE): ∗14·11
+- ∗14·332 (EXACT-ANALOGUE): ∗14·11
+- ∗20·11 (EXACT): ∗20·1
+- ∗20·13 (PARTIAL): ∗13·195
+- ∗20·14 (PARTIAL): ∗13·195
+- ∗20·31 (EXACT): ∗20·3
+- ∗20·33 (EXACT): ∗20·3
+- ∗20·34 (EXACT): ∗13·1
+- ∗20·35 (EXACT): ∗13·11
+- ∗20·5 (EXACT): ∗14·1
+- ∗20·55 (PARTIAL): ∗14·1
+- ∗20·56 (EXACT-ANALOGUE): ∗14·21
+- ∗20·57 (PARTIAL): ∗14·1, ∗13·183
+- ∗20·58 (PARTIAL): ∗14·1
+- ∗20·59 (PARTIAL): ∗14·13
+- ∗20·701 (EXACT-ANALOGUE): ∗20·112
+- ∗20·702 (EXACT-ANALOGUE): ∗20·701
+- ∗20·8 (EXACT): ∗13·3
+- ∗21·11 (EXACT): ∗21·1
+- ∗21·13 (PARTIAL): ∗21·1, ∗13·195
+- ∗21·3 (EXACT-ANALOGUE): ∗21·1
+- ∗21·31 (EXACT): ∗21·3
+- ∗21·33 (EXACT): ∗21·3
+- ∗21·4 (PARTIAL): ∗20·3
+- ∗21·43 (EXACT): ∗21·3
+- ∗21·55 (PARTIAL): ∗14·1
+- ∗21·56 (EXACT-ANALOGUE): ∗14·21
+- ∗21·57 (PARTIAL): ∗14·1, ∗13·183
+- ∗21·58 (PARTIAL): ∗14·1
+- ∗22·32 (PARTIAL): ∗20·2, ∗22·2, ∗20·32
+- ∗22·33 (EXACT): ∗20·3, ∗22·2
+- ∗22·34 (EXACT): ∗20·3, ∗22·3
+- ∗22·35 (EXACT): ∗20·3, ∗22·31
+- ∗22·39 (EXACT): ∗20·3
+- ∗22·45 (EXACT): ∗22·1
+- ∗22·59 (EXACT): ∗22·1
+- ∗22·95 (EXACT): ∗20·6
 
 ## Premisses stated in the theorems
 
@@ -171,11 +173,11 @@ the Lean result for the number cited. This does not show that the route is wrong
 |---|---|
 | names enough of every type | 240 |
 | the axioms are closed under change of names | 231 |
-| ∗12·1 (∗12·11) at one expression | 138 |
+| ∗12·1 (∗12·11) at one expression | 140 |
 | a name of an individual not in a given formula | 133 |
+| ∗13·101 at one expression | 78 |
 | ∗13·101 for classes | 77 |
-| ∗13·101 at one expression | 69 |
-| ∗13·16 | 51 |
+| ∗13·16 | 54 |
 | the context is well formed | 29 |
 | names enough of one type | 26 |
 | ∗12·1 at the functions of ∗22·02 to ∗22·04 | 17 |
@@ -189,7 +191,7 @@ no other Lean result avoids it.
 
 |  | What it is | Class | Numbers | … with no result that avoids it |
 |---|---|---|---|---|
-| `A28` | hereditary predicativity | ext | 245 | 218 |
+| `A28` | hereditary predicativity | ext | 245 | 215 |
 | `M2.SectionB.XScope.XTrace` | Trace with the scope definitions at every formula | ext | 132 | 77 |
 | `M2.SectionB.Trace` | ∗9; allows ∗9·1 at a matrix with quantifiers (CC-129) | broad | 37 | 2 |
 | `M2.SectionB.IndRecord.TraceI` | Trace with individual witnesses recorded | broad | 26 | 0 |
