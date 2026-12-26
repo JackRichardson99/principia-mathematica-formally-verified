@@ -7,6 +7,7 @@ GRAPH = Path(__file__).resolve().parents[1] / "Research" / "Dependencies" / "gra
 sys.path.insert(0, str(GRAPH))
 import build_graph as bg          # noqa: E402
 import impact as im               # noqa: E402
+import sensitivity as se          # noqa: E402
 import printed_citations as pc    # noqa: E402
 
 
@@ -176,12 +177,35 @@ class Impact(unittest.TestCase):
         self.assertEqual(im.behind({"a": {"b"}, "b": {"a"}}, "a"), {"b"})
 
 
+class Sensitivity(unittest.TestCase):
+    """n cites p and m; m cites p and q; k cites m alone."""
+    g = {"n": {"p", "m"}, "m": {"p", "q"}, "k": {"m"}, "j": {"p"}}
+    local = {"n": "EXACT", "m": "EXACT", "k": "EXACT", "j": "EXACT", "p": "PARTIAL", "q": "PARTIAL"}
+
+    def test_direct_and_transitive(self):
+        self.assertEqual([se.relation(self.g, *x) for x in (("n", "p"), ("n", "q"), ("j", "p"), ("j", "q"))], ["direct and transitive", "transitive", "direct", None])
+
+    def test_a_gate_is_on_every_path(self):
+        self.assertEqual(se.gates(self.g, "k", {"p", "q"}), {"m"})
+        self.assertEqual(se.gates(self.g, "n", {"p"}), set())          # p is cited by n itself as well
+
+    def test_a_single_citation_on_which_a_route_hangs(self):
+        cuts = se.critical(self.g, im.needs(self.g, self.local), self.local, ["n", "m", "k", "j"])
+        self.assertEqual(sorted(cuts), [("j", "p", 1), ("k", "m", 1)])
+
+    def test_a_lean_proof_that_goes_round_is_found_and_one_that_does_not_is_not(self):
+        owned, uses = {"a": ["a1", "a2"], "p": ["p1"], "b": ["b1"]}, {"a1": {"c1"}, "c1": {"p1"}, "a2": {"d1"}, "b1": {"c1"}}
+        self.assertEqual(se.avoided("a", "p", owned, uses), ("a2", 2))
+        self.assertEqual(se.avoided("b", "p", owned, uses), ("", 1))
+        self.assertEqual(se.avoided("p", "p", owned, uses), ("", 1))
+
+
 class Committed(unittest.TestCase):
     """The committed tables agree with one another."""
 
     @classmethod
     def setUpClass(cls):
-        cls.t = {f: bg.table(GRAPH, f + ".csv") for f in ("nodes", "declarations", "edges", "citation-status", "printed-citations", "fidelity", "impact-partial", "impact-routes", "impact-unaudited")}
+        cls.t = {f: bg.table(GRAPH, f + ".csv") for f in ("nodes", "declarations", "edges", "citation-status", "printed-citations", "fidelity", "impact-partial", "impact-routes", "impact-unaudited", "sensitivity-pairs", "sensitivity-sets")}
 
     def test_layers(self):
         self.assertEqual({e["layer"] for e in self.t["edges"]}, {"printed", "lean", "reading", "assumption", "extension", "strength"})
@@ -211,6 +235,17 @@ class Committed(unittest.TestCase):
             f = fid[r["number"]]
             self.assertEqual((bool(r["partial_behind_it"]), bool(r["partial_behind_it_with_omitted"])),
                              (f["inherited_class"] == "PARTIAL", f["inherited_class_with_omitted"] == "PARTIAL"), r["number"])
+
+    def test_each_route_is_in_one_jointly_necessary_set(self):
+        """And that set is what IMPACT.md has behind the route."""
+        one = {n: s["jointly_necessary"] for s in self.t["sensitivity-sets"] for n in s["routes"].split()}
+        self.assertEqual(sum(int(s["any"]) for s in self.t["sensitivity-sets"]), len(one))
+        self.assertEqual(one, {r["number"]: r["partial_behind_it"] for r in self.t["impact-routes"] if r["partial_behind_it"]})
+        pairs = defaultdict(set)
+        for r in self.t["sensitivity-pairs"]:
+            if r["relation"] != "only with the omitted references":
+                pairs[r["number"]].add(r["partial_route"])
+        self.assertEqual(pairs, {n: set(s.split()) for n, s in one.items()})
 
     def test_an_unaudited_number_is_named_and_not_cleared(self):
         for r in self.t["impact-routes"]:

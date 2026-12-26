@@ -23,6 +23,7 @@ from collections import Counter, defaultdict, deque
 from pathlib import Path
 
 from impact import assessment
+from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
 SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22]
@@ -779,12 +780,20 @@ def build(root, raw):
             why[n] = "; ".join(x for x in (r["uncited"] and (r["uncited"] if "not used" in r["uncited"] or r["uncited"].startswith("as in") else "not cited: " + r["uncited"]),
                                           r["exchanges"] and "exchange: " + r["exchanges"], r["emendations"]) if x) or r["reason"]
     impact = assessment(judged, follow, omitted, E.kind, E.page, why, uncited, E.route, order, star)
+    owned, uses = defaultdict(list), defaultdict(set)      # the Lean proofs of each number, and what each uses
+    for x in decls:
+        if x[4] == "theorem":
+            owned[num(x[0])].append(x[1])
+    for e in edges:
+        if e[0] == "lean":
+            uses[e[4]].add(e[5])
+    turns = sensitivity(judged, follow, omitted, E.kind, owned, uses, order, star)
     prop = lambda ms: [m for m in sorted(ms, key=order) if E.kind.get(m) == "proposition"]
     fidelity = [[star(n), c["local"], c["inherited"], c["omitted"], c["basis"], c["standard"], c["before"], c["discharge"], kin[n][0], left_out[n][0],
                  " ".join(star(m) for m in sorted(kin[n][1], key=order)) if kin[n][0] not in ("none", "EXACT") else "",
                  " ".join(star(m) for m in prop(kin[n][2]) if order(m)[0] >= 14), sum(order(m)[0] < 14 for m in prop(kin[n][2]))]
                 for n, c in sorted(judged.items(), key=lambda x: order(x[0]))]
-    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact
+    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns
 
 
 # ---------------------------------------------------------------- checks
@@ -979,7 +988,7 @@ def main():
     p.add_argument("--out", type=Path, default=HERE)
     p.add_argument("--check", action="store_true")
     a = p.parse_args()
-    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact = build(a.root, a.raw)
+    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns = build(a.root, a.raw)
     checked = check_axioms(a.root, L, ax)
     files = {
         "nodes.csv": text(["number", "section", "kind", "page", "route_older_wording", "class_cc126", "lean_results", "printed_route_results", "calculi", "calculus_classes"], nodes),
@@ -995,6 +1004,8 @@ def main():
     }
     files.update({f: text(*t) for f, t in impact[0].items()})
     files["IMPACT.md"] = impact[1]
+    files.update({f: text(*t) for f, t in turns[0].items()})
+    files["SENSITIVITY.md"] = turns[1]
     files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached, fidelity)
     print(f"{checked} axiom reports recomputed, all as recorded")
     print("calculi outside the classification (metatheory only):", " ".join(unknown))
