@@ -1,0 +1,67 @@
+number,page,kind,printed_citations,demonstration,reducibility_on_printed_route,least_premisses_proved,premiss_shown_necessary,lean_necessary,route,departure,lean_route,lean_proof,note
+∗20·01,199,definition,,,,,,,,,,cel; star20_01,identity
+∗20·02,199,definition,,,,,,,,,,star20_02,identity
+∗20·03,199,definition,,,,,,,,,,isCls,definition
+∗20·04,199,definition,,,,,,,,,,,"abbreviation, not used"
+∗20·05,199,definition,,,,,,,,,,,"abbreviation, not used"
+∗20·06,199,definition,,,,,,,,,,,"abbreviation, not used"
+∗20·07,200,definition,,,,,,,,,,allC,definition
+∗20·071,200,definition,,,,,,,,,,exC,definition
+∗20·072,200,definition,,,,,,,,,,iotaC,definition
+∗20·08,200,definition,,,,,,,,,,cls2,definition
+∗20·081,200,definition,,,,,,,,,,cls2,∗20·02 one type up
+∗20·1,200,proposition,∗4·2 ∗20·01,references only,none,none,,,exact,,p20_1,g_1,
+∗20·11,200,proposition,∗4·86 ∗4·36 ∗10·281 ∗20·1,Dem.,none,none,,,exact,,p20_11,g_11,
+∗20·111,200,proposition,∗10·11 ∗10·21 ∗10·281 ∗20·1,Dem.,none,none,,,exact,,p20_111,g_111,
+∗20·112,200,proposition,∗12·1 ∗20·111,Dem.,∗12·1 at f,∗12·1 at f,,,exact,,p20_112,g_112,
+∗20·12,201,proposition,∗20·11 ∗12·1,references only,∗12·1 at ψ,∗12·1 at ψ,yes,need_red,exact,,p20_12,g_12,
+∗20·13,201,proposition,∗20·1 ∗12·1 ∗10·321 ∗13·195,Dem.,∗12·1 at ψ,∗12·1 at ψ,yes,need_red,exact,,p20_13,g_13,
+∗20·14,201,proposition,∗20·1 ∗13·195 ∗10·322,Dem.,"none cited; ∗13·195 wants ∗13·101 at ""ψx ≡ₓ φ!x""",Leib,yes (Leib),need_leib,exact,,p20_14,g_14,
+∗20·15,201,proposition,∗20·13 ∗20·14,references only,∗12·1 at ψ,∗12·1 at ψ; Leib,yes,need_red,exact,,p20_15,g_15,
+∗20·151,201,proposition,∗20·15 ∗10·11 ∗10·28 ∗12·1,Dem.,∗12·1 at ψ,∗12·1 at ψ,yes,need_red,exact,,p20_151,g_151,"p. 201: ""places no limitation upon the classes concerned"""
+∗20·16,202,proposition,∗20·12,references only,∗12·1 at ψ,∗12·1 at ψ,,,exact,,p20_16,g_16,
+∗20·17,202,proposition,∗20·16 ∗10·1,references only,∗12·1 at ψ,∗12·1 at ψ,,,exact,,p20_17,g_17,called for by name on p. 206
+∗20·18,202,proposition,∗20·11 ∗20·15,references only,∗12·1 at ψ,Leib,yes (Leib),need_leib_18,exact,,p20_18,g_18,
+∗20·19,202,proposition,∗20·18 ∗10·11 ∗10·21 ∗20·15 ∗10·27 ∗10·33 ∗20·112 ∗10·1 ∗4·2 ∗10·301 ∗10·32 ∗10·23 ∗10·35 ∗12·1,Dem.,"∗12·1 at ψ; ∗12·1 at ""φ!x ≡ₓ θ!x"" of θ (∗20·112)",∗12·1 at ψ; Mem,,,in part,"∗20·112 replaced by its own premiss, ∗12·1 at ""φ!x ≡ₓ θ!x"" of θ",p20_19,g_19,
+∗20·191,202,proposition,∗20·18 ∗20·19 ∗10·22,references only,"∗12·1 at ψ; ∗12·1 at ""φ!x ≡ₓ θ!x"" of θ (∗20·112)",∗12·1 at ψ; Mem,,,in part,by ∗10·1·11 in place of ∗10·22,p20_191,g_191,
+∗20·2,202,proposition,∗20·15 ∗4·2 ∗10·11,Dem.,∗12·1 at ψ,∗12·1 at ψ,yes,g_2,exact,,p20_2,g_2,
+∗20·21,202,proposition,∗20·15 ∗10·32,references only,∗12·1 at ψ,Leib,,,exact,,p20_21,g_21,
+∗20·22,202,proposition,∗20·15 ∗10·301,references only,∗12·1 at ψ,Leib,,,exact,,p20_22,g_22,
+∗20·23,203,proposition,∗20·21 ∗20·22,references only,∗12·1 at ψ,Leib,,,exact,,p20_23,g_22,
+∗20·24,203,proposition,∗20·21 ∗20·22,references only,∗12·1 at ψ,Leib,,,exact,,p20_24,g_22,
+∗20·25,203,proposition,∗10·1 ∗20·2 ∗20·22 ∗20·24 ∗10·11 ∗10·21,Dem.,∗12·1 at ψ,∗12·1 at ψ; Leib,,,in part,∗10·1 at ẑ(φz) is ∗20·17; done by the φ!ẑ of ∗12·1,p20_25,g_25,
+∗20·3,203,proposition,∗20·1 ∗20·02 ∗10·43 ∗10·35 ∗12·1,Dem.,∗12·1 at ψ,"∗12·1 at ψ, if anything satisfies ψ",yes,m_3_iff,exact,,p20_3,m_3,the pilot (CC-111)
+∗20·31,203,proposition,∗20·15 ∗20·3,references only,∗12·1 at ψ,∗12·1 at ψ; Leib; ∗12·1 at χ,,,exact,,p20_31,m_31,
+∗20·32,203,proposition,∗20·3 ∗20·15,references only,∗12·1 at ψ,∗12·1 at ψ,,,exact,,p20_32,m_32,
+∗20·33,203,proposition,∗20·31 ∗20·3,Dem.,∗12·1 at ψ,∗12·1 at ψ; Leib,,,exact,,p20_33,m_33,
+∗20·34,203,proposition,∗4·2 ∗20·07 ∗20·3 ∗13·1,Dem.,none,none,,,exact,,p20_34,star20_34,
+∗20·35,204,proposition,∗20·3 ∗13·11,references only,"none cited; ∗13·11 rests on ∗13·16, so on ∗12·1",∗13·16,yes,star20_35_needs,exact,,p20_35,star20_35,
+∗20·4,204,proposition,∗20·3 ∗20·03,references only,"∗12·1 at ""(∃φ).α = ẑ(φ!z)"", not cited (through ∗20·3)","∗12·1 at ""(∃φ).α = ẑ(φ!z)""",,,none,,,g_4,
+∗20·41,204,proposition,∗20·4 ∗20·151,references only,"∗12·1 at ψ; ∗12·1 at ""(∃φ).α = ẑ(φ!z)"", not cited","∗12·1 at ψ; ∗12·1 at ""(∃φ).α = ẑ(φ!z)""",,,none,,,m_41,
+∗20·42,204,proposition,∗20·3 ∗10·11 ∗20·15,Dem.,∗12·1 at ψ,∗12·1 at ψ,,,exact,,p20_32,m_32,∗20·32 with Greek letters
+∗20·43,204,proposition,∗20·31,references only,∗12·1 at ψ,∗12·1 at ψ; Leib; ∗12·1 at χ,,,exact,,p20_31,m_31,∗20·31 with Greek letters
+∗20·5,204,proposition,∗14·1 ∗20·3,Dem.,∗12·1 at ψ,∗12·1 at ψ,,,exact,,p20_5,star20_5,
+∗20·51,204,proposition,∗20·5 ∗20·3 ∗10·11 ∗14·17,Dem.,∗12·1 at ψ,∗13·16; existence of a predicative function true of b,,,none,,,star20_51,
+∗20·52,204,proposition,∗20·51 ∗10·11 ∗10·281 ∗14·204,Dem.,∗12·1 at ψ,∗13·16; the same for every b,,,none,,,star20_52,
+∗20·53,204,proposition,∗10·1 ∗20·2 ∗20·18 ∗20·21 ∗10·11 ∗10·21,Dem.,∗12·1 at ψ,∗12·1 at ψ; Leib,,,in part,"∗10·1 at α is ∗20·17; done by the φ!ẑ of ∗12·1, and ∗20·2 only through it",p20_53,g_53,
+∗20·54,205,proposition,∗20·18 ∗10·11 ∗10·23 ∗20·2 ∗3·2 ∗10·24,Dem.,∗12·1 at ψ,∗12·1 at ψ; Leib,,,in part,∗20·2 only through the φ!ẑ of ∗12·1,p20_54,g_54,
+∗20·55,205,proposition,∗20·33 ∗20·54 ∗14·1,Dem.,∗12·1 at ψ,∗12·1 at ψ; Leib,,,none,,,m_55,
+∗20·56,205,proposition,∗20·55 ∗14·21,references only,∗12·1 at ψ,∗12·1 at ψ; Leib,,,none,,,m_56,
+∗20·57,205,proposition,∗14·1 ∗20·54 ∗13·183,Dem.,∗12·1 at ψ,Leib,,,none,,,g_57,
+∗20·58,205,proposition,∗4·2 ∗10·11 ∗20·54 ∗14·1,Dem.,∗12·1 at ψ,∗12·1 at ψ,,,none,,,g_58,
+∗20·59,206,proposition,∗20·1 ∗14·13,Dem.,∗12·1 at ψ,Leib,,,none,,,g_59,
+∗20·6,206,proposition,∗4·2 ∗20·071 ∗10·01 ∗20·07,Dem.,none,none,,,in part,"(∗10·01) is a derived equivalence here, not a definition",p20_6,g_6,
+∗20·61,206,proposition,∗10·1 ∗20·07,Dem.,none,none,,,exact,,p20_61,g_61,
+∗20·62,207,proposition,∗10·11,Dem.,none,none,,,exact,,g_62,g_62,
+∗20·63,207,proposition,∗4·2 ∗20·07 ∗10·12,Dem.,none,none,,,exact,,p20_63,g_63,
+∗20·631,207,proposition,∗20·151,Dem.,none,none,,,exact,,g_631,g_631,a statement about significance; true of the typing judgment
+∗20·632,207,proposition,∗20·01,Dem.,none,none,,,exact,,g_632,g_632,a statement about significance; true of the typing judgment
+∗20·633,207,proposition,∗11·07,references only,none,none,,,none,,,g_633,
+∗20·64,207,proposition,∗4·2 ∗20·07 ∗10·14,Dem.,none,none,,,exact,,p20_64,g_64,
+∗20·7,208,proposition,∗20·112,references only,∗12·1 at f,∗12·1 at f,,,exact,,p20_112,g_112,
+∗20·701,208,proposition,∗20·112 ∗12·11 ∗12·1,"""proof as in""",∗12·11 at f,∗12·11 at f,,,none,,,g_701,
+∗20·702,208,proposition,∗20·701,"""proof as in""",∗12·11 at f,∗12·11 at f,,,none,,,g_702,
+∗20·703,208,proposition,∗10·311 ∗11·11 ∗11·3 ∗11·341 ∗20·1 ∗10·35 ∗10·11 ∗10·281 ∗12·11,Dem.,∗12·11 at f,∗12·11 at f,,,none,,,g_703,
+∗20·71,208,proposition,∗20·19,references only,"∗12·1 at ψ; ∗12·1 at ""φ!x ≡ₓ θ!x"" of θ (∗20·112)",∗12·1 at ψ; Mem,,,in part,as ∗20·19,p20_19,g_19,
+∗20·8,209,proposition,∗13·3 ∗10·11 ∗10·21 ∗20·15,Dem.,∗12·1 at ψ,∗12·1 at φ ∨ ∼φ,,,exact,,p20_8,star20_8,
+∗20·81,209,proposition,∗20·8 ∗10·121 ∗10·13 ∗20·24,Dem.,∗12·1 at ψ,∗12·1 at φ ∨ ∼φ,,,in part,∗10·121·13 are built into the types,p20_81,star20_81,

@@ -1,0 +1,30 @@
+page,place,axiom,evidence_class,function_to_which_it_is_applied,letter_or_compound,remark
+177,∗13·101,∗12·1,printed citation,ψx ≡ φ!x at x and y,letter,ψ is a real variable of unassigned order; the comment names the axiom
+188,∗14·17,∗12·1,printed instance,(∃χ): χ!x .≡ₓ. x = b,compound,"the function is the expression x̂ = b, which by ∗13·01 contains an apparent variable for functions"
+189,∗14·171,∗12·1,implicit application,as in ∗14·17,compound,cited; the instance is not written out
+194,remark on ∗14·3,∗12·1,remark,—,—,"a hierarchy of propositions would need ""a reducibility-axiom such as ∗12·1"""
+197,remark before ∗20·02,∗12·1,remark,(∃φ): φ!x .≡ₓ. ψx,letter,"""always satisfied because of ∗12·1"""
+200,∗20·112,∗12·1,printed instance,(∃g): f(φ!ẑ) .≡_φ. g!(φ!ẑ),letter,argument is a function: higher type
+201,∗20·12,∗12·1,printed citation,(∃φ): φ!x .≡ₓ. ψx,letter,
+201,∗20·13,∗12·1,printed citation,(∃φ): ψx .≡ₓ. φ!x,letter,with ∗10·321
+201,∗20·151,∗12·1,printed citation,(∃φ): ψx .≡ₓ. φ!x,letter,
+202,∗20·19,∗12·1,printed citation,ψ and χ each replaced,letter,
+203,∗20·3,∗12·1,printed citation,(∃φ): ψy .≡_y. φ!y,letter,every use of ∗20·3 at a given condition rests on this
+208,∗20·701,∗12·11,printed citation,"(∃g): f(φ!ẑ, x) .≡. g!(φ!ẑ, x)",letter,one argument a function
+208,∗20·703,∗12·11,printed instance,"(∃g): f{χ!ẑ, θ!ẑ} .≡. g!{χ!ẑ, θ!ẑ}",letter,both arguments functions
+212,remark in ∗21,∗12·11,remark,—,—,"proofs of ∗21 repeat ∗20 ""substituting ∗12·11 for ∗12·1"""
+214,∗21·112,∗12·1,printed citation,"(∃g): f{φ!(x̂,ŷ)} .≡_φ. g!{φ!(x̂,ŷ)}",letter,"""∗12·1, not ∗12·11"": one argument, itself a function of two"
+214,∗21·12,∗12·11,printed citation,"(∃φ): φ!(x,y) .≡. ψ(x,y)",letter,"""the first use of ∗12·11, except in ∗20·701·702·703"""
+214,∗21·13,∗12·11,printed citation,"ψ(x,y) and χ(x,y)",letter,
+214,∗21·151,∗12·11,printed citation,"(∃φ): ψ(x,y) .≡. φ!(x,y)",letter,
+214,∗21·3,∗12·11,printed citation,"(∃φ): ψ(x,y) .≡. φ!(x,y)",letter,"""the primitive proposition ∗12·11 is again required here"""
+220,"∗22·33, ·34, ·35",∗12·1,"implicit, through ∗20·3",x∈α . x∈β;  x∈α .∨. x∈β;  ∼(x∈α),compound,no apparent variable of its own
+231,"∗24, x∈V",∗12·1,"implicit, through ∗20·3",x = x,compound,identity contains an apparent variable by ∗13·01
+252,∗31·11,∗12·11,"implicit, through ∗21·3",yPx,compound,converse of a relation
+263,∗33·13,∗12·1,"implicit, through ∗20·3",(∃y).xRy,compound,quantified: the domain of a relation
+270,∗34·1,∗12·11,"implicit, through ∗21·3",(∃y).xRy.ySz,compound,quantified: relative product
+280,∗35·1,∗12·11,"implicit, through ∗21·3",x∈α . xRy,compound,
+296,∗37·1,∗12·1,"implicit, through ∗20·3",(∃y).y∈β.xRy,compound,quantified
+320,∗40·1,∗12·1,"implicit, through ∗20·3",α∈κ .⊃_α. x∈α,compound,quantified over classes: not of first order
+320,∗40·11,∗12·1,"implicit, through ∗20·3",(∃α).α∈κ.x∈α,compound,quantified over classes: not of first order
+350,∗50·1,∗12·11,"implicit, through ∗21·3",x = y,compound,identity as a relation
