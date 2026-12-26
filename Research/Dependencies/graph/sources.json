@@ -21,6 +21,10 @@
       "what": "PR #200 on #193, the 102 routes that #186 calls exact, audited (CC-126, continued)"
     },
     {
+      "commit": "798a3e95b4d92c30f830ce37fe2e4b626686b7eb",
+      "what": "PR #202 on #200, the approved standard of CC-126, version 2.1, and the routes of ∗14, ∗20 and ∗21 under it"
+    },
+    {
       "commit": "a74fe8680866942cef2ad82b946590a359e08d3b",
       "what": "PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)"
     },
@@ -33,8 +37,16 @@
       "what": "PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)"
     },
     {
+      "commit": "1b249399c0e97e869f4813cf8c73e15bf3acd91c",
+      "what": "PR #203 on #197, second round on ∗9·1 for elementary functions only (CC-129 to CC-135, continued)"
+    },
+    {
       "commit": "7678bde8c97e9cd4073fac6930cef4fd688227b9",
       "what": "PR #198 on #195, the rest of ∗22 (CC-142, continued)"
+    },
+    {
+      "commit": "e1eb9dbf213c855eb74cf9f994c8a47ba8ea55a7",
+      "what": "PR #201 on #198, the routes of ∗22 under the approved standard"
     }
   ]
 }

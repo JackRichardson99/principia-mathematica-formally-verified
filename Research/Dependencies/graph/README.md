@@ -2,7 +2,7 @@
 
 26 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
 **Nothing here has been independently verified.** Covers the formalized material through ∗22,
-which PR #198 completes: all 72 propositions of ∗22 have Lean results.
+which PR #198 completed: all 72 propositions of ∗22 have Lean results.
 
 `GRAPH.md` gives the figures. This file says what they mean.
 
@@ -12,12 +12,29 @@ which PR #198 completes: all 72 propositions of ∗22 have Lean results.
 |---|---|---|
 | `printed` | PM cite this number or name in the entry n | the transcription (`printed-citations.csv`) |
 | `lean` | the elaborated Lean proof of a result for n uses the result or rule for that number | the compiled modules |
-| `reading` | in our reading, the printed proof of n uses this number and does not cite it | hand-made tables: `cc-126/ROUTE-CLASSES.csv`, `audit-186/ROUTE-CLASSES.csv`, `cc-142/STAR-22-INVENTORY.csv`, and from ∗22·54 on `cc-142-rest/STAR-22-REST-ROUTES.csv`, which replaces the forecasts of the inventory. Only for the routes that have a class |
+| `reading` | in our reading, the printed proof of n uses this number and does not cite it | the audits under the approved standard: `fidelity-standard/` for ∗14, ∗20 and ∗21, `cc-142-audit/` for ∗22 (classes, `TACIT-STEPS.csv`, `T4-STEPS.csv`, `EXCHANGES.csv`). Only for the routes that have a class. `how` keeps apart what is used and not cited, a tacit step (T3), what PM say they leave out (T4, T4.1; authority, page and scope in `note`), an exchange of quantifiers that the analogy forces, and a step that only Lean needs |
 | `assumption` | the *statement* of a result for n mentions a reconstruction assumption (`handover/cc-120/ASSUMPTION-REGISTER.csv`) or states a premiss | the compiled statement, definitions written out |
 | `extension` | a result for n is stated for a calculus, or with an assumption, that goes beyond the text | the same, with the table `CALCULI` in `build_graph.py` |
 | `strength` | n is not derivable in the calculus with ∗9·1 at elementary functions only, for elementary letters; the target says what ∗9·1 would have to allow. ∗9 to ∗11 only | `cc-135/STAR-9-10-11-DEPENDENCIES.csv`, checked against the statement of the Lean theorem it names |
 
 `citation-status.csv` sets `printed` and `lean` side by side. That is a comparison, not a further layer.
+
+**Classes: `fidelity.csv`.** One row for each of the 199 routes that have been audited one by one under the standard that Jack approved
+with amendments (`handover/fidelity-standard/STANDARD.md`, version 2.1). The class is *local*: it is about the route's own demonstration, and `basis` says whether it was
+compared by lines, by references or as an analogue. What the route inherits stands in columns of its own and never replaces it:
+
+- `inherited_class`: the weakest local class that the printed citations go back to, as the audit gives it; "none" if nothing behind the route has a class.
+- `inherited_class_with_omitted`: the same with the references that PM say they leave out. It differs in ∗22 only.
+- `computed_inherited`, `computed_with_omitted`: both again, from `printed-citations.csv`. `decided_by` names the routes that decide.
+- `behind_it_without_a_class`: numbers of ∗14 and later behind the route that have no class. They count for nothing in the class, so they are named.
+  ∗1 to ∗13 have no classes; `earlier_sections_behind_it` counts them.
+
+Audit and index differ at four numbers. At ∗20·631 the audit follows ∗20·151, which PM name in the sentence and not as a citation. At ∗22·391 and ·392 PM print
+"similar proof", and only the audit takes ∗22·39 for its model. At ∗21·633 PM refer to ∗20·633, which is RECONSTRUCTED: the index follows it, and the audit
+does not. None of these touches a local class.
+
+**A citation that a definition makes empty** has a status of its own in `citation-status.csv`, "discharged by definition (T2)". It is not counted as a use. If a Lean proof
+names the number all the same, the status says that too.
 
 ## 2. How the Lean layer is read
 
@@ -37,7 +54,7 @@ which PR #198 completes: all 72 propositions of ∗22 have Lean results.
 
 1. "Not used under its number" does not mean that the step is missing or that the route is wrong. The Lean proof may
    prove the step again in an unnumbered lemma. It marks a place to look at. Whether a route follows PM is a
-   judgement. The classes of CC-126 (`class_cc126`) cover 199 routes: the 25 of PR #189, the
+   judgement. The classes of CC-126 (`class_cc126`, the local class) cover 199 routes: the 25 of PR #189, the
    102 that PR #186 called exact, and the 72 of ∗22. The other words, in `route_older_wording`, are older and looser and are
    not classes. Where the audit of PR #200 proved a route again as printed, the new proof is the "printed route" and the
    older one is only a "proof".
@@ -65,7 +82,8 @@ which PR #198 completes: all 72 propositions of ∗22 have Lean results.
 | `printed_citations.py`, `printed-citations.csv` | index of the printed citations of ∗1 to ∗14 and ∗20 to ∗22 |
 | `build_graph.py` | builds the tables below, and runs the checks of §5 |
 | `nodes.csv`, `edges.csv`, `declarations.csv`, `citation-status.csv` | the graph |
-| `restricted-star9.csv` | one row for each of the 130 verdicts of CC-134, with the printed route followed twice |
+| `fidelity.csv` | local and inherited class of each audited route |
+| `restricted-star9.csv` | one row for each of the 130 verdicts of CC-134, with the printed route followed twice, and what PR #203 adds: `HistX`, `Hist911` and a lower bound for the repetitions of ∗9 |
 | `citation-crosscheck.csv` | where the hand-made citation tables differ from the transcription |
 | `GRAPH.md` | figures |
 
@@ -75,6 +93,7 @@ which PR #198 completes: all 72 propositions of ∗22 have Lean results.
   tests the extraction: one missed use of an axiom would show.
 - It stops if a declaration is an axiom, if a name in a table is not declared, and if a numbered result is stated for a
   calculus that is not classified.
+- It stops if a class is not one of the six, and if the tables of PR #196 and PR #203 disagree.
 - It stops if a verdict of CC-134 and the statement of its Lean theorem disagree: which calculus is named, and whether it is denied.
 - `Tests/test_dependency_graph.py` has the negative controls.
 
@@ -83,7 +102,7 @@ which PR #198 completes: all 72 propositions of ∗22 have Lean results.
 Lean 4.35.0 and Python 3.10 or later, from the repository root, with the commits of `sources.json` fetched:
 
 ```sh
-python3 Research/Dependencies/graph/assemble.py /tmp/graph-tree          # about 4 minutes on 4 cores
+python3 Research/Dependencies/graph/assemble.py /tmp/graph-tree          # about 5 minutes on 4 cores
 python3 Research/Dependencies/graph/build_graph.py --root /tmp/graph-tree --raw /tmp/graph-tree/raw.txt --check
 python3 -m unittest Tests.test_dependency_graph
 ```
