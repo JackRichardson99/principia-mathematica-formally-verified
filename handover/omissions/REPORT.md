@@ -116,8 +116,9 @@ We found no such convention in the text. The registers give the frequency, so th
 
 ## 4. How it bears on the routes
 
-- **In the 127 routes with a class, nothing changes.** Every uncited row that belongs to one of them is at a route already PARTIAL, on the same ground. The script checks this.
-- **Outside them**, ∗14·14, ∗14·111 and ∗14·144 have uncited rows and no class yet. When they are audited under version 2.2 those rows will be grounds for PARTIAL. For ∗14·14 the question is only whether ∗13·12 may stand for ∗13·13.
+- **In the 127 routes that had a class, nothing changes.** Every uncited row that belongs to one of them is at a route already PARTIAL, on the same ground. The script checks this.
+- **∗14·111** has been audited since and is PARTIAL, on this ground (`../fidelity-standard/AUDIT.md` §8).
+- **∗14·14 and ∗14·144** have uncited rows and no class yet. When they are audited under version 2.2 those rows will be grounds for PARTIAL. For ∗14·14 the question is only whether ∗13·12 may stand for ∗13·13.
 - ∗24·37, ∗33·45 and everything after is for whoever classifies those numbers. A row here is evidence and not a class.
 
 ## 5. Method and limits
