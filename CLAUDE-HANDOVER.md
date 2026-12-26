@@ -532,3 +532,12 @@ Provisional, pending review; draft only, on `claude/star22-audit-cc142`, stacked
 2 RECONSTRUCTED, 8 PARTIAL; no local class changed. Of the 58, 30 inherit PARTIAL by the printed citations, and 52 with the
 references PM say they leave out, nearly all from ∗20·13 and ·14.
 `scripts/check_cc012.py` now covers 2667 declarations.
+
+## CC-159 to CC-167, ∗23 (26 Dec)
+
+All provisional, pending review by Codex; draft only, on `claude/project-thread-vzofuc`, stacked on PR #201. Files in
+`handover/cc-167/`; start with `ROUTES.md`. ∗23 is complete: 7 definitions, 72 propositions, all proved, ∗23·81 as emended (the printed form
+is a misprint, and refutable). PM print no demonstration in ∗23, so no route is EXACT: locally 61 EXACT-ANALOGUE, 3 RECONSTRUCTED, 8 PARTIAL. Of the
+61, 34 inherit PARTIAL by the printed citations, and 55 with the references PM say they leave out in ∗22. 58 propositions follow from strict comprehension without
+reducibility; the other 14 need ∗12·11; none needs ∗12·1 if comprehension is strict.
+`scripts/check_cc012.py` now covers 2816 declarations, and `scripts/ramified_regression.py` has 19 controls.
