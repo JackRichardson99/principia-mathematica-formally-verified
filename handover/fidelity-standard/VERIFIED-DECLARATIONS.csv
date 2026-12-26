@@ -1,0 +1,32 @@
+declaration,file,axioms,assignment
+M3.T3_01,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.T3_02,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.T3_03,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.T3_04,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.T3_05,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.T3_06,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.T3_07,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.T3_08,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.T3_09,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.T3_10,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.not_star10_25,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.def_14_1,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.def_14_11,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.def_20_07,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.def_20_071,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.def_20_07_at,Research/M3/FidelityStandard.lean,"propext, Quot.sound",CC-126 v2
+M3.all_iffN,Research/M3/FidelityStandard.lean,"propext, Classical.choice, Quot.sound",CC-126 v2
+M3.p20_11_at,Research/M3/FidelityStandard.lean,"propext, Classical.choice, Quot.sound",CC-126 v2
+M3.p20_11_all,Research/M3/FidelityStandard.lean,"propext, Classical.choice, Quot.sound",CC-126 v2
+M3.in_right,Research/M3/FidelityStandard.lean,"propext, Classical.choice, Quot.sound",CC-126 v2
+M3.in_both,Research/M3/FidelityStandard.lean,"propext, Classical.choice, Quot.sound",CC-126 v2
+M3.p20_31_std,Research/M3/FidelityStandard.lean,"propext, Classical.choice, Quot.sound",CC-126 v2
+M3.p20_33_std,Research/M3/FidelityStandard.lean,"propext, Classical.choice, Quot.sound",CC-126 v2
+M3.exch_exch,Research/M3/FidelityStandard.lean,none,CC-126 v2
+M3.cite11_2,Research/M3/FidelityStandard.lean,"propext, Classical.choice, Quot.sound",CC-126 v2
+M3.p20_111_under,Research/M3/FidelityStandard.lean,"propext, Classical.choice, Quot.sound",CC-126 v2
+M3.forced_701,Research/M3/FidelityStandard.lean,"propext, Classical.choice, Quot.sound",CC-126 v2
+M3.forced_702,Research/M3/FidelityStandard.lean,"propext, Classical.choice, Quot.sound",CC-126 v2
+M3.cls_forced,Research/M3/FidelityStandard.lean,"propext, Quot.sound",CC-126 v2
+M3.p20_701_std,Research/M3/FidelityStandard.lean,"propext, Classical.choice, Quot.sound",CC-126 v2
+M3.p20_702_std,Research/M3/FidelityStandard.lean,"propext, Classical.choice, Quot.sound",CC-126 v2
