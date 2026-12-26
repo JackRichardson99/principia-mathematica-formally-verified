@@ -512,3 +512,41 @@ theorem prac_iff (sup : GenX.Supply G) (h : Fine G p) (f : Fl (inner p)) :
   exact ⟨⟨free_valid, fun v => (main v).1⟩, ⟨fun x => (main (gtrace_valid (.ofX x))).1, fun d => (main (free_valid d)).2⟩,
     fun g => (main (gtrace_valid g)).1, fun d => .ofX (main (free_valid d)).2⟩
 end M2.SectionB.Hist
+
+#print axioms M2.SectionB.Hist.fe_plain
+#print axioms M2.SectionB.Hist.fe_flat
+#print axioms M2.SectionB.Hist.fe_apply
+#print axioms M2.SectionB.Hist.e_neg
+#print axioms M2.SectionB.Hist.e_left
+#print axioms M2.SectionB.Hist.e_right
+#print axioms M2.SectionB.Hist.at_sh
+#print axioms M2.SectionB.Hist.fe_pull
+#print axioms M2.SectionB.Hist.big_plain
+#print axioms M2.SectionB.Hist.qc_plain
+#print axioms M2.SectionB.Hist.rel_spec
+#print axioms M2.SectionB.Hist.fine_l
+#print axioms M2.SectionB.Hist.fine_r
+#print axioms M2.SectionB.Hist.rel_fine
+#print axioms M2.SectionB.Hist.rel_exists
+#print axioms M2.SectionB.Hist.ev_big
+#print axioms M2.SectionB.Hist.fe_mono
+#print axioms M2.SectionB.Hist.rel_up
+#print axioms M2.SectionB.Hist.rel_down
+#print axioms M2.SectionB.Hist.rel_valid
+#print axioms M2.SectionB.Hist.rel_pull
+#print axioms M2.SectionB.Hist.fe_free
+#print axioms M2.SectionB.Hist.PX
+#print axioms M2.SectionB.Hist.PX
+#print axioms M2.SectionB.Hist.PX
+#print axioms M2.SectionB.Hist.prac_steps
+#print axioms M2.SectionB.Hist.xsteps_map
+#print axioms M2.SectionB.Hist.rel_prac
+#print axioms M2.SectionB.Hist.fl_apply
+#print axioms M2.SectionB.Hist.fl_fe
+#print axioms M2.SectionB.Hist.fl_pull
+#print axioms M2.SectionB.Hist.fe_fl
+#print axioms M2.SectionB.Hist.prac_complete
+#print axioms M2.SectionB.Hist.fl_go
+#print axioms M2.SectionB.Hist.fl_sink_plain
+#print axioms M2.SectionB.Hist.fl_inner
+#print axioms M2.SectionB.Hist.prac_iff
