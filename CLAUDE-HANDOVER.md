@@ -541,3 +541,8 @@ second had not been in the table. No class changes. Provisional; draft only, on 
 Jack decided that an uncited ∗13·16 and an uncited ∗11·55 stay substantive, and that ∗20·13, ∗20·14, ∗21·13 and ∗21·14 stay PARTIAL (`handover/fidelity-standard/STANDARD.md` §4.4; the version stays 2.2).
 `handover/omissions/` lists where PM cite these references and where they leave them out, ∗13 to ∗97; start with `REPORT.md`. Turning an equation round: 28 places with the reference, all by p. 390, and 66 without.
 ∗11·55: 16 with, 17 without. No passage announces either omission. No class changes. `scripts/check_omission_tables.py` checks the tables. Provisional; draft only, on `claude/omission-registers`, stacked on PR #206, which stays as it was.
+
+## ∗14·111 and ∗20·6 audited (26 Dec)
+
+`handover/fidelity-standard/AUDIT.md` §8. ∗14·111 is PARTIAL, since ∗11·23 is not cited; ∗14·112, ∗14·113 and ∗14·145 now inherit PARTIAL. ∗20·6 is EXACT if ∗10·01, a definition in PM, may be a proved equivalence in Lean: a question for the reviewer.
+∗21·633 inherits RECONSTRUCTED, a correction. 129 routes now. Provisional; draft only, on `claude/audit-14-111-20-6`, stacked on PR #210.

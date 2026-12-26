@@ -2,6 +2,10 @@ number,step,printed,printed_citation,lean,form,tacit,note
 ∗14·1,Prop,[(ιx)(φx)] . ψ(ιx)(φx) .≡: (∃b) : φx .≡ₓ. x = b : ψb,∗4·2 . (∗14·01),route_1,as printed,,
 ∗14·101,Prop,ψ(ιx)(φx) .≡: (∃b) : φx .≡ₓ. x = b : ψb,∗14·1,route_1,as printed,,"the scope left out, by the convention of p. 184"
 ∗14·11,Prop,E!(ιx)(φx) .≡: (∃b) : φx .≡ₓ. x = b,∗4·2 . (∗14·02),route_1,as printed,,
+∗14·111,1,"[(ιx)(ψx)] . f{(ιx)(φx), (ιx)(ψx)} .≡:. [(ιx)(ψx)] : [(ιx)(φx)] . f{(ιx)(φx), (ιx)(ψx)}",∗4·2 . (∗14·04·03),p14_111,as printed,,a definition: the later description has the wider scope
+∗14·111,2,"≡:. [(ιx)(ψx)] :. (∃b) : φx .≡ₓ. x = b : f{b, (ιx)(ψx)}",∗14·1,p14_111,as printed,,definiens for definiendum in Lean
+∗14·111,3,"≡:. (∃c) :. ψx .≡ₓ. x = c :. (∃b) : φx .≡ₓ. x = b : f(b,c)",∗14·1,p14_111,as printed,,definiens for definiendum in Lean
+∗14·111,Prop,"≡:. (∃b,c) : φx .≡ₓ. x = c : ψx .≡ₓ. x = c : f(b,c)",∗11·55,p14_111,emended (E1); needs what is not cited,T3-09,"x = c for x = b is a misprint. ∗11·55 gives (∃c,b); (∃b,c) is ∗11·23, not cited"
 ∗14·112,1,"(proof as in ∗14·111) f{(ιx)(φx), (ιx)(ψx)} written out by ∗14·04·03 and ∗14·1 twice",∗14·1,p14_112,supplied,,∗14·03 is what gives the narrower scope to the later description
 ∗14·112,2,"the last line: (∃b,c) : φx .≡ₓ. x = b : ψx .≡ₓ. x = c : f(b,c)",∗11·55,p14_112,emended (E1),T3-09,the pattern has x = c for x = b in its last line; the statement of ∗14·112 is printed right
 ∗14·113,Prop,[(ιx)(ψx)] . f{…} .≡. f{…},∗14·111·112,p14_113,as printed,,
@@ -211,6 +215,9 @@ number,step,printed,printed_citation,lean,form,tacit,note
 ∗20·56,1,ẑ(φz) = (ια)(x ∈ α .≡ₓ. φx),∗20·55,p20_55,supplied,,the bracket has no lines
 ∗20·56,2,ẑ(φz) = (ια)(x ∈ α .≡ₓ. φx) .⊃. E!(ια)(x ∈ α .≡ₓ. φx),∗14·21,p14_21_class,supplied,,∗14·21 at a class or relation
 ∗20·56,Prop,E!(ια)(x ∈ α .≡ₓ. φx),,p20_56_cited,as printed,,"""x ∈ α"" written out; p20_56' is for the other reading"
+∗20·6,1,(∃α) . fα .≡. (∃φ) . f{ẑ(φ!z)},∗4·2 . (∗20·071),p20_6,as printed,,one formula in Lean (def_20_071)
+∗20·6,2,≡. ∼[(φ) . ∼f{ẑ(φ!z)}],(∗10·01),p20_6,as printed,,"proved both ways in Lean, where (∃x) is primitive; a definition in PM"
+∗20·6,Prop,≡. ∼{(α) . ∼fα},(∗20·07),p20_6,as printed,,one formula in Lean (def_20_07)
 ∗20·61,1,(α) . fα .⊃. f{ẑ(φ!z)},∗10·1 . (∗20·07),p20_61,as printed,,
 ∗20·61,Prop,(α) . fα .⊃. fβ,,p20_61,as printed,,β for ẑ(φ!z)
 ∗20·62,1,"(in words) when f{ẑ(φ!z)} is true, whatever possible argument φ may be, (φ) . f{ẑ(φ!z)} is true",∗10·11,g_62,emended (E9),,"a rule, and in words; the formal rule is ours"

@@ -4,7 +4,7 @@
 Lean checks the proofs and the lemmas named. It does not check a class.
 
 127 routes were gone through one by one: the 102 of PR #186 (audited before in PR #200) and the 25 of PR #189 (sixteen once called exact, nine in part;
-audited before in PR #193). The records of #193 and #200 are not changed.
+audited before in PR #193). The records of #193 and #200 are not changed. Two more numbers were audited later; they are in §8, and not in the figures of §§1 to 6.
 
 ## 1. Result
 
@@ -105,3 +105,35 @@ joined, 18 with new Lean names, and a column for the tacit rules), `VERIFIED-DEC
 Emendations are where they were: `../cc-126/EMENDATIONS.csv` and `../audit-186/EMENDATIONS.csv`.
 `scripts/check_fidelity_tables.py` checks that each step names a rule and a Lean lemma that is in the theorem named, and works out the inherited classes
 again from the citations.
+
+## 8. Two numbers added: ∗14·111 and ∗20·6
+
+They were the last unaudited numbers of ∗14, ∗20 and ∗21 behind an EXACT route in the dependency graph. `ROUTE-CLASSES.csv` has 129 rows with them, and `CONCORDANCE.csv` 309. No Lean file is changed.
+Provisional like the rest.
+
+**∗14·111 (p. 184) is PARTIAL.** Every line is followed. ∗11·55, which is cited, takes "(∃c) :. … (∃b)" to "(∃c, b)". The last line and the proposition have "(∃b, c)". That is ∗11·23, which is not cited, and
+an exchange is not tacit (`STANDARD.md` §4.1). `cc-120` had noted this already. The last line has the misprint E1 besides.
+
+**∗20·6 (p. 206) is EXACT, on one reading that should be looked at.** The page was read in the Michigan copy. It has three lines, each by a definition: (∗20·071), (∗10·01), (∗20·07). The first and the last are one formula in Lean. The middle one is not:
+in PM (∃x) is defined by ∗10·01, and in our calculus it is primitive, so that ∗10·01 is an equivalence with a proof. The proof uses it where PM cite it, with no further premiss.
+We count that as following the print, since what is primitive belongs to the calculus and not to the route, as with ∗11·07 in ∗20·633. If a reviewer holds that a definition of PM has to be a definition in Lean, ∗20·6 is not EXACT.
+No other route in the table cites ∗20·6.
+
+| Route | Column | Before | Now | Why |
+|---|---|---|---|---|
+| ∗14·112 | inherited_class | EXACT | PARTIAL | ∗14·111 |
+| ∗14·113 | inherited_class | RECONSTRUCTED | PARTIAL | ∗14·111 |
+| ∗14·145 | inherited_class | EXACT | PARTIAL | ∗14·111 |
+| ∗21·633 | inherited_class | none | RECONSTRUCTED | a correction: PM have "Proof as in ∗20·633", and the column had ∗11·07 in its place |
+
+No local class given before changes. ∗14·112 keeps its own: following the pattern for it leads straight to "(∃b, c)", with nothing to exchange.
+
+| | the 127 | with the two |
+|---|---|---|
+| EXACT | 78 | 79 |
+| EXACT-ANALOGUE | 14 | 14 |
+| RECONSTRUCTED | 14 | 14 |
+| PARTIAL | 21 | 22 |
+| EXACT, and nothing weaker behind it | 41 | 42 |
+| EXACT, and PARTIAL somewhere behind it | 35 | 36 |
+| EXACT, and RECONSTRUCTED at worst | 2 | 1 |
