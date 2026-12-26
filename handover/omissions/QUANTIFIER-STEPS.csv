@@ -1,6 +1,6 @@
 id,number,page,line,status,transformation,rule,citation_printed,printed_before,printed_after,what_moves,local_class,page_image_read,note
-Q001,∗13·21,179,1,cited,a factor passes an inner (x),∗11·62,∗11·62,(none: first line),"⊢.∗11·62.⊃ ⊢:: z=x.w=y.⊃_{z,w}.φ(z,w):≡:. z=x.⊃_{z}:w=y.⊃_{w}.φ(z,w):.",,not in the table,no,
-Q002,∗13·22,180,1,cited,a factor passes an inner (∃),∗11·55,∗11·55,(none: first line),"⊢.∗11·55.⊃⊢:.(∃ z,w).z=x.w=y.φ(z,w). ≡:(∃ z):z=x:(∃ w).w=y.φ(z,w):",,not in the table,no,
+Q001,∗13·21,179,1,cited,a factor passes an inner (x),∗11·62,∗11·62,(none: first line),"⊢.∗11·62.⊃ ⊢:: z=x.w=y.⊃_{z,w}.φ(z,w):≡:. z=x.⊃_{z}:w=y.⊃_{w}.φ(z,w):.",,not in the table,yes,
+Q002,∗13·22,180,1,cited,a factor passes an inner (∃),∗11·55,∗11·55,(none: first line),"⊢.∗11·55.⊃⊢:.(∃ z,w).z=x.w=y.φ(z,w). ≡:(∃ z):z=x:(∃ w).w=y.φ(z,w):",,not in the table,yes,
 Q003,∗14·111,184,6,cited,a factor passes an inner (∃),∗11·55,∗11·55,"[∗14·1] ≡:.(∃ c):.ψx.≡ₓ.x=c:.(∃ b):φx.≡ₓ.x=b:f(b,c):.","[∗11·55] ≡:.(∃ b,c):φx.≡ₓ.x=c:ψx.≡ₓ.x=c:f(b,c)::⊃⊢.Prop",,not in the table,yes,
 Q004,∗14·111,184,6,uncited,the order of (∃),∗11·23,∗11·55,"[∗14·1] ≡:.(∃ c):.ψx.≡ₓ.x=c:.(∃ b):φx.≡ₓ.x=b:f(b,c):.","[∗11·55] ≡:.(∃ b,c):φx.≡ₓ.x=c:ψx.≡ₓ.x=c:f(b,c)::⊃⊢.Prop","(∃c):(∃b) to (∃b,c)",not in the table,yes,"∗11·55 is cited, the change of order is not. The page prints x=c for x=b"
 Q005,∗14·131,187,3,cited,a factor and the order,∗11·6,∗11·6,[∗14·1] ≡:.(∃ b):.φx.≡ₓ.x=b:.(∃ c):ψx.≡ₓ.x=c:b=c:.,[∗11·6] ≡:. (∃ c):. ψx.≡ₓ.x=c:. (∃ b):φx.≡ₓ.x=b:b=c:.,,not in the table,yes,

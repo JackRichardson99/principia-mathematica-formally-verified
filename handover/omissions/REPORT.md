@@ -15,27 +15,29 @@ Volume I from ∗13 to ∗97 was searched, first edition. §5 says how, and how 
 
 | Part of the book | Cited | Uncited |
 |---|---|---|
-| ∗13 | 4 | 0 |
+| ∗13 | 4 | 2 |
 | ∗14 | 4 | 8 |
 | ∗20, ∗21 | 7 | 11 |
-| ∗22 to ∗43 | 4 | 3 |
+| ∗22 to ∗43 | 4 | 5 |
 | ∗50 to ∗56 | 9 | 20 |
-| ∗60 to ∗97 | 0 | 24 |
-| all | 28 | 66 |
+| ∗60 to ∗97 | 0 | 25 |
+| all | 28 | 71 |
 
-1. **PM cite it and leave it out in the same parts of the book.** Up to p. 390 there are 28 places with the reference and 37 without. After p. 390 (∗55·43) we found none with it and 29 without.
+1. **PM cite it and leave it out in the same parts of the book.** Up to p. 390 there are 28 places with the reference and 41 without. After p. 390 (∗55·43) we found none with it and 30 without.
+   It begins in ∗13 itself: ∗13·192 needs ∗13·16 and does not have it, and the next proposition, ∗13·193, cites it twice.
 2. **No passage says that it will be left out.** PM announce other omissions: ∗1·11 (p. 105), ∗4·22 (p. 123), the use of ∗10 for ∗11 (pp. 161–162), ∗20·43 among others (p. 221), ∗20·57 (p. 257), ∗36·11 (p. 291). For ∗13·16 and its analogues we found nothing of the kind.
 3. **Most omissions are at ∗13·195 and its kin.** ∗13·195 is (∃y) . y = x . φy .≡. φx, with the letter that goes on the left. PM use it with that letter on the right 29 times, and say nothing. The others are at
-∗13·13 (11), ∗14·15 (5), ∗13·191 (4), ∗20·54 (4), ∗21·54 (3), ∗13·196 (3), ∗13·21 or ·22 (3), and four single cases.
+∗13·13 (12), ∗14·15 (5), ∗13·191 (4), ∗20·54 (4), ∗21·54 (3), ∗13·196 (3), ∗13·21 or ·22 (3), ∗13·194 (2), and six single cases.
 4. **They do keep the two orders apart when they state propositions.** ∗13·171 and ∗13·172 differ only in the order of their equations, and ∗13·16 is cited for each (p. 178).
 
 **Not every uncited row is equally firm.** The column "other_way" tells them apart.
 
 | Rows | What else would do |
 |---|---|
-| 35 | we found no other way with the printed reference: the reference to symmetry is missing |
+| 36 | we found no other way with the printed reference: the reference to symmetry is missing |
 | 18 | both letters are bound, so an exchange (∗11·23 or ∗11·2) and a change of letter would do instead. That is uncited too. ∗20·13 and ∗20·14 are of this kind |
-| 12 | ∗13·12 in place of ∗13·13, or of ∗13·195 in one case, would need no turning. The missing reference may then be a loose number |
+| 14 | ∗13·12 in place of ∗13·13, or in one case each of ∗13·101 and ∗13·195, would need no turning. The missing reference may then be a loose number |
+| 2 | ∗13·193 besides ∗13·194 (∗37·65, ∗71·19). That is a missing reference too, but not one to symmetry |
 | 1 | ∗13·17 in place of ∗13·182 (∗92·14) |
 
 **A further kind, not counted.** An equation can also be turned round in order to use a proposition that is not one of the rules of identity but states its equation the other way. PM give no reference there either:
@@ -50,13 +52,14 @@ Volume I from ∗13 to ∗97 was searched, first edition. §5 says how, and how 
 | ∗97·3, p. 660 | y = x, then x = y in (3) | ∗91·54: x = y |
 
 These came to light when page 656 was read. A program then listed 263 pairs of adjacent lines where an equation with a single letter beside the sign comes or goes, and the list was read once.
-Longer equations were not covered. There will be more of this kind, so the 66 is a lower bound for the omissions, while the 28 comes from reading every citation of these numbers.
+Longer equations were not covered. There will be more of this kind, so the 71 is a lower bound for the omissions, while the 28 comes from reading every citation of these numbers.
 
 **Side by side.**
 
 - ∗54·26 (p. 377): ∗13·22 is used with x = z . y = w for z = x . w = y, uncited. In the next line ∗13·16 is cited for turning y ≠ x.
 - ∗55·31 (p. 388): ∗13·16 is cited for turning x = z . y = w into z = x . w = y, the very step left out at ∗54·26 and ∗56·17.
 - ∗50·2 cites ∗13·16. ∗50·16, ∗50·24, ∗50·4, ∗50·41 and ∗50·44, on pp. 350–353, need it and do not.
+- ∗30·41 cites ∗14·13 beside ∗14·142. ∗37·69 (p. 308) has the same step with ∗14·142 alone.
 - ∗32·41 and ∗51·57 cite ∗14·13 before a proposition about descriptions is used. ∗72·243, ·43, ·55, ·91 and ∗83·61 use ∗14·15 without it.
 
 ## 2. Passing a quantifier (CC-149)
@@ -119,8 +122,8 @@ We found no such convention in the text. The registers give the frequency, so th
 
 ## 5. Method and limits
 
-1. **Text.** The Gutenberg transcription (no. 78050), Volume I to p. 666. For the places in the column "page_image_read" = yes the page was read in an image of the first edition as well (Wikimedia Commons, Michigan copy). That is 62 of the 199 rows, on 24 pages. The others were not compared with the page.
-2. **What was read.** Every citation of ∗13·12 to ∗13·22, ∗14·13, ·131, ·15, ·16, ·202, ·205, ∗20·21, ·53, ·54, ∗21·21, ·54, ∗11·2 to ·24, ∗11·54, ·55, ·6 and ·62. A program compared each pair of adjacent lines in all demonstrations: for an equation that comes back turned round, and for a change in the number or order of the quantifiers. Its hits were read.
+1. **Text.** The Gutenberg transcription (no. 78050), Volume I to p. 666. For the places in the column "page_image_read" = yes the page was read in an image of the first edition as well (Wikimedia Commons, Michigan copy). That is 72 of the 204 rows, on 28 pages. The others were not compared with the page.
+2. **What was read.** Every citation of ∗13·1 to ∗13·22, ∗14·13, ·131, ·142, ·15, ·16, ·202, ·205, ∗20·21, ·53, ·54, ∗21·21, ·54, ∗11·2 to ·24, ∗11·54, ·55, ·6 and ·62. A program compared each pair of adjacent lines in all demonstrations: for an equation that comes back turned round, and for a change in the number or order of the quantifiers. Its hits were read.
 3. **What can be missing.** The further kind of turning in §1, which was only sampled; steps where the print gives only references, unless they were known from the audit of ∗14, ∗20 and ∗21; steps where a line has no "∃" in print because a defined sign hides it; turnings under ∗20·43 or ∗21·43. So the uncited counts are lower bounds.
 4. **What can be wrong.** That a step needs the reference is our judgement, line by line. A step that ∗13·195 or ∗20·1 can do with the other factors taken inside its φ was left out: ∗97·402, for example. So was ∗30·501, where the factor is inside the scope of the inner "(∃c)" already.
 5. **Counting.** One row for one equation or one passage. Where one line needs two rules it has two rows, and so has one line with two conjuncts (∗14·144).
@@ -128,3 +131,20 @@ We found no such convention in the text. The registers give the frequency, so th
 7. **Classes and relations.** For them the rule is ∗20·21 or ∗21·21, and the column says so. PM cite ∗13·195 for them too, by the general analogy of ∗20.
 
 `scripts/check_omission_tables.py` checks the tables: numbering, that "cited" and "uncited" agree with the printed references, agreement with `ROUTE-CLASSES.csv`, and every figure in the tables of §§1 and 2 above.
+
+## 6. Correction of 26 December 2026
+
+The first version of this register (commit 12109cd) had 94 rows, 66 of them uncited, and said that ∗13 has no omission. **That was wrong.** Five rows were missing:
+
+| Row | Place | How it was found |
+|---|---|---|
+| ∗13·192, line (2) | p. 179 | from W. McGinnis's ledgers, see below |
+| ∗13·3, line (5) | p. 180 | the same |
+| ∗37·65, ∗13·194 | p. 307 | on reading again |
+| ∗37·69, ∗14·142 | p. 308 | the same |
+| ∗71·19, ∗13·194 | p. 451 | the same |
+
+At ∗13·192 a citation of ∗13·13 had been passed over, although §5 said that all had been read. ∗13·1, ·101, ·11 and ∗14·142 had not been on the list. After that every citation of the numbers in §5.2 that concern identity was read a second time, and so were those of ∗20·18 to ·25 and ∗21·18 to ·25.
+
+**Credit.** The first two were found in our literature review through Will McGinnis's Lean project (`willmcginnis/principia-mathematica-lean`, commit 2cb3fd4, `data/star13_ledger.json`), which records an uncited ∗13·16 as an extra premiss.
+The project was not used for the first version. A comparison made in the review has his ledgers covering 45 of the 60 propositions that then had an uncited row, and agreeing at 41. From ∗24 on his lists include what his helper lemmas use, so that agreement is weaker evidence.
