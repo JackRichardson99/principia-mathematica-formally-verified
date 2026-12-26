@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression controls for the ramified calculus M3 (CC-043, CC-065, CC-090, CC-120).
+"""Regression controls for the ramified calculus M3 (CC-043, CC-065, CC-090, CC-120, CC-167).
 
 Each control names a defect D as a Lean proposition and checks two things:
   baseline  the calculus as it stands proves ¬ D;
@@ -111,6 +111,16 @@ CONTROLS = [
      ".bind .exist (cl as) (.conj (allD as (.iff (.base (cv as)) (dapply (undN (lenA as) weak) (celim ψ)))) (celim f))\n",
      ".bind .exist (cl as) (.conj (allD as (.iff (.base (cv as)) (celim ψ))) (celim f))\n",
      "cel (.cls (.cons .ind .nil) (.base (.atom (app (bound 1) (bound 0)))) (.base (.atom (app (bound 0) (free 1))))) = .ex (cl (.cons .ind .nil)) (.conj (.all .ind (.iff (.atom (app (bound 1) (bound 0))) (.atom (app (bound 1) (bound 0))))) (.atom (app (bound 0) (free 1))))",
+     "fun h => by cases h", "rfl"),
+    ("arguments of a relation reversed when its symbol is eliminated", "Classes",
+     "abbrev cv (as : Args) : RF := .atom (sp (lenA as) (bound (lenA as)))\n",
+     "abbrev cv (as : Args) : RF := .atom (match as with | .cons _ (.cons _ .nil) => app (app (bound 2) (bound 0)) (bound 1) | _ => sp (lenA as) (bound (lenA as)))\n",
+     "cel (.cls (.cons .ind (.cons .ind .nil)) (.base (.atom (app (app (bound 2) (bound 1)) (bound 0)))) (.base (.atom (app (app (bound 0) (free 1)) (free 2))))) = .ex (cl (.cons .ind (.cons .ind .nil))) (.conj (.all .ind (.all .ind (.iff (.atom (app (app (bound 2) (bound 0)) (bound 1))) (.atom (app (app (bound 3) (bound 1)) (bound 0)))))) (.atom (app (app (bound 0) (free 1)) (free 2))))",
+     "fun h => by cases h", "rfl"),
+    ("relation symbol eliminated as if it were a class symbol, with one variable to pass and not two", "Classes",
+     ".bind .exist (cl as) (.conj (allD as (.iff (.base (cv as)) (dapply (undN (lenA as) weak) (celim ψ)))) (celim f))\n",
+     ".bind .exist (cl as) (.conj (allD as (.iff (.base (cv as)) (dapply (undN 1 weak) (celim ψ)))) (celim f))\n",
+     "cel (.cls (.cons .ind (.cons .ind .nil)) (.base (.atom (app (app (bound 2) (bound 1)) (bound 0)))) (.base (.atom (app (app (bound 0) (free 1)) (free 2))))) = .ex (cl (.cons .ind (.cons .ind .nil))) (.conj (.all .ind (.all .ind (.iff (.atom (app (app (bound 2) (bound 1)) (bound 0))) (.atom (app (app (bound 3) (bound 2)) (bound 0)))))) (.atom (app (app (bound 0) (free 1)) (free 2))))",
      "fun h => by cases h", "rfl"),
 ]
 
