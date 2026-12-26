@@ -26,7 +26,7 @@ from impact import assessment
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -281,6 +281,7 @@ class Entries:
         self.star14(root)
         self.star20_21(root)
         self.star22(root)
+        self.star23(root)
         if self.missing:
             sys.exit("named in a table, not declared in Lean:\n  " + "\n  ".join(self.missing))
 
@@ -429,6 +430,19 @@ class Entries:
                     self.add(n, "M3." + t, role, "Research.M3")
 
 
+    def star23(self, root):
+        """∗23 (PR #211). PM print no demonstration there and no reference: `model` is the proposition of ∗22 that
+        the general analogy of p. 226 points to. The proofs come with the audit."""
+        self.model = {}
+        for r in table(root, STAR23 + "/STAR-23-INVENTORY.csv"):
+            n = num(r["number"])
+            self.entry(n, r["kind"], r["page"])
+            self.model[n] = num(r["model"])
+            if r["kind"] == "definition":
+                for t in r["lean"].split():
+                    self.add(n, "M3." + t, "definition", "Research.M3")
+
+
 def cited_numbers(text):
     return [f"∗{m[1]}·{k}" for m in re.finditer(r"∗(\d+)((?:·\d+)+)", text) for k in re.findall(r"\d+", m[2])]
 
@@ -446,11 +460,14 @@ def readings(root):
                     yield ("reading", r["number"], k, d.split("/")[1], "", "", "used, not cited", r["uncited"])
         for r in table(root, f"{d}/TACIT-STEPS.csv"):
             how = "tacit (T3)" if r.get("asked_by", "PM") == "PM" else "in Lean only, not a step of PM"
-            for k in cited_numbers(r["pm_rule"]):
-                yield ("reading", r["number"], k, d.split("/")[1], r.get("where") or r["lean_theorem"], r["lean_lemma"], how, f"{r['rules']}: {r['printed_before']} | {r['printed_after']}")
+            for k in cited_numbers(r.get("pm_rule") or r["pm_rule_two_variables"]):
+                yield ("reading", r["number"], k, d.split("/")[1], r.get("where") or r["lean_theorem"], r["lean_lemma"], how, f"{r['rules']}: {r.get('printed_before') or r['before']} | {r.get('printed_after') or r['after']}")
         if (root / d / "T4-STEPS.csv").exists():
             for r in table(root, f"{d}/T4-STEPS.csv"):
                 how = "left out, as PM announce (T4.1)" if "T4.1" in r["kind"] else "left out, as PM announce (T4)"
+                if "page" not in r:             # ∗23: the authority is that of the model, carried over
+                    r["page"] = re.search(r"\(.*?p{1,2}\. (\d[\d–; ]*)", r["authority"])[1].strip() + ", 226"
+                    r["scope"] = "∗23, by the general analogy of p. 226"
                 for k in cited_numbers(r["derivation"]):
                     yield ("reading", r["number"], k, d.split("/")[1], "", r["lean_lemma"], how, f"p. {r['page']}: {r['authority']} | scope: {r['scope']}")
         if (root / d / "EXCHANGES.csv").exists():
@@ -489,9 +506,11 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167"]
+STAR23 = "handover/cc-167"
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
 RESTRICTED = "handover/cc-135/STAR-9-10-11-DEPENDENCIES.csv"
+PRACTICE = "handover/cc-151"                                  # PR #212: ∗9·1 as the printed proofs use it
 CALCULI_9 = "handover/cc-135-2/STAR-9-10-11-CALCULI.csv"      # PR #203: the same propositions in four calculi
 VERDICTS = {  # words of the table -> (verdict, what the statement must mention, what it must not)
     "no": ("in Hist", {"Hist"}, {"Not", "Stage", "HistX"}),
@@ -502,7 +521,7 @@ OUTSIDE = ("9.21", "9.22", "9.3", "9.31")       # the propositions of ∗9 that 
 
 def says(L, d):
     """The calculi of CC-129, and negation, in the statement of d as written."""
-    return {k if isinstance(k, str) else k[0].split(".")[-1] for k in L.info[d]["ty"]} & {"Not", "Hist", "Stage", "HistX", "Hist911"}
+    return {k if isinstance(k, str) else k[0].split(".")[-1] for k in L.info[d]["ty"]} & {"Not", "Hist", "Stage", "HistX", "Hist911", "Prac"}
 
 
 def second_table(root, L):
@@ -584,9 +603,32 @@ def printed_routes(rows):
     return {n: back(g, n) & set(OUTSIDE) for n in g}
 
 
+def third_table(root, L):
+    """entry -> its row in the table of PR #212, for `Prac`. A theorem p… must be about Prac, a theorem n… must deny it.
+    A row without either is in HistX, which is contained in Prac."""
+    out = {}
+    for r in table(root, PRACTICE + "/STAR-9-10-11-RECONSTRUCTIONS.csv"):
+        if r["part"] != "whole":
+            continue
+        said = {x[0]: says(L, L.only("M2.SectionB.Hist." + x)) for x in r["lean_verdicts"].split("; ")}
+        good = {"yes": "Prac" in said["p"] and "Not" not in said["p"] if "p" in said else r["in_HistX"] == "yes",
+                "no": {"Not", "Prac"} <= said.get("n", set())}[r["in_Prac"]]
+        if not good or {"p", "n"} <= set(said):
+            sys.exit(f"{r['entry']}: the table of PR #212 and its Lean theorem disagree")
+        out[r["entry"]] = r
+    return out
+
+
+def instances(root):
+    """Where the printed proofs apply ∗9·1 or ∗9·11, and to what kind of function (CC-153): a reading of the text."""
+    for r in table(root, PRACTICE + "/STAR-9-1-USES.csv"):
+        yield ("instance", r["proposition"], "∗9·11" if r["cited"] == "∗9·11" else "∗9·1", r["kind"], "", "" if r["cited"] in ("∗9·1", "∗9·11") else r["cited"], r["class"],
+               f"p. {r['page']}, {r['line']}: {r['function']}" + (f" | {r['note']}" if r["note"] else ""))
+
+
 def strength(root, L, reached):
     """One row for each proposition of the table of CC-134, checked against Lean."""
-    out, second = [], second_table(root, L)
+    out, second, third = [], second_table(root, L), third_table(root, L)
     for r in table(root, RESTRICTED):
         if r["needs_generalized_9_1"] == "—":
             continue
@@ -598,12 +640,15 @@ def strength(root, L, reached):
         two = second.get(r["entry"])
         if not two or ((two["in_Hist"] == "yes"), (two["in_Stage"] == "yes")) != ((verdict == "in Hist"), "further" not in verdict):
             sys.exit(f"{r['entry']}: the tables of PR #196 and PR #203 disagree")
+        prac = third.get(r["entry"])
+        if not prac or any(prac[c] != two[c] for c in ("in_Hist", "in_HistX", "in_Stage")):
+            sys.exit(f"{r['entry']}: the tables of PR #203 and PR #212 disagree")
         for x in names[1:]:                      # the other results named: they must exist
             L.only("M2.SectionB.Hist." + x)
         n = num(r["entry"])
         out.append([r["entry"], verdict, d[0], {"yes": "yes", "no": "no"}.get(r["scope_definitions_alone_suffice"], ""),
                     r["in_XTrace_at_quantified_letters"], " ".join(star(m) for m in sorted(reached.get(n.rstrip("ab"), ()), key=order)) or "none", r["printed_route_reaches"],
-                    two["in_HistX"], two["in_Hist911"], two["repetitions_of_9_at_least"]])
+                    two["in_HistX"], two["in_Hist911"], two["repetitions_of_9_at_least"], prac["in_Prac"], prac["letters_of_the_Prac_verdict"]])
     return out
 
 
@@ -748,6 +793,7 @@ def build(root, raw):
         status.append([star(n), star(c) if "." in c else c, r["place"], s])
 
     edges += readings(root)
+    edges += instances(root)
     reached = printed_routes(table(HERE, "printed-citations.csv"))
     strong = strength(root, L, reached)
     edges += [("strength", r[0].rstrip("ab"), r[1], "elementary letters", r[2], "", "not derivable in Hist: proved in Lean",
@@ -762,6 +808,8 @@ def build(root, raw):
     local = {n: c["local"] for n, c in judged.items()}
     # "Proof as in ∗n" is running text in the index, and two citations are misprinted in the transcription
     also = [(r["entry"], r["citation"]) for r in cites if r["place"] == "prose" and judged.get(r["entry"], {}).get("basis") == "as in"] + MISPRINTED
+    edges += [("printed", star(n), star(m), "general analogy", "", "", "p. 226", "PM print no reference: the proofs are \"precisely analogous\" to those of ∗22") for n, m in E.model.items()]
+    also += list(E.model.items())                # ∗23 has no reference of its own (p. 226)
     kin = inheritance(cites, local, also)
     left_out = inheritance(cites, local, also + [(num(e[1]), num(e[2])) for e in edges if e[0] == "reading" and e[6].startswith("left out")])
     omitted = defaultdict(set)
@@ -964,8 +1012,21 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     steps = Counter(r[9] for r in strong)
     out += ["", f"The second round (PR #203) puts the same propositions in more calculi. {len(lack)} are not in `HistX`, which has the wider scope definitions, and",
             f"{sum(r[8] == 'yes' for r in lack)} of these come back when ∗9·11, and not ∗9·1, is generalized (`Hist911`). If the process of ∗9 is repeated, the least number of",
-            "repetitions, which is only a lower bound, is " + "; ".join(f"{k}: {steps[k]} propositions" for k in sorted(steps)) + ". How repetitions are counted is a reading",
-            "of p. 136 and not the text's own statement."]
+            "repetitions, which is only a lower bound, is " + "; ".join(f"{k}: {steps[k]} propositions" for k in sorted(steps)) + ". To count quantifiers",
+            "in the function of ∗9·1 is a modern choice. PM go by the number of apparent variables, p. 135, one more with each application (`handover/cc-151/PRACTICE-CALCULUS.md` §1, §6)."]
+    prac = Counter((r[0][1:].split("·")[0], r[10]) for r in strong)
+    inst = Counter((e[1][1:].split("·")[0], e[6]) for e in edges if e[0] == "instance")
+    out += ["", "`Prac` (PR #212) is a reconstruction of the demonstrated practice: ∗9·1 at functions of the kind that the printed proofs of ∗9 use. Neither it nor `Hist`, the elementary-restriction",
+            "reconstruction, is claimed to be the one historical calculus. A \"no\" for `Prac` is shown for atoms only.", "",
+            row(["Propositions proved in", "∗9", "∗10", "∗11", "all"]), "|---|---|---|---|---|"]
+    for name, i in (("`Hist`", None), ("`HistX`", 7), ("`Prac`", 10)):
+        k = [sum(r[0].startswith(f"∗{s}·") and (r[1] == "in Hist" if i is None else r[i] == "yes") for r in strong) for s in ("9", "10", "11")]
+        out.append(row([name, *k, sum(k)]))
+    kinds9 = sorted({x[1] for x in inst}, key=lambda x: -sum(inst[s, x] for s in ("9", "10", "11")))
+    out += ["", "Where the printed proofs apply ∗9·1 or ∗9·11, itself or through a theorem that rests on it, by the reading of PR #212 (layer `instance`):", "",
+            row(["The function", "∗9", "∗10", "∗11", "all"]), "|---|---|---|---|---|"]
+    out += [row([x, *[inst[s, x] for s in ("9", "10", "11")], sum(inst[s, x] for s in ("9", "10", "11"))]) for x in kinds9]
+    out += [""]
     out += ["", f"## Check of the hand-made citation tables", "",
             f"{len(cross)} rows of `citation-crosscheck.csv` differ from the transcription. Most add citations from comments,",
             "which the tables leave out on purpose. Rows where the table has a citation that the entry does not: " +
@@ -999,7 +1060,7 @@ def main():
                               "computed_inherited", "computed_with_omitted", "decided_by",
                               "behind_it_without_a_class", "earlier_sections_behind_it"], fidelity),
         "restricted-star9.csv": text(["number", "verdict", "lean_theorem", "wider_scope_definitions_suffice", "at_quantified_letters", "printed_route_reaches", "printed_route_reaches_cc134",
-                                      "in_HistX", "in_Hist911", "repetitions_of_9_at_least"], strong),
+                                      "in_HistX", "in_Hist911", "repetitions_of_9_at_least", "in_Prac", "letters_of_the_Prac_verdict"], strong),
         "citation-crosscheck.csv": text(["number", "table", "only_in_table", "only_in_transcription"], cross_check(a.root)),
     }
     files.update({f: text(*t) for f, t in impact[0].items()})

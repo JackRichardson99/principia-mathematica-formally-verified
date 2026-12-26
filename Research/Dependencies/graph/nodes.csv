@@ -408,7 +408,7 @@ number,section,kind,page,route_older_wording,class_cc126,lean_results,printed_ro
 ∗14·1,14,proposition,184,exact,EXACT,2,1,M3.HTrace M3.QTrace,recon
 ∗14·101,14,proposition,184,exact,EXACT,2,1,M3.HTrace M3.QTrace,recon
 ∗14·11,14,proposition,184,exact,EXACT,2,1,M3.HTrace M3.QTrace,recon
-∗14·111,14,proposition,184,partial,,2,1,M3.HTrace M3.QTrace,recon
+∗14·111,14,proposition,184,partial,PARTIAL,2,1,M3.HTrace M3.QTrace,recon
 ∗14·112,14,proposition,184,exact,RECONSTRUCTED,2,1,M3.HTrace M3.QTrace,recon
 ∗14·113,14,proposition,184,exact,EXACT,2,1,M3.HTrace M3.QTrace,recon
 ∗14·12,14,proposition,184,exact,EXACT,6,5,M3.HTrace M3.QTrace,recon
@@ -503,7 +503,7 @@ number,section,kind,page,route_older_wording,class_cc126,lean_results,printed_ro
 ∗20·57,20,proposition,205,in part,PARTIAL,3,2,M3.HTrace M3.QTrace,recon
 ∗20·58,20,proposition,205,in part,PARTIAL,3,2,M3.HTrace M3.QTrace,recon
 ∗20·59,20,proposition,206,in part,PARTIAL,3,2,M3.HTrace M3.QTrace,recon
-∗20·6,20,proposition,206,in part,,2,1,M3.HTrace M3.QTrace,recon
+∗20·6,20,proposition,206,in part,EXACT,2,1,M3.HTrace M3.QTrace,recon
 ∗20·61,20,proposition,206,exact,EXACT,2,1,M3.HTrace M3.QTrace,recon
 ∗20·62,20,proposition,207,exact,RECONSTRUCTED,1,1,M3.HTrace,recon
 ∗20·63,20,proposition,207,exact,RECONSTRUCTED,4,3,M3.HTrace M3.QTrace,recon
@@ -655,3 +655,82 @@ number,section,kind,page,route_older_wording,class_cc126,lean_results,printed_ro
 ∗22·93,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
 ∗22·94,22,proposition,225,,PARTIAL,2,1,M3.HTrace M3.QTrace,recon
 ∗22·95,22,proposition,225,,EXACT,2,1,M3.HTrace M3.QTrace,recon
+∗23·01,23,definition,226,,,3,0,,
+∗23·02,23,definition,226,,,2,0,,
+∗23·03,23,definition,226,,,2,0,,
+∗23·04,23,definition,226,,,2,0,,
+∗23·05,23,definition,226,,,2,0,,
+∗23·1,23,proposition,226,,EXACT-ANALOGUE,1,1,M3.QTrace,recon
+∗23·2,23,proposition,226,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·3,23,proposition,226,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·31,23,proposition,226,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·32,23,proposition,226,,PARTIAL,2,1,M3.HTrace M3.QTrace,recon
+∗23·33,23,proposition,226,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·34,23,proposition,226,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·35,23,proposition,226,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·351,23,proposition,226,,EXACT-ANALOGUE,3,2,M3.HTrace M3.QTrace,recon
+∗23·36,23,proposition,226,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·37,23,proposition,226,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·38,23,proposition,226,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·39,23,proposition,227,,EXACT-ANALOGUE,2,2,M3.HTrace M3.QTrace,recon
+∗23·391,23,proposition,227,,EXACT-ANALOGUE,2,2,M3.HTrace M3.QTrace,recon
+∗23·392,23,proposition,227,,EXACT-ANALOGUE,2,2,M3.HTrace M3.QTrace,recon
+∗23·4,23,proposition,227,,EXACT-ANALOGUE,2,2,M3.QTrace,recon
+∗23·41,23,proposition,227,,EXACT-ANALOGUE,1,1,M3.HTrace M3.QTrace,recon
+∗23·42,23,proposition,227,,EXACT-ANALOGUE,1,1,M3.QTrace,recon
+∗23·43,23,proposition,227,,PARTIAL,2,1,M3.HTrace M3.QTrace,recon
+∗23·44,23,proposition,227,,EXACT-ANALOGUE,1,1,M3.QTrace,recon
+∗23·441,23,proposition,227,,EXACT-ANALOGUE,1,1,M3.QTrace,recon
+∗23·45,23,proposition,227,,EXACT-ANALOGUE,3,2,M3.HTrace M3.QTrace,recon
+∗23·46,23,proposition,227,,EXACT-ANALOGUE,1,1,M3.QTrace,recon
+∗23·47,23,proposition,227,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·48,23,proposition,227,,PARTIAL,2,1,M3.HTrace M3.QTrace,recon
+∗23·481,23,proposition,227,,EXACT-ANALOGUE,3,2,M3.HTrace M3.QTrace,recon
+∗23·49,23,proposition,227,,PARTIAL,2,1,M3.HTrace M3.QTrace,recon
+∗23·5,23,proposition,227,,EXACT-ANALOGUE,2,2,M3.HTrace M3.QTrace,recon
+∗23·51,23,proposition,227,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·52,23,proposition,227,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·53,23,definition,227,,,2,0,,
+∗23·54,23,proposition,227,,PARTIAL,2,1,M3.HTrace M3.QTrace,recon
+∗23·55,23,proposition,227,,PARTIAL,2,1,M3.HTrace M3.QTrace,recon
+∗23·551,23,proposition,227,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·56,23,proposition,227,,EXACT-ANALOGUE,1,1,M3.HTrace M3.QTrace,recon
+∗23·57,23,proposition,227,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·58,23,proposition,227,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·59,23,proposition,227,,EXACT-ANALOGUE,3,2,M3.HTrace M3.QTrace,recon
+∗23·6,23,proposition,227,,PARTIAL,3,2,M3.HTrace M3.QTrace,recon
+∗23·61,23,proposition,227,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·62,23,proposition,227,,EXACT-ANALOGUE,2,2,M3.HTrace M3.QTrace,recon
+∗23·621,23,proposition,227,,EXACT-ANALOGUE,2,2,M3.HTrace M3.QTrace,recon
+∗23·63,23,proposition,227,,EXACT-ANALOGUE,1,1,M3.HTrace M3.QTrace,recon
+∗23·631,23,proposition,227,,EXACT-ANALOGUE,1,1,M3.HTrace M3.QTrace,recon
+∗23·632,23,proposition,227,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·633,23,proposition,227,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·64,23,proposition,228,,EXACT-ANALOGUE,3,2,M3.HTrace M3.QTrace,recon
+∗23·65,23,proposition,228,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·66,23,proposition,228,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·68,23,proposition,228,,EXACT-ANALOGUE,3,2,M3.HTrace M3.QTrace,recon
+∗23·69,23,proposition,228,,EXACT-ANALOGUE,3,2,M3.HTrace M3.QTrace,recon
+∗23·7,23,proposition,228,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·71,23,definition,228,,,2,0,,
+∗23·72,23,proposition,228,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·73,23,proposition,228,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·74,23,proposition,228,,EXACT-ANALOGUE,3,2,M3.HTrace M3.QTrace,recon
+∗23·8,23,proposition,228,,EXACT-ANALOGUE,1,1,M3.HTrace M3.QTrace,recon
+∗23·81,23,proposition,228,,RECONSTRUCTED,2,1,M3.HTrace M3.QTrace,recon
+∗23·811,23,proposition,228,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·82,23,proposition,228,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·83,23,proposition,228,,EXACT-ANALOGUE,1,1,M3.HTrace M3.QTrace,recon
+∗23·831,23,proposition,228,,EXACT-ANALOGUE,1,1,M3.HTrace M3.QTrace,recon
+∗23·84,23,proposition,228,,RECONSTRUCTED,2,1,M3.HTrace M3.QTrace,recon
+∗23·85,23,proposition,228,,RECONSTRUCTED,2,1,M3.HTrace M3.QTrace,recon
+∗23·86,23,proposition,228,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·87,23,proposition,228,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·88,23,proposition,228,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·89,23,proposition,228,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·9,23,proposition,228,,EXACT-ANALOGUE,2,1,M3.HTrace M3.QTrace,recon
+∗23·91,23,proposition,228,,EXACT-ANALOGUE,3,2,M3.HTrace M3.QTrace,recon
+∗23·92,23,proposition,228,,EXACT-ANALOGUE,1,1,M3.HTrace M3.QTrace,recon
+∗23·93,23,proposition,228,,EXACT-ANALOGUE,3,2,M3.HTrace M3.QTrace,recon
+∗23·94,23,proposition,228,,PARTIAL,3,2,M3.HTrace M3.QTrace,recon
+∗23·95,23,proposition,228,,EXACT-ANALOGUE,3,2,M3.HTrace M3.QTrace,recon

@@ -1,5 +1,5 @@
 number,class_now,exact_that_would_inherit_partial,exact_that_would_with_omitted
-∗14·1,EXACT,17,17
+∗14·1,EXACT,16,16
 ∗20·1,EXACT,12,12
 ∗14·11,EXACT,8,8
 ∗21·1,EXACT,5,5
@@ -15,8 +15,6 @@ number,class_now,exact_that_would_inherit_partial,exact_that_would_with_omitted
 ∗21·12,EXACT,2,2
 ∗22·44,EXACT,2,0
 ∗22·58,EXACT,2,0
-∗14·111,none,1,1
-∗14·112,RECONSTRUCTED,1,1
 ∗14·21,EXACT,1,1
 ∗14·22,EXACT,1,1
 ∗20·112,EXACT,1,1

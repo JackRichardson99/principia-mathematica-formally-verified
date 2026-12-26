@@ -1186,7 +1186,7 @@ number,citation,place,status
 ∗14·111,∗14·04,definition,used on the printed route
 ∗14·111,∗14·03,definition,used on the printed route
 ∗14·111,∗4·2,demonstration,"propositional step, not under its number"
-∗14·111,∗14·1,demonstration,not used under its number
+∗14·111,∗14·1,demonstration,discharged by definition (T2)
 ∗14·111,∗11·55,demonstration,cited entry formalized only in the other calculus
 ∗14·112,∗14·111,demonstration,not used under its number
 ∗14·112,∗14·03,prose,used on the printed route
@@ -1581,9 +1581,9 @@ number,citation,place,status
 ∗20·59,∗11·07,prose,cited entry has no Lean result
 ∗20·59,∗12·1,prose,not used under its number
 ∗20·59,∗12·11,prose,not used under its number
-∗20·6,∗20·071,definition,used in a proof
+∗20·6,∗20·071,definition,discharged by definition (T2); a Lean proof names it all the same
 ∗20·6,∗10·01,definition,used on the printed route
-∗20·6,∗20·07,definition,definition: written out
+∗20·6,∗20·07,definition,discharged by definition (T2)
 ∗20·6,∗4·2,demonstration,"propositional step, not under its number"
 ∗20·6,∗10·01,prose,used on the printed route
 ∗20·61,∗20·07,definition,discharged by definition (T2); a Lean proof names it all the same

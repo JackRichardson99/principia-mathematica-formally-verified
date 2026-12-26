@@ -97,7 +97,8 @@ class LeanSide(unittest.TestCase):
         P = "M2.SectionB.Hist."
         rows = [("M", "A", ""), C("D", "inductive"), C(P + "Hist", "def", "Nat"), C(P + "Stage", "def", "Nat"), ("X", "Not", "-"), ("X", "Nat", "-"),
                 C(P + "t9_1", "theorem", P + "Hist"), C(P + "t9_31", "theorem", f"Not {P}Stage"),
-                C(P + "Hist911", "def", "Nat"), C(P + "g9_1", "theorem", f"Not {P}Hist911"), C(P + "g9_2", "theorem", P + "Hist911")]
+                C(P + "Hist911", "def", "Nat"), C(P + "g9_1", "theorem", f"Not {P}Hist911"), C(P + "g9_2", "theorem", P + "Hist911"),
+                C(P + "Prac", "def", "Nat"), C(P + "n9_1", "theorem", f"Not {P}Prac"), C(P + "p9_1", "theorem", P + "Prac")]
         L = lean(rows, ["D"])
         yes, no = "yes,yes,yes,yes,0,t9_1", "no,no,no,no,1,t9_31; g9_1"       # the row of the second table (PR #203)
         for name, words, second, good in (("t9_1", "no", yes, True), ("t9_31", "yes; at (∃y).elementary does not suffice", no, True), ("t9_31", "no", yes, False),
@@ -111,12 +112,35 @@ class LeanSide(unittest.TestCase):
                              f"∗9·1,{words},—,yes,none,{name}\n", encoding="utf8")
                 g = Path(t) / bg.CALCULI_9
                 g.parent.mkdir(parents=True)
+                q = Path(t) / bg.PRACTICE / "STAR-9-10-11-RECONSTRUCTIONS.csv"
+                q.parent.mkdir(parents=True)
+                a, b, c, *_ = second.split(",")
+                q.write_text("entry,part,in_Hist,in_HistX,in_Prac,in_Stage,letters_of_the_Prac_verdict,lean_verdicts\n"
+                             f"∗9·1,whole,{a},{c},{'yes' if a == 'yes' else 'no'},{b},atoms,{'t9_1' if a == 'yes' else 't9_31; n9_1'}\n", encoding="utf8")
                 g.write_text("entry,part,in_Hist,in_Stage,in_HistX,in_Hist911,repetitions_of_9_at_least,lean_verdicts\n∗9·1,whole," + second + "\n", encoding="utf8")
                 if good:
                     self.assertEqual(len(bg.strength(Path(t), L, {})), 1)
                 else:
                     with self.assertRaises(SystemExit):
                         bg.strength(Path(t), L, {})
+
+
+class Practice(unittest.TestCase):
+    def test_a_verdict_on_prac_must_be_what_lean_says(self):
+        P = "M2.SectionB.Hist."
+        L = lean([("M", "A", ""), C("D", "inductive"), C(P + "Prac", "def", "Nat"), ("X", "Not", "-"), ("X", "Nat", "-"),
+                  C(P + "n9_1", "theorem", f"Not {P}Prac"), C(P + "p9_1", "theorem", P + "Prac"), C(P + "t9_1", "theorem", "Nat")], ["D"])
+        for x, prac, names, good in (("no", "yes", "p9_1", True), ("no", "no", "n9_1", True), ("yes", "yes", "t9_1", True),
+                                     ("no", "no", "p9_1", False), ("no", "yes", "n9_1", False), ("no", "yes", "t9_1", False), ("no", "no", "t9_1", False)):
+            with tempfile.TemporaryDirectory() as t:
+                q = Path(t) / bg.PRACTICE / "STAR-9-10-11-RECONSTRUCTIONS.csv"
+                q.parent.mkdir(parents=True)
+                q.write_text(f"entry,part,in_HistX,in_Prac,lean_verdicts\n∗9·1,whole,{x},{prac},{names}\n", encoding="utf8")
+                if good:
+                    self.assertEqual(len(bg.third_table(Path(t), L)), 1)
+                else:
+                    with self.assertRaises(SystemExit):
+                        bg.third_table(Path(t), L)
 
 
 class Fidelity(unittest.TestCase):
@@ -208,12 +232,12 @@ class Committed(unittest.TestCase):
         cls.t = {f: bg.table(GRAPH, f + ".csv") for f in ("nodes", "declarations", "edges", "citation-status", "printed-citations", "fidelity", "impact-partial", "impact-routes", "impact-unaudited", "sensitivity-pairs", "sensitivity-sets")}
 
     def test_layers(self):
-        self.assertEqual({e["layer"] for e in self.t["edges"]}, {"printed", "lean", "reading", "assumption", "extension", "strength"})
+        self.assertEqual({e["layer"] for e in self.t["edges"]}, {"printed", "lean", "reading", "assumption", "extension", "strength", "instance"})
 
     def test_ends_are_nodes(self):
         nodes = {n["number"] for n in self.t["nodes"]}
         for e in self.t["edges"]:
-            if e["layer"] not in ("printed", "reading"):
+            if e["layer"] not in ("printed", "reading", "instance"):
                 self.assertIn(e["source"], nodes)
             if e["layer"] == "lean":
                 self.assertTrue(e["target"] in nodes, e)
