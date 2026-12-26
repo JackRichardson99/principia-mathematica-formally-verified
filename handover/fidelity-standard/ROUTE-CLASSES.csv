@@ -1,0 +1,128 @@
+number,page,basis,local_class,inherited_class,inherits,class_before,standard,printed_citations,tacit_steps,exchanges,discharged_by_definition,emendations,uncited,lean_route,lean_other_proof,reason
+∗14·1,184,references,EXACT,none,,EXACT (#200),2.1,,T2,,(∗14·01): def_14_1; ∗4·2: def_14_1,,,route_1,route_1,the definition
+∗14·101,184,references,EXACT,EXACT,,EXACT (#200),2.1,,T2,,∗14·1: def_14_1,,,route_1,route_1,∗14·1 with the scope left out
+∗14·11,184,references,EXACT,none,,EXACT (#200),2.1,,T2,,(∗14·02): def_14_11; ∗4·2: def_14_11,,,route_1,route_1,the definition
+∗14·112,184,as in,RECONSTRUCTED,EXACT,unaudited: ∗14·111,RECONSTRUCTED (#200),2.1,∗14·111,T1; T2; T3: T3-09 (step 2),,,E1,,p14_112,p14_112,"""as in ∗14·111"", whose last line is misprinted, so with its correction"
+∗14·113,184,references,EXACT,RECONSTRUCTED,∗14·112; unaudited: ∗14·111,EXACT (#200),2.1,∗14·111 ∗14·112,T1,,,,,p14_113,p14_113,the two citations
+∗14·12,184,lines,EXACT,EXACT,,EXACT (#200),2.1,∗4·38 ∗10·1 ∗11·11 ∗11·3 ∗13·172 ∗10·11 ∗10·23,T1; T3: T3-06 (step (2)),,∗14·11: def_14_11,,,route_1 p14_12_a p14_12_2 p14_12_lines route_12,route_12,every line; ∗13·172 is carried under two quantifiers
+∗14·121,185,lines,EXACT,none,,EXACT (#200),2.1,∗10·1 ∗13·15,T1,,,,,p14_121_a p14_121_b p14_121_lines route_121,route_121,every line
+∗14·122,185,lines,EXACT,none,,EXACT (#200),2.1,∗10·22 ∗13·191 ∗4·71 ∗10·11 ∗10·27 ∗10·281 ∗13·195 ∗5·32,T1; T3: T3-09 (step (2)),,,,,p14_122_1 p14_122_a p14_122_b p14_122_2 p14_122_3 p14_122_lines p14_122,p14_122,every line
+∗14·13,186,lines,EXACT,EXACT,,EXACT (#200),2.1,∗13·16 ∗4·36 ∗10·11 ∗10·281,T1,,∗14·1: def_14_1,,,route_1 route_13,route_13,every line; ∗13·16 is cited
+∗14·142,187,lines,PARTIAL,EXACT,,PARTIAL (#200),2.1,∗13·195 ∗10·35 ∗14·121 ∗3·27,"T1; T3: T3-08 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,∗14·1: def_14_1,,∗13·16,route_1 p14_142,p14_142,∗13·195 is used with a = b turned round
+∗14·145,187,lines,PARTIAL,EXACT,unaudited: ∗14·111,PARTIAL (#200),2.1,∗13·195 ∗10·35 ∗14·111,"T1; T3: T3-05 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,∗14·1: def_14_1,,∗13·16,p14_145,p14_145,the same
+∗14·15,188,lines,EXACT,EXACT,,EXACT (#200),2.1,∗13·195 ∗13·192,"T1; T3: T3-09 (step (1)), T3-03 (step 3), T3-07 (step 3), T3-09 (step 3)",,∗14·1: def_14_1,,,route_1 p14_15_1 p14_15_a p14_15,p14_15,"every line; φx is replaced by x = b under ""(∃c)"""
+∗14·16,188,lines,RECONSTRUCTED,EXACT,,RECONSTRUCTED (#200),2.1,∗13·192 ∗14·13 ∗14·15 ∗10·1 ∗10·23,"T1; T3: T3-03 (step (2)), T3-07 (step (2)), T3-09 (step (2))",,∗14·1: def_14_1,E7,,route_1 p14_16_2 p14_16_3 p14_16_4 p14_16_lines p14_16,p14_16,"the last citation is emended. ∗10·11·23 is cited once emended, so nothing is tacit"
+∗14·17,188,lines,EXACT,EXACT,,EXACT (#200),2.1,∗14·15 ∗10·11 ∗10·21 ∗10·1 ∗4·22 ∗13·15 ∗10·23 ∗12·1,"T1; T3: T3-09 (step 2), T3-10 (step (4)), T3-08 (step (4))",,,,,printed_14_17 p14_17_a p14_17_2 lines17 p14_17 line4_turned,p14_17 printed_14_17 lines17,"every line; an equivalence is taken under ""(∃c)"""
+∗14·171,189,lines,EXACT,EXACT,,EXACT (#200),2.1,∗14·17 ∗10·1 ∗12·1 ∗13·15,"T1; T3: T3-06 (step (1)), T3-04 (step 2), T3-08 (step 2)",,,,,p14_171_1 p14_171_a p14_171_2 p14_171 printed_14_171,p14_171 printed_14_171,"every line; the same, and ""≡_ψ"" is weakened to ""⊃_ψ"""
+∗14·18,189,lines,EXACT,EXACT,,EXACT (#200),2.1,∗10·1 ∗10·11 ∗10·28 ∗10·35,T1; T3: T3-09 (step 4),,∗14·1: def_14_1; ∗14·11: def_14_11,,,p14_18_a p14_18_b p14_18_lines p14_18,p14_18,every line
+∗14·2,189,lines,EXACT,EXACT,,EXACT (#200),2.1,∗13·195,"T1; T3: T3-09 (step (1)), T3-01 (step Prop)",,∗14·101: def_14_1,,,p14_2_1 p14_2_lines p14_2,p14_2,"every line; Id is taken under ""(x)"""
+∗14·201,189,lines,EXACT,EXACT,,EXACT (#200),2.1,∗10·1 ∗13·15,"T1; T3: T3-08 (step 2), T3-08 (step Prop)",,∗14·11: def_14_11,,,route_1 p14_201_a p14_201_lines route_201,route_201,"every line; ∗10·1 and ∗13·15 are taken under ""(∃b)"""
+∗14·202,189,lines,PARTIAL,EXACT,,PARTIAL (#200),2.1,∗13·195,"T1; T3: T3-09 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,∗14·1: def_14_1,,∗13·16,route_1 p14_202,p14_202,"the second half does not go ""in the same way"" without ∗13·16"
+∗14·204,190,lines,EXACT,PARTIAL,∗14·202,EXACT (#200),2.1,∗14·202 ∗10·11 ∗10·281,T1,,∗14·11: def_14_11,,,p14_204_a p14_204_lines p14_204,p14_204,every line
+∗14·205,190,references,EXACT,PARTIAL,∗14·202,EXACT (#200),2.1,∗14·202,T1; T3: T3-09 (step Prop),,∗14·1: def_14_1,,,p14_202 p14_205,p14_205,"∗14·202 is put under ""(∃b)"""
+∗14·21,190,lines,EXACT,EXACT,,EXACT (#200),2.1,∗10·5,T1,,∗14·1: def_14_1; ∗14·11: def_14_11,,,route_1 p14_21_lines route_21,route_21,every line
+∗14·22,190,lines,EXACT,EXACT,,EXACT (#200),2.1,∗14·122 ∗4·71 ∗10·11 ∗10·281,T1,,∗14·11: def_14_11; ∗14·101: def_14_1,,,p14_22_1 p14_22_lines route_22,route_22,"every line, now by ∗14·122"
+∗14·23,191,lines,EXACT,EXACT,,EXACT (#200),2.1,∗14·22 ∗10·5 ∗3·26 ∗14·21,T1; T3: T3-09 (step (1)),,,,,p14_22_lines p14_23_1 p14_21_lines p14_23_lines p14_23,p14_23,"every line, now by ∗10·5"
+∗14·24,191,lines,EXACT,EXACT,,EXACT (#200),2.1,∗4·24 ∗10·281,T1; T3: T3-09 (step 2),,∗14·1: def_14_1; ∗14·11: def_14_11,,,route_1 p14_24,p14_24,every line
+∗14·241,191,lines,PARTIAL,PARTIAL,∗14·202; unaudited: ∗14·203,PARTIAL (#200),2.1,∗14·203 ∗10·11 ∗10·21 ∗4·71 ∗13·191 ∗10·22 ∗14·202,"T1; T3: T3-07 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,,,∗13·16,p14_203 p14_241 p14_202,p14_241,∗13·191 is used with y = x for x = y
+∗14·242,192,references,EXACT,PARTIAL,∗14·202,EXACT (#200),2.1,∗14·202 ∗14·15,T1,,,,,p14_242,p14_242,the two citations
+∗14·25,192,lines,EXACT,PARTIAL,∗14·202,EXACT (#200),2.1,∗4·84 ∗10·27 ∗10·271 ∗13·191 ∗14·242 ∗10·11 ∗10·23,"T1; T3: T3-06 (step 1), T3-07 (step 1)",,∗14·11: def_14_11,,,p14_25_a p14_25_b p14_25_1 p14_25_lines p14_25,p14_25,every line
+∗14·26,192,lines,EXACT,PARTIAL,∗14·202,EXACT (#200),2.1,∗10·311 ∗10·281 ∗13·195 ∗14·242 ∗10·11 ∗10·23 ∗14·25,T1,,∗14·11: def_14_11,,,route_1 p14_26_a p14_26_b p14_26_c p14_26_2 p14_26_3 p14_26_lines p14_26,p14_26,every line
+∗14·27,192,lines,EXACT,PARTIAL,∗14·202,EXACT (#200),2.1,∗4·86 ∗4·21 ∗10·11 ∗10·27 ∗10·271 ∗14·202 ∗14·242,T1,,,,,p14_27_1 p14_27_a p14_27_b p14_27_c p14_27_2 p14_27_lines p14_27,p14_27,"every line, line (1) as on the page"
+∗14·271,192,lines,EXACT,none,,EXACT (#200),2.1,∗4·86 ∗10·11 ∗10·27 ∗10·271 ∗10·21 ∗10·281,T1; T2,,,,,p14_271_a p14_271_b p14_271_c p14_271_lines p14_271,p14_271,every line
+∗14·272,193,lines,EXACT,EXACT,,EXACT (#200),2.1,∗4·86 ∗10·11 ∗10·414 ∗10·21 ∗10·281,T1; T3: T3-07 (step 2),,∗14·101: def_14_1,,,p14_272_a cite10_414 p14_272_b p14_272_lines p14_272,p14_272,every line; ∗10·271 follows ∗10·414 unsaid
+∗14·28,193,lines,EXACT,EXACT,,EXACT (#200),2.1,∗13·15 ∗4·73 ∗10·11 ∗10·281,T1; T2,,∗14·1: def_14_1; ∗14·11: def_14_11,,,route_28,route_28,every line
+∗14·31,194,lines,EXACT,PARTIAL,∗14·202,EXACT (#200),2.1,∗14·242 ∗4·37 ∗10·23,T1; T3: T3-04 (step Prop),,∗14·11: def_14_11,,,p14_31_1 p14_31_2 p14_31_3 p14_31,p14_31,every line
+∗14·33,195,as in,EXACT-ANALOGUE,PARTIAL,∗14·202,EXACT-ANALOGUE (#200),2.1,∗14·242 ∗4·85 ∗10·23,T1; T3: T3-04 (step Prop),,∗14·11: def_14_11,,,p14_33_3 p14_33,p14_33,"references, and ""in precisely the same way as ∗14·31"""
+∗14·331,195,as in,EXACT-ANALOGUE,PARTIAL,∗14·202,EXACT-ANALOGUE (#200),2.1,∗4·84 ∗14·242 ∗10·23,T1; T3: T3-04 (step Prop),,∗14·11: def_14_11,,,p14_331_3 p14_331,p14_331,the same
+∗14·332,195,as in,EXACT-ANALOGUE,PARTIAL,∗14·202,EXACT-ANALOGUE (#200),2.1,∗4·86 ∗14·242 ∗10·23,T1; T3: T3-04 (step Prop),,∗14·11: def_14_11,,,p14_332_3 p14_332,p14_332,the same
+∗14·34,195,lines,EXACT,EXACT,,EXACT (#200),2.1,∗10·35,T1; T3: T3-09 (step Prop),,∗14·1: def_14_1,,,route_1 p14_34_a p14_34,p14_34,every line
+∗20·1,200,references,EXACT,none,,EXACT (#200),2.1,,T2,,(∗20·01): star20_01 p20_1; ∗4·2: star20_01 p20_1,,,p20_1,p20_1,the definition
+∗20·11,200,lines,EXACT,EXACT,,EXACT (#200),2.1,∗4·86 ∗4·36 ∗10·281,"T1; T3: T3-06 (step 1), T3-07 (step 1), T3-02 (step 1), T3-06 (step 2)",,∗20·1: star20_01 p20_1,,,p20_11_a p20_11_b p20_11_lines p20_11 p20_11_at p20_11_all,p20_11,"every line, now with ""≡_φ""; ∗4·86 is used under ""(x)"""
+∗20·111,200,lines,EXACT,EXACT,,EXACT (#200),2.1,∗10·11 ∗10·21 ∗10·281,T1; T3: T3-03 (step 1),,∗20·1: star20_01 p20_1,,,p20_111_a p20_111_1 p20_111_lines p20_111,p20_111,every line; the hypothesis is taken at ψ by ∗10·1
+∗20·112,200,lines,EXACT,EXACT,,EXACT (#200),2.1,∗12·1 ∗20·111,T3: T3-08 (step Prop),,,,,p20_112_a p20_112_lines,p20_112,"now forward from ∗12·1; ∗20·111 is taken under ""(∃g)"""
+∗20·12,201,references,EXACT,EXACT,,EXACT (#200),2.1,∗20·11 ∗12·1,"T1; T3: T3-10 (step Prop), T3-08 (step Prop)",,,,,p20_11 p20_12,p20_12,"∗20·11 is taken under ""(∃φ)"""
+∗20·13,201,lines,PARTIAL,EXACT,,PARTIAL (#200),2.1,∗12·1 ∗10·321 ∗13·195,"T1; T2; T3: T3-04, T3-05, T3-09, T3-10 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,∗20·1: star20_01 p20_1,,∗11·55,p20_1 p20_13_1 p20_13,p20_13,(∃θ) is brought to the front with ∗20·1 alone cited
+∗20·14,201,lines,PARTIAL,EXACT,,PARTIAL (#200),2.1,∗13·195 ∗10·322,"T1; T2; T3: T3-04, T3-09, T3-10 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,∗20·1: star20_01 p20_1,,∗11·55,p20_1 p20_13_1 p20_14,p20_14,the same
+∗20·15,201,references,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗20·13 ∗20·14,T1,,,,,p20_15,p20_15,the two citations
+∗20·151,201,lines,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗20·15 ∗10·11 ∗10·28 ∗12·1,,,,,,p20_151_a p20_151_1 p20_151_lines p20_151,p20_151,"every line, now by ∗20·15"
+∗20·16,202,references,EXACT,EXACT,,EXACT (#200),2.1,∗20·12,T1; T3: T3-08 (step Prop),,,,,p20_16,p20_16,"the second factor is kept under ""(∃φ)"""
+∗20·17,202,references,EXACT,EXACT,,EXACT (#200),2.1,∗20·16 ∗10·1,T1; T3: T3-04 (step Prop),,,,,p20_17,p20_17,"""(∃φ)"" is taken away"
+∗20·18,202,references,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗20·11 ∗20·15,T1,,,,,p20_18_lines,p20_18,the two citations
+∗20·2,202,lines,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗20·15 ∗4·2 ∗10·11,T1,,,,,p20_2_1 p20_2,p20_2,every line; ∗10·11 is cited
+∗20·21,202,references,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗20·15 ∗10·32,T1,,,,,p20_21,p20_21,the two citations
+∗20·22,202,references,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗20·15 ∗10·301,T1,,,,,p20_22_lines,p20_22,the two citations
+∗20·23,203,references,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗20·21 ∗20·22,T1,,,,,p20_23,p20_23,the two citations
+∗20·24,203,references,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗20·21 ∗20·22,T1,,,,,p20_24,p20_24,the two citations
+∗20·3,203,lines,EXACT,EXACT,,EXACT (#200),2.1,∗10·43 ∗10·35 ∗12·1,"T1; T2; T3: T3-10 (step 1), T3-09 (step 1), T3-09 (step 3), T3-09 (step 4)",,∗20·1: star20_01 p20_1; ∗20·02: star20_02,,,p20_1 Lines3 lines3 p20_3_c p20_3 p20_1_turned,p20_3,"every line; ∗10·43 is taken under ""(∃φ)"""
+∗20·31,203,references,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗20·15 ∗20·3,T1; T3: T3-07 (step Prop),,,,,p20_15 p20_31_lines in_both p20_31_std,p20_31,"now from ∗20·15·3; ∗20·3 is taken under ""≡ₓ"""
+∗20·32,203,references,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗20·3 ∗20·15,T1; T3: T3-01 (step 1),,,,,p20_3all p20_32_lines,p20_32,the two citations
+∗20·33,203,lines,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗20·31 ∗20·3,T1; T3: T3-07 (step Prop),,,,,p20_31_lines p20_33_lines in_right p20_33_std,p20_33,"now from ∗20·31; ∗20·3 is taken under ""≡ₓ"""
+∗20·34,203,lines,EXACT,EXACT,,EXACT (#200),2.1,∗4·2 ∗20·3 ∗13·1,T1; T2; T3: T3-07 (step 2),,∗20·07: def_20_07 def_20_07_at,,,p20_34,p20_34,"every line; ∗20·3 is taken under ""(φ)"""
+∗20·35,204,references,EXACT,EXACT,,EXACT (#200),2.1,∗20·3 ∗13·11,T1; T2; T3: T3-07 (step 1),,,,,p20_35_lines cite13_11,p20_35,"now by ∗13·11; ∗20·3 is taken under ""(φ)"""
+∗20·4,204,references,PARTIAL,EXACT,,PARTIAL (#193),2.1,∗20·3 ∗20·03,"T1; T2; T3: T3-04, T3-05 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,,,∗11·23,p20_4 up3 isCls_swap,g_4,∗11·23 is not cited; ∗20·3 is used one type up
+∗20·41,204,references,EXACT,PARTIAL,∗20·13 ∗20·14 ∗20·4,EXACT (#193),2.1,∗20·4 ∗20·151,T1,,,,,p20_41,m_41,the two citations and detachment
+∗20·42,204,lines,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗20·3 ∗10·11 ∗20·15,T1,,,,,p20_3all p20_32_lines,p20_32,every line; ∗10·11 is cited
+∗20·43,204,references,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗20·31,,,,,,p20_31_lines p20_31_std,p20_31,∗20·31 in Greek letters
+∗20·5,204,lines,EXACT,EXACT,,EXACT (#200),2.1,∗20·3,T1; T3: T3-09 (step 2),,∗14·1: def_14_1,,,p20_5,p20_5,"every line; ∗20·3 is taken under ""(∃c)"""
+∗20·51,204,lines,EXACT,EXACT,,EXACT (#193),2.1,∗20·5 ∗20·3 ∗10·11 ∗14·17,T1; T2 (∗20·07); T3: T3-07 (step 2),,,,,p20_51a p20_51b p20_51,star20_51,"three printed lines, each with its citations"
+∗20·52,204,lines,EXACT,PARTIAL,∗14·202,EXACT (#193),2.1,∗20·51 ∗10·11 ∗10·281 ∗14·204,T1,,,,,p20_52a p20_52,star20_52,"line (1) and the conclusion, each with its citations"
+∗20·55,205,lines,PARTIAL,PARTIAL,∗20·13 ∗20·14; unaudited: ∗20·54,PARTIAL (#193),2.1,∗20·33 ∗20·54,"T1; T2; T3: T3-01, T3-09 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,∗14·1: def_14_1,,∗20·21; a change of scope by ∗12·1,p20_55a p20_55 p20_55' iota_line,m_55,see cc-116/ROUTES.md §2
+∗20·56,205,references,EXACT-ANALOGUE,PARTIAL,∗20·13 ∗20·14 ∗20·55; unaudited: ∗20·54,EXACT-ANALOGUE (#193),2.1,∗20·55 ∗14·21,T1; T2 (∗20·072),,,,,p20_56_cited p14_21_class,m_56,∗14·21 is for descriptions of individuals and is cited for a class. PM say on p. 206 that analogues are quoted by the number of the original; ∗20·56 comes just before that sentence
+∗20·57,205,lines,PARTIAL,PARTIAL,∗20·13 ∗20·14; unaudited: ∗20·54,PARTIAL (#193),2.1,∗20·54 ∗13·183,"T1; T2; T3: T3-03, T3-07, T3-09 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,∗14·1: def_14_1,,∗20·21; ∗20·25 for ∗13·183; a change of scope by ∗12·1,p20_57 iota_line,g_57,see cc-116/ROUTES.md §2
+∗20·58,205,lines,PARTIAL,PARTIAL,∗20·13 ∗20·14; unaudited: ∗20·54,PARTIAL (#193),2.1,∗4·2 ∗10·11 ∗20·54,"T1; T2; T3: T3-01, T3-09 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,∗14·1: def_14_1,,∗20·21; a change of scope by ∗12·1,p20_58 iota_line,g_58,see cc-116/ROUTES.md §2
+∗20·59,206,lines,PARTIAL,EXACT,,PARTIAL (#193),2.1,∗14·13,"T1; T2; T3: T3-04, T3-05, T3-09 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,∗20·1: star20_01 p20_1,,"∗11·23, twice",p20_59_lines p20_59,g_59,see cc-116/ROUTES.md §2
+∗20·61,206,lines,EXACT,none,,EXACT (#200),2.1,∗10·1,T2,,∗20·07: def_20_07 def_20_07_at,,,p20_61,p20_61,every line
+∗20·62,207,lines,RECONSTRUCTED,none,,RECONSTRUCTED (#200),2.1,∗10·11,T2,,,E9,,g_62,g_62,a rule stated and proved in words; the formula is ours
+∗20·63,207,lines,RECONSTRUCTED,none,,RECONSTRUCTED (#200),2.1,∗4·2 ∗10·12,T1; T2,,∗20·07: def_20_07 def_20_07_at,E8,,p20_63 p20_63_b cite10_2,p20_63,the second line does not follow from its citation as printed
+∗20·631,207,lines,PARTIAL,PARTIAL,∗20·13 ∗20·14,PARTIAL (#200),2.1,∗20·151,T2,,,,citations not used: ∗20·151 ∗10·121,g_631,g_631,"in words; a statement about typing in Lean, shown directly"
+∗20·632,207,lines,PARTIAL,none,,PARTIAL (#200),2.1,,T2,,(∗20·01): star20_01 p20_1,,citation not used: ∗10·122,g_632,g_632,the same
+∗20·633,207,references,RECONSTRUCTED,none,,RECONSTRUCTED (#193),2.1,∗11·07,,,,E6,,cite11_07 p20_633 p20_633c,g_633,"the proposition is in words, and so is its reason. The formula, two orders of (φ), (ψ), is ours, and ∗11·07, primitive in PM, is derived"
+∗20·64,207,lines,EXACT,none,,EXACT (#200),2.1,∗4·2 ∗10·14,T2,,∗20·07: def_20_07 def_20_07_at,,,p20_64_lines cite10_14,p20_64,"every line, now by ∗10·14"
+∗20·7,208,references,EXACT,EXACT,,EXACT (#200),2.1,∗20·112,T2,,,,,p20_112_lines,p20_112,∗20·112 in Greek letters
+∗20·701,208,as in,EXACT-ANALOGUE,EXACT,,EXACT-ANALOGUE (#193),2.1,∗20·112 ∗12·11,"T1; T2 (∗20·07); T3: T3-08 (step 2), T3-06 (step 2)","∗11·2, 1: (φ) : (x) to (x) : (φ); ∗11·2, 2: (x) : (φ) to (φ) : (x)",,,,p20_701b p20_701_lines forced_701 p20_701_std,g_701,"∗20·112 with ∗12·11 for ∗12·1, as PM direct"
+∗20·702,208,as in,EXACT-ANALOGUE,EXACT-ANALOGUE,∗20·701,EXACT-ANALOGUE (#193),2.1,∗20·701,"T1; T2 (∗20·07); T3: T3-08 (step 2), T3-06 (step 2)","∗11·2, 1, and no other: (x) : (φ) to (φ) : (x)",,,,p20_702b p20_702_lines forced_702 p20_702_std,g_702,as ∗20·701
+∗20·703,208,lines,RECONSTRUCTED,EXACT,,RECONSTRUCTED (#193),2.1,∗10·311 ∗11·11 ∗11·3 ∗11·341 ∗10·35 ∗10·11 ∗10·281 ∗12·11,"T1; T2 (∗20·07); T3: T3-06 (step (1)), T3-10 (step (2)), T3-09 (step (2)), T3-06 (step (2))",,∗20·1: star20_01 p20_1,E4; E5,,p20_703_1 p20_703_1b p20_703b p20_703_1c p20_703_2 p20_703_3b p20_703_lines p20_703_turned,g_703,"line (2) does not come from the line before it as printed, and ∗10·281 cannot give line (3)"
+∗20·8,209,lines,EXACT,PARTIAL,∗20·13 ∗20·14,EXACT (#200),2.1,∗13·3 ∗10·11 ∗10·21 ∗20·15,T1,,,,,p20_8_a p20_8_lines,p20_8,"every line, now by ∗20·15"
+∗21·1,213,references,EXACT,none,,EXACT (#200),2.1,,T2,,(∗21·01): star21_01 p20_1; ∗4·2: star21_01 p20_1,,,p20_1,p20_1,the definition
+∗21·11,213,references,EXACT,EXACT,,EXACT (#200),2.1,∗4·86 ∗4·36 ∗10·281,"T1; T3: T3-06 (step 1), T3-07 (step 1), T3-02 (step 1)",,∗21·1: star21_01 p20_1,,,p20_11_a p20_11_b p20_11_lines p20_11_at p20_11_all,p20_11,as ∗20·11
+∗21·111,213,references,RECONSTRUCTED,EXACT,,RECONSTRUCTED (#200),2.1,∗11·11 ∗11·3 ∗10·281,T1; T3: T3-03 (step 1),,∗21·1: star21_01 p20_1,E2,,p20_111_a p20_111_1 p20_111_lines,p20_111,the statement is emended
+∗21·112,214,references,EXACT,RECONSTRUCTED,∗21·111,EXACT (#200),2.1,∗12·1 ∗21·111,T3: T3-08 (step Prop),,,,,p20_112_lines,p20_112,as ∗20·112
+∗21·12,214,references,EXACT,EXACT,,EXACT (#200),2.1,∗21·11 ∗12·11,"T1; T3: T3-10 (step Prop), T3-08 (step Prop)",,,,,p20_12,p20_12,as ∗20·12
+∗21·13,214,references,PARTIAL,EXACT,,PARTIAL (#200),2.1,∗12·11 ∗13·195,"T1; T2; T3: T3-04, T3-05, T3-09, T3-10 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,∗21·1: star21_01 p20_1,,∗11·55 ∗10·321 (for two variables),p20_13_1 p20_13,p20_13,"as ∗20·13, and ∗10·321 is not cited"
+∗21·14,214,as in,PARTIAL,PARTIAL,∗20·14,PARTIAL (#200),2.1,∗20·14,"T1; T2; T3: T3-04, T3-09, T3-10 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,,,∗11·55,p20_13_1 p20_14,p20_14,as ∗20·14
+∗21·15,214,references,EXACT,PARTIAL,∗20·14 ∗21·13 ∗21·14,EXACT (#200),2.1,∗21·13 ∗21·14,T1,,,,,p20_15,p20_15,the two citations
+∗21·151,214,references,EXACT,PARTIAL,∗20·14 ∗21·13 ∗21·14,EXACT (#200),2.1,∗21·15 ∗12·11,T3: T3-08 (step Prop),,,,,p20_151_a p20_151_1 p20_151_lines,p20_151,"∗10·11·28, cited in ∗20·151, is not cited"
+∗21·16,214,references,EXACT,EXACT,,EXACT (#200),2.1,∗21·12,T1; T3: T3-08 (step Prop),,,,,p20_16,p20_16,as ∗20·16
+∗21·17,214,references,EXACT,EXACT,,EXACT (#200),2.1,∗21·16 ∗10·1,T1; T3: T3-04 (step Prop),,,,,p20_17,p20_17,as ∗20·17
+∗21·18,214,references,EXACT,PARTIAL,∗20·14 ∗21·13 ∗21·14,EXACT (#200),2.1,∗21·11 ∗21·15,T1,,,,,p20_18_lines,p20_18,the two citations
+∗21·2,214,references,EXACT,PARTIAL,∗20·14 ∗21·13 ∗21·14,EXACT (#200),2.1,∗21·15 ∗4·2,T1; T3: T3-01 (step Prop),,,,,p20_2_1 p20_2,p20_2,∗11·11 is not cited
+∗21·21,214,references,EXACT-ANALOGUE,PARTIAL,∗20·14 ∗21·13 ∗21·14,EXACT-ANALOGUE (#200),2.1,∗21·15 ∗10·32,T1,,,,,p20_21,p20_21,∗10·32 is cited for two variables
+∗21·22,214,references,EXACT-ANALOGUE,PARTIAL,∗20·14 ∗21·13 ∗21·14,EXACT-ANALOGUE (#200),2.1,∗21·15 ∗10·301,T1,,,,,p20_22_lines,p20_22,∗10·301 is cited for two variables
+∗21·23,214,references,EXACT,PARTIAL,∗20·14 ∗21·13 ∗21·14,EXACT (#200),2.1,∗21·21 ∗21·22,T1,,,,,p20_23,p20_23,the two citations
+∗21·24,214,references,EXACT,PARTIAL,∗20·14 ∗21·13 ∗21·14,EXACT (#200),2.1,∗21·21 ∗21·22,T1,,,,,p20_24,p20_24,the two citations
+∗21·3,214,references,EXACT-ANALOGUE,EXACT,,EXACT-ANALOGUE (#200),2.1,∗10·43 ∗10·35 ∗12·11,"T1; T2; T3: T3-10 (step 1), T3-09 (step 1)",,∗21·1: star21_01 p20_1; ∗21·02: star21_02,,,p21_3 p20_1_turned,p21_3,"∗10·43 is cited for two variables, and is taken under ""(∃φ)"""
+∗21·31,215,references,EXACT,PARTIAL,∗20·14 ∗21·13 ∗21·14,EXACT (#200),2.1,∗21·15 ∗21·3,T1; T3: T3-07 (step Prop),,,,,p20_31_lines in_both p20_31_std,p20_31,as ∗20·31
+∗21·32,215,references,EXACT,PARTIAL,∗20·14 ∗21·13 ∗21·14,EXACT (#200),2.1,∗21·3 ∗21·15,T1; T3: T3-01 (step 1),,,,,p21_3all p20_32_lines,p20_32,the two citations
+∗21·33,215,references,EXACT,PARTIAL,∗20·14 ∗21·13 ∗21·14,EXACT (#200),2.1,∗21·31 ∗21·3,T1; T3: T3-07 (step Prop),,,,,p20_31_lines p20_33_lines in_right p20_33_std,p20_33,as ∗20·33
+∗21·4,215,references,PARTIAL,EXACT,,PARTIAL (#193),2.1,∗20·3 ∗21·03,"T1; T2; T3: T3-04, T3-05 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,,,∗11·23,p20_4 up3 isCls_swap,g_4,∗11·23 is not cited; ∗20·3 is used one type up
+∗21·41,215,references,EXACT,PARTIAL,∗20·14 ∗21·13 ∗21·14 ∗21·4,EXACT (#193),2.1,∗21·4 ∗21·151,T1,,,,,p20_41,m_41,the two citations and detachment
+∗21·42,215,references,EXACT,PARTIAL,∗20·14 ∗21·13 ∗21·14,EXACT (#200),2.1,∗21·3 ∗21·15,T1; T3: T3-01 (step 1),,,,,p21_3all p20_32_lines,p20_32,the two citations
+∗21·43,215,references,EXACT,PARTIAL,∗20·14 ∗21·13 ∗21·14,EXACT (#200),2.1,∗21·15 ∗21·3,T1; T3: T3-07 (step Prop),,,,,p20_31_lines in_both p20_31_std,p20_31,as ∗20·31
+∗21·55,215,references,PARTIAL,PARTIAL,∗20·14 ∗21·13 ∗21·14; unaudited: ∗21·54,PARTIAL (#193),2.1,∗21·33 ∗21·54,"T1; T2; T3: T3-01, T3-09 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,∗14·1: def_14_1,,∗21·21; a change of scope by ∗12·11,p20_55a p20_55 p20_55' iota_line,m_55,see cc-116/ROUTES.md §2
+∗21·56,215,references,EXACT-ANALOGUE,PARTIAL,∗20·14 ∗21·13 ∗21·14 ∗21·55; unaudited: ∗21·54,EXACT-ANALOGUE (#193),2.1,∗21·55 ∗14·21,T1; T2 (∗21·072),,,,,p20_56_cited p14_21_class,m_56,"as ∗20·56, for a description of a relation"
+∗21·57,215,references,PARTIAL,PARTIAL,∗20·14 ∗21·13 ∗21·14; unaudited: ∗21·54,PARTIAL (#193),2.1,∗21·54 ∗13·183,"T1; T2; T3: T3-03, T3-07, T3-09 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,∗14·1: def_14_1,,∗21·21; ∗21·25 for ∗13·183; a change of scope by ∗12·11,p20_57 iota_line,g_57,see cc-116/ROUTES.md §2
+∗21·58,215,references,PARTIAL,PARTIAL,∗20·14 ∗21·13 ∗21·14; unaudited: ∗21·54,PARTIAL (#193),2.1,∗4·2 ∗10·11 ∗21·54,"T1; T2; T3: T3-01, T3-09 (as read from the Lean proof, not audited step by step: the route is PARTIAL without them)",,∗14·1: def_14_1,,∗21·21; a change of scope by ∗12·11,p20_58 iota_line,g_58,see cc-116/ROUTES.md §2
+∗21·61,215,as in,EXACT-ANALOGUE,EXACT,,EXACT-ANALOGUE (#200),2.1,∗20·61,T2,,,,,p20_61,p20_61,as ∗20·61
+∗21·62,215,as in,RECONSTRUCTED,RECONSTRUCTED,∗20·62,RECONSTRUCTED (#200),2.1,∗20·62,T2,,,E9,,g_62,g_62,as ∗20·62
+∗21·63,215,as in,RECONSTRUCTED,RECONSTRUCTED,∗20·63,RECONSTRUCTED (#200),2.1,∗20·63,T1; T2,,,E8,,p20_63_b p20_63,p20_63,as ∗20·63
+∗21·631,215,as in,PARTIAL,PARTIAL,∗20·13 ∗20·14 ∗20·631,PARTIAL (#200),2.1,∗20·631,T2,,,,as in ∗20·631,g_631,g_631,as ∗20·631
+∗21·632,216,as in,PARTIAL,PARTIAL,∗20·632,PARTIAL (#200),2.1,∗20·632,T2,,,,as in ∗20·632,g_632,g_632,as ∗20·632
+∗21·633,216,as in,RECONSTRUCTED,none,,RECONSTRUCTED (#193),2.1,∗11·07,,,,E6,,cite11_07 p20_633 p20_633c,g_633,"as ∗20·633, to which PM refer"
+∗21·64,216,as in,EXACT-ANALOGUE,EXACT,,EXACT-ANALOGUE (#200),2.1,∗20·64,T2,,,,,p20_64_lines,p20_64,as ∗20·64
+∗21·7,216,as in,EXACT-ANALOGUE,EXACT,,EXACT-ANALOGUE (#200),2.1,∗20·7,T2,,,,,p20_112_lines,p20_112,as ∗20·7
+∗21·701,216,as in,EXACT-ANALOGUE,EXACT-ANALOGUE,∗20·701,EXACT-ANALOGUE (#193),2.1,∗20·701,"T1; T2 (∗21·07); T3: T3-08 (step 2), T3-06 (step 2)","∗11·2, 1: (R) : (x) to (x) : (R); ∗11·2, 2: (x) : (R) to (R) : (x)",,,,p20_701b p20_701_lines forced_701 p20_701_std,g_701,"as ∗20·701, for a relation"
+∗21·702,216,as in,RECONSTRUCTED,EXACT-ANALOGUE,∗20·701 ∗20·702,RECONSTRUCTED (#193),2.1,∗20·702,"T1; T2 (∗21·07); T3: T3-08 (step 2), T3-06 (step 2)","∗11·2, 1, and no other: (x) : (R) to (R) : (x)",,E3,,p20_702b p20_702_lines forced_702 p20_702_std,g_702,"the statement is printed with g!(R, x) for f(x, R)"
+∗21·703,216,as in,RECONSTRUCTED,RECONSTRUCTED,∗20·703,RECONSTRUCTED (#193),2.1,∗20·703,"T1; T3: T3-06 (step (1)), T3-10 (step (2)), T3-09 (step (2)), T3-06 (step (2))",,,E4; E5,,p20_703_1 p20_703_1b p20_703b p20_703_1c p20_703_2 p20_703_3b p20_703_lines p20_703_turned,g_703,"the demonstration referred to is that of ∗20·703, with its emendations. The statement is as printed"
+∗21·704,216,as in,RECONSTRUCTED,RECONSTRUCTED,∗20·703,RECONSTRUCTED (#193),2.1,∗20·703,"T1; T3: T3-06 (step (1)), T3-10 (step (2)), T3-09 (step (2)), T3-06 (step (2))",,,E4; E5,,p20_703_1 p20_703_1b p20_703b p20_703_1c p20_703_2 p20_703_3b p20_703_lines p20_703_turned,g_703,"the demonstration referred to is that of ∗20·703, with its emendations. The statement is as printed"
+∗21·705,216,as in,RECONSTRUCTED,RECONSTRUCTED,∗20·703,RECONSTRUCTED (#193),2.1,∗20·703,"T1; T3: T3-06 (step (1)), T3-10 (step (2)), T3-09 (step (2)), T3-06 (step (2))",,,E4; E5,,p20_703_1 p20_703_1b p20_703b p20_703_1c p20_703_2 p20_703_3b p20_703_lines p20_703_turned,g_703,"the demonstration referred to is that of ∗20·703, with its emendations. The statement is as printed"
