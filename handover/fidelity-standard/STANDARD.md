@@ -1,12 +1,13 @@
-# The standard of historical fidelity (CC-126), version 2.1
+# The standard of historical fidelity (CC-126), version 2.2
 
 26 December 2026 · Claude (AI-assisted).
 **Status of CC-126: APPROVED-WITH-AMENDMENTS**, by Jack on 26 December 2026, after Codex's review of
-PR #193. This page takes in the amendments. The wording here is Claude's and has not itself been
-reviewed. Every route classified under it is provisional until its audit has been reviewed.
+PR #193. This page takes in the amendments. The wording and structure of version 2.1 were approved by Codex, as Jack reported
+on 26 December 2026, subject to T3.1, which is version 2.2 (§4.3). Every route classified under it is provisional until its audit
+has been independently reviewed.
 
 Version 1 is `../cc-126/CLASSIFICATION.md`. It is unchanged, and so are the classes given under it.
-A table says in its column "standard" which version it uses: `2.1` or `2.0`.
+A table says in its column "standard" which version it uses: `2.2`, `2.1` or `2.0`.
 
 ## 1. What is classified
 
@@ -102,6 +103,33 @@ T4 covers what PM have said they will leave out. T4.1 says how far that goes for
 
 Under it ∗22·632, ·633, ·64, ·65, ·811, ·87 and ·92 keep EXACT, provisionally, and ∗22·85 keeps RECONSTRUCTED. Their records are in the tables of ∗22.
 
+### 4.3 T3.1: adjacent printed expressions
+
+This says what condition 1 means where PM print few lines or none. In Jack's words, relaying Codex:
+
+> Where PM supplies references without intermediate demonstration lines, the cited propositions, instantiated as required by the printed context, and
+> the target proposition constitute the printed endpoints for condition 1.
+>
+> Where PM expressly directs an analogous demonstration, its corresponding printed lines may supply those endpoints.
+>
+> A general analogy expressly established by PM may also supply the corresponding demonstration where the substitution is justified and recorded.
+>
+> The logical transformation must be unambiguously determined by those endpoints and the printed references.
+>
+> Alternative mechanical implementations of the same logical transformation are permitted. Substantively different mathematical transformations are not
+> interchangeable for the purpose of establishing EXACT fidelity.
+>
+> All remaining T3 conditions continue unchanged.
+
+- **The general analogy of ∗21.** PM say on p. 212 that the proofs of ∗21 "are usually omitted, since they are exactly analogous to those of ∗20, merely
+  substituting ∗12·11 for ∗12·1, and propositions in ∗11 for propositions in ∗10". That sentence also gives the substitution. `TACIT-STEPS.csv` names it where it is used.
+- **Basis stays apart.** The column "basis" says whether PM print lines, only references, or a direction ("as in"). Figures for EXACT are to be given
+  separately for lines and for references.
+- **What it does not do.** It supplies endpoints. It adds nothing to the list of rules, and does not lift §4.1. A reference that is wanted in the lines
+  of ∗20 is wanted in ∗21 as well.
+
+Under it the 27 routes that turned on the question keep their classes, provisionally: 20 EXACT and 7 EXACT-ANALOGUE.
+
 ## 5. Discharged by definition
 
 A citation may have nothing left to do once a definition is unfolded, both sides being then one formula. It counts as
@@ -147,6 +175,4 @@ tacit_steps, exchanges, discharged_by_definition, emendations, uncited, lean_rou
 | 1 | 25 December 2026 | `../cc-126/CLASSIFICATION.md` |
 | 2.0 | 26 December 2026 | Jack's approval of CC-126 with amendments (after Codex's review of PR #193): T3 on five conditions, list T3-1.0, §§5 to 7 and 9 |
 | 2.1 | 26 December 2026 | T4.1 (§4.2), by Jack, relaying Codex. It closes the one question that 2.0 had left open. Nothing else changes, so that a class given under 2.0 stands under 2.1 |
-
-A question left open: what counts as "adjacent printed expressions" (§4, condition 1) where PM print a bracket of references and no lines.
-See `AUDIT.md` §5. The table `TACIT-STEPS.csv` says for each step on which it rests.
+| 2.2 | 26 December 2026 | T3.1 (§4.3), by Jack, relaying Codex. It answers the question that 2.1 had left open. The list T3-1.0 is as it was, and a class given under 2.1 stands under 2.2 |

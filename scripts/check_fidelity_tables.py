@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the tables of handover/fidelity-standard against STANDARD.md, version 2.1, as far as that can be done by reading text.
+"""Check the tables of handover/fidelity-standard against STANDARD.md, version 2.2, as far as that can be done by reading text.
 
 It checks that every uncited quantifier step names a rule of T3-RULES.csv, a rule of PM and a Lean lemma of that rule which
 occurs in the named Lean theorem; that the local classes keep the rules of the standard; and that the inherited classes are those
@@ -8,7 +8,7 @@ import csv, glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "handover", "fidelity-standard")
 ORDER = ["EXACT", "EXACT-ANALOGUE", "RECONSTRUCTED", "PARTIAL", "ALTERNATIVE", "UNRESOLVED"]
-VERSIONS = {"2.0", "2.1"}
+VERSIONS = {"2.0", "2.1", "2.2"}
 
 
 def table(*path):

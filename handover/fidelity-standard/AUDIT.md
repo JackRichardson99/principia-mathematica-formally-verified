@@ -1,6 +1,6 @@
 # The routes of ∗14, ∗20 and ∗21 under the approved standard
 
-26 December 2026 · Claude (AI-assisted). Standard: `STANDARD.md`, version 2.1. **Provisional**: every class here awaits review.
+26 December 2026 · Claude (AI-assisted). Standard: `STANDARD.md`, version 2.2. **Provisional**: every class here awaits review.
 Lean checks the proofs and the lemmas named. It does not check a class.
 
 127 routes were gone through one by one: the 102 of PR #186 (audited before in PR #200) and the 25 of PR #189 (sixteen once called exact, nine in part;
@@ -16,11 +16,11 @@ audited before in PR #193). The records of #193 and #200 are not changed.
 | PARTIAL | 12 | 9 | 21 |
 
 **No local class changes.** Every uncited quantifier step on which an EXACT or EXACT-ANALOGUE route rests meets the five
-conditions of T3, as we read the first of them (§5). There are 83 such steps, in 56 routes. `TACIT-STEPS.csv` has a row for each.
+conditions of T3, with T3.1 (§5). There are 83 such steps, in 56 routes. `TACIT-STEPS.csv` has a row for each.
 
 What is new is the inherited class. Of the 78 that are EXACT by themselves, 41 rest on nothing weaker among the audited routes.
 35 rest somewhere on a PARTIAL one and 2 on a RECONSTRUCTED one. Nearly all of the 35 come from three places:
-∗14·202 (∗13·16 not cited), ∗20·13 and ∗20·14 (∗11·55 not cited), with their analogues in ∗21. "41" counts what has been audited:
+∗14·202 (∗13·16 not cited), ∗20·13 and ∗20·14 (∗11·55 and ∗13·16 not cited; see `STAR20-13-14.md`), with their analogues in ∗21. "41" counts what has been audited:
 the numbers of ∗14, ∗20 and ∗21 that have not been are named in the column "inherits", and ∗9 to ∗13 have no classes at all.
 
 ## 2. Corrections to PR #200
@@ -77,19 +77,17 @@ that, `cite11_07`. `forced_702` has it once. `p20_701_std` and `p20_702_std` are
 These routes stay EXACT-ANALOGUE. ∗21·702 has the same exchange and stays RECONSTRUCTED, for its statement is emended (E3).
 **No other exchange is excused**: ∗20·4, ∗21·4 and ∗20·59 use ∗11·23 with no direction that forces it, and stay PARTIAL.
 
-## 5. Open: "adjacent printed expressions" where there are no lines
+## 5. Adjacent printed expressions: settled by T3.1
 
-Condition 1 asks that the adjacent printed expressions determine the step. Where PM print a Dem., these are its lines. Many routes are only a
-bracket of references. We have then taken the proposition cited and the proposition proved as the adjacent expressions; and, where PM direct to another
-demonstration, or in ∗21, the lines of that one. PM say of ∗21 (p. 211) that its propositions "are exactly analogous to those of ∗20".
-
-The column "determined_by" says which it is. If only printed lines of the route's own Dem. were to count, these 27 would become PARTIAL:
+Version 2.1 left open whether a bracket of references can fix a step. T3.1 (`STANDARD.md` §4.3) says that it can: the propositions cited, in the case the print
+needs, and the proposition proved are the endpoints. So these 27 keep their classes, provisionally. They are the ones whose uncited steps rest on
+references or on another demonstration, and not on lines of their own:
 
 - EXACT (20): ∗14·171 ∗14·205 ∗20·12 ∗20·16 ∗20·17 ∗20·31 ∗20·32 ∗20·35 ∗21·11 ∗21·112 ∗21·12 ∗21·151 ∗21·16 ∗21·17 ∗21·2 ∗21·31 ∗21·32 ∗21·33 ∗21·42 ∗21·43
 - EXACT-ANALOGUE (7): ∗14·33 ∗14·331 ∗14·332 ∗20·701 ∗20·702 ∗21·3 ∗21·701
 
-∗14·171 is there for its line (1) alone. The approval allows "lines, references or analogous demonstration" as a basis of comparison, which is why
-we read it so.
+The column "determined_by" says for each step what supplies the endpoints. In ∗21·11, ·111 and ·3 it is the lines of ∗20, by the general analogy of p. 212.
+∗14·171 is there for its line (1) alone.
 
 ## 6. Every class, before and after
 
@@ -102,7 +100,8 @@ concerns ∗14·1, ∗14·101, ∗14·11, ∗20·1, ∗21·1, ∗20·02 and ∗2
 ## 7. Files
 
 `STANDARD.md`, `T3-RULES.csv`, `ROUTE-CLASSES.csv` (127), `TACIT-STEPS.csv` (83), `EXCHANGES.csv` (6), `DISCHARGED.csv` (10), `CONCORDANCE.csv` (302 lines: those of #200 and #193
-joined, 18 with new Lean names, and a column for the tacit rules), `VERIFIED-DECLARATIONS.csv` (36). Lean: `Research/M3/FidelityStandard.lean`.
+joined, 18 with new Lean names, and a column for the tacit rules), `VERIFIED-DECLARATIONS.csv` (47). Lean: `Research/M3/FidelityStandard.lean` and `Star20Thirteen.lean`.
+`STAR20-13-14.md` is the reconstruction of ∗20·13 and ∗20·14, with every row of these tables that it changed.
 Emendations are where they were: `../cc-126/EMENDATIONS.csv` and `../audit-186/EMENDATIONS.csv`.
 `scripts/check_fidelity_tables.py` checks that each step names a rule and a Lean lemma that is in the theorem named, and works out the inherited classes
 again from the citations.

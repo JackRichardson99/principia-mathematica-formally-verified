@@ -155,14 +155,14 @@ number,step,printed,printed_citation,lean,form,tacit,note
 ∗20·12,1,φ!x .≡ₓ. ψx :⊃: f{ẑ(ψz)} .≡. f{ẑ(φ!z)},∗20·11,p20_11,supplied,,
 ∗20·12,Prop,(∃φ) : φ!x .≡ₓ. ψx : f{ẑ(ψz)} .≡. f{ẑ(φ!z)},∗12·1,p20_12,as printed,T3-10; T3-08,"the first step is taken under ""(∃φ)"" by ∗10·28, not cited"
 ∗20·13,1,ẑ(ψz) = ẑ(χz) .≡:. (∃φ) : ψx .≡ₓ. φ!x : φ!ẑ = ẑ(χz),∗20·1,p20_1,as printed,,"Lean keeps φ!x ≡ ψx, the order of ∗20·01"
-∗20·13,(1),"≡:. (∃φ,θ) :. ψx .≡ₓ. φ!x : χx .≡ₓ. θ!x : φ!ẑ = θ!ẑ",∗20·1,p20_13_1,needs what is not cited,,"∗20·1 gives (∃θ) inside the second factor; to put it in front is ∗11·55 (that is, ∗10·35), not cited, though cited for the same step in ∗14·111"
-∗20·13,3,Hp .⊃:. (∃φ) : ψx .≡ₓ. φ!x : χx .≡ₓ. φ!x,∗12·1 . ∗10·321,p20_13,as printed,,inside the proof
-∗20·13,(2),"⊃:. (∃φ,θ) :. … φ!ẑ = θ!ẑ",∗13·195,p20_13,as printed,,"inside the proof. For ∗13·195 as printed it must be θ, not φ, that is written away, or θ!ẑ = φ!ẑ be read"
-∗20·13,Prop,ψx .≡ₓ. χx :⊃. ẑ(ψz) = ẑ(χz),(1) . (2),p20_13,as printed,,
+∗20·13,(1),"≡:. (∃φ,θ) :. ψx .≡ₓ. φ!x : χx .≡ₓ. θ!x : φ!ẑ = θ!ẑ",∗20·1,scope_enlarged wide_is_printed p20_13_1,needs what is not cited,,"∗20·1 gives (∃θ) inside the second factor, as PM print it on p. 81; to put it in front is ∗11·55 (that is, ∗10·35 under (∃φ)), cited for the same step in ∗14·111 but not here"
+∗20·13,3,Hp .⊃:. (∃φ) : ψx .≡ₓ. φ!x : χx .≡ₓ. φ!x,∗12·1 . ∗10·321,p20_13_3,as printed,,inside the proof
+∗20·13,(2),"⊃:. (∃φ,θ) :. … φ!ẑ = θ!ẑ",∗13·195,printed_195,needs what is not cited,,"∗13·195 has (∃θ) . θ!ẑ = φ!ẑ . …; the line has φ!ẑ = θ!ẑ. ∗13·16 is needed, and is not cited"
+∗20·13,Prop,ψx .≡ₓ. χx :⊃. ẑ(ψz) = ẑ(χz),(1) . (2),p20_13_lines,as printed,,
 ∗20·14,1,ẑ(ψz) = ẑ(χz) .≡:. (∃φ) : ψx .≡ₓ. φ!x : φ!ẑ = ẑ(χz),∗20·1,p20_1,as printed,,
-∗20·14,2,"≡:. (∃φ,θ) :. ψx .≡ₓ. φ!x : χx .≡ₓ. θ!x : φ!ẑ = θ!ẑ",∗20·1,p20_13_1,needs what is not cited,,as in ∗20·13 (1)
-∗20·14,3,≡:. (∃φ) :. ψx .≡ₓ. φ!x : χx .≡ₓ. φ!x,∗13·195,p20_14,as printed,,"inside the proof; ""⊃"" is what is used"
-∗20·14,Prop,⊃:. ψx .≡ₓ. χx,∗10·322,p20_14,as printed,,
+∗20·14,2,"≡:. (∃φ,θ) :. ψx .≡ₓ. φ!x : χx .≡ₓ. θ!x : φ!ẑ = θ!ẑ",∗20·1,scope_enlarged wide_is_printed p20_13_1,needs what is not cited,,as in ∗20·13 (1)
+∗20·14,3,≡:. (∃φ) :. ψx .≡ₓ. φ!x : χx .≡ₓ. φ!x,∗13·195,printed_195,needs what is not cited,,"as in ∗20·13 (2): ∗13·16. Now with ""≡"", as printed"
+∗20·14,Prop,⊃:. ψx .≡ₓ. χx,∗10·322,p20_14_4 p20_14_lines,as printed,,
 ∗20·15,Prop,ψx .≡ₓ. χx :≡. ẑ(ψz) = ẑ(χz),∗20·13·14,p20_15,as printed,,
 ∗20·151,1,ψx .≡ₓ. φ!x :⊃. ẑ(ψz) = ẑ(φ!z),∗20·15,p20_151_a,as printed,,
 ∗20·151,(1),(∃φ) : ψx .≡ₓ. φ!x :⊃. (∃φ) . ẑ(ψz) = ẑ(φ!z),∗10·11·28,p20_151_1,as printed,,
@@ -248,10 +248,10 @@ number,step,printed,printed_citation,lean,form,tacit,note
 ∗21·111,Prop,"f{φ!(x̂, ŷ)} .≡_φ. g{φ!(x, y)} :⊃: f{x̂ŷφ!(x, y)} .≡_φ. g{x̂ŷφ!(x, y)}",,p20_111_lines,emended (E2),,"g{φ!(x, y)} read with circumflexes"
 ∗21·112,Prop,"(∃g) :. f{x̂ŷφ!(x, y)} .≡_φ. g!{x̂ŷφ!(x, y)}",∗12·1 . ∗21·111,p20_112_lines,as printed,T3-08,as ∗20·112
 ∗21·12,Prop,"(∃φ) :. φ!(x, y) .≡ₓ,ᵧ. ψ(x, y) : f{x̂ŷψ(x, y)} .≡. f{x̂ŷφ!(x, y)}",∗21·11 . ∗12·11,p20_12,as printed,T3-10; T3-08,as ∗20·12
-∗21·13,1,"the lines of ∗20·13, for relations",∗21·1 . ∗12·11 . ∗13·195,p20_13_1,needs what is not cited,,"as in ∗20·13 (1): ∗11·55 is not cited. Nor is ∗10·321, cited in ∗20·13"
-∗21·13,Prop,"ψ(x, y) .≡ₓ,ᵧ. χ(x, y) :⊃. x̂ŷψ(x, y) = x̂ŷχ(x, y)",,p20_13,as printed,,
-∗21·14,1,"the lines of ∗20·14, for relations","""proof as in ∗20·14""",p20_13_1,needs what is not cited,,as in ∗20·14: ∗11·55 is not cited
-∗21·14,Prop,"x̂ŷψ(x, y) = x̂ŷχ(x, y) .⊃: ψ(x, y) .≡ₓ,ᵧ. χ(x, y)",,p20_14,as printed,,
+∗21·13,1,"the lines of ∗20·13, for relations",∗21·1 . ∗12·11 . ∗13·195,p20_13_1 p20_13_3 printed_195,needs what is not cited,,"as in ∗20·13: ∗11·55 and ∗13·16 are not cited. ∗10·321, not in this bracket, comes from the lines of ∗20·13 by the general analogy of p. 212"
+∗21·13,Prop,"ψ(x, y) .≡ₓ,ᵧ. χ(x, y) :⊃. x̂ŷψ(x, y) = x̂ŷχ(x, y)",,p20_13_lines,as printed,,
+∗21·14,1,"the lines of ∗20·14, for relations","""proof as in ∗20·14""",p20_13_1 printed_195 p20_14_4,needs what is not cited,,as in ∗20·14: ∗11·55 and ∗13·16 are not cited
+∗21·14,Prop,"x̂ŷψ(x, y) = x̂ŷχ(x, y) .⊃: ψ(x, y) .≡ₓ,ᵧ. χ(x, y)",,p20_14_lines,as printed,,
 ∗21·15,Prop,"ψ(x, y) .≡ₓ,ᵧ. χ(x, y) :≡. x̂ŷψ(x, y) = x̂ŷχ(x, y)",∗21·13·14,p20_15,as printed,,
 ∗21·151,1,"ψ(x, y) .≡ₓ,ᵧ. φ!(x, y) :⊃. x̂ŷψ(x, y) = x̂ŷφ!(x, y)",∗21·15,p20_151_a,supplied,,
 ∗21·151,Prop,"(∃φ) . x̂ŷψ(x, y) = x̂ŷφ!(x, y)",∗12·11,p20_151_1 p20_151_lines,as printed,T3-08,"under ""(∃φ)"" by ∗10·11·28, cited in ∗20·151 and not here"
