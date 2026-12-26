@@ -1,0 +1,237 @@
+entry,part,statement_elementary_letters,prefix,in_Hist,in_Stage,in_HistX,in_Hist911,repetitions_of_9_at_least,lean_verdicts
+∗9·1,whole,at' y u ⇒ ex u,∃,yes,yes,yes,yes,0,t9_1
+∗9·2,whole,every u ⇒ at' y u,∃,yes,yes,yes,yes,0,t9_2
+∗9·21,whole,every (u ⇒ v) ⇒ every u ⇒ every v,∀∃∃,no,yes,no,no,1,t9_21; g9_21
+∗9·22,whole,every (u ⇒ v) ⇒ ex u ⇒ ex v,∀∃∃,no,yes,no,no,1,t9_22; g9_22
+∗9·23,whole,every u ⇒ every u,∀∃,yes,yes,yes,yes,0,t9_23
+∗9·24,whole,ex u ⇒ ex u,∀∃,yes,yes,yes,yes,0,t9_24
+∗9·25,whole,every (shift P ∨' u) ⇒ P ∨' every u,∀∃,yes,yes,yes,yes,0,t9_25
+∗9·3,whole,every u ∨' every u ⇒ every u,∀∃∃,no,yes,no,no,1,t9_3; g9_3
+∗9·31,whole,ex u ∨' ex u ⇒ ex u,∀∃∀,no,no,yes,yes,1,t9_31; f9_31
+∗9·32,whole,P ⇒ every u ∨' P,∀,yes,yes,yes,yes,0,t9_32
+∗9·33,whole,P ⇒ ex u ∨' P,∃,yes,yes,yes,yes,0,t9_33
+∗9·34,whole,every u ⇒ P ∨' every u,∀∃,yes,yes,yes,yes,0,t9_34
+∗9·35,whole,ex u ⇒ P ∨' ex u,∀∃,yes,yes,yes,yes,0,t9_35
+∗9·36,whole,P ∨' every u ⇒ every u ∨' P,∀∃,yes,yes,yes,yes,0,t9_36
+∗9·37,whole,P ∨' ex u ⇒ ex u ∨' P,∀∃,yes,yes,yes,yes,0,t9_37
+∗9·361,whole,every u ∨' P ⇒ P ∨' every u,∀∃,yes,yes,yes,yes,0,t9_361
+∗9·371,whole,ex u ∨' P ⇒ P ∨' ex u,∀∃,yes,yes,yes,yes,0,t9_371
+∗9·4,whole,P ∨' (R ∨' every u) ⇒ R ∨' (P ∨' every u),∀∃,yes,yes,yes,yes,0,t9_4
+∗9·401,whole,P ∨' (R ∨' ex u) ⇒ R ∨' (P ∨' ex u),∀∃,yes,yes,yes,yes,0,t9_401
+∗9·41,whole,P ∨' (every u ∨' R) ⇒ every u ∨' (P ∨' R),∀∃,yes,yes,yes,yes,0,t9_41
+∗9·411,whole,P ∨' (ex u ∨' R) ⇒ ex u ∨' (P ∨' R),∀∃,yes,yes,yes,yes,0,t9_411
+∗9·42,whole,every u ∨' (P ∨' R) ⇒ P ∨' (every u ∨' R),∀∃,yes,yes,yes,yes,0,t9_42
+∗9·421,whole,ex u ∨' (P ∨' R) ⇒ P ∨' (ex u ∨' R),∀∃,yes,yes,yes,yes,0,t9_421
+∗9·5,whole,(P ⇒ R) ⇒ P ∨' every u ⇒ R ∨' every u,∀∃,yes,yes,yes,yes,0,t9_5
+∗9·501,whole,(P ⇒ R) ⇒ P ∨' ex u ⇒ R ∨' ex u,∀∃,yes,yes,yes,yes,0,t9_501
+∗9·51,whole,(P ⇒ every u) ⇒ P ∨' R ⇒ every u ∨' R,∀∃,yes,yes,yes,yes,0,t9_51
+∗9·511,whole,(P ⇒ ex u) ⇒ P ∨' R ⇒ ex u ∨' R,∀∃,yes,yes,yes,yes,0,t9_511
+∗9·52,whole,(every u ⇒ P) ⇒ every u ∨' R ⇒ P ∨' R,∀∃,yes,yes,yes,yes,0,t9_52
+∗9·521,whole,(ex u ⇒ P) ⇒ ex u ∨' R ⇒ P ∨' R,∀∃,yes,yes,yes,yes,0,t9_521
+∗10·01,whole,ex u ⇔ .neg (every (.neg u)),∀∃∀∃,no,no,no,no,1,t10_01; g10_01
+∗10·01,⊃,(ex u) ⇒ (.neg (every (.neg u))),∀∃,yes,yes,yes,yes,0,t10_01_f
+∗10·01,⊂,(.neg (every (.neg u))) ⇒ (ex u),∀∃,yes,yes,yes,yes,0,t10_01_b
+∗10·1,whole,every u ⇒ at' y u,∃,yes,yes,yes,yes,0,t10_1
+∗10·12,whole,every (shift p ∨' u) ⇒ p ∨' every u,∀∃,yes,yes,yes,yes,0,t10_12
+∗10·14,whole,every u & every v ⇒ at' y u & at' y v,∃∃,no,yes,no,no,1,t10_14; g10_14
+∗10·2,whole,every (shift p ∨' u) ⇔ p ∨' every u,∀∃∀∃,no,no,no,no,1,t10_2; g10_2
+∗10·2,⊃,(every (shift p ∨' u)) ⇒ (p ∨' every u),∀∃,yes,yes,yes,yes,0,t10_2_f
+∗10·2,⊂,(p ∨' every u) ⇒ (every (shift p ∨' u)),∀∃,yes,yes,yes,yes,0,t10_2_b
+∗10·21,whole,every (shift p ⇒ u) ⇔ p ⇒ every u,∀∃∀∃,no,no,no,no,1,t10_21; g10_21
+∗10·21,⊃,(every (shift p ⇒ u)) ⇒ (p ⇒ every u),∀∃,yes,yes,yes,yes,0,t10_21_f
+∗10·21,⊂,(p ⇒ every u) ⇒ (every (shift p ⇒ u)),∀∃,yes,yes,yes,yes,0,t10_21_b
+∗10·22,whole,every (u & v) ⇔ every u & every v,∀∃∀∃∀∃,no,no,no,no,1,t10_22; g10_22
+∗10·22,⊃,(every (u & v)) ⇒ (every u & every v),∀∃∀,no,no,yes,yes,1,t10_22_f; f10_22_f
+∗10·22,⊂,(every u & every v) ⇒ (every (u & v)),∀∃∃,no,yes,no,no,1,t10_22_b; g10_22_b
+∗10·23,whole,every (u ⇒ shift p) ⇔ ex u ⇒ p,∀∃∀∃,no,no,no,no,1,t10_23; g10_23
+∗10·23,⊃,(every (u ⇒ shift p)) ⇒ (ex u ⇒ p),∀∃,yes,yes,yes,yes,0,t10_23_f
+∗10·23,⊂,(ex u ⇒ p) ⇒ (every (u ⇒ shift p)),∀∃,yes,yes,yes,yes,0,t10_23_b
+∗10·24,whole,at' y u ⇒ ex u,∃,yes,yes,yes,yes,0,t10_24
+∗10·25,whole,every u ⇒ ex u,∃∃,no,yes,no,no,1,t10_25; g10_25
+∗10·252,whole,.neg (ex u) ⇔ every (.neg u),∀∃∀∃,no,no,no,no,1,t10_252; g10_252
+∗10·252,⊃,(.neg (ex u)) ⇒ (every (.neg u)),∀∃,yes,yes,yes,yes,0,t10_252_f
+∗10·252,⊂,(every (.neg u)) ⇒ (.neg (ex u)),∀∃,yes,yes,yes,yes,0,t10_252_b
+∗10·253,whole,.neg (every u) ⇔ ex (.neg u),∀∃∀∃,no,no,no,no,1,t10_253; g10_253
+∗10·253,⊃,(.neg (every u)) ⇒ (ex (.neg u)),∀∃,yes,yes,yes,yes,0,t10_253_f
+∗10·253,⊂,(ex (.neg u)) ⇒ (.neg (every u)),∀∃,yes,yes,yes,yes,0,t10_253_b
+∗10·251,whole,every (.neg u) ⇒ .neg (every u),∃∃,no,yes,no,no,1,t10_251; g10_251
+∗10·26,whole,every (u ⇒ v) & at' y u ⇒ at' y v,∃,yes,yes,yes,yes,0,t10_26
+∗10·27,whole,every (u ⇒ v) ⇒ every u ⇒ every v,∀∃∃,no,yes,no,no,1,t10_27; g10_27
+∗10·28,whole,every (u ⇒ v) ⇒ ex u ⇒ ex v,∀∃∃,no,yes,no,no,1,t10_28; g10_28
+∗10·271,whole,every (u ⇔ v) ⇒ (every u ⇔ every v),∀∃∃∀∃,no,no,no,no,1,t10_271; g10_271
+∗10·281,whole,every (u ⇔ v) ⇒ (ex u ⇔ ex v),∀∃∃∀∃,no,no,no,no,1,t10_281; g10_281
+∗10·29,whole,every (u ⇒ v) & every (u ⇒ w) ⇔ every (u ⇒ v & w),∀∃∀∃∃∀,no,no,no,no,1,t10_29; g10_29
+∗10·29,⊃,(every (u ⇒ v) & every (u ⇒ w)) ⇒ (every (u ⇒ v & w)),∀∃∃,no,yes,no,no,1,t10_29_f; g10_29_f
+∗10·29,⊂,(every (u ⇒ v & w)) ⇒ (every (u ⇒ v) & every (u ⇒ w)),∀∃∀,no,no,yes,yes,1,t10_29_b; f10_29_b
+∗10·3,whole,every (u ⇒ v) & every (v ⇒ w) ⇒ every (u ⇒ w),∀∃∃,no,yes,no,no,1,t10_3; g10_3
+∗10·301,whole,every (u ⇔ v) & every (v ⇔ w) ⇒ every (u ⇔ w),∀∃∃,no,yes,no,no,1,t10_301; g10_301
+∗10·31,whole,every (u ⇒ v) ⇒ every (u & w ⇒ v & w),∀∃,yes,yes,yes,yes,0,t10_31
+∗10·311,whole,every (u ⇔ v) ⇒ every (u & w ⇔ v & w),∀∃,yes,yes,yes,yes,0,t10_311
+∗10·32,whole,every (u ⇔ v) ⇔ every (v ⇔ u),∀∃∀∃,no,no,no,no,1,t10_32; g10_32
+∗10·32,⊃,(every (u ⇔ v)) ⇒ (every (v ⇔ u)),∀∃,yes,yes,yes,yes,0,t10_32_f
+∗10·32,⊂,(every (v ⇔ u)) ⇒ (every (u ⇔ v)),∀∃,yes,yes,yes,yes,0,t10_32_b
+∗10·321,whole,every (u ⇔ v) & every (u ⇔ w) ⇒ every (v ⇔ w),∀∃∃,no,yes,no,no,1,t10_321; g10_321
+∗10·322,whole,every (v ⇔ u) & every (w ⇔ u) ⇒ every (v ⇔ w),∀∃∃,no,yes,no,no,1,t10_322; g10_322
+∗10·33,whole,every (u & shift p) ⇔ every u & p,∀∃∀∃,no,no,no,no,1,t10_33; g10_33
+∗10·33,⊃,(every (u & shift p)) ⇒ (every u & p),∀∃,yes,yes,yes,yes,0,t10_33_f
+∗10·33,⊂,(every u & p) ⇒ (every (u & shift p)),∀∃,yes,yes,yes,yes,0,t10_33_b
+∗10·34,whole,ex (u ⇒ shift p) ⇔ every u ⇒ p,∀∃∀∃,no,no,no,no,1,t10_34; g10_34
+∗10·34,⊃,(ex (u ⇒ shift p)) ⇒ (every u ⇒ p),∀∃,yes,yes,yes,yes,0,t10_34_f
+∗10·34,⊂,(every u ⇒ p) ⇒ (ex (u ⇒ shift p)),∀∃,yes,yes,yes,yes,0,t10_34_b
+∗10·35,whole,ex (shift p & u) ⇔ p & ex u,∀∃∀∃,no,no,no,no,1,t10_35; g10_35
+∗10·35,⊃,(ex (shift p & u)) ⇒ (p & ex u),∀∃,yes,yes,yes,yes,0,t10_35_f
+∗10·35,⊂,(p & ex u) ⇒ (ex (shift p & u)),∀∃,yes,yes,yes,yes,0,t10_35_b
+∗10·36,whole,ex (u ∨' shift p) ⇔ ex u ∨' p,∀∃∀∃,no,no,no,no,1,t10_36; g10_36
+∗10·36,⊃,(ex (u ∨' shift p)) ⇒ (ex u ∨' p),∀∃,yes,yes,yes,yes,0,t10_36_f
+∗10·36,⊂,(ex u ∨' p) ⇒ (ex (u ∨' shift p)),∀∃,yes,yes,yes,yes,0,t10_36_b
+∗10·37,whole,ex (shift p ⇒ u) ⇔ p ⇒ ex u,∀∃∀∃,no,no,no,no,1,t10_37; g10_37
+∗10·37,⊃,(ex (shift p ⇒ u)) ⇒ (p ⇒ ex u),∀∃,yes,yes,yes,yes,0,t10_37_f
+∗10·37,⊂,(p ⇒ ex u) ⇒ (ex (shift p ⇒ u)),∀∃,yes,yes,yes,yes,0,t10_37_b
+∗10·39,whole,every (u ⇒ w) & every (v ⇒ t) ⇒ every (u & v ⇒ w & t),∀∃∃,no,yes,no,no,1,t10_39; g10_39
+∗10·4,whole,every (u ⇔ w) & every (v ⇔ t) ⇒ every (u & v ⇔ w & t),∀∃∃,no,yes,no,no,1,t10_4; g10_4
+∗10·41,whole,every u ∨' every v ⇒ every (u ∨' v),∀∃∃,no,yes,no,no,1,t10_41; g10_41
+∗10·411,whole,every (u ⇔ w) & every (v ⇔ t) ⇒ every (u ∨' v ⇔ w ∨' t),∀∃∃,no,yes,no,no,1,t10_411; g10_411
+∗10·412,whole,every (u ⇔ v) ⇔ every (.neg u ⇔ .neg v),∀∃∀∃,no,no,no,no,1,t10_412; g10_412
+∗10·412,⊃,(every (u ⇔ v)) ⇒ (every (.neg u ⇔ .neg v)),∀∃,yes,yes,yes,yes,0,t10_412_f
+∗10·412,⊂,(every (.neg u ⇔ .neg v)) ⇒ (every (u ⇔ v)),∀∃,yes,yes,yes,yes,0,t10_412_b
+∗10·413,whole,every (u ⇔ w) & every (v ⇔ t) ⇒ every ((u ⇒ v) ⇔ (w ⇒ t)),∀∃∃,no,yes,no,no,1,t10_413; g10_413
+∗10·414,whole,every (u ⇔ w) & every (v ⇔ t) ⇒ every ((u ⇔ v) ⇔ (w ⇔ t)),∀∃∃,no,yes,no,no,1,t10_414; g10_414
+∗10·42,whole,ex u ∨' ex v ⇔ ex (u ∨' v),∀∃∀∃∀∃,no,no,no,no,1,t10_42; g10_42
+∗10·42,⊃,(ex u ∨' ex v) ⇒ (ex (u ∨' v)),∀∃∀,no,no,yes,yes,1,t10_42_f; f10_42_f
+∗10·42,⊂,(ex (u ∨' v)) ⇒ (ex u ∨' ex v),∀∃∃,no,yes,no,no,1,t10_42_b; g10_42_b
+∗10·43,whole,every (u ⇔ v) & at' y u ⇔ every (u ⇔ v) & at' y v,∀∃∀∃,no,no,no,no,1,t10_43; g10_43
+∗10·43,⊃,(every (u ⇔ v) & at' y u) ⇒ (every (u ⇔ v) & at' y v),∀∃,yes,yes,yes,yes,0,t10_43_f
+∗10·43,⊂,(every (u ⇔ v) & at' y v) ⇒ (every (u ⇔ v) & at' y u),∀∃,yes,yes,yes,yes,0,t10_43_b
+∗10·5,whole,ex (u & v) ⇒ ex u & ex v,∀∃∃,no,yes,no,no,1,t10_5; g10_5
+∗10·51,whole,.neg (ex (u & v)) ⇔ every (u ⇒ .neg v),∀∃∀∃,no,no,no,no,1,t10_51; g10_51
+∗10·51,⊃,(.neg (ex (u & v))) ⇒ (every (u ⇒ .neg v)),∀∃,yes,yes,yes,yes,0,t10_51_f
+∗10·51,⊂,(every (u ⇒ .neg v)) ⇒ (.neg (ex (u & v))),∀∃,yes,yes,yes,yes,0,t10_51_b
+∗10·52,whole,ex u ⇒ (every (u ⇒ shift p) ⇔ p),∀∃∀,no,no,yes,yes,1,t10_52; f10_52
+∗10·53,whole,.neg (ex u) ⇒ every (u ⇒ v),∀∃,yes,yes,yes,yes,0,t10_53
+∗10·541,whole,every (u ⇒ shift p ∨' v) ⇔ p ∨' every (u ⇒ v),∀∃∀∃,no,no,no,no,1,t10_541; g10_541
+∗10·541,⊃,(every (u ⇒ shift p ∨' v)) ⇒ (p ∨' every (u ⇒ v)),∀∃,yes,yes,yes,yes,0,t10_541_f
+∗10·541,⊂,(p ∨' every (u ⇒ v)) ⇒ (every (u ⇒ shift p ∨' v)),∀∃,yes,yes,yes,yes,0,t10_541_b
+∗10·542,whole,every (u ⇒ shift p ⇒ v) ⇔ p ⇒ every (u ⇒ v),∀∃∀∃,no,no,no,no,1,t10_542; g10_542
+∗10·542,⊃,(every (u ⇒ shift p ⇒ v)) ⇒ (p ⇒ every (u ⇒ v)),∀∃,yes,yes,yes,yes,0,t10_542_f
+∗10·542,⊂,(p ⇒ every (u ⇒ v)) ⇒ (every (u ⇒ shift p ⇒ v)),∀∃,yes,yes,yes,yes,0,t10_542_b
+∗10·55,whole,ex (u & v) & every (u ⇒ v) ⇔ ex u & every (u ⇒ v),∀∃∀∃∀∃∀∃,no,no,no,no,2,t10_55; g10_55
+∗10·55,⊃,(ex (u & v) & every (u ⇒ v)) ⇒ (ex u & every (u ⇒ v)),∀∃∀∃,no,no,no,no,1,t10_55_f; g10_55_f
+∗10·55,⊂,(ex u & every (u ⇒ v)) ⇒ (ex (u & v) & every (u ⇒ v)),∀∃∀∃,no,no,no,no,1,t10_55_b; g10_55_b
+∗10·56,whole,every (u ⇒ v) & ex (u & w) ⇒ ex (v & w),∀∃∃,no,yes,no,no,1,t10_56; g10_56
+∗10·57,whole,every (u ⇒ v ∨' w) ⇒ every (u ⇒ v) ∨' ex (u & w),∀∃∃,no,yes,no,no,1,t10_57; g10_57
+∗11·1,whole,A2 u ⇒ at2 z y u,∃∃,no,yes,no,no,1,t11_1; g11_1
+∗11·12,whole,A2 (s2 p ∨' u) ⇒ p ∨' A2 u,∀∃∀∃,no,no,no,no,1,t11_12; g11_12
+∗11·14,whole,A2 u & A2 v ⇒ at2 z y u & at2 z y v,∃∃∃∃,no,no,no,no,2,t11_14; g11_14
+∗11·2,whole,A2 u ⇔ A2 (swap u),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_2; g11_2
+∗11·2,⊃,(A2 u) ⇒ (A2 (swap u)),∀∃∀∃,no,no,no,no,1,t11_2_f; g11_2_f
+∗11·2,⊂,(A2 (swap u)) ⇒ (A2 u),∀∃∀∃,no,no,no,no,1,t11_2_b; g11_2_b
+∗11·22,whole,E2 u ⇔ .neg (A2 (.neg u)),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_22; g11_22
+∗11·22,⊃,(E2 u) ⇒ (.neg (A2 (.neg u))),∀∃∀∃,no,no,no,no,1,t11_22_f; g11_22_f
+∗11·22,⊂,(.neg (A2 (.neg u))) ⇒ (E2 u),∀∃∀∃,no,no,no,no,1,t11_22_b; g11_22_b
+∗11·23,whole,E2 u ⇔ E2 (swap u),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_23; g11_23
+∗11·23,⊃,(E2 u) ⇒ (E2 (swap u)),∀∃∀∃,no,no,no,no,1,t11_23_f; g11_23_f
+∗11·23,⊂,(E2 (swap u)) ⇒ (E2 u),∀∃∀∃,no,no,no,no,1,t11_23_b; g11_23_b
+∗11·25,whole,.neg (E2 u) ⇔ A2 (.neg u),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_25; g11_25
+∗11·25,⊃,(.neg (E2 u)) ⇒ (A2 (.neg u)),∀∃∀∃,no,no,no,no,1,t11_25_f; g11_25_f
+∗11·25,⊂,(A2 (.neg u)) ⇒ (.neg (E2 u)),∀∃∀∃,no,no,no,no,1,t11_25_b; g11_25_b
+∗11·26,whole,ex (every u) ⇒ every (ex (swap u)),∀∀∃∃,no,yes,no,no,1,t11_26; g11_26
+∗11·21,whole,every (every (every u)) ⇔ every (every (every (applyF (renA rot) u))),∀∃∀∃∀∃∀∃∀∃∀∃,no,no,no,no,3,t11_21; g11_21
+∗11·21,⊃,(every (every (every u))) ⇒ (every (every (every (applyF (renA rot) u)))),∀∃∀∃∀∃,no,no,no,no,1,t11_21_f; g11_21_f
+∗11·21,⊂,(every (every (every (applyF (renA rot) u)))) ⇒ (every (every (every u))),∀∃∀∃∀∃,no,no,no,no,1,t11_21_b; g11_21_b
+∗11·24,whole,ex (ex (ex u)) ⇔ ex (ex (ex (applyF (renA rot) u))),∀∃∀∃∀∃∀∃∀∃∀∃,no,no,no,no,3,t11_24; g11_24
+∗11·24,⊃,(ex (ex (ex u))) ⇒ (ex (ex (ex (applyF (renA rot) u)))),∀∃∀∃∀∃,no,no,no,no,1,t11_24_f; g11_24_f
+∗11·24,⊂,(ex (ex (ex (applyF (renA rot) u)))) ⇒ (ex (ex (ex u))),∀∃∀∃∀∃,no,no,no,no,1,t11_24_b; g11_24_b
+∗11·27,whole,E2 (ex u) ⇔ ex (E2 u),∀∃∀∃∀∃∀∃∀∃∀∃,no,no,no,no,3,t11_27; g11_27
+∗11·27,⊃,(E2 (ex u)) ⇒ (ex (E2 u)),∀∃∀∃∀∃,no,no,no,no,1,t11_27_f; g11_27_f
+∗11·27,⊂,(ex (E2 u)) ⇒ (E2 (ex u)),∀∃∀∃∀∃,no,no,no,no,1,t11_27_b; g11_27_b
+∗11·3,whole,p ⇒ A2 u ⇔ A2 (s2 p ⇒ u),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_3; g11_3
+∗11·3,⊃,(p ⇒ A2 u) ⇒ (A2 (s2 p ⇒ u)),∀∃∀∃,no,no,no,no,1,t11_3_f; g11_3_f
+∗11·3,⊂,(A2 (s2 p ⇒ u)) ⇒ (p ⇒ A2 u),∀∃∀∃,no,no,no,no,1,t11_3_b; g11_3_b
+∗11·31,whole,A2 u & A2 v ⇔ A2 (u & v),∀∃∀∃∀∃∀∃∃∃∀∀,no,no,no,no,3,t11_31; g11_31
+∗11·31,⊃,(A2 u & A2 v) ⇒ (A2 (u & v)),∀∃∀∃∃∃,no,no,no,no,2,t11_31_f; g11_31_f
+∗11·31,⊂,(A2 (u & v)) ⇒ (A2 u & A2 v),∀∃∀∃∀∀,no,no,no,no,1,t11_31_b; g11_31_b
+∗11·32,whole,A2 (u ⇒ v) ⇒ A2 u ⇒ A2 v,∀∃∃∃∀∃,no,no,no,no,2,t11_32; g11_32
+∗11·34,whole,A2 (u ⇒ v) ⇒ E2 u ⇒ E2 v,∀∃∃∃∀∃,no,no,no,no,2,t11_34; g11_34
+∗11·35,whole,A2 (u ⇒ s2 p) ⇔ E2 u ⇒ p,∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_35; g11_35
+∗11·35,⊃,(A2 (u ⇒ s2 p)) ⇒ (E2 u ⇒ p),∀∃∀∃,no,no,no,no,1,t11_35_f; g11_35_f
+∗11·35,⊂,(E2 u ⇒ p) ⇒ (A2 (u ⇒ s2 p)),∀∃∀∃,no,no,no,no,1,t11_35_b; g11_35_b
+∗11·36,whole,at2 z y u ⇒ E2 u,∃∃,no,yes,no,no,1,t11_36; g11_36
+∗11·37,whole,A2 (u ⇒ v) & A2 (v ⇒ w) ⇒ A2 (u ⇒ w),∀∃∀∃∃∃,no,no,no,no,2,t11_37; g11_37
+∗11·371,whole,A2 (u ⇔ v) & A2 (v ⇔ w) ⇒ A2 (u ⇔ w),∀∃∀∃∃∃,no,no,no,no,2,t11_371; g11_371
+∗11·38,whole,A2 (u ⇒ v) ⇒ A2 (u & w ⇒ v & w),∀∃∀∃,no,no,no,no,1,t11_38; g11_38
+∗11·39,whole,A2 (u ⇒ v) & A2 (w ⇒ t) ⇒ A2 (u & w ⇒ v & t),∀∃∀∃∃∃,no,no,no,no,2,t11_39; g11_39
+∗11·391,whole,A2 (u ⇒ v) & A2 (u ⇒ w) ⇔ A2 (u ⇒ v & w),∀∃∀∃∀∃∀∃∃∃∀∀,no,no,no,no,3,t11_391; g11_391
+∗11·391,⊃,(A2 (u ⇒ v) & A2 (u ⇒ w)) ⇒ (A2 (u ⇒ v & w)),∀∃∀∃∃∃,no,no,no,no,2,t11_391_f; g11_391_f
+∗11·391,⊂,(A2 (u ⇒ v & w)) ⇒ (A2 (u ⇒ v) & A2 (u ⇒ w)),∀∃∀∃∀∀,no,no,no,no,1,t11_391_b; g11_391_b
+∗11·4,whole,A2 (u ⇔ v) & A2 (w ⇔ t) ⇒ A2 (u & w ⇔ v & t),∀∃∀∃∃∃,no,no,no,no,2,t11_4; g11_4
+∗11·401,whole,A2 (u ⇔ v) ⇒ A2 (u & w ⇔ v & w),∀∃∀∃,no,no,no,no,1,t11_401; g11_401
+∗11·42,whole,E2 (u & v) ⇒ E2 u & E2 v,∀∃∀∃∃∃,no,no,no,no,2,t11_42; g11_42
+∗11·421,whole,A2 u ∨' A2 v ⇒ A2 (u ∨' v),∀∃∀∃∃∃,no,no,no,no,2,t11_421; g11_421
+∗11·43,whole,E2 (u ⇒ s2 p) ⇔ A2 u ⇒ p,∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_43; g11_43
+∗11·43,⊃,(E2 (u ⇒ s2 p)) ⇒ (A2 u ⇒ p),∀∃∀∃,no,no,no,no,1,t11_43_f; g11_43_f
+∗11·43,⊂,(A2 u ⇒ p) ⇒ (E2 (u ⇒ s2 p)),∀∃∀∃,no,no,no,no,1,t11_43_b; g11_43_b
+∗11·44,whole,A2 (u ∨' s2 p) ⇔ A2 u ∨' p,∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_44; g11_44
+∗11·44,⊃,(A2 (u ∨' s2 p)) ⇒ (A2 u ∨' p),∀∃∀∃,no,no,no,no,1,t11_44_f; g11_44_f
+∗11·44,⊂,(A2 u ∨' p) ⇒ (A2 (u ∨' s2 p)),∀∃∀∃,no,no,no,no,1,t11_44_b; g11_44_b
+∗11·45,whole,E2 (s2 p & u) ⇔ p & E2 u,∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_45; g11_45
+∗11·45,⊃,(E2 (s2 p & u)) ⇒ (p & E2 u),∀∃∀∃,no,no,no,no,1,t11_45_f; g11_45_f
+∗11·45,⊂,(p & E2 u) ⇒ (E2 (s2 p & u)),∀∃∀∃,no,no,no,no,1,t11_45_b; g11_45_b
+∗11·46,whole,E2 (s2 p ⇒ u) ⇔ p ⇒ E2 u,∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_46; g11_46
+∗11·46,⊃,(E2 (s2 p ⇒ u)) ⇒ (p ⇒ E2 u),∀∃∀∃,no,no,no,no,1,t11_46_f; g11_46_f
+∗11·46,⊂,(p ⇒ E2 u) ⇒ (E2 (s2 p ⇒ u)),∀∃∀∃,no,no,no,no,1,t11_46_b; g11_46_b
+∗11·5a,whole,ex (.neg (every u)) ⇔ .neg (A2 u),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_5a; g11_5a
+∗11·5a,⊃,(ex (.neg (every u))) ⇒ (.neg (A2 u)),∀∃∀∃,no,no,no,no,1,t11_5a_f; g11_5a_f
+∗11·5a,⊂,(.neg (A2 u)) ⇒ (ex (.neg (every u))),∀∃∀∃,no,no,no,no,1,t11_5a_b; g11_5a_b
+∗11·5b,whole,.neg (A2 u) ⇔ E2 (.neg u),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_5b; g11_5b
+∗11·5b,⊃,(.neg (A2 u)) ⇒ (E2 (.neg u)),∀∃∀∃,no,no,no,no,1,t11_5b_f; g11_5b_f
+∗11·5b,⊂,(E2 (.neg u)) ⇒ (.neg (A2 u)),∀∃∀∃,no,no,no,no,1,t11_5b_b; g11_5b_b
+∗11·51,whole,ex (every u) ⇔ .neg (every (ex (.neg u))),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_51; g11_51
+∗11·51,⊃,(ex (every u)) ⇒ (.neg (every (ex (.neg u)))),∀∃∀∃,no,no,no,no,1,t11_51_f; g11_51_f
+∗11·51,⊂,(.neg (every (ex (.neg u)))) ⇒ (ex (every u)),∀∃∀∃,no,no,no,no,1,t11_51_b; g11_51_b
+∗11·52,whole,E2 (u & v) ⇔ .neg (A2 (u ⇒ .neg v)),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_52; g11_52
+∗11·52,⊃,(E2 (u & v)) ⇒ (.neg (A2 (u ⇒ .neg v))),∀∃∀∃,no,no,no,no,1,t11_52_f; g11_52_f
+∗11·52,⊂,(.neg (A2 (u ⇒ .neg v))) ⇒ (E2 (u & v)),∀∃∀∃,no,no,no,no,1,t11_52_b; g11_52_b
+∗11·521,whole,.neg (E2 (u & .neg v)) ⇔ A2 (u ⇒ v),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_521; g11_521
+∗11·521,⊃,(.neg (E2 (u & .neg v))) ⇒ (A2 (u ⇒ v)),∀∃∀∃,no,no,no,no,1,t11_521_f; g11_521_f
+∗11·521,⊂,(A2 (u ⇒ v)) ⇒ (.neg (E2 (u & .neg v))),∀∃∀∃,no,no,no,no,1,t11_521_b; g11_521_b
+∗11·53,whole,A2 (shift a ⇒ ins b) ⇔ ex a ⇒ every b,∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_53; g11_53
+∗11·53,⊃,(A2 (shift a ⇒ ins b)) ⇒ (ex a ⇒ every b),∀∃∀∃,no,no,no,no,1,t11_53_f; g11_53_f
+∗11·53,⊂,(ex a ⇒ every b) ⇒ (A2 (shift a ⇒ ins b)),∀∃∀∃,no,no,no,no,1,t11_53_b; g11_53_b
+∗11·54,whole,E2 (shift a & ins b) ⇔ ex a & ex b,∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_54; g11_54
+∗11·54,⊃,(E2 (shift a & ins b)) ⇒ (ex a & ex b),∀∃∀∃,no,no,no,no,1,t11_54_f; g11_54_f
+∗11·54,⊂,(ex a & ex b) ⇒ (E2 (shift a & ins b)),∀∃∀∃,no,no,no,no,1,t11_54_b; g11_54_b
+∗11·55,whole,E2 (shift a & v) ⇔ ex (a & ex v),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_55; g11_55
+∗11·55,⊃,(E2 (shift a & v)) ⇒ (ex (a & ex v)),∀∃∀∃,no,no,no,no,1,t11_55_f; g11_55_f
+∗11·55,⊂,(ex (a & ex v)) ⇒ (E2 (shift a & v)),∀∃∀∃,no,no,no,no,1,t11_55_b; g11_55_b
+∗11·6,whole,ex (ex (u & ins b) & c) ⇔ ex (ex (swap u & ins c) & b),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_6; g11_6
+∗11·6,⊃,(ex (ex (u & ins b) & c)) ⇒ (ex (ex (swap u & ins c) & b)),∀∃∀∃,no,no,no,no,1,t11_6_f; g11_6_f
+∗11·6,⊂,(ex (ex (swap u & ins c) & b)) ⇒ (ex (ex (u & ins b) & c)),∀∃∀∃,no,no,no,no,1,t11_6_b; g11_6_b
+∗11·61,whole,ex (every (ins a ⇒ swap v)) ⇒ every (a ⇒ ex v),∀∀∃∃,no,yes,no,no,1,t11_61; g11_61
+∗11·62,whole,A2 (shift a & v ⇒ w) ⇔ every (a ⇒ every (v ⇒ w)),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_62; g11_62
+∗11·62,⊃,(A2 (shift a & v ⇒ w)) ⇒ (every (a ⇒ every (v ⇒ w))),∀∃∀∃,no,no,no,no,1,t11_62_f; g11_62_f
+∗11·62,⊂,(every (a ⇒ every (v ⇒ w))) ⇒ (A2 (shift a & v ⇒ w)),∀∃∀∃,no,no,no,no,1,t11_62_b; g11_62_b
+∗11·63,whole,.neg (E2 u) ⇒ A2 (u ⇒ v),∀∃∀∃,no,no,no,no,1,t11_63; g11_63
+∗11·33,whole,A2 (u ⇔ v) ⇒ (A2 u ⇔ A2 v),∀∃∃∃∀∃∀∃∀∃,no,no,no,no,3,t11_33; g11_33
+∗11·341,whole,A2 (u ⇔ v) ⇒ (E2 u ⇔ E2 v),∀∃∃∃∀∃∀∃∀∃,no,no,no,no,3,t11_341; g11_341
+∗11·41,whole,E2 u ∨' E2 v ⇔ E2 (u ∨' v),∀∃∀∃∀∃∀∃∀∃∀∃,no,no,no,no,3,t11_41; g11_41
+∗11·41,⊃,(E2 u ∨' E2 v) ⇒ (E2 (u ∨' v)),∀∃∀∃∀∀,no,no,no,no,1,t11_41_f; g11_41_f
+∗11·41,⊂,(E2 (u ∨' v)) ⇒ (E2 u ∨' E2 v),∀∃∀∃∃∃,no,no,no,no,2,t11_41_b; g11_41_b
+∗11·47,whole,A2 (s2 p & u) ⇔ p & A2 u,∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_47; g11_47
+∗11·47,⊃,(A2 (s2 p & u)) ⇒ (p & A2 u),∀∃∀∃,no,no,no,no,1,t11_47_f; g11_47_f
+∗11·47,⊂,(p & A2 u) ⇒ (A2 (s2 p & u)),∀∃∀∃,no,no,no,no,1,t11_47_b; g11_47_b
+∗11·56,whole,every a & every b ⇔ A2 (shift a & ins b),∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_56; g11_56
+∗11·56,⊃,(every a & every b) ⇒ (A2 (shift a & ins b)),∀∃∀∃,no,no,no,no,1,t11_56_f; g11_56_f
+∗11·56,⊂,(A2 (shift a & ins b)) ⇒ (every a & every b),∀∃∀∃,no,no,no,no,1,t11_56_b; g11_56_b
+∗11·57,whole,every a ⇔ A2 (shift a & ins a),∀∃∀∃∀∃,no,no,no,no,1,t11_57; g11_57
+∗11·57,⊃,(every a) ⇒ (A2 (shift a & ins a)),∀∃∀,no,no,yes,yes,1,t11_57_f; f11_57_f
+∗11·57,⊂,(A2 (shift a & ins a)) ⇒ (every a),∀∃∃,no,yes,no,no,1,t11_57_b; g11_57_b
+∗11·58,whole,ex a ⇔ E2 (shift a & ins a),∀∃∀∃∃∀,no,no,no,no,1,t11_58; g11_58
+∗11·58,⊃,(ex a) ⇒ (E2 (shift a & ins a)),∀∃∃,no,yes,no,no,1,t11_58_f; g11_58_f
+∗11·58,⊂,(E2 (shift a & ins a)) ⇒ (ex a),∀∃∀,no,no,yes,yes,1,t11_58_b; f11_58_b
+∗11·59,whole,every (a ⇒ b) ⇔ A2 (shift a & ins a ⇒ shift b & ins b),∀∃∀∃∀∃,no,no,no,no,1,t11_59; g11_59
+∗11·59,⊃,(every (a ⇒ b)) ⇒ (A2 (shift a & ins a ⇒ shift b & ins b)),∀∃∀,no,no,yes,yes,1,t11_59_f; f11_59_f
+∗11·59,⊂,(A2 (shift a & ins a ⇒ shift b & ins b)) ⇒ (every (a ⇒ b)),∀∃∃,no,yes,no,no,1,t11_59_b; g11_59_b
+∗11·7,whole,E2 (u ∨' swap u) ⇔ E2 u,∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_7; g11_7
+∗11·7,⊃,(E2 (u ∨' swap u)) ⇒ (E2 u),∀∃∀∃,no,no,no,no,1,t11_7_f; g11_7_f
+∗11·7,⊂,(E2 u) ⇒ (E2 (u ∨' swap u)),∀∃∀∃,no,no,no,no,1,t11_7_b; g11_7_b
+∗11·71,whole,ex a & ex c ⇒ (every (a ⇒ b) & every (c ⇒ d) ⇔ A2 (shift a & ins c ⇒ shift b & ins d)),∀∀∀∃∀∃∀∃∀∃,no,no,no,no,2,t11_71; g11_71

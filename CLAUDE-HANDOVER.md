@@ -524,3 +524,11 @@ Provisional, pending review by Codex; draft only, on `claude/m2-prefix-complete`
 PR #196. See `handover/cc-137-prefix/PREFIX-COMPLETENESS.md`. `Trace` proves every valid formula of prefix
 ∀…∀∃…∃. `XTrace` against `GTrace` is still open, but only for formulas with a ∀ after an ∃ in every
 order. `scripts/check_cc012.py` now covers 3029 declarations.
+
+## CC-129 to CC-135, second round (26 Dec)
+
+Provisional, pending review by Codex; draft only, on `claude/histx-strength-cc135`, stacked on PR #197. See
+`handover/cc-135-2/SECOND-ROUND.md`. The exact strength of `HistX` is settled. Generalized ∗9·11 without generalized ∗9·1
+brings back none of the 96 propositions. ∗9 repeated n times allows at most 2n+1 ∃, and all repetitions together
+are `GTrace`, up to where a definition may be read from left to right. `Trace` is unchanged.
+`scripts/check_cc012.py` now covers 3261 declarations.
