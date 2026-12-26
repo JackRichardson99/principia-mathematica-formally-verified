@@ -515,3 +515,10 @@ All provisional, pending review by Codex; draft only, on `claude/route-fidelity-
 `handover/cc-126/`; start with `AUDIT.md`. Six classes of historical fidelity are defined. Of the sixteen
 routes called exact in PR #189, 4 are EXACT, 5 EXACT-ANALOGUE and 7 RECONSTRUCTED. Six editorial
 corrections are listed. `scripts/check_cc012.py` now covers 2497 declarations.
+
+## Audit of PR #186 (26 Dec)
+
+All provisional, pending review by Codex and Jack; draft only, on `claude/route-fidelity-pr186`, stacked on PR #193. Files in
+`handover/audit-186/`; start with `AUDIT.md`. Of the 102 routes of ∗14, ∗20 and ∗21 called exact in PR #186,
+74 are EXACT, 9 EXACT-ANALOGUE, 7 RECONSTRUCTED and 12 PARTIAL. 44 of these turn on whether uncited steps of ∗10
+are tacit, and are marked. `scripts/check_cc012.py` now covers 2599 declarations.

@@ -311,3 +311,4 @@ CC-120,XVI,Review package,,drafted,claude/historical-classes-cc091,handover/cc-1
 CC-126,XVII,Historical fidelity classes,Six classes defined,drafted,claude/route-fidelity-cc126,handover/cc-126/CLASSIFICATION.md,Review,
 CC-127,XVII,Sixteen exact routes reassessed,"4 EXACT, 5 EXACT-ANALOGUE, 7 RECONSTRUCTED",drafted,claude/route-fidelity-cc126,Star20Audited.lean; handover/cc-126/AUDIT.md,Review,
 CC-128,XVII,Inherited discrepancies,Six emendations and what they carry to,drafted,claude/route-fidelity-cc126,handover/cc-126/EMENDATIONS.csv,Review,
+AUDIT-186,XVII,The 102 exact routes of PR 186 reassessed,"74 EXACT, 9 EXACT-ANALOGUE, 7 RECONSTRUCTED, 12 PARTIAL; 44 turn on T3",drafted,claude/route-fidelity-pr186,Star14Audited.lean; Star20AuditedB.lean; handover/audit-186/AUDIT.md,Review,
