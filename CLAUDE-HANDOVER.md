@@ -532,3 +532,10 @@ Provisional, pending review by Codex; draft only, on `claude/histx-strength-cc13
 brings back none of the 96 propositions. ∗9 repeated n times allows at most 2n+1 ∃, and all repetitions together
 are `GTrace`, up to where a definition may be read from left to right. `Trace` is unchanged.
 `scripts/check_cc012.py` now covers 3261 declarations.
+
+## CC-155 (26 Dec)
+
+Provisional, pending review by Codex; draft only, on `claude/calculi-strength-cc155`, stacked on `claude/practice-calculus-cc151`. See
+`handover/cc-155/COMPARISON.md`. For admissible formulas `HistX` is contained in `Trace`. `Prac` and `Trace` prove the same wherever the
+strength of `Prac` is known, and `Prac` and `Stage` are incomparable. Open: `Prac` in `Trace` for the rest, `XTrace` against `Trace`, `XTrace` against `GTrace`.
+`scripts/check_cc012.py` now covers 3298 declarations.
