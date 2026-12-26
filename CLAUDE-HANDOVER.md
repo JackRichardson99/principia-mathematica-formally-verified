@@ -513,3 +513,8 @@ facsimile for ∗14·111, approval of the classes of CC-126, `XTrace` against `G
 
 All provisional, pending review by Codex; draft pull requests #197 to #200. Start with `handover/cc-145-2/UPDATE.md`, which says what
 it replaces in `handover/cc-145/CC-145-HANDOVER.md`. All of ∗22 is proved; the 102 older routes are audited; the graph has both.
+
+## CC-126, CC-129 to CC-135, CC-142, CC-143, CC-145 continued (26 Dec, third round)
+
+All provisional; draft pull requests #201 to #204. Start with `handover/cc-145-3/UPDATE.md`. CC-126 is approved with amendments, by Jack after Codex's review; every class
+of a route is still provisional. All 199 classed routes were audited again under it, with the local and the inherited class kept apart.
