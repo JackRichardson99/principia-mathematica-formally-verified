@@ -94,15 +94,22 @@ class LeanSide(unittest.TestCase):
         """The table of CC-134 and the statement of its Lean theorem must agree."""
         P = "M2.SectionB.Hist."
         rows = [("M", "A", ""), C("D", "inductive"), C(P + "Hist", "def", "Nat"), C(P + "Stage", "def", "Nat"), ("X", "Not", "-"), ("X", "Nat", "-"),
-                C(P + "t9_1", "theorem", P + "Hist"), C(P + "t9_31", "theorem", f"Not {P}Stage")]
+                C(P + "t9_1", "theorem", P + "Hist"), C(P + "t9_31", "theorem", f"Not {P}Stage"),
+                C(P + "Hist911", "def", "Nat"), C(P + "g9_1", "theorem", f"Not {P}Hist911"), C(P + "g9_2", "theorem", P + "Hist911")]
         L = lean(rows, ["D"])
-        for name, words, good in (("t9_1", "no", True), ("t9_31", "yes; at (∃y).elementary does not suffice", True), ("t9_31", "no", False),
-                                  ("t9_1", "yes; at (∃y).elementary suffices", False)):
+        yes, no = "yes,yes,yes,yes,0,t9_1", "no,no,no,no,1,t9_31; g9_1"       # the row of the second table (PR #203)
+        for name, words, second, good in (("t9_1", "no", yes, True), ("t9_31", "yes; at (∃y).elementary does not suffice", no, True), ("t9_31", "no", yes, False),
+                                          ("t9_1", "yes; at (∃y).elementary suffices", yes, False), ("t9_1", "no", no, False),
+                                          ("t9_31", "yes; at (∃y).elementary does not suffice", no.replace("g9_1", "g9_2"), False),
+                                          ("t9_31", "yes; at (∃y).elementary does not suffice", no.replace("; g9_1", ""), False)):
             with tempfile.TemporaryDirectory() as t:
                 f = Path(t) / bg.RESTRICTED
                 f.parent.mkdir(parents=True)
                 f.write_text("entry,needs_generalized_9_1,scope_definitions_alone_suffice,in_XTrace_at_quantified_letters,printed_route_reaches,lean_verdicts\n"
                              f"∗9·1,{words},—,yes,none,{name}\n", encoding="utf8")
+                g = Path(t) / bg.CALCULI_9
+                g.parent.mkdir(parents=True)
+                g.write_text("entry,part,in_Hist,in_Stage,in_HistX,in_Hist911,repetitions_of_9_at_least,lean_verdicts\n∗9·1,whole," + second + "\n", encoding="utf8")
                 if good:
                     self.assertEqual(len(bg.strength(Path(t), L, {})), 1)
                 else:
@@ -143,7 +150,7 @@ class Committed(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.t = {f: bg.table(GRAPH, f + ".csv") for f in ("nodes", "declarations", "edges", "citation-status", "printed-citations")}
+        cls.t = {f: bg.table(GRAPH, f + ".csv") for f in ("nodes", "declarations", "edges", "citation-status", "printed-citations", "fidelity")}
 
     def test_layers(self):
         self.assertEqual({e["layer"] for e in self.t["edges"]}, {"printed", "lean", "reading", "assumption", "extension", "strength"})
@@ -160,6 +167,17 @@ class Committed(unittest.TestCase):
         """An underivability result is in its own layer; it is never a Lean result for the number."""
         self.assertFalse([d for d in self.t["declarations"] if d["declaration"].startswith("M2.SectionB.Hist.")])
         self.assertEqual(sum(e["layer"] == "strength" for e in self.t["edges"]), 98)
+
+    def test_local_and_inherited_class_are_kept_apart(self):
+        """The class of a node is the local one, and an inherited class never replaces it."""
+        shown = {n["number"]: n["class_cc126"] for n in self.t["nodes"] if n["class_cc126"]}
+        self.assertEqual(shown, {f["number"]: f["local_class"] for f in self.t["fidelity"]})
+        self.assertTrue(all(f["inherited_class"] and f["standard"] == "2.1" and f["basis"] in ("lines", "references", "as in") for f in self.t["fidelity"]))
+
+    def test_what_is_left_out_has_authority_page_and_scope(self):
+        for e in self.t["edges"]:
+            if e["layer"] == "reading" and e["how"].startswith("left out"):
+                self.assertRegex(e["note"], r"^p\. \d[\d–,; ]*: .+ \| scope: .+")
 
     def test_lean_edges_repeat_the_declarations(self):
         a, b = defaultdict(set), {}

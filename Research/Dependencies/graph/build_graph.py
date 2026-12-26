@@ -369,12 +369,12 @@ class Entries:
                     self.add(n, "M3." + t, role, "Research.M3")
 
     def audited(self, root):
-        """The audit of the older routes. Read before the older tables, so that a proof which it found
-        not to be the printed one is no longer called a printed route."""
-        for r in table(root, AUDIT):
+        """The audits, the approved standard first. Read before the older tables, so that a proof which an
+        audit found not to be the printed one is no longer called a printed route."""
+        self.fidelity = {n: c["local"] for n, c in class_rows(root).items()}
+        for r in [r for d in AUDITED for r in table(root, d + "/ROUTE-CLASSES.csv")] + table(root, AUDIT):
             n = num(r["number"])
-            self.fidelity[n] = r["class"]
-            for col, role in (("lean_route", "printed route"), ("lean_older_route", "proof")):
+            for col, role in (("lean_route", "printed route"), ("lean_other_proof" if "lean_other_proof" in r else "lean_older_route", "proof")):
                 for t in re.split(r"[;\s]+", r[col]):
                     if t:
                         self.add(n, "M3." + t, role, "Research.M3")
@@ -402,9 +402,7 @@ class Entries:
                 n = num(r["number"])
                 if path not in newer:
                     self.entry(n, r["kind"], r["page"])
-                if "class" in r:            # CC-126: the older word is kept beside the class
-                    self.fidelity[n] = r["class"]
-                else:
+                if "class" not in r:        # the older word is kept beside the class of CC-126
                     self.route[n] = r["route"]
                 d = self.kind[n] == "definition"
                 for col, role in (("lean_route", "printed route"), ("lean_proof", "proof"), ("lean_other_proof", "proof")):
@@ -423,7 +421,6 @@ class Entries:
         self.add("22.71", "M3.cup3", "definition", "Research.M3")     # the inventory is older than its definition
         for r in table(root, "handover/cc-142/STAR-22-ROUTES.csv") + table(root, REST22):
             n = num(r["number"])
-            self.fidelity[n] = r["class"]
             for col, role in (("lean_route", "printed route"), ("lean_other_proof", "proof")):
                 for t in r[col].split():
                     self.add(n, "M3." + t, role, "Research.M3")
@@ -445,14 +442,18 @@ def readings(root):
                 for k in cited_numbers(re.sub(r"for the printed \S+", "", r["uncited"])):
                     yield ("reading", r["number"], k, d.split("/")[1], "", "", "used, not cited", r["uncited"])
         for r in table(root, f"{d}/TACIT-STEPS.csv"):
-            how = "tacit (T3)" if r["asked_by"] == "PM" else "in Lean only, not a step of PM"
+            how = "tacit (T3)" if r.get("asked_by", "PM") == "PM" else "in Lean only, not a step of PM"
             for k in cited_numbers(r["pm_rule"]):
-                yield ("reading", r["number"], k, d.split("/")[1], r["where"], r["lean_lemma"], how, f"{r['rules']}: {r['printed_before']} | {r['printed_after']}")
+                yield ("reading", r["number"], k, d.split("/")[1], r.get("where") or r["lean_theorem"], r["lean_lemma"], how, f"{r['rules']}: {r['printed_before']} | {r['printed_after']}")
         if (root / d / "T4-STEPS.csv").exists():
             for r in table(root, f"{d}/T4-STEPS.csv"):
                 how = "left out, as PM announce (T4.1)" if "T4.1" in r["kind"] else "left out, as PM announce (T4)"
                 for k in cited_numbers(r["derivation"]):
                     yield ("reading", r["number"], k, d.split("/")[1], "", r["lean_lemma"], how, f"p. {r['page']}: {r['authority']} | scope: {r['scope']}")
+        if (root / d / "EXCHANGES.csv").exists():
+            for r in table(root, f"{d}/EXCHANGES.csv"):
+                yield ("reading", r["number"], "∗11·2", d.split("/")[1], "", r["lean"], "exchange, forced by the analogy that PM direct to",
+                       f"p. {r['page']}: {r['direction_in_pm']} | {r['order_before']} to {r['order_after']}: {r['why_forced']}")
     yield from (e for e in older_readings(root) if e[1] not in done)
 
 
@@ -485,9 +486,10 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/cc-142-audit"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit"]
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
 RESTRICTED = "handover/cc-135/STAR-9-10-11-DEPENDENCIES.csv"
+CALCULI_9 = "handover/cc-135-2/STAR-9-10-11-CALCULI.csv"      # PR #203: the same propositions in four calculi
 VERDICTS = {  # words of the table -> (verdict, what the statement must mention, what it must not)
     "no": ("in Hist", {"Hist"}, {"Not", "Stage", "HistX"}),
     "yes; at (∃y).elementary suffices": ("∗9·1 at (∃y).elementary", {"Not", "Hist", "Stage"}, {"HistX"}),
@@ -497,7 +499,23 @@ OUTSIDE = ("9.21", "9.22", "9.3", "9.31")       # the propositions of ∗9 that 
 
 def says(L, d):
     """The calculi of CC-129, and negation, in the statement of d as written."""
-    return {k if isinstance(k, str) else k[0].split(".")[-1] for k in L.info[d]["ty"]} & {"Not", "Hist", "Stage", "HistX"}
+    return {k if isinstance(k, str) else k[0].split(".")[-1] for k in L.info[d]["ty"]} & {"Not", "Hist", "Stage", "HistX", "Hist911"}
+
+
+def second_table(root, L):
+    """entry -> its row in the table of PR #203. A theorem f… must be about HistX, a theorem g… must deny Hist911."""
+    out = {}
+    for r in table(root, CALCULI_9):
+        if r["part"] != "whole":
+            continue
+        first, *names = r["lean_verdicts"].split("; ")
+        L.only("M2.SectionB.Hist." + first)
+        said = {x[0]: says(L, L.only("M2.SectionB.Hist." + x)) for x in names}
+        if ("g" in said) != (r["in_Hist911"] == "no") or not {"Not", "Hist911"} <= said.get("g", {"Not", "Hist911"}) \
+                or "HistX" not in said.get("f", {"HistX"}) or "Not" in said.get("f", ()):
+            sys.exit(f"{r['entry']}: the second table and its Lean theorems disagree")
+        out[r["entry"]] = r
+    return out
 
 
 # Citations that the page has and the transcription garbles (page notes of PR #195).
@@ -516,7 +534,7 @@ def class_rows(root):
             if local not in PRECEDENCE or (r.get("inherited_class") or local) not in [*PRECEDENCE, "none"]:
                 sys.exit(f"{path}: {r['number']} has no class of CC-126")
             out[num(r["number"])] = dict(
-                local=local, inherited=r.get("inherited_class") or "", printed_only=r.get("inherited_by_printed_citations_only") or r.get("inherited_class") or "",
+                local=local, inherited=r.get("inherited_class") or "", omitted=r.get("inherited_class_with_omitted") or r.get("inherited_class") or "",
                 before=r.get("class_before") or "", discharge=r.get("discharged_by_definition") or "", basis=r["basis"], standard=r.get("standard") or "as proposed",
                 discharged={num(x) for x in cited_numbers(r.get("discharged_by_definition") or "")})
     return out
@@ -565,7 +583,7 @@ def printed_routes(rows):
 
 def strength(root, L, reached):
     """One row for each proposition of the table of CC-134, checked against Lean."""
-    out = []
+    out, second = [], second_table(root, L)
     for r in table(root, RESTRICTED):
         if r["needs_generalized_9_1"] == "—":
             continue
@@ -574,11 +592,15 @@ def strength(root, L, reached):
         d = L.only("M2.SectionB.Hist." + names[0])
         if not must <= says(L, d) or never & says(L, d) or L.info[d]["kind"] != "theorem":
             sys.exit(f"{r['entry']}: the table says {verdict}, {d[0]} says {sorted(says(L, d))}")
+        two = second.get(r["entry"])
+        if not two or ((two["in_Hist"] == "yes"), (two["in_Stage"] == "yes")) != ((verdict == "in Hist"), "further" not in verdict):
+            sys.exit(f"{r['entry']}: the tables of PR #196 and PR #203 disagree")
         for x in names[1:]:                      # the other results named: they must exist
             L.only("M2.SectionB.Hist." + x)
         n = num(r["entry"])
         out.append([r["entry"], verdict, d[0], {"yes": "yes", "no": "no"}.get(r["scope_definitions_alone_suffice"], ""),
-                    r["in_XTrace_at_quantified_letters"], " ".join(star(m) for m in sorted(reached.get(n.rstrip("ab"), ()), key=order)) or "none", r["printed_route_reaches"]])
+                    r["in_XTrace_at_quantified_letters"], " ".join(star(m) for m in sorted(reached.get(n.rstrip("ab"), ()), key=order)) or "none", r["printed_route_reaches"],
+                    two["in_HistX"], two["in_Hist911"], two["repetitions_of_9_at_least"]])
     return out
 
 
@@ -740,7 +762,7 @@ def build(root, raw):
     kin = inheritance(cites, local, also)
     left_out = inheritance(cites, local, also + [(num(e[1]), num(e[2])) for e in edges if e[0] == "reading" and e[6].startswith("left out")])
     prop = lambda ms: [m for m in sorted(ms, key=order) if E.kind.get(m) == "proposition"]
-    fidelity = [[star(n), c["local"], c["inherited"], c["printed_only"], c["basis"], c["standard"], c["before"], c["discharge"], left_out[n][0], kin[n][0],
+    fidelity = [[star(n), c["local"], c["inherited"], c["omitted"], c["basis"], c["standard"], c["before"], c["discharge"], kin[n][0], left_out[n][0],
                  " ".join(star(m) for m in sorted(kin[n][1], key=order)) if kin[n][0] not in ("none", "EXACT") else "",
                  " ".join(star(m) for m in prop(kin[n][2]) if order(m)[0] >= 14), sum(order(m)[0] < 14 for m in prop(kin[n][2]))]
                 for n, c in sorted(judged.items(), key=lambda x: order(x[0]))]
@@ -795,7 +817,7 @@ def cross_check(root):
     return out
 
 
-def summary(root, nodes, decls, edges, status, checked, cross, strong, reached):
+def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, fidelity):
     """GRAPH.md. Every figure is counted from the tables."""
     secs = [str(x) for x in SECTIONS if any(r[1] == str(x) for r in nodes)]
     sec = lambda n: n[1:].split("·")[0]
@@ -837,15 +859,32 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached):
     for n, ci, place, st in status:
         if now[n] and place in ("demonstration", "second demonstration") and st == "not used under its number":
             miss[n].append(ci)
-    audit = table(root, AUDIT)
-    fid = Counter(r[5] for r in nodes if r[5])
-    refs = Counter(r["class"] for p in ("handover/cc-126/ROUTE-CLASSES.csv", "handover/cc-142/STAR-22-ROUTES.csv", REST22, AUDIT) for r in table(root, p) if r["basis"] == "references")
+    fid = Counter(r[1] for r in fidelity)
+    refs = sum(r[1] == "EXACT" and r[4] == "references" for r in fidelity)
+    behind = [*PRECEDENCE[::-1], "none"]
     out += ["## Classes of CC-126", "",
-            f"{sum(fid.values())} routes have been classified: {'; '.join(f'{k} {v}' for k, v in fid.most_common())}. The definitions await approval by",
-            f"Jack and Codex. Of those called EXACT, {refs['EXACT']} rest on references alone: PM print no lines to compare.",
-            f"Of the {len(audit)} routes audited in PR #200, {sum(r['class_without_T3'] != r['class'] for r in audit)} would be PARTIAL if an uncited step of ∗10 or ∗11 under a quantifier",
-            "(T3 of CC-126) were not allowed as tacit. The same question touches some of the other routes.",
+            f"{len(fidelity)} routes are classed, each by an audit of its own under the approved standard (CC-126, approved with amendments;",
+            f"`handover/fidelity-standard/STANDARD.md`): {'; '.join(f'{k} {v}' for k, v in fid.most_common())}. All are provisional, pending review.",
+            f"Of the {fid['EXACT']} called EXACT, {refs} rest on references alone: PM print no lines to compare.",
             f"{sum(1 for r in nodes if r[4] and not r[5])} routes are not audited. They keep the older word, \"partial\" or \"in part\", which is not a class.", "",
+            "**A class is about the route's own demonstration.** What it inherits is the weakest class among the numbers that its printed citations go back",
+            "to. \"none\": nothing behind it has a class. ∗1 to ∗13 have no classes at all, so no inherited class says anything of them.", ""]
+    for title, col in (("by the printed citations", 2), ("with the references that PM say they leave out", 3)):
+        k = Counter((r[1], r[col]) for r in fidelity)
+        out += [row([f"Local class; inherits, {title}"] + behind), "|---" * (len(behind) + 1) + "|"]
+        out += [row([c] + [k[c, b] or "" for b in behind]) for c in PRECEDENCE[::-1] if fid[c]] + [""]
+    apart = [r for r in fidelity if (r[2], r[3]) != (r[8], r[9])]
+    out += ["The inherited classes of the audits were computed again from the index of the transcription. They differ at " +
+            ("; ".join(f"{r[0]} (audit {r[2]}, index {r[8]})" for r in apart) or "no number") + ". `README.md` §1 says why.", "",
+            "## Steps that are not cited", "",
+            "One count for each number used in a step, by the reading of the audits. Authority, page and scope of what PM say they leave out are in `note`.", "",
+            row(["How it stands", "Numbers", "Routes"]), "|---|---|---|"]
+    how = defaultdict(list)
+    for e in edges:
+        if e[0] == "reading":
+            how[e[6]].append(e[1])
+    out += [row([h, len(ns), len(set(ns))]) for h, ns in sorted(how.items(), key=lambda x: -len(x[1]))]
+    out += ["",
             "## Classified routes with a citation that the Lean proofs do not use under its number", "",
             f"{len(miss)} of the {sum(fid.values())}. For these the Lean proof takes the step from an unnumbered lemma instead of",
             "the Lean result for the number cited. This does not show that the route is wrong: it lists steps to look at.", ""]
@@ -894,6 +933,12 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached):
             f"The two readings of the printed routes differ at {len(apart)} numbers: {', '.join(apart) or 'none'}. CC-134 reads \"similar proof\" as",
             "the citations of the proof it points to; the index of the transcription has only what is printed at the entry.",
             "At ∗10·34, ·36 and ·37 PM print a second method inside the entry, which the index cannot tell apart and CC-134 leaves out."]
+    lack = [r for r in strong if r[7] == "no"]
+    steps = Counter(r[9] for r in strong)
+    out += ["", f"The second round (PR #203) puts the same propositions in more calculi. {len(lack)} are not in `HistX`, which has the wider scope definitions, and",
+            f"{sum(r[8] == 'yes' for r in lack)} of these come back when ∗9·11, and not ∗9·1, is generalized (`Hist911`). If the process of ∗9 is repeated, the least number of",
+            "repetitions, which is only a lower bound, is " + "; ".join(f"{k}: {steps[k]} propositions" for k in sorted(steps)) + ". How repetitions are counted is a reading",
+            "of p. 136 and not the text's own statement."]
     out += ["", f"## Check of the hand-made citation tables", "",
             f"{len(cross)} rows of `citation-crosscheck.csv` differ from the transcription. Most add citations from comments,",
             "which the tables leave out on purpose. Rows where the table has a citation that the entry does not: " +
@@ -923,13 +968,14 @@ def main():
         "declarations.csv": text(["number", "declaration", "module", "role", "kind", "calculi", "axioms", "proof_stops_at", "uses_numbers"], decls),
         "edges.csv": text(["layer", "source", "target", "role_or_place", "declaration", "through", "how", "note"], sorted(set(edges))),
         "citation-status.csv": text(["number", "citation", "place", "status"], status),
-        "fidelity.csv": text(["number", "local_class", "inherited_class", "inherited_by_printed_citations_only", "basis", "standard", "class_before", "discharged_by_definition",
-                              "computed_inherited", "computed_by_printed_citations_only", "decided_by",
+        "fidelity.csv": text(["number", "local_class", "inherited_class", "inherited_class_with_omitted", "basis", "standard", "class_before", "discharged_by_definition",
+                              "computed_inherited", "computed_with_omitted", "decided_by",
                               "behind_it_without_a_class", "earlier_sections_behind_it"], fidelity),
-        "restricted-star9.csv": text(["number", "verdict", "lean_theorem", "wider_scope_definitions_suffice", "at_quantified_letters", "printed_route_reaches", "printed_route_reaches_cc134"], strong),
+        "restricted-star9.csv": text(["number", "verdict", "lean_theorem", "wider_scope_definitions_suffice", "at_quantified_letters", "printed_route_reaches", "printed_route_reaches_cc134",
+                                      "in_HistX", "in_Hist911", "repetitions_of_9_at_least"], strong),
         "citation-crosscheck.csv": text(["number", "table", "only_in_table", "only_in_transcription"], cross_check(a.root)),
     }
-    files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached)
+    files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached, fidelity)
     print(f"{checked} axiom reports recomputed, all as recorded")
     print("calculi outside the classification (metatheory only):", " ".join(unknown))
     print("nodes", len(nodes), "| declarations", len(decls), "| edges", dict(Counter(e[0] for e in set(edges))))

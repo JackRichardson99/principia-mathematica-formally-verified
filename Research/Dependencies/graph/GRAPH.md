@@ -10,12 +10,15 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `ad5fc30`: PR #192 on #188, M2 questions (CC-121 to CC-124, CC-136, CC-137)
 - `af09d9c`: PR #193 on #189, routes of ∗20 and ∗21 and their classes (CC-112, CC-116, CC-126 to CC-128)
 - `86469d5`: PR #200 on #193, the 102 routes that #186 calls exact, audited (CC-126, continued)
+- `798a3e9`: PR #202 on #200, the approved standard of CC-126, version 2.1, and the routes of ∗14, ∗20 and ∗21 under it
 - `a74fe86`: PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)
 - `da0372d`: PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)
 - `0bbd9a5`: PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)
+- `1b24939`: PR #203 on #197, second round on ∗9·1 for elementary functions only (CC-129 to CC-135, continued)
 - `7678bde`: PR #198 on #195, the rest of ∗22 (CC-142, continued)
+- `e1eb9db`: PR #201 on #198, the routes of ∗22 under the approved standard
 
-3433 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
+3708 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
 ## By section
 
@@ -45,16 +48,18 @@ demonstrations and definitions cited in a proof; "comment" is the running text, 
 
 | Status | Demonstration | Comment |
 |---|---|---|
-| used in a proof | 735 | 24 |
-| not used under its number | 244 | 65 |
-| used on the printed route | 277 | 27 |
-| propositional step, not under its number | 232 | 31 |
+| used in a proof | 732 | 24 |
+| used on the printed route | 269 | 27 |
+| not used under its number | 211 | 64 |
+| propositional step, not under its number | 228 | 31 |
 | cited entry formalized only in the other calculus | 137 | 7 |
-| definition: written out | 30 | 13 |
-| one Lean theorem serves both | 39 | 3 |
+| discharged by definition (T2) | 57 | 2 |
+| definition: written out | 27 | 12 |
 | cited entry has no Lean result | 7 | 22 |
+| one Lean theorem serves both | 21 | 3 |
 | nothing to prove: definition or primitive | 4 | 18 |
 | stated in the theorem, as a premiss | 15 | 7 |
+| discharged by definition (T2); a Lean proof names it all the same | 12 | 0 |
 | no Lean proof | 1 | 7 |
 
 ## From section to section
@@ -88,21 +93,52 @@ and rules of the calculus left out. Rows depend on columns; an empty cell is 0.
 | **∗11** |  |  |  | 1 |  |  | 44 | 13 |  |  |  |  |  |  |
 | **∗13** |  |  |  |  |  |  |  |  | 38 | 56 |  |  |  |  |
 | **∗14** |  |  |  |  |  |  |  |  | 4 | 6 | 44 |  |  |  |
-| **∗20** |  |  |  |  |  |  |  |  |  |  | 2 | 172 |  |  |
-| **∗21** |  |  |  |  |  |  |  |  |  |  |  | 11 | 86 |  |
+| **∗20** |  |  |  |  |  |  |  |  |  |  | 2 | 176 |  |  |
+| **∗21** |  |  |  |  |  |  |  |  |  |  |  | 11 | 91 |  |
 | **∗22** |  |  |  |  |  |  |  |  |  |  |  | 93 | 80 | 94 |
 
 ## Classes of CC-126
 
-199 routes have been classified: EXACT 136; PARTIAL 29; EXACT-ANALOGUE 18; RECONSTRUCTED 16. The definitions await approval by
-Jack and Codex. Of those called EXACT, 84 rest on references alone: PM print no lines to compare.
-Of the 102 routes audited in PR #200, 44 would be PARTIAL if an uncited step of ∗10 or ∗11 under a quantifier
-(T3 of CC-126) were not allowed as tacit. The same question touches some of the other routes.
+199 routes are classed, each by an audit of its own under the approved standard (CC-126, approved with amendments;
+`handover/fidelity-standard/STANDARD.md`): EXACT 136; PARTIAL 29; EXACT-ANALOGUE 18; RECONSTRUCTED 16. All are provisional, pending review.
+Of the 136 called EXACT, 84 rest on references alone: PM print no lines to compare.
 23 routes are not audited. They keep the older word, "partial" or "in part", which is not a class.
+
+**A class is about the route's own demonstration.** What it inherits is the weakest class among the numbers that its printed citations go back
+to. "none": nothing behind it has a class. ∗1 to ∗13 have no classes at all, so no inherited class says anything of them.
+
+| Local class; inherits, by the printed citations | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | ALTERNATIVE | UNRESOLVED | none |
+|---|---|---|---|---|---|---|---|
+| EXACT | 38 |  | 2 | 65 |  |  | 31 |
+| EXACT-ANALOGUE | 5 | 2 |  | 11 |  |  |  |
+| RECONSTRUCTED | 4 | 1 | 6 |  |  |  | 5 |
+| PARTIAL | 9 |  |  | 16 |  |  | 4 |
+
+| Local class; inherits, with the references that PM say they leave out | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | ALTERNATIVE | UNRESOLVED | none |
+|---|---|---|---|---|---|---|---|
+| EXACT | 34 |  | 2 | 87 |  |  | 13 |
+| EXACT-ANALOGUE | 5 | 2 |  | 11 |  |  |  |
+| RECONSTRUCTED | 4 | 1 | 5 | 2 |  |  | 4 |
+| PARTIAL | 9 |  |  | 16 |  |  | 4 |
+
+The inherited classes of the audits were computed again from the index of the transcription. They differ at ∗20·631 (audit PARTIAL, index none); ∗21·633 (audit none, index RECONSTRUCTED); ∗22·391 (audit PARTIAL, index none); ∗22·392 (audit PARTIAL, index none). `README.md` §1 says why.
+
+## Steps that are not cited
+
+One count for each number used in a step, by the reading of the audits. Authority, page and scope of what PM say they leave out are in `note`.
+
+| How it stands | Numbers | Routes |
+|---|---|---|
+| tacit (T3) | 197 | 70 |
+| left out, as PM announce (T4) | 72 | 22 |
+| used, not cited | 42 | 25 |
+| left out, as PM announce (T4.1) | 26 | 8 |
+| in Lean only, not a step of PM | 20 | 11 |
+| exchange, forced by the analogy that PM direct to | 6 | 4 |
 
 ## Classified routes with a citation that the Lean proofs do not use under its number
 
-61 of the 199. For these the Lean proof takes the step from an unnumbered lemma instead of
+42 of the 199. For these the Lean proof takes the step from an unnumbered lemma instead of
 the Lean result for the number cited. This does not show that the route is wrong: it lists steps to look at.
 
 - ∗14·112 (RECONSTRUCTED): ∗14·111
@@ -110,61 +146,42 @@ the Lean result for the number cited. This does not show that the route is wrong
 - ∗14·121 (EXACT): ∗13·15
 - ∗14·122 (EXACT): ∗13·191, ∗13·195
 - ∗14·142 (PARTIAL): ∗13·195
-- ∗14·145 (PARTIAL): ∗14·1, ∗13·195, ∗14·111
+- ∗14·145 (PARTIAL): ∗13·195, ∗14·111
 - ∗14·15 (EXACT): ∗13·195
 - ∗14·17 (EXACT): ∗13·15
 - ∗14·171 (EXACT): ∗14·17, ∗13·15
-- ∗14·18 (EXACT): ∗14·1, ∗14·11
-- ∗14·2 (EXACT): ∗14·101, ∗13·195
+- ∗14·2 (EXACT): ∗13·195
 - ∗14·201 (EXACT): ∗13·15
 - ∗14·202 (PARTIAL): ∗13·195
-- ∗14·204 (EXACT): ∗14·11
-- ∗14·205 (EXACT): ∗14·1
-- ∗14·22 (EXACT): ∗14·11, ∗14·101
 - ∗14·241 (PARTIAL): ∗13·191
-- ∗14·25 (EXACT): ∗13·191, ∗14·11
+- ∗14·25 (EXACT): ∗13·191
 - ∗14·26 (EXACT): ∗13·195
 - ∗14·27 (EXACT): ∗14·11
-- ∗14·272 (EXACT): ∗14·101
-- ∗14·28 (EXACT): ∗13·15, ∗14·1, ∗14·11
-- ∗14·31 (EXACT): ∗14·11
-- ∗14·33 (EXACT-ANALOGUE): ∗14·11
-- ∗14·331 (EXACT-ANALOGUE): ∗14·11
-- ∗14·332 (EXACT-ANALOGUE): ∗14·11
-- ∗20·11 (EXACT): ∗20·1
+- ∗14·28 (EXACT): ∗13·15
 - ∗20·13 (PARTIAL): ∗13·195
 - ∗20·14 (PARTIAL): ∗13·195
 - ∗20·31 (EXACT): ∗20·3
 - ∗20·33 (EXACT): ∗20·3
 - ∗20·34 (EXACT): ∗13·1
 - ∗20·35 (EXACT): ∗13·11
-- ∗20·5 (EXACT): ∗14·1
-- ∗20·55 (PARTIAL): ∗14·1
 - ∗20·56 (EXACT-ANALOGUE): ∗14·21
-- ∗20·57 (PARTIAL): ∗14·1, ∗13·183
-- ∗20·58 (PARTIAL): ∗14·1
+- ∗20·57 (PARTIAL): ∗13·183
 - ∗20·59 (PARTIAL): ∗14·13
 - ∗20·701 (EXACT-ANALOGUE): ∗20·112
 - ∗20·702 (EXACT-ANALOGUE): ∗20·701
 - ∗20·8 (EXACT): ∗13·3
-- ∗21·11 (EXACT): ∗21·1
-- ∗21·13 (PARTIAL): ∗21·1, ∗13·195
-- ∗21·3 (EXACT-ANALOGUE): ∗21·1
+- ∗21·13 (PARTIAL): ∗13·195
 - ∗21·31 (EXACT): ∗21·3
 - ∗21·33 (EXACT): ∗21·3
 - ∗21·4 (PARTIAL): ∗20·3
 - ∗21·43 (EXACT): ∗21·3
-- ∗21·55 (PARTIAL): ∗14·1
 - ∗21·56 (EXACT-ANALOGUE): ∗14·21
-- ∗21·57 (PARTIAL): ∗14·1, ∗13·183
-- ∗21·58 (PARTIAL): ∗14·1
-- ∗22·32 (PARTIAL): ∗20·2, ∗22·2, ∗20·32
-- ∗22·33 (EXACT): ∗20·3, ∗22·2
-- ∗22·34 (EXACT): ∗20·3, ∗22·3
-- ∗22·35 (EXACT): ∗20·3, ∗22·31
+- ∗21·57 (PARTIAL): ∗13·183
+- ∗22·32 (PARTIAL): ∗20·2, ∗20·32
+- ∗22·33 (EXACT): ∗20·3
+- ∗22·34 (EXACT): ∗20·3
+- ∗22·35 (EXACT): ∗20·3
 - ∗22·39 (EXACT): ∗20·3
-- ∗22·45 (EXACT): ∗22·1
-- ∗22·59 (EXACT): ∗22·1
 - ∗22·95 (EXACT): ∗20·6
 
 ## Premisses stated in the theorems
@@ -220,6 +237,11 @@ depend on these results. By CC-134, 25 propositions are in `Hist` although their
 The two readings of the printed routes differ at 15 numbers: ∗9·33, ∗9·35, ∗9·361, ∗9·37, ∗9·371, ∗9·401, ∗9·41, ∗9·411, ∗9·42, ∗9·421, ∗9·511, ∗9·521, ∗10·34, ∗10·36, ∗10·37. CC-134 reads "similar proof" as
 the citations of the proof it points to; the index of the transcription has only what is printed at the entry.
 At ∗10·34, ·36 and ·37 PM print a second method inside the entry, which the index cannot tell apart and CC-134 leaves out.
+
+The second round (PR #203) puts the same propositions in more calculi. 96 are not in `HistX`, which has the wider scope definitions, and
+0 of these come back when ∗9·11, and not ∗9·1, is generalized (`Hist911`). If the process of ∗9 is repeated, the least number of
+repetitions, which is only a lower bound, is 0: 32 propositions; 1: 56 propositions; 2: 34 propositions; 3: 8 propositions. How repetitions are counted is a reading
+of p. 136 and not the text's own statement.
 
 ## Check of the hand-made citation tables
 

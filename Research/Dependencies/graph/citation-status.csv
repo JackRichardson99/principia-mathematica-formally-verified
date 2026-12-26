@@ -1178,11 +1178,11 @@ number,citation,place,status
 ∗13·3,∗10·13,demonstration,cited entry formalized only in the other calculus
 ∗13·3,∗10·221,demonstration,cited entry has no Lean result
 ∗13·3,∗5·35,demonstration,"propositional step, not under its number"
-∗14·1,∗14·01,definition,used on the printed route
-∗14·1,∗4·2,demonstration,"propositional step, not under its number"
-∗14·101,∗14·1,demonstration,one Lean theorem serves both
-∗14·11,∗14·02,definition,used on the printed route
-∗14·11,∗4·2,demonstration,"propositional step, not under its number"
+∗14·1,∗14·01,definition,discharged by definition (T2); a Lean proof names it all the same
+∗14·1,∗4·2,demonstration,discharged by definition (T2)
+∗14·101,∗14·1,demonstration,discharged by definition (T2)
+∗14·11,∗14·02,definition,discharged by definition (T2); a Lean proof names it all the same
+∗14·11,∗4·2,demonstration,discharged by definition (T2)
 ∗14·111,∗14·04,definition,used on the printed route
 ∗14·111,∗14·03,definition,used on the printed route
 ∗14·111,∗4·2,demonstration,"propositional step, not under its number"
@@ -1192,7 +1192,7 @@ number,citation,place,status
 ∗14·112,∗14·03,prose,used on the printed route
 ∗14·113,∗14·111,demonstration,used on the printed route
 ∗14·113,∗14·112,demonstration,used on the printed route
-∗14·12,∗14·11,demonstration,one Lean theorem serves both
+∗14·12,∗14·11,demonstration,discharged by definition (T2)
 ∗14·12,∗4·38,demonstration,"propositional step, not under its number"
 ∗14·12,∗10·1,demonstration,used on the printed route
 ∗14·12,∗11·11,demonstration,cited entry formalized only in the other calculus
@@ -1232,7 +1232,7 @@ number,citation,place,status
 ∗14·124,∗5·33,demonstration,"propositional step, not under its number"
 ∗14·124,∗11·34,demonstration,cited entry formalized only in the other calculus
 ∗14·124,∗11·45,demonstration,cited entry formalized only in the other calculus
-∗14·13,∗14·1,demonstration,one Lean theorem serves both
+∗14·13,∗14·1,demonstration,discharged by definition (T2)
 ∗14·13,∗13·16,demonstration,"stated in the theorem, as a premiss"
 ∗14·13,∗4·36,demonstration,"propositional step, not under its number"
 ∗14·13,∗10·11,demonstration,used on the printed route
@@ -1249,7 +1249,7 @@ number,citation,place,status
 ∗14·131,∗11·341,demonstration,cited entry formalized only in the other calculus
 ∗14·131,∗11·2,demonstration,cited entry formalized only in the other calculus
 ∗14·14,∗13·13,demonstration,not used under its number
-∗14·142,∗14·1,demonstration,one Lean theorem serves both
+∗14·142,∗14·1,demonstration,discharged by definition (T2)
 ∗14·142,∗13·195,demonstration,not used under its number
 ∗14·142,∗10·35,demonstration,cited entry formalized only in the other calculus
 ∗14·142,∗14·121,demonstration,used on the printed route
@@ -1259,14 +1259,14 @@ number,citation,place,status
 ∗14·144,∗11·54,demonstration,cited entry formalized only in the other calculus
 ∗14·144,∗14·121,demonstration,used on the printed route
 ∗14·144,∗11·42,demonstration,cited entry formalized only in the other calculus
-∗14·145,∗14·1,demonstration,not used under its number
+∗14·145,∗14·1,demonstration,discharged by definition (T2)
 ∗14·145,∗13·195,demonstration,not used under its number
 ∗14·145,∗10·35,demonstration,cited entry formalized only in the other calculus
 ∗14·145,∗14·111,demonstration,not used under its number
-∗14·15,∗14·1,demonstration,one Lean theorem serves both
+∗14·15,∗14·1,demonstration,discharged by definition (T2)
 ∗14·15,∗13·195,demonstration,not used under its number
 ∗14·15,∗13·192,demonstration,used on the printed route
-∗14·16,∗14·1,demonstration,one Lean theorem serves both
+∗14·16,∗14·1,demonstration,discharged by definition (T2)
 ∗14·16,∗13·192,demonstration,used on the printed route
 ∗14·16,∗14·13,demonstration,used on the printed route
 ∗14·16,∗14·15,demonstration,used on the printed route
@@ -1290,15 +1290,15 @@ number,citation,place,status
 ∗14·18,∗10·11,demonstration,used on the printed route
 ∗14·18,∗10·28,demonstration,cited entry formalized only in the other calculus
 ∗14·18,∗10·35,demonstration,cited entry formalized only in the other calculus
-∗14·18,∗14·1,demonstration,not used under its number
-∗14·18,∗14·11,demonstration,not used under its number
+∗14·18,∗14·1,demonstration,discharged by definition (T2)
+∗14·18,∗14·11,demonstration,discharged by definition (T2)
 ∗14·2,Id,demonstration,"propositional step, not under its number"
-∗14·2,∗14·101,demonstration,not used under its number
+∗14·2,∗14·101,demonstration,discharged by definition (T2)
 ∗14·2,∗13·195,demonstration,not used under its number
-∗14·201,∗14·11,demonstration,one Lean theorem serves both
+∗14·201,∗14·11,demonstration,discharged by definition (T2)
 ∗14·201,∗10·1,demonstration,used on the printed route
 ∗14·201,∗13·15,demonstration,not used under its number
-∗14·202,∗14·1,demonstration,one Lean theorem serves both
+∗14·202,∗14·1,demonstration,discharged by definition (T2)
 ∗14·202,∗13·195,demonstration,not used under its number
 ∗14·203,∗14·12,demonstration,used on the printed route
 ∗14·203,∗14·201,demonstration,used on the printed route
@@ -1312,18 +1312,18 @@ number,citation,place,status
 ∗14·204,∗14·202,demonstration,used on the printed route
 ∗14·204,∗10·11,demonstration,used on the printed route
 ∗14·204,∗10·281,demonstration,cited entry formalized only in the other calculus
-∗14·204,∗14·11,demonstration,not used under its number
+∗14·204,∗14·11,demonstration,discharged by definition (T2)
 ∗14·205,∗14·202,demonstration,one Lean theorem serves both
-∗14·205,∗14·1,demonstration,not used under its number
-∗14·21,∗14·1,demonstration,one Lean theorem serves both
+∗14·205,∗14·1,demonstration,discharged by definition (T2)
+∗14·21,∗14·1,demonstration,discharged by definition (T2)
 ∗14·21,∗10·5,demonstration,cited entry formalized only in the other calculus
-∗14·21,∗14·11,demonstration,one Lean theorem serves both
+∗14·21,∗14·11,demonstration,discharged by definition (T2)
 ∗14·22,∗14·122,demonstration,used on the printed route
 ∗14·22,∗4·71,demonstration,"propositional step, not under its number"
 ∗14·22,∗10·11,demonstration,used on the printed route
 ∗14·22,∗10·281,demonstration,cited entry formalized only in the other calculus
-∗14·22,∗14·11,demonstration,not used under its number
-∗14·22,∗14·101,demonstration,not used under its number
+∗14·22,∗14·11,demonstration,discharged by definition (T2)
+∗14·22,∗14·101,demonstration,discharged by definition (T2)
 ∗14·23,∗14·22,demonstration,used on the printed route
 ∗14·23,∗10·5,demonstration,cited entry formalized only in the other calculus
 ∗14·23,∗3·26,demonstration,"propositional step, not under its number"
@@ -1331,10 +1331,10 @@ number,citation,place,status
 ∗14·23,∗10·5,prose,cited entry formalized only in the other calculus
 ∗14·23,∗3·26,prose,"propositional step, not under its number"
 ∗14·23,∗14·1,prose,not used under its number
-∗14·24,∗14·1,demonstration,one Lean theorem serves both
+∗14·24,∗14·1,demonstration,discharged by definition (T2)
 ∗14·24,∗4·24,demonstration,"propositional step, not under its number"
 ∗14·24,∗10·281,demonstration,cited entry formalized only in the other calculus
-∗14·24,∗14·11,demonstration,one Lean theorem serves both
+∗14·24,∗14·11,demonstration,discharged by definition (T2)
 ∗14·24,∗14·241,prose,not used under its number
 ∗14·241,Exp,demonstration,"propositional step, not under its number"
 ∗14·241,∗14·203,demonstration,one Lean theorem serves both
@@ -1353,8 +1353,8 @@ number,citation,place,status
 ∗14·25,∗14·242,demonstration,used on the printed route
 ∗14·25,∗10·11,demonstration,used on the printed route
 ∗14·25,∗10·23,demonstration,cited entry formalized only in the other calculus
-∗14·25,∗14·11,demonstration,not used under its number
-∗14·26,∗14·11,demonstration,one Lean theorem serves both
+∗14·25,∗14·11,demonstration,discharged by definition (T2)
+∗14·26,∗14·11,demonstration,discharged by definition (T2)
 ∗14·26,∗10·311,demonstration,cited entry formalized only in the other calculus
 ∗14·26,∗10·281,demonstration,cited entry formalized only in the other calculus
 ∗14·26,∗13·195,demonstration,not used under its number
@@ -1383,16 +1383,16 @@ number,citation,place,status
 ∗14·272,∗10·414,demonstration,cited entry formalized only in the other calculus
 ∗14·272,∗10·21,demonstration,cited entry formalized only in the other calculus
 ∗14·272,∗10·281,demonstration,cited entry formalized only in the other calculus
-∗14·272,∗14·101,demonstration,not used under its number
+∗14·272,∗14·101,demonstration,discharged by definition (T2)
 ∗14·28,∗13·15,demonstration,not used under its number
 ∗14·28,∗4·73,demonstration,"propositional step, not under its number"
 ∗14·28,∗10·11,demonstration,used on the printed route
 ∗14·28,∗10·281,demonstration,cited entry formalized only in the other calculus
-∗14·28,∗14·1,demonstration,not used under its number
-∗14·28,∗14·11,demonstration,not used under its number
+∗14·28,∗14·1,demonstration,discharged by definition (T2)
+∗14·28,∗14·11,demonstration,discharged by definition (T2)
 ∗14·28,∗14·242,prose,not used under its number
 ∗14·28,∗10·23,prose,cited entry formalized only in the other calculus
-∗14·28,∗14·11,prose,not used under its number
+∗14·28,∗14·11,prose,discharged by definition (T2)
 ∗14·3,∗14·242,demonstration,used on the printed route
 ∗14·3,∗10·23,demonstration,cited entry formalized only in the other calculus
 ∗14·3,∗14·11,demonstration,not used under its number
@@ -1400,7 +1400,7 @@ number,citation,place,status
 ∗14·31,∗14·242,demonstration,used on the printed route
 ∗14·31,∗4·37,demonstration,"propositional step, not under its number"
 ∗14·31,∗10·23,demonstration,cited entry formalized only in the other calculus
-∗14·31,∗14·11,demonstration,not used under its number
+∗14·31,∗14·11,demonstration,discharged by definition (T2)
 ∗14·32,∗14·242,demonstration,used on the printed route
 ∗14·32,∗4·11,demonstration,"propositional step, not under its number"
 ∗14·32,∗10·23,demonstration,cited entry formalized only in the other calculus
@@ -1408,40 +1408,40 @@ number,citation,place,status
 ∗14·33,∗14·242,demonstration,used on the printed route
 ∗14·33,∗4·85,demonstration,"propositional step, not under its number"
 ∗14·33,∗10·23,demonstration,cited entry formalized only in the other calculus
-∗14·33,∗14·11,demonstration,not used under its number
+∗14·33,∗14·11,demonstration,discharged by definition (T2)
 ∗14·331,∗4·84,demonstration,"propositional step, not under its number"
 ∗14·331,∗14·242,demonstration,used on the printed route
 ∗14·331,∗10·23,demonstration,cited entry formalized only in the other calculus
-∗14·331,∗14·11,demonstration,not used under its number
+∗14·331,∗14·11,demonstration,discharged by definition (T2)
 ∗14·332,∗4·86,demonstration,"propositional step, not under its number"
 ∗14·332,∗14·242,demonstration,used on the printed route
 ∗14·332,∗10·23,demonstration,cited entry formalized only in the other calculus
-∗14·332,∗14·11,demonstration,not used under its number
-∗14·34,∗14·1,demonstration,one Lean theorem serves both
+∗14·332,∗14·11,demonstration,discharged by definition (T2)
+∗14·34,∗14·1,demonstration,discharged by definition (T2)
 ∗14·34,∗10·35,demonstration,cited entry formalized only in the other calculus
 ∗14·34,∗14·21,prose,one Lean theorem serves both
-∗20·1,∗20·01,definition,used on the printed route
-∗20·1,∗4·2,demonstration,"propositional step, not under its number"
+∗20·1,∗20·01,definition,discharged by definition (T2); a Lean proof names it all the same
+∗20·1,∗4·2,demonstration,discharged by definition (T2)
 ∗20·11,∗4·86,demonstration,"propositional step, not under its number"
 ∗20·11,∗4·36,demonstration,"propositional step, not under its number"
 ∗20·11,∗10·281,demonstration,cited entry formalized only in the other calculus
-∗20·11,∗20·1,demonstration,not used under its number
+∗20·11,∗20·1,demonstration,discharged by definition (T2)
 ∗20·111,Fact,demonstration,"propositional step, not under its number"
 ∗20·111,∗10·11,demonstration,used on the printed route
 ∗20·111,∗10·21,demonstration,cited entry formalized only in the other calculus
 ∗20·111,∗10·281,demonstration,cited entry formalized only in the other calculus
-∗20·111,∗20·1,demonstration,used on the printed route
+∗20·111,∗20·1,demonstration,discharged by definition (T2); a Lean proof names it all the same
 ∗20·112,∗12·1,demonstration,"stated in the theorem, as a premiss"
 ∗20·112,∗20·111,demonstration,used on the printed route
 ∗20·12,∗20·11,demonstration,one Lean theorem serves both
 ∗20·12,∗12·1,demonstration,"stated in the theorem, as a premiss"
 ∗20·13,∗20·01,prose,used on the printed route
 ∗20·13,∗13·01,prose,used on the printed route
-∗20·13,∗20·1,demonstration,one Lean theorem serves both
+∗20·13,∗20·1,demonstration,discharged by definition (T2)
 ∗20·13,∗12·1,demonstration,"stated in the theorem, as a premiss"
 ∗20·13,∗10·321,demonstration,cited entry formalized only in the other calculus
 ∗20·13,∗13·195,demonstration,not used under its number
-∗20·14,∗20·1,demonstration,one Lean theorem serves both
+∗20·14,∗20·1,demonstration,discharged by definition (T2)
 ∗20·14,∗13·195,demonstration,not used under its number
 ∗20·14,∗10·322,demonstration,cited entry formalized only in the other calculus
 ∗20·14,∗20·13,prose,one Lean theorem serves both
@@ -1499,8 +1499,8 @@ number,citation,place,status
 ∗20·25,∗20·24,demonstration,not used under its number
 ∗20·25,∗10·11,demonstration,used on the printed route
 ∗20·25,∗10·21,demonstration,cited entry formalized only in the other calculus
-∗20·3,∗20·02,definition,definition: written out
-∗20·3,∗20·1,demonstration,one Lean theorem serves both
+∗20·3,∗20·02,definition,discharged by definition (T2)
+∗20·3,∗20·1,demonstration,discharged by definition (T2)
 ∗20·3,∗10·43,demonstration,cited entry formalized only in the other calculus
 ∗20·3,∗10·35,demonstration,cited entry formalized only in the other calculus
 ∗20·3,∗12·1,demonstration,"stated in the theorem, as a premiss"
@@ -1510,7 +1510,7 @@ number,citation,place,status
 ∗20·32,∗20·15,demonstration,used on the printed route
 ∗20·33,∗20·31,demonstration,used on the printed route
 ∗20·33,∗20·3,demonstration,not used under its number
-∗20·34,∗20·07,definition,definition: written out
+∗20·34,∗20·07,definition,discharged by definition (T2)
 ∗20·34,∗4·2,demonstration,"propositional step, not under its number"
 ∗20·34,∗20·3,demonstration,used on the printed route
 ∗20·34,∗13·1,demonstration,not used under its number
@@ -1528,7 +1528,7 @@ number,citation,place,status
 ∗20·43,∗20·31,demonstration,used on the printed route
 ∗20·43,∗14·01,prose,used on the printed route
 ∗20·43,∗20·01,prose,used on the printed route
-∗20·5,∗14·1,demonstration,not used under its number
+∗20·5,∗14·1,demonstration,discharged by definition (T2)
 ∗20·5,∗20·3,demonstration,used on the printed route
 ∗20·51,∗20·5,demonstration,used on the printed route
 ∗20·51,∗20·3,demonstration,used on the printed route
@@ -1555,17 +1555,17 @@ number,citation,place,status
 ∗20·54,∗10·24,demonstration,used on the printed route
 ∗20·55,∗20·33,demonstration,used on the printed route
 ∗20·55,∗20·54,demonstration,used on the printed route
-∗20·55,∗14·1,demonstration,not used under its number
+∗20·55,∗14·1,demonstration,discharged by definition (T2)
 ∗20·56,∗20·55,demonstration,used on the printed route
 ∗20·56,∗14·21,demonstration,not used under its number
-∗20·57,∗14·1,demonstration,not used under its number
+∗20·57,∗14·1,demonstration,discharged by definition (T2)
 ∗20·57,∗20·54,demonstration,used on the printed route
 ∗20·57,∗13·183,demonstration,not used under its number
 ∗20·58,∗4·2,demonstration,"propositional step, not under its number"
 ∗20·58,∗10·11,demonstration,used on the printed route
 ∗20·58,∗20·54,demonstration,used on the printed route
-∗20·58,∗14·1,demonstration,not used under its number
-∗20·59,∗20·1,demonstration,used on the printed route
+∗20·58,∗14·1,demonstration,discharged by definition (T2)
+∗20·59,∗20·1,demonstration,discharged by definition (T2); a Lean proof names it all the same
 ∗20·59,∗14·13,demonstration,not used under its number
 ∗20·59,∗10·1,prose,cited entry formalized only in the other calculus
 ∗20·59,∗10·11,prose,used on the printed route
@@ -1586,7 +1586,7 @@ number,citation,place,status
 ∗20·6,∗20·07,definition,definition: written out
 ∗20·6,∗4·2,demonstration,"propositional step, not under its number"
 ∗20·6,∗10·01,prose,used on the printed route
-∗20·61,∗20·07,definition,used in a proof
+∗20·61,∗20·07,definition,discharged by definition (T2); a Lean proof names it all the same
 ∗20·61,∗10·1,demonstration,used on the printed route
 ∗20·61,∗10·1,prose,used on the printed route
 ∗20·61,∗20·17,prose,not used under its number
@@ -1595,16 +1595,16 @@ number,citation,place,status
 ∗20·62,∗10·11,demonstration,used on the printed route
 ∗20·62,∗20·07,prose,used on the printed route
 ∗20·63,∗10·12,prose,used on the printed route
-∗20·63,∗20·07,definition,used in a proof
+∗20·63,∗20·07,definition,discharged by definition (T2); a Lean proof names it all the same
 ∗20·63,∗4·2,demonstration,"propositional step, not under its number"
 ∗20·63,∗10·12,demonstration,used on the printed route
 ∗20·631,∗10·121,prose,cited entry has no Lean result
 ∗20·631,∗20·151,prose,not used under its number
 ∗20·631,∗20·01,prose,definition: written out
-∗20·632,∗20·01,prose,definition: written out
+∗20·632,∗20·01,prose,discharged by definition (T2)
 ∗20·632,∗10·122,prose,cited entry has no Lean result
 ∗20·633,∗11·07,prose,cited entry has no Lean result
-∗20·64,∗20·07,definition,used in a proof
+∗20·64,∗20·07,definition,discharged by definition (T2); a Lean proof names it all the same
 ∗20·64,∗4·2,demonstration,"propositional step, not under its number"
 ∗20·64,∗10·14,demonstration,cited entry formalized only in the other calculus
 ∗20·64,∗10·14,prose,cited entry formalized only in the other calculus
@@ -1618,7 +1618,7 @@ number,citation,place,status
 ∗20·703,∗11·11,demonstration,cited entry formalized only in the other calculus
 ∗20·703,∗11·3,demonstration,cited entry formalized only in the other calculus
 ∗20·703,∗11·341,demonstration,cited entry formalized only in the other calculus
-∗20·703,∗20·1,demonstration,used on the printed route
+∗20·703,∗20·1,demonstration,discharged by definition (T2); a Lean proof names it all the same
 ∗20·703,∗10·35,demonstration,cited entry formalized only in the other calculus
 ∗20·703,∗10·11,demonstration,used on the printed route
 ∗20·703,∗10·281,demonstration,cited entry formalized only in the other calculus
@@ -1645,17 +1645,17 @@ number,citation,place,status
 ∗20·81,∗10·13,prose,cited entry formalized only in the other calculus
 ∗20·81,∗20·8,prose,used on the printed route
 ∗21·01,∗21·02,prose,nothing to prove: definition or primitive
-∗21·1,∗21·01,definition,used on the printed route
-∗21·1,∗4·2,demonstration,"propositional step, not under its number"
+∗21·1,∗21·01,definition,discharged by definition (T2); a Lean proof names it all the same
+∗21·1,∗4·2,demonstration,discharged by definition (T2)
 ∗21·11,∗4·86,demonstration,"propositional step, not under its number"
 ∗21·11,∗4·36,demonstration,"propositional step, not under its number"
 ∗21·11,∗10·281,demonstration,cited entry formalized only in the other calculus
-∗21·11,∗21·1,demonstration,not used under its number
+∗21·11,∗21·1,demonstration,discharged by definition (T2)
 ∗21·111,Fact,demonstration,"propositional step, not under its number"
 ∗21·111,∗11·11,demonstration,cited entry formalized only in the other calculus
 ∗21·111,∗11·3,demonstration,cited entry formalized only in the other calculus
 ∗21·111,∗10·281,demonstration,cited entry formalized only in the other calculus
-∗21·111,∗21·1,demonstration,used on the printed route
+∗21·111,∗21·1,demonstration,discharged by definition (T2); a Lean proof names it all the same
 ∗21·112,∗12·1,demonstration,"stated in the theorem, as a premiss"
 ∗21·112,∗21·111,demonstration,used in a proof
 ∗21·112,∗12·1,prose,"stated in the theorem, as a premiss"
@@ -1666,7 +1666,7 @@ number,citation,place,status
 ∗21·12,∗20·701,prose,not used under its number
 ∗21·12,∗20·702,prose,not used under its number
 ∗21·12,∗20·703,prose,not used under its number
-∗21·13,∗21·1,demonstration,not used under its number
+∗21·13,∗21·1,demonstration,discharged by definition (T2)
 ∗21·13,∗12·11,demonstration,"stated in the theorem, as a premiss"
 ∗21·13,∗13·195,demonstration,not used under its number
 ∗21·14,∗20·14,demonstration,one Lean theorem serves both
@@ -1700,8 +1700,8 @@ number,citation,place,status
 ∗21·23,∗21·22,demonstration,used on the printed route
 ∗21·24,∗21·21,demonstration,used on the printed route
 ∗21·24,∗21·22,demonstration,used on the printed route
-∗21·3,∗21·1,demonstration,not used under its number
-∗21·3,∗21·02,demonstration,definition: written out
+∗21·3,∗21·1,demonstration,discharged by definition (T2)
+∗21·3,∗21·02,demonstration,discharged by definition (T2)
 ∗21·3,∗10·43,demonstration,cited entry formalized only in the other calculus
 ∗21·3,∗10·35,demonstration,cited entry formalized only in the other calculus
 ∗21·3,∗12·11,demonstration,"stated in the theorem, as a premiss"
@@ -1710,7 +1710,7 @@ number,citation,place,status
 ∗21·31,∗21·3,demonstration,not used under its number
 ∗21·32,∗21·3,demonstration,used on the printed route
 ∗21·32,∗21·15,demonstration,used on the printed route
-∗21·33,∗21·31,demonstration,one Lean theorem serves both
+∗21·33,∗21·31,demonstration,used on the printed route
 ∗21·33,∗21·3,demonstration,not used under its number
 ∗21·4,∗21·03,definition,used on the printed route
 ∗21·4,∗20·3,demonstration,not used under its number
@@ -1737,16 +1737,16 @@ number,citation,place,status
 ∗21·54,∗10·24,demonstration,used on the printed route
 ∗21·55,∗21·33,demonstration,used on the printed route
 ∗21·55,∗21·54,demonstration,used on the printed route
-∗21·55,∗14·1,demonstration,not used under its number
+∗21·55,∗14·1,demonstration,discharged by definition (T2)
 ∗21·56,∗21·55,demonstration,used on the printed route
 ∗21·56,∗14·21,demonstration,not used under its number
-∗21·57,∗14·1,demonstration,not used under its number
+∗21·57,∗14·1,demonstration,discharged by definition (T2)
 ∗21·57,∗21·54,demonstration,used on the printed route
 ∗21·57,∗13·183,demonstration,not used under its number
 ∗21·58,∗4·2,demonstration,"propositional step, not under its number"
 ∗21·58,∗10·11,demonstration,used on the printed route
 ∗21·58,∗21·54,demonstration,used on the printed route
-∗21·58,∗14·1,demonstration,not used under its number
+∗21·58,∗14·1,demonstration,discharged by definition (T2)
 ∗21·58,∗20·6,prose,not used under its number
 ∗21·6,∗20·6,demonstration,one Lean theorem serves both
 ∗21·61,∗20·61,demonstration,one Lean theorem serves both
@@ -1773,14 +1773,14 @@ number,citation,place,status
 ∗22·31,∗20·2,demonstration,used on the printed route
 ∗22·32,∗22·05,definition,used on the printed route
 ∗22·32,∗20·2,demonstration,not used under its number
-∗22·32,∗22·2,demonstration,not used under its number
+∗22·32,∗22·2,demonstration,discharged by definition (T2)
 ∗22·32,∗20·32,demonstration,not used under its number
 ∗22·33,∗20·3,demonstration,not used under its number
-∗22·33,∗22·2,demonstration,not used under its number
+∗22·33,∗22·2,demonstration,discharged by definition (T2)
 ∗22·34,∗20·3,demonstration,not used under its number
-∗22·34,∗22·3,demonstration,not used under its number
+∗22·34,∗22·3,demonstration,discharged by definition (T2)
 ∗22·35,∗20·3,demonstration,not used under its number
-∗22·35,∗22·31,demonstration,not used under its number
+∗22·35,∗22·31,demonstration,discharged by definition (T2)
 ∗22·351,Transp,demonstration,"propositional step, not under its number"
 ∗22·351,∗22·35,demonstration,used on the printed route
 ∗22·351,∗5·19,demonstration,"propositional step, not under its number"
@@ -1794,7 +1794,7 @@ number,citation,place,status
 ∗22·39,∗22·33,demonstration,used on the printed route
 ∗22·39,∗20·3,demonstration,not used under its number
 ∗22·39,∗20·33,demonstration,used on the printed route
-∗22·4,∗22·1,demonstration,used on the printed route
+∗22·4,∗22·1,demonstration,discharged by definition (T2); a Lean proof names it all the same
 ∗22·4,∗4·38,demonstration,"propositional step, not under its number"
 ∗22·4,∗10·22,demonstration,cited entry formalized only in the other calculus
 ∗22·41,∗22·4,demonstration,used on the printed route
@@ -1806,7 +1806,7 @@ number,citation,place,status
 ∗22·44,∗10·3,demonstration,cited entry formalized only in the other calculus
 ∗22·441,Imp,demonstration,"propositional step, not under its number"
 ∗22·441,∗10·1,demonstration,used on the printed route
-∗22·45,∗22·1,demonstration,not used under its number
+∗22·45,∗22·1,demonstration,discharged by definition (T2)
 ∗22·45,∗10·29,demonstration,cited entry formalized only in the other calculus
 ∗22·45,∗22·33,demonstration,used on the printed route
 ∗22·45,∗10·413,demonstration,cited entry formalized only in the other calculus
@@ -1843,7 +1843,7 @@ number,citation,place,status
 ∗22·57,∗10·11,demonstration,used on the printed route
 ∗22·58,∗1·3,demonstration,used on the printed route
 ∗22·58,∗2·2,demonstration,"propositional step, not under its number"
-∗22·59,∗22·1,demonstration,not used under its number
+∗22·59,∗22·1,demonstration,discharged by definition (T2)
 ∗22·59,∗4·77,demonstration,"propositional step, not under its number"
 ∗22·59,∗10·271,demonstration,cited entry formalized only in the other calculus
 ∗22·59,∗22·34,demonstration,used on the printed route
