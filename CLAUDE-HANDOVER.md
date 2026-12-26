@@ -529,3 +529,9 @@ Jack approved CC-126 with amendments after Codex's review of PR #193, and later 
 The classes given under it are provisional, pending review; draft only, on `claude/route-standard-v2`, stacked on PR #200. Start with `AUDIT.md` there.
 127 routes of ∗14, ∗20 and ∗21: 78 EXACT, 14 EXACT-ANALOGUE, 14 RECONSTRUCTED, 21 PARTIAL, as before. Each uncited quantifier step (83) is listed with its
 rule and Lean lemma. 41 of the 78 rest on nothing weaker among the audited routes. `scripts/check_fidelity_tables.py` checks the tables.
+
+## Version 2.2 of the standard, and ∗20·13 and ∗20·14 (26 Dec)
+
+T3.1, by Jack, relaying Codex, is in `handover/fidelity-standard/STANDARD.md` §4.3, now version 2.2; the 27 routes that turned on it keep their classes.
+`STAR20-13-14.md` there reconstructs ∗20·13 and ∗20·14 line by line (`Research/M3/Star20Thirteen.lean`). Both stay PARTIAL, on two grounds: ∗11·55 and ∗13·16 are not cited. The
+second had not been in the table. No class changes. Provisional; draft only, on `claude/star20-13-14-v22`, stacked on PR #202, which stays as it was.
