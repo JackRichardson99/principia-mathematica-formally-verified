@@ -312,3 +312,5 @@ CC-126,XVII,Historical fidelity classes,Six classes defined,drafted,claude/route
 CC-127,XVII,Sixteen exact routes reassessed,"4 EXACT, 5 EXACT-ANALOGUE, 7 RECONSTRUCTED",drafted,claude/route-fidelity-cc126,Star20Audited.lean; handover/cc-126/AUDIT.md,Review,
 CC-128,XVII,Inherited discrepancies,Six emendations and what they carry to,drafted,claude/route-fidelity-cc126,handover/cc-126/EMENDATIONS.csv,Review,
 AUDIT-186,XVII,The 102 exact routes of PR 186 reassessed,"74 EXACT, 9 EXACT-ANALOGUE, 7 RECONSTRUCTED, 12 PARTIAL; 44 turn on T3",drafted,claude/route-fidelity-pr186,Star14Audited.lean; Star20AuditedB.lean; handover/audit-186/AUDIT.md,Review,
+CC-126 v2,XVII,Standard of historical fidelity,"Six classes; T3 list T3-1.0; T4.1; local and inherited class",APPROVED-WITH-AMENDMENTS,claude/route-standard-v2,handover/fidelity-standard/STANDARD.md,Review of the wording,
+AUDIT-V2,XVII,127 routes audited under the approved standard,"78 EXACT, 14 EXACT-ANALOGUE, 14 RECONSTRUCTED, 21 PARTIAL; 83 uncited quantifier steps listed",drafted,claude/route-standard-v2,FidelityStandard.lean; handover/fidelity-standard/AUDIT.md,Review,

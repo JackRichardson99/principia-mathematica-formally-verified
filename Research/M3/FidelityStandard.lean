@@ -11,7 +11,8 @@ Experimental, AI-drafted, pending review by Codex. No existing file is changed.
     the calculus are the lemmas named in the table. ∗10·25, which does need a member, is not on the list.
  2. Citations discharged by definition (T2): the two sides are one formula.
  3. ∗10·271 for any number of arguments, and the routes that used ∗10·301 for it.
- 4. ∗20·701, ∗20·702 and ∗21·701: the exchange ∗11·2, stated by itself wherever it is used.
+ 4. "≡ₓ" turned round under "(∃φ)", where PM print it so.
+ 5. ∗20·701, ∗20·702 and ∗21·701: the exchange ∗11·2, stated by itself wherever it is used.
 -/
 namespace M3
 open M2 M2.SectionB M2.SectionB.RouteA M2.SectionB.Typed M2.SectionB.TermSpec
@@ -131,7 +132,58 @@ theorem p20_33_std (r : RedAt G Ax as ψ) (sb : HSubs G Ax (cl as) (fitF as ψ))
   exact line [p20_31_std rich cc pa hψ hχ three three' r sb, in_right rich cc pa hχ three' (φ := inC as ψ) t]
 end Under
 
-/-! ## 4. The forced exchange -/
+/-! ## 4. "≡ₓ" turned round under "(∃φ)" [∗10·32, T3-10, and ∗10·11·281, T3-09]
+
+∗20·01 has φ!x .≡ₓ. ψx, and ∗12·1 has φx .≡ₓ. f!x. PM print now the one order and now the other. -/
+
+/-- "ψx .≡ₓ. φ!x", φ at the place 0: the sides of `fitF` turned. -/
+abbrev fitT (as : Args) (ψ : RF) : RF := allN as (.iff (lN as ψ) (cv as))
+theorem open_fitT (as : Args) (y : Nat) (ψ : RF) : rat y (fitT as ψ) = Coex as ψ (lett as y) := by
+  show rapply _ (allN as _) = _
+  rw [apply_allN]
+  show allN as (.iff (rapply _ (lN as ψ)) (rapply _ (cv as))) = _
+  rw [open_cv, open_lN]
+theorem q_fitT {G : RCtx} {as : Args} {B : RCtx} {p : RF} (pa : PredicativeA as) (h : TY G (pushN as B) p) : TY G (rpush (cl as) B) (fitT as p) :=
+  allN_q pa ⟨⟨q_lN h _, cv_typed as B⟩, cv_typed as B, q_lN h _⟩
+section Turned
+variable (rich : Rich G) (cc : Closed Predicative G Ax) {as : Args} (pa : PredicativeA as)
+include rich cc pa
+/-- **∗20·3, line 1; ∗21·3**: f{ẑ(ψz)} .≡: (∃φ) : ψx .≡ₓ. φ!x : f{φ!ẑ}, where ∗20·1 has φ!x .≡ₓ. ψx. -/
+theorem p20_1_turned {ψ u : RF} (hψ : TY G (pushN as rnil) ψ) (hu : TY G (rpush (cl as) rnil) u) :
+    Pr G Ax (.iff (Cl0 as ψ u) (.ex (cl as) (.conj (fitT as ψ) u))) := by
+  have t1 := q_fit (G := G) (B := rnil) pa hψ; have t2 := q_fitT (G := G) (B := rnil) pa hψ
+  refine ex_iff rich cc (cl_pred pa) (u := .conj (fitF as ψ) u) (w := .conj (fitT as ψ) u) ⟨t1, hu⟩ ⟨t2, hu⟩ fun g hg => ?_
+  show Pr G Ax (.iff (.conj (rat g (fitF as ψ)) (rat g u)) (.conj (rat g (fitT as ψ)) (rat g u)))
+  rw [open_fit, open_fitT]
+  have l := q_lett (as := as) hg
+  have o1 := ok_same pa l hψ; have o2 := ok_same pa hψ l; have o3 := qrat_ok hg hu
+  exact line [sm_symm (Ax := Ax) rich cc pa l hψ, sm_symm (Ax := Ax) rich cc pa hψ l]
+/-- **∗20·703, line (1), and ∗21·703 to ·705**: "φ!x ≡ₓ χ!x . ψ!x ≡ₓ θ!x" for "χ!x ≡ₓ φ!x . θ!x ≡ₓ ψ!x", under "(∃χ, θ)" (∗11·11·341). -/
+theorem p20_703_turned {bs : Args} (pb : PredicativeA bs) {f : RF} {p q : Nat} (hf : TY G (rpush (cl bs) (rpush (cl as) rnil)) f) (hp : G p = some (cl as)) (hq : G q = some (cl bs)) :
+    Pr G Ax (.iff (.ex (cl as) (.ex (cl bs) (Both as bs p q f))) (.ex (cl as) (.ex (cl bs) (.conj (.conj (rshift (fitT as (lett as p))) (lift1 (fitT bs (lett bs q)))) f)))) := by
+  have qa := cl_pred pa; have qb := cl_pred pb
+  have t1 := q_Both (G := G) pa pb hf hp hq
+  have t2 : TY G (rpush (cl bs) (rpush (cl as) rnil)) (.conj (.conj (rshift (fitT as (lett as p))) (lift1 (fitT bs (lett bs q)))) f) :=
+    ⟨⟨q_shift (q_fitT pa (q_lett hp)) _, q_lift (q_fitT pb (q_lett hq)) _⟩, hf⟩
+  refine ex_iff rich cc qa ⟨qb, t1⟩ ⟨qb, t2⟩ fun h hh => ?_
+  refine ex_iff rich cc qb (q_at t1 hh) (q_at t2 hh) fun k hk => ?_
+  show Pr G Ax (.iff (rat2 h k (Both as bs p q f)) (.conj (.conj (rat k (rapply (under (openA (free h))) (rshift (fitT as (lett as p))))) (rat k (rapply (under (openA (free h))) (lift1 (fitT bs (lett bs q)))))) (rat2 h k f)))
+  rw [open_Both, under_shift, ratShift, open_lift1, open_fitT,
+    show rapply (openA (free h)) (fitT as (lett as p)) = Coex as (lett as p) (lett as h) from open_fitT as h (lett as p)]
+  have a := q_lett (as := as) hh; have a' := q_lett (as := as) hp; have b := q_lett (as := bs) hk; have b' := q_lett (as := bs) hq
+  have o1 := ok_same pa a a'; have o2 := ok_same pa a' a; have o3 := ok_same pb b b'; have o4 := ok_same pb b' b
+  have o5 := ok_at2 hf hh hk
+  exact line [sm_symm (Ax := Ax) rich cc pa a a', sm_symm (Ax := Ax) rich cc pa a' a, sm_symm (Ax := Ax) rich cc pb b b', sm_symm (Ax := Ax) rich cc pb b' b]
+end Turned
+/-- **∗14·17, line (4); ∗14·171**: (∃χ) : χ!x .≡ₓ. x = b, from ∗12·1, which gives (∃χ) : x = b .≡ₓ. χ!x. -/
+theorem line4_turned (rich : Rich G) (cc : Closed Predicative G Ax) {a : RTy} (pa : Predicative a) {x : Nat} (hx : G x = some a) :
+    Pr G Ax (.imp (some17 a x) (.ex (P1 a) (.all a (.iff (.atom (app (bound 1) (bound 0))) (lift1 (eqz a x)))))) := by
+  have hP : Predicative (P1 a) := pred_one pa
+  have te : TY G (rpush a rnil) (eqz a x) := by typ2
+  refine ex_imp rich cc hP (a := P1 a) (u := .all a (.iff (lift1 (eqz a x)) (.atom (app (bound 1) (bound 0))))) (w := .all a (.iff (.atom (app (bound 1) (bound 0))) (lift1 (eqz a x)))) (by typ2) (by typ2) fun f hf => ?_
+  exact sm_symm (Ax := Ax) (as := A1 a) rich cc (pa1 pa) (p := eqz a x) (q := .atom (app (free f) (bound 0))) te (by typ2)
+
+/-! ## 5. The forced exchange -/
 
 section Exchange
 variable {a b : RTy}
@@ -276,6 +328,11 @@ end M3
 #print axioms M3.in_both
 #print axioms M3.p20_31_std
 #print axioms M3.p20_33_std
+#print axioms M3.open_fitT
+#print axioms M3.q_fitT
+#print axioms M3.p20_1_turned
+#print axioms M3.p20_703_turned
+#print axioms M3.line4_turned
 #print axioms M3.exch_exch
 #print axioms M3.cite11_2
 #print axioms M3.p20_111_under

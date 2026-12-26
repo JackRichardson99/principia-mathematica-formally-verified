@@ -1,4 +1,4 @@
-# The standard of historical fidelity (CC-126), version 2.0
+# The standard of historical fidelity (CC-126), version 2.1
 
 26 December 2026 · Claude (AI-assisted).
 **Status of CC-126: APPROVED-WITH-AMENDMENTS**, by Jack on 26 December 2026, after Codex's review of
@@ -6,7 +6,7 @@ PR #193. This page takes in the amendments. The wording here is Claude's and has
 reviewed. Every route classified under it is provisional until its audit has been reviewed.
 
 Version 1 is `../cc-126/CLASSIFICATION.md`. It is unchanged, and so are the classes given under it.
-A table says in its column "standard" which version it uses: `2.0`.
+A table says in its column "standard" which version it uses: `2.1` or `2.0`.
 
 ## 1. What is classified
 
@@ -27,7 +27,7 @@ these is given: UNRESOLVED, ALTERNATIVE, PARTIAL, RECONSTRUCTED, EXACT-ANALOGUE,
 | T1 | tautologies, ∗1 to ∗5, and detachment | as in version 1 |
 | T2 | putting definiens for definiendum | as in version 1, with §5 below |
 | T3 | an uncited quantifier step | only on the conditions of §4 |
-| T4 | a proposition that PM have said, earlier in the text, they will leave out of references | as in version 1 |
+| T4 | a proposition that PM have said, earlier in the text, they will leave out of references | as in version 1, with T4.1 in §4.2 |
 
 ## 4. T3: when an uncited quantifier step keeps a route EXACT
 
@@ -69,6 +69,9 @@ to it makes a new version of the list; a row once given keeps its number and mea
 because this "is often convenient". On pp. 161–162 they say of the propositions of ∗11 that they rest on those of
 ∗10 used twice "together with ∗10·27 or ∗10·271 or ∗10·28 or ∗10·281".
 
+**How Lean carries a rule out.** A rule of the list may be done in Lean by another rule or two from it: ∗10·27, for instance, by ∗10·1, T1 and
+∗10·11·21, much as PM prove it (p. 150). `TACIT-STEPS.csv` gives both, the rule and the rules used in Lean.
+
 **Chains.** Several rules may be used one after another, with T1 between. The row then names each. A chain may not do
 what §4.1 forbids. From the listed rules one can derive ∗11·2 and ∗10·35, so without this the list
 would shut nothing out.
@@ -80,6 +83,24 @@ would shut nothing out.
 - **A change of scope**: ∗10·35, ∗11·55, ∗11·54, ∗10·2, ∗10·12, and that of a description or a class.
 - **Parting or joining** what stands under a quantifier: ∗10·22, ∗11·31.
 - ∗10·25; ∗12·1, ∗12·11; ∗13·16 and its analogues ∗20·21, ∗21·21; and anything else that is not listed.
+
+### 4.2 T4.1: omitted references to ∗20·43 in ∗22
+
+T4 covers what PM have said they will leave out. T4.1 says how far that goes for ∗20·43.
+
+- **Authority.** The notice after ∗22·52, p. 221, names ∗20·43 among the references that will "in future often be omitted". The
+  notice after ∗22·63, pp. 222–223, further supports the use of such propositions of ∗10 as a compressed demonstration needs.
+- **What it allows.** To turn an equation between classes round, to join two of them, or to carry one into another expression,
+  by an explicit derivation from ∗20·43 and the authorized transformations of ∗10.
+- **Condition.** The step must be *shown* to reduce to those. The derivation is given, and not only its possibility.
+- **Scope.** From each notice on, and not before it.
+- **What it does not allow.** It is no general waiver for ∗20·21, ∗20·22, ∗22·54 or ∗22·55, for putting identicals for one another at will, or for
+  uncited reasoning about identity elsewhere in PM. In ∗14, ∗20 and ∗21 nothing is changed by it, since they come before the notice:
+  an uncited ∗13·16, ∗20·21 or ∗21·21 there still makes a route PARTIAL.
+- **Record.** The column "tacit_steps" gives the exact transformations that come between, and for each omission its historical authority, the page and the
+  scope.
+
+Under it ∗22·632, ·633, ·64, ·65, ·811, ·87 and ·92 keep EXACT, provisionally, and ∗22·85 keeps RECONSTRUCTED. Their records are in the tables of ∗22.
 
 ## 5. Discharged by definition
 
@@ -119,11 +140,13 @@ tacit_steps, exchanges, discharged_by_definition, emendations, uncited, lean_rou
 "class_before" is the class or word given last before this table, with its meaning then. The other rules of version 1 §4
 (own text, emended is not wrong, one route one class, premisses apart, earlier records stay) hold still.
 
-## 10. Open
+## 10. Versions
 
-**Does T4 reach an uncited ∗20·43 that turns an equation round, or joins two?** This is asked for seven routes of ∗22
-(∗22·632, ·633, ·64, ·65, ·811, ·87, ·92; draft PR #198). The notice after ∗22·52 (p. 221) names ∗20·43, and T4 covers what a notice
-names. To turn the equation one needs ∗10·32 as well, which is T3-10. To join two one needs ∗10·301, and beside "⊂" ∗10·413.
-These are not listed. They can be had by a chain of T3-03, T1 and T3-02, which is no exchange and no change of scope. So there is a reading
-on which the seven are EXACT. But the nearer references, ∗20·21·22 and ∗22·54·55, are not named in the notice, and the approval does
-not speak of the case. **It is left open, and the seven keep their mark.**
+| Version | Date | Change |
+|---|---|---|
+| 1 | 25 December 2026 | `../cc-126/CLASSIFICATION.md` |
+| 2.0 | 26 December 2026 | Jack's approval of CC-126 with amendments (after Codex's review of PR #193): T3 on five conditions, list T3-1.0, §§5 to 7 and 9 |
+| 2.1 | 26 December 2026 | T4.1 (§4.2), by Jack, relaying Codex. It closes the one question that 2.0 had left open. Nothing else changes, so that a class given under 2.0 stands under 2.1 |
+
+A question left open: what counts as "adjacent printed expressions" (§4, condition 1) where PM print a bracket of references and no lines.
+See `AUDIT.md` §5. The table `TACIT-STEPS.csv` says for each step on which it rests.

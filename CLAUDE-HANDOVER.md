@@ -522,3 +522,10 @@ All provisional, pending review by Codex and Jack; draft only, on `claude/route-
 `handover/audit-186/`; start with `AUDIT.md`. Of the 102 routes of ∗14, ∗20 and ∗21 called exact in PR #186,
 74 are EXACT, 9 EXACT-ANALOGUE, 7 RECONSTRUCTED and 12 PARTIAL. 44 of these turn on whether uncited steps of ∗10
 are tacit, and are marked. `scripts/check_cc012.py` now covers 2599 declarations.
+
+## CC-126 approved with amendments, and the audit under it (26 Dec)
+
+Jack approved CC-126 with amendments after Codex's review of PR #193, and later added T4.1. The standard is `handover/fidelity-standard/STANDARD.md`, version 2.1.
+The classes given under it are provisional, pending review; draft only, on `claude/route-standard-v2`, stacked on PR #200. Start with `AUDIT.md` there.
+127 routes of ∗14, ∗20 and ∗21: 78 EXACT, 14 EXACT-ANALOGUE, 14 RECONSTRUCTED, 21 PARTIAL, as before. Each uncited quantifier step (83) is listed with its
+rule and Lean lemma. 41 of the 78 rest on nothing weaker among the audited routes. `scripts/check_fidelity_tables.py` checks the tables.
