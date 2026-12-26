@@ -130,6 +130,19 @@ This says what condition 1 means where PM print few lines or none. In Jack's wor
 
 Under it the 27 routes that turned on the question keep their classes, provisionally: 20 EXACT and 7 EXACT-ANALOGUE.
 
+### 4.4 Decisions of 26 December 2026 on ∗13·16 and ∗11·55
+
+Jack decided the question that `STAR20-13-14.md` had left open, after Codex had looked at pages 139, 186, 187 and 201 of the first edition. In his words:
+
+> 1. Uncited ∗13·16 remains substantive unless an explicit historical convention authorizes its omission.
+> 2. Uncited ∗11·55 remains substantive.
+> 3. Preserve PARTIAL for ∗20·13, ∗20·14, ∗21·13 and ∗21·14.
+
+- **Nothing in the rules changes.** Both were already "not tacit" in §4.1. The decisions say that they stay so, and why frequency alone will not alter it for ∗13·16: what counts is a convention that PM state.
+- **No such convention has been found.** `../omissions/REPORT.md` lists where PM cite each of the two and where they leave it out, and looks for a passage that announces it.
+- **No class changes,** and the version stays 2.2.
+- A later claim that a convention exists has to give the passage, its page, and from where on it holds, as T4.1 does for ∗20·43.
+
 ## 5. Discharged by definition
 
 A citation may have nothing left to do once a definition is unfolded, both sides being then one formula. It counts as
@@ -176,3 +189,5 @@ tacit_steps, exchanges, discharged_by_definition, emendations, uncited, lean_rou
 | 2.0 | 26 December 2026 | Jack's approval of CC-126 with amendments (after Codex's review of PR #193): T3 on five conditions, list T3-1.0, §§5 to 7 and 9 |
 | 2.1 | 26 December 2026 | T4.1 (§4.2), by Jack, relaying Codex. It closes the one question that 2.0 had left open. Nothing else changes, so that a class given under 2.0 stands under 2.1 |
 | 2.2 | 26 December 2026 | T3.1 (§4.3), by Jack, relaying Codex. It answers the question that 2.1 had left open. The list T3-1.0 is as it was, and a class given under 2.1 stands under 2.2 |
+
+**Decisions under 2.2, without a new version:** 26 December 2026, ∗13·16 and ∗11·55 stay substantive (§4.4).
