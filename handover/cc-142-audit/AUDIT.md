@@ -2,9 +2,9 @@
 
 26 December 2026 · Claude (AI-assisted) · provisional, pending review.
 **Nothing here has been independently verified.** Jack approved the six classes of CC-126 with amendments on
-26 December 2026, after Codex's review. The amended wording is version 2.0,
-`handover/fidelity-standard/STANDARD.md` on branch "claude/route-standard-v2" (commit `a052b0c`), and has not itself
-been reviewed. T4.1 is to be added to it there; here it is taken from Jack's decision. This page applies it to all 72 propositions of ∗22, one by one. PRs #195 and #198 are left as they
+26 December 2026, after Codex's review. The amended wording is version 2.1,
+`handover/fidelity-standard/STANDARD.md` on branch "claude/route-standard-v2" (draft PR #202, commit `077a3ee`), and has not itself
+been reviewed. This page applies it to all 72 propositions of ∗22, one by one. PRs #195 and #198 are left as they
 were, and their tables keep their meaning.
 
 ## 1. Result
@@ -20,15 +20,23 @@ were, and their tables keep their meaning.
 ·58 ·62 ·621) meet the five conditions and keep theirs. The seven that turned on an uncited ∗20·43 are settled by Jack's
 decision T4.1 (§4).
 
-**The inherited class is much weaker.** Of the 58 EXACT routes, 52 rest on a PARTIAL one. All but ∗22·47 (which rests on ∗22·43) go back to ∗20·13
-and ∗20·14, to which almost everything about equality or membership of classes goes back. Only ∗22·1, ·4, ·42, ·44, ·441
-and ·46 do not. So "∗22·68 is EXACT" is about its own demonstration, and should not be said without "inherits PARTIAL".
+**The inherited class is much weaker**, and there are two figures for it:
+
+| Of the 58 EXACT routes | inherit PARTIAL | inherit EXACT | inherit nothing that has a class |
+|---|---|---|---|
+| by the printed citations, as the standard has it | 30 | 6 | 22 |
+| with the references that PM say they leave out | **52** | 2 | 4 |
+
+The second says more. From ∗22·551 on PM often print a proposition of ∗4 only, though by their own account ∗22·33·34·35 and ∗20·43 are used
+as well, and then the first figure is "none". All of the 52 but ∗22·47, which rests on ∗22·43, go back to ∗20·13 and ∗20·14. Only
+∗22·1, ·4, ·42, ·44, ·441 and ·46 rest on nothing PARTIAL in either way. So "∗22·68 is EXACT" is about its own demonstration, and should not be said
+without "inherits PARTIAL".
 
 ## 2. Files
 
 | File | Contents |
 |---|---|
-| `ROUTE-CLASSES.csv` | all of ∗22 in one table, with the columns of the standard and three more (§5) |
+| `ROUTE-CLASSES.csv` | all of ∗22 in one table, with the columns of the standard and four more (§5) |
 | `TACIT-STEPS.csv` | the 25 uncited quantifier steps, each with the print before and after, the rule and the Lean lemma |
 | `T4-STEPS.csv` | every reference that PM say they leave out, in 29 routes: what it does, the Lean lemma, PM's authority, page and scope |
 | `CONCORDANCE.csv` | each printed line beside the Lean statement of it; one row where there is only a bracket |
@@ -95,14 +103,16 @@ about identity elsewhere in PM. None of the four is used in the eight routes.
 
 ## 5. Columns that are ours
 
-- **"inherited_class"** follows the printed citations and *also* the references that PM say they leave out (T4). By the printed ones
-  alone many late propositions would inherit "none", though they use ∗22·34 and ∗20·43 by PM's own account. The class by
-  printed citations alone is in "inherited_by_printed_citations_only".
+- **"inherited_class_with_omitted"** and **"inherits_with_omitted"** follow the references that PM say they leave out (T4) as well as the
+  printed ones. "inherited_class" and "inherits" follow the printed ones only, as in the tables of ∗14, ∗20 and ∗21, where the two
+  figures would be the same.
 - **"premisses_on_route"** and **"premisses_enough"** are carried over from #195 and #198.
 
-For ∗20 and ∗21 the inherited class uses the classes given under version 1 (`handover/cc-126/` and `handover/audit-186/` on
-branch "claude/route-fidelity-pr186", commit `86469d5`). Their audit under version 2.0 is going on elsewhere. If ∗20·13 or ∗20·14
-changes, the column must be computed again.
+The classes of ∗14, ∗20 and ∗21 are those of `handover/fidelity-standard/ROUTE-CLASSES.csv` in PR #202. Numbers before ∗14 have no class and
+are not listed as unaudited; nor are definitions. ∗20·6, which ∗22·95 cites, is unaudited. The four routes "as in" another name their model
+in "printed_citations", so that the citations of the model are followed too. The inherited classes were computed a second time by the code of
+"scripts/check_fidelity_tables.py" of that PR, over the 199 routes of the four numbers together, with the same result. That check is not
+in the workflow here, since the other table is not in this stack.
 
 ## 6. Checks
 
@@ -113,6 +123,6 @@ and the check of hashes in the workflow cover this directory too; no check was r
 ## 7. For review
 
 1. Are the derivations of §4 within T4.1?
-2. Is it right to let the inherited class follow the references that PM say they leave out (§5)?
+2. Which of the two inherited figures should be quoted (§1)?
 3. The 14 steps that are PM's in `TACIT-STEPS.csv`, first ∗22·551 and ∗22·62.
 4. A second reader for ∗22·84 and ·85 (p. 224).

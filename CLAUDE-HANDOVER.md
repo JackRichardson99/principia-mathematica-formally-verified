@@ -529,5 +529,6 @@ turn on whether a tacit ∗20·43 may put one class for an equal one.
 
 Provisional, pending review; draft only, on `claude/star22-audit-cc142`, stacked on PR #198. Files in
 `handover/cc-142-audit/`; start with `AUDIT.md`. Of 72 routes, locally 58 EXACT (7 of them by the decision T4.1), 4 EXACT-ANALOGUE,
-2 RECONSTRUCTED, 8 PARTIAL; no local class changed. 52 of the 58 inherit PARTIAL, nearly all from ∗20·13 and ·14.
+2 RECONSTRUCTED, 8 PARTIAL; no local class changed. Of the 58, 30 inherit PARTIAL by the printed citations, and 52 with the
+references PM say they leave out, nearly all from ∗20·13 and ·14.
 `scripts/check_cc012.py` now covers 2667 declarations.
