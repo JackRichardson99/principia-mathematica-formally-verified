@@ -312,3 +312,4 @@ CC-140,XVI,∗22 inventory,"7 definitions, 72 propositions; pages 217-225 read o
 CC-141,XVI,∗22 formalization specification,No new primitive; premisses compared with those of PM's route,drafted,claude/project-thread-7wx1sf,handover/cc-142/SPECIFICATION.md; Star22Premisses.lean,Review,
 CC-142,XVI,∗22 pilot,"∗22·01 to ·53; of 30 routes 24 EXACT, 2 EXACT-ANALOGUE, 4 PARTIAL",drafted,claude/project-thread-7wx1sf,Star22.lean; handover/cc-142/PILOT.md,Review; ∗22·54 to ·95 not begun,
 CC-142 (continued),XVI,∗22·54 to ·95,"Of 42 routes 34 EXACT, 2 EXACT-ANALOGUE, 2 RECONSTRUCTED, 4 PARTIAL",drafted,claude/star22-rest-cc142,Star22Rest.lean; Star22RestPremisses.lean; handover/cc-142-rest/ROUTES.md,Review; second reader for ∗22·84 and ·85; tacit ∗20·43,
+CC-142 (audit),XVI,∗22 under the CC-126 standard 2.1,"Of 72 routes 58 EXACT, 4 EXACT-ANALOGUE, 2 RECONSTRUCTED, 8 PARTIAL",drafted,claude/star22-audit-cc142,Star22Audit.lean; handover/cc-142-audit/AUDIT.md,Review,
