@@ -535,9 +535,9 @@ end M2.SectionB.Hist
 #print axioms M2.SectionB.Hist.rel_valid
 #print axioms M2.SectionB.Hist.rel_pull
 #print axioms M2.SectionB.Hist.fe_free
-#print axioms M2.SectionB.Hist.PX
-#print axioms M2.SectionB.Hist.PX
-#print axioms M2.SectionB.Hist.PX
+#print axioms M2.SectionB.Hist.PX.context
+#print axioms M2.SectionB.Hist.PX.detach
+#print axioms M2.SectionB.Hist.PX.generalize
 #print axioms M2.SectionB.Hist.prac_steps
 #print axioms M2.SectionB.Hist.xsteps_map
 #print axioms M2.SectionB.Hist.rel_prac
