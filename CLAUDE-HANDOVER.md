@@ -540,3 +540,10 @@ Provisional, pending review by Codex; draft only, on `claude/practice-calculus-c
 quantifier. It proves ∗9·21, ∗9·22, ∗9·3, ∗9·31 and 85 of the 130 propositions of ∗9 to ∗11, all of ∗9 and ∗10 among them.
 It is one reconstruction, not *the* historical calculus. PR #203 was wrong that PM gives no way to count repetitions: p. 135 does.
 `scripts/check_cc012.py` now covers 3550 declarations.
+
+## CC-155 (26 Dec)
+
+Provisional, pending review by Codex; draft only, on `claude/calculi-strength-cc155`, stacked on `claude/practice-calculus-cc151`. See
+`handover/cc-155/COMPARISON.md`. For admissible formulas `HistX` is contained in `Trace`. `Prac` and `Trace` prove the same wherever the
+strength of `Prac` is known, and `Prac` and `Stage` are incomparable. Open: `Prac` in `Trace` for the rest, `XTrace` against `Trace`, `XTrace` against `GTrace`.
+`scripts/check_cc012.py` now covers 3587 declarations.
