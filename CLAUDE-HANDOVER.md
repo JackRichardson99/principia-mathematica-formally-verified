@@ -495,8 +495,8 @@ than ∗12·1, is the most that any of its propositions needs. `scripts/check_cc
 ## CC-091 to CC-120 (25 Dec, sixth instruction)
 
 All provisional, pending review by Codex; draft only, on
-`claude/historical-classes-cc091`, stacked on PR #185. Files in `handover/cc-120/`;
-start with `CC-120-HANDOVER.md`. Order comprehension with apparent variables of all types is
+`claude/historical-classes-cc091`, merged into PR #185 on 26 Dec (#186). Files in `handover/cc-120/`;
+start with `STATUS-2026-12-26.md`, then `CC-120-HANDOVER.md`. Order comprehension with apparent variables of all types is
 conservative. The printed demonstrations of ∗14 are followed for all 47 propositions, 9 of
 them in part. ∗20 and ∗21 are proved with classes and relations as incomplete symbols and no
 new primitive; 25 of their printed routes are not reconstructed. `XTrace` against `GTrace`
