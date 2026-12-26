@@ -119,7 +119,7 @@ We found no such convention in the text. The registers give the frequency, so th
 
 ## 5. Method and limits
 
-1. **Text.** The Gutenberg transcription (no. 78050), Volume I to p. 666. For the places in the column "page_image_read" = yes the page was read in an image of the first edition as well (Wikimedia Commons, Michigan copy). That is 62 of the 199 rows, on 25 pages. The others were not compared with the page.
+1. **Text.** The Gutenberg transcription (no. 78050), Volume I to p. 666. For the places in the column "page_image_read" = yes the page was read in an image of the first edition as well (Wikimedia Commons, Michigan copy). That is 62 of the 199 rows, on 24 pages. The others were not compared with the page.
 2. **What was read.** Every citation of ∗13·12 to ∗13·22, ∗14·13, ·131, ·15, ·16, ·202, ·205, ∗20·21, ·53, ·54, ∗21·21, ·54, ∗11·2 to ·24, ∗11·54, ·55, ·6 and ·62. A program compared each pair of adjacent lines in all demonstrations: for an equation that comes back turned round, and for a change in the number or order of the quantifiers. Its hits were read.
 3. **What can be missing.** The further kind of turning in §1, which was only sampled; steps where the print gives only references, unless they were known from the audit of ∗14, ∗20 and ∗21; steps where a line has no "∃" in print because a defined sign hides it; turnings under ∗20·43 or ∗21·43. So the uncited counts are lower bounds.
 4. **What can be wrong.** That a step needs the reference is our judgement, line by line. A step that ∗13·195 or ∗20·1 can do with the other factors taken inside its φ was left out: ∗97·402, for example. So was ∗30·501, where the factor is inside the scope of the inner "(∃c)" already.
