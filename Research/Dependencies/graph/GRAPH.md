@@ -11,6 +11,7 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `af09d9c`: PR #193 on #189, routes of ∗20 and ∗21 and their classes (CC-112, CC-116, CC-126 to CC-128)
 - `86469d5`: PR #200 on #193, the 102 routes that #186 calls exact, audited (CC-126, continued)
 - `798a3e9`: PR #202 on #200, the approved standard of CC-126, version 2.1, and the routes of ∗14, ∗20 and ∗21 under it
+- `99a9534`: PR #206 on #202, version 2.2 of the standard (T3.1) and the reconstruction of ∗20·13 and ∗20·14
 - `a74fe86`: PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)
 - `da0372d`: PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)
 - `0bbd9a5`: PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)
@@ -18,7 +19,7 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `7678bde`: PR #198 on #195, the rest of ∗22 (CC-142, continued)
 - `e1eb9db`: PR #201 on #198, the routes of ∗22 under the approved standard
 
-3708 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
+3719 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
 ## By section
 
@@ -131,7 +132,7 @@ One count for each number used in a step, by the reading of the audits. Authorit
 |---|---|---|
 | tacit (T3) | 197 | 70 |
 | left out, as PM announce (T4) | 72 | 22 |
-| used, not cited | 42 | 25 |
+| used, not cited | 45 | 25 |
 | left out, as PM announce (T4.1) | 26 | 8 |
 | in Lean only, not a step of PM | 20 | 11 |
 | exchange, forced by the analogy that PM direct to | 6 | 4 |
@@ -192,9 +193,9 @@ the Lean result for the number cited. This does not show that the route is wrong
 | the axioms are closed under change of names | 231 |
 | ∗12·1 (∗12·11) at one expression | 140 |
 | a name of an individual not in a given formula | 133 |
-| ∗13·101 at one expression | 78 |
+| ∗13·101 at one expression | 80 |
 | ∗13·101 for classes | 77 |
-| ∗13·16 | 54 |
+| ∗13·16 | 58 |
 | the context is well formed | 29 |
 | names enough of one type | 26 |
 | ∗12·1 at the functions of ∗22·02 to ∗22·04 | 17 |

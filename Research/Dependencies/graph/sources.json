@@ -25,6 +25,10 @@
       "what": "PR #202 on #200, the approved standard of CC-126, version 2.1, and the routes of ∗14, ∗20 and ∗21 under it"
     },
     {
+      "commit": "99a9534704ccb6ef4423f97b80d3e35f2b6326e6",
+      "what": "PR #206 on #202, version 2.2 of the standard (T3.1) and the reconstruction of ∗20·13 and ∗20·14"
+    },
+    {
       "commit": "a74fe8680866942cef2ad82b946590a359e08d3b",
       "what": "PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)"
     },

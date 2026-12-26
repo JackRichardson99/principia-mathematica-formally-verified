@@ -15,11 +15,11 @@ PARTIAL routes behind it. So the shares do not overlap, and add up to the number
 
 |  | Route | Why it is PARTIAL | Behind EXACT | … on lines | … on references | Behind any route | Freed alone, EXACT | … any | Share | With omitted: behind EXACT | freed alone | share |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | ∗20·14 | not cited: ∗11·55 | 56 | 18 | 38 | 78 | 0 | 1 | 24.58 | 78 | 0 | 35.58 |
-| 2 | ∗20·13 | not cited: ∗11·55 | 44 | 18 | 26 | 59 | 0 | 0 | 20.67 | 66 | 0 | 31.67 |
+| 1 | ∗20·14 | not cited: ∗11·55 ∗13·16 | 56 | 18 | 38 | 78 | 0 | 1 | 24.58 | 78 | 0 | 35.58 |
+| 2 | ∗20·13 | not cited: ∗11·55 ∗13·16 | 44 | 18 | 26 | 59 | 0 | 0 | 20.67 | 66 | 0 | 31.67 |
 | 3 | ∗14·202 | not cited: ∗13·16 | 8 | 6 | 2 | 12 | 8 | 12 | 8.00 | 8 | 8 | 8.00 |
-| 4 | ∗21·13 | not cited: ∗11·55 ∗10·321 (for two variables) | 12 | 0 | 12 | 18 | 0 | 0 | 3.92 | 12 | 0 | 3.92 |
-| 5 | ∗21·14 | not cited: ∗11·55 | 12 | 0 | 12 | 18 | 0 | 0 | 3.92 | 12 | 0 | 3.92 |
+| 4 | ∗21·13 | not cited: ∗11·55 ∗13·16 | 12 | 0 | 12 | 18 | 0 | 0 | 3.92 | 12 | 0 | 3.92 |
+| 5 | ∗21·14 | not cited: ∗11·55 ∗13·16 | 12 | 0 | 12 | 18 | 0 | 0 | 3.92 | 12 | 0 | 3.92 |
 | 6 | ∗22·43 | not cited: ∗22·33 | 3 | 2 | 1 | 3 | 1 | 1 | 1.67 | 3 | 1 | 1.67 |
 | 7 | ∗20·4 | not cited: ∗11·23 | 4 | 0 | 4 | 4 | 0 | 0 | 1.33 | 4 | 0 | 1.33 |
 | 8 | ∗22·48 | not cited: ∗22·33; ∗10·413 | 1 | 1 | 0 | 1 | 0 | 0 | 0.33 | 1 | 0 | 0.33 |
@@ -54,6 +54,36 @@ For each number of repairs, the most EXACT routes that can be freed, found by tr
 | 4 | ∗14·202, ∗20·13, ∗20·14, ∗20·4 | 70 | 20 | 50 | 70 | 90 |
 | 5 | ∗14·202, ∗20·13, ∗20·14, ∗21·13, ∗21·14 | 77 | 20 | 57 | 77 | 102 |
 | 6 | ∗14·202, ∗20·13, ∗20·14, ∗20·4, ∗21·13, ∗21·14 | 81 | 20 | 61 | 81 | 106 |
+
+## The omissions behind it
+
+The same count, by what is wanting and not by route. "Allowed" supposes that this one reference might be left out everywhere without making a route PARTIAL. It is a calculation and
+not a proposal: the approved standard allows none of these. The share is reckoned as above, among the omissions.
+
+| Not cited | PARTIAL routes that want it | … and nothing else | Behind EXACT | If it alone were allowed: EXACT freed | Share | With omitted: behind EXACT | freed | share |
+|---|---|---|---|---|---|---|---|---|
+| ∗13·16 | 8 | ∗14·142 ∗14·145 ∗14·202 ∗14·241 | 64 | 8 | 34.33 | 86 | 8 | 45.33 |
+| ∗11·55 | 4 | none | 56 | 0 | 26.33 | 78 | 0 | 37.33 |
+| ∗22·33 | 3 | ∗22·43 | 4 | 1 | 1.92 | 4 | 1 | 1.92 |
+| ∗11·23 | 3 | ∗20·4 ∗20·59 ∗21·4 | 5 | 0 | 1.67 | 5 | 0 | 1.67 |
+| a change of scope | 10 | ∗22·54 ∗22·55 | 1 | 0 | 0.25 | 1 | 0 | 0.25 |
+| ∗10·413 | 2 | none | 1 | 0 | 0.25 | 1 | 0 | 0.25 |
+| ∗20·17 | 2 | none | 1 | 0 | 0.25 | 1 | 0 | 0.25 |
+| other | 4 | ∗20·631 ∗20·632 ∗21·631 ∗21·632 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗20·21 | 3 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗21·21 | 3 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗20·15 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗20·25 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗20·3 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗21·25 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+
+| Allowed together | EXACT routes freed, printed | … and with omitted |
+|---|---|---|
+| ∗11·55, ∗13·16 | 55 | 77 |
+| ∗11·23, ∗11·55, ∗13·16 | 60 | 82 |
+| ∗11·23, ∗11·55, ∗13·16, ∗22·33 | 63 | 85 |
+
+"other": a citation that the reconstruction does not use. "a change of scope": by ∗12·1 or ∗12·11, which PM do not mention at the place.
 
 ## EXACT routes, on lines and on references
 

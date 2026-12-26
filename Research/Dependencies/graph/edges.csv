@@ -4808,84 +4808,205 @@ assumption,∗20·12,premiss: the axioms are closed under change of names,proof,
 assumption,∗20·12,premiss: ∗12·1 (∗12·11) at one expression,printed route,M3.p20_12,M3.RedAt,in the statement,
 assumption,∗20·12,premiss: ∗12·1 (∗12·11) at one expression,proof,M3.g_12,M3.RedAt,in the statement,
 assumption,∗20·13,A01,printed route,M3.p20_1,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
-assumption,∗20·13,A01,printed route,M3.p20_13,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗20·13,A01,printed route,M3.p20_13_1,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·13,A01,printed route,M3.p20_13_3,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·13,A01,printed route,M3.p20_13_lines,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·13,A01,printed route,M3.printed_195,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·13,A01,printed route,M3.scope_enlarged,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·13,A01,printed route,M3.wide_is_printed,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗20·13,A01,proof,M3.g_13,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·13,A01,proof,M3.p20_13,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·13,A01,proof,M3.p20_13_nested,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗20·13,A03,printed route,M3.p20_1,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
-assumption,∗20·13,A03,printed route,M3.p20_13,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗20·13,A03,printed route,M3.p20_13_1,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗20·13,A03,printed route,M3.p20_13_3,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗20·13,A03,printed route,M3.p20_13_lines,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗20·13,A03,printed route,M3.printed_195,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗20·13,A03,printed route,M3.scope_enlarged,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗20·13,A03,printed route,M3.wide_is_printed,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗20·13,A03,proof,M3.g_13,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
-assumption,∗20·13,A07,printed route,M3.p20_13,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·13,A03,proof,M3.p20_13,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗20·13,A03,proof,M3.p20_13_nested,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗20·13,A07,printed route,M3.p20_13_1,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·13,A07,printed route,M3.p20_13_3,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·13,A07,printed route,M3.p20_13_lines,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·13,A07,printed route,M3.printed_195,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·13,A07,printed route,M3.scope_enlarged,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·13,A07,printed route,M3.wide_is_printed,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗20·13,A07,proof,M3.g_13,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·13,A07,proof,M3.p20_13,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·13,A07,proof,M3.p20_13_nested,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗20·13,A08,printed route,M3.p20_1,identity ∗13·01,in the statement,Explicitly printed definition
-assumption,∗20·13,A08,printed route,M3.p20_13,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗20·13,A08,printed route,M3.p20_13_1,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗20·13,A08,printed route,M3.p20_13_lines,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗20·13,A08,printed route,M3.printed_195,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗20·13,A08,printed route,M3.scope_enlarged,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗20·13,A08,printed route,M3.wide_is_printed,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗20·13,A08,proof,M3.g_13,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗20·13,A08,proof,M3.p20_13,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗20·13,A08,proof,M3.p20_13_nested,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗20·13,A09,printed route,M3.p20_1,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗20·13,A09,proof,M3.g_13,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗20·13,A10,printed route,M3.p20_1,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗20·13,A10,proof,M3.g_13,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗20·13,A11,printed route,M3.p20_1,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗20·13,A11,proof,M3.g_13,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
-assumption,∗20·13,A12,printed route,M3.p20_13,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗20·13,A12,printed route,M3.p20_13_1,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·13,A12,printed route,M3.p20_13_3,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·13,A12,printed route,M3.p20_13_lines,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·13,A12,printed route,M3.printed_195,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·13,A12,printed route,M3.scope_enlarged,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·13,A12,printed route,M3.wide_is_printed,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗20·13,A12,proof,M3.g_13,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·13,A12,proof,M3.p20_13,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·13,A12,proof,M3.p20_13_nested,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗20·13,A16,printed route,M3.p20_1,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗20·13,A16,proof,M3.g_13,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗20·13,A17,printed route,M3.p20_1,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗20·13,A17,proof,M3.g_13,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗20·13,A18,printed route,M3.p20_1,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
-assumption,∗20·13,A18,printed route,M3.p20_13,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗20·13,A18,printed route,M3.p20_13_1,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·13,A18,printed route,M3.p20_13_3,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·13,A18,printed route,M3.p20_13_lines,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·13,A18,printed route,M3.printed_195,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·13,A18,printed route,M3.scope_enlarged,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·13,A18,printed route,M3.wide_is_printed,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗20·13,A18,proof,M3.g_13,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·13,A18,proof,M3.p20_13,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·13,A18,proof,M3.p20_13_nested,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗20·13,A23,printed route,M3.p20_1,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
-assumption,∗20·13,A23,printed route,M3.p20_13,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗20·13,A23,printed route,M3.p20_13_1,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A23,printed route,M3.p20_13_3,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A23,printed route,M3.p20_13_lines,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A23,printed route,M3.printed_195,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A23,printed route,M3.scope_enlarged,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A23,printed route,M3.wide_is_printed,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗20·13,A23,proof,M3.g_13,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A23,proof,M3.p20_13,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A23,proof,M3.p20_13_nested,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗20·13,A24,printed route,M3.p20_1,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
-assumption,∗20·13,A24,printed route,M3.p20_13,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗20·13,A24,printed route,M3.p20_13_1,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A24,printed route,M3.p20_13_3,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A24,printed route,M3.p20_13_lines,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A24,printed route,M3.printed_195,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A24,printed route,M3.scope_enlarged,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A24,printed route,M3.wide_is_printed,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗20·13,A24,proof,M3.g_13,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A24,proof,M3.p20_13,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A24,proof,M3.p20_13_nested,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗20·13,A25,printed route,M3.p20_1,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
-assumption,∗20·13,A25,printed route,M3.p20_13,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗20·13,A25,printed route,M3.p20_13_1,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A25,printed route,M3.p20_13_3,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A25,printed route,M3.p20_13_lines,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A25,printed route,M3.printed_195,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A25,printed route,M3.scope_enlarged,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A25,printed route,M3.wide_is_printed,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗20·13,A25,proof,M3.g_13,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
-assumption,∗20·13,A26,printed route,M3.p20_13,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A25,proof,M3.p20_13,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A25,proof,M3.p20_13_nested,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗20·13,A26,printed route,M3.p20_13_1,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A26,printed route,M3.p20_13_3,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A26,printed route,M3.p20_13_lines,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A26,printed route,M3.printed_195,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A26,printed route,M3.scope_enlarged,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A26,printed route,M3.wide_is_printed,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗20·13,A26,proof,M3.g_13,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
-assumption,∗20·13,A28,printed route,M3.p20_13,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·13,A26,proof,M3.p20_13,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·13,A26,proof,M3.p20_13_nested,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗20·13,A28,printed route,M3.p20_13_1,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·13,A28,printed route,M3.p20_13_3,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·13,A28,printed route,M3.p20_13_lines,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·13,A28,printed route,M3.printed_195,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·13,A28,printed route,M3.scope_enlarged,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·13,A28,printed route,M3.wide_is_printed,hereditary predicativity,in the statement,Experimental extension
 assumption,∗20·13,A28,proof,M3.g_13,hereditary predicativity,in the statement,Experimental extension
-assumption,∗20·13,A34,printed route,M3.p20_13,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·13,A28,proof,M3.p20_13,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·13,A28,proof,M3.p20_13_nested,hereditary predicativity,in the statement,Experimental extension
 assumption,∗20·13,A34,printed route,M3.p20_13_1,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·13,A34,printed route,M3.p20_13_3,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·13,A34,printed route,M3.p20_13_lines,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·13,A34,printed route,M3.printed_195,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·13,A34,printed route,M3.scope_enlarged,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·13,A34,printed route,M3.wide_is_printed,the context has names enough of every type,in the statement,Metatheoretical assumption
 assumption,∗20·13,A34,proof,M3.g_13,the context has names enough of every type,in the statement,Metatheoretical assumption
-assumption,∗20·13,A36,printed route,M3.p20_13,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·13,A34,proof,M3.p20_13,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·13,A34,proof,M3.p20_13_nested,the context has names enough of every type,in the statement,Metatheoretical assumption
 assumption,∗20·13,A36,printed route,M3.p20_13_1,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·13,A36,printed route,M3.p20_13_3,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·13,A36,printed route,M3.p20_13_lines,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·13,A36,printed route,M3.printed_195,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·13,A36,printed route,M3.scope_enlarged,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·13,A36,printed route,M3.wide_is_printed,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗20·13,A36,proof,M3.g_13,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
-assumption,∗20·13,premiss: names enough of every type,printed route,M3.p20_13,M3.Rich,in the statement,
+assumption,∗20·13,A36,proof,M3.p20_13,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·13,A36,proof,M3.p20_13_nested,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗20·13,premiss: names enough of every type,printed route,M3.p20_13_1,M3.Rich,in the statement,
+assumption,∗20·13,premiss: names enough of every type,printed route,M3.p20_13_3,M3.Rich,in the statement,
+assumption,∗20·13,premiss: names enough of every type,printed route,M3.p20_13_lines,M3.Rich,in the statement,
+assumption,∗20·13,premiss: names enough of every type,printed route,M3.printed_195,M3.Rich,in the statement,
+assumption,∗20·13,premiss: names enough of every type,printed route,M3.scope_enlarged,M3.Rich,in the statement,
+assumption,∗20·13,premiss: names enough of every type,printed route,M3.wide_is_printed,M3.Rich,in the statement,
 assumption,∗20·13,premiss: names enough of every type,proof,M3.g_13,M3.Rich,in the statement,
-assumption,∗20·13,premiss: the axioms are closed under change of names,printed route,M3.p20_13,M3.Closed,in the statement,
+assumption,∗20·13,premiss: names enough of every type,proof,M3.p20_13,M3.Rich,in the statement,
+assumption,∗20·13,premiss: names enough of every type,proof,M3.p20_13_nested,M3.Rich,in the statement,
 assumption,∗20·13,premiss: the axioms are closed under change of names,printed route,M3.p20_13_1,M3.Closed,in the statement,
+assumption,∗20·13,premiss: the axioms are closed under change of names,printed route,M3.p20_13_3,M3.Closed,in the statement,
+assumption,∗20·13,premiss: the axioms are closed under change of names,printed route,M3.p20_13_lines,M3.Closed,in the statement,
+assumption,∗20·13,premiss: the axioms are closed under change of names,printed route,M3.printed_195,M3.Closed,in the statement,
+assumption,∗20·13,premiss: the axioms are closed under change of names,printed route,M3.scope_enlarged,M3.Closed,in the statement,
+assumption,∗20·13,premiss: the axioms are closed under change of names,printed route,M3.wide_is_printed,M3.Closed,in the statement,
 assumption,∗20·13,premiss: the axioms are closed under change of names,proof,M3.g_13,M3.Closed,in the statement,
-assumption,∗20·13,premiss: ∗12·1 (∗12·11) at one expression,printed route,M3.p20_13,M3.RedAt,in the statement,
+assumption,∗20·13,premiss: the axioms are closed under change of names,proof,M3.p20_13,M3.Closed,in the statement,
+assumption,∗20·13,premiss: the axioms are closed under change of names,proof,M3.p20_13_nested,M3.Closed,in the statement,
+assumption,∗20·13,premiss: ∗12·1 (∗12·11) at one expression,printed route,M3.p20_13_3,M3.RedAt,in the statement,
+assumption,∗20·13,premiss: ∗12·1 (∗12·11) at one expression,printed route,M3.p20_13_lines,M3.RedAt,in the statement,
 assumption,∗20·13,premiss: ∗12·1 (∗12·11) at one expression,proof,M3.g_13,M3.RedAt,in the statement,
+assumption,∗20·13,premiss: ∗12·1 (∗12·11) at one expression,proof,M3.p20_13,M3.RedAt,in the statement,
+assumption,∗20·13,premiss: ∗12·1 (∗12·11) at one expression,proof,M3.p20_13_nested,M3.RedAt,in the statement,
+assumption,∗20·13,premiss: ∗13·101 at one expression,printed route,M3.p20_13_lines,M3.HSubs,in the statement,
+assumption,∗20·13,premiss: ∗13·101 at one expression,printed route,M3.printed_195,M3.HSubs,in the statement,
+assumption,∗20·13,premiss: ∗13·101 at one expression,proof,M3.p20_13_nested,M3.HSubs,in the statement,
+assumption,∗20·13,premiss: ∗13·16,printed route,M3.p20_13_lines,M3.HSymm,in the statement,
+assumption,∗20·13,premiss: ∗13·16,printed route,M3.printed_195,M3.HSymm,in the statement,
+assumption,∗20·13,premiss: ∗13·16,proof,M3.p20_13_nested,M3.HSymm,in the statement,
 assumption,∗20·14,A01,printed route,M3.p20_1,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗20·14,A01,printed route,M3.p20_13_1,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
-assumption,∗20·14,A01,printed route,M3.p20_14,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·14,A01,printed route,M3.p20_14_4,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·14,A01,printed route,M3.p20_14_lines,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·14,A01,printed route,M3.printed_195,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·14,A01,printed route,M3.scope_enlarged,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·14,A01,printed route,M3.wide_is_printed,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗20·14,A01,proof,M3.g_14,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·14,A01,proof,M3.p20_14,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗20·14,A01,proof,M3.p20_14_nested,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗20·14,A03,printed route,M3.p20_1,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗20·14,A03,printed route,M3.p20_13_1,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
-assumption,∗20·14,A03,printed route,M3.p20_14,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗20·14,A03,printed route,M3.p20_14_4,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗20·14,A03,printed route,M3.p20_14_lines,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗20·14,A03,printed route,M3.printed_195,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗20·14,A03,printed route,M3.scope_enlarged,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗20·14,A03,printed route,M3.wide_is_printed,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗20·14,A03,proof,M3.g_14,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗20·14,A03,proof,M3.p20_14,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗20·14,A03,proof,M3.p20_14_nested,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗20·14,A07,printed route,M3.p20_13_1,matrix or predicative function,in the statement,Explicitly printed primitive
-assumption,∗20·14,A07,printed route,M3.p20_14,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·14,A07,printed route,M3.p20_14_4,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·14,A07,printed route,M3.p20_14_lines,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·14,A07,printed route,M3.printed_195,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·14,A07,printed route,M3.scope_enlarged,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·14,A07,printed route,M3.wide_is_printed,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗20·14,A07,proof,M3.g_14,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·14,A07,proof,M3.p20_14,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗20·14,A07,proof,M3.p20_14_nested,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗20·14,A08,printed route,M3.p20_1,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗20·14,A08,printed route,M3.p20_13_1,identity ∗13·01,in the statement,Explicitly printed definition
-assumption,∗20·14,A08,printed route,M3.p20_14,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗20·14,A08,printed route,M3.p20_14_lines,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗20·14,A08,printed route,M3.printed_195,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗20·14,A08,printed route,M3.scope_enlarged,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗20·14,A08,printed route,M3.wide_is_printed,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗20·14,A08,proof,M3.g_14,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗20·14,A08,proof,M3.p20_14,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗20·14,A08,proof,M3.p20_14_nested,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗20·14,A09,printed route,M3.p20_1,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗20·14,A09,proof,M3.g_14,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗20·14,A10,printed route,M3.p20_1,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
@@ -4893,48 +5014,120 @@ assumption,∗20·14,A10,proof,M3.g_14,classes ∗20·01 to ∗20·081,in the st
 assumption,∗20·14,A11,printed route,M3.p20_1,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗20·14,A11,proof,M3.g_14,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗20·14,A12,printed route,M3.p20_13_1,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
-assumption,∗20·14,A12,printed route,M3.p20_14,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·14,A12,printed route,M3.p20_14_4,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·14,A12,printed route,M3.p20_14_lines,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·14,A12,printed route,M3.printed_195,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·14,A12,printed route,M3.scope_enlarged,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·14,A12,printed route,M3.wide_is_printed,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗20·14,A12,proof,M3.g_14,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·14,A12,proof,M3.p20_14,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗20·14,A12,proof,M3.p20_14_nested,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗20·14,A16,printed route,M3.p20_1,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗20·14,A16,proof,M3.g_14,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗20·14,A17,printed route,M3.p20_1,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗20·14,A17,proof,M3.g_14,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗20·14,A18,printed route,M3.p20_1,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗20·14,A18,printed route,M3.p20_13_1,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
-assumption,∗20·14,A18,printed route,M3.p20_14,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·14,A18,printed route,M3.p20_14_4,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·14,A18,printed route,M3.p20_14_lines,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·14,A18,printed route,M3.printed_195,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·14,A18,printed route,M3.scope_enlarged,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·14,A18,printed route,M3.wide_is_printed,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗20·14,A18,proof,M3.g_14,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·14,A18,proof,M3.p20_14,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗20·14,A18,proof,M3.p20_14_nested,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗20·14,A23,printed route,M3.p20_1,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗20·14,A23,printed route,M3.p20_13_1,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
-assumption,∗20·14,A23,printed route,M3.p20_14,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A23,printed route,M3.p20_14_4,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A23,printed route,M3.p20_14_lines,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A23,printed route,M3.printed_195,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A23,printed route,M3.scope_enlarged,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A23,printed route,M3.wide_is_printed,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗20·14,A23,proof,M3.g_14,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A23,proof,M3.p20_14,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A23,proof,M3.p20_14_nested,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗20·14,A24,printed route,M3.p20_1,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗20·14,A24,printed route,M3.p20_13_1,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
-assumption,∗20·14,A24,printed route,M3.p20_14,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A24,printed route,M3.p20_14_4,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A24,printed route,M3.p20_14_lines,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A24,printed route,M3.printed_195,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A24,printed route,M3.scope_enlarged,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A24,printed route,M3.wide_is_printed,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗20·14,A24,proof,M3.g_14,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A24,proof,M3.p20_14,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A24,proof,M3.p20_14_nested,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗20·14,A25,printed route,M3.p20_1,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗20·14,A25,printed route,M3.p20_13_1,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
-assumption,∗20·14,A25,printed route,M3.p20_14,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A25,printed route,M3.p20_14_4,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A25,printed route,M3.p20_14_lines,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A25,printed route,M3.printed_195,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A25,printed route,M3.scope_enlarged,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A25,printed route,M3.wide_is_printed,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗20·14,A25,proof,M3.g_14,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A25,proof,M3.p20_14,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A25,proof,M3.p20_14_nested,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗20·14,A26,printed route,M3.p20_13_1,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
-assumption,∗20·14,A26,printed route,M3.p20_14,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A26,printed route,M3.p20_14_4,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A26,printed route,M3.p20_14_lines,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A26,printed route,M3.printed_195,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A26,printed route,M3.scope_enlarged,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A26,printed route,M3.wide_is_printed,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗20·14,A26,proof,M3.g_14,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A26,proof,M3.p20_14,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗20·14,A26,proof,M3.p20_14_nested,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗20·14,A28,printed route,M3.p20_13_1,hereditary predicativity,in the statement,Experimental extension
-assumption,∗20·14,A28,printed route,M3.p20_14,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·14,A28,printed route,M3.p20_14_4,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·14,A28,printed route,M3.p20_14_lines,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·14,A28,printed route,M3.printed_195,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·14,A28,printed route,M3.scope_enlarged,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·14,A28,printed route,M3.wide_is_printed,hereditary predicativity,in the statement,Experimental extension
 assumption,∗20·14,A28,proof,M3.g_14,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·14,A28,proof,M3.p20_14,hereditary predicativity,in the statement,Experimental extension
+assumption,∗20·14,A28,proof,M3.p20_14_nested,hereditary predicativity,in the statement,Experimental extension
 assumption,∗20·14,A34,printed route,M3.p20_13_1,the context has names enough of every type,in the statement,Metatheoretical assumption
-assumption,∗20·14,A34,printed route,M3.p20_14,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·14,A34,printed route,M3.p20_14_4,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·14,A34,printed route,M3.p20_14_lines,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·14,A34,printed route,M3.printed_195,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·14,A34,printed route,M3.scope_enlarged,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·14,A34,printed route,M3.wide_is_printed,the context has names enough of every type,in the statement,Metatheoretical assumption
 assumption,∗20·14,A34,proof,M3.g_14,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·14,A34,proof,M3.p20_14,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗20·14,A34,proof,M3.p20_14_nested,the context has names enough of every type,in the statement,Metatheoretical assumption
 assumption,∗20·14,A36,printed route,M3.p20_13_1,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
-assumption,∗20·14,A36,printed route,M3.p20_14,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·14,A36,printed route,M3.p20_14_4,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·14,A36,printed route,M3.p20_14_lines,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·14,A36,printed route,M3.printed_195,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·14,A36,printed route,M3.scope_enlarged,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·14,A36,printed route,M3.wide_is_printed,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗20·14,A36,proof,M3.g_14,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·14,A36,proof,M3.p20_14,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗20·14,A36,proof,M3.p20_14_nested,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗20·14,premiss: names enough of every type,printed route,M3.p20_13_1,M3.Rich,in the statement,
-assumption,∗20·14,premiss: names enough of every type,printed route,M3.p20_14,M3.Rich,in the statement,
+assumption,∗20·14,premiss: names enough of every type,printed route,M3.p20_14_4,M3.Rich,in the statement,
+assumption,∗20·14,premiss: names enough of every type,printed route,M3.p20_14_lines,M3.Rich,in the statement,
+assumption,∗20·14,premiss: names enough of every type,printed route,M3.printed_195,M3.Rich,in the statement,
+assumption,∗20·14,premiss: names enough of every type,printed route,M3.scope_enlarged,M3.Rich,in the statement,
+assumption,∗20·14,premiss: names enough of every type,printed route,M3.wide_is_printed,M3.Rich,in the statement,
 assumption,∗20·14,premiss: names enough of every type,proof,M3.g_14,M3.Rich,in the statement,
+assumption,∗20·14,premiss: names enough of every type,proof,M3.p20_14,M3.Rich,in the statement,
+assumption,∗20·14,premiss: names enough of every type,proof,M3.p20_14_nested,M3.Rich,in the statement,
 assumption,∗20·14,premiss: the axioms are closed under change of names,printed route,M3.p20_13_1,M3.Closed,in the statement,
-assumption,∗20·14,premiss: the axioms are closed under change of names,printed route,M3.p20_14,M3.Closed,in the statement,
+assumption,∗20·14,premiss: the axioms are closed under change of names,printed route,M3.p20_14_4,M3.Closed,in the statement,
+assumption,∗20·14,premiss: the axioms are closed under change of names,printed route,M3.p20_14_lines,M3.Closed,in the statement,
+assumption,∗20·14,premiss: the axioms are closed under change of names,printed route,M3.printed_195,M3.Closed,in the statement,
+assumption,∗20·14,premiss: the axioms are closed under change of names,printed route,M3.scope_enlarged,M3.Closed,in the statement,
+assumption,∗20·14,premiss: the axioms are closed under change of names,printed route,M3.wide_is_printed,M3.Closed,in the statement,
 assumption,∗20·14,premiss: the axioms are closed under change of names,proof,M3.g_14,M3.Closed,in the statement,
-assumption,∗20·14,premiss: ∗13·101 at one expression,printed route,M3.p20_14,M3.HSubs,in the statement,
+assumption,∗20·14,premiss: the axioms are closed under change of names,proof,M3.p20_14,M3.Closed,in the statement,
+assumption,∗20·14,premiss: the axioms are closed under change of names,proof,M3.p20_14_nested,M3.Closed,in the statement,
+assumption,∗20·14,premiss: ∗13·101 at one expression,printed route,M3.p20_14_lines,M3.HSubs,in the statement,
+assumption,∗20·14,premiss: ∗13·101 at one expression,printed route,M3.printed_195,M3.HSubs,in the statement,
+assumption,∗20·14,premiss: ∗13·101 at one expression,proof,M3.p20_14,M3.HSubs,in the statement,
+assumption,∗20·14,premiss: ∗13·101 at one expression,proof,M3.p20_14_nested,M3.HSubs,in the statement,
 assumption,∗20·14,premiss: ∗13·101 for classes,proof,M3.g_14,M3.Leib,in the statement,
+assumption,∗20·14,premiss: ∗13·16,printed route,M3.p20_14_lines,M3.HSymm,in the statement,
+assumption,∗20·14,premiss: ∗13·16,printed route,M3.printed_195,M3.HSymm,in the statement,
+assumption,∗20·14,premiss: ∗13·16,proof,M3.p20_14_nested,M3.HSymm,in the statement,
 assumption,∗20·15,A01,printed route,M3.p20_15,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗20·15,A01,proof,M3.g_15,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗20·15,A03,printed route,M3.p20_15,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
@@ -8441,110 +8634,243 @@ assumption,∗21·12,premiss: the axioms are closed under change of names,printe
 assumption,∗21·12,premiss: the axioms are closed under change of names,proof,M3.g_12,M3.Closed,in the statement,
 assumption,∗21·12,premiss: ∗12·1 (∗12·11) at one expression,printed route,M3.p20_12,M3.RedAt,in the statement,
 assumption,∗21·12,premiss: ∗12·1 (∗12·11) at one expression,proof,M3.g_12,M3.RedAt,in the statement,
-assumption,∗21·13,A01,printed route,M3.p20_13,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗21·13,A01,printed route,M3.p20_13_1,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗21·13,A01,printed route,M3.p20_13_3,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗21·13,A01,printed route,M3.p20_13_lines,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗21·13,A01,printed route,M3.printed_195,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗21·13,A01,proof,M3.g_13,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
-assumption,∗21·13,A03,printed route,M3.p20_13,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗21·13,A01,proof,M3.p20_13,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗21·13,A01,proof,M3.p20_13_nested,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗21·13,A03,printed route,M3.p20_13_1,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗21·13,A03,printed route,M3.p20_13_3,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗21·13,A03,printed route,M3.p20_13_lines,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗21·13,A03,printed route,M3.printed_195,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗21·13,A03,proof,M3.g_13,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
-assumption,∗21·13,A07,printed route,M3.p20_13,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗21·13,A03,proof,M3.p20_13,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗21·13,A03,proof,M3.p20_13_nested,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗21·13,A07,printed route,M3.p20_13_1,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗21·13,A07,printed route,M3.p20_13_3,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗21·13,A07,printed route,M3.p20_13_lines,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗21·13,A07,printed route,M3.printed_195,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗21·13,A07,proof,M3.g_13,matrix or predicative function,in the statement,Explicitly printed primitive
-assumption,∗21·13,A08,printed route,M3.p20_13,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗21·13,A07,proof,M3.p20_13,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗21·13,A07,proof,M3.p20_13_nested,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗21·13,A08,printed route,M3.p20_13_1,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗21·13,A08,printed route,M3.p20_13_lines,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗21·13,A08,printed route,M3.printed_195,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗21·13,A08,proof,M3.g_13,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗21·13,A08,proof,M3.p20_13,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗21·13,A08,proof,M3.p20_13_nested,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗21·13,A09,proof,M3.g_13,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗21·13,A10,proof,M3.g_13,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗21·13,A11,proof,M3.g_13,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
-assumption,∗21·13,A12,printed route,M3.p20_13,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗21·13,A12,printed route,M3.p20_13_1,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗21·13,A12,printed route,M3.p20_13_3,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗21·13,A12,printed route,M3.p20_13_lines,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗21·13,A12,printed route,M3.printed_195,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗21·13,A12,proof,M3.g_13,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗21·13,A12,proof,M3.p20_13,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗21·13,A12,proof,M3.p20_13_nested,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗21·13,A16,proof,M3.g_13,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗21·13,A17,proof,M3.g_13,scope of class symbols likewise,in the statement,Explicitly stated convention
-assumption,∗21·13,A18,printed route,M3.p20_13,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗21·13,A18,printed route,M3.p20_13_1,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗21·13,A18,printed route,M3.p20_13_3,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗21·13,A18,printed route,M3.p20_13_lines,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗21·13,A18,printed route,M3.printed_195,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗21·13,A18,proof,M3.g_13,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
-assumption,∗21·13,A23,printed route,M3.p20_13,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A18,proof,M3.p20_13,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗21·13,A18,proof,M3.p20_13_nested,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗21·13,A23,printed route,M3.p20_13_1,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A23,printed route,M3.p20_13_3,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A23,printed route,M3.p20_13_lines,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A23,printed route,M3.printed_195,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗21·13,A23,proof,M3.g_13,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
-assumption,∗21·13,A24,printed route,M3.p20_13,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A23,proof,M3.p20_13,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A23,proof,M3.p20_13_nested,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗21·13,A24,printed route,M3.p20_13_1,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A24,printed route,M3.p20_13_3,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A24,printed route,M3.p20_13_lines,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A24,printed route,M3.printed_195,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗21·13,A24,proof,M3.g_13,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
-assumption,∗21·13,A25,printed route,M3.p20_13,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A24,proof,M3.p20_13,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A24,proof,M3.p20_13_nested,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗21·13,A25,printed route,M3.p20_13_1,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A25,printed route,M3.p20_13_3,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A25,printed route,M3.p20_13_lines,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A25,printed route,M3.printed_195,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗21·13,A25,proof,M3.g_13,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
-assumption,∗21·13,A26,printed route,M3.p20_13,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A25,proof,M3.p20_13,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A25,proof,M3.p20_13_nested,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗21·13,A26,printed route,M3.p20_13_1,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A26,printed route,M3.p20_13_3,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A26,printed route,M3.p20_13_lines,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A26,printed route,M3.printed_195,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗21·13,A26,proof,M3.g_13,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
-assumption,∗21·13,A28,printed route,M3.p20_13,hereditary predicativity,in the statement,Experimental extension
+assumption,∗21·13,A26,proof,M3.p20_13,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗21·13,A26,proof,M3.p20_13_nested,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗21·13,A28,printed route,M3.p20_13_1,hereditary predicativity,in the statement,Experimental extension
+assumption,∗21·13,A28,printed route,M3.p20_13_3,hereditary predicativity,in the statement,Experimental extension
+assumption,∗21·13,A28,printed route,M3.p20_13_lines,hereditary predicativity,in the statement,Experimental extension
+assumption,∗21·13,A28,printed route,M3.printed_195,hereditary predicativity,in the statement,Experimental extension
 assumption,∗21·13,A28,proof,M3.g_13,hereditary predicativity,in the statement,Experimental extension
-assumption,∗21·13,A34,printed route,M3.p20_13,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗21·13,A28,proof,M3.p20_13,hereditary predicativity,in the statement,Experimental extension
+assumption,∗21·13,A28,proof,M3.p20_13_nested,hereditary predicativity,in the statement,Experimental extension
 assumption,∗21·13,A34,printed route,M3.p20_13_1,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗21·13,A34,printed route,M3.p20_13_3,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗21·13,A34,printed route,M3.p20_13_lines,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗21·13,A34,printed route,M3.printed_195,the context has names enough of every type,in the statement,Metatheoretical assumption
 assumption,∗21·13,A34,proof,M3.g_13,the context has names enough of every type,in the statement,Metatheoretical assumption
-assumption,∗21·13,A36,printed route,M3.p20_13,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗21·13,A34,proof,M3.p20_13,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗21·13,A34,proof,M3.p20_13_nested,the context has names enough of every type,in the statement,Metatheoretical assumption
 assumption,∗21·13,A36,printed route,M3.p20_13_1,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗21·13,A36,printed route,M3.p20_13_3,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗21·13,A36,printed route,M3.p20_13_lines,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗21·13,A36,printed route,M3.printed_195,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗21·13,A36,proof,M3.g_13,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
-assumption,∗21·13,premiss: names enough of every type,printed route,M3.p20_13,M3.Rich,in the statement,
+assumption,∗21·13,A36,proof,M3.p20_13,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗21·13,A36,proof,M3.p20_13_nested,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗21·13,premiss: names enough of every type,printed route,M3.p20_13_1,M3.Rich,in the statement,
+assumption,∗21·13,premiss: names enough of every type,printed route,M3.p20_13_3,M3.Rich,in the statement,
+assumption,∗21·13,premiss: names enough of every type,printed route,M3.p20_13_lines,M3.Rich,in the statement,
+assumption,∗21·13,premiss: names enough of every type,printed route,M3.printed_195,M3.Rich,in the statement,
 assumption,∗21·13,premiss: names enough of every type,proof,M3.g_13,M3.Rich,in the statement,
-assumption,∗21·13,premiss: the axioms are closed under change of names,printed route,M3.p20_13,M3.Closed,in the statement,
+assumption,∗21·13,premiss: names enough of every type,proof,M3.p20_13,M3.Rich,in the statement,
+assumption,∗21·13,premiss: names enough of every type,proof,M3.p20_13_nested,M3.Rich,in the statement,
 assumption,∗21·13,premiss: the axioms are closed under change of names,printed route,M3.p20_13_1,M3.Closed,in the statement,
+assumption,∗21·13,premiss: the axioms are closed under change of names,printed route,M3.p20_13_3,M3.Closed,in the statement,
+assumption,∗21·13,premiss: the axioms are closed under change of names,printed route,M3.p20_13_lines,M3.Closed,in the statement,
+assumption,∗21·13,premiss: the axioms are closed under change of names,printed route,M3.printed_195,M3.Closed,in the statement,
 assumption,∗21·13,premiss: the axioms are closed under change of names,proof,M3.g_13,M3.Closed,in the statement,
-assumption,∗21·13,premiss: ∗12·1 (∗12·11) at one expression,printed route,M3.p20_13,M3.RedAt,in the statement,
+assumption,∗21·13,premiss: the axioms are closed under change of names,proof,M3.p20_13,M3.Closed,in the statement,
+assumption,∗21·13,premiss: the axioms are closed under change of names,proof,M3.p20_13_nested,M3.Closed,in the statement,
+assumption,∗21·13,premiss: ∗12·1 (∗12·11) at one expression,printed route,M3.p20_13_3,M3.RedAt,in the statement,
+assumption,∗21·13,premiss: ∗12·1 (∗12·11) at one expression,printed route,M3.p20_13_lines,M3.RedAt,in the statement,
 assumption,∗21·13,premiss: ∗12·1 (∗12·11) at one expression,proof,M3.g_13,M3.RedAt,in the statement,
+assumption,∗21·13,premiss: ∗12·1 (∗12·11) at one expression,proof,M3.p20_13,M3.RedAt,in the statement,
+assumption,∗21·13,premiss: ∗12·1 (∗12·11) at one expression,proof,M3.p20_13_nested,M3.RedAt,in the statement,
+assumption,∗21·13,premiss: ∗13·101 at one expression,printed route,M3.p20_13_lines,M3.HSubs,in the statement,
+assumption,∗21·13,premiss: ∗13·101 at one expression,printed route,M3.printed_195,M3.HSubs,in the statement,
+assumption,∗21·13,premiss: ∗13·101 at one expression,proof,M3.p20_13_nested,M3.HSubs,in the statement,
+assumption,∗21·13,premiss: ∗13·16,printed route,M3.p20_13_lines,M3.HSymm,in the statement,
+assumption,∗21·13,premiss: ∗13·16,printed route,M3.printed_195,M3.HSymm,in the statement,
+assumption,∗21·13,premiss: ∗13·16,proof,M3.p20_13_nested,M3.HSymm,in the statement,
 assumption,∗21·14,A01,printed route,M3.p20_13_1,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
-assumption,∗21·14,A01,printed route,M3.p20_14,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗21·14,A01,printed route,M3.p20_14_4,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗21·14,A01,printed route,M3.p20_14_lines,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗21·14,A01,printed route,M3.printed_195,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗21·14,A01,proof,M3.g_14,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗21·14,A01,proof,M3.p20_14,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗21·14,A01,proof,M3.p20_14_nested,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗21·14,A03,printed route,M3.p20_13_1,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
-assumption,∗21·14,A03,printed route,M3.p20_14,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗21·14,A03,printed route,M3.p20_14_4,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗21·14,A03,printed route,M3.p20_14_lines,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗21·14,A03,printed route,M3.printed_195,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗21·14,A03,proof,M3.g_14,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗21·14,A03,proof,M3.p20_14,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗21·14,A03,proof,M3.p20_14_nested,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗21·14,A07,printed route,M3.p20_13_1,matrix or predicative function,in the statement,Explicitly printed primitive
-assumption,∗21·14,A07,printed route,M3.p20_14,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗21·14,A07,printed route,M3.p20_14_4,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗21·14,A07,printed route,M3.p20_14_lines,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗21·14,A07,printed route,M3.printed_195,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗21·14,A07,proof,M3.g_14,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗21·14,A07,proof,M3.p20_14,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗21·14,A07,proof,M3.p20_14_nested,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗21·14,A08,printed route,M3.p20_13_1,identity ∗13·01,in the statement,Explicitly printed definition
-assumption,∗21·14,A08,printed route,M3.p20_14,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗21·14,A08,printed route,M3.p20_14_lines,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗21·14,A08,printed route,M3.printed_195,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗21·14,A08,proof,M3.g_14,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗21·14,A08,proof,M3.p20_14,identity ∗13·01,in the statement,Explicitly printed definition
+assumption,∗21·14,A08,proof,M3.p20_14_nested,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗21·14,A09,proof,M3.g_14,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗21·14,A10,proof,M3.g_14,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗21·14,A11,proof,M3.g_14,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗21·14,A12,printed route,M3.p20_13_1,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
-assumption,∗21·14,A12,printed route,M3.p20_14,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗21·14,A12,printed route,M3.p20_14_4,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗21·14,A12,printed route,M3.p20_14_lines,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗21·14,A12,printed route,M3.printed_195,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗21·14,A12,proof,M3.g_14,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗21·14,A12,proof,M3.p20_14,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
+assumption,∗21·14,A12,proof,M3.p20_14_nested,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗21·14,A16,proof,M3.g_14,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗21·14,A17,proof,M3.g_14,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗21·14,A18,printed route,M3.p20_13_1,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
-assumption,∗21·14,A18,printed route,M3.p20_14,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗21·14,A18,printed route,M3.p20_14_4,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗21·14,A18,printed route,M3.p20_14_lines,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗21·14,A18,printed route,M3.printed_195,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗21·14,A18,proof,M3.g_14,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗21·14,A18,proof,M3.p20_14,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗21·14,A18,proof,M3.p20_14_nested,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗21·14,A23,printed route,M3.p20_13_1,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
-assumption,∗21·14,A23,printed route,M3.p20_14,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A23,printed route,M3.p20_14_4,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A23,printed route,M3.p20_14_lines,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A23,printed route,M3.printed_195,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗21·14,A23,proof,M3.g_14,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A23,proof,M3.p20_14,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A23,proof,M3.p20_14_nested,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗21·14,A24,printed route,M3.p20_13_1,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
-assumption,∗21·14,A24,printed route,M3.p20_14,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A24,printed route,M3.p20_14_4,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A24,printed route,M3.p20_14_lines,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A24,printed route,M3.printed_195,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗21·14,A24,proof,M3.g_14,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A24,proof,M3.p20_14,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A24,proof,M3.p20_14_nested,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗21·14,A25,printed route,M3.p20_13_1,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
-assumption,∗21·14,A25,printed route,M3.p20_14,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A25,printed route,M3.p20_14_4,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A25,printed route,M3.p20_14_lines,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A25,printed route,M3.printed_195,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗21·14,A25,proof,M3.g_14,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A25,proof,M3.p20_14,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A25,proof,M3.p20_14_nested,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗21·14,A26,printed route,M3.p20_13_1,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
-assumption,∗21·14,A26,printed route,M3.p20_14,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A26,printed route,M3.p20_14_4,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A26,printed route,M3.p20_14_lines,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A26,printed route,M3.printed_195,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗21·14,A26,proof,M3.g_14,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A26,proof,M3.p20_14,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗21·14,A26,proof,M3.p20_14_nested,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗21·14,A28,printed route,M3.p20_13_1,hereditary predicativity,in the statement,Experimental extension
-assumption,∗21·14,A28,printed route,M3.p20_14,hereditary predicativity,in the statement,Experimental extension
+assumption,∗21·14,A28,printed route,M3.p20_14_4,hereditary predicativity,in the statement,Experimental extension
+assumption,∗21·14,A28,printed route,M3.p20_14_lines,hereditary predicativity,in the statement,Experimental extension
+assumption,∗21·14,A28,printed route,M3.printed_195,hereditary predicativity,in the statement,Experimental extension
 assumption,∗21·14,A28,proof,M3.g_14,hereditary predicativity,in the statement,Experimental extension
+assumption,∗21·14,A28,proof,M3.p20_14,hereditary predicativity,in the statement,Experimental extension
+assumption,∗21·14,A28,proof,M3.p20_14_nested,hereditary predicativity,in the statement,Experimental extension
 assumption,∗21·14,A34,printed route,M3.p20_13_1,the context has names enough of every type,in the statement,Metatheoretical assumption
-assumption,∗21·14,A34,printed route,M3.p20_14,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗21·14,A34,printed route,M3.p20_14_4,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗21·14,A34,printed route,M3.p20_14_lines,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗21·14,A34,printed route,M3.printed_195,the context has names enough of every type,in the statement,Metatheoretical assumption
 assumption,∗21·14,A34,proof,M3.g_14,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗21·14,A34,proof,M3.p20_14,the context has names enough of every type,in the statement,Metatheoretical assumption
+assumption,∗21·14,A34,proof,M3.p20_14_nested,the context has names enough of every type,in the statement,Metatheoretical assumption
 assumption,∗21·14,A36,printed route,M3.p20_13_1,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
-assumption,∗21·14,A36,printed route,M3.p20_14,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗21·14,A36,printed route,M3.p20_14_4,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗21·14,A36,printed route,M3.p20_14_lines,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗21·14,A36,printed route,M3.printed_195,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗21·14,A36,proof,M3.g_14,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗21·14,A36,proof,M3.p20_14,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗21·14,A36,proof,M3.p20_14_nested,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗21·14,premiss: names enough of every type,printed route,M3.p20_13_1,M3.Rich,in the statement,
-assumption,∗21·14,premiss: names enough of every type,printed route,M3.p20_14,M3.Rich,in the statement,
+assumption,∗21·14,premiss: names enough of every type,printed route,M3.p20_14_4,M3.Rich,in the statement,
+assumption,∗21·14,premiss: names enough of every type,printed route,M3.p20_14_lines,M3.Rich,in the statement,
+assumption,∗21·14,premiss: names enough of every type,printed route,M3.printed_195,M3.Rich,in the statement,
 assumption,∗21·14,premiss: names enough of every type,proof,M3.g_14,M3.Rich,in the statement,
+assumption,∗21·14,premiss: names enough of every type,proof,M3.p20_14,M3.Rich,in the statement,
+assumption,∗21·14,premiss: names enough of every type,proof,M3.p20_14_nested,M3.Rich,in the statement,
 assumption,∗21·14,premiss: the axioms are closed under change of names,printed route,M3.p20_13_1,M3.Closed,in the statement,
-assumption,∗21·14,premiss: the axioms are closed under change of names,printed route,M3.p20_14,M3.Closed,in the statement,
+assumption,∗21·14,premiss: the axioms are closed under change of names,printed route,M3.p20_14_4,M3.Closed,in the statement,
+assumption,∗21·14,premiss: the axioms are closed under change of names,printed route,M3.p20_14_lines,M3.Closed,in the statement,
+assumption,∗21·14,premiss: the axioms are closed under change of names,printed route,M3.printed_195,M3.Closed,in the statement,
 assumption,∗21·14,premiss: the axioms are closed under change of names,proof,M3.g_14,M3.Closed,in the statement,
-assumption,∗21·14,premiss: ∗13·101 at one expression,printed route,M3.p20_14,M3.HSubs,in the statement,
+assumption,∗21·14,premiss: the axioms are closed under change of names,proof,M3.p20_14,M3.Closed,in the statement,
+assumption,∗21·14,premiss: the axioms are closed under change of names,proof,M3.p20_14_nested,M3.Closed,in the statement,
+assumption,∗21·14,premiss: ∗13·101 at one expression,printed route,M3.p20_14_lines,M3.HSubs,in the statement,
+assumption,∗21·14,premiss: ∗13·101 at one expression,printed route,M3.printed_195,M3.HSubs,in the statement,
+assumption,∗21·14,premiss: ∗13·101 at one expression,proof,M3.p20_14,M3.HSubs,in the statement,
+assumption,∗21·14,premiss: ∗13·101 at one expression,proof,M3.p20_14_nested,M3.HSubs,in the statement,
 assumption,∗21·14,premiss: ∗13·101 for classes,proof,M3.g_14,M3.Leib,in the statement,
+assumption,∗21·14,premiss: ∗13·16,printed route,M3.p20_14_lines,M3.HSymm,in the statement,
+assumption,∗21·14,premiss: ∗13·16,printed route,M3.printed_195,M3.HSymm,in the statement,
+assumption,∗21·14,premiss: ∗13·16,proof,M3.p20_14_nested,M3.HSymm,in the statement,
 assumption,∗21·15,A01,printed route,M3.p20_15,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗21·15,A01,proof,M3.g_15,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗21·15,A03,printed route,M3.p20_15,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
@@ -14261,12 +14587,24 @@ extension,∗20·112,A28,proof,M3.p20_112,hereditary predicativity,in the statem
 extension,∗20·12,A28,printed route,M3.p20_11,hereditary predicativity,in the statement,ext
 extension,∗20·12,A28,printed route,M3.p20_12,hereditary predicativity,in the statement,ext
 extension,∗20·12,A28,proof,M3.g_12,hereditary predicativity,in the statement,ext
-extension,∗20·13,A28,printed route,M3.p20_13,hereditary predicativity,in the statement,ext
 extension,∗20·13,A28,printed route,M3.p20_13_1,hereditary predicativity,in the statement,ext
+extension,∗20·13,A28,printed route,M3.p20_13_3,hereditary predicativity,in the statement,ext
+extension,∗20·13,A28,printed route,M3.p20_13_lines,hereditary predicativity,in the statement,ext
+extension,∗20·13,A28,printed route,M3.printed_195,hereditary predicativity,in the statement,ext
+extension,∗20·13,A28,printed route,M3.scope_enlarged,hereditary predicativity,in the statement,ext
+extension,∗20·13,A28,printed route,M3.wide_is_printed,hereditary predicativity,in the statement,ext
 extension,∗20·13,A28,proof,M3.g_13,hereditary predicativity,in the statement,ext
+extension,∗20·13,A28,proof,M3.p20_13,hereditary predicativity,in the statement,ext
+extension,∗20·13,A28,proof,M3.p20_13_nested,hereditary predicativity,in the statement,ext
 extension,∗20·14,A28,printed route,M3.p20_13_1,hereditary predicativity,in the statement,ext
-extension,∗20·14,A28,printed route,M3.p20_14,hereditary predicativity,in the statement,ext
+extension,∗20·14,A28,printed route,M3.p20_14_4,hereditary predicativity,in the statement,ext
+extension,∗20·14,A28,printed route,M3.p20_14_lines,hereditary predicativity,in the statement,ext
+extension,∗20·14,A28,printed route,M3.printed_195,hereditary predicativity,in the statement,ext
+extension,∗20·14,A28,printed route,M3.scope_enlarged,hereditary predicativity,in the statement,ext
+extension,∗20·14,A28,printed route,M3.wide_is_printed,hereditary predicativity,in the statement,ext
 extension,∗20·14,A28,proof,M3.g_14,hereditary predicativity,in the statement,ext
+extension,∗20·14,A28,proof,M3.p20_14,hereditary predicativity,in the statement,ext
+extension,∗20·14,A28,proof,M3.p20_14_nested,hereditary predicativity,in the statement,ext
 extension,∗20·15,A28,printed route,M3.p20_15,hereditary predicativity,in the statement,ext
 extension,∗20·15,A28,proof,M3.g_15,hereditary predicativity,in the statement,ext
 extension,∗20·151,A28,printed route,M3.p20_151,hereditary predicativity,in the statement,ext
@@ -14444,12 +14782,20 @@ extension,∗21·112,A28,proof,M3.g_112,hereditary predicativity,in the statemen
 extension,∗21·112,A28,proof,M3.p20_112,hereditary predicativity,in the statement,ext
 extension,∗21·12,A28,printed route,M3.p20_12,hereditary predicativity,in the statement,ext
 extension,∗21·12,A28,proof,M3.g_12,hereditary predicativity,in the statement,ext
-extension,∗21·13,A28,printed route,M3.p20_13,hereditary predicativity,in the statement,ext
 extension,∗21·13,A28,printed route,M3.p20_13_1,hereditary predicativity,in the statement,ext
+extension,∗21·13,A28,printed route,M3.p20_13_3,hereditary predicativity,in the statement,ext
+extension,∗21·13,A28,printed route,M3.p20_13_lines,hereditary predicativity,in the statement,ext
+extension,∗21·13,A28,printed route,M3.printed_195,hereditary predicativity,in the statement,ext
 extension,∗21·13,A28,proof,M3.g_13,hereditary predicativity,in the statement,ext
+extension,∗21·13,A28,proof,M3.p20_13,hereditary predicativity,in the statement,ext
+extension,∗21·13,A28,proof,M3.p20_13_nested,hereditary predicativity,in the statement,ext
 extension,∗21·14,A28,printed route,M3.p20_13_1,hereditary predicativity,in the statement,ext
-extension,∗21·14,A28,printed route,M3.p20_14,hereditary predicativity,in the statement,ext
+extension,∗21·14,A28,printed route,M3.p20_14_4,hereditary predicativity,in the statement,ext
+extension,∗21·14,A28,printed route,M3.p20_14_lines,hereditary predicativity,in the statement,ext
+extension,∗21·14,A28,printed route,M3.printed_195,hereditary predicativity,in the statement,ext
 extension,∗21·14,A28,proof,M3.g_14,hereditary predicativity,in the statement,ext
+extension,∗21·14,A28,proof,M3.p20_14,hereditary predicativity,in the statement,ext
+extension,∗21·14,A28,proof,M3.p20_14_nested,hereditary predicativity,in the statement,ext
 extension,∗21·15,A28,printed route,M3.p20_15,hereditary predicativity,in the statement,ext
 extension,∗21·15,A28,proof,M3.g_15,hereditary predicativity,in the statement,ext
 extension,∗21·151,A28,printed route,M3.p20_151_1,hereditary predicativity,in the statement,ext
@@ -20839,18 +21185,50 @@ lean,∗20·12,∗9·12,printed route,M3.p20_11,M3.QTrace.mp,through unnumbered 
 lean,∗20·12,∗9·12,printed route,M3.p20_12,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗20·12,∗9·13,printed route,M3.p20_11,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗20·12,∗9·13,printed route,M3.p20_12,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗20·13,∗10·01,printed route,M3.p20_13,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗20·13,∗10·01,printed route,M3.p20_13_1,M3.QTrace.exDef,through unnumbered lemmas,definition
-lean,∗20·13,∗10·1,printed route,M3.p20_13,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
-lean,∗20·13,∗10·11,printed route,M3.p20_13,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·01,printed route,M3.p20_13_3,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·13,∗10·01,printed route,M3.p20_13_lines,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·13,∗10·01,printed route,M3.printed_195,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·13,∗10·01,printed route,M3.scope_enlarged,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·13,∗10·01,printed route,M3.wide_is_printed,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·13,∗10·01,proof,M3.p20_13,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·13,∗10·01,proof,M3.p20_13_nested,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·13,∗10·1,printed route,M3.p20_13_3,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗10·1,printed route,M3.p20_13_lines,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗10·1,proof,M3.p20_13,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗10·1,proof,M3.p20_13_nested,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗20·13,∗10·11,printed route,M3.p20_13_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗20·13,∗10·12,printed route,M3.p20_13,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗10·11,printed route,M3.p20_13_3,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·11,printed route,M3.p20_13_lines,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·11,printed route,M3.printed_195,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·11,printed route,M3.scope_enlarged,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·11,printed route,M3.wide_is_printed,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·11,proof,M3.p20_13,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·11,proof,M3.p20_13_nested,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗20·13,∗10·12,printed route,M3.p20_13_1,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
-lean,∗20·13,∗10·24,printed route,M3.p20_13,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·12,printed route,M3.p20_13_3,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗10·12,printed route,M3.p20_13_lines,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗10·12,printed route,M3.printed_195,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗10·12,printed route,M3.scope_enlarged,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗10·12,printed route,M3.wide_is_printed,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗10·12,proof,M3.p20_13,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗10·12,proof,M3.p20_13_nested,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗20·13,∗10·24,printed route,M3.p20_13_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗20·13,∗13·01,printed route,M3.p20_13,M3.identT,through unnumbered lemmas,definition
+lean,∗20·13,∗10·24,printed route,M3.p20_13_3,M3.QTrace.exI,direct,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·24,printed route,M3.p20_13_lines,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·24,printed route,M3.printed_195,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·24,printed route,M3.scope_enlarged,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·24,printed route,M3.wide_is_printed,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·24,proof,M3.p20_13,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗10·24,proof,M3.p20_13_nested,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗20·13,∗13·01,printed route,M3.p20_13_1,M3.identT,direct,definition
+lean,∗20·13,∗13·01,printed route,M3.p20_13_lines,M3.identT,through unnumbered lemmas,definition
+lean,∗20·13,∗13·01,printed route,M3.printed_195,M3.identT,direct,definition
+lean,∗20·13,∗13·01,printed route,M3.scope_enlarged,M3.identT,through unnumbered lemmas,definition
+lean,∗20·13,∗13·01,printed route,M3.wide_is_printed,M3.identT,direct,definition
 lean,∗20·13,∗13·01,proof,M3.g_13,M3.identT,through unnumbered lemmas,definition
+lean,∗20·13,∗13·01,proof,M3.p20_13,M3.identT,through unnumbered lemmas,definition
+lean,∗20·13,∗13·01,proof,M3.p20_13_nested,M3.identT,through unnumbered lemmas,definition
 lean,∗20·13,∗14·01,printed route,M3.p20_1,M3.elim,direct,one of 4 numbers for this result; definition
 lean,∗20·13,∗14·01,proof,M3.g_13,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗20·13,∗14·02,printed route,M3.p20_1,M3.elim,direct,one of 4 numbers for this result; definition
@@ -20859,42 +21237,133 @@ lean,∗20·13,∗14·03,printed route,M3.p20_1,M3.elim,direct,one of 4 numbers 
 lean,∗20·13,∗14·03,proof,M3.g_13,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗20·13,∗14·04,printed route,M3.p20_1,M3.elim,direct,one of 4 numbers for this result; definition
 lean,∗20·13,∗14·04,proof,M3.g_13,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗20·13,∗1·1,printed route,M3.p20_13,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗20·13,∗1·1,printed route,M3.p20_13_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗20·13,∗1·11,printed route,M3.p20_13,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗1·1,printed route,M3.p20_13_3,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗1·1,printed route,M3.p20_13_lines,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗1·1,printed route,M3.printed_195,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗1·1,printed route,M3.scope_enlarged,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗1·1,printed route,M3.wide_is_printed,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗1·1,proof,M3.p20_13,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗1·1,proof,M3.p20_13_nested,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗20·13,∗1·11,printed route,M3.p20_13_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗20·13,∗1·2,printed route,M3.p20_13,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·11,printed route,M3.p20_13_3,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗1·11,printed route,M3.p20_13_lines,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗1·11,printed route,M3.printed_195,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗1·11,printed route,M3.scope_enlarged,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗1·11,printed route,M3.wide_is_printed,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗1·11,proof,M3.p20_13,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗1·11,proof,M3.p20_13_nested,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗20·13,∗1·2,printed route,M3.p20_13_1,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
-lean,∗20·13,∗1·3,printed route,M3.p20_13,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·2,printed route,M3.p20_13_3,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·2,printed route,M3.p20_13_lines,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·2,printed route,M3.printed_195,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·2,printed route,M3.scope_enlarged,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·2,printed route,M3.wide_is_printed,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·2,proof,M3.p20_13,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·2,proof,M3.p20_13_nested,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗20·13,∗1·3,printed route,M3.p20_13_1,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
-lean,∗20·13,∗1·4,printed route,M3.p20_13,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·3,printed route,M3.p20_13_3,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·3,printed route,M3.p20_13_lines,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·3,printed route,M3.printed_195,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·3,printed route,M3.scope_enlarged,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·3,printed route,M3.wide_is_printed,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·3,proof,M3.p20_13,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·3,proof,M3.p20_13_nested,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗20·13,∗1·4,printed route,M3.p20_13_1,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
-lean,∗20·13,∗1·5,printed route,M3.p20_13,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·4,printed route,M3.p20_13_3,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·4,printed route,M3.p20_13_lines,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·4,printed route,M3.printed_195,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·4,printed route,M3.scope_enlarged,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·4,printed route,M3.wide_is_printed,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·4,proof,M3.p20_13,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·4,proof,M3.p20_13_nested,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗20·13,∗1·5,printed route,M3.p20_13_1,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
-lean,∗20·13,∗1·6,printed route,M3.p20_13,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·5,printed route,M3.p20_13_3,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·5,printed route,M3.p20_13_lines,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·5,printed route,M3.printed_195,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·5,printed route,M3.scope_enlarged,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·5,printed route,M3.wide_is_printed,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·5,proof,M3.p20_13,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·5,proof,M3.p20_13_nested,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗20·13,∗1·6,printed route,M3.p20_13_1,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·6,printed route,M3.p20_13_3,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·6,printed route,M3.p20_13_lines,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·6,printed route,M3.printed_195,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·6,printed route,M3.scope_enlarged,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·6,printed route,M3.wide_is_printed,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·6,proof,M3.p20_13,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·13,∗1·6,proof,M3.p20_13_nested,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗20·13,∗20·01,printed route,M3.p20_1,M3.cel,direct,definition
 lean,∗20·13,∗21·08,printed route,M3.p20_1,M3.CF.cls,direct,one of 2 numbers for this result; definition; a later number
 lean,∗20·13,∗21·08,proof,M3.g_13,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition; a later number
 lean,∗20·13,∗21·081,printed route,M3.p20_1,M3.CF.cls,direct,one of 2 numbers for this result; definition; a later number
 lean,∗20·13,∗21·081,proof,M3.g_13,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition; a later number
-lean,∗20·13,∗9·1,printed route,M3.p20_13,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗20·13,∗9·1,printed route,M3.p20_13_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗20·13,∗9·12,printed route,M3.p20_13,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·1,printed route,M3.p20_13_3,M3.QTrace.exI,direct,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·1,printed route,M3.p20_13_lines,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·1,printed route,M3.printed_195,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·1,printed route,M3.scope_enlarged,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·1,printed route,M3.wide_is_printed,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·1,proof,M3.p20_13,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·1,proof,M3.p20_13_nested,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗20·13,∗9·12,printed route,M3.p20_13_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗20·13,∗9·13,printed route,M3.p20_13,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·12,printed route,M3.p20_13_3,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·12,printed route,M3.p20_13_lines,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·12,printed route,M3.printed_195,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·12,printed route,M3.scope_enlarged,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·12,printed route,M3.wide_is_printed,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·12,proof,M3.p20_13,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·12,proof,M3.p20_13_nested,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗20·13,∗9·13,printed route,M3.p20_13_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·13,printed route,M3.p20_13_3,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·13,printed route,M3.p20_13_lines,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·13,printed route,M3.printed_195,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·13,printed route,M3.scope_enlarged,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·13,printed route,M3.wide_is_printed,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·13,proof,M3.p20_13,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·13,∗9·13,proof,M3.p20_13_nested,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗20·14,∗10·01,printed route,M3.p20_13_1,M3.QTrace.exDef,through unnumbered lemmas,definition
-lean,∗20·14,∗10·01,printed route,M3.p20_14,M3.QTrace.exDef,through unnumbered lemmas,definition
-lean,∗20·14,∗10·1,printed route,M3.p20_14,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗10·01,printed route,M3.p20_14_4,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·14,∗10·01,printed route,M3.p20_14_lines,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·14,∗10·01,printed route,M3.printed_195,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·14,∗10·01,printed route,M3.scope_enlarged,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·14,∗10·01,printed route,M3.wide_is_printed,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·14,∗10·01,proof,M3.p20_14,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·14,∗10·01,proof,M3.p20_14_nested,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗20·14,∗10·1,printed route,M3.p20_14_4,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗10·1,printed route,M3.p20_14_lines,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗10·1,proof,M3.p20_14,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗10·1,proof,M3.p20_14_nested,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗20·14,∗10·11,printed route,M3.p20_13_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗20·14,∗10·11,printed route,M3.p20_14,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗10·11,printed route,M3.p20_14_4,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗10·11,printed route,M3.p20_14_lines,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗10·11,printed route,M3.printed_195,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗10·11,printed route,M3.scope_enlarged,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗10·11,printed route,M3.wide_is_printed,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗10·11,proof,M3.p20_14,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗10·11,proof,M3.p20_14_nested,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗20·14,∗10·12,printed route,M3.p20_13_1,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
-lean,∗20·14,∗10·12,printed route,M3.p20_14,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗10·12,printed route,M3.p20_14_4,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗10·12,printed route,M3.p20_14_lines,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗10·12,printed route,M3.printed_195,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗10·12,printed route,M3.scope_enlarged,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗10·12,printed route,M3.wide_is_printed,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗10·12,proof,M3.p20_14,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗10·12,proof,M3.p20_14_nested,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗20·14,∗10·24,printed route,M3.p20_13_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗10·24,printed route,M3.p20_14_lines,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗10·24,printed route,M3.printed_195,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗10·24,printed route,M3.scope_enlarged,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗10·24,printed route,M3.wide_is_printed,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗10·24,proof,M3.p20_14_nested,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗20·14,∗13·01,printed route,M3.p20_13_1,M3.identT,direct,definition
-lean,∗20·14,∗13·01,printed route,M3.p20_14,M3.identT,through unnumbered lemmas,definition
+lean,∗20·14,∗13·01,printed route,M3.p20_14_lines,M3.identT,through unnumbered lemmas,definition
+lean,∗20·14,∗13·01,printed route,M3.printed_195,M3.identT,direct,definition
+lean,∗20·14,∗13·01,printed route,M3.scope_enlarged,M3.identT,through unnumbered lemmas,definition
+lean,∗20·14,∗13·01,printed route,M3.wide_is_printed,M3.identT,direct,definition
 lean,∗20·14,∗13·01,proof,M3.g_14,M3.identT,through unnumbered lemmas,definition
+lean,∗20·14,∗13·01,proof,M3.p20_14,M3.identT,through unnumbered lemmas,definition
+lean,∗20·14,∗13·01,proof,M3.p20_14_nested,M3.identT,through unnumbered lemmas,definition
 lean,∗20·14,∗14·01,printed route,M3.p20_1,M3.elim,direct,one of 4 numbers for this result; definition
 lean,∗20·14,∗14·01,proof,M3.g_14,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗20·14,∗14·02,printed route,M3.p20_1,M3.elim,direct,one of 4 numbers for this result; definition
@@ -20904,29 +21373,88 @@ lean,∗20·14,∗14·03,proof,M3.g_14,M3.elim,through unnumbered lemmas,one of 
 lean,∗20·14,∗14·04,printed route,M3.p20_1,M3.elim,direct,one of 4 numbers for this result; definition
 lean,∗20·14,∗14·04,proof,M3.g_14,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗20·14,∗1·1,printed route,M3.p20_13_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗20·14,∗1·1,printed route,M3.p20_14,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·1,printed route,M3.p20_14_4,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·1,printed route,M3.p20_14_lines,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·1,printed route,M3.printed_195,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·1,printed route,M3.scope_enlarged,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·1,printed route,M3.wide_is_printed,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·1,proof,M3.p20_14,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·1,proof,M3.p20_14_nested,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗20·14,∗1·11,printed route,M3.p20_13_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗20·14,∗1·11,printed route,M3.p20_14,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·11,printed route,M3.p20_14_4,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·11,printed route,M3.p20_14_lines,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·11,printed route,M3.printed_195,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·11,printed route,M3.scope_enlarged,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·11,printed route,M3.wide_is_printed,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·11,proof,M3.p20_14,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗1·11,proof,M3.p20_14_nested,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗20·14,∗1·2,printed route,M3.p20_13_1,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
-lean,∗20·14,∗1·2,printed route,M3.p20_14,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·2,printed route,M3.p20_14_4,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·2,printed route,M3.p20_14_lines,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·2,printed route,M3.printed_195,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·2,printed route,M3.scope_enlarged,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·2,printed route,M3.wide_is_printed,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·2,proof,M3.p20_14,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·2,proof,M3.p20_14_nested,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗20·14,∗1·3,printed route,M3.p20_13_1,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
-lean,∗20·14,∗1·3,printed route,M3.p20_14,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·3,printed route,M3.p20_14_4,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·3,printed route,M3.p20_14_lines,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·3,printed route,M3.printed_195,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·3,printed route,M3.scope_enlarged,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·3,printed route,M3.wide_is_printed,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·3,proof,M3.p20_14,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·3,proof,M3.p20_14_nested,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗20·14,∗1·4,printed route,M3.p20_13_1,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
-lean,∗20·14,∗1·4,printed route,M3.p20_14,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·4,printed route,M3.p20_14_4,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·4,printed route,M3.p20_14_lines,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·4,printed route,M3.printed_195,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·4,printed route,M3.scope_enlarged,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·4,printed route,M3.wide_is_printed,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·4,proof,M3.p20_14,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·4,proof,M3.p20_14_nested,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗20·14,∗1·5,printed route,M3.p20_13_1,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
-lean,∗20·14,∗1·5,printed route,M3.p20_14,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·5,printed route,M3.p20_14_4,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·5,printed route,M3.p20_14_lines,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·5,printed route,M3.printed_195,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·5,printed route,M3.scope_enlarged,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·5,printed route,M3.wide_is_printed,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·5,proof,M3.p20_14,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·5,proof,M3.p20_14_nested,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗20·14,∗1·6,printed route,M3.p20_13_1,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
-lean,∗20·14,∗1·6,printed route,M3.p20_14,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·6,printed route,M3.p20_14_4,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·6,printed route,M3.p20_14_lines,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·6,printed route,M3.printed_195,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·6,printed route,M3.scope_enlarged,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·6,printed route,M3.wide_is_printed,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·6,proof,M3.p20_14,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗20·14,∗1·6,proof,M3.p20_14_nested,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗20·14,∗20·01,printed route,M3.p20_1,M3.cel,direct,definition
 lean,∗20·14,∗21·08,printed route,M3.p20_1,M3.CF.cls,direct,one of 2 numbers for this result; definition; a later number
 lean,∗20·14,∗21·08,proof,M3.g_14,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition; a later number
 lean,∗20·14,∗21·081,printed route,M3.p20_1,M3.CF.cls,direct,one of 2 numbers for this result; definition; a later number
 lean,∗20·14,∗21·081,proof,M3.g_14,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition; a later number
 lean,∗20·14,∗9·1,printed route,M3.p20_13_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·1,printed route,M3.p20_14_lines,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·1,printed route,M3.printed_195,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·1,printed route,M3.scope_enlarged,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·1,printed route,M3.wide_is_printed,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·1,proof,M3.p20_14_nested,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗20·14,∗9·12,printed route,M3.p20_13_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗20·14,∗9·12,printed route,M3.p20_14,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·12,printed route,M3.p20_14_4,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·12,printed route,M3.p20_14_lines,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·12,printed route,M3.printed_195,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·12,printed route,M3.scope_enlarged,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·12,printed route,M3.wide_is_printed,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·12,proof,M3.p20_14,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·12,proof,M3.p20_14_nested,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗20·14,∗9·13,printed route,M3.p20_13_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗20·14,∗9·13,printed route,M3.p20_14,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·13,printed route,M3.p20_14_4,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·13,printed route,M3.p20_14_lines,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·13,printed route,M3.printed_195,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·13,printed route,M3.scope_enlarged,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·13,printed route,M3.wide_is_printed,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·13,proof,M3.p20_14,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗20·14,∗9·13,proof,M3.p20_14_nested,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗20·15,∗13·01,printed route,M3.p20_15,M3.identT,through unnumbered lemmas,definition
 lean,∗20·15,∗13·01,proof,M3.g_15,M3.identT,through unnumbered lemmas,definition
 lean,∗20·15,∗14·01,proof,M3.g_15,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
@@ -23850,80 +24378,202 @@ lean,∗21·12,∗21·11,printed route,M3.p20_12,M3.p20_11,direct,
 lean,∗21·12,∗9·1,printed route,M3.p20_12,M3.QTrace.exI,direct,one of 2 numbers for this result; rule of the calculus
 lean,∗21·12,∗9·12,printed route,M3.p20_12,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗21·12,∗9·13,printed route,M3.p20_12,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗21·13,∗10·01,printed route,M3.p20_13,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗21·13,∗10·01,printed route,M3.p20_13_1,M3.QTrace.exDef,through unnumbered lemmas,definition
-lean,∗21·13,∗10·1,printed route,M3.p20_13,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
-lean,∗21·13,∗10·11,printed route,M3.p20_13,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗10·01,printed route,M3.p20_13_3,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗21·13,∗10·01,printed route,M3.p20_13_lines,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗21·13,∗10·01,printed route,M3.printed_195,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗21·13,∗10·01,proof,M3.p20_13,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗21·13,∗10·01,proof,M3.p20_13_nested,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗21·13,∗10·1,printed route,M3.p20_13_3,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗10·1,printed route,M3.p20_13_lines,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗10·1,proof,M3.p20_13,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗10·1,proof,M3.p20_13_nested,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗21·13,∗10·11,printed route,M3.p20_13_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗21·13,∗10·12,printed route,M3.p20_13,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗10·11,printed route,M3.p20_13_3,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗10·11,printed route,M3.p20_13_lines,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗10·11,printed route,M3.printed_195,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗10·11,proof,M3.p20_13,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗10·11,proof,M3.p20_13_nested,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗21·13,∗10·12,printed route,M3.p20_13_1,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
-lean,∗21·13,∗10·24,printed route,M3.p20_13,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗10·12,printed route,M3.p20_13_3,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗10·12,printed route,M3.p20_13_lines,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗10·12,printed route,M3.printed_195,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗10·12,proof,M3.p20_13,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗10·12,proof,M3.p20_13_nested,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗21·13,∗10·24,printed route,M3.p20_13_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗21·13,∗13·01,printed route,M3.p20_13,M3.identT,through unnumbered lemmas,definition
+lean,∗21·13,∗10·24,printed route,M3.p20_13_3,M3.QTrace.exI,direct,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗10·24,printed route,M3.p20_13_lines,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗10·24,printed route,M3.printed_195,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗10·24,proof,M3.p20_13,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗10·24,proof,M3.p20_13_nested,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗21·13,∗13·01,printed route,M3.p20_13_1,M3.identT,direct,definition
+lean,∗21·13,∗13·01,printed route,M3.p20_13_lines,M3.identT,through unnumbered lemmas,definition
+lean,∗21·13,∗13·01,printed route,M3.printed_195,M3.identT,direct,definition
 lean,∗21·13,∗13·01,proof,M3.g_13,M3.identT,through unnumbered lemmas,definition
+lean,∗21·13,∗13·01,proof,M3.p20_13,M3.identT,through unnumbered lemmas,definition
+lean,∗21·13,∗13·01,proof,M3.p20_13_nested,M3.identT,through unnumbered lemmas,definition
 lean,∗21·13,∗14·01,proof,M3.g_13,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗21·13,∗14·02,proof,M3.g_13,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗21·13,∗14·03,proof,M3.g_13,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗21·13,∗14·04,proof,M3.g_13,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗21·13,∗1·1,printed route,M3.p20_13,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗21·13,∗1·1,printed route,M3.p20_13_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗21·13,∗1·11,printed route,M3.p20_13,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗1·1,printed route,M3.p20_13_3,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗1·1,printed route,M3.p20_13_lines,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗1·1,printed route,M3.printed_195,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗1·1,proof,M3.p20_13,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗1·1,proof,M3.p20_13_nested,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗21·13,∗1·11,printed route,M3.p20_13_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗21·13,∗1·2,printed route,M3.p20_13,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·11,printed route,M3.p20_13_3,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗1·11,printed route,M3.p20_13_lines,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗1·11,printed route,M3.printed_195,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗1·11,proof,M3.p20_13,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗1·11,proof,M3.p20_13_nested,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗21·13,∗1·2,printed route,M3.p20_13_1,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
-lean,∗21·13,∗1·3,printed route,M3.p20_13,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·2,printed route,M3.p20_13_3,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·2,printed route,M3.p20_13_lines,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·2,printed route,M3.printed_195,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·2,proof,M3.p20_13,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·2,proof,M3.p20_13_nested,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗21·13,∗1·3,printed route,M3.p20_13_1,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
-lean,∗21·13,∗1·4,printed route,M3.p20_13,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·3,printed route,M3.p20_13_3,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·3,printed route,M3.p20_13_lines,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·3,printed route,M3.printed_195,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·3,proof,M3.p20_13,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·3,proof,M3.p20_13_nested,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗21·13,∗1·4,printed route,M3.p20_13_1,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
-lean,∗21·13,∗1·5,printed route,M3.p20_13,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·4,printed route,M3.p20_13_3,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·4,printed route,M3.p20_13_lines,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·4,printed route,M3.printed_195,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·4,proof,M3.p20_13,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·4,proof,M3.p20_13_nested,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗21·13,∗1·5,printed route,M3.p20_13_1,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
-lean,∗21·13,∗1·6,printed route,M3.p20_13,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·5,printed route,M3.p20_13_3,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·5,printed route,M3.p20_13_lines,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·5,printed route,M3.printed_195,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·5,proof,M3.p20_13,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·5,proof,M3.p20_13_nested,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗21·13,∗1·6,printed route,M3.p20_13_1,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·6,printed route,M3.p20_13_3,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·6,printed route,M3.p20_13_lines,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·6,printed route,M3.printed_195,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·6,proof,M3.p20_13,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗21·13,∗1·6,proof,M3.p20_13_nested,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗21·13,∗21·08,proof,M3.g_13,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗21·13,∗21·081,proof,M3.g_13,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗21·13,∗9·1,printed route,M3.p20_13,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗21·13,∗9·1,printed route,M3.p20_13_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗21·13,∗9·12,printed route,M3.p20_13,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·1,printed route,M3.p20_13_3,M3.QTrace.exI,direct,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·1,printed route,M3.p20_13_lines,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·1,printed route,M3.printed_195,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·1,proof,M3.p20_13,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·1,proof,M3.p20_13_nested,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗21·13,∗9·12,printed route,M3.p20_13_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗21·13,∗9·13,printed route,M3.p20_13,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·12,printed route,M3.p20_13_3,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·12,printed route,M3.p20_13_lines,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·12,printed route,M3.printed_195,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·12,proof,M3.p20_13,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·12,proof,M3.p20_13_nested,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗21·13,∗9·13,printed route,M3.p20_13_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·13,printed route,M3.p20_13_3,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·13,printed route,M3.p20_13_lines,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·13,printed route,M3.printed_195,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·13,proof,M3.p20_13,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·13,∗9·13,proof,M3.p20_13_nested,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗21·14,∗10·01,printed route,M3.p20_13_1,M3.QTrace.exDef,through unnumbered lemmas,definition
-lean,∗21·14,∗10·01,printed route,M3.p20_14,M3.QTrace.exDef,through unnumbered lemmas,definition
-lean,∗21·14,∗10·1,printed route,M3.p20_14,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗10·01,printed route,M3.p20_14_4,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗21·14,∗10·01,printed route,M3.p20_14_lines,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗21·14,∗10·01,printed route,M3.printed_195,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗21·14,∗10·01,proof,M3.p20_14,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗21·14,∗10·01,proof,M3.p20_14_nested,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗21·14,∗10·1,printed route,M3.p20_14_4,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗10·1,printed route,M3.p20_14_lines,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗10·1,proof,M3.p20_14,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗10·1,proof,M3.p20_14_nested,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗21·14,∗10·11,printed route,M3.p20_13_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗21·14,∗10·11,printed route,M3.p20_14,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗10·11,printed route,M3.p20_14_4,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗10·11,printed route,M3.p20_14_lines,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗10·11,printed route,M3.printed_195,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗10·11,proof,M3.p20_14,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗10·11,proof,M3.p20_14_nested,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗21·14,∗10·12,printed route,M3.p20_13_1,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
-lean,∗21·14,∗10·12,printed route,M3.p20_14,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗10·12,printed route,M3.p20_14_4,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗10·12,printed route,M3.p20_14_lines,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗10·12,printed route,M3.printed_195,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗10·12,proof,M3.p20_14,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗10·12,proof,M3.p20_14_nested,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗21·14,∗10·24,printed route,M3.p20_13_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗10·24,printed route,M3.p20_14_lines,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗10·24,printed route,M3.printed_195,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗10·24,proof,M3.p20_14_nested,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗21·14,∗13·01,printed route,M3.p20_13_1,M3.identT,direct,definition
-lean,∗21·14,∗13·01,printed route,M3.p20_14,M3.identT,through unnumbered lemmas,definition
+lean,∗21·14,∗13·01,printed route,M3.p20_14_lines,M3.identT,through unnumbered lemmas,definition
+lean,∗21·14,∗13·01,printed route,M3.printed_195,M3.identT,direct,definition
 lean,∗21·14,∗13·01,proof,M3.g_14,M3.identT,through unnumbered lemmas,definition
+lean,∗21·14,∗13·01,proof,M3.p20_14,M3.identT,through unnumbered lemmas,definition
+lean,∗21·14,∗13·01,proof,M3.p20_14_nested,M3.identT,through unnumbered lemmas,definition
 lean,∗21·14,∗14·01,proof,M3.g_14,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗21·14,∗14·02,proof,M3.g_14,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗21·14,∗14·03,proof,M3.g_14,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗21·14,∗14·04,proof,M3.g_14,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗21·14,∗1·1,printed route,M3.p20_13_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗21·14,∗1·1,printed route,M3.p20_14,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗1·1,printed route,M3.p20_14_4,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗1·1,printed route,M3.p20_14_lines,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗1·1,printed route,M3.printed_195,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗1·1,proof,M3.p20_14,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗1·1,proof,M3.p20_14_nested,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗21·14,∗1·11,printed route,M3.p20_13_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗21·14,∗1·11,printed route,M3.p20_14,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗1·11,printed route,M3.p20_14_4,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗1·11,printed route,M3.p20_14_lines,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗1·11,printed route,M3.printed_195,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗1·11,proof,M3.p20_14,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗1·11,proof,M3.p20_14_nested,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗21·14,∗1·2,printed route,M3.p20_13_1,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
-lean,∗21·14,∗1·2,printed route,M3.p20_14,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·2,printed route,M3.p20_14_4,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·2,printed route,M3.p20_14_lines,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·2,printed route,M3.printed_195,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·2,proof,M3.p20_14,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·2,proof,M3.p20_14_nested,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗21·14,∗1·3,printed route,M3.p20_13_1,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
-lean,∗21·14,∗1·3,printed route,M3.p20_14,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·3,printed route,M3.p20_14_4,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·3,printed route,M3.p20_14_lines,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·3,printed route,M3.printed_195,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·3,proof,M3.p20_14,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·3,proof,M3.p20_14_nested,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗21·14,∗1·4,printed route,M3.p20_13_1,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
-lean,∗21·14,∗1·4,printed route,M3.p20_14,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·4,printed route,M3.p20_14_4,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·4,printed route,M3.p20_14_lines,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·4,printed route,M3.printed_195,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·4,proof,M3.p20_14,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·4,proof,M3.p20_14_nested,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗21·14,∗1·5,printed route,M3.p20_13_1,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
-lean,∗21·14,∗1·5,printed route,M3.p20_14,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·5,printed route,M3.p20_14_4,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·5,printed route,M3.p20_14_lines,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·5,printed route,M3.printed_195,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·5,proof,M3.p20_14,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·5,proof,M3.p20_14_nested,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗21·14,∗1·6,printed route,M3.p20_13_1,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
-lean,∗21·14,∗1·6,printed route,M3.p20_14,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·6,printed route,M3.p20_14_4,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·6,printed route,M3.p20_14_lines,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·6,printed route,M3.printed_195,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·6,proof,M3.p20_14,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗21·14,∗1·6,proof,M3.p20_14_nested,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗21·14,∗21·08,proof,M3.g_14,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗21·14,∗21·081,proof,M3.g_14,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗21·14,∗9·1,printed route,M3.p20_13_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗9·1,printed route,M3.p20_14_lines,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗9·1,printed route,M3.printed_195,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗9·1,proof,M3.p20_14_nested,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗21·14,∗9·12,printed route,M3.p20_13_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗21·14,∗9·12,printed route,M3.p20_14,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗9·12,printed route,M3.p20_14_4,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗9·12,printed route,M3.p20_14_lines,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗9·12,printed route,M3.printed_195,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗9·12,proof,M3.p20_14,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗21·14,∗9·12,proof,M3.p20_14_nested,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗21·14,∗9·13,printed route,M3.p20_13_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗21·14,∗9·13,printed route,M3.p20_14,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗9·13,printed route,M3.p20_14_4,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗9·13,printed route,M3.p20_14_lines,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗9·13,printed route,M3.printed_195,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗9·13,proof,M3.p20_14,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗21·14,∗9·13,proof,M3.p20_14_nested,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗21·15,∗13·01,printed route,M3.p20_15,M3.identT,through unnumbered lemmas,definition
 lean,∗21·15,∗13·01,proof,M3.g_15,M3.identT,through unnumbered lemmas,definition
 lean,∗21·15,∗14·01,proof,M3.g_15,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
@@ -33357,8 +34007,10 @@ reading,∗20·112,∗10·28,fidelity-standard,p20_112_a,ex_imp,tacit (T3),T3-08
 reading,∗20·12,∗10·11,fidelity-standard,red_some p20_12,sm_symm exE exI,tacit (T3),"T3-10; T3-08: ∗12·1 : (∃φ) : ψx .≡ₓ. φ!x, with φ!x .≡ₓ. ψx :⊃: f{ẑ(ψz)} .≡. f{ẑ(φ!z)} [∗20·11] | (∃φ) : φ!x .≡ₓ. ψx : f{ẑ(ψz)} .≡. f{ẑ(φ!z)}"
 reading,∗20·12,∗10·28,fidelity-standard,red_some p20_12,sm_symm exE exI,tacit (T3),"T3-10; T3-08: ∗12·1 : (∃φ) : ψx .≡ₓ. φ!x, with φ!x .≡ₓ. ψx :⊃: f{ẑ(ψz)} .≡. f{ẑ(φ!z)} [∗20·11] | (∃φ) : φ!x .≡ₓ. ψx : f{ẑ(ψz)} .≡. f{ẑ(φ!z)}"
 reading,∗20·12,∗10·32,fidelity-standard,red_some p20_12,sm_symm exE exI,tacit (T3),"T3-10; T3-08: ∗12·1 : (∃φ) : ψx .≡ₓ. φ!x, with φ!x .≡ₓ. ψx :⊃: f{ẑ(ψz)} .≡. f{ẑ(φ!z)} [∗20·11] | (∃φ) : φ!x .≡ₓ. ψx : f{ẑ(ψz)} .≡. f{ẑ(φ!z)}"
-reading,∗20·13,∗11·55,fidelity-standard,,,"used, not cited",∗11·55
-reading,∗20·14,∗11·55,fidelity-standard,,,"used, not cited",∗11·55
+reading,∗20·13,∗11·55,fidelity-standard,,,"used, not cited",∗11·55 ∗13·16
+reading,∗20·13,∗13·16,fidelity-standard,,,"used, not cited",∗11·55 ∗13·16
+reading,∗20·14,∗11·55,fidelity-standard,,,"used, not cited",∗11·55 ∗13·16
+reading,∗20·14,∗13·16,fidelity-standard,,,"used, not cited",∗11·55 ∗13·16
 reading,∗20·16,∗10·11,fidelity-standard,p20_16,ex_imp,tacit (T3),T3-08: (∃φ) : φ!x .≡ₓ. ψx : f{ẑ(ψz)} .≡. f{ẑ(φ!z)} [∗20·12] | (∃φ) : f{ẑ(ψz)} .≡. f{ẑ(φ!z)}
 reading,∗20·16,∗10·28,fidelity-standard,p20_16,ex_imp,tacit (T3),T3-08: (∃φ) : φ!x .≡ₓ. ψx : f{ẑ(ψz)} .≡. f{ẑ(φ!z)} [∗20·12] | (∃φ) : f{ẑ(ψz)} .≡. f{ẑ(φ!z)}
 reading,∗20·17,∗10·11,fidelity-standard,p20_17,exE,tacit (T3),"T3-04: (∃φ) : f{ẑ(ψz)} .≡. f{ẑ(φ!z)} [∗20·16], with (φ) . f{ẑ(φ!z)} .⊃. f{ẑ(φ!z)} | (φ) . f{ẑ(φ!z)} .⊃. f{ẑ(ψz)}"
@@ -33427,9 +34079,10 @@ reading,∗21·12,∗10·11,fidelity-standard,red_some p20_12,sm_symm exE exI,ta
 reading,∗21·12,∗10·28,fidelity-standard,red_some p20_12,sm_symm exE exI,tacit (T3),"T3-10; T3-08: ∗12·11 : (∃φ) : ψ(x, y) .≡ₓ,ᵧ. φ!(x, y), with ∗21·11 | (∃φ) :. φ!(x, y) .≡ₓ,ᵧ. ψ(x, y) : f{x̂ŷψ(x, y)} .≡. f{x̂ŷφ!(x, y)}"
 reading,∗21·12,∗11·33,fidelity-standard,red_some p20_12,sm_symm exE exI,tacit (T3),"T3-10; T3-08: ∗12·11 : (∃φ) : ψ(x, y) .≡ₓ,ᵧ. φ!(x, y), with ∗21·11 | (∃φ) :. φ!(x, y) .≡ₓ,ᵧ. ψ(x, y) : f{x̂ŷψ(x, y)} .≡. f{x̂ŷφ!(x, y)}"
 reading,∗21·12,∗4·21,fidelity-standard,red_some p20_12,sm_symm exE exI,tacit (T3),"T3-10; T3-08: ∗12·11 : (∃φ) : ψ(x, y) .≡ₓ,ᵧ. φ!(x, y), with ∗21·11 | (∃φ) :. φ!(x, y) .≡ₓ,ᵧ. ψ(x, y) : f{x̂ŷψ(x, y)} .≡. f{x̂ŷφ!(x, y)}"
-reading,∗21·13,∗10·321,fidelity-standard,,,"used, not cited",∗11·55 ∗10·321 (for two variables)
-reading,∗21·13,∗11·55,fidelity-standard,,,"used, not cited",∗11·55 ∗10·321 (for two variables)
-reading,∗21·14,∗11·55,fidelity-standard,,,"used, not cited",∗11·55
+reading,∗21·13,∗11·55,fidelity-standard,,,"used, not cited",∗11·55 ∗13·16
+reading,∗21·13,∗13·16,fidelity-standard,,,"used, not cited",∗11·55 ∗13·16
+reading,∗21·14,∗11·55,fidelity-standard,,,"used, not cited",∗11·55 ∗13·16
+reading,∗21·14,∗13·16,fidelity-standard,,,"used, not cited",∗11·55 ∗13·16
 reading,∗21·151,∗10·11,fidelity-standard,p20_151_1,ex_imp,tacit (T3),"T3-08: (∃φ) : ψ(x, y) .≡ₓ,ᵧ. φ!(x, y) [∗12·11] | (∃φ) . x̂ŷψ(x, y) = x̂ŷφ!(x, y)"
 reading,∗21·151,∗10·28,fidelity-standard,p20_151_1,ex_imp,tacit (T3),"T3-08: (∃φ) : ψ(x, y) .≡ₓ,ᵧ. φ!(x, y) [∗12·11] | (∃φ) . x̂ŷψ(x, y) = x̂ŷφ!(x, y)"
 reading,∗21·16,∗10·11,fidelity-standard,p20_16,ex_imp,tacit (T3),"T3-08: ∗21·12 | (∃φ) : f{x̂ŷψ(x, y)} .≡. f{x̂ŷφ!(x, y)}"

@@ -770,14 +770,15 @@ def build(root, raw):
     follow = cited_by(cites)
     for a, b in also:
         follow[a].add(b)
-    why = {}
+    why, uncited = {}, {}
     for d in AUDITED:                            # what the audits name as printed, where the index has only running text
         for r in table(root, d + "/ROUTE-CLASSES.csv"):
             n = num(r["number"])
             follow[n] |= {num(k) for k in cited_numbers(r["printed_citations"] + " " + r["discharged_by_definition"])}
+            uncited[n] = r["uncited"]
             why[n] = "; ".join(x for x in (r["uncited"] and (r["uncited"] if "not used" in r["uncited"] or r["uncited"].startswith("as in") else "not cited: " + r["uncited"]),
                                           r["exchanges"] and "exchange: " + r["exchanges"], r["emendations"]) if x) or r["reason"]
-    impact = assessment(judged, follow, omitted, E.kind, E.page, why, E.route, order, star)
+    impact = assessment(judged, follow, omitted, E.kind, E.page, why, uncited, E.route, order, star)
     prop = lambda ms: [m for m in sorted(ms, key=order) if E.kind.get(m) == "proposition"]
     fidelity = [[star(n), c["local"], c["inherited"], c["omitted"], c["basis"], c["standard"], c["before"], c["discharge"], kin[n][0], left_out[n][0],
                  " ".join(star(m) for m in sorted(kin[n][1], key=order)) if kin[n][0] not in ("none", "EXACT") else "",

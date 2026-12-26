@@ -164,6 +164,14 @@ class Impact(unittest.TestCase):
         self.assertIn("PARTIAL and unaudited", im.standing("a", {"a": {"p"}}, {"u"}))
         self.assertNotIn("cleared", im.standing("c", {}, set()))
 
+    def test_each_omission_is_a_ground_of_its_own(self):
+        self.assertEqual(im.grounds("∗11·55 ∗13·16"), {"∗11·55", "∗13·16"})
+        self.assertEqual(im.grounds("∗20·21; ∗20·25 for ∗13·183; a change of scope by ∗12·1"), {"∗20·21", "∗20·25", "a change of scope"})
+        self.assertEqual(im.grounds("∗11·23, twice"), {"∗11·23"})
+        self.assertEqual(im.grounds("∗20·3; ∗20·15 (∗20·13)"), {"∗20·3", "∗20·15"})
+        for x in ("citation not used: ∗10·122", "as in ∗20·631", ""):
+            self.assertEqual(im.grounds(x), {"other"})
+
     def test_a_circle_ends(self):
         self.assertEqual(im.behind({"a": {"b"}, "b": {"a"}}, "a"), {"b"})
 
@@ -195,7 +203,7 @@ class Committed(unittest.TestCase):
         """The class of a node is the local one, and an inherited class never replaces it."""
         shown = {n["number"]: n["class_cc126"] for n in self.t["nodes"] if n["class_cc126"]}
         self.assertEqual(shown, {f["number"]: f["local_class"] for f in self.t["fidelity"]})
-        self.assertTrue(all(f["inherited_class"] and f["standard"] == "2.1" and f["basis"] in ("lines", "references", "as in") for f in self.t["fidelity"]))
+        self.assertTrue(all(f["inherited_class"] and f["standard"] in ("2.1", "2.2") and f["basis"] in ("lines", "references", "as in") for f in self.t["fidelity"]))
 
     def test_the_impact_agrees_with_the_audits(self):
         fid = {f["number"]: f for f in self.t["fidelity"]}

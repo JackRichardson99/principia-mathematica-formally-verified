@@ -7,6 +7,7 @@ that its local class were no longer PARTIAL. It does not say that this can be do
 A route inherits PARTIAL as long as one PARTIAL route is left behind it. So it is freed by a set of
 repairs exactly if that set contains every PARTIAL route behind it. All counts rest on that.
 """
+import re
 from collections import Counter, defaultdict
 from fractions import Fraction
 from itertools import combinations
@@ -70,10 +71,25 @@ def standing(route, need, unaudited):
     return "nothing PARTIAL known, unaudited behind it" if unaudited else "nothing PARTIAL and nothing unaudited from ∗14 on"
 
 
+def grounds(text):
+    """What is wanting in a PARTIAL route, from the column "uncited" of its audit, one item for each omission.
+    A citation that is not used, or another ground in words, is "other": no allowance for a reference mends it."""
+    out = set()
+    for part in text.split(";"):
+        if "scope" in part:
+            out.add("a change of scope")
+        elif "not used" in part or part.strip().startswith("as in") or "∗" not in part:
+            out.add("other")
+        else:
+            part = re.split(r"\bfor\b", re.sub(r"\(.*?\)", "", part))[0]      # in brackets: another way to do it
+            out |= {f"∗{m[1]}·{k}" for m in re.finditer(r"∗(\d+)((?:·\d+)+)", part) for k in re.findall(r"\d+", m[2])}
+    return frozenset(out)
+
+
 FIRST = 14          # sections before this one have no classes at all
 
 
-def assessment(judged, g, more, kinds, pages, why, older, order, star):
+def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
     """-> the three tables and the text of IMPACT.md. `g`: number -> what it cites. `more`: number ->
     references that PM say they leave out."""
     local = {n: c["local"] for n, c in judged.items()}
@@ -124,7 +140,22 @@ def assessment(judged, g, more, kinds, pages, why, older, order, star):
             out.append(row([k, ", ".join(star(m) for m in sorted(sets[0], key=order)) + (f" (or one of {len(sets) - 1} other sets)" if len(sets) > 1 else ""), top,
                             sum(n in f for n in lines), sum(n in f for n in refs), sum(n in f and not bl[n] for n in exact), len(f)]))
         out.append("")
-    out += ["## EXACT routes, on lines and on references", "",
+    lacks = {m: grounds(uncited.get(m, "")) for m in partial}
+    wants, wants2 = ({n: frozenset().union(*(lacks[m] for m in s)) for n, s in nd.items()} for nd in (need, need2))
+    part, part2 = shares(wants, exact), shares(wants2, exact)
+    found = sorted({x for s in lacks.values() for x in s}, key=lambda x: (-part[x], -sum(x in s for s in lacks.values()), x))
+    out += ["## The omissions behind it", "",
+            "The same count, by what is wanting and not by route. \"Allowed\" supposes that this one reference might be left out everywhere without making a route PARTIAL. It is a calculation and",
+            "not a proposal: the approved standard allows none of these. The share is reckoned as above, among the omissions.", "",
+            row(["Not cited", "PARTIAL routes that want it", "… and nothing else", "Behind EXACT", "If it alone were allowed: EXACT freed", "Share", "With omitted: behind EXACT", "freed", "share"]), "|---" * 9 + "|"]
+    out += [row([x, sum(x in s for s in lacks.values()), names(m for m in partial if lacks[m] == {x}) or "none", holds(wants, x, exact), alone(wants, x, exact), num(part[x]),
+                 holds(wants2, x, exact), alone(wants2, x, exact), num(part2[x])]) for x in found]
+    out += ["", row(["Allowed together", "EXACT routes freed, printed", "… and with omitted"]), "|---|---|---|"]
+    for k, top, sets in best_sets(wants, exact, 4)[1:]:
+        for x in sets[:3]:
+            out.append(row([", ".join(sorted(x)), top, sum(n in freed(wants2, set(x)) for n in exact)]))
+    out += ["", "\"other\": a citation that the reconstruction does not use. \"a change of scope\": by ∗12·1 or ∗12·11, which PM do not mention at the place.", "",
+            "## EXACT routes, on lines and on references", "",
             "On lines: PM print a demonstration, and it was compared line by line. On references: PM print only a bracket of references, so there were no lines to compare.", "",
             "An unaudited number is never taken as cleared. ∗1 to ∗13 have no classes at all, and nearly every route goes back to them, so even the last row does not say that everything behind a route is sound.", ""]
     order_of = ["PARTIAL behind it", "PARTIAL and unaudited behind it", "nothing PARTIAL known, unaudited behind it", "nothing PARTIAL and nothing unaudited from ∗14 on"]
