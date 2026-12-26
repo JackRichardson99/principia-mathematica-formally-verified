@@ -1,0 +1,146 @@
+"""Which PARTIAL routes matter most to the others (CC-143, priorities of 26 December 2026).
+
+Called by build_graph.py. Nothing is judged here: the classes are those of the audits, and the
+printed citations are followed as in `fidelity.csv`. To "repair" a route means here only to suppose
+that its local class were no longer PARTIAL. It does not say that this can be done.
+
+A route inherits PARTIAL as long as one PARTIAL route is left behind it. So it is freed by a set of
+repairs exactly if that set contains every PARTIAL route behind it. All counts rest on that.
+"""
+from collections import Counter, defaultdict
+from fractions import Fraction
+from itertools import combinations
+
+
+def behind(g, n):
+    """Every number that n goes back to. n itself is left out, even if it lies on a circle."""
+    seen, todo = set(), [n]
+    while todo:
+        for m in g.get(todo.pop(), ()):
+            if m not in seen:
+                seen.add(m)
+                todo.append(m)
+    return seen - {n}
+
+
+def needs(g, local):
+    """route -> the PARTIAL routes behind it, for the routes that have any."""
+    out = {n: frozenset(m for m in behind(g, n) if local.get(m) == "PARTIAL") for n in local}
+    return {n: s for n, s in out.items() if s}
+
+
+def freed(need, repaired):
+    return {n for n, s in need.items() if s <= repaired}
+
+
+def shares(need, count):
+    """Each route in `count` is one point, shared equally by the PARTIAL routes that must all be repaired
+    to free it. That is the Shapley value, so the shares add up to the number of routes."""
+    out = defaultdict(Fraction)
+    for n in count:
+        for m in need.get(n, ()):
+            out[m] += Fraction(1, len(need[n]))
+    return out
+
+
+def best_sets(need, count, most):
+    """For k = 1 … most: the largest number of routes that k repairs can free, and every set that does it."""
+    groups = Counter(need[n] for n in count if n in need)
+    names = sorted({m for s in groups for m in s})
+    bit = {m: 1 << i for i, m in enumerate(names)}
+    masks = [(sum(bit[m] for m in s), c) for s, c in groups.items()]
+    out = []
+    for k in range(1, min(most, len(names)) + 1):
+        top, sets = 0, []
+        for pick in combinations(names, k):
+            have = sum(bit[m] for m in pick)
+            v = sum(c for m, c in masks if m & have == m)
+            if v > top:
+                top, sets = v, []
+            if v == top:
+                sets.append(pick)
+        out.append((k, top, sets))
+    return out
+
+
+def standing(route, need, unaudited):
+    """What may be said of a route's dependencies. An unaudited number never counts as cleared."""
+    if route in need:
+        return "PARTIAL and unaudited behind it" if unaudited else "PARTIAL behind it"
+    return "nothing PARTIAL known, unaudited behind it" if unaudited else "nothing PARTIAL and nothing unaudited from ∗14 on"
+
+
+FIRST = 14          # sections before this one have no classes at all
+
+
+def assessment(judged, g, more, kinds, pages, why, older, order, star):
+    """-> the three tables and the text of IMPACT.md. `g`: number -> what it cites. `more`: number ->
+    references that PM say they leave out."""
+    local = {n: c["local"] for n, c in judged.items()}
+    wide = {n: set(g.get(n, ())) | set(more.get(n, ())) for n in {*g, *more}}
+    need, need2 = needs(g, local), needs(wide, local)
+    exact = [n for n in local if local[n] == "EXACT"]
+    lines, refs = ([n for n in exact if (judged[n]["basis"] == "references") == b] for b in (False, True))
+    names = lambda ms: " ".join(star(m) for m in sorted(ms, key=order))
+    row = lambda xs: "| " + " | ".join(str(x) for x in xs) + " |"
+    unclassed = lambda graph, n: {m for m in behind(graph, n) if m not in local and kinds.get(m) == "proposition" and order(m)[0] >= FIRST}
+    blind, blind2 = ({n: unclassed(h, n) for n in local} for h in (g, wide))
+    partial = [n for n in local if local[n] == "PARTIAL"]
+    share, share2 = shares(need, exact), shares(need2, exact)
+    holds = lambda nd, m, ns: sum(m in nd.get(n, ()) for n in ns)
+    alone = lambda nd, m, ns: sum(nd.get(n) == {m} for n in ns)
+    rank = sorted(partial, key=lambda m: (-share[m], -share2[m], -holds(need, m, local), -holds(need2, m, local), order(m)))
+    num = lambda f: f"{float(f):.2f}"
+    ranked = [[i, star(m), pages.get(m, ""), judged[m]["basis"], why.get(m, ""), names(need.get(m, ())),
+               sum(m in g.get(n, ()) for n in local), holds(need, m, exact), holds(need, m, lines), holds(need, m, refs), holds(need, m, local), alone(need, m, exact), alone(need, m, local), num(share[m]),
+               holds(need2, m, exact), alone(need2, m, exact), num(share2[m])] for i, m in enumerate(rank, 1)]
+    routes = [[star(n), local[n], judged[n]["basis"], names(need.get(n, ())), names(blind[n]), standing(n, need, blind[n]),
+               names(need2.get(n, ())), names(blind2[n]), standing(n, need2, blind2[n])] for n in sorted(local, key=order)]
+    every = {m for n in local for m in blind2[n]} | {m for m in older if m not in local and kinds.get(m) == "proposition"}
+    unaudited = sorted(([star(m), older.get(m, ""), sum(m in blind[n] for n in exact), sum(m in blind[n] for n in local), sum(m in blind[n] and n not in need for n in exact),
+                         sum(m in blind2[n] for n in exact), names(x for x in behind(g, m) if local.get(x) == "PARTIAL")] for m in every), key=lambda r: (-r[2], -r[5], order(r[0][1:].replace("·", "."))))
+    out = ["# What stands on the PARTIAL routes", "",
+           "Generated by `build_graph.py` (`impact.py`); do not edit. Provisional. **Nothing here has been independently verified.**", "",
+           "An EXACT route inherits PARTIAL if its citations go back to a PARTIAL one. \"Repair\" only supposes that a route were no longer PARTIAL. It does not say that this is possible:",
+           "most of them are PARTIAL for an omission in the print, and what can be done about it is for the audits to say. A route is freed only when *every* PARTIAL route behind it is repaired. What it then inherits may still be",
+           "RECONSTRUCTED, and an unaudited number behind it stays unaudited.", "",
+           "Two readings are kept apart. *Printed*: the citations that PM print. *With omitted*: also the references that PM say they leave out, in ∗22.", "",
+           f"## The {len(partial)} PARTIAL routes, ranked", "",
+           "\"Behind\" counts the routes that go back to it; these counts overlap. \"Freed alone\": by this one repair. \"Share\": each EXACT route that inherits PARTIAL is one point, divided equally among the",
+           "PARTIAL routes behind it. So the shares do not overlap, and add up to the number of these routes. The ranking goes by the share.", "",
+           row(["", "Route", "Why it is PARTIAL", "Behind EXACT", "… on lines", "… on references", "Behind any route", "Freed alone, EXACT", "… any", "Share", "With omitted: behind EXACT", "freed alone", "share"]), "|---" * 13 + "|"]
+    for r in ranked:
+        if r[10] or r[14]:
+            out.append(row([r[0], r[1], r[4].replace("|", "/"), r[7], r[8], r[9], r[10], r[11], r[12], r[13], r[14], r[15], r[16]]))
+    idle = [r[1] for r in ranked if not (r[10] or r[14])]
+    out += [row(["", "**all**", "", sum(n in need for n in exact), sum(n in need for n in lines), sum(n in need for n in refs), len(need), "", "", num(sum(share.values())), sum(n in need2 for n in exact), "", num(sum(share2.values()))]), "",
+            f"Nothing that has a class goes back to the other {len(idle)}: {', '.join(idle)}. Repairing one of them changes that route alone.", "",
+            "## The best repairs together", "",
+            "For each number of repairs, the most EXACT routes that can be freed, found by trying every set. The last column but one leaves out those with an unaudited number of ∗14 or later behind them.", ""]
+    for title, nd, bl in (("Printed", need, blind), ("With omitted", need2, blind2)):
+        out += [row([title, "Repair", "EXACT routes freed", "… on lines", "… on references", "… with nothing unaudited behind", f"Freed among all {len(nd)} that inherit PARTIAL"]), "|---" * 7 + "|"]
+        for k, top, sets in best_sets(nd, exact, 6):
+            f = freed(nd, set(sets[0]))
+            out.append(row([k, ", ".join(star(m) for m in sorted(sets[0], key=order)) + (f" (or one of {len(sets) - 1} other sets)" if len(sets) > 1 else ""), top,
+                            sum(n in f for n in lines), sum(n in f for n in refs), sum(n in f and not bl[n] for n in exact), len(f)]))
+        out.append("")
+    out += ["## EXACT routes, on lines and on references", "",
+            "On lines: PM print a demonstration, and it was compared line by line. On references: PM print only a bracket of references, so there were no lines to compare.", "",
+            "An unaudited number is never taken as cleared. ∗1 to ∗13 have no classes at all, and nearly every route goes back to them, so even the last row does not say that everything behind a route is sound.", ""]
+    order_of = ["PARTIAL behind it", "PARTIAL and unaudited behind it", "nothing PARTIAL known, unaudited behind it", "nothing PARTIAL and nothing unaudited from ∗14 on"]
+    for title, col in (("Printed", 5), ("With omitted", 8)):
+        k = Counter((r[2] == "references", r[col]) for r in routes if r[1] == "EXACT")
+        out += [row([title, "On lines", "On references", "All"]), "|---|---|---|---|"]
+        out += [row([w, k[False, w], k[True, w], k[False, w] + k[True, w]]) for w in order_of]
+        out += [row(["**all**", len(lines), len(refs), len(exact)]), ""]
+    out += ["## Unaudited numbers", "",
+            f"{len(unaudited)} numbers of ∗14 or later have no class. What they would get is not known: none counts as EXACT, and none as PARTIAL.", "",
+            row(["Number", "Older word", "Behind EXACT, printed", "… that has nothing PARTIAL behind it", "Behind EXACT, with omitted", "PARTIAL behind the number itself"]), "|---|---|---|---|---|---|"]
+    out += [row([r[0], r[1] or "none", r[2], r[4], r[5], r[6] or "none"]) for r in unaudited if r[2] or r[5]]
+    rest = [r[0] for r in unaudited if not (r[2] or r[5])]
+    out += ["", "No EXACT route goes back to: " + (", ".join(rest) or "none") + ".", ""]
+    heads = (["rank", "number", "page", "basis", "why_partial", "partial_behind_it", "cited_directly_by", "behind_exact", "behind_exact_on_lines", "behind_exact_on_references", "behind_any", "exact_freed_alone",
+              "any_freed_alone", "share", "behind_exact_with_omitted", "exact_freed_alone_with_omitted", "share_with_omitted"],
+             ["number", "local_class", "basis", "partial_behind_it", "unaudited_behind_it", "standing", "partial_behind_it_with_omitted", "unaudited_behind_it_with_omitted", "standing_with_omitted"],
+             ["number", "older_word", "behind_exact", "behind_any", "behind_exact_with_nothing_partial", "behind_exact_with_omitted", "partial_behind_the_number"])
+    return {"impact-partial.csv": (heads[0], ranked), "impact-routes.csv": (heads[1], routes), "impact-unaudited.csv": (heads[2], unaudited)}, "\n".join(out)

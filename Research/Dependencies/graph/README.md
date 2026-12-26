@@ -33,6 +33,11 @@ Audit and index differ at four numbers. At ∗20·631 the audit follows ∗20·1
 "similar proof", and only the audit takes ∗22·39 for its model. At ∗21·633 PM refer to ∗20·633, which is RECONSTRUCTED: the index follows it, and the audit
 does not. None of these touches a local class.
 
+**What a repair would change: `IMPACT.md`,** with `impact-partial.csv` (the 29 PARTIAL routes, ranked), `impact-routes.csv` (what stands behind each of the 199) and
+`impact-unaudited.csv`. Three rules hold there. A route is freed only when every PARTIAL route behind it is repaired; so overlaps are never counted twice. An unaudited number is
+never taken as cleared, and is never added to the PARTIAL ones: `standing` says which of the two stands behind a route. EXACT routes compared on printed lines and EXACT routes that
+have references alone are counted apart. The figures there agree with the inherited classes of the audits at every route.
+
 **A citation that a definition makes empty** has a status of its own in `citation-status.csv`, "discharged by definition (T2)". It is not counted as a use. If a Lean proof
 names the number all the same, the status says that too.
 
@@ -83,6 +88,7 @@ names the number all the same, the status says that too.
 | `build_graph.py` | builds the tables below, and runs the checks of §5 |
 | `nodes.csv`, `edges.csv`, `declarations.csv`, `citation-status.csv` | the graph |
 | `fidelity.csv` | local and inherited class of each audited route |
+| `impact.py`, `IMPACT.md`, `impact-*.csv` | what stands on the PARTIAL routes and on the unaudited numbers |
 | `restricted-star9.csv` | one row for each of the 130 verdicts of CC-134, with the printed route followed twice, and what PR #203 adds: `HistX`, `Hist911` and a lower bound for the repetitions of ∗9 |
 | `citation-crosscheck.csv` | where the hand-made citation tables differ from the transcription |
 | `GRAPH.md` | figures |

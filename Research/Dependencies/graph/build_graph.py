@@ -22,6 +22,8 @@ import argparse, csv, glob, io, re, sys
 from collections import Counter, defaultdict, deque
 from pathlib import Path
 
+from impact import assessment
+
 HERE = Path(__file__).resolve().parent
 SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22]
 
@@ -761,12 +763,27 @@ def build(root, raw):
     also = [(r["entry"], r["citation"]) for r in cites if r["place"] == "prose" and judged.get(r["entry"], {}).get("basis") == "as in"] + MISPRINTED
     kin = inheritance(cites, local, also)
     left_out = inheritance(cites, local, also + [(num(e[1]), num(e[2])) for e in edges if e[0] == "reading" and e[6].startswith("left out")])
+    omitted = defaultdict(set)
+    for e in edges:
+        if e[0] == "reading" and e[6].startswith("left out"):
+            omitted[num(e[1])].add(num(e[2]))
+    follow = cited_by(cites)
+    for a, b in also:
+        follow[a].add(b)
+    why = {}
+    for d in AUDITED:                            # what the audits name as printed, where the index has only running text
+        for r in table(root, d + "/ROUTE-CLASSES.csv"):
+            n = num(r["number"])
+            follow[n] |= {num(k) for k in cited_numbers(r["printed_citations"] + " " + r["discharged_by_definition"])}
+            why[n] = "; ".join(x for x in (r["uncited"] and (r["uncited"] if "not used" in r["uncited"] or r["uncited"].startswith("as in") else "not cited: " + r["uncited"]),
+                                          r["exchanges"] and "exchange: " + r["exchanges"], r["emendations"]) if x) or r["reason"]
+    impact = assessment(judged, follow, omitted, E.kind, E.page, why, E.route, order, star)
     prop = lambda ms: [m for m in sorted(ms, key=order) if E.kind.get(m) == "proposition"]
     fidelity = [[star(n), c["local"], c["inherited"], c["omitted"], c["basis"], c["standard"], c["before"], c["discharge"], kin[n][0], left_out[n][0],
                  " ".join(star(m) for m in sorted(kin[n][1], key=order)) if kin[n][0] not in ("none", "EXACT") else "",
                  " ".join(star(m) for m in prop(kin[n][2]) if order(m)[0] >= 14), sum(order(m)[0] < 14 for m in prop(kin[n][2]))]
                 for n, c in sorted(judged.items(), key=lambda x: order(x[0]))]
-    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity
+    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact
 
 
 # ---------------------------------------------------------------- checks
@@ -961,7 +978,7 @@ def main():
     p.add_argument("--out", type=Path, default=HERE)
     p.add_argument("--check", action="store_true")
     a = p.parse_args()
-    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity = build(a.root, a.raw)
+    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact = build(a.root, a.raw)
     checked = check_axioms(a.root, L, ax)
     files = {
         "nodes.csv": text(["number", "section", "kind", "page", "route_older_wording", "class_cc126", "lean_results", "printed_route_results", "calculi", "calculus_classes"], nodes),
@@ -975,6 +992,8 @@ def main():
                                       "in_HistX", "in_Hist911", "repetitions_of_9_at_least"], strong),
         "citation-crosscheck.csv": text(["number", "table", "only_in_table", "only_in_transcription"], cross_check(a.root)),
     }
+    files.update({f: text(*t) for f, t in impact[0].items()})
+    files["IMPACT.md"] = impact[1]
     files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached, fidelity)
     print(f"{checked} axiom reports recomputed, all as recorded")
     print("calculi outside the classification (metatheory only):", " ".join(unknown))
