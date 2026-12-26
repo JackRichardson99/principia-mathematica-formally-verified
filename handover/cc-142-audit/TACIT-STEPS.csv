@@ -1,0 +1,26 @@
+number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,where,asked_by
+∗22·32,Prop,x ∈ −β .≡. x ∼∈ β,x ∈ α . x ∈ −β .≡. x ∈ α . x ∼∈ β,T3-06,∗10·11·27,under1,p22_32,ours: x is free in PM and bound in Lean
+∗22·351,1,x ∈ −α .≡. x ∼∈ α,∼{x ∈ −α .≡. x ∈ α},T3-06,∗10·11·27,under1,p22_351,ours: x is free in PM and bound in Lean
+∗22·39,(1),x ∈ ẑ(φz) .≡. φx ; x ∈ ẑ(ψz) .≡. ψx,x ∈ ẑ(φz) ∩ ẑ(ψz) .≡. φx . ψx,T3-06 T3-06,∗10·11·27,under2 sm_trans,p22_39,ours: x is free in PM and bound in Lean
+∗22·39,Prop,"(1), for any x: x ∈ ẑ(φz) ∩ ẑ(ψz) .≡. φx . ψx","the same with ≡ₓ, which is the right side of ∗20·33",T3-01,∗10·11,under2,p22_39,PM
+∗22·391,(1),"as ∗22·39, with ∨","as ∗22·39, with ∨",T3-06 T3-06,∗10·11·27,under2 sm_trans,p22_391,ours: x is free in PM and bound in Lean
+∗22·391,Prop,"(1), for any x",(1) with ≡ₓ,T3-01,∗10·11,under2,p22_391,PM
+∗22·392,(1),"as ∗22·39, with ∼","as ∗22·39, with ∼",T3-06 T3-06,∗10·11·27,under1 sm_trans,p22_392,ours: x is free in PM and bound in Lean
+∗22·392,Prop,"(1), for any x",(1) with ≡ₓ,T3-01,∗10·11,under1,p22_392,PM
+∗22·43,Prop,x ∈ α . x ∈ β .⊃ₓ. x ∈ α,x ∈ α ∩ β .⊃ₓ. x ∈ α,T3-07,∗10·11·271,n10_413,p22_43,PM
+∗22·45,Prop,x ∈ β ∩ γ .≡. x ∈ β . x ∈ γ,the same turned round,T3-10,∗10·32,sm_symm,p22_45,ours: x is free in PM and bound in Lean
+∗22·5,(1),x ∈ α ∩ α .≡. x ∈ α . x ∈ α,x ∈ α ∩ α .≡. x ∈ α,T3-06,∗10·11·27,under1,p22_5a p22_5,ours: x is free in PM and bound in Lean
+∗22·51,Prop,"∗22·33 twice, for any x",x ∈ α ∩ β .≡. x ∈ β ∩ α,T3-06,∗10·11·27,under2,p22_51,ours: x is free in PM and bound in Lean
+∗22·52,Prop,"∗22·33 four times, for any x",x ∈ (α ∩ β) ∩ γ .≡. x ∈ α ∩ (β ∩ γ),T3-06,∗10·11·27,under2,p22_52,ours: x is free in PM and bound in Lean
+∗22·551,Prop,x ∈ α .∨. x ∈ γ :≡ₓ: x ∈ β .∨. x ∈ γ [∗10·411],x ∈ α ∪ γ .≡ₓ. x ∈ β ∪ γ,T3-06,∗10·11·27,lines_imp,p22_551,PM
+∗22·58,Prop,"x ∈ α .⊃. x ∈ α ∪ β, for any x","x ∈ α .⊃ₓ. x ∈ α ∪ β, which is α ⊂ α ∪ β",T3-01,∗10·11,lines,p22_58,PM
+∗22·59,Prop,x ∈ α ∪ β .≡: x ∈ α .∨. x ∈ β,the same turned round,T3-10,∗10·32,sm_symm,p22_59,ours: x is free in PM and bound in Lean
+∗22·62,2,"(1), for any x: x ∈ α .⊃. x ∈ β :≡: x ∈ α ∪ β .≡. x ∈ β","the same for all x, which is the hypothesis of ∗10·271",T3-01,∗10·11,lines,p22_62,PM
+∗22·621,2,"(1), for any x","the same for all x, as in ∗22·62",T3-01,∗10·11,lines,p22_621,PM
+∗22·632,Prop,α ∩ β = α,α = α ∩ β,T3-10,∗10·32,eq_turn sm_symm,p22_632,PM
+∗22·633,Prop,α ∩ β = α,α = α ∩ β,T3-10,∗10·32,eq_turn sm_symm,p22_633,PM
+∗22·811,Prop,−(−β) = β,β = −(−β),T3-10,∗10·32,eq_turn sm_symm,p22_811,PM
+∗22·85,Prop,−(α ∩ β) = −α ∪ −β,−α ∪ −β = −(α ∩ β),T3-10,∗10·32,eq_turn sm_symm,p22_85,PM
+∗22·87,Prop,−(−α ∩ −β) = α ∪ β,α ∪ β = −(−α ∩ −β),T3-10,∗10·32,eq_turn sm_symm,p22_87,PM
+∗22·92,Prop,α ∪ β = β,β = α ∪ β,T3-10,∗10·32,eq_turn sm_symm,p22_92,PM
+∗22·93,1 to 4,"each printed line, for any x","the next, for any x",T3-01 T3-06,∗10·11 ∗10·11·27,lines,p22_93,ours: x is free in PM and bound in Lean
