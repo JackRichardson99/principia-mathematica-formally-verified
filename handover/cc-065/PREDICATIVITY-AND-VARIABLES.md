@@ -38,7 +38,8 @@ function. Everything else is the same.
 | With reducibility at all arities, strict and order readings have the same theorems | `strict_with_reducibility` |
 | The literal reading *is* the order reading with reducibility at all arities | `literal_is_reducibility` |
 
-So the choice matters exactly where reducibility is absent. Read literally, the
+So the choice makes no difference where reducibility is assumed at *every* number of
+arguments. For ∗12·1 and ∗12·11 alone, which PM assume, that is not shown. Read literally, the
 definition on p. 172 already contains ∗12·1 and ∗12·11: "f x̂" is a matrix whatever
 the order of f. That is an observation about `LitComp`. It is a reason to doubt
 the literal reading, not evidence that PM's axiom is redundant.

@@ -28,14 +28,23 @@ All concern our calculi, not PM's own system.
    not conservative over M2.
 6. **Comprehension and reducibility are independent of each other.**
 7. **Matrix or order?** Neither reading of "predicative" includes the other. With
-   reducibility the strict matrix reading and the order reading agree. The literal
-   matrix reading already *contains* reducibility.
+   reducibility **at every number of arguments** the strict matrix reading and the order
+   reading prove the same theorems (well-formed context, names enough of every type).
+   This is not shown for ∗12·1 and ∗12·11 alone, which is what PM assume: on p. 174 they
+   decline the axiom for three or more variables. Under the same conditions the
+   literal matrix reading already *contains* reducibility at every number of arguments.
 8. **∗10·121** is right for types without orders. Its failure comes from orders, not
    from exact matching; cumulative typing makes it worse.
 9. **`XTrace` = `GTrace`?** Still open, now reduced to one scheme.
 
 ## Corrections
 
+- **26 December 2026, after review by Codex.** Result 7, decision 1, question 16 of
+  `OPEN-MATHEMATICAL-QUESTIONS.md` and `PREDICATIVITY-AND-VARIABLES.md` said "with
+  reducibility" without the number of arguments. They now say that every number is
+  meant. No theorem is changed. (PR #185 proves, for its
+  historical calculus with these axioms at expressions, that with ∗12·1 and ∗12·11
+  alone the two readings part at three arguments.)
 - **PM says which account of types it uses.** The Preface (p. viii) calls ∗12's
   account "stricter" and the one "assumed throughout the rest of the book". Our
   calculus follows the Introduction on "predicative". This was not noticed before.
@@ -117,7 +126,9 @@ removed or weakened.
 ## Decisions for Jack and Codex
 
 1. **Does ∗12's account replace the order reading?** The Preface favours it. With
-   reducibility the strict matrix reading proves the same theorems; without it, less.
+   reducibility at every number of arguments the strict matrix reading proves the same
+   theorems; without reducibility, less. With PM's ∗12·1 and ∗12·11 only, agreement is
+   not shown here.
 2. **Should the fragment with predicative binders become the historical baseline**,
    and M3 its extension?
 3. **Is ∗12·11 meant for function letters or for all expressions?**
