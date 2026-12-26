@@ -82,6 +82,8 @@ def main():
             bad.append(n + ": class or version")
         if c in ("EXACT", "EXACT-ANALOGUE") and (r["emendations"] or r["uncited"]):
             bad.append(n + ": %s with an emendation or an uncited need" % c)
+        if c == "PARTIAL" and not r["uncited"]:
+            bad.append(n + ": PARTIAL, and no ground in the column uncited")
         if c == "EXACT" and r["exchanges"] or bool(r["exchanges"]) != (n in forced):
             bad.append(n + ": exchanges")
         if c != "PARTIAL" and ("T3" in r["tacit_steps"]) != (n in with_steps):
