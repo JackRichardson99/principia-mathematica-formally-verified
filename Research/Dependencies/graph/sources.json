@@ -51,6 +51,10 @@
     {
       "commit": "e1eb9dbf213c855eb74cf9f994c8a47ba8ea55a7",
       "what": "PR #201 on #198, the routes of ∗22 under the approved standard"
+    },
+    {
+      "commit": "a9a6f42d5e5de82d39f75ecd644665fe8976c4bc",
+      "what": "PR #211 on #201, ∗23, the calculus of relations (CC-159 to CC-167)"
     }
   ]
 }

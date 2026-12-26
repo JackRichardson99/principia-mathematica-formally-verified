@@ -26,7 +26,7 @@ from impact import assessment
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -281,6 +281,7 @@ class Entries:
         self.star14(root)
         self.star20_21(root)
         self.star22(root)
+        self.star23(root)
         if self.missing:
             sys.exit("named in a table, not declared in Lean:\n  " + "\n  ".join(self.missing))
 
@@ -429,6 +430,19 @@ class Entries:
                     self.add(n, "M3." + t, role, "Research.M3")
 
 
+    def star23(self, root):
+        """∗23 (PR #211). PM print no demonstration there and no reference: `model` is the proposition of ∗22 that
+        the general analogy of p. 226 points to. The proofs come with the audit."""
+        self.model = {}
+        for r in table(root, STAR23 + "/STAR-23-INVENTORY.csv"):
+            n = num(r["number"])
+            self.entry(n, r["kind"], r["page"])
+            self.model[n] = num(r["model"])
+            if r["kind"] == "definition":
+                for t in r["lean"].split():
+                    self.add(n, "M3." + t, "definition", "Research.M3")
+
+
 def cited_numbers(text):
     return [f"∗{m[1]}·{k}" for m in re.finditer(r"∗(\d+)((?:·\d+)+)", text) for k in re.findall(r"\d+", m[2])]
 
@@ -446,11 +460,14 @@ def readings(root):
                     yield ("reading", r["number"], k, d.split("/")[1], "", "", "used, not cited", r["uncited"])
         for r in table(root, f"{d}/TACIT-STEPS.csv"):
             how = "tacit (T3)" if r.get("asked_by", "PM") == "PM" else "in Lean only, not a step of PM"
-            for k in cited_numbers(r["pm_rule"]):
-                yield ("reading", r["number"], k, d.split("/")[1], r.get("where") or r["lean_theorem"], r["lean_lemma"], how, f"{r['rules']}: {r['printed_before']} | {r['printed_after']}")
+            for k in cited_numbers(r.get("pm_rule") or r["pm_rule_two_variables"]):
+                yield ("reading", r["number"], k, d.split("/")[1], r.get("where") or r["lean_theorem"], r["lean_lemma"], how, f"{r['rules']}: {r.get('printed_before') or r['before']} | {r.get('printed_after') or r['after']}")
         if (root / d / "T4-STEPS.csv").exists():
             for r in table(root, f"{d}/T4-STEPS.csv"):
                 how = "left out, as PM announce (T4.1)" if "T4.1" in r["kind"] else "left out, as PM announce (T4)"
+                if "page" not in r:             # ∗23: the authority is that of the model, carried over
+                    r["page"] = re.search(r"\(.*?p{1,2}\. (\d[\d–; ]*)", r["authority"])[1].strip() + ", 226"
+                    r["scope"] = "∗23, by the general analogy of p. 226"
                 for k in cited_numbers(r["derivation"]):
                     yield ("reading", r["number"], k, d.split("/")[1], "", r["lean_lemma"], how, f"p. {r['page']}: {r['authority']} | scope: {r['scope']}")
         if (root / d / "EXCHANGES.csv").exists():
@@ -489,7 +506,8 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167"]
+STAR23 = "handover/cc-167"
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
 RESTRICTED = "handover/cc-135/STAR-9-10-11-DEPENDENCIES.csv"
 CALCULI_9 = "handover/cc-135-2/STAR-9-10-11-CALCULI.csv"      # PR #203: the same propositions in four calculi
@@ -762,6 +780,8 @@ def build(root, raw):
     local = {n: c["local"] for n, c in judged.items()}
     # "Proof as in ∗n" is running text in the index, and two citations are misprinted in the transcription
     also = [(r["entry"], r["citation"]) for r in cites if r["place"] == "prose" and judged.get(r["entry"], {}).get("basis") == "as in"] + MISPRINTED
+    edges += [("printed", star(n), star(m), "general analogy", "", "", "p. 226", "PM print no reference: the proofs are \"precisely analogous\" to those of ∗22") for n, m in E.model.items()]
+    also += list(E.model.items())                # ∗23 has no reference of its own (p. 226)
     kin = inheritance(cites, local, also)
     left_out = inheritance(cites, local, also + [(num(e[1]), num(e[2])) for e in edges if e[0] == "reading" and e[6].startswith("left out")])
     omitted = defaultdict(set)

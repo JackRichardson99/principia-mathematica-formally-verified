@@ -55,18 +55,18 @@ Each route that inherits PARTIAL belongs to exactly one set, so these counts do 
 
 | The set | Size | EXACT routes | … on lines | … on references | Any routes |
 |---|---|---|---|---|---|
-| ∗20·13 ∗20·14 | 2 | 36 | 14 | 22 | 49 |
+| ∗20·13 ∗20·14 | 2 | 36 | 14 | 22 | 75 |
 | ∗20·14 ∗21·13 ∗21·14 | 3 | 11 | 0 | 11 | 16 |
 | ∗14·202 | 1 | 8 | 6 | 2 | 12 |
-| ∗20·13 ∗20·14 ∗20·4 | 3 | 4 | 0 | 4 | 4 |
-| ∗20·13 ∗20·14 ∗22·43 | 3 | 2 | 2 | 0 | 2 |
-| ∗22·43 | 1 | 1 | 0 | 1 | 1 |
-| ∗20·13 ∗20·14 ∗22·48 | 3 | 1 | 1 | 0 | 1 |
-| ∗20·13 ∗20·14 ∗22·94 | 3 | 1 | 1 | 0 | 1 |
+| ∗20·13 ∗20·14 ∗20·4 | 3 | 4 | 0 | 4 | 7 |
+| ∗20·13 ∗20·14 ∗22·43 | 3 | 2 | 2 | 0 | 4 |
+| ∗22·43 | 1 | 1 | 0 | 1 | 3 |
+| ∗20·13 ∗20·14 ∗22·94 | 3 | 1 | 1 | 0 | 3 |
+| ∗20·13 ∗20·14 ∗22·48 | 3 | 1 | 1 | 0 | 2 |
 | ∗20·14 ∗21·13 ∗21·14 ∗21·4 | 4 | 1 | 0 | 1 | 1 |
-| **all** |  | 65 | 24 | 41 | 87 |
+| **all** |  | 65 | 24 | 41 | 123 |
 
-5 more sets stand behind routes of other classes only (`sensitivity-sets.csv`).
+11 more sets stand behind routes of other classes only (`sensitivity-sets.csv`).
 
 ## Gates
 
