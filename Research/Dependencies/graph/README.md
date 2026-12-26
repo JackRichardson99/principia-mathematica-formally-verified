@@ -38,6 +38,10 @@ does not. None of these touches a local class.
 never taken as cleared, and is never added to the PARTIAL ones: `standing` says which of the two stands behind a route. EXACT routes compared on printed lines and EXACT routes that
 have references alone are counted apart. The page also counts by omission: which uncited reference is behind the inherited PARTIAL classes. The figures there agree with the inherited classes of the audits at every route.
 
+**How the figures come about: `SENSITIVITY.md`** (CC-150), with `sensitivity-*.csv`. It tells apart direct and transitive dependence, overlaps, and the sets that are jointly necessary, and
+names the single citations and classes on which most hangs. "Necessary" is about the inherited class there. Whether a *proposition* needs the PARTIAL number is another question: the table of pairs says
+for each whether some Lean proof does without it. No class is changed by any of this.
+
 **A citation that a definition makes empty** has a status of its own in `citation-status.csv`, "discharged by definition (T2)". It is not counted as a use. If a Lean proof
 names the number all the same, the status says that too.
 
@@ -89,6 +93,7 @@ names the number all the same, the status says that too.
 | `nodes.csv`, `edges.csv`, `declarations.csv`, `citation-status.csv` | the graph |
 | `fidelity.csv` | local and inherited class of each audited route |
 | `impact.py`, `IMPACT.md`, `impact-*.csv` | what stands on the PARTIAL routes and on the unaudited numbers |
+| `sensitivity.py`, `SENSITIVITY.md`, `sensitivity-*.csv` | direct, transitive, overlapping and jointly necessary dependence on the PARTIAL routes |
 | `restricted-star9.csv` | one row for each of the 130 verdicts of CC-134, with the printed route followed twice, and what PR #203 adds: `HistX`, `Hist911` and a lower bound for the repetitions of ∗9 |
 | `citation-crosscheck.csv` | where the hand-made citation tables differ from the transcription |
 | `GRAPH.md` | figures |
