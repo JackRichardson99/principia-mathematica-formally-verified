@@ -1,7 +1,7 @@
 name: Dependency graph
 on:
   push:
-    paths: ["Research/Dependencies/graph/**", "Tests/test_dependency_graph.py", "handover/cc-145/**", "scripts/round_inventory.py", ".github/workflows/dependency-graph.yml"]
+    paths: ["Research/Dependencies/graph/**", "Tests/test_dependency_graph.py", "handover/cc-145*/**", "scripts/round_inventory.py", ".github/workflows/dependency-graph.yml"]
   workflow_dispatch:
 permissions:
   contents: read

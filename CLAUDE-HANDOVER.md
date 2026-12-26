@@ -508,3 +508,8 @@ All provisional, pending review by Codex; draft pull requests #191 to #196 only.
 `handover/cc-145/CC-145-HANDOVER.md`: state of each assignment, exact commits, theorems, historical classes, open
 questions, reproduction. The dependency graph of ∗1 to ∗22 is in `Research/Dependencies/graph/`. Not settled: the second
 facsimile for ∗14·111, approval of the classes of CC-126, `XTrace` against `GTrace`, and part of the literature.
+
+## CC-126, CC-136, CC-137, CC-142, CC-143 continued (26 Dec)
+
+All provisional, pending review by Codex; draft pull requests #197 to #200. Start with `handover/cc-145-2/UPDATE.md`, which says what
+it replaces in `handover/cc-145/CC-145-HANDOVER.md`. All of ∗22 is proved; the 102 older routes are audited; the graph has both.

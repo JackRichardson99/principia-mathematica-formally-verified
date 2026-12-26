@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """CC-145: inventories of the draft pull requests of CC-125 to CC-143, read from their commits.
 
-Writes, in handover/cc-145:
+Writes, in handover/cc-145 (#191 to #196) and handover/cc-145-2 (#197 to #200):
   CHANGED-FILES.csv       every file that each pull request changes against the one below it
-  THEOREMS.csv            every theorem that is new in CC-125 to CC-142, with its axioms as recorded
+  THEOREMS.csv            every theorem that is new in these pull requests, with its axioms as recorded
   HISTORICAL-CLASSES.csv  every route that has a class of CC-126
 Nothing is judged here: the records of each pull request are copied, with the commit they come from.
 `--check` writes nothing and fails if a file differs. The commits must have been fetched.
@@ -12,15 +12,19 @@ import csv, io, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "handover" / "cc-145"
 # pull request, head, the commit below it, its record of theorems, its table of classes
-ROUND = [
+ROUNDS = {"cc-145": [
     (191, "0a7ae8afaef1cad0b0c681e264337bbbff8962fd", "4218bf56", None, None),
     (192, "ad5fc30f52b0f3c40cc0beac605fefbc499ed37e", "dac647e7", "cc-137", None),
     (193, "af09d9c079e39c804a50840a14bc42c939bdb2fd", "63ee72f0", "cc-126", "ROUTE-CLASSES.csv"),
     (194, "8e4cf743887f933276c394516aa63b1be15f7676", "803c2970", None, None),        # the graph; the handover is a later commit
     (195, "a74fe8680866942cef2ad82b946590a359e08d3b", "63ee72f0", "cc-142", "STAR-22-ROUTES.csv"),
-    (196, "da0372d9faa7e0805d0a9147eb4dad05983b2f09", "dac647e7", "cc-135", None)]
+    (196, "da0372d9faa7e0805d0a9147eb4dad05983b2f09", "dac647e7", "cc-135", None)],
+    "cc-145-2": [
+    (197, "0bbd9a595cff8cbcc830683e25d4d1621246bbe6", "da0372d9", "cc-137-prefix", None),
+    (198, "7678bde8c97e9cd4073fac6930cef4fd688227b9", "a74fe868", "cc-142-rest", "STAR-22-REST-ROUTES.csv"),
+    (199, "19e32d3e3b9d2b46dfac028ae3ada6e13b6c15b5", "cef4f106", None, None),              # the graph; the handover is a later commit
+    (200, "86469d50fbc70d8a8f6d922d61746a3a6a29baf8", "af09d9c0", "audit-186", "ROUTE-CLASSES.csv")]}
 
 
 def git(*a):
@@ -31,9 +35,9 @@ def read(commit, path):
     return list(csv.DictReader(io.StringIO(git("show", f"{commit}:{path}").lstrip("\ufeff"))))
 
 
-def main():
+def inventory(out, prs):
     files, theorems, classes = [], [], []
-    for pr, head, below, record, table in ROUND:
+    for pr, head, below, record, table in prs:
         c = head[:7]
         kind = dict(x.split("\t")[::-1] for x in git("-c", "core.quotepath=off", "diff", "--name-status", "--no-renames", below, head).splitlines())
         for line in git("-c", "core.quotepath=off", "diff", "--numstat", "--no-renames", below, head).splitlines():
@@ -45,7 +49,7 @@ def main():
         if table:
             for r in read(head, f"handover/{record}/{table}"):
                 classes.append([r["number"], r["page"], r["class"], r["basis"], r["class_before"], r["emendations"], r["uncited"], r["inherits"],
-                                r["lean_route"], r["lean_other_proof"], r["reason"], f"#{pr}", c])
+                                r["lean_route"], r.get("lean_other_proof", r.get("lean_older_route")), r["reason"], f"#{pr}", c])
     tables = {
         "CHANGED-FILES.csv": (["pull_request", "commit", "against", "change", "added", "removed", "path"], files),
         "THEOREMS.csv": (["pull_request", "commit", "assignment", "declaration", "file", "axioms"], theorems),
@@ -57,10 +61,15 @@ def main():
         w = csv.writer(b, lineterminator="\n")
         w.writerows([head, *rows])
         if "--check" not in sys.argv:
-            (OUT / name).write_text(b.getvalue(), encoding="utf8")
-        elif not (OUT / name).exists() or (OUT / name).read_text(encoding="utf8") != b.getvalue():
-            bad.append(name)
-        print(f"{name}: {len(rows)} rows")
+            (out / name).write_text(b.getvalue(), encoding="utf8")
+        elif not (out / name).exists() or (out / name).read_text(encoding="utf8") != b.getvalue():
+            bad.append(f"{out.name}/{name}")
+        print(f"{out.name}/{name}: {len(rows)} rows")
+    return bad
+
+
+def main():
+    bad = [b for d, prs in ROUNDS.items() for b in inventory(ROOT / "handover" / d, prs)]
     if bad:
         sys.exit(f"differ from the commits: {', '.join(bad)}")
 

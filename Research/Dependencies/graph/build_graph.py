@@ -274,6 +274,7 @@ class Entries:
         self.star9(root)
         self.star10_11(root)
         self.star12_13(root)
+        self.audited(root)
         self.star14(root)
         self.star20_21(root)
         self.star22(root)
@@ -367,6 +368,17 @@ class Entries:
                 for n in ns.split():
                     self.add(n, "M3." + t, role, "Research.M3")
 
+    def audited(self, root):
+        """The audit of the older routes. Read before the older tables, so that a proof which it found
+        not to be the printed one is no longer called a printed route."""
+        for r in table(root, AUDIT):
+            n = num(r["number"])
+            self.fidelity[n] = r["class"]
+            for col, role in (("lean_route", "printed route"), ("lean_older_route", "proof")):
+                for t in re.split(r"[;\s]+", r[col]):
+                    if t:
+                        self.add(n, "M3." + t, role, "Research.M3")
+
     def star14(self, root):
         self.entry("14.01", "definition", "184")
         for r in table(root, "handover/cc-090/STAR-14-INVENTORY.csv"):
@@ -401,14 +413,15 @@ class Entries:
                             self.add(n, "M3." + t, "definition" if d else role, "Research.M3")
 
     def star22(self, root):
-        """The pilot. All numbers of ∗22 are entries; only the first have Lean results."""
+        """All of ∗22: the inventory and the pilot (PR #195), then the rest (PR #198)."""
         for r in table(root, "handover/cc-142/STAR-22-INVENTORY.csv"):
             n = num(r["number"])
             self.entry(n, r["kind"], r["page"])
             if r["kind"] == "definition":
                 for t in r["lean"].split():
                     self.add(n, "M3." + t, "definition", "Research.M3")
-        for r in table(root, "handover/cc-142/STAR-22-ROUTES.csv"):
+        self.add("22.71", "M3.cup3", "definition", "Research.M3")     # the inventory is older than its definition
+        for r in table(root, "handover/cc-142/STAR-22-ROUTES.csv") + table(root, REST22):
             n = num(r["number"])
             self.fidelity[n] = r["class"]
             for col, role in (("lean_route", "printed route"), ("lean_other_proof", "proof")):
@@ -416,19 +429,40 @@ class Entries:
                     self.add(n, "M3." + t, role, "Research.M3")
 
 
+def cited_numbers(text):
+    return [f"∗{m[1]}·{k}" for m in re.finditer(r"∗(\d+)((?:·\d+)+)", text) for k in re.findall(r"\d+", m[2])]
+
+
 def readings(root):
-    """What the hand-made tables say a printed proof uses without citing it: our reading."""
+    """What the hand-made tables say a printed proof uses without citing it: our reading.
+    For ∗22·54 on, PR #198 has tested the forecasts of the inventory in Lean, and takes their place."""
+    for r in table(root, AUDIT):
+        # "citation not used" and "as in ∗n" in this column are not uses
+        if not re.match(r"citations? not used|as in ", r["uncited"]):
+            for k in cited_numbers(r["uncited"]):
+                yield ("reading", r["number"], k, "audit-186", "", "", "used, not cited", r["uncited"])
+    rest = table(root, REST22)
+    how = {"T3": "tacit: carried through a quantifier", "T4": "left out, as PM announce"}
+    for r in rest:
+        steps = [("used, not cited", re.sub(r"for the printed \S+", "", r["uncited"]), r["uncited"])]
+        steps += [(how[s[:2]], s, s) for s in r["tacit_steps"].split("; ") if s[:2] in how]
+        for word, text, note in steps:
+            for k in cited_numbers(text):
+                yield ("reading", r["number"], k, "cc-142-rest", "", "", word, note)
+    later = {r["number"] for r in rest}
     for path, col, how in (("handover/cc-126/ROUTE-CLASSES.csv", "uncited", "used, not cited"),
                            ("handover/cc-142/STAR-22-INVENTORY.csv", "used_not_cited", "used, not cited"),
                            ("handover/cc-142/STAR-22-INVENTORY.csv", "omitted_but_announced", "left out, as PM announce")):
         for r in table(root, path):
-            for m in re.finditer(r"∗(\d+)((?:·\d+)+)", r[col]):
-                for k in re.findall(r"\d+", m[2]):
-                    yield ("reading", r["number"], f"∗{m[1]}·{k}", path.split("/")[1], "", "", how, r[col])
+            if r["number"] not in later:
+                for k in cited_numbers(r[col]):
+                    yield ("reading", r["number"], k, path.split("/")[1], "", "", how, r[col])
 
 
 # What the restricted calculus of CC-129 does not prove. The table of CC-134 says it; the
 # statement of the Lean theorem it names must say the same.
+AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
+REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 RESTRICTED = "handover/cc-135/STAR-9-10-11-DEPENDENCIES.csv"
 VERDICTS = {  # words of the table -> (verdict, what the statement must mention, what it must not)
     "no": ("in Hist", {"Hist"}, {"Not", "Stage", "HistX"}),
@@ -635,8 +669,11 @@ def build(root, raw):
 def check_axioms(root, L, ax):
     """Every record in handover/*/VERIFIED-DECLARATIONS.csv that names a file."""
     n, bad = 0, []
-    for path in sorted(glob.glob(str(root / "handover" / "cc-*" / "VERIFIED-DECLARATIONS.csv"))):
-        for r in table(root, path):
+    for path in sorted(glob.glob(str(root / "handover" / "*" / "VERIFIED-DECLARATIONS.csv"))):
+        rows = table(root, path)
+        if "axioms" not in rows[0] or "file" not in rows[0] or "commit" in rows[0]:
+            continue        # records of the CL programme, on commits of other branches
+        for r in rows:
             k = (r["declaration"], r["file"][:-5].replace("/", "."))
             if k not in L.info:
                 bad.append(f"{k}: recorded, not found")
@@ -695,8 +732,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached):
         out.append(row(["∗" + s, k["definition"], k["primitive"], k["proposition"], sum(r[2] == "proposition" and r[0] in proved for r in ns),
                         "; ".join(f"{a}: {b}" for a, b in cl.most_common())]))
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
-    out += ["", "Propositions without a Lean proof of their own, ∗22 apart: " + (", ".join(n for n in none if sec(n) != "22") or "none") + ".",
-            f"In ∗22, the pilot, {sum(sec(n) == '22' for n in none)} propositions are not begun.",
+    out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
             "One count for each citation of an entry through ∗22, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
@@ -713,24 +749,24 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached):
         k = Counter((sec(a), sec(b)) for a, b in pairs)
         out += [row([title] + ["∗" + s for s in secs]), "|---" * (len(secs) + 1) + "|"]
         out += [row(["**∗" + a + "**"] + [k[a, b] or "" for b in secs]) for a in secs if any(k[a, b] for b in secs)] + [""]
-    route = {r[0]: r[4] for r in nodes}
+    now = {r[0]: r[5] for r in nodes}
     miss = defaultdict(list)
     for n, ci, place, st in status:
-        if route.get(n) == "exact" and place in ("demonstration", "second demonstration") and st == "not used under its number":
+        if now[n] and place in ("demonstration", "second demonstration") and st == "not used under its number":
             miss[n].append(ci)
-    ex = sum(v == "exact" for v in route.values())
+    audit = table(root, AUDIT)
     fid = Counter(r[5] for r in nodes if r[5])
-    refs = Counter(r["class"] for p in ("handover/cc-126/ROUTE-CLASSES.csv", "handover/cc-142/STAR-22-ROUTES.csv") for r in table(root, p) if r["basis"] == "references")
+    refs = Counter(r["class"] for p in ("handover/cc-126/ROUTE-CLASSES.csv", "handover/cc-142/STAR-22-ROUTES.csv", REST22, AUDIT) for r in table(root, p) if r["basis"] == "references")
     out += ["## Classes of CC-126", "",
             f"{sum(fid.values())} routes have been classified: {'; '.join(f'{k} {v}' for k, v in fid.most_common())}. The definitions await approval by",
             f"Jack and Codex. Of those called EXACT, {refs['EXACT']} rest on references alone: PM print no lines to compare.",
-            "Every other route keeps the older word, which has a looser sense and must not be read as EXACT.", "",
-            "## Routes called \"exact\" in the older sense, and what their Lean proofs use", "",
-            f"Of {ex} routes that the tables of CC-120 and CC-116 call exact, {ex - len(miss)} have no citation of the kind",
-            "\"not used under its number\". For the others, the Lean proof takes the step from an unnumbered lemma instead of",
+            f"Of the {len(audit)} routes audited in PR #200, {sum(r['class_without_T3'] != r['class'] for r in audit)} would be PARTIAL if an uncited step of ∗10 or ∗11 under a quantifier",
+            "(T3 of CC-126) were not allowed as tacit. The same question touches some of the other routes.",
+            f"{sum(1 for r in nodes if r[4] and not r[5])} routes are not audited. They keep the older word, \"partial\" or \"in part\", which is not a class.", "",
+            "## Classified routes with a citation that the Lean proofs do not use under its number", "",
+            f"{len(miss)} of the {sum(fid.values())}. For these the Lean proof takes the step from an unnumbered lemma instead of",
             "the Lean result for the number cited. This does not show that the route is wrong: it lists steps to look at.", ""]
-    now = {r[0]: r[5] for r in nodes}
-    out += [f"- {n}{' (now ' + now[n] + ')' if now[n] else ''}: {', '.join(miss[n])}" for n in sorted(miss, key=lambda n: order(num(n)))]
+    out += [f"- {n} ({now[n]}): {', '.join(miss[n])}" for n in sorted(miss, key=lambda n: order(num(n)))]
     prem = defaultdict(set)
     for e in edges:
         if e[0] == "assumption" and e[2].startswith("premiss: "):
