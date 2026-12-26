@@ -1,0 +1,7 @@
+id,place,page,printed,read_as,ground,page_read_by,carried_to,not_carried_to,lean,first_recorded
+E7,"∗14·16, citation for the last line",188,(1) . (4) . ∗10·1·23,(1) . (4) . ∗10·11·23,"line (4) must be generalized before ∗10·23, and ∗10·1 takes a case, not the general; ∗14·25, ·26 and ·27 cite ∗10·11·23 for the same step","Claude, one copy",nothing: only the citation is concerned,,p14_16_lines,here
+E8,"∗20·63, citation for the second line",207,≡ … [∗10·12],≡ … [∗10·2],"∗10·12 is an implication; ∗10·2 is the equivalence. Or the sign may be read as ⊃, which is all the proposition needs","Claude, one copy","∗21·63, whose proof is as in ∗20·63","the statement of ∗20·63, which has ⊃",p20_63_b cite10_2,here
+E9,"∗20·62 and ∗21·62, statement and proof","207, 215",in words,"if f{ẑ(φ!z)} is had for every name φ, then (α) . fα","none in the print; a reading of is true, whatever possible argument … may be, as in ∗10·11",Claude (wording),,,g_62,"cc-120 CLASSES.md §1, as a reading"
+E1,"∗14·111, last line of the demonstration",184,φx .≡ₓ. x = c,φx .≡ₓ. x = b,see cc-126,see cc-126,∗14·112,∗14·113,p14_111 p14_112,cc-120 STAR-14.md §5; cc-126
+E2,"∗21·111, statement",213,"g{φ!(x, y)}","g{φ!(x̂, ŷ)}",see cc-126,Claude and Codex,"∗21·112, and through it ∗21·7",,p20_111_lines,cc-120 HISTORICAL-DISCREPANCIES.md §1; cc-126
+noted,"∗14·203, citation for line (3)",190,(2) . ∗10·1·28,(2) . ∗10·11·28,"as E7; outside the 102 routes, and not carried to any table","Claude, one copy",,,p14_203,here
