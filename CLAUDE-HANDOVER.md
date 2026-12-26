@@ -517,3 +517,10 @@ stacked on PR #188. Files in `handover/cc-135/`; start with `CC-135-HANDOVER.md`
 elementary functions only, ∗9·21, ∗9·22, ∗9·3 and ∗9·31 are not derivable, and generalized ∗9·1 is not admissible;
 the extension is conservative exactly for the prefixes ∀…∀ and ∀…∀∃. 98 of 130 propositions of ∗9 to ∗11
 need more. `Trace` is unchanged. `scripts/check_cc012.py` now covers 3019 declarations.
+
+## CC-137, third round (26 Dec)
+
+Provisional, pending review by Codex; draft only, on `claude/m2-prefix-complete`, stacked on
+PR #196. See `handover/cc-137-prefix/PREFIX-COMPLETENESS.md`. `Trace` proves every valid formula of prefix
+∀…∀∃…∃. `XTrace` against `GTrace` is still open, but only for formulas with a ∀ after an ∃ in every
+order. `scripts/check_cc012.py` now covers 3029 declarations.

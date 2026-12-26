@@ -319,3 +319,4 @@ CC-132,XVII,∗9·22 in the restricted calculus,Not derivable; fails at printed 
 CC-133,XVII,∗9·31 in the restricted calculus,Not derivable; returns with ∗9·03 at quantified side formulas,drafted,claude/project-thread-xq531t,HistTrace.lean; HistStage.lean,Review,
 CC-134,XVII,Dependency table for ∗9 to ∗11,"130 propositions decided, elementary letters",drafted,claude/project-thread-xq531t,HistTable.lean; handover/cc-135/STAR-9-10-11-DEPENDENCIES.csv,Review,
 CC-135,XVII,Admissibility and conservativity,Not admissible; conservative exactly for ∀…∀ and ∀…∀∃,drafted,claude/project-thread-xq531t,HistConservative.lean; handover/cc-135/CC-135-HANDOVER.md,Exact strength of HistX,
+CC-137 (third round),XVII,Completeness by prefix,Trace complete for ∀…∀∃…∃; XTrace for every formula with such an order,partial,claude/m2-prefix-complete,PrefixComplete.lean; handover/cc-137-prefix/PREFIX-COMPLETENESS.md,XTrace against GTrace with ∀ after ∃,
