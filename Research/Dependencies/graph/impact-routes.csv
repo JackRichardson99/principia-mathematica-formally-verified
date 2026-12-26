@@ -2,14 +2,15 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗14·1,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗14·101,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗14·11,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
-∗14·112,RECONSTRUCTED,as in,,∗14·111,"nothing PARTIAL known, unaudited behind it",,∗14·111,"nothing PARTIAL known, unaudited behind it"
-∗14·113,EXACT,references,,∗14·111,"nothing PARTIAL known, unaudited behind it",,∗14·111,"nothing PARTIAL known, unaudited behind it"
+∗14·111,PARTIAL,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗14·112,RECONSTRUCTED,as in,∗14·111,,PARTIAL behind it,∗14·111,,PARTIAL behind it
+∗14·113,EXACT,references,∗14·111,,PARTIAL behind it,∗14·111,,PARTIAL behind it
 ∗14·12,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗14·121,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗14·122,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗14·13,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗14·142,PARTIAL,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
-∗14·145,PARTIAL,lines,,∗14·111,"nothing PARTIAL known, unaudited behind it",,∗14·111,"nothing PARTIAL known, unaudited behind it"
+∗14·145,PARTIAL,lines,∗14·111,,PARTIAL behind it,∗14·111,,PARTIAL behind it
 ∗14·15,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗14·16,RECONSTRUCTED,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗14·17,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
@@ -72,6 +73,7 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗20·57,PARTIAL,lines,∗20·13 ∗20·14,∗20·54,PARTIAL and unaudited behind it,∗20·13 ∗20·14,∗20·54,PARTIAL and unaudited behind it
 ∗20·58,PARTIAL,lines,∗20·13 ∗20·14,∗20·54,PARTIAL and unaudited behind it,∗20·13 ∗20·14,∗20·54,PARTIAL and unaudited behind it
 ∗20·59,PARTIAL,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗20·6,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗20·61,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗20·62,RECONSTRUCTED,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗20·63,RECONSTRUCTED,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
@@ -197,7 +199,7 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗22·92,EXACT,references,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗22·93,EXACT,lines,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗22·94,PARTIAL,lines,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
-∗22·95,EXACT,lines,∗20·13 ∗20·14 ∗22·94,∗20·6,PARTIAL and unaudited behind it,∗20·13 ∗20·14 ∗22·94,∗20·6,PARTIAL and unaudited behind it
+∗22·95,EXACT,lines,∗20·13 ∗20·14 ∗22·94,,PARTIAL behind it,∗20·13 ∗20·14 ∗22·94,,PARTIAL behind it
 ∗23·1,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗23·2,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗23·3,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
@@ -269,4 +271,4 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗23·92,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
 ∗23·93,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗23·94,PARTIAL,as in,∗20·13 ∗20·14 ∗22·94,,PARTIAL behind it,∗20·13 ∗20·14 ∗22·94,,PARTIAL behind it
-∗23·95,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗22·94,∗20·6,PARTIAL and unaudited behind it,∗20·13 ∗20·14 ∗22·94,∗20·6,PARTIAL and unaudited behind it
+∗23·95,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗22·94,,PARTIAL behind it,∗20·13 ∗20·14 ∗22·94,,PARTIAL behind it

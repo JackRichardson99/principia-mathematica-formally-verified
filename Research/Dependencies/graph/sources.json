@@ -29,6 +29,14 @@
       "what": "PR #206 on #202, version 2.2 of the standard (T3.1) and the reconstruction of ∗20·13 and ∗20·14"
     },
     {
+      "commit": "12109cdae7a984abcb7683647f4cadd71a0cec16",
+      "what": "PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)"
+    },
+    {
+      "commit": "f3881b2f928f27dacf590822831aa312a2beb38a",
+      "what": "PR #213 on #210, ∗14·111 and ∗20·6 audited"
+    },
+    {
       "commit": "a74fe8680866942cef2ad82b946590a359e08d3b",
       "what": "PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)"
     },
@@ -43,6 +51,14 @@
     {
       "commit": "1b249399c0e97e869f4813cf8c73e15bf3acd91c",
       "what": "PR #203 on #197, second round on ∗9·1 for elementary functions only (CC-129 to CC-135, continued)"
+    },
+    {
+      "commit": "97022f7fbcbc4082595095a3ac5c29df3bf1574c",
+      "what": "PR #212 on #203, the calculus of the printed practice in ∗9 (CC-151 to CC-154, CC-156, CC-157)"
+    },
+    {
+      "commit": "d6012248aa24ddb9a735143e2b234966c0a5c12a",
+      "what": "PR #209 on #212, the calculi of ∗9 compared in strength (CC-155)"
     },
     {
       "commit": "7678bde8c97e9cd4073fac6930cef4fd688227b9",

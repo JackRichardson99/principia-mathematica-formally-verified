@@ -19,33 +19,35 @@ For the EXACT routes that inherit PARTIAL. The first count is what repairing the
 | ∗14·202 | 8 | 8 | 3 | 1 | 4 | 8 | 0 |
 | ∗20·4 | 0 | 4 | 1 | 0 | 3 | 0 | 4 |
 | ∗22·43 | 1 | 3 | 2 | 0 | 1 | 0 | 3 |
+| ∗14·111 | 1 | 1 | 0 | 1 | 0 | 1 | 0 |
 | ∗21·4 | 0 | 1 | 1 | 0 | 0 | 0 | 1 |
 | ∗22·48 | 0 | 1 | 1 | 0 | 0 | 0 | 1 |
 | ∗22·94 | 0 | 1 | 1 | 0 | 0 | 0 | 1 |
 
-142 pairs in all: 13 direct only, 1 both, 128 transitive only. 12 of the 65 routes cite a PARTIAL route themselves; the other
+143 pairs in all: 13 direct only, 2 both, 128 transitive only. 13 of the 66 routes cite a PARTIAL route themselves; the other
 53 inherit only through others.
 
 The last two columns are about Lean and not about the print. Where some Lean proof does without the number, the *proposition* does not need it, though the printed route goes back to it. The proof is named in
-`sensitivity-pairs.csv`. For 40 of the 65 routes this is so for each PARTIAL number behind it, taken singly. It does not make the route less PARTIAL in what it inherits, and it does not show that the
+`sensitivity-pairs.csv`. For 41 of the 66 routes this is so for each PARTIAL number behind it, taken singly. It does not make the route less PARTIAL in what it inherits, and it does not show that the
 proof found proves nothing equivalent in a lemma without a number.
 
 ## Overlaps
 
 How many EXACT routes have both behind them. On the diagonal: how many have the one.
 
-|  | ∗20·14 | ∗20·13 | ∗21·13 | ∗21·14 | ∗14·202 | ∗20·4 | ∗22·43 | ∗21·4 | ∗22·48 | ∗22·94 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| **∗20·14** | 56 | 44 | 12 | 12 |  | 4 | 2 | 1 | 1 | 1 |
-| **∗20·13** | 44 | 44 |  |  |  | 4 | 2 |  | 1 | 1 |
-| **∗21·13** | 12 |  | 12 | 12 |  |  |  | 1 |  |  |
-| **∗21·14** | 12 |  | 12 | 12 |  |  |  | 1 |  |  |
-| **∗14·202** |  |  |  |  | 8 |  |  |  |  |  |
-| **∗20·4** | 4 | 4 |  |  |  | 4 |  |  |  |  |
-| **∗22·43** | 2 | 2 |  |  |  |  | 3 |  |  |  |
-| **∗21·4** | 1 |  | 1 | 1 |  |  |  | 1 |  |  |
-| **∗22·48** | 1 | 1 |  |  |  |  |  |  | 1 |  |
-| **∗22·94** | 1 | 1 |  |  |  |  |  |  |  | 1 |
+|  | ∗20·14 | ∗20·13 | ∗21·13 | ∗21·14 | ∗14·202 | ∗20·4 | ∗22·43 | ∗14·111 | ∗21·4 | ∗22·48 | ∗22·94 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **∗20·14** | 56 | 44 | 12 | 12 |  | 4 | 2 |  | 1 | 1 | 1 |
+| **∗20·13** | 44 | 44 |  |  |  | 4 | 2 |  |  | 1 | 1 |
+| **∗21·13** | 12 |  | 12 | 12 |  |  |  |  | 1 |  |  |
+| **∗21·14** | 12 |  | 12 | 12 |  |  |  |  | 1 |  |  |
+| **∗14·202** |  |  |  |  | 8 |  |  |  |  |  |  |
+| **∗20·4** | 4 | 4 |  |  |  | 4 |  |  |  |  |  |
+| **∗22·43** | 2 | 2 |  |  |  |  | 3 |  |  |  |  |
+| **∗14·111** |  |  |  |  |  |  |  | 1 |  |  |  |
+| **∗21·4** | 1 |  | 1 | 1 |  |  |  |  | 1 |  |  |
+| **∗22·48** | 1 | 1 |  |  |  |  |  |  |  | 1 |  |
+| **∗22·94** | 1 | 1 |  |  |  |  |  |  |  |  | 1 |
 
 Never behind an EXACT route without the other: ∗20·13 without ∗20·14; ∗21·13 without ∗20·14; ∗21·13 without ∗21·14; ∗21·14 without ∗20·14; ∗21·14 without ∗21·13; ∗20·4 without ∗20·14; ∗20·4 without ∗20·13; ∗21·4 without ∗20·14; ∗21·4 without ∗21·13; ∗21·4 without ∗21·14; ∗22·48 without ∗20·14; ∗22·48 without ∗20·13; ∗22·94 without ∗20·14; ∗22·94 without ∗20·13.
 
@@ -60,11 +62,12 @@ Each route that inherits PARTIAL belongs to exactly one set, so these counts do 
 | ∗14·202 | 1 | 8 | 6 | 2 | 12 |
 | ∗20·13 ∗20·14 ∗20·4 | 3 | 4 | 0 | 4 | 7 |
 | ∗20·13 ∗20·14 ∗22·43 | 3 | 2 | 2 | 0 | 4 |
+| ∗14·111 | 1 | 1 | 0 | 1 | 3 |
 | ∗22·43 | 1 | 1 | 0 | 1 | 3 |
 | ∗20·13 ∗20·14 ∗22·94 | 3 | 1 | 1 | 0 | 3 |
 | ∗20·13 ∗20·14 ∗22·48 | 3 | 1 | 1 | 0 | 2 |
 | ∗20·14 ∗21·13 ∗21·14 ∗21·4 | 4 | 1 | 0 | 1 | 1 |
-| **all** |  | 65 | 24 | 41 | 123 |
+| **all** |  | 66 | 24 | 42 | 126 |
 
 11 more sets stand behind routes of other classes only (`sensitivity-sets.csv`).
 
@@ -115,7 +118,7 @@ that inherits PARTIAL already by an omitted reference is not counted again.
 
 | Number | Class now | EXACT routes that would then inherit PARTIAL | With omitted |
 |---|---|---|---|
-| ∗14·1 | EXACT | 17 | 17 |
+| ∗14·1 | EXACT | 16 | 16 |
 | ∗20·1 | EXACT | 12 | 12 |
 | ∗14·11 | EXACT | 8 | 8 |
 | ∗21·1 | EXACT | 5 | 5 |

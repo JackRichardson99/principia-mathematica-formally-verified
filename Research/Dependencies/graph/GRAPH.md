@@ -12,15 +12,19 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `86469d5`: PR #200 on #193, the 102 routes that #186 calls exact, audited (CC-126, continued)
 - `798a3e9`: PR #202 on #200, the approved standard of CC-126, version 2.1, and the routes of ∗14, ∗20 and ∗21 under it
 - `99a9534`: PR #206 on #202, version 2.2 of the standard (T3.1) and the reconstruction of ∗20·13 and ∗20·14
+- `12109cd`: PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)
+- `f3881b2`: PR #213 on #210, ∗14·111 and ∗20·6 audited
 - `a74fe86`: PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)
 - `da0372d`: PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)
 - `0bbd9a5`: PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)
 - `1b24939`: PR #203 on #197, second round on ∗9·1 for elementary functions only (CC-129 to CC-135, continued)
+- `97022f7`: PR #212 on #203, the calculus of the printed practice in ∗9 (CC-151 to CC-154, CC-156, CC-157)
+- `d601224`: PR #209 on #212, the calculi of ∗9 compared in strength (CC-155)
 - `7678bde`: PR #198 on #195, the rest of ∗22 (CC-142, continued)
 - `e1eb9db`: PR #201 on #198, the routes of ∗22 under the approved standard
 - `a9a6f42`: PR #211 on #201, ∗23, the calculus of relations (CC-159 to CC-167)
 
-3868 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
+4194 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
 ## By section
 
@@ -51,18 +55,18 @@ demonstrations and definitions cited in a proof; "comment" is the running text, 
 
 | Status | Demonstration | Comment |
 |---|---|---|
-| used in a proof | 732 | 24 |
+| used in a proof | 731 | 24 |
 | used on the printed route | 269 | 27 |
-| not used under its number | 211 | 64 |
+| not used under its number | 210 | 64 |
 | propositional step, not under its number | 228 | 31 |
 | cited entry formalized only in the other calculus | 137 | 7 |
-| discharged by definition (T2) | 57 | 2 |
-| definition: written out | 27 | 12 |
+| discharged by definition (T2) | 59 | 2 |
+| definition: written out | 26 | 12 |
 | cited entry has no Lean result | 7 | 22 |
 | one Lean theorem serves both | 21 | 3 |
 | nothing to prove: definition or primitive | 4 | 18 |
 | stated in the theorem, as a premiss | 15 | 7 |
-| discharged by definition (T2); a Lean proof names it all the same | 12 | 0 |
+| discharged by definition (T2); a Lean proof names it all the same | 13 | 0 |
 | no Lean proof | 1 | 7 |
 
 ## From section to section
@@ -104,29 +108,29 @@ and rules of the calculus left out. Rows depend on columns; an empty cell is 0.
 
 ## Classes of CC-126
 
-271 routes are classed, each by an audit of its own under the approved standard (CC-126, approved with amendments;
-`handover/fidelity-standard/STANDARD.md`): EXACT 136; EXACT-ANALOGUE 79; PARTIAL 37; RECONSTRUCTED 19. All are provisional, pending review.
-Of the 136 called EXACT, 84 rest on references alone: PM print no lines to compare.
-23 routes are not audited. They keep the older word, "partial" or "in part", which is not a class.
+273 routes are classed, each by an audit of its own under the approved standard (CC-126, approved with amendments;
+`handover/fidelity-standard/STANDARD.md`): EXACT 137; EXACT-ANALOGUE 79; PARTIAL 38; RECONSTRUCTED 19. All are provisional, pending review.
+Of the 137 called EXACT, 84 rest on references alone: PM print no lines to compare.
+21 routes are not audited. They keep the older word, "partial" or "in part", which is not a class.
 
 **A class is about the route's own demonstration.** What it inherits is the weakest class among the numbers that its printed citations go back
 to. "none": nothing behind it has a class. ∗1 to ∗13 have no classes at all, so no inherited class says anything of them.
 
 | Local class; inherits, by the printed citations | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | ALTERNATIVE | UNRESOLVED | none |
 |---|---|---|---|---|---|---|---|
-| EXACT | 38 |  | 2 | 65 |  |  | 31 |
+| EXACT | 38 |  | 1 | 66 |  |  | 32 |
 | EXACT-ANALOGUE | 32 | 2 |  | 45 |  |  |  |
-| RECONSTRUCTED | 5 | 1 | 8 |  |  |  | 5 |
-| PARTIAL | 9 |  |  | 24 |  |  | 4 |
+| RECONSTRUCTED | 4 | 1 | 9 | 1 |  |  | 4 |
+| PARTIAL | 9 |  |  | 25 |  |  | 4 |
 
 | Local class; inherits, with the references that PM say they leave out | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | ALTERNATIVE | UNRESOLVED | none |
 |---|---|---|---|---|---|---|---|
-| EXACT | 34 |  | 2 | 87 |  |  | 13 |
+| EXACT | 34 |  | 1 | 88 |  |  | 14 |
 | EXACT-ANALOGUE | 11 | 2 |  | 66 |  |  |  |
-| RECONSTRUCTED | 4 | 1 | 5 | 5 |  |  | 4 |
-| PARTIAL | 9 |  |  | 24 |  |  | 4 |
+| RECONSTRUCTED | 3 | 1 | 6 | 6 |  |  | 3 |
+| PARTIAL | 9 |  |  | 25 |  |  | 4 |
 
-The inherited classes of the audits were computed again from the index of the transcription. They differ at ∗20·631 (audit PARTIAL, index none); ∗21·633 (audit none, index RECONSTRUCTED); ∗22·391 (audit PARTIAL, index none); ∗22·392 (audit PARTIAL, index none); ∗23·391 (audit PARTIAL, index EXACT-ANALOGUE); ∗23·392 (audit PARTIAL, index EXACT-ANALOGUE). `README.md` §1 says why.
+The inherited classes of the audits were computed again from the index of the transcription. They differ at ∗20·631 (audit PARTIAL, index none); ∗22·391 (audit PARTIAL, index none); ∗22·392 (audit PARTIAL, index none); ∗23·391 (audit PARTIAL, index EXACT-ANALOGUE); ∗23·392 (audit PARTIAL, index EXACT-ANALOGUE). `README.md` §1 says why.
 
 ## Steps that are not cited
 
@@ -136,14 +140,14 @@ One count for each number used in a step, by the reading of the audits. Authorit
 |---|---|---|
 | tacit (T3) | 219 | 84 |
 | left out, as PM announce (T4) | 144 | 44 |
-| used, not cited | 59 | 33 |
+| used, not cited | 60 | 34 |
 | left out, as PM announce (T4.1) | 52 | 16 |
 | in Lean only, not a step of PM | 42 | 22 |
 | exchange, forced by the analogy that PM direct to | 6 | 4 |
 
 ## Classified routes with a citation that the Lean proofs do not use under its number
 
-42 of the 271. For these the Lean proof takes the step from an unnumbered lemma instead of
+42 of the 273. For these the Lean proof takes the step from an unnumbered lemma instead of
 the Lean result for the number cited. This does not show that the route is wrong: it lists steps to look at.
 
 - ∗14·112 (RECONSTRUCTED): ∗14·111
@@ -245,8 +249,27 @@ At ∗10·34, ·36 and ·37 PM print a second method inside the entry, which the
 
 The second round (PR #203) puts the same propositions in more calculi. 96 are not in `HistX`, which has the wider scope definitions, and
 0 of these come back when ∗9·11, and not ∗9·1, is generalized (`Hist911`). If the process of ∗9 is repeated, the least number of
-repetitions, which is only a lower bound, is 0: 32 propositions; 1: 56 propositions; 2: 34 propositions; 3: 8 propositions. How repetitions are counted is a reading
-of p. 136 and not the text's own statement.
+repetitions, which is only a lower bound, is 0: 32 propositions; 1: 56 propositions; 2: 34 propositions; 3: 8 propositions. To count quantifiers
+in the function of ∗9·1 is a modern choice. PM go by the number of apparent variables, p. 135, one more with each application (`handover/cc-151/PRACTICE-CALCULUS.md` §1, §6).
+
+`Prac` (PR #212) is a reconstruction of the demonstrated practice: ∗9·1 at functions of the kind that the printed proofs of ∗9 use. Neither it nor `Hist`, the elementary-restriction
+reconstruction, is claimed to be the one historical calculus. A "no" for `Prac` is shown for atoms only.
+
+| Propositions proved in | ∗9 | ∗10 | ∗11 | all |
+|---|---|---|---|---|
+| `Hist` | 25 | 7 | 0 | 32 |
+| `HistX` | 26 | 8 | 0 | 34 |
+| `Prac` | 29 | 49 | 7 | 85 |
+
+Where the printed proofs apply ∗9·1 or ∗9·11, itself or through a theorem that rests on it, by the reading of PR #212 (layer `instance`):
+
+| The function | ∗9 | ∗10 | ∗11 | all |
+|---|---|---|---|---|
+| line (3) form: one (∃y) before α(x) ∨ β(y) | 20 | 25 | 1 | 46 |
+| x inside another quantifier | 0 | 0 | 44 | 44 |
+| elementary | 7 | 20 | 3 | 30 |
+| x outside every quantifier | 1 | 0 | 2 | 3 |
+
 
 ## Check of the hand-made citation tables
 
