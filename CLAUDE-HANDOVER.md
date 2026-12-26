@@ -518,3 +518,6 @@ it replaces in `handover/cc-145/CC-145-HANDOVER.md`. All of ∗22 is proved; the
 
 All provisional; draft pull requests #201 to #204. Start with `handover/cc-145-3/UPDATE.md`. CC-126 is approved with amendments, by Jack after Codex's review; every class
 of a route is still provisional. All 199 classed routes were audited again under it, with the local and the inherited class kept apart.
+
+Fourth round, the same day: draft pull requests #205 and #206, `handover/cc-145-4/UPDATE.md`. Standard 2.2 (T3.1); ∗20·13 and ∗20·14 stay PARTIAL, on two grounds; ranked impact of
+the PARTIAL routes in `Research/Dependencies/graph/IMPACT.md`.

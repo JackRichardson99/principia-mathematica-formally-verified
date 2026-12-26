@@ -6,6 +6,7 @@ from pathlib import Path
 GRAPH = Path(__file__).resolve().parents[1] / "Research" / "Dependencies" / "graph"
 sys.path.insert(0, str(GRAPH))
 import build_graph as bg          # noqa: E402
+import impact as im               # noqa: E402
 import printed_citations as pc    # noqa: E402
 
 
@@ -145,12 +146,42 @@ class Fidelity(unittest.TestCase):
                 bg.CLASS_TABLES = old
 
 
+class Impact(unittest.TestCase):
+    """a goes back to p and q, b to p alone, c to nothing PARTIAL; d to q through an unaudited u."""
+    g = {"a": {"p", "q"}, "b": {"p"}, "c": {"b2"}, "d": {"u"}, "u": {"q"}}
+    local = {"a": "EXACT", "b": "EXACT", "c": "EXACT", "d": "EXACT", "p": "PARTIAL", "q": "PARTIAL", "b2": "EXACT"}
+
+    def test_overlaps_are_counted_once(self):
+        need = im.needs(self.g, self.local)
+        self.assertEqual(need, {"a": {"p", "q"}, "b": {"p"}, "d": {"q"}})
+        self.assertEqual(im.freed(need, {"p"}), {"b"})
+        self.assertEqual(im.freed(need, {"p", "q"}), {"a", "b", "d"})
+        self.assertEqual(sum(im.shares(need, "abcd").values()), 3)
+        self.assertEqual(im.best_sets(need, "abcd", 5), [(1, 1, [("p",), ("q",)]), (2, 3, [("p", "q")])])
+
+    def test_an_unaudited_dependency_is_never_cleared(self):
+        self.assertIn("unaudited", im.standing("c", {}, {"u"}))
+        self.assertIn("PARTIAL and unaudited", im.standing("a", {"a": {"p"}}, {"u"}))
+        self.assertNotIn("cleared", im.standing("c", {}, set()))
+
+    def test_each_omission_is_a_ground_of_its_own(self):
+        self.assertEqual(im.grounds("∗11·55 ∗13·16"), {"∗11·55", "∗13·16"})
+        self.assertEqual(im.grounds("∗20·21; ∗20·25 for ∗13·183; a change of scope by ∗12·1"), {"∗20·21", "∗20·25", "a change of scope"})
+        self.assertEqual(im.grounds("∗11·23, twice"), {"∗11·23"})
+        self.assertEqual(im.grounds("∗20·3; ∗20·15 (∗20·13)"), {"∗20·3", "∗20·15"})
+        for x in ("citation not used: ∗10·122", "as in ∗20·631", ""):
+            self.assertEqual(im.grounds(x), {"other"})
+
+    def test_a_circle_ends(self):
+        self.assertEqual(im.behind({"a": {"b"}, "b": {"a"}}, "a"), {"b"})
+
+
 class Committed(unittest.TestCase):
     """The committed tables agree with one another."""
 
     @classmethod
     def setUpClass(cls):
-        cls.t = {f: bg.table(GRAPH, f + ".csv") for f in ("nodes", "declarations", "edges", "citation-status", "printed-citations", "fidelity")}
+        cls.t = {f: bg.table(GRAPH, f + ".csv") for f in ("nodes", "declarations", "edges", "citation-status", "printed-citations", "fidelity", "impact-partial", "impact-routes", "impact-unaudited")}
 
     def test_layers(self):
         self.assertEqual({e["layer"] for e in self.t["edges"]}, {"printed", "lean", "reading", "assumption", "extension", "strength"})
@@ -172,7 +203,20 @@ class Committed(unittest.TestCase):
         """The class of a node is the local one, and an inherited class never replaces it."""
         shown = {n["number"]: n["class_cc126"] for n in self.t["nodes"] if n["class_cc126"]}
         self.assertEqual(shown, {f["number"]: f["local_class"] for f in self.t["fidelity"]})
-        self.assertTrue(all(f["inherited_class"] and f["standard"] == "2.1" and f["basis"] in ("lines", "references", "as in") for f in self.t["fidelity"]))
+        self.assertTrue(all(f["inherited_class"] and f["standard"] in ("2.1", "2.2") and f["basis"] in ("lines", "references", "as in") for f in self.t["fidelity"]))
+
+    def test_the_impact_agrees_with_the_audits(self):
+        fid = {f["number"]: f for f in self.t["fidelity"]}
+        for r in self.t["impact-routes"]:
+            f = fid[r["number"]]
+            self.assertEqual((bool(r["partial_behind_it"]), bool(r["partial_behind_it_with_omitted"])),
+                             (f["inherited_class"] == "PARTIAL", f["inherited_class_with_omitted"] == "PARTIAL"), r["number"])
+
+    def test_an_unaudited_number_is_named_and_not_cleared(self):
+        for r in self.t["impact-routes"]:
+            self.assertEqual(bool(r["unaudited_behind_it"]), "unaudited behind" in r["standing"], r["number"])
+        classed = {f["number"] for f in self.t["fidelity"]}
+        self.assertFalse(classed & {r["number"] for r in self.t["impact-unaudited"]})
 
     def test_what_is_left_out_has_authority_page_and_scope(self):
         for e in self.t["edges"]:

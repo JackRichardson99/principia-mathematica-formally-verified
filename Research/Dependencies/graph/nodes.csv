@@ -468,8 +468,8 @@ number,section,kind,page,route_older_wording,class_cc126,lean_results,printed_ro
 ∗20·111,20,proposition,200,exact,EXACT,5,4,M3.HTrace M3.QTrace,recon
 ∗20·112,20,proposition,200,exact,EXACT,4,2,M3.HTrace M3.QTrace,recon
 ∗20·12,20,proposition,201,exact,EXACT,3,2,M3.HTrace M3.QTrace,recon
-∗20·13,20,proposition,201,exact,PARTIAL,4,3,M3.HTrace M3.QTrace,recon
-∗20·14,20,proposition,201,exact,PARTIAL,4,3,M3.HTrace M3.QTrace,recon
+∗20·13,20,proposition,201,exact,PARTIAL,10,7,M3.HTrace M3.QTrace,recon
+∗20·14,20,proposition,201,exact,PARTIAL,10,7,M3.HTrace M3.QTrace,recon
 ∗20·15,20,proposition,201,exact,EXACT,2,1,M3.HTrace M3.QTrace,recon
 ∗20·151,20,proposition,201,exact,EXACT,5,4,M3.HTrace M3.QTrace,recon
 ∗20·16,20,proposition,202,exact,EXACT,2,1,M3.HTrace M3.QTrace,recon
@@ -533,8 +533,8 @@ number,section,kind,page,route_older_wording,class_cc126,lean_results,printed_ro
 ∗21·111,21,proposition,213,exact,RECONSTRUCTED,5,3,M3.HTrace M3.QTrace,recon
 ∗21·112,21,proposition,214,exact,EXACT,3,1,M3.HTrace M3.QTrace,recon
 ∗21·12,21,proposition,214,exact,EXACT,2,1,M3.HTrace M3.QTrace,recon
-∗21·13,21,proposition,214,exact,PARTIAL,3,2,M3.HTrace M3.QTrace,recon
-∗21·14,21,proposition,214,exact,PARTIAL,3,2,M3.HTrace M3.QTrace,recon
+∗21·13,21,proposition,214,exact,PARTIAL,7,4,M3.HTrace M3.QTrace,recon
+∗21·14,21,proposition,214,exact,PARTIAL,7,4,M3.HTrace M3.QTrace,recon
 ∗21·15,21,proposition,214,exact,EXACT,2,1,M3.HTrace M3.QTrace,recon
 ∗21·151,21,proposition,214,exact,EXACT,5,3,M3.HTrace M3.QTrace,recon
 ∗21·16,21,proposition,214,exact,EXACT,2,1,M3.HTrace M3.QTrace,recon

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """CC-145: inventories of the draft pull requests of CC-125 to CC-143, read from their commits.
 
-Writes, in handover/cc-145 (#191 to #196) handover/cc-145-2 (#197 to #200) and
-handover/cc-145-3 (#201 to #204):
+Writes, in handover/cc-145 (#191 to #196), handover/cc-145-2 (#197 to #200),
+handover/cc-145-3 (#201 to #204) and handover/cc-145-4 (#205 and #206):
   CHANGED-FILES.csv       every file that each pull request changes against the one below it
   THEOREMS.csv            every theorem that is new in these pull requests, with its axioms as recorded
-  HISTORICAL-CLASSES.csv  every route that has a class of CC-126; in cc-145-3 with its local and its inherited class
+  HISTORICAL-CLASSES.csv  every route that has a class of CC-126; from cc-145-3 on with its local and its inherited class
 Nothing is judged here: the records of each pull request are copied, with the commit they come from.
 `--check` writes nothing and fails if a file differs. The commits must have been fetched.
 """
@@ -30,7 +30,10 @@ ROUNDS = {"cc-145": [
     (201, "e1eb9dbf213c855eb74cf9f994c8a47ba8ea55a7", "7678bde8", "cc-142-audit", "ROUTE-CLASSES.csv"),
     (202, "798a3e95b4d92c30f830ce37fe2e4b626686b7eb", "86469d50", "fidelity-standard", "ROUTE-CLASSES.csv"),
     (203, "1b249399c0e97e869f4813cf8c73e15bf3acd91c", "0bbd9a59", "cc-135-2", None),
-    (204, "4e64a11ad6218386e4b126b6491fcfa0e23c8148", "495498ba", None, None)]}              # the graph; the handover is a later commit
+    (204, "4e64a11ad6218386e4b126b6491fcfa0e23c8148", "495498ba", None, None)],
+    "cc-145-4": [
+    (205, "61191f01ba4ec88942cdf3877099a3a9d3261cdb", "1f8a2b94", None, None),              # the graph; the handover is a later commit
+    (206, "99a9534704ccb6ef4423f97b80d3e35f2b6326e6", "798a3e95", "fidelity-standard", "ROUTE-CLASSES.csv")]}
 # The columns of the approved standard, version 2.1. The last two are only in the table of ∗22; elsewhere the figures would be the same.
 APPROVED = ["number", "page", "basis", "local_class", "inherited_class", "inherits", "class_before", "standard", "tacit_steps", "exchanges",
             "discharged_by_definition", "emendations", "uncited", "lean_route", "lean_other_proof", "reason", "inherited_class_with_omitted", "inherits_with_omitted"]
@@ -53,7 +56,11 @@ def inventory(out, prs):
             more, less, path = line.split("\t")
             files.append([f"#{pr}", c, below[:7], {"A": "new", "M": "changed", "D": "deleted"}[kind[path]], more, less, path])
         if record:
-            for r in read(head, f"handover/{record}/VERIFIED-DECLARATIONS.csv"):
+            path = f"handover/{record}/VERIFIED-DECLARATIONS.csv"
+            old = {r["declaration"] for r in read(below, path)} if git("ls-tree", below, path) else set()
+            for r in read(head, path):
+                if r["declaration"] in old:         # recorded already by the pull request below
+                    continue
                 theorems.append([f"#{pr}", c, r.get("assignment") or record.upper(), r["declaration"], r["file"], r["axioms"]])
         if table:
             for r in read(head, f"handover/{record}/{table}"):
@@ -67,7 +74,7 @@ def inventory(out, prs):
     tables = {
         "CHANGED-FILES.csv": (["pull_request", "commit", "against", "change", "added", "removed", "path"], files),
         "THEOREMS.csv": (["pull_request", "commit", "assignment", "declaration", "file", "axioms"], theorems),
-        "HISTORICAL-CLASSES.csv": ([*APPROVED, "pull_request", "commit"] if out.name == "cc-145-3" else ["number", "page", "class", "basis", "class_before", "emendations", "uncited", "inherits", "lean_route",
+        "HISTORICAL-CLASSES.csv": ([*APPROVED, "pull_request", "commit"] if out.name >= "cc-145-3" else ["number", "page", "class", "basis", "class_before", "emendations", "uncited", "inherits", "lean_route",
                                     "lean_other_proof", "reason", "pull_request", "commit"], classes)}
     bad = []
     for name, (head, rows) in tables.items():
