@@ -535,3 +535,9 @@ rule and Lean lemma. 41 of the 78 rest on nothing weaker among the audited route
 T3.1, by Jack, relaying Codex, is in `handover/fidelity-standard/STANDARD.md` §4.3, now version 2.2; the 27 routes that turned on it keep their classes.
 `STAR20-13-14.md` there reconstructs ∗20·13 and ∗20·14 line by line (`Research/M3/Star20Thirteen.lean`). Both stay PARTIAL, on two grounds: ∗11·55 and ∗13·16 are not cited. The
 second had not been in the table. No class changes. Provisional; draft only, on `claude/star20-13-14-v22`, stacked on PR #202, which stays as it was.
+
+## CC-147 to CC-149: two omitted references (26 Dec)
+
+Jack decided that an uncited ∗13·16 and an uncited ∗11·55 stay substantive, and that ∗20·13, ∗20·14, ∗21·13 and ∗21·14 stay PARTIAL (`handover/fidelity-standard/STANDARD.md` §4.4; the version stays 2.2).
+`handover/omissions/` lists where PM cite these references and where they leave them out, ∗13 to ∗97; start with `REPORT.md`. Turning an equation round: 28 places with the reference, all by p. 390, and 71 without (corrected, `REPORT.md` §6).
+∗11·55: 16 with, 17 without. No passage announces either omission. No class changes. `scripts/check_omission_tables.py` checks the tables. Provisional; draft only, on `claude/omission-registers`, stacked on PR #206, which stays as it was.
