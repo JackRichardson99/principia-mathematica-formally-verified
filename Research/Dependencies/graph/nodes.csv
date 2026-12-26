@@ -612,46 +612,46 @@ number,section,kind,page,route_older_wording,class_cc126,lean_results,printed_ro
 ∗22·51,22,proposition,221,,EXACT,2,1,M3.HTrace M3.QTrace,recon
 ∗22·52,22,proposition,221,,EXACT,2,1,M3.HTrace M3.QTrace,recon
 ∗22·53,22,definition,221,,,2,0,,
-∗22·54,22,proposition,221,,,0,0,,
-∗22·55,22,proposition,221,,,0,0,,
-∗22·551,22,proposition,221,,,0,0,,
-∗22·56,22,proposition,221,,,0,0,,
-∗22·57,22,proposition,222,,,0,0,,
-∗22·58,22,proposition,222,,,0,0,,
-∗22·59,22,proposition,222,,,0,0,,
-∗22·6,22,proposition,222,,,0,0,,
-∗22·61,22,proposition,222,,,0,0,,
-∗22·62,22,proposition,222,,,0,0,,
-∗22·621,22,proposition,222,,,0,0,,
-∗22·63,22,proposition,222,,,0,0,,
-∗22·631,22,proposition,223,,,0,0,,
-∗22·632,22,proposition,223,,,0,0,,
-∗22·633,22,proposition,223,,,0,0,,
-∗22·64,22,proposition,223,,,0,0,,
-∗22·65,22,proposition,223,,,0,0,,
-∗22·66,22,proposition,223,,,0,0,,
-∗22·68,22,proposition,223,,,0,0,,
-∗22·69,22,proposition,223,,,0,0,,
-∗22·7,22,proposition,223,,,0,0,,
-∗22·71,22,definition,223,,,0,0,,
-∗22·72,22,proposition,223,,,0,0,,
-∗22·73,22,proposition,223,,,0,0,,
-∗22·74,22,proposition,223–224,,,0,0,,
-∗22·8,22,proposition,224,,,0,0,,
-∗22·81,22,proposition,224,,,0,0,,
-∗22·811,22,proposition,224,,,0,0,,
-∗22·82,22,proposition,224,,,0,0,,
-∗22·83,22,proposition,224,,,0,0,,
-∗22·831,22,proposition,224,,,0,0,,
-∗22·84,22,proposition,224,,,0,0,,
-∗22·85,22,proposition,224,,,0,0,,
-∗22·86,22,proposition,224,,,0,0,,
-∗22·87,22,proposition,224,,,0,0,,
-∗22·88,22,proposition,224,,,0,0,,
-∗22·89,22,proposition,224,,,0,0,,
-∗22·9,22,proposition,224,,,0,0,,
-∗22·91,22,proposition,224,,,0,0,,
-∗22·92,22,proposition,224,,,0,0,,
-∗22·93,22,proposition,224,,,0,0,,
-∗22·94,22,proposition,225,,,0,0,,
-∗22·95,22,proposition,225,,,0,0,,
+∗22·54,22,proposition,221,,PARTIAL,3,1,M3.HTrace M3.QTrace,recon
+∗22·55,22,proposition,221,,PARTIAL,3,1,M3.HTrace M3.QTrace,recon
+∗22·551,22,proposition,221,,EXACT,2,1,M3.HTrace M3.QTrace,recon
+∗22·56,22,proposition,221,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·57,22,proposition,222,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·58,22,proposition,222,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·59,22,proposition,222,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·6,22,proposition,222,,PARTIAL,2,1,M3.HTrace M3.QTrace,recon
+∗22·61,22,proposition,222,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·62,22,proposition,222,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·621,22,proposition,222,,EXACT-ANALOGUE,1,1,M3.HTrace M3.QTrace,recon
+∗22·63,22,proposition,222,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·631,22,proposition,223,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·632,22,proposition,223,,EXACT,2,1,M3.HTrace M3.QTrace,recon
+∗22·633,22,proposition,223,,EXACT,2,1,M3.HTrace M3.QTrace,recon
+∗22·64,22,proposition,223,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·65,22,proposition,223,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·66,22,proposition,223,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·68,22,proposition,223,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·69,22,proposition,223,,EXACT-ANALOGUE,1,1,M3.HTrace M3.QTrace,recon
+∗22·7,22,proposition,223,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·71,22,definition,223,,,1,0,,
+∗22·72,22,proposition,223,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·73,22,proposition,223,,EXACT,2,1,M3.HTrace M3.QTrace,recon
+∗22·74,22,proposition,223–224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·8,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·81,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·811,22,proposition,224,,EXACT,2,1,M3.HTrace M3.QTrace,recon
+∗22·82,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·83,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·831,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·84,22,proposition,224,,RECONSTRUCTED,1,1,M3.HTrace M3.QTrace,recon
+∗22·85,22,proposition,224,,RECONSTRUCTED,1,1,M3.HTrace M3.QTrace,recon
+∗22·86,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·87,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·88,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·89,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·9,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·91,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·92,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·93,22,proposition,224,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗22·94,22,proposition,225,,PARTIAL,2,1,M3.HTrace M3.QTrace,recon
+∗22·95,22,proposition,225,,EXACT,2,1,M3.HTrace M3.QTrace,recon

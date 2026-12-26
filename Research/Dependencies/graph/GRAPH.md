@@ -11,8 +11,10 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `af09d9c`: PR #193 on #189, routes of ∗20 and ∗21 and their classes (CC-112, CC-116, CC-126 to CC-128)
 - `a74fe86`: PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)
 - `da0372d`: PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)
+- `0bbd9a5`: PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)
+- `7678bde`: PR #198 on #195, the rest of ∗22 (CC-142, continued)
 
-3219 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
+3331 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
 ## By section
 
@@ -31,10 +33,9 @@ independently verified. Read `README.md` first: it says what each layer means an
 | ∗14 | 4 | 0 | 47 | 47 | recon: 47 |
 | ∗20 | 11 | 0 | 55 | 55 | recon: 53; none: 2 |
 | ∗21 | 10 | 0 | 48 | 48 | recon: 46; none: 2 |
-| ∗22 | 7 | 0 | 72 | 30 | none: 42; recon: 30 |
+| ∗22 | 7 | 0 | 72 | 72 | recon: 72 |
 
-Propositions without a Lean proof of their own, ∗22 apart: ∗9·6, ∗9·61, ∗9·62, ∗9·63, ∗10·221.
-In ∗22, the pilot, 42 propositions are not begun.
+Propositions without a Lean proof of their own: ∗9·6, ∗9·61, ∗9·62, ∗9·63, ∗10·221.
 
 ## What becomes of the printed citations
 
@@ -44,16 +45,16 @@ demonstrations and definitions cited in a proof; "comment" is the running text, 
 | Status | Demonstration | Comment |
 |---|---|---|
 | used in a proof | 736 | 24 |
-| not used under its number | 278 | 60 |
-| used on the printed route | 206 | 22 |
-| propositional step, not under its number | 199 | 28 |
-| cited entry formalized only in the other calculus | 131 | 6 |
-| no Lean proof | 94 | 24 |
+| not used under its number | 280 | 67 |
+| used on the printed route | 256 | 26 |
+| propositional step, not under its number | 232 | 31 |
+| cited entry formalized only in the other calculus | 138 | 7 |
 | definition: written out | 30 | 14 |
-| cited entry has no Lean result | 6 | 20 |
+| cited entry has no Lean result | 7 | 22 |
 | one Lean theorem serves both | 22 | 1 |
 | nothing to prove: definition or primitive | 4 | 18 |
 | stated in the theorem, as a premiss | 15 | 7 |
+| no Lean proof | 1 | 7 |
 
 ## From section to section
 
@@ -88,12 +89,12 @@ and rules of the calculus left out. Rows depend on columns; an empty cell is 0.
 | **∗14** |  |  |  |  |  |  |  |  | 4 | 6 | 38 |  |  |  |
 | **∗20** |  |  |  |  |  |  |  |  |  |  | 2 | 88 |  |  |
 | **∗21** |  |  |  |  |  |  |  |  |  |  |  | 1 | 76 |  |
-| **∗22** |  |  |  |  |  |  |  |  |  |  |  | 23 | 23 | 18 |
+| **∗22** |  |  |  |  |  |  |  |  |  |  |  | 80 | 80 | 94 |
 
 ## Classes of CC-126
 
-55 routes have been classified: EXACT 28; PARTIAL 13; EXACT-ANALOGUE 7; RECONSTRUCTED 7. The definitions await approval by
-Jack and Codex. Of those called EXACT, 20 rest on references alone: PM print no lines to compare.
+97 routes have been classified: EXACT 62; PARTIAL 17; EXACT-ANALOGUE 9; RECONSTRUCTED 9. The definitions await approval by
+Jack and Codex. Of those called EXACT, 46 rest on references alone: PM print no lines to compare.
 Every other route keeps the older word, which has a looser sense and must not be read as EXACT.
 
 ## Routes called "exact" in the older sense, and what their Lean proofs use
@@ -168,16 +169,16 @@ the Lean result for the number cited. This does not show that the route is wrong
 
 | Premiss | Numbers with a result that states it |
 |---|---|
-| names enough of every type | 198 |
-| the axioms are closed under change of names | 189 |
+| names enough of every type | 240 |
+| the axioms are closed under change of names | 231 |
+| ∗12·1 (∗12·11) at one expression | 138 |
 | a name of an individual not in a given formula | 133 |
-| ∗12·1 (∗12·11) at one expression | 96 |
+| ∗13·101 for classes | 77 |
 | ∗13·101 at one expression | 69 |
 | ∗13·16 | 51 |
-| ∗13·101 for classes | 45 |
 | the context is well formed | 29 |
 | names enough of one type | 26 |
-| ∗12·1 at the functions of ∗22·02 to ∗22·04 | 9 |
+| ∗12·1 at the functions of ∗22·02 to ∗22·04 | 17 |
 | comprehension for membership | 6 |
 | ∗20·3 one type up | 4 |
 
@@ -188,7 +189,7 @@ no other Lean result avoids it.
 
 |  | What it is | Class | Numbers | … with no result that avoids it |
 |---|---|---|---|---|
-| `A28` | hereditary predicativity | ext | 203 | 176 |
+| `A28` | hereditary predicativity | ext | 245 | 218 |
 | `M2.SectionB.XScope.XTrace` | Trace with the scope definitions at every formula | ext | 132 | 77 |
 | `M2.SectionB.Trace` | ∗9; allows ∗9·1 at a matrix with quantifiers (CC-129) | broad | 37 | 2 |
 | `M2.SectionB.IndRecord.TraceI` | Trace with individual witnesses recorded | broad | 26 | 0 |

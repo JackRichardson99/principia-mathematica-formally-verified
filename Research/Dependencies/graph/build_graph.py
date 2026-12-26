@@ -401,14 +401,15 @@ class Entries:
                             self.add(n, "M3." + t, "definition" if d else role, "Research.M3")
 
     def star22(self, root):
-        """The pilot. All numbers of ∗22 are entries; only the first have Lean results."""
+        """All of ∗22: the inventory and the pilot (PR #195), then the rest (PR #198)."""
         for r in table(root, "handover/cc-142/STAR-22-INVENTORY.csv"):
             n = num(r["number"])
             self.entry(n, r["kind"], r["page"])
             if r["kind"] == "definition":
                 for t in r["lean"].split():
                     self.add(n, "M3." + t, "definition", "Research.M3")
-        for r in table(root, "handover/cc-142/STAR-22-ROUTES.csv"):
+        self.add("22.71", "M3.cup3", "definition", "Research.M3")     # the inventory is older than its definition
+        for r in table(root, "handover/cc-142/STAR-22-ROUTES.csv") + table(root, REST22):
             n = num(r["number"])
             self.fidelity[n] = r["class"]
             for col, role in (("lean_route", "printed route"), ("lean_other_proof", "proof")):
@@ -416,19 +417,34 @@ class Entries:
                     self.add(n, "M3." + t, role, "Research.M3")
 
 
+def cited_numbers(text):
+    return [f"∗{m[1]}·{k}" for m in re.finditer(r"∗(\d+)((?:·\d+)+)", text) for k in re.findall(r"\d+", m[2])]
+
+
 def readings(root):
-    """What the hand-made tables say a printed proof uses without citing it: our reading."""
+    """What the hand-made tables say a printed proof uses without citing it: our reading.
+    For ∗22·54 on, PR #198 has tested the forecasts of the inventory in Lean, and takes their place."""
+    rest = table(root, REST22)
+    how = {"T3": "tacit: carried through a quantifier", "T4": "left out, as PM announce"}
+    for r in rest:
+        steps = [("used, not cited", re.sub(r"for the printed \S+", "", r["uncited"]), r["uncited"])]
+        steps += [(how[s[:2]], s, s) for s in r["tacit_steps"].split("; ") if s[:2] in how]
+        for word, text, note in steps:
+            for k in cited_numbers(text):
+                yield ("reading", r["number"], k, "cc-142-rest", "", "", word, note)
+    later = {r["number"] for r in rest}
     for path, col, how in (("handover/cc-126/ROUTE-CLASSES.csv", "uncited", "used, not cited"),
                            ("handover/cc-142/STAR-22-INVENTORY.csv", "used_not_cited", "used, not cited"),
                            ("handover/cc-142/STAR-22-INVENTORY.csv", "omitted_but_announced", "left out, as PM announce")):
         for r in table(root, path):
-            for m in re.finditer(r"∗(\d+)((?:·\d+)+)", r[col]):
-                for k in re.findall(r"\d+", m[2]):
-                    yield ("reading", r["number"], f"∗{m[1]}·{k}", path.split("/")[1], "", "", how, r[col])
+            if r["number"] not in later:
+                for k in cited_numbers(r[col]):
+                    yield ("reading", r["number"], k, path.split("/")[1], "", "", how, r[col])
 
 
 # What the restricted calculus of CC-129 does not prove. The table of CC-134 says it; the
 # statement of the Lean theorem it names must say the same.
+REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 RESTRICTED = "handover/cc-135/STAR-9-10-11-DEPENDENCIES.csv"
 VERDICTS = {  # words of the table -> (verdict, what the statement must mention, what it must not)
     "no": ("in Hist", {"Hist"}, {"Not", "Stage", "HistX"}),
@@ -695,8 +711,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached):
         out.append(row(["∗" + s, k["definition"], k["primitive"], k["proposition"], sum(r[2] == "proposition" and r[0] in proved for r in ns),
                         "; ".join(f"{a}: {b}" for a, b in cl.most_common())]))
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
-    out += ["", "Propositions without a Lean proof of their own, ∗22 apart: " + (", ".join(n for n in none if sec(n) != "22") or "none") + ".",
-            f"In ∗22, the pilot, {sum(sec(n) == '22' for n in none)} propositions are not begun.",
+    out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
             "One count for each citation of an entry through ∗22, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
@@ -720,7 +735,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached):
             miss[n].append(ci)
     ex = sum(v == "exact" for v in route.values())
     fid = Counter(r[5] for r in nodes if r[5])
-    refs = Counter(r["class"] for p in ("handover/cc-126/ROUTE-CLASSES.csv", "handover/cc-142/STAR-22-ROUTES.csv") for r in table(root, p) if r["basis"] == "references")
+    refs = Counter(r["class"] for p in ("handover/cc-126/ROUTE-CLASSES.csv", "handover/cc-142/STAR-22-ROUTES.csv", REST22) for r in table(root, p) if r["basis"] == "references")
     out += ["## Classes of CC-126", "",
             f"{sum(fid.values())} routes have been classified: {'; '.join(f'{k} {v}' for k, v in fid.most_common())}. The definitions await approval by",
             f"Jack and Codex. Of those called EXACT, {refs['EXACT']} rest on references alone: PM print no lines to compare.",

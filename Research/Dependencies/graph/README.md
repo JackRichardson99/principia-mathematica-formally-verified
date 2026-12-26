@@ -1,8 +1,8 @@
 # Cross-section dependency graph (CC-143)
 
-25 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** Covers the formalized material through ∗21 and
-the ∗22 pilot of PR #195. All 79 numbers of ∗22 are entries; 30 propositions, ∗22·1 to ·52, have Lean results.
+26 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
+**Nothing here has been independently verified.** Covers the formalized material through ∗22,
+which PR #198 completes: all 72 propositions of ∗22 have Lean results.
 
 `GRAPH.md` gives the figures. This file says what they mean.
 
@@ -12,7 +12,7 @@ the ∗22 pilot of PR #195. All 79 numbers of ∗22 are entries; 30 propositions
 |---|---|---|
 | `printed` | PM cite this number or name in the entry n | the transcription (`printed-citations.csv`) |
 | `lean` | the elaborated Lean proof of a result for n uses the result or rule for that number | the compiled modules |
-| `reading` | in our reading, the printed proof of n uses this number and does not cite it | hand-made tables: `cc-126/ROUTE-CLASSES.csv`, `cc-142/STAR-22-INVENTORY.csv`. Only those 25 routes and ∗22 |
+| `reading` | in our reading, the printed proof of n uses this number and does not cite it | hand-made tables: `cc-126/ROUTE-CLASSES.csv`, `cc-142/STAR-22-INVENTORY.csv`, and from ∗22·54 on `cc-142-rest/STAR-22-REST-ROUTES.csv`, which replaces the forecasts of the inventory. Only those 25 routes and ∗22 |
 | `assumption` | the *statement* of a result for n mentions a reconstruction assumption (`handover/cc-120/ASSUMPTION-REGISTER.csv`) or states a premiss | the compiled statement, definitions written out |
 | `extension` | a result for n is stated for a calculus, or with an assumption, that goes beyond the text | the same, with the table `CALCULI` in `build_graph.py` |
 | `strength` | n is not derivable in the calculus with ∗9·1 at elementary functions only, for elementary letters; the target says what ∗9·1 would have to allow. ∗9 to ∗11 only | `cc-135/STAR-9-10-11-DEPENDENCIES.csv`, checked against the statement of the Lean theorem it names |
@@ -38,7 +38,7 @@ the ∗22 pilot of PR #195. All 79 numbers of ∗22 are entries; 30 propositions
 1. "Not used under its number" does not mean that the step is missing or that the route is wrong. The Lean proof may
    prove the step again in an unnumbered lemma. It marks a place to look at. Whether a route follows PM is a
    judgement. The classes of CC-126 (`class_cc126`) cover the 25 routes of PR #189 and the
-   30 of ∗22 only; "exact" in
+   72 of ∗22 only; "exact" in
    `route_older_wording` has the older, looser sense and is not EXACT.
 2. A number used by Lean need not be *needed*. For necessity see `handover/cc-120/MINIMAL-DEPENDENCIES.csv`.
 3. M2 (∗9 to ∗11) and M3 (∗12 to ∗22) are separate object languages. A theorem of one is not a premiss in the other,
