@@ -533,9 +533,17 @@ brings back none of the 96 propositions. ∗9 repeated n times allows at most 2n
 are `GTrace`, up to where a definition may be read from left to right. `Trace` is unchanged.
 `scripts/check_cc012.py` now covers 3261 declarations.
 
+## CC-151 to CC-154, CC-156, CC-157 (26 Dec, a calculus of the printed practice)
+
+Provisional, pending review by Codex; draft only, on `claude/practice-calculus-cc151`, stacked on PR #203. See
+`handover/cc-151/PRACTICE-CALCULUS.md`. `Prac` allows ∗9·1 where the printed demonstrations need it, x being in the scope of no other
+quantifier. It proves ∗9·21, ∗9·22, ∗9·3, ∗9·31 and 85 of the 130 propositions of ∗9 to ∗11, all of ∗9 and ∗10 among them.
+It is one reconstruction, not *the* historical calculus. PR #203 was wrong that PM gives no way to count repetitions: p. 135 does.
+`scripts/check_cc012.py` now covers 3550 declarations.
+
 ## CC-155 (26 Dec)
 
 Provisional, pending review by Codex; draft only, on `claude/calculi-strength-cc155`, stacked on `claude/practice-calculus-cc151`. See
 `handover/cc-155/COMPARISON.md`. For admissible formulas `HistX` is contained in `Trace`. `Prac` and `Trace` prove the same wherever the
 strength of `Prac` is known, and `Prac` and `Stage` are incomparable. Open: `Prac` in `Trace` for the rest, `XTrace` against `Trace`, `XTrace` against `GTrace`.
-`scripts/check_cc012.py` now covers 3298 declarations.
+`scripts/check_cc012.py` now covers 3587 declarations.

@@ -2,7 +2,7 @@ declaration,file,axioms,assignment
 M2.SectionB.Hist.ev_un,Research/M2/CalculiCompare.lean,propext,CC-155
 M2.SectionB.Hist.fl_ungo,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
 M2.SectionB.Hist.fl_plain,Research/M2/CalculiCompare.lean,propext,CC-155
-M2.SectionB.Hist.fl_go,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.fl_push,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
 M2.SectionB.Hist.grow,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
 M2.SectionB.Hist.ev_xsteps,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
 M2.SectionB.Hist.inner_asteps,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155

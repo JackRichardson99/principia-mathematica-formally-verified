@@ -54,17 +54,17 @@ theorem fl_ungo (p : F) : (∀ c, Fl (go c k p) → Fl p) ∧ (∀ c, Fl' (go c 
     · simp only [go, hp, ite_false]
       exact ⟨fun c h => ⟨(up hp).1 h.1, jh.1 c h.2⟩, fun c h => ⟨(up hp).2 h.1, jh.2 c h.2⟩⟩
 theorem fl_plain (h : Plain p) : Fl p ∧ Fl' p := ⟨(fe_fl p).1 (fe_plain h), (fe_fl p).2 (fe_plain h)⟩
-theorem fl_go : ∀ {p : F}, Plain p → Fl (go exist k p) ∧ Fl' (go univ k p)
+theorem fl_push : ∀ {p : F}, Plain p → Fl (go exist k p) ∧ Fl' (go univ k p)
   | .atom _, h => ⟨h, h⟩
-  | .neg p, h => ⟨(fl_go (p := p) h).2, (fl_go (p := p) h).1⟩
+  | .neg p, h => ⟨(fl_push (p := p) h).2, (fl_push (p := p) h).1⟩
   | .disj p r, h => by
     by_cases hp : GenX.Uses 0 p
     · by_cases hr : GenX.Uses 0 r
       · simp only [go, hp, hr, ite_true]; exact ⟨h, h⟩
       · simp only [go, hp, hr, ite_true, ite_false]
-        exact ⟨⟨(fl_go h.1).1, (fl_plain (plain_un h.2)).1⟩, (fl_go h.1).2, (fl_plain (plain_un h.2)).2⟩
+        exact ⟨⟨(fl_push h.1).1, (fl_plain (plain_un h.2)).1⟩, (fl_push h.1).2, (fl_plain (plain_un h.2)).2⟩
     · simp only [go, hp, ite_false]
-      exact ⟨⟨(fl_plain (plain_un h.1)).1, (fl_go h.2).1⟩, (fl_plain (plain_un h.1)).2, (fl_go h.2).2⟩
+      exact ⟨⟨(fl_plain (plain_un h.1)).1, (fl_push h.2).1⟩, (fl_plain (plain_un h.1)).2, (fl_push h.2).2⟩
   | .bind _ _ _, h => h.elim
 
 /-- **The elementary formula that the variable of such an ∃ works through**: ψx implies ψz as soon as σx
@@ -200,7 +200,7 @@ theorem Near.hyp (h : Near G n r) (hm : Body G m) (om : GenX.Uses 0 m) (l : Plai
     show Fl (.neg (sink univ .ind (inner _)))
     rw [inner_plain (show Plain (disj (shift (at' z m)) (.neg m)) from lb), show F.neg (sink univ .ind (disj (shift (at' z m)) (.neg m))) = sink exist .ind (.neg (disj (shift (at' z m)) (.neg m))) from (sink_neg (c := exist) _).symm]
     rw [sink, ite_eq_left (show GenX.Uses 0 (.neg (disj (shift (at' z m)) (.neg m))) from o)]
-    exact (fl_go lb).1
+    exact (fl_push lb).1
 theorem pre_hyp (l : Plain m) (e : pre r = univ :: q') : ∃ l', pre (disj (.neg (at' z (below m))) r) = univ :: l' := by
   refine ⟨exist :: q', ?_⟩
   have : pre (at' z (below m)) = [univ] := by
@@ -571,7 +571,7 @@ end M2.SectionB.Hist
 #print axioms M2.SectionB.Hist.ev_un
 #print axioms M2.SectionB.Hist.fl_ungo
 #print axioms M2.SectionB.Hist.fl_plain
-#print axioms M2.SectionB.Hist.fl_go
+#print axioms M2.SectionB.Hist.fl_push
 #print axioms M2.SectionB.Hist.grow
 #print axioms M2.SectionB.Hist.ev_xsteps
 #print axioms M2.SectionB.Hist.inner_asteps

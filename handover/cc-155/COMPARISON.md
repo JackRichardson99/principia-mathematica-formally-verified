@@ -1,8 +1,8 @@
 # How the calculi of ∗9 compare in strength (CC-155)
 
 26 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** Draft only, started from `ac72676`, the commit that defines the historical
-practice calculus (CC-151), which stands on PR #203. No calculus, no earlier Lean file and no earlier handover was changed.
+**Nothing here has been independently verified.** Draft only, stacked on PR #212, which defines the historical
+practice calculus (CC-151) and stands on PR #203. No calculus, no earlier Lean file and no earlier handover was changed.
 
 This is about derivability only. No result below decides which calculus is historical. `Hist` is the reconstruction with the
 elementary restriction. It is not claimed to be the uniquely established historical calculus. `Prac` is one
@@ -34,7 +34,7 @@ For admissible formulas and enough names:
 | `Prac` | `Trace` | **yes where the strength of `Prac` is known; otherwise open** | `trace_fl`; §3, 1 |
 | `Prac` | `XTrace`, `GTrace` | the same; also rule by rule under a condition | `prac_iff`, `thru`; §3, 1 |
 | `Stage` | `Hist`, `HistX` | no | ∗9·21 |
-| `Stage` | `Prac` | **no, new** | (∃x, y) : A(x, y) ∨ ∼A(x, y) (`under2_stage`) |
+| `Stage` | `Prac` | no | (∃x, y) : A(x, y) ∨ ∼A(x, y) (`under2_stage`); also ∗9·1 at (∃y).A(x, y) (`prac_stage`, CC-152) |
 | `Stage` | `Trace` | yes | `stage_trace` |
 | `Trace` | `Stage`, `Prac`, `HistX` | no | `three`, with three ∃ (`compare`); for `HistX` also `locked`, with one |
 | `Trace` | `XTrace` | yes | `A_sub_C` |

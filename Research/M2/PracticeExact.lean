@@ -431,6 +431,70 @@ theorem prac_complete (sup : GenX.Supply G) : ∀ n p, GenX.qc p ≤ n → Fine 
       refine .detach (ih a (by omega) oa ?_ (rel_valid hd nL r v)) (rel_prac sup hd hL _ a p (Nat.le_refl _) r oa o)
       exact (fe_fl a).1 fa
 
+theorem fl_go (p : F) : (Fl p → Fl (go univ k p)) ∧ (Fl' p → Fl' (go exist k p)) := by
+  induction p with
+  | atom => exact ⟨id, id⟩
+  | neg p ih => exact ⟨ih.2, ih.1⟩
+  | bind => exact ⟨id, id⟩
+  | disj p r ih jh =>
+    have up := fun q => fl_apply (plainAct_open 0) q
+    by_cases hp : GenX.Uses 0 p
+    · by_cases hr : GenX.Uses 0 r
+      · simp only [go, hp, hr, ite_true]; exact ⟨id, id⟩
+      · simp only [go, hp, hr, ite_true, ite_false]; exact ⟨fun h => ⟨ih.1 h.1, (up r).1 h.2⟩, fun h => ⟨ih.2 h.1, (up r).2 h.2⟩⟩
+    · simp only [go, hp, ite_false]; exact ⟨fun h => ⟨(up p).1 h.1, jh.1 h.2⟩, fun h => ⟨(up p).2 h.1, jh.2 h.2⟩⟩
+/-- One quantifier before an elementary matrix keeps such a matrix when it is pushed in. -/
+theorem fl_sink_plain (c : Q) {p : F} (h : Plain p) : Fl (sink c k p) ∧ Fl' (sink c k p) := by
+  have go' : ∀ {p : F}, Plain p → ∀ c, Fl (go c k p) ∧ Fl' (go c k p) := by
+    intro p
+    induction p with
+    | atom => exact fun h c => by cases c with
+      | univ => exact ⟨trivial, h⟩
+      | exist => exact ⟨h, trivial⟩
+    | neg p ih => exact fun h c => ⟨(ih h _).2, (ih h _).1⟩
+    | bind => exact fun h => h.elim
+    | disj p r ih jh =>
+      intro h c
+      have fl := fun {q : F} (h : Plain q) => fe_fl (un q)
+      have up := fun {q : F} (h : Plain q) => (⟨(fl h).1 (fe_plain (plain_un h)), (fl h).2 (fe_plain (plain_un h))⟩ : Fl (un q) ∧ Fl' (un q))
+      by_cases hp : GenX.Uses 0 p
+      · by_cases hr : GenX.Uses 0 r
+        · simp only [go, hp, hr, ite_true]
+          have a := fe_fl (disj p r)
+          cases c with
+          | univ => exact ⟨a.1 (fe_plain h), h⟩
+          | exist => exact ⟨h, a.2 (fe_plain h)⟩
+        · simp only [go, hp, hr, ite_true, ite_false]; exact ⟨⟨(ih h.1 c).1, (up h.2).1⟩, (ih h.1 c).2, (up h.2).2⟩
+      · simp only [go, hp, ite_false]; exact ⟨⟨(up h.1).1, (jh h.2 c).1⟩, (up h.1).2, (jh h.2 c).2⟩
+  unfold sink
+  split
+  · exact go' h c
+  · exact ⟨(fe_fl _).1 (fe_plain (plain_un h)), (fe_fl _).2 (fe_plain (plain_un h))⟩
+/-- Pushing in keeps the condition. -/
+theorem fl_inner (p : F) : (Fl p → Fl (inner p)) ∧ (Fl' p → Fl' (inner p)) := by
+  induction p with
+  | atom => exact ⟨id, id⟩
+  | neg p ih => exact ⟨ih.2, ih.1⟩
+  | disj p r ih jh => exact ⟨And.imp ih.1 jh.1, And.imp ih.2 jh.2⟩
+  | bind c k p ih =>
+    cases c with
+    | univ =>
+      refine ⟨fun h => ?_, fun h => ?_⟩
+      · show Fl (sink univ k (inner p))
+        unfold sink; split
+        · exact (fl_go _).1 (ih.1 h)
+        · exact (fl_apply (plainAct_open 0) _).1 (ih.1 h)
+      · show Fl' (sink univ k (inner p))
+        rw [inner_plain h]; exact (fl_sink_plain univ h).2
+    | exist =>
+      refine ⟨fun h => ?_, fun h => ?_⟩
+      · show Fl (sink exist k (inner p))
+        rw [inner_plain h]; exact (fl_sink_plain exist h).1
+      · show Fl' (sink exist k (inner p))
+        unfold sink; split
+        · exact (fl_go _).2 (ih.2 h)
+        · exact (fl_apply (plainAct_open 0) _).2 (ih.2 h)
+
 /-- **What `Prac` proves**, for such formulas, exactly: what is valid. `XTrace` and `GTrace` prove no more of them. -/
 theorem prac_iff (sup : GenX.Supply G) (h : Fine G p) (f : Fl (inner p)) :
     (Prac G p ↔ Valid G p) ∧ (XTrace G p ↔ Prac G p) ∧ (GTrace G p ↔ Prac G p) := by
@@ -448,3 +512,41 @@ theorem prac_iff (sup : GenX.Supply G) (h : Fine G p) (f : Fl (inner p)) :
   exact ⟨⟨free_valid, fun v => (main v).1⟩, ⟨fun x => (main (gtrace_valid (.ofX x))).1, fun d => (main (free_valid d)).2⟩,
     fun g => (main (gtrace_valid g)).1, fun d => .ofX (main (free_valid d)).2⟩
 end M2.SectionB.Hist
+
+#print axioms M2.SectionB.Hist.fe_plain
+#print axioms M2.SectionB.Hist.fe_flat
+#print axioms M2.SectionB.Hist.fe_apply
+#print axioms M2.SectionB.Hist.e_neg
+#print axioms M2.SectionB.Hist.e_left
+#print axioms M2.SectionB.Hist.e_right
+#print axioms M2.SectionB.Hist.at_sh
+#print axioms M2.SectionB.Hist.fe_pull
+#print axioms M2.SectionB.Hist.big_plain
+#print axioms M2.SectionB.Hist.qc_plain
+#print axioms M2.SectionB.Hist.rel_spec
+#print axioms M2.SectionB.Hist.fine_l
+#print axioms M2.SectionB.Hist.fine_r
+#print axioms M2.SectionB.Hist.rel_fine
+#print axioms M2.SectionB.Hist.rel_exists
+#print axioms M2.SectionB.Hist.ev_big
+#print axioms M2.SectionB.Hist.fe_mono
+#print axioms M2.SectionB.Hist.rel_up
+#print axioms M2.SectionB.Hist.rel_down
+#print axioms M2.SectionB.Hist.rel_valid
+#print axioms M2.SectionB.Hist.rel_pull
+#print axioms M2.SectionB.Hist.fe_free
+#print axioms M2.SectionB.Hist.PX.context
+#print axioms M2.SectionB.Hist.PX.detach
+#print axioms M2.SectionB.Hist.PX.generalize
+#print axioms M2.SectionB.Hist.prac_steps
+#print axioms M2.SectionB.Hist.xsteps_map
+#print axioms M2.SectionB.Hist.rel_prac
+#print axioms M2.SectionB.Hist.fl_apply
+#print axioms M2.SectionB.Hist.fl_fe
+#print axioms M2.SectionB.Hist.fl_pull
+#print axioms M2.SectionB.Hist.fe_fl
+#print axioms M2.SectionB.Hist.prac_complete
+#print axioms M2.SectionB.Hist.fl_go
+#print axioms M2.SectionB.Hist.fl_sink_plain
+#print axioms M2.SectionB.Hist.fl_inner
+#print axioms M2.SectionB.Hist.prac_iff

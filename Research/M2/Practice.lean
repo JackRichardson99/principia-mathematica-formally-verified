@@ -210,3 +210,23 @@ theorem prac_ap (h : Prac G p) : Ap (inner p) := by
     rw [inner_apply]; exact ((ap_sink _).1 ((ap_apply _ _).1.mpr ih)).1
 
 end M2.SectionB.Hist
+
+#print axioms M2.SectionB.Hist.out_plain
+#print axioms M2.SectionB.Hist.flat_plain
+#print axioms M2.SectionB.Hist.apt_plain
+#print axioms M2.SectionB.Hist.out_idle
+#print axioms M2.SectionB.Hist.plain_un
+#print axioms M2.SectionB.Hist.flat_apply
+#print axioms M2.SectionB.Hist.histX_line3
+#print axioms M2.SectionB.Hist.line3_prac
+#print axioms M2.SectionB.Hist.histX_prac
+#print axioms M2.SectionB.Hist.free_valid
+#print axioms M2.SectionB.Hist.out_under
+#print axioms M2.SectionB.Hist.ap_apply
+#print axioms M2.SectionB.Hist.ap_plain
+#print axioms M2.SectionB.Hist.ap_go
+#print axioms M2.SectionB.Hist.ap_sink
+#print axioms M2.SectionB.Hist.ap_inner
+#print axioms M2.SectionB.Hist.out_inner
+#print axioms M2.SectionB.Hist.inner_steps
+#print axioms M2.SectionB.Hist.prac_ap
