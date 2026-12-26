@@ -118,11 +118,11 @@ class Fidelity(unittest.TestCase):
         rows = self.rows(("3", "2.1", "demonstration"), ("2.1", "1.1", "definition"), ("3", "9.9", "prose"), ("3", "8.8", "second demonstration"))
         local = {"3": "EXACT", "2.1": "EXACT", "1.1": "PARTIAL", "9.9": "UNRESOLVED", "8.8": "UNRESOLVED"}
         self.assertEqual(bg.inheritance(rows, local)["3"], ("PARTIAL", ["1.1"], []))
-        self.assertEqual(bg.inheritance(rows, local)["1.1"][0], "")
+        self.assertEqual(bg.inheritance(rows, local)["1.1"][0], "none")
 
     def test_a_number_without_a_class_is_reported_and_is_not_exact(self):
         rows = self.rows(("3", "2.1", "demonstration"))
-        self.assertEqual(bg.inheritance(rows, {"3": "EXACT"})["3"], ("", [], ["2.1"]))
+        self.assertEqual(bg.inheritance(rows, {"3": "EXACT"})["3"], ("none", [], ["2.1"]))
 
     def test_an_unknown_class_is_refused(self):
         with tempfile.TemporaryDirectory() as t:
