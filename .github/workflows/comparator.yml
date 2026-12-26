@@ -2039,4 +2039,4 @@ jobs:
         run: python3 scripts/check_handover_names.py
       - name: Check the handover file hashes
         run: |
-          for d in cc-012 cc-027 cc-044 cc-065 cc-090 cc-120 cc-116 cc-142; do (cd "handover/$d" && sha256sum --quiet -c SHA256SUMS); done
+          for d in cc-012 cc-027 cc-044 cc-065 cc-090 cc-120 cc-116 cc-142 cc-142-rest; do (cd "handover/$d" && sha256sum --quiet -c SHA256SUMS); done

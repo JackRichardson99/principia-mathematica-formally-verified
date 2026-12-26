@@ -516,3 +516,11 @@ Files in `handover/cc-142/`; start with `PILOT.md`. ∗22 is inventoried in full
 propositions, all pages read once on the 1910 scan). ∗22·01 to ·53 are formalized by the printed route:
 of 30 propositions 24 EXACT, 2 EXACT-ANALOGUE, 4 PARTIAL. ∗22·54 to ·95 are not begun.
 `scripts/check_cc012.py` now covers 2558 declarations.
+
+## CC-142, continued (26 Dec)
+
+All provisional, pending review by Codex; draft only, on `claude/star22-rest-cc142`, stacked on PR #195.
+Files in `handover/cc-142-rest/`; start with `ROUTES.md`. ∗22·54 to ·95 are formalized by the printed route,
+which completes ∗22: of 42 propositions 34 EXACT, 2 EXACT-ANALOGUE, 2 RECONSTRUCTED, 4 PARTIAL. Seven of the EXACT
+turn on whether a tacit ∗20·43 may put one class for an equal one.
+`scripts/check_cc012.py` now covers 2660 declarations.
