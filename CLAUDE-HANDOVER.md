@@ -546,3 +546,8 @@ Jack decided that an uncited ∗13·16 and an uncited ∗11·55 stay substantive
 
 `handover/fidelity-standard/AUDIT.md` §8. ∗14·111 is PARTIAL, since ∗11·23 is not cited; ∗14·112, ∗14·113 and ∗14·145 now inherit PARTIAL. ∗20·6 is EXACT if ∗10·01, a definition in PM, may be a proved equivalence in Lean: a question for the reviewer.
 ∗21·633 inherits RECONSTRUCTED, a correction. 129 routes now. Provisional; draft only, on `claude/audit-14-111-20-6`, stacked on PR #210.
+
+## The last 21 numbers of ∗14, ∗20 and ∗21 audited (27 Dec)
+
+`handover/fidelity-standard/AUDIT.md` §9. 10 EXACT (7 of them inherit PARTIAL), 2 EXACT-ANALOGUE, 2 RECONSTRUCTED, 6 PARTIAL, and ∗14·3 UNRESOLVED. No class given before changes. 150 routes now, and none of them rests on an unaudited number of those chapters.
+New emendations E10 to E12. New Lean: `Research/M3/Star14AuditedB.lean`, `Star20AuditedC.lean`. The omission register has a row more, ∗20·19 (∗11·54). Provisional; draft only, on `claude/audit-remaining-21`, stacked on PR #213.

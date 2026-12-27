@@ -69,9 +69,9 @@ Longer equations were not covered. There will be more of this kind, so the 71 is
 | a factor passes an inner (∃) | 17 | 17 |
 | the order of (∃) | 16 | 15 |
 | a factor and the order | 8 | 0 |
-| two independent factors | 12 | 0 |
+| two independent factors | 12 | 1 |
 | a factor passes an inner (x) | 16 | 4 |
-| all steps | 69 | 36 |
+| all steps | 69 | 37 |
 
 The rules are ∗11·55 (once ∗10·35 in its place); ∗11·23, ·24 or ·2; ∗11·6, which does both; ∗11·54; and ∗11·62. The first three lines of that table, by part of the book:
 
@@ -118,12 +118,13 @@ We found no such convention in the text. The registers give the frequency, so th
 
 - **In the 127 routes that had a class, nothing changes.** Every uncited row that belongs to one of them is at a route already PARTIAL, on the same ground. The script checks this.
 - **∗14·111** has been audited since and is PARTIAL, on this ground (`../fidelity-standard/AUDIT.md` §8).
-- **∗14·14 and ∗14·144** have uncited rows and no class yet. When they are audited under version 2.2 those rows will be grounds for PARTIAL. For ∗14·14 the question is only whether ∗13·12 may stand for ∗13·13.
+- **∗14·14 and ∗14·144** have been audited since and are PARTIAL, on the ground of their rows here (`../fidelity-standard/AUDIT.md` §9). For ∗14·14 it can still be asked whether ∗13·12 may stand for ∗13·13.
+- **∗20·19** is PARTIAL too. Its row, line (5), was added on 27 December: ∗12·1 gives (∃φ) and (∃θ), and the line before has (∃φ, θ). It is the one place we have where ∗11·54 is wanted and not cited. The citations of ∗11·54 were read for this register; places without it were not searched for as such, so there may be more.
 - ∗24·37, ∗33·45 and everything after is for whoever classifies those numbers. A row here is evidence and not a class.
 
 ## 5. Method and limits
 
-1. **Text.** The Gutenberg transcription (no. 78050), Volume I to p. 666. For the places in the column "page_image_read" = yes the page was read in an image of the first edition as well (Wikimedia Commons, Michigan copy). That is 72 of the 204 rows, on 28 pages. The others were not compared with the page.
+1. **Text.** The Gutenberg transcription (no. 78050), Volume I to p. 666. For the places in the column "page_image_read" = yes the page was read in an image of the first edition as well (Wikimedia Commons, Michigan copy). That is 86 of the 205 rows, on 32 pages. The others were not compared with the page.
 2. **What was read.** Every citation of ∗13·1 to ∗13·22, ∗14·13, ·131, ·142, ·15, ·16, ·202, ·205, ∗20·21, ·53, ·54, ∗21·21, ·54, ∗11·2 to ·24, ∗11·54, ·55, ·6 and ·62. A program compared each pair of adjacent lines in all demonstrations: for an equation that comes back turned round, and for a change in the number or order of the quantifiers. Its hits were read.
 3. **What can be missing.** The further kind of turning in §1, which was only sampled; steps where the print gives only references, unless they were known from the audit of ∗14, ∗20 and ∗21; steps where a line has no "∃" in print because a defined sign hides it; turnings under ∗20·43 or ∗21·43. So the uncited counts are lower bounds.
 4. **What can be wrong.** That a step needs the reference is our judgement, line by line. A step that ∗13·195 or ∗20·1 can do with the other factors taken inside its φ was left out: ∗97·402, for example. So was ∗30·501, where the factor is inside the scope of the inner "(∃c)" already.
