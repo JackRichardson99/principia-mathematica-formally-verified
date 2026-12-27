@@ -24,16 +24,46 @@ number,step,printed,printed_citation,lean,form,tacit,note
 ∗14·122,(2),≡. φb,∗13·195,p14_122_2,as printed,T3-09,"∗13·195 has x = b . φx, the factors in the other order"
 ∗14·122,(3),φx .⊃ₓ. x = b : (∃x) . φx :≡: φx .⊃ₓ. x = b : φb,(2) . ∗5·32,p14_122_3,as printed,,
 ∗14·122,Prop,the two equivalences,(1) . (3),p14_122_lines p14_122,as printed,,
+∗14·123,1,"φ(z,w) .≡_{z,w}. z = x . w = y :≡: φ(z,w) .⊃_{z,w}. z = x . w = y : z = x . w = y .⊃_{z,w}. φ(z,w)",∗11·31,p14_123_a,as printed,,
+∗14·123,(1),"≡: φ(z,w) .⊃_{z,w}. z = x . w = y : φ(x,y)",∗13·21,p14_123_1,as printed,,
+∗14·123,3,"φ(z,w) .⊃. z = x . w = y :⊃: φ(z,w) .≡. φ(z,w) . z = x . w = y",∗4·71,p14_123_b,as printed,,inside the proof
+∗14·123,4,"φ(z,w) .⊃_{z,w}. z = x . w = y :⊃: φ(z,w) .≡_{z,w}. φ(z,w) . z = x . w = y",∗11·11·32,p14_123_b,as printed,,
+∗14·123,5,"⊃: (∃z,w) . φ(z,w) .≡. (∃z,w) . φ(z,w) . z = x . w = y",∗11·341,p14_123_c,as printed,,
+∗14·123,(2),"≡. φ(x,y)",∗13·22,p14_123_2,as printed,T3-09,∗13·22 has the factors in the other order
+∗14·123,(3),"φ(z,w) .⊃_{z,w}. z = x . w = y : (∃z,w) . φ(z,w) :≡: φ(z,w) .⊃_{z,w}. z = x . w = y : φ(x,y)",(2) . ∗5·32,p14_123_3,as printed,,
+∗14·123,Prop,"φ(z,w) .≡_{z,w}. z = x . w = y :≡: … φ(x,y) :≡: … (∃z,w) . φ(z,w)",(1) . (3),p14_123_lines,as printed,,
+∗14·124,(1),"(∃x,y) : φ(z,w) .≡_{z,w}. z = x . w = y :⊃. (∃x,y) . φ(x,y)",∗14·123 . ∗3·27,p14_124_1,as printed,T3-08,
+∗14·124,2,"φ(z,w) .≡_{z,w}. z = x . w = y :⊃: φ(z,w) . φ(u,v) .⊃. z = x . w = y . u = x . v = y",∗11·1 . ∗3·47,p14_124_a,as printed,,
+∗14·124,(2),⊃. z = u . w = v,∗13·172,p14_124_2,as printed,,
+∗14·124,(3),"(∃x,y) : φ(z,w) .≡_{z,w}. z = x . w = y :⊃: φ(z,w) . φ(u,v) .⊃. z = u . w = v",(2) . ∗11·11·35,p14_124_3,as printed,,
+∗14·124,(4),"… ⊃: φ(z,w) . φ(u,v) .⊃_{z,w,u,v}. z = u . w = v",(3) . ∗11·11·3,p14_124_4,as printed,,
+∗14·124,5,"φ(x,y) : φ(z,w) . φ(u,v) .⊃_{z,w,u,v}. z = u . w = v :⊃: φ(x,y) : φ(z,w) . φ(x,y) .⊃_{z,w}. z = x . w = y",∗11·1,p14_124_b,as printed,T3-02,
+∗14·124,6,"⊃: φ(x,y) : φ(z,w) .⊃_{z,w}. z = x . w = y",∗5·33,p14_124_c,as printed,T3-03; T3-02,"∗5·33 is used under ""(z,w)"""
+∗14·124,(5),"⊃: φ(z,w) .≡_{z,w}. z = x . w = y",∗14·123,p14_124_5,as printed,,
+∗14·124,(6),"(∃x,y) . φ(x,y) : φ(z,w) . φ(u,v) .⊃_{z,w,u,v}. z = u . w = v :⊃: (∃x,y) : φ(z,w) .≡_{z,w}. z = x . w = y",(5) . ∗11·11·34·45,p14_124_6,as printed,,
+∗14·124,Prop,"(∃x,y) : φ(z,w) .≡_{z,w}. z = x . w = y :≡: (∃x,y) . φ(x,y) : φ(z,w) . φ(u,v) .⊃_{z,w,u,v}. z = u . w = v",(1) . (4) . (6),p14_124_lines,as printed,,
 ∗14·13,(1),a = (ιx)(φx) .≡: (∃b) : φx .≡ₓ. x = b : a = b,∗14·1,route_1,as printed,,
 ∗14·13,2,φx .≡ₓ. x = b : a = b :≡: φx .≡ₓ. x = b : b = a,∗13·16 . ∗4·36,route_13,as printed,,inside the proof
 ∗14·13,3,(∃b) : … a = b :≡: (∃b) : … b = a,∗10·11·281,route_13,as printed,,inside the proof
 ∗14·13,(2),≡: (ιx)(φx) = a,∗14·1,route_1,as printed,,
 ∗14·13,Prop,a = (ιx)(φx) .≡. (ιx)(φx) = a,(1) . (2),route_13,as printed,,
+∗14·131,1,(ιx)(φx) = (ιx)(ψx) .≡:. (∃b) : φx .≡ₓ. x = b : b = (ιx)(ψx),∗14·1,p14_131_a,as printed,,one formula in Lean (def_14_1)
+∗14·131,2,≡:. (∃b) :. φx .≡ₓ. x = b :. (∃c) : ψx .≡ₓ. x = c : b = c,∗14·1,p14_131_a,as printed,,one formula in Lean (def_14_1)
+∗14·131,3,≡:. (∃c) :. ψx .≡ₓ. x = c :. (∃b) : φx .≡ₓ. x = b : b = c,∗11·6,p14_131_b,as printed,,
+∗14·131,4,≡:. (∃c) :. ψx .≡ₓ. x = c : (ιx)(φx) = c,∗14·1,p14_131_b,as printed,,one formula in Lean (def_14_1)
+∗14·131,5,≡:. (∃c) :. ψx .≡ₓ. x = c : c = (ιx)(φx),∗14·13,p14_131_c,as printed,T3-09,"∗14·13 is used under ""(∃c)"""
+∗14·131,Prop,≡:. (ιx)(ψx) = (ιx)(φx),∗14·1,p14_131_lines,as printed,,
+∗14·14,Prop,a = b . b = (ιx)(φx) .⊃. a = (ιx)(φx),∗13·13,p14_14,needs what is not cited,,∗13·13 wants b = a; ∗13·16 is not cited
 ∗14·142,1,Hp .⊃:. (∃b) : φx .≡ₓ. x = b : a = b :. (∃c) : φx .≡ₓ. x = c : c = (ιx)(ψx),∗14·1,route_1,as printed,,
 ∗14·142,2,⊃:. φx .≡ₓ. x = a :. (∃c) : …,∗13·195,p14_142,needs what is not cited,,"∗13·195 takes b = a. That it is a = b needs ∗13·16, not cited, though cited for this in ∗14·13"
 ∗14·142,3,⊃:. (∃c) :. φx .≡ₓ. x = a : φx .≡ₓ. x = c : c = (ιx)(ψx),∗10·35,p14_142,as printed,,inside the proof
 ∗14·142,4,⊃:. (∃c) :. φx .≡ₓ. x = a : a = c : c = (ιx)(ψx),∗14·121,p14_142,as printed,,inside the proof
 ∗14·142,Prop,⊃:. a = (ιx)(ψx),∗3·27 . ∗13·195,p14_142,as printed,,the transcription has φ for ψ here; the page has ψ
+∗14·144,1,"Hp .⊃:. (∃a,b) : φx .≡ₓ. x = a : ψx .≡ₓ. x = b : a = b :. (∃c,d) : ψx .≡ₓ. x = c : χx .≡ₓ. x = d : c = d",∗14·111,p14_144,as printed,,inside the proof
+∗14·144,2,⊃:. (∃a) : φx .≡ₓ. x = a : ψx .≡ₓ. x = a :. (∃c) : ψx .≡ₓ. x = c : χx .≡ₓ. x = c,∗13·195,p14_144,needs what is not cited,,inside the proof. ∗13·195 wants b = a and d = c; ∗13·16 is not cited
+∗14·144,3,"⊃:. (∃a,c) : φx .≡ₓ. x = a : ψx .≡ₓ. x = a : ψx .≡ₓ. x = c : χx .≡ₓ. x = c",∗11·54,p14_144,as printed,,the Lean proof takes a and c one after the other
+∗14·144,4,"⊃:. (∃a,c) : φx .≡ₓ. x = a : χx .≡ₓ. x = c : a = c",∗14·121 . ∗11·42,p14_144_c,emended (E11),,"∗11·42 parts a conjunction under ""(∃x,y)"" and does not give this; ∗11·34 does"
+∗14·144,Prop,⊃:. (ιx)(φx) = (ιx)(χx),∗14·111,p14_144,as printed,,
 ∗14·145,(1),a = (ιx)(φx) .≡: (∃b) : φx .≡ₓ. x = b : a = b :≡: φx .≡ₓ. x = a,∗14·1 . ∗13·195,p14_145,needs what is not cited,,"as in ∗14·142: a = b for b = a by ∗13·16, not cited"
 ∗14·145,2,Hp .≡:. φx .≡ₓ. x = a :. (∃b) : ψx .≡ₓ. x = b : a = b,(1) . ∗14·1,p14_145,as printed,,inside the proof
 ∗14·145,3,≡:. (∃b) :. φx .≡ₓ. x = a : ψx .≡ₓ. x = b : a = b,∗10·35,p14_145,as printed,,inside the proof
@@ -71,6 +101,15 @@ number,step,printed,printed_citation,lean,form,tacit,note
 ∗14·202,1,(ιx)(φx) = b .≡: (∃c) : φx .≡ₓ. x = c : c = b,∗14·1,route_1,as printed,,
 ∗14·202,2,≡: φx .≡ₓ. x = b,∗13·195,p14_202,as printed,,the first half
 ∗14·202,Prop,the second half: φx .≡ₓ. b = x :≡: b = (ιx)(φx),"""in the same way""",p14_202,needs what is not cited,,"x = b and b = x are exchanged by ∗13·16, not cited; ∗13·195 does not do it"
+∗14·203,(1),"E!(ιx)(φx) .⊃: (∃x) . φx : φx . φy .⊃ₓ,ᵧ. x = y",∗14·12·201,p14_203_1,as printed,,
+∗14·203,2,"φb : φx . φy .⊃ₓ,ᵧ. x = y :⊃: φb : φx . φb .⊃ₓ. x = b",∗10·1,p14_203_a,as printed,T3-02,
+∗14·203,3,⊃: φb : φx .⊃ₓ. x = b,∗5·33,p14_203_b,as printed,T3-03; T3-02,"∗5·33 is used under ""(x)"""
+∗14·203,4,⊃: x = b .⊃ₓ. φx : φx .⊃ₓ. x = b,∗13·191,p14_203_c,as printed,,
+∗14·203,(2),⊃: φx .≡ₓ. x = b,∗10·22,p14_203_2,as printed,,
+∗14·203,6,"(∃b) : φb : φx . φy .⊃ₓ,ᵧ. x = y :⊃: (∃b) : φx .≡ₓ. x = b",(2) . ∗10·1·28,p14_203_d,emended (E10),,"(2) has to be generalized for ∗10·28: ∗10·11, not ∗10·1"
+∗14·203,7,"(∃b) . φb : φx . φy .⊃ₓ,ᵧ. x = y :⊃: (∃b) : φx .≡ₓ. x = b",∗10·35,p14_203_3,as printed,T3-09,∗10·35 has the constant factor first
+∗14·203,(3),⊃: E!(ιx)(φx),∗14·11,p14_203_3,as printed,,one formula in Lean (def_14_11)
+∗14·203,Prop,"E!(ιx)(φx) .≡: (∃x) . φx : φx . φy .⊃ₓ,ᵧ. x = y",(1) . (3),p14_203_lines,as printed,,
 ∗14·204,1,(b) :. φx .≡ₓ. x = b :≡: (ιx)(φx) = b,∗14·202 . ∗10·11,p14_204_a,as printed,,
 ∗14·204,(1),(∃b) : φx .≡ₓ. x = b :≡: (∃b) . (ιx)(φx) = b,∗10·281,p14_204_lines,as printed,,
 ∗14·204,Prop,E!(ιx)(φx) .≡: (∃b) . (ιx)(φx) = b,(1) . ∗14·11,p14_204_lines p14_204,as printed,,
@@ -131,10 +170,16 @@ number,step,printed,printed_citation,lean,form,tacit,note
 ∗14·28,(1),φx .≡ₓ. x = b :≡: φx .≡ₓ. x = b : b = b,∗13·15 . ∗4·73,route_28,as printed,,inside the proof
 ∗14·28,(2),(∃b) : φx .≡ₓ. x = b :≡: (∃b) : φx .≡ₓ. x = b : b = b,(1) . ∗10·11·281,route_28,as printed,,inside the proof
 ∗14·28,Prop,E!(ιx)(φx) .≡. (ιx)(φx) = (ιx)(φx),(2) . ∗14·1·11,route_28,as printed,,both descriptions of the right side are eliminated together; with two scopes it is ∗14·111
+∗14·3,(1),φx .≡ₓ. x = b :⊃: [(ιx)(φx)] . χ(ιx)(φx) .≡. χb,∗14·242,p14_3,as printed,,inside the proof
+∗14·3,(2),"p ≡ q .⊃_{p,q}. f(p) ≡ f(q) : φx .≡ₓ. x = b :⊃: f{[(ιx)(φx)] . χ(ιx)(φx)} .≡. f(χb)",(1),p14_3,as printed,,"inside the proof. For a truth-function f the first hypothesis is a theorem, and it is not written"
+∗14·3,(3),φx .≡ₓ. x = b :⊃: [(ιx)(φx)] . f{χ(ιx)(φx)} .≡. f(χb),∗14·242,p14_3,as printed,,inside the proof
+∗14·3,(4),… φx .≡ₓ. x = b :⊃: f{[(ιx)(φx)] . χ(ιx)(φx)} .≡. [(ιx)(φx)] . f{χ(ιx)(φx)},(2) . (3),p14_3,as printed,,inside the proof
+∗14·3,Prop,"p ≡ q .⊃_{p,q}. f(p) ≡ f(q) : E!(ιx)(φx) :⊃: f{[(ιx)(φx)] . χ(ιx)(φx)} .≡. [(ιx)(φx)] . f{χ(ιx)(φx)}",(4) . ∗10·23 . ∗14·11,p14_3,as printed,T3-04,for truth-functions f only; ∗10·11 before ∗10·23 is not cited
 ∗14·31,(1),φx .≡ₓ. x = b :⊃: [(ιx)(φx)] . p ∨ χ(ιx)(φx) .≡. p ∨ χb,∗14·242,p14_31_1,as printed,,
 ∗14·31,(2),φx .≡ₓ. x = b :⊃: p ∨ [(ιx)(φx)] χ(ιx)(φx) .≡. p ∨ χb,∗14·242 . ∗4·37,p14_31_2,as printed,,two lines in PM
 ∗14·31,(3),φx .≡ₓ. x = b :⊃: [(ιx)(φx)] . p ∨ χ(ιx)(φx) .≡. p ∨ [(ιx)(φx)] χ(ιx)(φx),(1) . (2),p14_31_3,as printed,,
 ∗14·31,Prop,E!(ιx)(φx) .⊃:. …,(3) . ∗10·23 . ∗14·11,p14_31,as printed,T3-04,∗10·11 before ∗10·23 is not cited
+∗14·32,Prop,E!(ιx)(φx) .≡: [(ιx)(φx)] . ∼χ(ιx)(φx) .≡. ∼{[(ιx)(φx)] . χ(ιx)(φx)},∗14·242 . ∗4·11 . ∗10·23 . ∗14·11,p14_32,needs what is not cited,,"∗14·21, twice, for the way back"
 ∗14·33,(3),"as in ∗14·31 (3), with p ⊃",∗14·242 . ∗4·85,p14_33_3,supplied,,"""in precisely the same way as ∗14·31"" (p. 194)"
 ∗14·33,Prop,E!(ιx)(φx) .⊃:. [(ιx)(φx)] . p ⊃ χ(ιx)(φx) .≡: p .⊃. [(ιx)(φx)] . χ(ιx)(φx),∗10·23 . ∗14·11,p14_33,as printed,T3-04,
 ∗14·331,(3),"as in ∗14·31 (3), with ⊃ p",∗4·84 . ∗14·242,p14_331_3,supplied,,the same
@@ -175,12 +220,32 @@ number,step,printed,printed_citation,lean,form,tacit,note
 ∗20·17,1,(φ) . f{ẑ(φ!z)} .⊃. f{ẑ(φ!z)},∗10·1,p20_17,supplied,,
 ∗20·17,Prop,(φ) . f{ẑ(φ!z)} .⊃. f{ẑ(ψz)},∗20·16,p20_17,as printed,T3-04,"""(∃φ)"" is taken away by ∗10·23, not cited"
 ∗20·18,Prop,ẑ(φz) = ẑ(ψz) .⊃: f{ẑ(φz)} .≡. f{ẑ(ψz)},∗20·11·15,p20_18_lines,as printed,,the older proof has ∗20·14 for ∗20·15
+∗20·19,(1),ẑ(ψz) = ẑ(χz) .⊃: (f) : f!ẑ(ψz) .⊃. f!ẑ(χz),∗20·18 . ∗10·11·21,p20_19,as printed,,inside the proof
+∗20·19,(2),φ!x .≡ₓ. ψx : θ!x .≡ₓ. χx : f!ẑ(ψz) .⊃. f!ẑ(χz) :⊃: f!ẑ(φ!z) .⊃. f!ẑ(θ!z),∗20·18·15,p20_19,as printed,,"inside the proof, with χ left as it is"
+∗20·19,3,φ!x .≡ₓ. ψx : θ!x .≡ₓ. χx :. (f) : f!ẑ(ψz) .⊃. f!ẑ(χz) :.⊃:. (f) : f!ẑ(φ!z) .⊃. f!ẑ(θ!z),(2) . ∗10·11·27·33,p20_19,as printed,,"inside the proof, with χ left as it is"
+∗20·19,4,⊃:. φ!x .≡ₓ. φ!x :⊃: φ!x .≡ₓ. θ!x,∗20·112 . ∗10·1,p20_19,as printed,,∗12·1 at the function of ∗20·112 stands for ∗20·112 in the Lean proof
+∗20·19,5,⊃:. φ!x .≡ₓ. θ!x,∗4·2,p20_19,as printed,,inside the proof
+∗20·19,6,⊃:. ψx .≡ₓ. χx,∗10·301·32 . Hp,p20_19,as printed,,inside the proof
+∗20·19,(3),⊃:. ẑ(ψz) = ẑ(χz),∗20·15,p20_19,as printed,,inside the proof
+∗20·19,(4),"(∃φ,θ) : φ!x .≡ₓ. ψx : θ!x .≡ₓ. χx :. (f) : f!ẑ(ψz) .⊃. f!ẑ(χz) :.⊃. ẑ(ψz) = ẑ(χz)",(3) . ∗10·11·23·35,p20_19,as printed,,"not a line of the Lean proof, which has no ""(∃φ,θ)"""
+∗20·19,(5),(f) : f!ẑ(ψz) .⊃. f!ẑ(χz) :⊃. ẑ(ψz) = ẑ(χz),(4) . ∗12·1,p20_19,needs what is not cited,,"∗12·1 at ψ and at χ gives (∃φ) and (∃θ); ""(∃φ,θ)"" is by ∗11·54"
+∗20·19,Prop,ẑ(ψz) = ẑ(χz) .≡: (f) : f!ẑ(ψz) .⊃. f!ẑ(χz),(1) . (5),p20_19,as printed,,
+∗20·191,1,ẑ(ψz) = ẑ(χz) .⊃: (f) : f!ẑ(ψz) .≡. f!ẑ(χz),∗20·18,p20_191_a,supplied,T3-02,
+∗20·191,2,(f) : f!ẑ(ψz) .≡. f!ẑ(χz) :≡: (f) : f!ẑ(ψz) .⊃. f!ẑ(χz) :. (f) : f!ẑ(χz) .⊃. f!ẑ(ψz),∗10·22,p20_191_b,supplied,,
+∗20·191,Prop,ẑ(ψz) = ẑ(χz) .≡: (f) : f!ẑ(ψz) .≡. f!ẑ(χz),∗20·18·19 . ∗10·22,p20_191_lines,as printed,,
 ∗20·2,(1),ẑ(φz) = ẑ(φz) .≡: φx .≡ₓ. φx,∗20·15,p20_2_1,as printed,,
 ∗20·2,Prop,ẑ(φz) = ẑ(φz),(1) . ∗4·2 . ∗10·11,p20_2,as printed,,
 ∗20·21,Prop,ẑ(φz) = ẑ(ψz) .≡. ẑ(ψz) = ẑ(φz),∗20·15 . ∗10·32,p20_21,as printed,,
 ∗20·22,Prop,ẑ(φz) = ẑ(ψz) . ẑ(ψz) = ẑ(χz) .⊃. ẑ(φz) = ẑ(χz),∗20·15 . ∗10·301,p20_22_lines,as printed,,the older proof has ∗20·13·14 for ∗20·15
 ∗20·23,Prop,ẑ(φz) = ẑ(ψz) . ẑ(φz) = ẑ(χz) .⊃. ẑ(ψz) = ẑ(χz),∗20·21·22,p20_23,as printed,,
 ∗20·24,Prop,ẑ(ψz) = ẑ(φz) . ẑ(χz) = ẑ(φz) .⊃. ẑ(ψz) = ẑ(χz),∗20·21·22,p20_24,as printed,,
+∗20·25,1,α = ẑ(φz) .≡_α. α = ẑ(ψz) :⊃: ẑ(φz) = ẑ(φz) .≡. ẑ(φz) = ẑ(ψz),∗10·1,p20_25_wide p20_25,needs what is not cited,,"what the citation gives is p20_25_wide, where ""(∃φ)"" has the whole line; the print has it in each equation"
+∗20·25,(1),⊃: ẑ(φz) = ẑ(ψz),∗20·2,p20_25,as printed,,"inside the proof, through the φ!ẑ of ∗12·1"
+∗20·25,(2),ẑ(φz) = ẑ(ψz) .⊃: α = ẑ(φz) .⊃. α = ẑ(ψz),∗20·22 . Exp . Comm,p20_25,as printed,,two lines in PM; inside the proof
+∗20·25,(3),ẑ(φz) = ẑ(ψz) .⊃: α = ẑ(ψz) .⊃. α = ẑ(φz),∗20·24 . Exp,p20_25,as printed,,"two lines in PM; inside the proof, by ∗20·21·22 for ∗20·24"
+∗20·25,5,ẑ(φz) = ẑ(ψz) .⊃: α = ẑ(φz) .≡. α = ẑ(ψz),(2) . (3),p20_25,as printed,,inside the proof
+∗20·25,(4),ẑ(φz) = ẑ(ψz) .⊃: α = ẑ(φz) .≡_α. α = ẑ(ψz),∗10·11·21,p20_25,as printed,,inside the proof
+∗20·25,Prop,α = ẑ(φz) .≡_α. α = ẑ(ψz) :≡. ẑ(φz) = ẑ(ψz),(1) . (4),p20_25,as printed,,
 ∗20·3,1,x ∈ ẑ(ψz) .≡:. (∃φ) :. ψy .≡ᵧ. φ!y : x ∈ (φ!ẑ),∗20·1,p20_1 p20_1_turned Lines3,as printed,T3-10; T3-09,"ψy ≡ φ!y is the converse order to ∗20·01: ∗10·32, not cited"
 ∗20·3,2,≡:. (∃φ) :. ψy .≡ᵧ. φ!y : φ!x,(∗20·02),Lines3,as printed,,the same formula in Lean
 ∗20·3,3,≡:. (∃φ) :. ψy .≡ᵧ. φ!y : ψx,∗10·43,lines3 p20_3_c,as printed,T3-09,"∗10·43 under ""(∃φ)"", by ∗10·11·281, not cited"
@@ -212,6 +277,17 @@ number,step,printed,printed_citation,lean,form,tacit,note
 ∗20·51,Prop,(ιx)(φx) = b .≡: (ιx)(φx) ∈ α .≡_α. b ∈ α,,p20_51,as printed,,
 ∗20·52,(1),(∃b) . (ιx)(φx) = b .≡: (∃b) : (ιx)(φx) ∈ α .≡_α. b ∈ α,∗20·51 . ∗10·11·281,p20_52a,as printed,,
 ∗20·52,Prop,E!(ιx)(φx) .≡: (∃b) : (ιx)(φx) ∈ α .≡_α. b ∈ α,(1) . ∗14·204,p20_52,as printed,,
+∗20·53,1,β = α .⊃_β. φβ :⊃: α = α .⊃. φα,∗10·1,p20_53_a,as printed,,"the case of ∗10·1 for φ, by (∗20·07)"
+∗20·53,(1),⊃: φα,∗20·2,p20_53_1,as printed,,
+∗20·53,3,β = α .⊃: φα .⊃. φβ,∗20·18·21,p20_53_b,as printed,,
+∗20·53,4,φα .⊃: β = α .⊃. φβ,Comm,p20_53_c,as printed,,
+∗20·53,(2),φα .⊃: β = α .⊃_β. φβ,∗10·11·21,p20_53_2,as printed,,
+∗20·53,Prop,β = α .⊃_β. φβ :≡. φα,(1) . (2),p20_53_lines,as printed,,
+∗20·54,1,β = α . φβ .⊃_β. φα,∗20·18 . ∗10·11,p20_54_a,as printed,,
+∗20·54,(1),(∃β) . β = α . φβ .⊃. φα,∗10·23,p20_54_1,as printed,,
+∗20·54,3,φα .⊃. α = α . φα,∗20·2 . ∗3·2,p20_54_b,as printed,,
+∗20·54,(2),⊃. (∃β) . β = α . φβ,∗10·24,p20_54_2,as printed,,"the case of ∗10·24 for φ, by (∗20·071)"
+∗20·54,Prop,(∃β) . β = α . φβ .≡. φα,(1) . (2),p20_54_lines,as printed,,
 ∗20·56,1,ẑ(φz) = (ια)(x ∈ α .≡ₓ. φx),∗20·55,p20_55,supplied,,the bracket has no lines
 ∗20·56,2,ẑ(φz) = (ια)(x ∈ α .≡ₓ. φx) .⊃. E!(ια)(x ∈ α .≡ₓ. φx),∗14·21,p14_21_class,supplied,,∗14·21 at a class or relation
 ∗20·56,Prop,E!(ια)(x ∈ α .≡ₓ. φx),,p20_56_cited,as printed,,"""x ∈ α"" written out; p20_56' is for the other reading"
@@ -246,8 +322,13 @@ number,step,printed,printed_citation,lean,form,tacit,note
 ∗20·703,(2),"⊃: f{ẑ(φ!z), ẑ(ψ!z)} .≡_{φ,ψ}. g!{φ!ẑ, ψ!ẑ}",∗20·1 . ∗10·35,p20_703_2,emended (E4),T3-10; T3-09; T3-06; T3-09,"Lean has g!{ẑ(φ!z), ẑ(ψ!z)}. p20_703b is ∗20·1.∗10·35 at names, p20_703_1c the same under (φ,ψ)"
 ∗20·703,(3),"(∃g) : f{χ!ẑ, θ!ẑ} .≡_{χ,θ}. g!{χ!ẑ, θ!ẑ} :⊃: (∃g) : f{ẑ(φ!z), ẑ(ψ!z)} .≡_{φ,ψ}. g!{ẑ(φ!z), ẑ(ψ!z)}",(2) . ∗10·11·281,p20_703_3b,as printed; citation emended (E5),,∗10·28 for ∗10·281
 ∗20·703,Prop,"(∃g) : f{ẑ(φ!z), ẑ(ψ!z)} .≡_{φ,ψ}. g!{ẑ(φ!z), ẑ(ψ!z)}",(3) . ∗12·11,p20_703_lines,as printed,,∗12·11 at f is a hypothesis
+∗20·71,Prop,α = β .≡: g!α .⊃_g. g!β,∗20·19,p20_71_lines,as printed,,
 ∗20·8,1,Hp .⊃:. φx ∨ ∼φx .≡ₓ: x = a .∨. x ≠ a,∗13·3 . ∗10·11·21,p20_8_a,as printed,,"∗13·3 is only propositional in Lean, significance being typing there"
 ∗20·8,Prop,⊃:. x̂(φx ∨ ∼φx) = x̂(x = a .∨. x ≠ a),∗20·15,p20_8_lines,as printed,,the older proof has ∗20·13
+∗20·81,(1),Hp .⊃. x̂(φx ∨ ∼φx) = x̂(x = a .∨. x ≠ a),∗20·8,p20_81_3,as printed,,inside the proof
+∗20·81,(2),Hp .⊃. x̂(ψx ∨ ∼ψx) = x̂(x = a .∨. x ≠ a),∗20·8,p20_81_3,as printed,,inside the proof
+∗20·81,3,Hp .⊃. x̂(φx ∨ ∼φx) = x̂(x = a .∨. x ≠ a) . x̂(ψx ∨ ∼ψx) = x̂(x = a .∨. x ≠ a),(1) . (2) . ∗10·121·13 . Comp,p20_81_type p20_81_3,as printed; what ∗10·121·13 say is supplied (E12),,"p20_81_type is the use that PM describe on p. 209: the ""a"" of (1) and that of (2) have one type"
+∗20·81,Prop,⊃. x̂(φx ∨ ∼φx) = x̂(ψx ∨ ∼ψx),∗20·24,p20_81_lines,as printed,,
 ∗21·1,Prop,"f{x̂ŷψ(x, y)} .≡: (∃φ) : φ!(x, y) .≡ₓ,ᵧ. ψ(x, y) : f{φ!(û, v̂)}",∗4·2 . (∗21·01),p20_1,as printed,,
 ∗21·11,1,"the lines of ∗20·11, with ""≡ₓ,ᵧ""",∗4·86·36 . ∗10·281,p20_11_at p20_11_all p20_11_b,supplied,T3-06; T3-07; T3-02; T3-06,as in ∗20·11
 ∗21·11,Prop,"ψ(x, y) .≡ₓ,ᵧ. χ(x, y) :⊃: f{x̂ŷψ(x, y)} .≡. f{x̂ŷχ(x, y)}",∗21·1,p20_11_lines,as printed,,
@@ -265,6 +346,10 @@ number,step,printed,printed_citation,lean,form,tacit,note
 ∗21·16,Prop,"(∃φ) : f{x̂ŷψ(x, y)} .≡. f{x̂ŷφ!(x, y)}",∗21·12,p20_16,as printed,T3-08,as ∗20·16
 ∗21·17,Prop,"(φ) . f{x̂ŷφ!(x, y)} .⊃. f{x̂ŷψ(x, y)}",∗21·16 . ∗10·1,p20_17,as printed,T3-04,as ∗20·17
 ∗21·18,Prop,"x̂ŷφ(x, y) = x̂ŷψ(x, y) .⊃: f{x̂ŷφ(x, y)} .≡. f{x̂ŷψ(x, y)}",∗21·11·15,p20_18_lines,as printed,,
+∗21·19,Prop,"x̂ŷψ(x,y) = x̂ŷχ(x,y) .≡: (f) : f!x̂ŷψ(x,y) .⊃. f!x̂ŷχ(x,y)",∗21·18 . ∗10·11·21 . ∗21·1 . ∗10·35 . (∗13·01) . ∗21·112 . ∗10·301,p20_19,needs what is not cited,,"∗12·11 and ∗11·54, for the way back; proved as ∗20·19"
+∗21·191,1,"x̂ŷψ(x,y) = x̂ŷχ(x,y) .⊃: (f) : f!x̂ŷψ(x,y) .≡. f!x̂ŷχ(x,y)",∗21·18,p20_191_a,supplied,T3-02,
+∗21·191,2,"(f) : f!x̂ŷψ(x,y) .≡. f!x̂ŷχ(x,y) :⊃: (f) : f!x̂ŷψ(x,y) .⊃. f!x̂ŷχ(x,y)",∗21·19,p21_191_lines,supplied,T3-06,inside the proof
+∗21·191,Prop,"x̂ŷψ(x,y) = x̂ŷχ(x,y) .≡: (f) : f!x̂ŷψ(x,y) .≡. f!x̂ŷχ(x,y)",∗21·18·19,p21_191_lines,as printed,,
 ∗21·2,Prop,"x̂ŷφ(x, y) = x̂ŷφ(x, y)",∗21·15 . ∗4·2,p20_2_1 p20_2,as printed,T3-01,∗11·11 is not cited; ∗10·11 is in ∗20·2
 ∗21·21,Prop,"x̂ŷφ(x, y) = x̂ŷψ(x, y) .≡. x̂ŷψ(x, y) = x̂ŷφ(x, y)",∗21·15 . ∗10·32,p20_21,as printed,,∗10·32 is for one variable; its analogue for two is used
 ∗21·22,Prop,"x̂ŷφ(x, y) = x̂ŷψ(x, y) . x̂ŷψ(x, y) = x̂ŷχ(x, y) .⊃. x̂ŷφ(x, y) = x̂ŷχ(x, y)",∗21·15 . ∗10·301,p20_22_lines,as printed,,"the same, of ∗10·301"
@@ -283,9 +368,21 @@ number,step,printed,printed_citation,lean,form,tacit,note
 ∗21·42,1,"x{x̂ŷφ(x, y)}y .≡ₓ,ᵧ. φ(x, y)",∗21·3,p21_3all,supplied,T3-01,"∗11·11, not cited"
 ∗21·42,Prop,x̂ŷ(xRy) = R,∗21·15,p20_32_lines,as printed,,
 ∗21·43,Prop,"R = S .≡: xRy .≡ₓ,ᵧ. xSy",∗21·15·3,in_both p20_31_std,as printed,T3-07,as ∗20·31
+∗21·53,1,S = R .⊃_S. φS :⊃: R = R .⊃. φR,∗10·1,p20_53_a,supplied,,"the case of ∗10·1 for φ, by (∗21·07)"
+∗21·53,(1),⊃: φR,∗21·2,p20_53_1,supplied,,
+∗21·53,3,S = R .⊃: φR .⊃. φS,∗21·18·21,p20_53_b,supplied,,
+∗21·53,4,φR .⊃: S = R .⊃. φS,(Comm is not cited),p20_53_c,supplied,,
+∗21·53,(2),φR .⊃: S = R .⊃_S. φS,∗10·11·21,p20_53_2,supplied,,
+∗21·53,Prop,S = R .⊃_S. φS :≡. φR,∗10·1 . ∗21·2·18·21 . ∗10·11·21,p20_53_lines,as printed,,
+∗21·54,1,S = R . φS .⊃_S. φR,∗21·18 . ∗10·11,p20_54_a,supplied,,
+∗21·54,(1),(∃S) . S = R . φS .⊃. φR,∗10·23,p20_54_1,supplied,,
+∗21·54,3,φR .⊃. R = R . φR,∗21·2,p20_54_b,supplied,,∗3·2 is not cited
+∗21·54,(2),⊃. (∃S) . S = R . φS,∗10·24,p20_54_2,supplied,,"the case of ∗10·24 for φ, by (∗21·071)"
+∗21·54,Prop,(∃S) . S = R . φS .≡. φR,∗21·18 . ∗10·11·23 . ∗21·2 . ∗10·24,p20_54_lines,as printed,,
 ∗21·56,1,"x̂ŷφ(x, y) = (ιR){xRy .≡_{x,y}. φ(x, y)}",∗21·55,p20_55,supplied,,the bracket has no lines
 ∗21·56,2,"x̂ŷφ(x, y) = (ιR){xRy .≡_{x,y}. φ(x, y)} .⊃. E!(ιR){xRy .≡_{x,y}. φ(x, y)}",∗14·21,p14_21_class,supplied,,∗14·21 at a class or relation
 ∗21·56,Prop,"E!(ιR){xRy .≡_{x,y}. φ(x, y)}",,p20_56_cited,as printed,,"""x ∈ α"" written out; p20_56' is for the other reading"
+∗21·6,Prop,(∃R) . fR .≡. ∼{(R) . ∼fR},proof as in ∗20·6,p20_6,as printed,,
 ∗21·61,Prop,(R) . fR .⊃. fS,proof as in ∗20·61,p20_61,as printed,,
 ∗21·62,Prop,"(in words) as ∗20·62, for relations",proof as in ∗20·62,g_62,emended (E9),,"a rule, and in words; the formal rule is ours"
 ∗21·63,1,"the second line of ∗20·63, for relations",proof as in ∗20·63,p20_63_b,emended (E8),,as in ∗20·63
@@ -308,3 +405,4 @@ number,step,printed,printed_citation,lean,form,tacit,note
 ∗21·704,Prop,"(∃g) : f(R, α) .≡_{R,α}. g!(R, α)",,p20_703_lines,as printed,,
 ∗21·705,(1) to (3),[Proof as in ∗20·703],∗20·703,p20_703_1 p20_703_1b p20_703_2 p20_703_3b,"as in ∗20·703, with E4 and E5",T3-06; T3-10; T3-09; T3-06; T3-09,for the types of α and R
 ∗21·705,Prop,"(∃g) : f(α, R) .≡_{α,R}. g!(α, R)",,p20_703_lines,as printed,,
+∗21·71,Prop,R = S .≡: g!R .⊃_g. g!S,proof as in ∗20·71,p20_71_lines,as printed,,

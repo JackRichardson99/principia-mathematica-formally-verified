@@ -4,7 +4,7 @@
 Lean checks the proofs and the lemmas named. It does not check a class.
 
 127 routes were gone through one by one: the 102 of PR #186 (audited before in PR #200) and the 25 of PR #189 (sixteen once called exact, nine in part;
-audited before in PR #193). The records of #193 and #200 are not changed. Two more numbers were audited later; they are in §8, and not in the figures of §§1 to 6.
+audited before in PR #193). The records of #193 and #200 are not changed. Two more numbers were audited later (§8), and then the last twenty-one (§9). They are not in the figures of §§1 to 6.
 
 ## 1. Result
 
@@ -137,3 +137,54 @@ No local class given before changes. ∗14·112 keeps its own: following the pat
 | EXACT, and nothing weaker behind it | 41 | 42 |
 | EXACT, and PARTIAL somewhere behind it | 35 | 36 |
 | EXACT, and RECONSTRUCTED at worst | 2 | 1 |
+
+## 9. The last twenty-one numbers
+
+27 December 2026. These are the propositions of ∗14, ∗20 and ∗21 that the dependency graph (PR #214) still listed as unaudited. With them every proposition that a route in the table rests on in those three chapters has a class.
+`ROUTE-CLASSES.csv` has 150 rows, `CONCORDANCE.csv` 407, `TACIT-STEPS.csv` 95. New Lean: `Research/M3/Star14AuditedB.lean` and `Star20AuditedC.lean`. Provisional like the rest.
+Read in the Michigan copy for this: pp. 185, 186, 187, 190, 194, 202, 203, 205, 209, 214. Not read in an image: pp. 189, 204, 208, 215, 216.
+
+| Class | Numbers | |
+|---|---|---|
+| EXACT | ∗14·123, ·124, ·131; ∗20·191, ·53, ·54, ·71; ∗21·191, ·53, ·54 | 10 |
+| EXACT-ANALOGUE | ∗21·6, ·71 | 2 |
+| RECONSTRUCTED | ∗14·203; ∗20·81 | 2 |
+| PARTIAL | ∗14·14, ·144, ·32; ∗20·19, ·25; ∗21·19 | 6 |
+| UNRESOLVED | ∗14·3 | 1 |
+
+**Why the six are PARTIAL.**
+
+| Route | What is not cited | Where |
+|---|---|---|
+| ∗14·14 | ∗13·16 | ∗13·13 wants b = a, and the hypothesis has a = b |
+| ∗14·144 | ∗13·16, twice | second line, by ∗13·195 |
+| ∗14·32 | ∗14·21, twice | the references give ⊃ and the proposition has ≡ |
+| ∗20·19 | ∗11·54 | line (5). Line (4) has "(∃φ, θ)", and ∗12·1 gives (∃φ) and (∃θ) one at a time |
+| ∗20·25 | a change of scope by ∗12·1, as at ∗20·55 | first line: "∗10·1" puts ẑ(φz) for α |
+| ∗21·19 | ∗12·11 and ∗11·54 | for the way back. The references are not those of ∗20·19. That this route cannot do without them is argued here, not proved |
+
+**Emendations** (`EMENDATIONS.csv`). ∗14·203 (p. 190) prints "∗10·1·28" where ∗10·11·28 is wanted (E10). ∗14·144 (p. 187) prints ∗11·42 where ∗11·34 is wanted (E11).
+At ∗20·81 PM cite ∗10·121 and ∗10·13 for a point about significance that has no formula; we supply one, in PM's own sense as they explain it on p. 209 (E12).
+
+**Questions for a reviewer.**
+
+1. **∗14·3 is UNRESOLVED.** PM bind the propositions p and q there, and say after the proof that this they "cannot do legitimately" without the hierarchy of propositions (p. 194). So the text does not settle what p, q and f range over.
+   `p14_3` follows every line with f a truth-function; on that reading the class would be RECONSTRUCTED. No route in the table cites ∗14·3.
+2. **∗20·53 and ∗20·54 (and ∗21·53, ·54) are EXACT with α read as ẑ(φ!z)**, which is how PM themselves read a real variable α at ∗20·61. If α is any class ẑ(φz), "∗10·1" is ∗20·17 and the first line of ∗20·53 is as at ∗20·25: ∗20·53 and ∗21·53 would be PARTIAL. For ∗20·54 and ∗21·54 the question is the same at ∗10·24.
+3. **∗21·6 depends on an open decision**: whether ∗10·01, a definition in PM, may be a proved equivalence in Lean (§8). If not, ∗21·6 is no more EXACT-ANALOGUE than ∗20·6 is EXACT.
+4. **∗20·81 against ∗20·631.** Both cite ∗10·121. In ∗20·631, which is PARTIAL, our proof makes no use of it; here it makes the use that PM describe.
+
+**What changes in rows given before.** No local class and no inherited class. The nine rows that named ∗14·203, ∗20·54 or ∗21·54 as unaudited (∗14·241; ∗20·55 to ·58; ∗21·55 to ·58) no longer do, and stay PARTIAL as they were.
+
+| | the 129 | with the 21 |
+|---|---|---|
+| EXACT | 79 | 89 |
+| EXACT-ANALOGUE | 14 | 16 |
+| RECONSTRUCTED | 14 | 16 |
+| PARTIAL | 22 | 28 |
+| UNRESOLVED | 0 | 1 |
+| EXACT, and nothing weaker behind it | 42 | 45 |
+| EXACT, and PARTIAL somewhere behind it | 36 | 43 |
+| EXACT, and RECONSTRUCTED at worst | 1 | 1 |
+
+"Nothing weaker behind it" is counted within ∗14, ∗20 and ∗21. ∗9 to ∗13 still have no classes.
