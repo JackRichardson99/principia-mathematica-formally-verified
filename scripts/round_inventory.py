@@ -2,14 +2,15 @@
 """CC-145: inventories of the draft pull requests of CC-125 to CC-143, read from their commits.
 
 Writes, in handover/cc-145 (#191 to #196), handover/cc-145-2 (#197 to #200),
-handover/cc-145-3 (#201 to #204) and handover/cc-145-4 (#205 and #206):
+handover/cc-145-3 (#201 to #204), handover/cc-145-4 (#205 and #206) and handover/cc-170 (#207 to #214):
   CHANGED-FILES.csv       every file that each pull request changes against the one below it
   THEOREMS.csv            every theorem that is new in these pull requests, with its axioms as recorded
   HISTORICAL-CLASSES.csv  every route that has a class of CC-126; from cc-145-3 on with its local and its inherited class
 Nothing is judged here: the records of each pull request are copied, with the commit they come from.
+`handover/cc-170/EVIDENCE.csv` is written by hand; only its references are checked.
 `--check` writes nothing and fails if a file differs. The commits must have been fetched.
 """
-import csv, io, subprocess, sys
+import csv, io, re, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,7 +34,16 @@ ROUNDS = {"cc-145": [
     (204, "4e64a11ad6218386e4b126b6491fcfa0e23c8148", "495498ba", None, None)],
     "cc-145-4": [
     (205, "61191f01ba4ec88942cdf3877099a3a9d3261cdb", "1f8a2b94", None, None),              # the graph; the handover is a later commit
-    (206, "99a9534704ccb6ef4423f97b80d3e35f2b6326e6", "798a3e95", "fidelity-standard", "ROUTE-CLASSES.csv")]}
+    (206, "99a9534704ccb6ef4423f97b80d3e35f2b6326e6", "798a3e95", "fidelity-standard", "ROUTE-CLASSES.csv")],
+    "cc-170": [
+    (207, "a652dd441290f25adbc9370b61f254c2d1c9f6e6", "2fe3d284", None, None),
+    (208, "63a141554c67f495f862aa6883f674b733018dee", "a863a248", None, None),
+    (209, "d6012248aa24ddb9a735143e2b234966c0a5c12a", "97022f7f", "cc-155", None),
+    (210, "21f1a1851a777c85102fc8dcb9fda6e3f5067a5a", "99a95347", None, None),
+    (211, "a9a6f42d5e5de82d39f75ecd644665fe8976c4bc", "e1eb9dbf", "cc-167", "ROUTE-CLASSES.csv"),
+    (212, "97022f7fbcbc4082595095a3ac5c29df3bf1574c", "1b249399", "cc-151", None),
+    (213, "bdb10a116bc2872bf55a4d68183bf46175e4051e", "21f1a185", "fidelity-standard", "ROUTE-CLASSES.csv"),
+    (214, "dcacd51119032404832bfcfa64ca83dfa698a144", "a652dd44", None, None)]}
 # The columns of the approved standard, version 2.1. The last two are only in the table of ∗22; elsewhere the figures would be the same.
 APPROVED = ["number", "page", "basis", "local_class", "inherited_class", "inherits", "class_before", "standard", "tacit_steps", "exchanges",
             "discharged_by_definition", "emendations", "uncited", "lean_route", "lean_other_proof", "reason", "inherited_class_with_omitted", "inherits_with_omitted"]
@@ -89,10 +99,31 @@ def inventory(out, prs):
     return bad
 
 
+def evidence(path):
+    """The register of evidence is written by hand. Its commits, its files and the theorems that it names must exist."""
+    bad, seen = [], {}
+    heads = {f"#{pr}": head for prs in ROUNDS.values() for pr, head, *_ in prs} | {"#185": "5f04b2aaac34a12d5c60a25c6f19969a03bf2f36"}
+    rows = list(csv.DictReader(io.StringIO(path.read_text(encoding="utf8"))))
+    for r in rows:
+        head = heads[r["pull_request"]]
+        if not head.startswith(r["commit"]):
+            bad.append(f"{r['id']}: {r['commit']} is not the commit of {r['pull_request']}")
+        if not git("ls-tree", head, r["record"]):
+            bad.append(f"{r['id']}: no {r['record']} at {head[:7]}")
+        if head not in seen:
+            seen[head] = set(re.findall(r"theorem ([^\s({:]+)", git("grep", "-hE", "theorem ", head, "--", "Research/*.lean")))
+        bad += [f"{r['id']}: no theorem {n} at {head[:7]}" for n in r["lean"].split() if n not in seen[head]]
+        if "Lean theorem" in r["kind"] and not r["lean"] and "each entry" not in r["kind"]:
+            bad.append(f"{r['id']}: names no theorem")
+    print(f"{path.parent.name}/{path.name}: {len(rows)} rows")
+    return bad
+
+
 def main():
     bad = [b for d, prs in ROUNDS.items() for b in inventory(ROOT / "handover" / d, prs)]
+    bad += evidence(ROOT / "handover/cc-170/EVIDENCE.csv")
     if bad:
-        sys.exit(f"differ from the commits: {', '.join(bad)}")
+        sys.exit(f"differs from the commits: {'; '.join(bad)}")
 
 
 if __name__ == "__main__":

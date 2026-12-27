@@ -521,3 +521,9 @@ of a route is still provisional. All 199 classed routes were audited again under
 
 Fourth round, the same day: draft pull requests #205 and #206, `handover/cc-145-4/UPDATE.md`. Standard 2.2 (T3.1); ∗20·13 and ∗20·14 stay PARTIAL, on two grounds; ranked impact of
 the PARTIAL routes in `Research/Dependencies/graph/IMPACT.md`.
+
+## CC-146 to CC-170 (26 Dec, consolidated)
+
+All provisional, pending review by Codex; draft pull requests #207 to #214, and the one that holds this line. Start with `handover/cc-170/CC-170-HANDOVER.md`, which can be read by itself: state of each
+assignment, exact commits, theorems, classes, evidence (`EVIDENCE.csv`), corrections, open decisions, verification. The graph goes through ∗23. `Hist` is the elementary-restriction reconstruction and `Prac` a
+reconstruction of the demonstrated practice; neither is called the historical calculus.
