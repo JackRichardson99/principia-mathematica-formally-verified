@@ -184,6 +184,11 @@ class Impact(unittest.TestCase):
         self.assertEqual(sum(im.shares(need, "abcd").values()), 3)
         self.assertEqual(im.best_sets(need, "abcd", 5), [(1, 1, [("p",), ("q",)]), (2, 3, [("p", "q")])])
 
+    def test_an_unresolved_dependency_stops_the_count(self):
+        self.assertEqual(im.unresolved({"a": {"b"}, "u": {"b"}}, {"a": "EXACT", "b": "EXACT", "u": "UNRESOLVED"}), {"u"})
+        with self.assertRaises(SystemExit):
+            im.unresolved({"a": {"b"}, "b": {"u"}}, {"a": "EXACT", "b": "EXACT", "u": "UNRESOLVED"})
+
     def test_an_unaudited_dependency_is_never_cleared(self):
         self.assertIn("unaudited", im.standing("c", {}, {"u"}))
         self.assertIn("PARTIAL and unaudited", im.standing("a", {"a": {"p"}}, {"u"}))

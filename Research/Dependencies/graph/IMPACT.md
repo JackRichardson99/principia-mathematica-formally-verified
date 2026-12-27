@@ -6,60 +6,71 @@ An EXACT route inherits PARTIAL if its citations go back to a PARTIAL one. "Repa
 most of them are PARTIAL for an omission in the print, and what can be done about it is for the audits to say. A route is freed only when *every* PARTIAL route behind it is repaired. What it then inherits may still be
 RECONSTRUCTED, and an unaudited number behind it stays unaudited.
 
-Two readings are kept apart. *Printed*: the citations that PM print. *With omitted*: also the references that PM say they leave out, in ∗22.
+Two readings are kept apart. *Printed*: the citations that PM print. *With omitted*: also the references that PM say they leave out, from ∗22·52 on.
 
-## The 38 PARTIAL routes, ranked
+## The 67 PARTIAL routes, ranked
 
 "Behind" counts the routes that go back to it; these counts overlap. "Freed alone": by this one repair. "Share": each EXACT route that inherits PARTIAL is one point, divided equally among the
 PARTIAL routes behind it. So the shares do not overlap, and add up to the number of these routes. The ranking goes by the share.
 
 |  | Route | Why it is PARTIAL | Behind EXACT | … on lines | … on references | Behind any route | Freed alone, EXACT | … any | Share | With omitted: behind EXACT | freed alone | share |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | ∗20·14 | not cited: ∗11·55 ∗13·16 | 56 | 18 | 38 | 116 | 0 | 1 | 24.58 | 78 | 0 | 35.58 |
-| 2 | ∗20·13 | not cited: ∗11·55 ∗13·16 | 44 | 18 | 26 | 97 | 0 | 0 | 20.67 | 66 | 0 | 31.67 |
-| 3 | ∗14·202 | not cited: ∗13·16 | 8 | 6 | 2 | 12 | 8 | 12 | 8.00 | 8 | 8 | 8.00 |
-| 4 | ∗21·13 | not cited: ∗11·55 ∗13·16 | 12 | 0 | 12 | 18 | 0 | 0 | 3.92 | 12 | 0 | 3.92 |
-| 5 | ∗21·14 | not cited: ∗11·55 ∗13·16 | 12 | 0 | 12 | 18 | 0 | 0 | 3.92 | 12 | 0 | 3.92 |
+| 1 | ∗20·14 | not cited: ∗11·55 ∗13·16 | 104 | 44 | 60 | 192 | 0 | 1 | 45.56 | 127 | 0 | 57.06 |
+| 2 | ∗20·13 | not cited: ∗11·55 ∗13·16 | 89 | 44 | 45 | 169 | 0 | 0 | 40.73 | 112 | 0 | 52.23 |
+| 3 | ∗14·202 | not cited: ∗13·16 | 8 | 6 | 2 | 14 | 8 | 14 | 8.00 | 8 | 8 | 8.00 |
+| 4 | ∗21·13 | not cited: ∗11·55 ∗13·16 | 15 | 0 | 15 | 22 | 0 | 0 | 4.83 | 15 | 0 | 4.83 |
+| 5 | ∗21·14 | not cited: ∗11·55 ∗13·16 | 15 | 0 | 15 | 22 | 0 | 0 | 4.83 | 15 | 0 | 4.83 |
 | 6 | ∗22·43 | not cited: ∗22·33 | 3 | 2 | 1 | 7 | 1 | 3 | 1.67 | 3 | 1 | 1.67 |
-| 7 | ∗20·4 | not cited: ∗11·23 | 4 | 0 | 4 | 7 | 0 | 0 | 1.33 | 4 | 0 | 1.33 |
-| 8 | ∗14·111 | not cited: ∗11·23; E1 | 1 | 0 | 1 | 3 | 1 | 3 | 1.00 | 1 | 1 | 1.00 |
-| 9 | ∗22·48 | not cited: ∗22·33; ∗10·413 | 1 | 1 | 0 | 3 | 0 | 1 | 0.33 | 1 | 0 | 0.33 |
-| 10 | ∗22·94 | not cited: ∗20·17, for the printed ∗10·1; change of scope, by ∗12·1 | 1 | 1 | 0 | 3 | 0 | 0 | 0.33 | 1 | 0 | 0.33 |
-| 11 | ∗21·4 | not cited: ∗11·23 | 1 | 0 | 1 | 1 | 0 | 0 | 0.25 | 1 | 0 | 0.25 |
-| 12 | ∗20·55 | not cited: ∗20·21; a change of scope by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 13 | ∗20·631 | citations not used: ∗20·151 ∗10·121 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 14 | ∗20·632 | citation not used: ∗10·122 | 0 | 0 | 0 | 1 | 0 | 1 | 0.00 | 0 | 0 | 0.00 |
-| 15 | ∗21·55 | not cited: ∗21·21; a change of scope by ∗12·11 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 16 | ∗22·32 | not cited: ∗20·3; ∗20·15 (∗20·13) | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 17 | ∗22·49 | not cited: ∗22·33; ∗10·413 | 0 | 0 | 0 | 1 | 0 | 1 | 0.00 | 0 | 0 | 0.00 |
-| 18 | ∗22·54 | not cited: change of scope, by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 19 | ∗22·55 | not cited: change of scope, by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 20 | ∗22·6 | not cited: ∗20·17, for the printed ∗10·1; change of scope, by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-|  | **all** |  | 66 | 24 | 42 | 137 |  |  | 66.00 | 88 |  | 88.00 |
+| 7 | ∗22·48 | not cited: ∗22·33; ∗10·413 | 6 | 4 | 2 | 15 | 0 | 1 | 1.64 | 6 | 0 | 1.64 |
+| 8 | ∗20·4 | not cited: ∗11·23 | 4 | 0 | 4 | 7 | 0 | 0 | 1.33 | 4 | 0 | 1.33 |
+| 9 | ∗14·111 | not cited: ∗11·23; E1 | 1 | 0 | 1 | 4 | 1 | 4 | 1.00 | 1 | 1 | 1.00 |
+| 10 | ∗20·19 | not cited: ∗11·54 | 2 | 0 | 2 | 3 | 0 | 0 | 0.67 | 2 | 0 | 0.67 |
+| 11 | ∗24·24 | not cited: ∗22·57 | 3 | 0 | 3 | 10 | 0 | 0 | 0.64 | 3 | 0 | 0.64 |
+| 12 | ∗22·55 | not cited: change of scope, by ∗12·1 | 2 | 1 | 1 | 5 | 0 | 0 | 0.42 | 2 | 0 | 0.42 |
+| 13 | ∗22·94 | not cited: ∗20·17, for the printed ∗10·1; change of scope, by ∗12·1 | 1 | 1 | 0 | 3 | 0 | 0 | 0.33 | 1 | 0 | 0.33 |
+| 14 | ∗24·23 | not cited: ∗22·51 | 1 | 0 | 1 | 3 | 0 | 0 | 0.33 | 1 | 0 | 0.33 |
+| 15 | ∗24·411 | not cited: ∗22·51 | 1 | 1 | 0 | 2 | 0 | 0 | 0.33 | 1 | 0 | 0.33 |
+| 16 | ∗24·45 | not cited: ∗22·51 | 1 | 1 | 0 | 1 | 0 | 0 | 0.33 | 1 | 0 | 0.33 |
+| 17 | ∗22·49 | not cited: ∗22·33; ∗10·413 | 1 | 1 | 0 | 2 | 0 | 1 | 0.25 | 1 | 0 | 0.25 |
+| 18 | ∗21·19 | not cited: ∗12·11; ∗11·54 | 1 | 0 | 1 | 1 | 0 | 0 | 0.25 | 1 | 0 | 0.25 |
+| 19 | ∗21·4 | not cited: ∗11·23 | 1 | 0 | 1 | 1 | 0 | 0 | 0.25 | 1 | 0 | 0.25 |
+| 20 | ∗24·48 | not cited: ∗22·51 ∗22·57 | 1 | 0 | 1 | 2 | 0 | 0 | 0.17 | 1 | 0 | 0.17 |
+| 21 | ∗24·35 | not cited: ∗22·51 | 1 | 0 | 1 | 2 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
+| 22 | ∗24·431 | not cited: ∗22·51 ∗22·7 | 1 | 0 | 1 | 1 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
+| 23 | ∗24·432 | not cited: ∗22·51 ∗22·52 ∗22·7 ∗22·57 | 1 | 0 | 1 | 1 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
+| 24 | ∗20·55 | not cited: ∗20·21; a change of scope by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 25 | ∗20·631 | citations not used: ∗20·151 ∗10·121 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 26 | ∗20·632 | citation not used: ∗10·122 | 0 | 0 | 0 | 1 | 0 | 1 | 0.00 | 0 | 0 | 0.00 |
+| 27 | ∗21·55 | not cited: ∗21·21; a change of scope by ∗12·11 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 28 | ∗22·32 | not cited: ∗20·3; ∗20·15 (∗20·13) | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 29 | ∗22·54 | not cited: change of scope, by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 30 | ∗22·6 | not cited: ∗20·17, for the printed ∗10·1; change of scope, by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 31 | ∗24·4 | not cited: ∗22·51 ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+|  | **all** |  | 114 | 50 | 64 | 216 |  |  | 114.00 | 137 |  | 137.00 |
 
-Nothing that has a class goes back to the other 18: ∗14·142, ∗14·145, ∗14·241, ∗20·57, ∗20·58, ∗20·59, ∗21·57, ∗21·58, ∗21·631, ∗21·632, ∗23·32, ∗23·43, ∗23·48, ∗23·49, ∗23·54, ∗23·55, ∗23·6, ∗23·94. Repairing one of them changes that route alone.
+Nothing that has a class goes back to the other 36: ∗14·14, ∗14·142, ∗14·144, ∗14·145, ∗14·241, ∗14·32, ∗20·25, ∗20·57, ∗20·58, ∗20·59, ∗21·57, ∗21·58, ∗21·631, ∗21·632, ∗23·32, ∗23·43, ∗23·48, ∗23·49, ∗23·54, ∗23·55, ∗23·6, ∗23·94, ∗24·101, ∗24·34, ∗24·36, ∗24·37, ∗24·401, ∗24·412, ∗24·47, ∗24·481, ∗24·49, ∗24·491, ∗24·492, ∗24·493, ∗24·494, ∗24·495. Repairing one of them changes that route alone.
 
 ## The best repairs together
 
 For each number of repairs, the most EXACT routes that can be freed, found by trying every set. The last column but one leaves out those with an unaudited number of ∗14 or later behind them.
 
-| Printed | Repair | EXACT routes freed | … on lines | … on references | … with nothing unaudited behind | Freed among all 137 that inherit PARTIAL |
+| Printed | Repair | EXACT routes freed | … on lines | … on references | … with nothing unaudited behind | Freed among all 216 that inherit PARTIAL |
 |---|---|---|---|---|---|---|
-| 1 | ∗14·202 | 8 | 6 | 2 | 8 | 12 |
-| 2 | ∗20·13, ∗20·14 | 36 | 14 | 22 | 36 | 76 |
-| 3 | ∗14·202, ∗20·13, ∗20·14 | 44 | 20 | 24 | 44 | 88 |
-| 4 | ∗14·202, ∗20·13, ∗20·14, ∗20·4 | 48 | 20 | 28 | 48 | 95 |
-| 5 | ∗14·202, ∗20·13, ∗20·14, ∗21·13, ∗21·14 | 55 | 20 | 35 | 55 | 104 |
-| 6 | ∗14·202, ∗20·13, ∗20·14, ∗20·4, ∗21·13, ∗21·14 | 59 | 20 | 39 | 59 | 111 |
+| 1 | ∗14·202 | 8 | 6 | 2 | 8 | 14 |
+| 2 | ∗20·13, ∗20·14 | 69 | 34 | 35 | 69 | 122 |
+| 3 | ∗14·202, ∗20·13, ∗20·14 | 77 | 40 | 37 | 77 | 136 |
+| 4 | ∗20·13, ∗20·14, ∗21·13, ∗21·14 | 82 | 34 | 48 | 82 | 141 |
+| 5 | ∗14·202, ∗20·13, ∗20·14, ∗21·13, ∗21·14 | 90 | 40 | 50 | 90 | 155 |
+| 6 | ∗14·202, ∗20·13, ∗20·14, ∗20·4, ∗21·13, ∗21·14 (or one of 1 other sets) | 94 | 40 | 54 | 94 | 162 |
 
-| With omitted | Repair | EXACT routes freed | … on lines | … on references | … with nothing unaudited behind | Freed among all 185 that inherit PARTIAL |
+| With omitted | Repair | EXACT routes freed | … on lines | … on references | … with nothing unaudited behind | Freed among all 266 that inherit PARTIAL |
 |---|---|---|---|---|---|---|
-| 1 | ∗14·202 | 8 | 6 | 2 | 8 | 12 |
-| 2 | ∗20·13, ∗20·14 | 58 | 14 | 44 | 58 | 103 |
-| 3 | ∗14·202, ∗20·13, ∗20·14 | 66 | 20 | 46 | 66 | 115 |
-| 4 | ∗14·202, ∗20·13, ∗20·14, ∗20·4 | 70 | 20 | 50 | 70 | 122 |
-| 5 | ∗14·202, ∗20·13, ∗20·14, ∗21·13, ∗21·14 | 77 | 20 | 57 | 77 | 152 |
-| 6 | ∗14·202, ∗20·13, ∗20·14, ∗20·4, ∗21·13, ∗21·14 | 81 | 20 | 61 | 81 | 159 |
+| 1 | ∗14·202 | 8 | 6 | 2 | 8 | 14 |
+| 2 | ∗20·13, ∗20·14 | 92 | 34 | 58 | 92 | 151 |
+| 3 | ∗14·202, ∗20·13, ∗20·14 | 100 | 40 | 60 | 100 | 165 |
+| 4 | ∗20·13, ∗20·14, ∗21·13, ∗21·14 | 105 | 34 | 71 | 105 | 191 |
+| 5 | ∗14·202, ∗20·13, ∗20·14, ∗21·13, ∗21·14 | 113 | 40 | 73 | 113 | 205 |
+| 6 | ∗14·202, ∗20·13, ∗20·14, ∗20·4, ∗21·13, ∗21·14 (or one of 1 other sets) | 117 | 40 | 77 | 117 | 212 |
 
 ## The omissions behind it
 
@@ -68,30 +79,42 @@ not a proposal: the approved standard allows none of these. The share is reckone
 
 | Not cited | PARTIAL routes that want it | … and nothing else | Behind EXACT | If it alone were allowed: EXACT freed | Share | With omitted: behind EXACT | freed | share |
 |---|---|---|---|---|---|---|---|---|
-| ∗13·16 | 8 | ∗14·142 ∗14·145 ∗14·202 ∗14·241 | 64 | 8 | 34.33 | 86 | 8 | 45.33 |
-| ∗11·55 | 4 | none | 56 | 0 | 26.33 | 78 | 0 | 37.33 |
+| ∗13·16 | 11 | ∗14·14 ∗14·142 ∗14·144 ∗14·145 ∗14·202 ∗14·241 ∗24·37 | 112 | 8 | 55.30 | 135 | 8 | 66.80 |
+| ∗11·55 | 4 | none | 104 | 0 | 47.30 | 127 | 0 | 58.80 |
+| ∗22·33 | 3 | ∗22·43 | 10 | 1 | 3.13 | 10 | 1 | 3.13 |
 | ∗11·23 | 4 | ∗14·111 ∗20·4 ∗20·59 ∗21·4 | 6 | 1 | 2.67 | 6 | 1 | 2.67 |
-| ∗22·33 | 3 | ∗22·43 | 4 | 1 | 1.92 | 4 | 1 | 1.92 |
-| a change of scope | 14 | ∗22·54 ∗22·55 ∗23·54 ∗23·55 | 1 | 0 | 0.25 | 1 | 0 | 0.25 |
-| ∗10·413 | 4 | none | 1 | 0 | 0.25 | 1 | 0 | 0.25 |
+| ∗10·413 | 4 | none | 7 | 0 | 1.47 | 7 | 0 | 1.47 |
+| ∗22·51 | 16 | ∗24·23 ∗24·34 ∗24·35 ∗24·411 ∗24·45 ∗24·47 ∗24·481 | 5 | 0 | 1.27 | 5 | 0 | 1.27 |
+| ∗11·54 | 2 | ∗20·19 | 3 | 0 | 0.92 | 3 | 0 | 0.92 |
+| ∗22·57 | 11 | ∗24·24 ∗24·36 ∗24·49 | 3 | 0 | 0.60 | 3 | 0 | 0.60 |
+| a change of scope | 15 | ∗20·25 ∗22·54 ∗22·55 ∗23·54 ∗23·55 | 3 | 0 | 0.59 | 3 | 0 | 0.59 |
 | ∗20·17 | 2 | none | 1 | 0 | 0.25 | 1 | 0 | 0.25 |
+| ∗12·11 | 1 | none | 1 | 0 | 0.25 | 1 | 0 | 0.25 |
+| ∗22·52 | 4 | none | 1 | 0 | 0.12 | 1 | 0 | 0.12 |
+| ∗22·7 | 2 | none | 1 | 0 | 0.12 | 1 | 0 | 0.12 |
 | other | 4 | ∗20·631 ∗20·632 ∗21·631 ∗21·632 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗20·21 | 3 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗21·21 | 3 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·33 | 3 | ∗23·43 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗21·17 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗24·24 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗14·21 | 1 | ∗14·32 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗20·15 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗20·2 | 1 | ∗24·101 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗20·25 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗20·3 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗21·15 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗21·25 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗21·3 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗22·8 | 1 | ∗24·493 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗24·23 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 
 | Allowed together | EXACT routes freed, printed | … and with omitted |
 |---|---|---|
-| ∗11·55, ∗13·16 | 55 | 77 |
-| ∗11·23, ∗11·55, ∗13·16 | 61 | 83 |
-| ∗11·23, ∗11·55, ∗13·16, ∗22·33 | 64 | 86 |
+| ∗11·55, ∗13·16 | 90 | 113 |
+| ∗11·23, ∗11·55, ∗13·16 | 96 | 119 |
+| ∗11·23, ∗11·55, ∗13·16, ∗22·33 | 99 | 122 |
+| ∗11·23, ∗11·55, ∗13·16, ∗22·51 | 99 | 122 |
 
 "other": a citation that the reconstruction does not use. "a change of scope": by ∗12·1 or ∗12·11, which PM do not mention at the place.
 
@@ -103,25 +126,22 @@ An unaudited number is never taken as cleared. ∗1 to ∗13 have no classes at 
 
 | Printed | On lines | On references | All |
 |---|---|---|---|
-| PARTIAL behind it | 24 | 42 | 66 |
+| PARTIAL behind it | 50 | 64 | 114 |
 | PARTIAL and unaudited behind it | 0 | 0 | 0 |
 | nothing PARTIAL known, unaudited behind it | 0 | 0 | 0 |
-| nothing PARTIAL and nothing unaudited from ∗14 on | 29 | 42 | 71 |
-| **all** | 53 | 84 | 137 |
+| nothing PARTIAL and nothing unaudited from ∗14 on | 34 | 45 | 79 |
+| **all** | 84 | 109 | 193 |
 
 | With omitted | On lines | On references | All |
 |---|---|---|---|
-| PARTIAL behind it | 24 | 64 | 88 |
+| PARTIAL behind it | 50 | 87 | 137 |
 | PARTIAL and unaudited behind it | 0 | 0 | 0 |
 | nothing PARTIAL known, unaudited behind it | 0 | 0 | 0 |
-| nothing PARTIAL and nothing unaudited from ∗14 on | 29 | 20 | 49 |
-| **all** | 53 | 84 | 137 |
+| nothing PARTIAL and nothing unaudited from ∗14 on | 34 | 22 | 56 |
+| **all** | 84 | 109 | 193 |
 
-## Unaudited numbers
+## Unaudited and unresolved numbers
 
-21 numbers of ∗14 or later have no class. What they would get is not known: none counts as EXACT, and none as PARTIAL.
+Every proposition of ∗14 and ∗20 to ∗24 that has a Lean route, or stands behind one, has been audited. ∗1 to ∗13 have not been, and nothing here clears them.
 
-| Number | Older word | Behind EXACT, printed | … that has nothing PARTIAL behind it | Behind EXACT, with omitted | PARTIAL behind the number itself |
-|---|---|---|---|---|---|
-
-No EXACT route goes back to: ∗14·123, ∗14·124, ∗14·131, ∗14·14, ∗14·144, ∗14·203, ∗14·3, ∗14·32, ∗20·19, ∗20·191, ∗20·25, ∗20·53, ∗20·54, ∗20·71, ∗20·81, ∗21·19, ∗21·191, ∗21·53, ∗21·54, ∗21·6, ∗21·71.
+UNRESOLVED: ∗14·3. The text does not settle the class, so it counts neither as PARTIAL nor as cleared. No route that has a class goes back to it.

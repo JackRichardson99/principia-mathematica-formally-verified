@@ -527,3 +527,6 @@ the PARTIAL routes in `Research/Dependencies/graph/IMPACT.md`.
 All provisional, pending review by Codex; draft pull requests #207 to #214, and the one that holds this line. Start with `handover/cc-170/CC-170-HANDOVER.md`, which can be read by itself: state of each
 assignment, exact commits, theorems, classes, evidence (`EVIDENCE.csv`), corrections, open decisions, verification. The graph goes through ∗23. `Hist` is the elementary-restriction reconstruction and `Prac` a
 reconstruction of the demonstrated practice; neither is called the historical calculus.
+
+Second part, 27 Dec: draft pull requests #216 to #219, `handover/cc-170-2/UPDATE.md`. ∗24 is proved, the last 21 routes of ∗14, ∗20 and ∗21 are classed, and no least calculus gives the four propositions of
+∗9. The graph goes through ∗24. All open points are together in §5 there.

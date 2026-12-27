@@ -86,6 +86,16 @@ def grounds(text):
     return frozenset(out)
 
 
+def unresolved(g, local):
+    """The routes whose class is UNRESOLVED. One that stood behind a classed route would be neither PARTIAL nor
+    cleared, and no table here has a place for that: then stop, and do not count it as cleared."""
+    out = {n for n, c in local.items() if c == "UNRESOLVED"}
+    for n in local:
+        if behind(g, n) & out:
+            raise SystemExit(f"{n} goes back to an UNRESOLVED route: {sorted(behind(g, n) & out)}. Decide how to count it")
+    return out
+
+
 FIRST = 14          # sections before this one have no classes at all
 
 
@@ -102,6 +112,7 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
     unclassed = lambda graph, n: {m for m in behind(graph, n) if m not in local and kinds.get(m) == "proposition" and order(m)[0] >= FIRST}
     blind, blind2 = ({n: unclassed(h, n) for n in local} for h in (g, wide))
     partial = [n for n in local if local[n] == "PARTIAL"]
+    unsettled = unresolved(wide, local)
     share, share2 = shares(need, exact), shares(need2, exact)
     holds = lambda nd, m, ns: sum(m in nd.get(n, ()) for n in ns)
     alone = lambda nd, m, ns: sum(nd.get(n) == {m} for n in ns)
@@ -120,7 +131,7 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
            "An EXACT route inherits PARTIAL if its citations go back to a PARTIAL one. \"Repair\" only supposes that a route were no longer PARTIAL. It does not say that this is possible:",
            "most of them are PARTIAL for an omission in the print, and what can be done about it is for the audits to say. A route is freed only when *every* PARTIAL route behind it is repaired. What it then inherits may still be",
            "RECONSTRUCTED, and an unaudited number behind it stays unaudited.", "",
-           "Two readings are kept apart. *Printed*: the citations that PM print. *With omitted*: also the references that PM say they leave out, in ∗22.", "",
+           "Two readings are kept apart. *Printed*: the citations that PM print. *With omitted*: also the references that PM say they leave out, from ∗22·52 on.", "",
            f"## The {len(partial)} PARTIAL routes, ranked", "",
            "\"Behind\" counts the routes that go back to it; these counts overlap. \"Freed alone\": by this one repair. \"Share\": each EXACT route that inherits PARTIAL is one point, divided equally among the",
            "PARTIAL routes behind it. So the shares do not overlap, and add up to the number of these routes. The ranking goes by the share.", "",
@@ -164,12 +175,17 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
         out += [row([title, "On lines", "On references", "All"]), "|---|---|---|---|"]
         out += [row([w, k[False, w], k[True, w], k[False, w] + k[True, w]]) for w in order_of]
         out += [row(["**all**", len(lines), len(refs), len(exact)]), ""]
-    out += ["## Unaudited numbers", "",
-            f"{len(unaudited)} numbers of ∗14 or later have no class. What they would get is not known: none counts as EXACT, and none as PARTIAL.", "",
-            row(["Number", "Older word", "Behind EXACT, printed", "… that has nothing PARTIAL behind it", "Behind EXACT, with omitted", "PARTIAL behind the number itself"]), "|---|---|---|---|---|---|"]
-    out += [row([r[0], r[1] or "none", r[2], r[4], r[5], r[6] or "none"]) for r in unaudited if r[2] or r[5]]
-    rest = [r[0] for r in unaudited if not (r[2] or r[5])]
-    out += ["", "No EXACT route goes back to: " + (", ".join(rest) or "none") + ".", ""]
+    out += ["## Unaudited and unresolved numbers", ""]
+    if unaudited:
+        out += [f"{len(unaudited)} numbers of ∗14 or later have no class. What they would get is not known: none counts as EXACT, and none as PARTIAL.", "",
+                row(["Number", "Older word", "Behind EXACT, printed", "… that has nothing PARTIAL behind it", "Behind EXACT, with omitted", "PARTIAL behind the number itself"]), "|---|---|---|---|---|---|"]
+        out += [row([r[0], r[1] or "none", r[2], r[4], r[5], r[6] or "none"]) for r in unaudited if r[2] or r[5]]
+        rest = [r[0] for r in unaudited if not (r[2] or r[5])]
+        out += ["", "No EXACT route goes back to: " + (", ".join(rest) or "none") + ".", ""]
+    else:
+        out += ["Every proposition of ∗14 and ∗20 to ∗24 that has a Lean route, or stands behind one, has been audited. ∗1 to ∗13 have not been, and nothing here clears them.", ""]
+    if unsettled:
+        out += [f"UNRESOLVED: {', '.join(star(m) for m in sorted(unsettled, key=order))}. The text does not settle the class, so it counts neither as PARTIAL nor as cleared. No route that has a class goes back to it.", ""]
     heads = (["rank", "number", "page", "basis", "why_partial", "partial_behind_it", "cited_directly_by", "behind_exact", "behind_exact_on_lines", "behind_exact_on_references", "behind_any", "exact_freed_alone",
               "any_freed_alone", "share", "behind_exact_with_omitted", "exact_freed_alone_with_omitted", "share_with_omitted"],
              ["number", "local_class", "basis", "partial_behind_it", "unaudited_behind_it", "standing", "partial_behind_it_with_omitted", "unaudited_behind_it_with_omitted", "standing_with_omitted"],

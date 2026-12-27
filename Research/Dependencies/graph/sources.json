@@ -29,12 +29,12 @@
       "what": "PR #206 on #202, version 2.2 of the standard (T3.1) and the reconstruction of ∗20·13 and ∗20·14"
     },
     {
-      "commit": "12109cdae7a984abcb7683647f4cadd71a0cec16",
+      "commit": "21f1a1851a777c85102fc8dcb9fda6e3f5067a5a",
       "what": "PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)"
     },
     {
-      "commit": "f3881b2f928f27dacf590822831aa312a2beb38a",
-      "what": "PR #213 on #210, ∗14·111 and ∗20·6 audited"
+      "commit": "b9bb758ad915089ed637a001f8998570425a8bf4",
+      "what": "PR #216 on #213 on #210, ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited"
     },
     {
       "commit": "a74fe8680866942cef2ad82b946590a359e08d3b",
@@ -57,6 +57,10 @@
       "what": "PR #212 on #203, the calculus of the printed practice in ∗9 (CC-151 to CC-154, CC-156, CC-157)"
     },
     {
+      "commit": "5f7c0d7fd99e0e4de2b454d637bec4073458fe12",
+      "what": "PR #217 on #212, no least calculus for the four propositions, and the count of p. 135 (CC-152, CC-156, second round)"
+    },
+    {
       "commit": "d6012248aa24ddb9a735143e2b234966c0a5c12a",
       "what": "PR #209 on #212, the calculi of ∗9 compared in strength (CC-155)"
     },
@@ -71,6 +75,10 @@
     {
       "commit": "a9a6f42d5e5de82d39f75ecd644665fe8976c4bc",
       "what": "PR #211 on #201, ∗23, the calculus of relations (CC-159 to CC-167)"
+    },
+    {
+      "commit": "82052fb269d724a470529acdd0958349de5ba3de",
+      "what": "PR #218 on #211, ∗24, the universal class, the null-class and the existence of classes"
     }
   ]
 }
