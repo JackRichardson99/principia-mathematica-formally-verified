@@ -39,10 +39,10 @@ ROUNDS = {"cc-145": [
     (207, "a652dd441290f25adbc9370b61f254c2d1c9f6e6", "2fe3d284", None, None),
     (208, "63a141554c67f495f862aa6883f674b733018dee", "a863a248", None, None),
     (209, "d6012248aa24ddb9a735143e2b234966c0a5c12a", "97022f7f", "cc-155", None),
-    (210, "12109cdae7a984abcb7683647f4cadd71a0cec16", "99a95347", None, None),
+    (210, "21f1a1851a777c85102fc8dcb9fda6e3f5067a5a", "99a95347", None, None),
     (211, "a9a6f42d5e5de82d39f75ecd644665fe8976c4bc", "e1eb9dbf", "cc-167", "ROUTE-CLASSES.csv"),
     (212, "97022f7fbcbc4082595095a3ac5c29df3bf1574c", "1b249399", "cc-151", None),
-    (213, "f3881b2f928f27dacf590822831aa312a2beb38a", "12109cda", "fidelity-standard", "ROUTE-CLASSES.csv"),
+    (213, "bdb10a116bc2872bf55a4d68183bf46175e4051e", "21f1a185", "fidelity-standard", "ROUTE-CLASSES.csv"),
     (214, "dcacd51119032404832bfcfa64ca83dfa698a144", "a652dd44", None, None)]}
 # The columns of the approved standard, version 2.1. The last two are only in the table of ∗22; elsewhere the figures would be the same.
 APPROVED = ["number", "page", "basis", "local_class", "inherited_class", "inherits", "class_before", "standard", "tacit_steps", "exchanges",

@@ -19,7 +19,7 @@ This page can be read by itself. It says what is new since `handover/cc-145-4/UP
 |---|---|---|---|
 | CC-146 | The matrix and the order reading of "predicative" agree only with reducibility at **every** number of arguments. Three texts and the comments of one Lean file say so now | done, for review | #208 |
 | CC-147 | Jack's decisions on ∗13·16 and ∗11·55 recorded; no class and no rule changed | done | #210 |
-| CC-148 | ∗13·16 and its analogues: 28 places cited, 66 uncited | done; a lower bound | #210 |
+| CC-148 | ∗13·16 and its analogues: 28 places cited, 71 uncited | done; a lower bound | #210 |
 | CC-149 | ∗11·55 and its like: 69 steps with the reference, 36 without | done; a lower bound | #210 |
 | CC-150 | Direct, transitive, overlapping and jointly necessary dependence | done, for review | #207 |
 | CC-151 to 154 | `Prac`, a reconstruction of the demonstrated practice; its strength; what restriction is enough; the printed routes of ∗9 | done, for review; `Prac` **not proved least** | #212 |
@@ -39,11 +39,13 @@ This page can be read by itself. It says what is new since `handover/cc-145-4/UP
 | #207 | `claude/dependency-sensitivity-cc150` | `a652dd441290f25adbc9370b61f254c2d1c9f6e6` | #205 `2fe3d284` | none |
 | #208 | `claude/project-thread-afdcmp` | `63a141554c67f495f862aa6883f674b733018dee` | #184 `a863a248` | none; comments only |
 | #209 | `claude/calculi-strength-cc155` | `d6012248aa24ddb9a735143e2b234966c0a5c12a` | #212 `97022f7f` | 37 |
-| #210 | `claude/omission-registers` | `12109cdae7a984abcb7683647f4cadd71a0cec16` | #206 `99a95347` | none |
+| #210 | `claude/omission-registers` | `21f1a1851a777c85102fc8dcb9fda6e3f5067a5a` | #206 `99a95347` | none |
 | #211 | `claude/project-thread-vzofuc` | `a9a6f42d5e5de82d39f75ecd644665fe8976c4bc` | #201 `e1eb9dbf` | 149 |
 | #212 | `claude/practice-calculus-cc151` | `97022f7fbcbc4082595095a3ac5c29df3bf1574c` | #203 `1b249399` | 289 |
-| #213 | `claude/audit-14-111-20-6` | `f3881b2f928f27dacf590822831aa312a2beb38a` | #210 `12109cda` | none |
+| #213 | `claude/audit-14-111-20-6` | `bdb10a116bc2872bf55a4d68183bf46175e4051e` | #210 `21f1a185` | none |
 | #214 | `claude/graph-star23-cc168` | `dcacd51119032404832bfcfa64ca83dfa698a144` | #207 `a652dd44` | none |
+
+#214 has #210 and #213 as they were before their last correction (`12109cda` and `f3881b2f`). The correction changes the registers of omissions, two shared lists and no class or Lean file, and the graph does not read the registers.
 
 **The checkpoints stand where they were:** #184 `a863a248`, #187 `4218bf56`, #188 `dac647e7`, #189 `63ee72f0`, #191 `0a7ae8af`, #192 `ad5fc30f`, #193 `af09d9c0`, #194 `cef4f106`, #195 `a74fe868`, #196 `da0372d9`,
 #197 `0bbd9a59`, #198 `7678bde8`, #199 `495498ba`, #200 `86469d50`, #201 `e1eb9dbf`, #202 `798a3e95`, #203 `1b249399`, #204 `1f8a2b94`, #205 `2fe3d284`, #206 `99a95347`.
@@ -103,7 +105,7 @@ and experimental (extensions 1,186).
 |---|---|
 | 139, 186, 187, 201 | Claude, and Codex independently, as Jack reports |
 | the places of CC-125 (∗14·131, ∗14·15, ∗14·32, ∗20·03, ∗21·111, ∗21·702, ∗20·703) | Claude and Codex, as Jack reports |
-| 134, 135, 140, 184, 206, 226 to 228, and the pages of 62 rows of the omission registers | Claude only, one copy (Michigan) |
+| 134, 135, 140, 184, 206, 226 to 228, and the pages of 72 rows of the omission registers | Claude only, one copy (Michigan) |
 | all else | the transcription, Project Gutenberg 78050 |
 
 ## 5. Corrections to earlier statements
@@ -120,8 +122,8 @@ The checkpoints are not edited, so where no pull request is named the correction
 | 6 | `cc-120`: ∗14·111 followed "in part" | PARTIAL: ∗11·23 is not cited. ∗14·112, ·113 and ·145 now inherit PARTIAL | #213 |
 | 7 | #200: 44 routes hang on T3 | 47 | #202 |
 | 8 | `cc-145-4`: 65 of 136 EXACT routes inherit PARTIAL, 23 numbers unaudited | 66 of 137, and 21 | #214 |
-| 9 | #210: no uncited turning of an equation in ∗13 | two are reported since, ∗13·192 line (2), p. 179, and ∗13·3 line (5), p. 180. The register does not have them | here; see §6, 4 |
-| 10 | #210 does not name earlier work on the same point | the public Lean project of W. McGinnis (`willmcginnis/principia-mathematica-lean`) already records uncited uses of ∗13·16. The literature review counts 41 of the 45 propositions that both cover. We did not build or check that project | here |
+| 9 | #210, first version (`12109cda`): 66 uncited places, and none in ∗13 | 71, two of them in ∗13: ∗13·192 line (2), p. 179, and ∗13·3 line (5), p. 180. No class hangs on the five | #210, `omissions/REPORT.md` §6 |
+| 10 | the first version did not name earlier work on the same point | the public Lean project of W. McGinnis (`willmcginnis/principia-mathematica-lean`) already recorded uncited uses of ∗13·16, and the two places in ∗13 were found through it. His ledgers cover 45 of the propositions of the first version and agree at 41. We did not build or check that project | #210, the same |
 
 **Emendations of the print.** E1 to E6 are in `cc-126/EMENDATIONS.csv` and E7 to E9 in `audit-186/EMENDATIONS.csv`. New is ∗23·81, p. 228: the right side is printed ∸R ⋐ ∸S and has to be ∸S ⋐ ∸R. As printed it is refutable (`star23_81_refuted`).
 E1, E5, E7, E8 and ∗23·81 rest on Claude's reading of one copy.
@@ -133,7 +135,7 @@ E1, E5, E7, E8 and ∗23·81 rest on Claude's reading of one copy.
 1. **Which inherited figure is to be quoted**, 66 or 88 (for ∗23: 34 or 55)?
 2. **Is `Prac` the best reading of the practice?** For it: it gives all of ∗9 and ∗10. Against: it is not proved least, and it does not count repetitions as p. 135 does.
 3. **∗23·84 and ∗23·85:** RECONSTRUCTED, or EXACT-ANALOGUE? They are printed rightly, and only their models in ∗22 are emended. The lower class was taken.
-4. **Five routes of ∗23** (·351 ·45 ·551 ·59 ·73) use a proposition of ∗10 with no printed counterpart in ∗11. If that is not allowed they become PARTIAL. Besides: are the two places of §5, 9 to go into the register of #210?
+4. **Five routes of ∗23** (·351 ·45 ·551 ·59 ·73) use a proposition of ∗10 with no printed counterpart in ∗11. If that is not allowed they become PARTIAL.
 5. **∗20·6:** may a definition of PM (∗10·01) be a proved equivalence in Lean where the calculus takes (∃x) as primitive? If not, ∗20·6 is not EXACT. No other classed route cites it.
 6. **T4 and p. 212.** PM say there that the carrying over of propositions about individuals to relations will not be referred to each time. Should this go under T4? It would not cover ∗13·16 or ∗21·21.
 7. **#208:** Codex's review of its wording, and whether it is to go into the branch of #184. If it does, the three places in #185 (§5, 2) want the same words.
@@ -153,7 +155,7 @@ E1, E5, E7, E8 and ∗23·81 rest on Claude's reading of one copy.
 
 13. Unread: Landini 1998, 2000 and 2016, O'Leary 1988, Gödel 1944, Linsky 2016 and 2022, Peressini 1997, Mares 2007. Church 1976 was read only in extract. Nothing here is attributed to them.
 14. The 21 unaudited numbers: ∗14·123 ·124 ·131 ·14 ·144 ·203 ·3 ·32; ∗20·19 ·191 ·25 ·53 ·54 ·71 ·81; ∗21·19 ·191 ·53 ·54 ·6 ·71. ∗14·14 and ∗14·144 have uncited steps in the registers.
-15. 137 of the 199 rows of the omission registers were not compared with a page image.
+15. 132 of the 204 rows of the omission registers were not compared with a page image.
 
 ## 7. Failed approaches and countermodels, kept
 
