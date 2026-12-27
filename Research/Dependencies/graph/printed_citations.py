@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Index the citations printed in PM ∗1-∗23 from the transcription (CC-143).
+"""Index the citations printed in PM ∗1-∗24 from the transcription (CC-143).
 
     printed_citations.py <pg78050.html>        write printed-citations.csv beside this file
 
@@ -8,7 +8,8 @@ transcription of the first edition, not page images. Only numbers and names are 
 One row for each entry and citation. `place`:
   demonstration   inside a displayed proof or a bracketed reference
   definition      the same, printed in round brackets: PM's sign for a definition used
-  second demonstration   PM print the entry again with another proof (∗10, the alternative method)
+  second demonstration   PM print the entry again with another proof (∗10, the alternative method),
+                  or add one with the words of SECOND (∗14·131)
   prose           in the running text of the entry: a verbal proof or a comment
 AI-drafted research tooling, pending review.
 """
@@ -17,7 +18,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "printed-citations.csv"
-SECTIONS = {str(n) for n in (1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23)}
+SECTIONS = {str(n) for n in (1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24)}
 # PM's names for propositions. Several name a family: PM do not say which member is meant.
 NAMES = {
     "Taut": "1.2", "Add": "1.3", "Perm": "1.4", "Assoc": "1.5", "Sum": "1.6", "Abs": "2.01",
@@ -39,6 +40,7 @@ def paragraphs(page):
     page = re.sub(r'<img[^>]*?data-tex="([^"]*)"[^>]*>', lambda m: "⟦" + m[1] + "⟧", page, flags=re.S)
     page = re.sub(r'<span[^>]*class="pagenum"[^>]*id="Page_(\d+)".*?</span>|\[Pg (\d+)\]', lambda m: f"⟪{m[1] or m[2]}⟫", page, flags=re.S)
     page = re.sub(r"<b>((?:\s|<[^>]+>)*[*∗]\d+[·.]\d+)((?:\s|<[^>]+>)*)</b>\.?", r"<b>\1.\2</b>", page)  # some lack the stop
+    page = re.sub(r"(<b>(?:\s|<[^>]+>)*[*∗]\d+)[*∗](?=\d+[<.])", r"\1·", page)      # ∗24·51 has a second asterisk for the dot
     page = re.sub(r"<h[1-6]\b", "\n¶§<", page)
     page = re.sub(r"<(?:p|div|br)\b[^>]*>", "\n¶", page)
     for p in html.unescape(re.sub(r"<[^>]+>", "", page)).split("\n¶"):
@@ -69,8 +71,14 @@ def entries(page):
     return out
 
 
+SECOND = "may also be proved as follows"
+
+
 def cite(text):
-    """[(citation, place)] without repetition."""
+    """[(citation, place)] without repetition. After the words of SECOND the proofs are second demonstrations."""
+    if SECOND in text:
+        first, rest = text.split(SECOND, 1)
+        return list(dict.fromkeys(cite(first) + [(c, "second demonstration" if place != "prose" else place) for c, place in cite(rest)]))
     seen = {}
     pieces = re.split(r"(⟦.*?⟧|\[[^\]⟦⟧]*\])", text)
     for piece in pieces:

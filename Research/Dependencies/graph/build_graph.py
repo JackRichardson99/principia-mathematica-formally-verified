@@ -26,7 +26,7 @@ from impact import assessment
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -57,11 +57,13 @@ RULES = {
 # A premiss that a theorem states instead of an axiom of reducibility, or a condition on names.
 # When PM cite the number and the theorem states the premiss, the citation is not lost.
 PREMISS_FOR = {"M3.RedAt": "12.1 12.11", "M3.comp": "12.1", "M3.compN": "12.1 12.11", "M3.HSymm": "13.16",
+               "M3.RdC": "12.1", "M3.Cal": "12.1 13.101 13.15 20.3",
                "M3.HSubs": "13.101", "M3.Subs": "13.101", "M3.Leib": "13.101"}
 PREMISSES = {
     "M3.RedAt": "∗12·1 (∗12·11) at one expression", "M3.HSymm": "∗13·16", "M3.HSubs": "∗13·101 at one expression",
     "M3.Subs": "∗13·101 at one expression", "M3.Leib": "∗13·101 for classes", "M3.Mem": "comprehension for membership",
     "M3.Has3": "∗20·3 one type up", "M3.BoolAt": "∗12·1 at the functions of ∗22·02 to ∗22·04",
+    "M3.RdC": "∗12·1 at one class", "M3.Cal": "∗12·1 at x = x and at the functions of ∗22·02 to ∗22·04, with ∗13·101, ∗13·15 and ∗20·3 for classes",
     "M3.Closed": "the axioms are closed under change of names",
     "M3.Rich": "names enough of every type", "M3.WFC": "the context is well formed",
     "M2.SectionB.GenX.Supply": "a name of an individual not in a given formula",
@@ -282,6 +284,7 @@ class Entries:
         self.star20_21(root)
         self.star22(root)
         self.star23(root)
+        self.star24(root)
         if self.missing:
             sys.exit("named in a table, not declared in Lean:\n  " + "\n  ".join(self.missing))
 
@@ -442,6 +445,15 @@ class Entries:
                 for t in r["lean"].split():
                     self.add(n, "M3." + t, "definition", "Research.M3")
 
+    def star24(self, root):
+        """∗24 (PR #218). The proofs come with the audit."""
+        for r in table(root, STAR24 + "/STAR-24-INVENTORY.csv"):
+            n = num(r["number"])
+            self.entry(n, r["kind"], r["page"])
+            if r["kind"] == "definition":
+                for t in r["lean"].split():
+                    self.add(n, "M3." + t, "definition", "Research.M3")
+
 
 def cited_numbers(text):
     return [f"∗{m[1]}·{k}" for m in re.finditer(r"∗(\d+)((?:·\d+)+)", text) for k in re.findall(r"\d+", m[2])]
@@ -461,10 +473,10 @@ def readings(root):
         for r in table(root, f"{d}/TACIT-STEPS.csv"):
             how = "tacit (T3)" if r.get("asked_by", "PM") == "PM" else "in Lean only, not a step of PM"
             for k in cited_numbers(r.get("pm_rule") or r["pm_rule_two_variables"]):
-                yield ("reading", r["number"], k, d.split("/")[1], r.get("where") or r["lean_theorem"], r["lean_lemma"], how, f"{r['rules']}: {r.get('printed_before') or r['before']} | {r.get('printed_after') or r['after']}")
+                yield ("reading", r["number"], k, d.split("/")[1], r.get("where") or r.get("lean_theorem") or r["step"], r["lean_lemma"], how, f"{r['rules']}: {r.get('printed_before') or r['before']} | {r.get('printed_after') or r['after']}")
         if (root / d / "T4-STEPS.csv").exists():
             for r in table(root, f"{d}/T4-STEPS.csv"):
-                how = "left out, as PM announce (T4.1)" if "T4.1" in r["kind"] else "left out, as PM announce (T4)"
+                how = "left out, as PM announce (T4.1)" if "T4.1" in (r.get("kind") or r["rule"]) else "left out, as PM announce (T4)"
                 if "page" not in r:             # ∗23: the authority is that of the model, carried over
                     r["page"] = re.search(r"\(.*?p{1,2}\. (\d[\d–; ]*)", r["authority"])[1].strip() + ", 226"
                     r["scope"] = "∗23, by the general analogy of p. 226"
@@ -506,8 +518,9 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24"]
 STAR23 = "handover/cc-167"
+STAR24 = "handover/star24"
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
 RESTRICTED = "handover/cc-135/STAR-9-10-11-DEPENDENCIES.csv"
 PRACTICE = "handover/cc-151"                                  # PR #212: ∗9·1 as the printed proofs use it
@@ -540,8 +553,8 @@ def second_table(root, L):
     return out
 
 
-# Citations that the page has and the transcription garbles (page notes of PR #195).
-MISPRINTED = [("22.59", "10.22"), ("22.61", "22.44"), ("22.61", "22.58")]
+# Citations that the page has and the transcription garbles (page notes of PR #195 and #218).
+MISPRINTED = [("22.59", "10.22"), ("22.61", "22.44"), ("22.61", "22.58"), ("24.42", "24.41")]
 # Weakest first: the precedence of CC-126, which Jack and Codex approved.
 PRECEDENCE = ["UNRESOLVED", "ALTERNATIVE", "PARTIAL", "RECONSTRUCTED", "EXACT-ANALOGUE", "EXACT"]
 
@@ -806,7 +819,7 @@ def build(root, raw):
         nodes.append([star(n), n.split(".")[0], E.kind[n], E.page.get(n, ""), E.route.get(n, ""), E.fidelity.get(n, ""), len(ds),
                       sum(v == "printed route" for v in ds.values()), " ".join(sorted(calc)), " ".join(sorted(classes))])
     local = {n: c["local"] for n, c in judged.items()}
-    # "Proof as in ∗n" is running text in the index, and two citations are misprinted in the transcription
+    # "Proof as in ∗n" is running text in the index, and four citations are misprinted in the transcription
     also = [(r["entry"], r["citation"]) for r in cites if r["place"] == "prose" and judged.get(r["entry"], {}).get("basis") == "as in"] + MISPRINTED
     edges += [("printed", star(n), star(m), "general analogy", "", "", "p. 226", "PM print no reference: the proofs are \"precisely analogous\" to those of ∗22") for n, m in E.model.items()]
     also += list(E.model.items())                # ∗23 has no reference of its own (p. 226)
@@ -914,7 +927,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
     out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
-            "One count for each citation of an entry through ∗22, by place in the text. \"Demonstration\" takes in second",
+            "One count for each citation of an entry through ∗24, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
             row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
     c = Counter((r[3], r[2] == "prose") for r in status)
