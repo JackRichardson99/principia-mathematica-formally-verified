@@ -540,3 +540,11 @@ Provisional, pending review by Codex; draft only, on `claude/practice-calculus-c
 quantifier. It proves ∗9·21, ∗9·22, ∗9·3, ∗9·31 and 85 of the 130 propositions of ∗9 to ∗11, all of ∗9 and ∗10 among them.
 It is one reconstruction, not *the* historical calculus. PR #203 was wrong that PM gives no way to count repetitions: p. 135 does.
 `scripts/check_cc012.py` now covers 3550 declarations.
+
+## CC-152 and CC-156, second round (27 Dec, no least calculus, and the count of p. 135)
+
+Provisional, pending review by Codex; draft only, on `claude/practice-least-cc152`, stacked on PR #212. See
+`handover/cc-152-2/LEAST-AND-LETTERS.md`. Two calculi smaller than `Prac` each give ∗9·21, ∗9·22, ∗9·3 and ∗9·31, and nothing contained in both gives the
+first three, so there is no least calculus of this kind. `Own n` counts applications of ∗9 by the apparent variables in the letters: k are
+needed and suffice for p ⊃ p with k variables. The functions allowed at later applications are our choice, since PM do not list them.
+`scripts/check_cc012.py` now covers 3629 declarations.
