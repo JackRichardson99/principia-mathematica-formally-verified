@@ -2,12 +2,12 @@
 CC-130 · Every use of ∗9·11 in the research modules, from the compiled proofs.
 Run from the repository root, after scripts/check_cc012.py has compiled the modules:
 
-  lake env lean --run scripts/star911_uses.lean > handover/cc-151/STAR-911-USES.csv
+  lake env lean --run scripts/star911_uses.lean > handover/cc-152-2/STAR-911-USES.csv
 
 One row for each declaration whose statement or proof contains a constructor named `pm911`
 (∗9·11 at an elementary function, by `Fits911.elementary`) or `g911` (at any admissible one, except in
-`GTraceP`, whose `g911` asks for an elementary one). The `pm911` of `Hist911` and `Rep` is a general one too.
-The tables of the first two rounds, in handover/cc-135 and handover/cc-135-2, are kept: all their rows are in the new one.
+`GTraceP`, whose `g911` asks for an elementary one). The `pm911` of `Hist911`, `Rep` and `Own` is a general one too.
+The tables of the earlier rounds, in handover/cc-135, handover/cc-135-2 and handover/cc-151, are kept: all their rows are in the new one.
 `transitive` marks the propositions of ∗9, ∗10 and ∗11 in `S9Q`, `S10`, `S10E`, `S11` and `TRules`
 that reach a `g911` through other declarations. The modules read are those whose compiled files exist.
 -/
@@ -17,7 +17,7 @@ open Lean
 def last (n : Name) : String := match n with | .str _ s => s | _ => ""
 
 def general (u : Name) : Bool :=
-  (last u == "g911" && last u.getPrefix != "GTraceP") || (last u == "pm911" && ["Hist911", "Rep"].contains (last u.getPrefix))
+  (last u == "g911" && last u.getPrefix != "GTraceP") || (last u == "pm911" && ["Hist911", "Rep", "Own"].contains (last u.getPrefix))
 
 def modules : IO (Array Name) := do
   let mut out := #[]
