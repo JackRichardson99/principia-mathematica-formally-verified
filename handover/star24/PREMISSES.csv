@@ -1,0 +1,71 @@
+number,reducibility_at_letters_on_the_route,without_reducibility,reducibility_needed,shown_needed_at,lean
+∗24·1,,the route itself,"no, given strict comprehension",,p24_1
+∗24·101,,the route itself,"no, given strict comprehension",,p24_101
+∗24·102,α,"by another proof, ours","no, given strict comprehension",,p24_102 f24_102
+∗24·103,α,"by another proof, ours","no, given strict comprehension",,p24_103 f24_103
+∗24·104,,the route itself,"no, given strict comprehension",,p24_104
+∗24·105,,the route itself,"no, given strict comprehension",,p24_105
+∗24·11,,the route itself,"no, given strict comprehension",,p24_11
+∗24·12,,the route itself,"no, given strict comprehension",,p24_12
+∗24·13,α,no,"yes, at a letter",α,p24_13 need_24_13 star24_not_free
+∗24·14,α,"by another proof, ours","no, given strict comprehension",,p24_14 f24_14
+∗24·141,α,"by another proof, ours","no, given strict comprehension",,p24_141 f24_141
+∗24·15,α,no,"yes, at a letter",α,p24_15 need_24_15 star24_not_free
+∗24·17,α,"by another proof, ours","no, given strict comprehension",,p24_17 f24_17
+∗24·21,,the route itself,"no, given strict comprehension",,p24_21
+∗24·22,,the route itself,"no, given strict comprehension",,p24_22
+∗24·23,,the route itself,"no, given strict comprehension",,p24_23
+∗24·24,α,no,"yes, at a letter",α,p24_24 need_24_24 star24_not_free
+∗24·26,α,no,"yes, at a letter",α,p24_26 need_24_26 star24_not_free
+∗24·27,,the route itself,"no, given strict comprehension",,p24_27
+∗24·3,,the route itself,"no, given strict comprehension",,p24_3
+∗24·31,,the route itself,"no, given strict comprehension",,p24_31
+∗24·311,,the route itself,"no, given strict comprehension",,p24_311
+∗24·312,,the route itself,"no, given strict comprehension",,p24_312
+∗24·313,α,no,"yes, at a letter",α,p24_313 need_24_313 star24_not_free
+∗24·32,α β,no,"yes, at a letter",α β,p24_32 need_24_32 need_24_32' star24_not_free
+∗24·33,α,"by another proof, ours","no, given strict comprehension",,p24_33 f24_33
+∗24·34,α,"by another proof, ours","no, given strict comprehension",,p24_34 f24_34
+∗24·35,α β,no,"yes, at a letter",β,p24_35 need_24_35 star24_not_free
+∗24·36,α β,no,"yes, at a letter",β,p24_36 need_24_36 star24_not_free
+∗24·37,,the route itself,"no, given strict comprehension",,p24_37
+∗24·38,α β,"by another proof, ours","no, given strict comprehension",,p24_38 f24_38
+∗24·39,,the route itself,"no, given strict comprehension",,p24_39
+∗24·4,α β,no,"yes, at a letter",α β,p24_4 need_24_4 need_24_4' star24_not_free
+∗24·401,,the route itself,"no, given strict comprehension",,p24_401
+∗24·402,,the route itself,"no, given strict comprehension",,p24_402
+∗24·41,α,no,"yes, at a letter",α,p24_41 need_24_41 star24_not_free
+∗24·411,α β,no,"yes, at a letter",α,p24_411 need_24_411 star24_not_free
+∗24·412,α β,"by another proof, ours","no, given strict comprehension",,p24_412 f24_412
+∗24·42,α,"by another proof, ours","no, given strict comprehension",,p24_42 f24_42
+∗24·43,,the route itself,"no, given strict comprehension",,p24_43
+∗24·431,,the route itself,"no, given strict comprehension",,p24_431
+∗24·432,,the route itself,"no, given strict comprehension",,p24_432
+∗24·44,,the route itself,"no, given strict comprehension",,p24_44
+∗24·45,,the route itself,"no, given strict comprehension",,p24_45
+∗24·46,β,"by another proof, ours","no, given strict comprehension",,p24_46 f24_46
+∗24·47,β γ,no,"yes, at a letter",β γ,p24_47 need_24_47 need_24_47' star24_not_free
+∗24·48,η η' ξ ξ',no,"yes, at a letter",ξ,p24_48 need_24_48 star24_not_free
+∗24·481,α β γ,no,"yes, at a letter",β,p24_481 need_24_481 star24_not_free
+∗24·482,α β η ξ,no,"yes, at a letter",α,p24_482 need_24_482 star24_not_free
+∗24·49,α,"by another proof, ours","no, given strict comprehension",,p24_49 f24_49
+∗24·491,α β γ,no,"yes, at a letter",α,p24_491 need_24_491 star24_not_free
+∗24·492,α β γ,no,"yes, at a letter",β,p24_492 need_24_492 star24_not_free
+∗24·493,α,no,"yes, at a letter",α,p24_493 need_24_493 star24_not_free
+∗24·494,η ξ,no,"yes, at a letter",ξ η,p24_494 need_24_494 need_24_494' star24_not_free
+∗24·495,α,"by another proof, ours","no, given strict comprehension",,p24_495 f24_495
+∗24·5,,the route itself,"no, given strict comprehension",,p24_5
+∗24·51,α,no,"yes, at a letter",α,p24_51 need_24_51 star24_not_free
+∗24·52,,the route itself,"no, given strict comprehension",,p24_52
+∗24·53,,the route itself,"no, given strict comprehension",,p24_53
+∗24·54,α,no,"yes, at a letter",α,p24_54 need_24_54 star24_not_free
+∗24·55,,the route itself,"no, given strict comprehension",,p24_55
+∗24·56,,the route itself,"no, given strict comprehension",,p24_56
+∗24·561,,the route itself,"no, given strict comprehension",,p24_561
+∗24·57,α β,"by another proof, ours","no, given strict comprehension",,p24_57 f24_57
+∗24·571,α β,"by another proof, ours","no, given strict comprehension",,p24_571 f24_571
+∗24·58,,the route itself,"no, given strict comprehension",,p24_58
+∗24·6,α β,no,"yes, at a letter",α,p24_6 need_24_6 star24_not_free
+∗24·61,α β,no,"yes, at a letter",α,p24_61 need_24_61 star24_not_free
+∗24·62,β,"by another proof, ours","no, given strict comprehension",,p24_62 f24_62
+∗24·63,,the route itself,"no, given strict comprehension",,p24_63

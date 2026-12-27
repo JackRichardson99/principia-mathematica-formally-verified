@@ -541,3 +541,11 @@ is a misprint, and refutable). PM print no demonstration in ∗23, so no route i
 61, 34 inherit PARTIAL by the printed citations, and 55 with the references PM say they leave out in ∗22. 58 propositions follow from strict comprehension without
 reducibility; the other 14 need ∗12·11; none needs ∗12·1 if comprehension is strict.
 `scripts/check_cc012.py` now covers 2816 declarations, and `scripts/ramified_regression.py` has 19 controls.
+
+## ∗24, the universal class, the null-class and existence of classes (27 Dec)
+
+All provisional, pending review by Codex; draft only, on `claude/project-thread-c0p7ly`, stacked on PR #211. Files in
+`handover/star24/`; start with `ROUTES.md`. ∗24 is complete: 3 definitions, 70 propositions, all proved as printed. Locally 46 EXACT,
+1 EXACT-ANALOGUE, 23 PARTIAL; of the 46, 41 inherit PARTIAL by the printed citations. 47 propositions follow from strict comprehension without
+reducibility; the other 23 need ∗12·1 at a letter. Two questions about the classes are open (`ROUTES.md` §5), and the table gives the class under each answer.
+`scripts/check_cc012.py` now covers 3053 declarations.
