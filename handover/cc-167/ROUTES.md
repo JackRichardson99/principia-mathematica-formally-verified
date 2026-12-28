@@ -110,6 +110,13 @@ Jack relayed Codex's directions. They answer questions 2 and 3 of §7, and in pa
 The change is in no route's favour: no inherited class gets better or worse, and the smaller figures only come from the five that left. ∗23·6, ·633 and ·74 cite one of the five when the citations are put for two variables. They inherited PARTIAL already, and the columns "inherits_substituted" now name the new source.
 In `ROUTE-CLASSES.csv`, "class_before" has the old class.
 
-**∗23·84 ·85** stay RECONSTRUCTED "pending resolution of the corresponding ∗22 typography", that is, whether ∨ on p. 224 is a misprint for ∪ in ∗22·84 and ∗22·85.
+**∗23·84 ·85** stay RECONSTRUCTED "pending resolution of the corresponding ∗22 typography". On the same day the work on the printed pages (CC-186, CC-187), which will have its own record, reported this about p. 224:
+
+- ∨ is printed in both ∗22·84 and ∗22·85, and is plainly different from the ∪ of ∗22·86 two lines below. The second edition still has ∨, and no list of errata mentions it. So it is not a fault of one copy.
+- PM use ∗22·84 with ∪ themselves, at ∗24·493 (p. 238). With ∗22·86 and ·87 that supports the reading ∪, but the authors never made the correction.
+
+So the emendation of ∗22·84 ·85 is supported and still editorial, and RECONSTRUCTED is what the standard gives for the models. Whether ∗23·84 ·85, which are printed rightly, should follow them is left to Jack and Codex. The class is not changed here.
+
+**∗23·81.** The same report: the authors' "Additional errata to Volume I", in Volume II (1912), have for p. 228 'for "∸R ⋐ ∸S" read "∸S ⋐ ∸R"'. That is our emendation, and so it is the authors' own. This answers question 1 of §7 as to the print. The class stays RECONSTRUCTED, since the statement as first printed is emended.
 
 **The notice of p. 221** names ∗22·33 ·34 ·35 and ∗20·43 and no number of ∗21 or ∗23. In ∗23 a reference is left out where the model leaves it out, on the strength of p. 226.
