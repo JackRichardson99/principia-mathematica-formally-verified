@@ -1,0 +1,32 @@
+declaration,file,axioms,assignment
+M2.SectionB.Hist.ap_not_enough,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.dep_apply,Research/M2/StrengthLimits.lean,propext,CC-189
+M2.SectionB.Hist.dep_go,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.dep_inner,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.dep_sink,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.few_form_all,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.flat_dep,Research/M2/StrengthLimits.lean,propext,CC-189
+M2.SectionB.Hist.hi_91,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.hi_apply,Research/M2/StrengthLimits.lean,propext,CC-189
+M2.SectionB.Hist.hi_go,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.hi_low,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.hi_sink,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.lev_apply,Research/M2/StrengthLimits.lean,propext,CC-189
+M2.SectionB.Hist.lev_go,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.lev_low,Research/M2/StrengthLimits.lean,"propext, Quot.sound",CC-189
+M2.SectionB.Hist.lev_sink,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.no_least_all,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.none_least_all,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.own_three,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.own_two,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.plain_dep,Research/M2/StrengthLimits.lean,none,CC-189
+M2.SectionB.Hist.prac_not_fl,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.prac_two,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.same_apply,Research/M2/StrengthLimits.lean,propext,CC-189
+M2.SectionB.Hist.same_none,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.same_sink,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.stuck_apt,Research/M2/StrengthLimits.lean,none,CC-189
+M2.SectionB.Hist.stuck_body,Research/M2/StrengthLimits.lean,none,CC-189
+M2.SectionB.Hist.stuck_inner,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.stuck_uses,Research/M2/StrengthLimits.lean,none,CC-189
+M2.SectionB.Hist.tower_spec,Research/M2/StrengthLimits.lean,"propext, Classical.choice, Quot.sound",CC-189
