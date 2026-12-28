@@ -34,6 +34,13 @@ These are Ready M2 formulas under simple types (CL-042). In ∗9 the quantifiers
 | Total binder count over the arguments | Step 1 lowers it. Step 3 needs monotonicity at bodies of the same total. |
 | Type level | Not relevant inside ∗9: every apparent variable is an individual. It matters from ∗10·5 and ∗12 on (CL-042). |
 
+**Correction, 23 December 2026 (CC-001).** The claim above that ∗10·5 needs
+quantification over functions, or orders, is wrong. The printed ∗10·5 (1910,
+p. 155) is `(∃x).φx.ψx .⊃: (∃x).φx : (∃x).ψx`: its only apparent variable is
+x. No numbered proposition of ∗10 or ∗11 binds a function; the first to do so
+is ∗12·1 (p. 174). The earlier wording is kept as the record. See
+`handover/cc-012/HISTORICAL-PREMISE-CORRECTIONS.md`.
+
 So no single measure is lowered by every step. The argument is a simultaneous induction on n, the total binder count:
 
 - **E(n):** ∗1·2–∗1·6 hold at every instance whose total binder count is at most n.

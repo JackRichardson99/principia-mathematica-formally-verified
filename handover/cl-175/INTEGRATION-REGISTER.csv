@@ -1,0 +1,17 @@
+pr,branch,base,head,state,verification,recommended_order
+#171,research/cl-146-star337-quantified,research/quantified-logic,eedfa18,integrated 23 Dec 15:21 UTC as merge commit 02a9846 (Decision 1),"CI green on the head (51349834356, 51349877022) and on 02a9846; local re-check of the ∗3·37 step and tests at the head",done
+#172,research/cl-146-star337-generalized,research/generalized-logic,c65e920,integrated 23 Dec 15:21 UTC as merge commit 3295c44 (Decision 1),"CI green on the head (51349838781, 51349880176) and on 3295c44; local re-check at the head",done
+#173,research/cl-147-dependency-investigation,research/quantified-logic,a2fbc24,draft; not authorized for integration,CI green; local steps for the two Section A checks pass,"1: with #174, after Codex checks the ∗3·22 and ∗5·54 records"
+#174,research/cl-147-proposed-ledger-corrections,#173,5deb9cb,"draft; corrections approved (Decisions 2, 3), integration not yet authorized",CI green; local 37 of 37 run steps at b99b034,1: with #173
+#179,research/cl-161-dependency-investigation-generalized,research/generalized-logic,e7cf2db,draft; not authorized for integration,CI green,2: with #180
+#180,research/cl-161-dependency-corrections-generalized,#179,55e32c4,"draft; corrections approved, integration not yet authorized",local 71 of 71 run steps; CI green (51373771945; 51373758840),2: with #179
+#159,integration/cl-114-section-a-reconciliation,main,dac15c1,"draft; targets main, which no decision authorizes",CI green,not before a decision on main; Decision 8 cross-reference added
+#169,research/cl-137-generalization-record,research/quantified-logic,ebfc7e1,draft,CI green; clean against the moved base,3: base of the TraceW stack
+#175,research/cl-148-context-metatheory,#169,f71171e,draft,CI green,4
+#177,research/cl-150-predicate-substitution,#175,04ab37f,draft,CI green,5
+#170,research/cl-145-handover,#169,46970ec,draft; documentation (its content is merged into #178),CI green,with #178
+#178,research/cl-160-handover,#177,e375b88,draft; documentation,CI green,6
+#182,research/cl-162-tracew,#178,0b05175,draft; the principal mathematical result of this period,CI green (51375629286; 51375566037); local 45 of 45 run steps,7: after Codex reviews the copy generator
+#176,research/cl-149-context-weakening-experimental,research/generalized-logic,8d2436d,draft,CI green,independent of the others
+#181,research/cl-172-star10-pilot,research/generalized-logic,f60cead,draft; experimental,CI green (51375138038; 51375086087); local 71 of 71 run steps,independent; after #176
+(this PR),research/cl-175-handover,#182,see PR,draft; documentation,CI on GitHub,with #182

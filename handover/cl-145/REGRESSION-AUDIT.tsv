@@ -1,0 +1,149 @@
+branch	commit	step	result	seconds	name
+research/quantified-logic	2e51f5b	0	SKIP(uses)		actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+research/quantified-logic	2e51f5b	1	PASS	0	Validate research metadata
+research/quantified-logic	2e51f5b	2	PASS	4	Install sandbox
+research/quantified-logic	2e51f5b	3	SKIP(uses)		leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+research/quantified-logic	2e51f5b	4	PASS	21	Verify detachment and reject a changed conclusion
+research/quantified-logic	2e51f5b	5	PASS	0	Check the Bernays ∗1·5 research proof
+research/quantified-logic	2e51f5b	6	PASS	0	Check the Section A reconciliation alternatives (CL-114, CL-126)
+research/quantified-logic	2e51f5b	7	PASS	0	Check the ∗3·3 Transp readings (CL-127)
+research/quantified-logic	2e51f5b	8	PASS	52	Check the calculus against its proposed specification
+research/quantified-logic	2e51f5b	9	PASS	8	Check the unexpanded statements of ∗3·1 and ∗3·11
+research/quantified-logic	2e51f5b	10	PASS	5	Check the carried-over Section A controls
+research/quantified-logic	2e51f5b	11	PASS	4	Require negative tests to fail by type mismatch
+research/quantified-logic	2e51f5b	12	PASS	5	Check M2 substitution
+research/quantified-logic	2e51f5b	13	PASS	5	Check soundness of the M2 assertion rules
+research/quantified-logic	2e51f5b	14	PASS	6	Check the truth of the M2 definitional expansions
+research/quantified-logic	2e51f5b	15	PASS	7	Check existential import of the M2 expansions
+research/quantified-logic	2e51f5b	16	PASS	9	Check the ∗9·21 obstruction for compound bodies
+research/quantified-logic	2e51f5b	17	PASS	8	Check soundness of the ∗9 proof trace
+research/quantified-logic	2e51f5b	18	PASS	5	Check the Section A bridge into the M2 formula language
+research/quantified-logic	2e51f5b	19	PASS	3	Check the M2 renaming laws
+research/quantified-logic	2e51f5b	20	PASS	3	Check alpha-equivalence on M2 named syntax
+research/quantified-logic	2e51f5b	21	PASS	3	Check the ramified type specification
+research/quantified-logic	2e51f5b	22	PASS	7	Check uniform existential import of the M2 expansions
+research/quantified-logic	2e51f5b	23	PASS	7	Check regression controls for the quantified definitions
+research/quantified-logic	2e51f5b	24	PASS	6	Check the unconditional ∗9·3 trace
+research/quantified-logic	2e51f5b	25	PASS	6	Check the ∗9·51 to ∗9·521 traces
+research/quantified-logic	2e51f5b	26	PASS	6	Check the printed binding examples
+research/quantified-logic	2e51f5b	27	PASS	8	Check the Section A embedding into M2
+research/quantified-logic	2e51f5b	28	PASS	13	Check the restricted ∗9·21 in the unchanged calculus
+research/quantified-logic	2e51f5b	29	PASS	14	Check the recovery of the
+research/quantified-logic	2e51f5b	30	PASS	8	Check the quantified StepsHold vacuity (CL-131)
+research/quantified-logic	2e51f5b	31	PASS	16	Check the quantified semantic regression guards (CL-131)
+research/quantified-logic	2e51f5b	32	PASS	0	Run the semantic regression check on the quantified chain (CL-131)
+research/quantified-logic	2e51f5b	33	PASS	7	Check the self-contained contraction classification (CL-116)
+research/quantified-logic	2e51f5b	34	PASS	5	Check renaming of free names in the ∗9 trace (CL-118)
+research/quantified-logic	2e51f5b	35	PASS	8	Check the ∗9 entries generalized over names (CL-118)
+research/quantified-logic	2e51f5b	36	PASS	10	Check the ∗9 generality levels (CL-133)
+research/generalized-logic	c57f61a	0	SKIP(uses)		actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+research/generalized-logic	c57f61a	1	PASS	0	Validate research metadata
+research/generalized-logic	c57f61a	2	PASS	4	Install sandbox
+research/generalized-logic	c57f61a	3	SKIP(uses)		leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+research/generalized-logic	c57f61a	4	PASS	19	Verify detachment and reject a changed conclusion
+research/generalized-logic	c57f61a	5	PASS	0	Check the Bernays ∗1·5 research proof
+research/generalized-logic	c57f61a	6	PASS	0	Check the Section A reconciliation alternatives (CL-114, CL-126)
+research/generalized-logic	c57f61a	7	PASS	0	Check the ∗3·3 Transp readings (CL-127)
+research/generalized-logic	c57f61a	8	PASS	21	Check the calculus against its proposed specification
+research/generalized-logic	c57f61a	9	PASS	9	Check the unexpanded statements of ∗3·1 and ∗3·11
+research/generalized-logic	c57f61a	10	PASS	5	Check the carried-over Section A controls
+research/generalized-logic	c57f61a	11	PASS	4	Require negative tests to fail by type mismatch
+research/generalized-logic	c57f61a	12	PASS	6	Check M2 substitution
+research/generalized-logic	c57f61a	13	PASS	6	Check soundness of the M2 assertion rules
+research/generalized-logic	c57f61a	14	PASS	6	Check the truth of the M2 definitional expansions
+research/generalized-logic	c57f61a	15	PASS	7	Check existential import of the M2 expansions
+research/generalized-logic	c57f61a	16	PASS	9	Check the ∗9·21 obstruction for compound bodies
+research/generalized-logic	c57f61a	17	PASS	7	Check soundness of the ∗9 proof trace
+research/generalized-logic	c57f61a	18	PASS	6	Check the Section A bridge into the M2 formula language
+research/generalized-logic	c57f61a	19	PASS	3	Check the M2 renaming laws
+research/generalized-logic	c57f61a	20	PASS	3	Check alpha-equivalence on M2 named syntax
+research/generalized-logic	c57f61a	21	PASS	3	Check the ramified type specification
+research/generalized-logic	c57f61a	22	PASS	7	Check uniform existential import of the M2 expansions
+research/generalized-logic	c57f61a	23	PASS	7	Check regression controls for the quantified definitions
+research/generalized-logic	c57f61a	24	PASS	6	Check the unconditional ∗9·3 trace
+research/generalized-logic	c57f61a	25	PASS	6	Check the ∗9·51 to ∗9·521 traces
+research/generalized-logic	c57f61a	26	PASS	5	Check the printed binding examples
+research/generalized-logic	c57f61a	27	PASS	8	Check the Section A embedding into M2
+research/generalized-logic	c57f61a	28	PASS	12	Check the restricted ∗9·21 in the unchanged calculus
+research/generalized-logic	c57f61a	29	PASS	30	Check the recovery of the
+research/generalized-logic	c57f61a	30	PASS	8	Check the quantified StepsHold vacuity (CL-131)
+research/generalized-logic	c57f61a	31	PASS	28	Check the quantified semantic regression guards (CL-131)
+research/generalized-logic	c57f61a	32	PASS	0	Run the semantic regression check on the quantified chain (CL-131)
+research/generalized-logic	c57f61a	33	PASS	7	Check the self-contained contraction classification (CL-116)
+research/generalized-logic	c57f61a	34	PASS	5	Check renaming of free names in the ∗9 trace (CL-118)
+research/generalized-logic	c57f61a	35	PASS	8	Check the ∗9 entries generalized over names (CL-118)
+research/generalized-logic	c57f61a	36	PASS	8	Check the ∗9 generality levels (CL-133)
+research/generalized-logic	c57f61a	37	PASS	8	Check the experimental extended ∗9·03–∗9·06 (investigation only)
+research/generalized-logic	c57f61a	38	PASS	12	Check ∗9·21 at the
+research/generalized-logic	c57f61a	39	PASS	17	Check general quantifier extraction and general ∗9·21 on the extended branch (CL-070, CL-071)
+research/generalized-logic	c57f61a	40	PASS	18	Check generalized contraction on the extended branch (CL-073)
+research/generalized-logic	c57f61a	41	PASS	17	Check the generalized ∗1 primitives on the extended branch (CL-074)
+research/generalized-logic	c57f61a	42	PASS	19	Check the transport of Section A to quantified formulas (CL-075)
+research/generalized-logic	c57f61a	43	PASS	19	Check localized soundness and the side-condition evidence (CL-078)
+research/generalized-logic	c57f61a	44	PASS	9	Check the soundness defect regression (CL-081)
+research/generalized-logic	c57f61a	45	PASS	25	Check soundness of the supported sub-calculi (CL-083, CL-085)
+research/generalized-logic	c57f61a	46	PASS	27	Check the non-vacuity certificates and negative controls (CL-084)
+research/generalized-logic	c57f61a	47	PASS	1	Check Section A without ∗1·2, matrix refutations and re-derivations (CL-087)
+research/generalized-logic	c57f61a	48	PASS	22	Check ∗9·11 against existential contraction and the contraction-free transport (CL-086, CL-087)
+research/generalized-logic	c57f61a	49	PASS	28	Check the permanent semantic regression guards (CL-088)
+research/generalized-logic	c57f61a	50	PASS	25	Check the generalized ∗9·11 calculus, contraction and Section A transport (CL-090, CL-092, CL-093)
+research/generalized-logic	c57f61a	51	PASS	26	Check soundness and non-vacuity of generalized ∗9·11 (CL-091)
+research/generalized-logic	c57f61a	52	PASS	26	Check the typed-interpretation feasibility results (CL-095)
+research/generalized-logic	c57f61a	53	PASS	29	Check the strength of generalized ∗9·11 (CL-096)
+research/generalized-logic	c57f61a	54	PASS	1	Check the contraction classification, searched derivations and lifted proofs (CL-094)
+research/generalized-logic	c57f61a	55	PASS	1	Check the first lifting of printed proofs without ∗1·2 (CL-094)
+research/generalized-logic	c57f61a	56	PASS	2	Check the second searched derivations without ∗1·2 (CL-094)
+research/generalized-logic	c57f61a	57	PASS	2	Check the second lifting of printed proofs without ∗1·2 (CL-094)
+research/generalized-logic	c57f61a	58	PASS	30	Check the complete typed semantics (CL-102)
+research/generalized-logic	c57f61a	59	PASS	32	Check typed models and unrestricted non-derivability (CL-102)
+research/generalized-logic	c57f61a	60	PASS	35	Check candidates separating GTrace from XTrace (CL-103)
+research/generalized-logic	c57f61a	61	PASS	37	Check successive extension of ∗9·11 by level (CL-105)
+research/generalized-logic	c57f61a	62	PASS	3	Check six-valued matrices for four Section A schemata (CL-104)
+research/generalized-logic	c57f61a	63	PASS	3	Check the affine sequent embedding (CL-104)
+research/generalized-logic	c57f61a	64	PASS	4	Check affine proofs of 34 Section A schemata (CL-104)
+research/generalized-logic	c57f61a	65	PASS	38	Check ∗10 prerequisites on the experimental calculi (CL-107)
+research/generalized-logic	c57f61a	66	PASS	34	Check typed model existence and the typed non-vacuity certificates (CL-120)
+research/generalized-logic	c57f61a	67	PASS	35	Check the existential contraction analysis (CL-119)
+research/generalized-logic	c57f61a	68	PASS	39	Check the controlled ∗10 advance (CL-122)
+research/generalized-logic	c57f61a	69	PASS	20	Check the restricted extension, universal before existential (CL-072)
+research/generalized-logic	c57f61a	70	PASS	34	Check the experimental corollaries of the generalized ∗9 entries (CL-118)
+research/cl-137-generalization-record	ebfc7e1	0	SKIP(uses)		actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+research/cl-137-generalization-record	ebfc7e1	1	PASS	0	Validate research metadata
+research/cl-137-generalization-record	ebfc7e1	2	PASS	3	Install sandbox
+research/cl-137-generalization-record	ebfc7e1	3	SKIP(uses)		leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+research/cl-137-generalization-record	ebfc7e1	4	PASS	20	Verify detachment and reject a changed conclusion
+research/cl-137-generalization-record	ebfc7e1	5	PASS	1	Check the Bernays ∗1·5 research proof
+research/cl-137-generalization-record	ebfc7e1	6	PASS	0	Check the Section A reconciliation alternatives (CL-114, CL-126)
+research/cl-137-generalization-record	ebfc7e1	7	PASS	0	Check the ∗3·3 Transp readings (CL-127)
+research/cl-137-generalization-record	ebfc7e1	8	PASS	27	Check the calculus against its proposed specification
+research/cl-137-generalization-record	ebfc7e1	9	PASS	9	Check the unexpanded statements of ∗3·1 and ∗3·11
+research/cl-137-generalization-record	ebfc7e1	10	PASS	5	Check the carried-over Section A controls
+research/cl-137-generalization-record	ebfc7e1	11	PASS	4	Require negative tests to fail by type mismatch
+research/cl-137-generalization-record	ebfc7e1	12	PASS	5	Check M2 substitution
+research/cl-137-generalization-record	ebfc7e1	13	PASS	6	Check soundness of the M2 assertion rules
+research/cl-137-generalization-record	ebfc7e1	14	PASS	7	Check the truth of the M2 definitional expansions
+research/cl-137-generalization-record	ebfc7e1	15	PASS	7	Check existential import of the M2 expansions
+research/cl-137-generalization-record	ebfc7e1	16	PASS	9	Check the ∗9·21 obstruction for compound bodies
+research/cl-137-generalization-record	ebfc7e1	17	PASS	7	Check soundness of the ∗9 proof trace
+research/cl-137-generalization-record	ebfc7e1	18	PASS	6	Check the Section A bridge into the M2 formula language
+research/cl-137-generalization-record	ebfc7e1	19	PASS	3	Check the M2 renaming laws
+research/cl-137-generalization-record	ebfc7e1	20	PASS	3	Check alpha-equivalence on M2 named syntax
+research/cl-137-generalization-record	ebfc7e1	21	PASS	3	Check the ramified type specification
+research/cl-137-generalization-record	ebfc7e1	22	PASS	8	Check uniform existential import of the M2 expansions
+research/cl-137-generalization-record	ebfc7e1	23	PASS	8	Check regression controls for the quantified definitions
+research/cl-137-generalization-record	ebfc7e1	24	PASS	6	Check the unconditional ∗9·3 trace
+research/cl-137-generalization-record	ebfc7e1	25	PASS	6	Check the ∗9·51 to ∗9·521 traces
+research/cl-137-generalization-record	ebfc7e1	26	PASS	5	Check the printed binding examples
+research/cl-137-generalization-record	ebfc7e1	27	PASS	8	Check the Section A embedding into M2
+research/cl-137-generalization-record	ebfc7e1	28	PASS	12	Check the restricted ∗9·21 in the unchanged calculus
+research/cl-137-generalization-record	ebfc7e1	29	PASS	13	Check the recovery of the
+research/cl-137-generalization-record	ebfc7e1	30	PASS	8	Check the quantified StepsHold vacuity (CL-131)
+research/cl-137-generalization-record	ebfc7e1	31	PASS	15	Check the quantified semantic regression guards (CL-131)
+research/cl-137-generalization-record	ebfc7e1	32	PASS	0	Run the semantic regression check on the quantified chain (CL-131)
+research/cl-137-generalization-record	ebfc7e1	33	PASS	8	Check the self-contained contraction classification (CL-116)
+research/cl-137-generalization-record	ebfc7e1	34	PASS	6	Check renaming of free names in the ∗9 trace (CL-118)
+research/cl-137-generalization-record	ebfc7e1	35	PASS	9	Check the ∗9 entries generalized over names (CL-118)
+research/cl-137-generalization-record	ebfc7e1	36	PASS	10	Check the ∗9 generality levels (CL-133)
+research/cl-137-generalization-record	ebfc7e1	37	PASS	7	Check generalization-sensitive renaming (CL-137, CL-138)
+research/cl-137-generalization-record	ebfc7e1	38	PASS	10	Check the fourteen ∗9 entries with coinciding names (CL-139)
+research/cl-137-generalization-record	ebfc7e1	39	PASS	5	Check the substitution obstructions (CL-140)

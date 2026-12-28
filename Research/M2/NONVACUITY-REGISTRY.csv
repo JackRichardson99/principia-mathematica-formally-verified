@@ -22,3 +22,11 @@ Principia.NoTaut.M6.N4.sound,Research/M2/ContractionMatrix6.lean,certified,Princ
 M2.SectionB.Typed.tsound,Research/M2/TypedSemantics.lean,certified,M2.SectionB.Typed.tsound_hypothesis_satisfiable
 M2.SectionB.Typed.txsound,Research/M2/TypedSemantics.lean,certified,M2.SectionB.Typed.tsound_hypothesis_satisfiable
 M2.SectionB.Typed.tgsound,Research/M2/TypedSemantics.lean,certified,M2.SectionB.Typed.tsound_hypothesis_satisfiable
+M2.SectionB.Quant.Repl.sound,Research/M2/QuantKit.lean,certified,M2.SectionB.Quant.nested_example
+M2.SectionB.Quant.ReplH.sound,Research/M2/QuantReplace.lean,certified,M2.SectionB.Quant.replH_example
+M2.SectionB.Quant.Mono1.sound,Research/M2/QuantReplace.lean,certified,M2.SectionB.Quant.mono1_example
+M2.SectionB.Quant.SRepl.sound,Research/M2/QuantReplace.lean,certified,M2.SectionB.Quant.srepl_example
+M2.SectionB.TermSpec.r_gtrace,Research/M2/TermSpec.lean,certified,M2.SectionB.TermSpec.exI_term_not_derivable
+M2.SectionB.TermSpec.tt_sound,Research/M2/TermSpec.lean,certified,M2.SectionB.TermSpec.tt_consistent
+M2.SectionB.Bridge.gtrace_evalF,Research/M2/Bridge.lean,certified,M2.SectionB.Bridge.pm921_nonvacuous
+M2.SectionB.Bridge.trace_evalF,Research/M2/Bridge.lean,certified,M2.SectionB.Bridge.pm921_nonvacuous

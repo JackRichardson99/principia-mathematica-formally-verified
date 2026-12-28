@@ -36,6 +36,13 @@ According to that roadmap the authors give two methods:
 | Formula-for-predicate substitution (to use ∗9 results proved at fixed variables, CL-106) | **not available** | — |
 | Quantification over functions (∗10·5 onwards) | **outside the current treatment** | `good_excludes_function_binders` |
 
+**Correction, 23 December 2026 (CC-001).** The claim above that ∗10·5 needs
+quantification over functions, or orders, is wrong. The printed ∗10·5 (1910,
+p. 155) is `(∃x).φx.ψx .⊃: (∃x).φx : (∃x).ψx`: its only apparent variable is
+x. No numbered proposition of ∗10 or ∗11 binds a function; the first to do so
+is ∗12·1 (p. 174). The earlier wording is kept as the record. See
+`handover/cc-012/HISTORICAL-PREMISE-CORRECTIONS.md`.
+
 All declarations are in `Star10Readiness.lean`, namespace
 `M2.SectionB.Star10`, and all are axiom-free.
 
@@ -48,6 +55,15 @@ All declarations are in `Star10Readiness.lean`, namespace
    (`good_excludes_function_binders`). ∗10's propositions with apparent
    function variables need that restriction lifted, and with it a decision
    about orders, which are not modelled (CL-105).
+
+   **Correction, 23 December 2026 (CC-001).** The claim above that ∗10·5 needs
+   quantification over functions, or orders, is wrong. The printed ∗10·5
+   (1910, p. 155) is `(∃x).φx.ψx .⊃: (∃x).φx : (∃x).ψx`: its only apparent
+   variable is x. No numbered proposition of ∗10 or ∗11 binds a function; the
+   first to do so is ∗12·1 (p. 174). The earlier wording is kept as the
+   record. See `handover/cc-012/HISTORICAL-PREMISE-CORRECTIONS.md`. ∗10 has no
+   apparent function variables, so that restriction does not block it.
+
 2. **Functions and substitution.** Many ∗9 results are proved only at named
    predicate variables (26 entries, CL-106). ∗10 applies ∗9 results to
    compound φ. Without a theorem that substitutes a formula for a predicate

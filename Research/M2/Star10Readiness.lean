@@ -105,7 +105,9 @@ theorem pm1027_general (sup : Supply G) {u v : F} (hr : Ready G (mono921 u v)) (
 
 /-- `Good` admits only individual binders, so the generalized primitives,
     and with them `liftA`, do not reach a formula that quantifies over a
-    function (∗10·5 onwards), although the language can write one. -/
+    function (∗10·5 onwards), although the language can write one.
+    Correction, 23 Dec 2026 (CC-001): "∗10·5 onwards" is wrong. ∗10·5 binds
+    only an individual (1910 p. 155); the first is ∗12·1 (p. 174). -/
 theorem good_excludes_function_binders :
     ¬ Good (.bind univ (.arr .ind .prop) (.atom (app (bound 0) (free 3)))) := fun h => by
   have := h.ind.1
