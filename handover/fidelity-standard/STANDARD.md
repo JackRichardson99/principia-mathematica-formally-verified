@@ -143,12 +143,51 @@ Jack decided the question that `STAR20-13-14.md` had left open, after Codex had 
 - **No class changes,** and the version stays 2.2.
 - A later claim that a convention exists has to give the passage, its page, and from where on it holds, as T4.1 does for ∗20·43.
 
+### 4.5 Decisions of 28 December 2026
+
+Jack relayed Codex's directions on the questions that had been open. The words in quotation marks are theirs. **No rule of 2.2 is changed and the version stays 2.2.** What follows says how far the rules reach.
+
+**(1) The notice of p. 221.** "Accept the p. 221 omission convention through ∗24 and subsequently, limited to the four expressly named propositions. Record any later qualification or superseding convention."
+
+- T4 and T4.1 hold in ∗24 and after it for ∗22·33, ∗22·34, ∗22·35 and ∗20·43, and for nothing else on the strength of that page. The title of §4.2 speaks of ∗22 because it was written for ∗22.
+- The notice does not name ∗21·43 or ∗23·33 ·34 ·35. In ∗23 and ∗25 they may be left out where the model in ∗22 or ∗24 leaves out ∗20·43 or ∗22·33 ·34 ·35, because PM say that the proofs are as those (pp. 226, 241). That is the authority there, and not p. 221.
+- The notice of p. 223, on ∗10·11 "and such further propositions of ∗10 as may be required", is for "later propositions in this number", which is ∗22.
+- Later notices: p. 257 on ∗20·57 and p. 272 on ∗11·11·3 with ∗21·43 at the end of a proof of equality. They add to p. 221 and do not withdraw it. Each will hold from where it stands, and neither has been applied yet. `../omissions/CONVENTIONS.md` §2 has them all.
+
+**(2) Commutative and associative laws.** "Do not admit uncited commutativity and associativity as tacit steps without further textual authorization." An uncited ∗22·51, ·52, ·57 or ·7, or ∗23·51, ·52, ·57 or ·7, makes a route PARTIAL. No passage that authorizes it has been found (`../omissions/CONVENTIONS.md` §4).
+The laws of ∗4 for ∨ and for the product of propositions are T1, as before.
+
+**(3) Transfer by analogy.** "Record p. 212 as express authorization for transfer by analogy. Do not automatically authorize missing ∗11 counterparts."
+
+- The sentence on p. 212 authorizes ∗12·11 for ∗12·1 and "propositions in ∗11 for propositions in ∗10". That needs a proposition in ∗11.
+- Where ∗11 has none, the substitution is not given by p. 212. The route is then PARTIAL unless PM themselves cite the proposition of ∗10 for two variables at that place, as they do ∗10·32 at ∗21·21, ∗10·301 at ∗21·22 and ∗10·43 at ∗21·3, or another passage is accepted as authority for it.
+- Each case is recorded, with the number that is wanting.
+- One passage may bear on such cases, and we have not relied on it: "All the propositions of ∗10 have analogues which hold for two or more variables. The more important of these are proved in what follows" (p. 161). It says that the analogues hold. It gives them no numbers, and does not say that they may be used without being stated. Whether it is enough is for Jack or Codex.
+
+**(4) ∗14·3** stays UNRESOLVED. The reconstruction for truth-functions is documented apart from it, in `STAR14-3.md`.
+
+**(5) ∗20·53 ·54 and ∗21·53 ·54.** The restricted readings, α as ẑ(φ!z) and R as x̂ŷφ!(x, y), are accepted, and the classes given on them stand. The alternatives for any class or relation are kept in `ALTERNATIVE-READINGS.csv`.
+
+**(6) Definitions as proved equivalences.** See §5.1.
+
 ## 5. Discharged by definition
 
 A citation may have nothing left to do once a definition is unfolded, both sides being then one formula. It counts as
 discharged under T2 if **Lean checks the identity**. The table then has it in the column
 "discharged_by_definition", with the Lean check, and *not* among the citations used. It is not
 an invocation of the theorem cited. `DISCHARGED.csv` lists the identities.
+
+### 5.1 A definition of PM that is a proved equivalence in Lean
+
+"Permit Lean implementations of printed definitions by proved equivalences where faithful definitional correspondence is established. Document any additional mathematical reasoning." (28 December 2026.)
+
+It may be used as T2, where PM cite the definition or put definiens for definiendum, if three things are recorded:
+
+1. **The correspondence.** The two sides of the equivalence are the definiendum and the definiens as printed, at the same types, for every formula that PM's definition covers.
+2. **The reasoning.** What the proof of the equivalence uses, rule by rule, and that it needs no premiss that the route does not have.
+3. **The place.** It is used where the definition would be used, and for nothing further.
+
+It is not a "discharged" citation: that needs one formula on both sides. `DEFINITIONS-BY-EQUIVALENCE.csv` lists the cases. There is one so far, ∗10·01.
 
 ## 6. Forced exchanges
 
@@ -191,3 +230,4 @@ tacit_steps, exchanges, discharged_by_definition, emendations, uncited, lean_rou
 | 2.2 | 26 December 2026 | T3.1 (§4.3), by Jack, relaying Codex. It answers the question that 2.1 had left open. The list T3-1.0 is as it was, and a class given under 2.1 stands under 2.2 |
 
 **Decisions under 2.2, without a new version:** 26 December 2026, ∗13·16 and ∗11·55 stay substantive (§4.4).
+28 December 2026, by Jack, relaying Codex: the reach of p. 221, commutative and associative laws, transfer by analogy, ∗14·3, the readings of ∗20·53 ·54 and ∗21·53 ·54 (§4.5), and definitions by proved equivalence (§5.1).

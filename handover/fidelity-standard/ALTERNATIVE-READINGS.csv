@@ -1,0 +1,13 @@
+number,reading,status,statement,printed_lines,local_class_on_this_reading,inherited_class_on_this_reading,derivability,lean,decided
+∗14·3,"p, q and f not settled by the text",the class given stands on this,UNRESOLVED,,UNRESOLVED,PARTIAL,not a question until the reading is fixed,,28 December 2026: stays UNRESOLVED
+∗14·3,f a truth-function of propositions,"kept apart, does not count",restricted; the first hypothesis is then a theorem and is not written,all followed,RECONSTRUCTED,PARTIAL,"derived; needs ""x = y .⊃. y = x"" for φ's type and ∗13·101 at χ, as p14_3 has them",p14_3,28 December 2026: documented separately
+∗14·3,f any formula with a place for a proposition,"kept apart, does not count",wider; the first hypothesis is again a theorem,not followed,ALTERNATIVE,,derived without the printed hypothesis,star14_3_put ext_put_all,
+∗14·3,"f a letter, f{X} being (∃p) . p ≡ X . f(p)","kept apart, does not count",PM do not say this; it is copied from what they do for classes,not followed,ALTERNATIVE,,"derived without the printed hypothesis, which is itself not derivable",star14_3_letter extP_not_derivable,
+∗20·53,α is ẑ(φ!z),accepted,as printed,all followed,EXACT,PARTIAL,derived,p20_53_lines,28 December 2026
+∗20·53,α is any class ẑ(φz),"alternative, kept apart","as printed, wider","the first is not followed: ∗20·17 gives the class the whole line for its scope (p20_53_wide), and the change of scope is not cited",PARTIAL,PARTIAL,"derived, with ∗12·1 at φ",p20_53 p20_53_wide,
+∗20·54,α is ẑ(φ!z),accepted,as printed,all followed,EXACT,PARTIAL,derived,p20_54_lines,28 December 2026
+∗20·54,α is any class ẑ(φz),"alternative, kept apart","as printed, wider","the last is not followed: ""∗10·24"" is then ∗20·17 for the negative (p20_54_wide), and the change of scope is not cited",PARTIAL,PARTIAL,"derived, with ∗12·1 at φ",p20_54 p20_54_wide,
+∗21·53,"R is x̂ŷφ!(x, y)",accepted,as printed,references only; the order is that of ∗20·53,EXACT,PARTIAL,derived,p20_53_lines,28 December 2026
+∗21·53,"R is any relation x̂ŷφ(x, y)","alternative, kept apart","as printed, wider",as ∗20·53 for any class,PARTIAL,PARTIAL,"derived, with ∗12·11 at φ",p20_53 p20_53_wide,
+∗21·54,"R is x̂ŷφ!(x, y)",accepted,as printed,references only; the order is that of ∗20·54,EXACT,PARTIAL,derived,p20_54_lines,28 December 2026
+∗21·54,"R is any relation x̂ŷφ(x, y)","alternative, kept apart","as printed, wider",as ∗20·54 for any class,PARTIAL,PARTIAL,"derived, with ∗12·11 at φ",p20_54 p20_54_wide,

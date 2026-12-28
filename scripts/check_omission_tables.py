@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Check the two tables of handover/omissions for order, for agreement with ROUTE-CLASSES.csv, and with the figures in REPORT.md.
+"""Check the tables of handover/omissions: the two registers for order, for agreement with ROUTE-CLASSES.csv, and with the figures in
+REPORT.md; the list of notices for order and with the figures in CONVENTIONS.md.
 
 A row marked "cited" must have its rule among the printed citations, and a row marked "uncited" must not. A route that has a class and an
 uncited row must be PARTIAL, and that class must name the same rule. Whether the print was read rightly is not checked: that needs the book."""
@@ -60,11 +61,22 @@ def main():
     with open(os.path.join(ROOT, "handover", "omissions", "REPORT.md"), encoding="utf8") as f:
         report = f.read()
     bad += ["REPORT.md does not have the line " + line for line in want if line not in report]
+    notices = table("omissions", "NOTICES.csv")
+    if [r["id"] for r in notices] != ["N%02d" % (i + 1) for i in range(len(notices))] or [int(r["page"]) for r in notices] != sorted(int(r["page"]) for r in notices):
+        bad.append("N: the rows are not in order")
+    bad += [r["id"] + ": a field is wrong or empty" for r in notices if not all(v.strip() for v in r.values()) or r["page_image_read"] not in ("yes", "no")]
+    with open(os.path.join(ROOT, "handover", "omissions", "CONVENTIONS.md"), encoding="utf8") as f:
+        conventions = f.read()
+    for kind in dict.fromkeys(r["kind"] for r in notices):
+        pages = [int(r["page"]) for r in notices if r["kind"] == kind]
+        line = "| %s | %d | %d | %d |" % (kind, sum(p < 200 for p in pages), sum(200 <= p < 300 for p in pages), sum(p >= 300 for p in pages))
+        if line not in conventions:
+            bad.append("CONVENTIONS.md does not have the line " + line)
     for line in bad:
         print(line)
     if bad:
         return 1
-    print("%d rows on identity and %d on quantifiers, in order" % (len(symmetry), len(steps)))
+    print("%d rows on identity, %d on quantifiers and %d notices, in order" % (len(symmetry), len(steps), len(notices)))
     return 0
 
 

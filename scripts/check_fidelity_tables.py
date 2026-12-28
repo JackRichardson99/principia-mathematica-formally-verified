@@ -103,6 +103,17 @@ def main():
         listed = r["inherits"].split("unaudited: ")
         if set(numbers(listed[1]) if len(listed) > 1 else []) != open_:
             bad.append(n + ": the unaudited numbers")
+    for r in table("fidelity-standard", "ALTERNATIVE-READINGS.csv"):
+        stands = r["status"] in ("accepted", "the class given stands on this")
+        route = routes.get(r["number"], {})
+        if stands and (r["local_class_on_this_reading"], r["inherited_class_on_this_reading"]) != (route.get("local_class"), route.get("inherited_class")):
+            bad.append("%s: the class on the accepted reading is not that of ROUTE-CLASSES.csv" % r["number"])
+        if not stands and "kept apart" not in r["status"]:
+            bad.append("%s: a reading is neither accepted nor kept apart" % r["number"])
+    for r in table("fidelity-standard", "DEFINITIONS-BY-EQUIVALENCE.csv"):
+        bad += ["%s: %s is not in the table of routes" % (r["definition"], n) for n in numbers(r["used_in"]) if n not in routes]
+        if not all(v.strip() for v in r.values()) or r["lean_theorem"] not in code:
+            bad.append(r["definition"] + ": a field is empty, or the Lean theorem is not there")
     for b in bad:
         print(b)
     print("%d routes, %d uncited quantifier steps in %d of them: %s" % (len(routes), len(steps), len(with_steps), "%d faults" % len(bad) if bad else "in order"))

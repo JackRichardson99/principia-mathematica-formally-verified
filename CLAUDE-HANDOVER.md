@@ -551,3 +551,11 @@ Jack decided that an uncited ∗13·16 and an uncited ∗11·55 stay substantive
 
 `handover/fidelity-standard/AUDIT.md` §9. 10 EXACT (7 of them inherit PARTIAL), 2 EXACT-ANALOGUE, 2 RECONSTRUCTED, 6 PARTIAL, and ∗14·3 UNRESOLVED. No class given before changes. 150 routes now, and none of them rests on an unaudited number of those chapters.
 New emendations E10 to E12. New Lean: `Research/M3/Star14AuditedB.lean`, `Star20AuditedC.lean`. The omission register has a row more, ∗20·19 (∗11·54). Provisional; draft only, on `claude/audit-remaining-21`, stacked on PR #213.
+
+## Decisions of 28 December, and PM's notices about omitted references (CC-172 to 176, 179, 188)
+
+Jack relayed Codex's directions. They are in `handover/fidelity-standard/STANDARD.md` §§4.5 and 5.1; the version stays 2.2. **No class of the 150 routes changes** (`AUDIT.md` §10): ∗14·3 stays UNRESOLVED, with its restricted reconstruction in `STAR14-3.md`; the restricted readings of
+∗20·53 ·54 and ∗21·53 ·54 are accepted, the others kept in `ALTERNATIVE-READINGS.csv`; ∗10·01 may be a proved equivalence (`DEFINITIONS-BY-EQUIVALENCE.csv`, `Research/M3/DecidedReadings.lean`). ∗21·13 and ∗21·14, PARTIAL already, have a third ground.
+`handover/omissions/CONVENTIONS.md` lists 30 notices by which PM announce omissions, pp. 101 to 602. They are separate and each names its object; there is no general convention. Pages 257 and 272 add to p. 221 and none withdraws it. None names the commutative and associative laws.
+Open for Jack or Codex: whether p. 161 authorizes an unstated two-variable form of a proposition of ∗10. The records of ∗23 and ∗24 are amended on `claude/star23-24-decisions-cc178`.
+Provisional; draft only, on `claude/standard-decisions-cc172`, stacked on PR #216.

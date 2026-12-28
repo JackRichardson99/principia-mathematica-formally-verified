@@ -107,3 +107,7 @@ M3.p20_54_lines,Research/M3/Star20AuditedC.lean,"propext, Classical.choice, Quot
 M3.p20_81_type,Research/M3/Star20AuditedC.lean,none,CC-126 v2.2 21
 M3.p20_81_3,Research/M3/Star20AuditedC.lean,"propext, Classical.choice, Quot.sound",CC-126 v2.2 21
 M3.p20_81_lines,Research/M3/Star20AuditedC.lean,"propext, Classical.choice, Quot.sound",CC-126 v2.2 21
+M3.def_10_01,Research/M3/DecidedReadings.lean,"propext, Classical.choice, Quot.sound",CC-173 to CC-176
+M3.p20_6_by_def,Research/M3/DecidedReadings.lean,"propext, Classical.choice, Quot.sound",CC-173 to CC-176
+M3.p20_53_wide,Research/M3/DecidedReadings.lean,"propext, Classical.choice, Quot.sound",CC-173 to CC-176
+M3.p20_54_wide,Research/M3/DecidedReadings.lean,"propext, Classical.choice, Quot.sound",CC-173 to CC-176

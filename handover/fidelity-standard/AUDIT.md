@@ -188,3 +188,25 @@ At ∗20·81 PM cite ∗10·121 and ∗10·13 for a point about significance tha
 | EXACT, and RECONSTRUCTED at worst | 1 | 1 |
 
 "Nothing weaker behind it" is counted within ∗14, ∗20 and ∗21. ∗9 to ∗13 still have no classes.
+
+## 10. The questions of §§8 and 9, decided
+
+28 December 2026. Jack relayed Codex's directions (`STANDARD.md` §§4.5, 5.1). They answer questions 1 to 3 of §9 and the question on ∗20·6 in §8. Those sections are left as they were written.
+
+| Question | Decision | Class before | Class now | Record |
+|---|---|---|---|---|
+| ∗14·3 | stays UNRESOLVED; the restricted reconstruction apart | UNRESOLVED | UNRESOLVED | `STAR14-3.md` |
+| α at ∗20·53 ·54, R at ∗21·53 ·54 | the restricted reading is accepted; the other is kept apart | EXACT | EXACT | `ALTERNATIVE-READINGS.csv` |
+| ∗10·01 at ∗20·6 | a proved equivalence is allowed | EXACT | EXACT | `DEFINITIONS-BY-EQUIVALENCE.csv` |
+| the same at ∗21·6 | the same | EXACT-ANALOGUE | EXACT-ANALOGUE | the same |
+
+**No local or inherited class changes, and no count.** In `ROUTE-CLASSES.csv` seven reasons are reworded, to say that the point is decided and where the alternative is, and two rows have one ground more (below). Question 4 of §9, ∗20·81 against ∗20·631, was not decided.
+
+**Analogy with ∗21 (p. 212).** The numbers of ∗10 used for two variables in the routes of ∗21 were looked through again, since a missing counterpart in ∗11 is not authorized of itself. ∗10·32 at ∗21·21, ∗10·301 at ∗21·22 and ∗10·43 at ∗21·3 are printed there by PM
+themselves. Two are not: ∗10·321 at ∗21·13 and ∗10·322 at ∗21·14 come from the lines of ∗20·13 and ∗20·14, and ∗11 has no counterpart of either. We had taken them by p. 212, and that is no longer enough.
+Both routes are PARTIAL already, on ∗11·55 and ∗13·16. This is a third ground, and their column "uncited" now names it. `STAR20-13-14.md` §7 says of ∗10·321 what was held before.
+
+**New Lean:** `Research/M3/DecidedReadings.lean`, four theorems. `def_10_01` is ∗10·01 for every formula, and `p20_6_by_def` gives ∗20·6 as a case of it. `p20_53_wide` and `p20_54_wide` show what ∗20·17 gives on the readings not adopted.
+
+**E1 (∗14·111, p. 184).** Reported on the same day by the work on the printed pages (CC-186, CC-187), which will have its own record: the authors' "Additional errata to Volume I", in Volume II (1912), have for the last line 'for second "x = c" read "x = b"'. That confirms that x = c is printed twice. But the second
+stands after ψ, so the authors' correction gives φ the c and ψ the b, and the proposition has it the other way. E1 changes the first, which is what the proposition needs. It is kept, and is ours and not theirs. ∗14·111 is PARTIAL either way.

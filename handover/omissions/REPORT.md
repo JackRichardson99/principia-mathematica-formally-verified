@@ -2,6 +2,7 @@
 
 26 December 2026 · Claude (AI-assisted). CC-148 and CC-149.
 **Provisional**: not independently reviewed. It says what PM print. It changes no class and proposes no rule.
+All the notices by which PM announce omissions are in `CONVENTIONS.md` (CC-188, 28 December 2026).
 
 | File | What it lists |
 |---|---|
