@@ -1,7 +1,7 @@
 # ∗23: results and routes (CC-159 to CC-167)
 
 26 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** Base: `claude/star22-audit-cc142` (PR #201), which is unchanged.
+**Nothing here has been independently verified.** **Amended on 28 December 2026:** five routes of §3 are now PARTIAL. §8 has the new figures; §§1 to 7 are left as they were first given. Base: `claude/star22-audit-cc142` (PR #201), which is unchanged.
 
 ## 1. Results
 
@@ -75,3 +75,41 @@ Counted another way, through the citations put for two variables (columns "…su
 3. ∗23·84 ·85: RECONSTRUCTED, or EXACT-ANALOGUE (§3)?
 4. Which inherited figure to quote (§4)? The question is open for ∗22 too.
 5. The two readings of `SPECIFICATION.md` §2 that are ours: predicative arguments, and the smallest scope in xRy.
+
+## 8. Decisions of 28 December 2026 (CC-178, CC-179)
+
+Jack relayed Codex's directions. They answer questions 2 and 3 of §7, and in part question 4.
+
+**Missing counterparts in ∗11.** "Record p. 212 as express authorization for transfer by analogy. Do not automatically authorize missing ∗11 counterparts." Each of the five routes was looked at for itself:
+
+| Route | Wanted for (x, y) | Nearest in ∗11 | Does PM cite it for two variables here? | Class before | Class now |
+|---|---|---|---|---|---|
+| ∗23·351 | ∗10·251 | ∗11·25 is ∗10·252 | no | EXACT-ANALOGUE | PARTIAL |
+| ∗23·45 | ∗10·413 | ∗11·4, for the product | no | EXACT-ANALOGUE | PARTIAL |
+| ∗23·551 | ∗10·411 | ∗11·4, for the product | no | EXACT-ANALOGUE | PARTIAL |
+| ∗23·59 | ∗10·413 | ∗11·4, for the product | no | EXACT-ANALOGUE | PARTIAL |
+| ∗23·73 | ∗10·411 | ∗11·4, for the product | no | EXACT-ANALOGUE | PARTIAL |
+
+- ∗21·21, ·22 and ·3 are different: there PM print ∗10·32, ∗10·301 and ∗10·43 themselves. What we drew from them for these five is given up.
+- **For ∗23 the sentence is on p. 226 and not p. 212:** the proofs "are precisely analogous to those of analogous propositions in ∗22". It names no substitution, so we take the one of p. 212.
+- **A passage that may authorize them.** "All the propositions of ∗10 have analogues which hold for two or more variables. The more important of these are proved in what follows" (p. 161), and most of those that follow are proved by using the proposition of ∗10 twice (pp. 161–162). It says that the
+  three analogues hold. It does not say that they may be used where they have not been stated. We do not rely on it. If Jack or Codex accept it, the five go back to EXACT-ANALOGUE.
+- **Derivability is not in question.** The three hold for two variables, and the Lean proofs of the five routes are unchanged.
+
+| Local class | Before | Now |
+|---|---|---|
+| EXACT-ANALOGUE | 61 | **56** |
+| RECONSTRUCTED | 3 | 3 |
+| PARTIAL | 8 | **13** |
+
+| Of the EXACT-ANALOGUE | inherit PARTIAL | do not |
+|---|---|---|
+| by the printed reference, to ∗22·N, and the citations there | 34 of 61, now **31 of 56** | 27, now 25 |
+| with the references PM say they leave out in ∗22 | 55 of 61, now **50 of 56** | 6 |
+
+The change is in no route's favour: no inherited class gets better or worse, and the smaller figures only come from the five that left. ∗23·6, ·633 and ·74 cite one of the five when the citations are put for two variables. They inherited PARTIAL already, and the columns "inherits_substituted" now name the new source.
+In `ROUTE-CLASSES.csv`, "class_before" has the old class.
+
+**∗23·84 ·85** stay RECONSTRUCTED "pending resolution of the corresponding ∗22 typography", that is, whether ∨ on p. 224 is a misprint for ∪ in ∗22·84 and ∗22·85.
+
+**The notice of p. 221** names ∗22·33 ·34 ·35 and ∗20·43 and no number of ∗21 or ∗23. In ∗23 a reference is left out where the model leaves it out, on the strength of p. 226.

@@ -1,7 +1,7 @@
 # ∗24, the universal class, the null-class and the existence of classes: results and routes
 
 27 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** Base: `claude/project-thread-vzofuc` (PR #211), which is unchanged.
+**Nothing here has been independently verified.** **Questions 1 and 2 of §5 were decided on 28 December 2026, as assumed here:** see §8. Base: `claude/project-thread-vzofuc` (PR #211), which is unchanged.
 
 ## 1. Results
 
@@ -93,3 +93,16 @@ The classes depend on them. `ROUTE-CLASSES.csv` has a column for the first two.
 
 237 theorems. Axioms: 6 none, 2 `propext`, 23 `propext` and `Quot.sound`, 206 also `Classical.choice`. No `sorry`, `admit` or new axiom, and no proof of an earlier pull request is changed.
 `check_cc012.py`, `check_handover_names.py` and the check of hashes in the workflow cover this directory too. No check was removed or relaxed.
+
+## 8. Decisions of 28 December 2026 (CC-172, CC-173)
+
+Jack relayed Codex's directions. **No class of ∗24 changes, and no figure.**
+
+1. **p. 221.** "Accept the p. 221 omission convention through ∗24 and subsequently, limited to the four expressly named propositions." So ∗22·33 ·34 ·35 and ∗20·43 may be left out in ∗24, and the 17 routes that turned on it keep their class. All 95 steps in `T4-STEPS.csv` were looked through:
+   the derivations have those four and rules of list T3-1.0, and nothing else.
+2. **Commutative and associative laws.** "Do not admit uncited commutativity and associativity as tacit steps without further textual authorization. Preserve the existing ∗24 classifications." The 18 routes stay PARTIAL.
+   ∗22·51 and ·57 are cited in ∗24·33 ·4 ·431 ·432, after the notice, and never again after p. 236. No passage announces that. (`handover/omissions/CONVENTIONS.md` §4, on branch `claude/standard-decisions-cc172`.)
+
+The columns "class_if_notices_of_star22_end_there" and "class_if_commutative_and_associative_laws_are_tacit" are kept as a record of the readings that were not adopted. They are not classes.
+
+Later notices, on pp. 257 and 272, come after ∗24 and do not reach back to it. Question 3, which inherited figure to quote, was answered too: both, each with its scope. Question 4 is open.

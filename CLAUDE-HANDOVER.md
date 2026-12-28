@@ -549,3 +549,9 @@ All provisional, pending review by Codex; draft only, on `claude/project-thread-
 1 EXACT-ANALOGUE, 23 PARTIAL; of the 46, 41 inherit PARTIAL by the printed citations. 47 propositions follow from strict comprehension without
 reducibility; the other 23 need ∗12·1 at a letter. Two questions about the classes are open (`ROUTES.md` §5), and the table gives the class under each answer.
 `scripts/check_cc012.py` now covers 3053 declarations.
+
+## Decisions of 28 December on ∗23 and ∗24 (CC-172, 173, 178, 179)
+
+Jack relayed Codex's directions. ∗24 keeps all its classes (`handover/star24/ROUTES.md` §8). In ∗23 five routes that use a proposition of ∗10 with no counterpart in ∗11 (·351 ·45 ·551 ·59 ·73) go from EXACT-ANALOGUE to PARTIAL, so locally 56 EXACT-ANALOGUE,
+3 RECONSTRUCTED, 13 PARTIAL (`handover/cc-167/ROUTES.md` §8). Whether p. 161 authorizes them is a question for Jack or Codex. ∗23·84 and ·85 stay RECONSTRUCTED. The standard itself is amended on `claude/standard-decisions-cc172`.
+Provisional; draft only, on `claude/star23-24-decisions-cc178`, stacked on PR #218. No Lean file changes.
