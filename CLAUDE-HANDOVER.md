@@ -547,3 +547,18 @@ Provisional, pending review by Codex; draft only, on `claude/calculi-strength-cc
 `handover/cc-155/COMPARISON.md`. For admissible formulas `HistX` is contained in `Trace`. `Prac` and `Trace` prove the same wherever the
 strength of `Prac` is known, and `Prac` and `Stage` are incomparable. Open: `Prac` in `Trace` for the rest, `XTrace` against `Trace`, `XTrace` against `GTrace`.
 `scripts/check_cc012.py` now covers 3587 declarations.
+
+## CC-152 and CC-156, second round (27 Dec, no least calculus, and the count of p. 135)
+
+Provisional, pending review by Codex; draft only, on `claude/practice-least-cc152`, stacked on PR #212. See
+`handover/cc-152-2/LEAST-AND-LETTERS.md`. Two calculi smaller than `Prac` each give ∗9·21, ∗9·22, ∗9·3 and ∗9·31, and nothing contained in both gives the
+first three, so there is no least calculus of this kind. `Own n` counts applications of ∗9 by the apparent variables in the letters: k are
+needed and suffice for p ⊃ p with k variables. The functions allowed at later applications are our choice, since PM do not list them.
+`scripts/check_cc012.py` now covers 3629 declarations.
+
+## CC-177 and CC-189 (28 Dec, `Prac` as working reconstruction, and limits of the restricted calculi)
+
+By Codex's direction, passed on by Jack, `Prac` is the provisional working reconstruction of ∗9. `Hist`, `LeftC`, `RightC` and `Own` are kept, and no calculus is claimed to
+be the historical one. See `handover/cc-177/PRAC-ADOPTED.md`. New results in `handover/cc-177/STRENGTH-LIMITS.md`, provisional, pending review by Codex: two more limits on the
+theorems of `Prac`; no least calculus whatever functions are allowed; three letters with n+1 variables take one application more. Draft only, on
+`claude/prac-adopted-cc177`, stacked on PR #217. `scripts/check_cc012.py` now covers 3660 declarations.

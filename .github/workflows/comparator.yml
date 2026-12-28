@@ -2037,8 +2037,9 @@ jobs:
           python3 scripts/hist_table.py --check
           python3 scripts/hist_table_2.py --check
           python3 scripts/practice_table.py --check
-          lake env lean --run scripts/star911_uses.lean | diff - handover/cc-151/STAR-911-USES.csv
-          # no row of the first two rounds is lost
+          lake env lean --run scripts/star911_uses.lean | diff - handover/cc-152-2/STAR-911-USES.csv
+          # no row of the earlier rounds is lost
+          test -z "$(grep -Fxvf handover/cc-152-2/STAR-911-USES.csv handover/cc-151/STAR-911-USES.csv)"
           test -z "$(grep -Fxvf handover/cc-151/STAR-911-USES.csv handover/cc-135-2/STAR-911-USES.csv)"
           test -z "$(grep -Fxvf handover/cc-135-2/STAR-911-USES.csv handover/cc-135/STAR-911-USES.csv)"
       - name: Check the reducibility register against the Lean statements (CC-040)
@@ -2049,4 +2050,4 @@ jobs:
         run: python3 scripts/check_handover_names.py
       - name: Check the handover file hashes
         run: |
-          for d in cc-012 cc-027 cc-044 cc-065 cc-090 cc-120 cc-124 cc-135 cc-137-prefix cc-135-2 cc-151 cc-155; do (cd "handover/$d" && sha256sum --quiet -c SHA256SUMS); done
+          for d in cc-012 cc-027 cc-044 cc-065 cc-090 cc-120 cc-124 cc-135 cc-137-prefix cc-135-2 cc-151 cc-155 cc-152-2 cc-177; do (cd "handover/$d" && sha256sum --quiet -c SHA256SUMS); done
