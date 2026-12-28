@@ -23,6 +23,7 @@ from collections import Counter, defaultdict, deque
 from pathlib import Path
 
 from impact import assessment
+from inherited import page as inherited_page
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
@@ -841,6 +842,11 @@ def build(root, raw):
             why[n] = "; ".join(x for x in (r["uncited"] and (r["uncited"] if "not used" in r["uncited"] or r["uncited"].startswith("as in") else "not cited: " + r["uncited"]),
                                           r["exchanges"] and "exchange: " + r["exchanges"], r["emendations"]) if x) or r["reason"]
     impact = assessment(judged, follow, omitted, E.kind, E.page, why, uncited, E.route, order, star)
+    read = defaultdict(set)
+    for e in edges:
+        if e[0] == "reading" and e[2].startswith("∗") and not e[6].startswith(("left out", "in Lean only")):
+            read[num(e[1])].add(num(e[2]))
+    figures = inherited_page(judged, follow, omitted, read, order, star)
     owned, uses = defaultdict(list), defaultdict(set)      # the Lean proofs of each number, and what each uses
     for x in decls:
         if x[4] == "theorem":
@@ -854,7 +860,7 @@ def build(root, raw):
                  " ".join(star(m) for m in sorted(kin[n][1], key=order)) if kin[n][0] not in ("none", "EXACT") else "",
                  " ".join(star(m) for m in prop(kin[n][2]) if order(m)[0] >= 14), sum(order(m)[0] < 14 for m in prop(kin[n][2]))]
                 for n, c in sorted(judged.items(), key=lambda x: order(x[0]))]
-    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns
+    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures
 
 
 # ---------------------------------------------------------------- checks
@@ -956,7 +962,8 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
             f"Of the {fid['EXACT']} called EXACT, {refs} rest on references alone: PM print no lines to compare.",
             f"{sum(1 for r in nodes if r[4] and not r[5])} routes are not audited. They keep the older word, \"partial\" or \"in part\", which is not a class.", "",
             "**A class is about the route's own demonstration.** What it inherits is the weakest class among the numbers that its printed citations go back",
-            "to. \"none\": nothing behind it has a class. ∗1 to ∗13 have no classes at all, so no inherited class says anything of them.", ""]
+            "to. \"none\": nothing behind it has a class. ∗1 to ∗13 have no classes at all, so no inherited class says anything of them.",
+            "The two tables give two figures. `INHERITED-FIGURES.md` defines the scope of each; quote both.", ""]
     for title, col in (("by the printed citations", 2), ("with the references that PM say they leave out", 3)):
         k = Counter((r[1], r[col]) for r in fidelity)
         out += [row([f"Local class; inherits, {title}"] + behind), "|---" * (len(behind) + 1) + "|"]
@@ -1062,7 +1069,7 @@ def main():
     p.add_argument("--out", type=Path, default=HERE)
     p.add_argument("--check", action="store_true")
     a = p.parse_args()
-    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns = build(a.root, a.raw)
+    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures = build(a.root, a.raw)
     checked = check_axioms(a.root, L, ax)
     files = {
         "nodes.csv": text(["number", "section", "kind", "page", "route_older_wording", "class_cc126", "lean_results", "printed_route_results", "calculi", "calculus_classes"], nodes),
@@ -1080,6 +1087,7 @@ def main():
     files["IMPACT.md"] = impact[1]
     files.update({f: text(*t) for f, t in turns[0].items()})
     files["SENSITIVITY.md"] = turns[1]
+    files["INHERITED-FIGURES.md"] = figures
     files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached, fidelity)
     print(f"{checked} axiom reports recomputed, all as recorded")
     print("calculi outside the classification (metatheory only):", " ".join(unknown))

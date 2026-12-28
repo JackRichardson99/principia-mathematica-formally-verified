@@ -30,6 +30,7 @@ compared by lines, by references or as an analogue. What the route inherits stan
 
 - `inherited_class`: the weakest local class that the printed citations go back to, as the audit gives it; "none" if nothing behind the route has a class.
 - `inherited_class_with_omitted`: the same with the references that PM say they leave out. It differs in ∗22, ∗23 and ∗24 only.
+  **Both figures are to be quoted, each with its scope: `INHERITED-FIGURES.md`** (CC-171).
 - `computed_inherited`, `computed_with_omitted`: both again, from `printed-citations.csv`. `decided_by` names the routes that decide.
 - `behind_it_without_a_class`: numbers of ∗14 and later behind the route that have no class. They count for nothing in the class, so they are named.
   None is left: every proposition from ∗14 to ∗24 (PM have no ∗15 to ∗19) has been audited. ∗1 to ∗13 have no classes; `earlier_sections_behind_it` counts them.
@@ -110,6 +111,7 @@ names the number all the same, the status says that too.
 | `build_graph.py` | builds the tables below, and runs the checks of §5 |
 | `nodes.csv`, `edges.csv`, `declarations.csv`, `citation-status.csv` | the graph |
 | `fidelity.csv` | local and inherited class of each audited route |
+| `inherited.py`, `INHERITED-FIGURES.md` | the two figures for inherited PARTIAL, and the scope of each |
 | `impact.py`, `IMPACT.md`, `impact-*.csv` | what stands on the PARTIAL routes and on the unaudited numbers |
 | `sensitivity.py`, `SENSITIVITY.md`, `sensitivity-*.csv` | direct, transitive, overlapping and jointly necessary dependence on the PARTIAL routes |
 | `restricted-star9.csv` | one row for each of the 130 verdicts of CC-134, with the printed route followed twice, and what PR #203 adds: `HistX`, `Hist911`, a lower bound for the repetitions of ∗9; and what PR #212 adds: `Prac` |

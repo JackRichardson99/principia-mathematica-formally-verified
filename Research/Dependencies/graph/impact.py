@@ -131,7 +131,7 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
            "An EXACT route inherits PARTIAL if its citations go back to a PARTIAL one. \"Repair\" only supposes that a route were no longer PARTIAL. It does not say that this is possible:",
            "most of them are PARTIAL for an omission in the print, and what can be done about it is for the audits to say. A route is freed only when *every* PARTIAL route behind it is repaired. What it then inherits may still be",
            "RECONSTRUCTED, and an unaudited number behind it stays unaudited.", "",
-           "Two readings are kept apart. *Printed*: the citations that PM print. *With omitted*: also the references that PM say they leave out, from ∗22·52 on.", "",
+           "Two readings are kept apart. *Printed*: the citations that PM print. *With omitted*: also the references that PM say they leave out, from ∗22·52 on. Their scope is defined in `INHERITED-FIGURES.md`.", "",
            f"## The {len(partial)} PARTIAL routes, ranked", "",
            "\"Behind\" counts the routes that go back to it; these counts overlap. \"Freed alone\": by this one repair. \"Share\": each EXACT route that inherits PARTIAL is one point, divided equally among the",
            "PARTIAL routes behind it. So the shares do not overlap, and add up to the number of these routes. The ranking goes by the share.", "",

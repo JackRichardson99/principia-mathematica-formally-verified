@@ -7,6 +7,7 @@ GRAPH = Path(__file__).resolve().parents[1] / "Research" / "Dependencies" / "gra
 sys.path.insert(0, str(GRAPH))
 import build_graph as bg          # noqa: E402
 import impact as im               # noqa: E402
+import inherited as ih            # noqa: E402
 import sensitivity as se          # noqa: E402
 import printed_citations as pc    # noqa: E402
 
@@ -229,6 +230,18 @@ class Sensitivity(unittest.TestCase):
         self.assertEqual(se.avoided("p", "p", owned, uses), ("", 1))
 
 
+class Inherited(unittest.TestCase):
+    J = {n: {"local": c, "basis": "lines"} for n, c in (("20.1", "PARTIAL"), ("20.43", "EXACT"), ("24.1", "EXACT"), ("24.2", "EXACT"), ("24.3", "UNRESOLVED"), ("24.4", "EXACT"))}
+    F = {"20.43": {"20.1"}, "24.2": {"24.1"}, "24.4": {"24.3", "1.2"}}
+
+    def test_what_is_followed_makes_the_figure(self):
+        self.assertEqual(ih.inherits(self.J, self.F), {"20.43"})
+        self.assertEqual(ih.inherits(self.J, self.F, {"24.1": {"20.43"}}), {"20.43", "24.1", "24.2"})
+
+    def test_a_circle_ends_and_does_not_count_itself(self):
+        self.assertEqual(ih.inherits(self.J, {"24.1": {"24.2"}, "24.2": {"24.1"}}), set())
+
+
 class Committed(unittest.TestCase):
     """The committed tables agree with one another."""
 
@@ -264,6 +277,18 @@ class Committed(unittest.TestCase):
             f = fid[r["number"]]
             self.assertEqual((bool(r["partial_behind_it"]), bool(r["partial_behind_it_with_omitted"])),
                              (f["inherited_class"] == "PARTIAL", f["inherited_class_with_omitted"] == "PARTIAL"), r["number"])
+
+    def test_the_two_figures_are_those_of_the_audits(self):
+        exact = [f for f in self.t["fidelity"] if f["local_class"] == "EXACT"]
+        a, b = (sum(f[c] == "PARTIAL" for f in exact) for c in ("inherited_class", "inherited_class_with_omitted"))
+        self.assertIn(f"| **{a} of {len(exact)}** | **{b} of {len(exact)}** |", (GRAPH / "INHERITED-FIGURES.md").read_text(encoding="utf8"))
+
+    def test_from_24_on_only_what_p_221_names_is_left_out(self):
+        """Jack and Codex, 28 December 2026: the notice of p. 221 reaches ∗24 and later, for the four propositions that it names."""
+        named = {"∗" + k.replace(".", "·") for k in ih.P221}
+        for e in self.t["edges"]:
+            if e["layer"] == "reading" and e["how"].startswith("left out") and int(e["source"][1:].split("·")[0]) >= 24:
+                self.assertIn(e["target"], named, e["source"])
 
     def test_each_route_is_in_one_jointly_necessary_set(self):
         """And that set is what IMPACT.md has behind the route."""

@@ -120,6 +120,7 @@ Of the 193 called EXACT, 109 rest on references alone: PM print no lines to comp
 
 **A class is about the route's own demonstration.** What it inherits is the weakest class among the numbers that its printed citations go back
 to. "none": nothing behind it has a class. ∗1 to ∗13 have no classes at all, so no inherited class says anything of them.
+The two tables give two figures. `INHERITED-FIGURES.md` defines the scope of each; quote both.
 
 | Local class; inherits, by the printed citations | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | ALTERNATIVE | UNRESOLVED | none |
 |---|---|---|---|---|---|---|---|

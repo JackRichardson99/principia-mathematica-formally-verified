@@ -6,7 +6,7 @@ An EXACT route inherits PARTIAL if its citations go back to a PARTIAL one. "Repa
 most of them are PARTIAL for an omission in the print, and what can be done about it is for the audits to say. A route is freed only when *every* PARTIAL route behind it is repaired. What it then inherits may still be
 RECONSTRUCTED, and an unaudited number behind it stays unaudited.
 
-Two readings are kept apart. *Printed*: the citations that PM print. *With omitted*: also the references that PM say they leave out, from ∗22·52 on.
+Two readings are kept apart. *Printed*: the citations that PM print. *With omitted*: also the references that PM say they leave out, from ∗22·52 on. Their scope is defined in `INHERITED-FIGURES.md`.
 
 ## The 67 PARTIAL routes, ranked
 
