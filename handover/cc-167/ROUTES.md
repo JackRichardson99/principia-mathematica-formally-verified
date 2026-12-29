@@ -1,7 +1,7 @@
 # ∗23: results and routes (CC-159 to CC-167)
 
 26 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** **Amended on 28 December 2026:** five routes of §3 are now PARTIAL. §8 has the new figures; §§1 to 7 are left as they were first given. Base: `claude/star22-audit-cc142` (PR #201), which is unchanged.
+**Nothing here has been independently verified.** **Amended twice:** on 28 December 2026 five routes of §3 became PARTIAL (§8), and on 29 December they went back to EXACT-ANALOGUE (§9). **The figures of §§1 to 7 hold again;** those of §8 are superseded and kept. Base: `claude/star22-audit-cc142` (PR #201), which is unchanged.
 
 ## 1. Results
 
@@ -78,6 +78,8 @@ Counted another way, through the citations put for two variables (columns "…su
 
 ## 8. Decisions of 28 December 2026 (CC-178, CC-179)
 
+**The part on missing counterparts in ∗11, with its figures, is superseded by §9.** It is left as it was written. The rest stands.
+
 Jack relayed Codex's directions. They answer questions 2 and 3 of §7, and in part question 4.
 
 **Missing counterparts in ∗11.** "Record p. 212 as express authorization for transfer by analogy. Do not automatically authorize missing ∗11 counterparts." Each of the five routes was looked at for itself:
@@ -120,3 +122,21 @@ So the emendation of ∗22·84 ·85 is supported and still editorial, and RECONS
 **∗23·81.** The same report: the authors' "Additional errata to Volume I", in Volume II (1912), have for p. 228 'for "∸R ⋐ ∸S" read "∸S ⋐ ∸R"'. That is our emendation, and so it is the authors' own. This answers question 1 of §7 as to the print. The class stays RECONSTRUCTED, since the statement as first printed is emended.
 
 **The notice of p. 221** names ∗22·33 ·34 ·35 and ∗20·43 and no number of ∗21 or ∗23. In ∗23 a reference is left out where the model leaves it out, on the strength of p. 226.
+
+## 9. Decision of 29 December 2026: p. 161 is enough
+
+The question left open in §8 was put to Jack: "Accept page 161 as authority for two-variable forms PM never state?" The answer: "Yes, page 161 is enough". We had recommended the opposite. The passage is "All the propositions of ∗10 have analogues which hold for two or more variables. The more important of these are proved in what follows."
+
+| Route | Wanted for (x, y) | #211 | 28 December | Now |
+|---|---|---|---|---|
+| ∗23·351 | ∗10·251 | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
+| ∗23·45 | ∗10·413 | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
+| ∗23·551 | ∗10·411 | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
+| ∗23·59 | ∗10·413 | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
+| ∗23·73 | ∗10·411 | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
+
+- **Counts:** 61 EXACT-ANALOGUE, 3 RECONSTRUCTED, 8 PARTIAL. Of the 61, 34 inherit PARTIAL by the printed citations, and 55 with the references that PM say they leave out in ∗22.
+- **The ground is not the one of #211.** Then we argued from ∗21·3 and ∗21·21, where PM cite ∗10·43 and ∗10·32 for two variables themselves. That argument stays given up. The authority now is p. 161, for the form, with p. 226 for the analogy.
+- **What it does not do.** Page 161 supplies the two-variable form of a proposition that the model cites. It does not excuse a reference that the model leaves out: ∗23·48 and ∗23·49, which want an uncited ∗10·413 as their models do, stay PARTIAL.
+- ∗23·6, ·633 and ·74 cite one of the five; the columns "…_substituted" are as in #211 again. In the five rows "class_before" has both earlier classes.
+- PM print no number for these forms, so the column "no_printed_counterpart" still marks the five.
