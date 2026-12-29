@@ -6,14 +6,14 @@ An EXACT route inherits PARTIAL if its citations go back to a PARTIAL one. "Repa
 most of them are PARTIAL for an omission in the print, and what can be done about it is for the audits to say. A route is freed only when *every* PARTIAL route behind it is repaired. What it then inherits may still be
 RECONSTRUCTED, and an unaudited number behind it stays unaudited.
 
-Two readings are kept apart. *Printed*: the citations that PM print. *With omitted*: also the references that PM say they leave out, from ∗22·52 on. Their scope is defined in `INHERITED-FIGURES.md`.
+Two readings are kept apart. *Printed*: the citations that PM print. *Combined*: also the references that PM say they leave out, from ∗22·52 on. For a route of ∗23 or ∗25 that follows the printed model and the relation proof at once, and so names more sources than the audits do; it is not the inherited class of the route. `INHERITED-FIGURES.md` defines the readings. For EXACT routes, which are all that the tables below count unless they say otherwise, it is the same as `with_omitted`.
 
 ## The 91 PARTIAL routes, ranked
 
 "Behind" counts the routes that go back to it; these counts overlap. "Freed alone": by this one repair. "Share": each EXACT route that inherits PARTIAL is one point, divided equally among the
 PARTIAL routes behind it. So the shares do not overlap, and add up to the number of these routes. The ranking goes by the share.
 
-|  | Route | Why it is PARTIAL | Behind EXACT | … on lines | … on references | Behind any route | Freed alone, EXACT | … any | Share | With omitted: behind EXACT | freed alone | share |
+|  | Route | Why it is PARTIAL | Behind EXACT | … on lines | … on references | Behind any route | Freed alone, EXACT | … any | Share | Combined: behind EXACT | freed alone | share |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | ∗20·14 | not cited: ∗11·55 ∗13·16 | 104 | 44 | 60 | 256 | 0 | 1 | 45.73 | 127 | 0 | 57.23 |
 | 2 | ∗20·13 | not cited: ∗11·55 ∗13·16 | 89 | 44 | 45 | 233 | 0 | 0 | 40.89 | 112 | 0 | 52.39 |
@@ -77,7 +77,7 @@ For each number of repairs, the most EXACT routes that can be freed, found by tr
 | 5 | ∗14·202, ∗20·13, ∗20·14, ∗21·13, ∗21·14 | 91 | 41 | 50 | 91 | 189 |
 | 6 | ∗14·202, ∗20·13, ∗20·14, ∗20·4, ∗21·13, ∗21·14 (or one of 1 other sets) | 95 | 41 | 54 | 95 | 196 |
 
-| With omitted | Repair | EXACT routes freed | … on lines | … on references | … with nothing unaudited behind | Freed among all 332 that inherit PARTIAL |
+| Combined | Repair | EXACT routes freed | … on lines | … on references | … with nothing unaudited behind | Freed among all 332 that inherit PARTIAL |
 |---|---|---|---|---|---|---|
 | 1 | ∗14·202 | 8 | 6 | 2 | 8 | 14 |
 | 2 | ∗20·13, ∗20·14 | 93 | 35 | 58 | 93 | 177 |
@@ -91,7 +91,7 @@ For each number of repairs, the most EXACT routes that can be freed, found by tr
 The same count, by what is wanting and not by route. "Allowed" supposes that this one reference might be left out everywhere without making a route PARTIAL. It is a calculation and
 not a proposal: the approved standard allows none of these. The share is reckoned as above, among the omissions.
 
-| Not cited | PARTIAL routes that want it | … and nothing else | Behind EXACT | If it alone were allowed: EXACT freed | Share | With omitted: behind EXACT | freed | share |
+| Not cited | PARTIAL routes that want it | … and nothing else | Behind EXACT | If it alone were allowed: EXACT freed | Share | Combined: behind EXACT | freed | share |
 |---|---|---|---|---|---|---|---|---|
 | ∗13·16 | 12 | ∗14·14 ∗14·142 ∗14·144 ∗14·145 ∗14·202 ∗14·241 ∗24·37 ∗25·37 | 112 | 8 | 55.47 | 135 | 8 | 66.97 |
 | ∗11·55 | 4 | none | 104 | 0 | 47.47 | 127 | 0 | 58.97 |
@@ -132,7 +132,7 @@ not a proposal: the approved standard allows none of these. The share is reckone
 | ∗24·23 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗25·23 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 
-| Allowed together | EXACT routes freed, printed | … and with omitted |
+| Allowed together | EXACT routes freed, printed | … and combined |
 |---|---|---|
 | ∗11·55, ∗13·16 | 91 | 114 |
 | ∗11·23, ∗11·55, ∗13·16 | 97 | 120 |
@@ -154,7 +154,7 @@ An unaudited number is never taken as cleared. ∗1 to ∗13 have no classes at 
 | nothing PARTIAL and nothing unaudited from ∗14 on | 34 | 45 | 79 |
 | **all** | 84 | 109 | 193 |
 
-| With omitted | On lines | On references | All |
+| Combined | On lines | On references | All |
 |---|---|---|---|
 | PARTIAL behind it | 50 | 87 | 137 |
 | PARTIAL and unaudited behind it | 0 | 0 | 0 |
