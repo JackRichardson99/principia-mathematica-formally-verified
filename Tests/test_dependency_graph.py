@@ -242,6 +242,78 @@ class Inherited(unittest.TestCase):
         self.assertEqual(ih.inherits(self.J, {"24.1": {"24.2"}, "24.2": {"24.1"}}), set())
 
 
+class Notices(unittest.TestCase):
+    """How far each announced omission reaches."""
+
+    def test_page_221(self):
+        for k in ih.P221:
+            self.assertEqual([ih.permits(n, k) for n in ("22.5", "22.52")], [[], []])
+            for n in ("22.53", "24.1", "30.1", "32.14"):
+                self.assertIn("N18", ih.permits(n, k), (n, k))
+        for k in ("22.32", "22.43", "23.33", "23.34", "23.35", "21.43", "20.57", "10.11"):
+            self.assertEqual(ih.permits("30.1", k), [], k)
+
+    def test_page_223_is_for_star_22_alone(self):
+        self.assertEqual([bool(ih.permits(n, "10.11")) for n in ("22.62", "22.63", "22.9", "24.1", "30.1")], [False, True, True, False, False])
+
+    def test_the_analogies_carry_nothing_beyond_23_and_25(self):
+        self.assertEqual([bool(ih.permits(n, "23.33")) for n in ("23.5", "23.53", "24.1", "25.1", "30.1")], [False, True, False, True, False])
+        self.assertEqual(ih.permits("25.1", "11.11"), [])
+
+    def test_a_later_notice_has_its_place_and_is_not_applied_yet(self):
+        for k, before, after in (("20.57", "32.133", "32.14"), ("21.43", "34.29", "34.3")):
+            self.assertEqual(ih.permits(before, k, applied=False), [])
+            self.assertTrue(ih.permits(after, k, applied=False))
+            self.assertEqual(ih.permits(after, k), [])
+        self.assertEqual(ih.permits("30.1", "20.57", applied=False), [])
+
+    def test_the_record_must_name_the_pages(self):
+        self.assertEqual(ih.permits("25.1", "21.43", "p. 221: words"), [])
+        self.assertTrue(ih.permits("25.1", "21.43", "p. 221, 241: words"))
+
+
+class Readings(unittest.TestCase):
+    """b (∗23) has the model a (∗22). a leaves out p; b leaves out q, the counterpart. In b the citation c of a is replaced by d."""
+    HEAD = "number,local_class,printed_citations,discharged_by_definition,uncited,citations_substituted,inherited_class,inherits,inherited_class_with_omitted,inherits_with_omitted,inherited_class_substituted,inherits_substituted,inherited_class_substituted_with_omitted,inherits_substituted_with_omitted\n"
+    A = "number,local_class,printed_citations,discharged_by_definition,uncited\n∗22·9,EXACT,∗22·1,,\n∗22·1,EXACT,,,\n∗20·1,PARTIAL,,,\n∗21·1,PARTIAL,,,\n∗23·1,RECONSTRUCTED,,,\n"
+    B = "∗23·9,EXACT-ANALOGUE,∗22·9,,,∗23·1,{},{},{},{},{},{},{},{}\n"
+    GOOD = ("EXACT", "", "PARTIAL", "∗20·1", "RECONSTRUCTED", "∗23·1", "PARTIAL", "∗21·1")
+    T4 = "number,derivation,lean_lemma,rule,page,authority,scope\n"
+
+    def result(self, fields):
+        with tempfile.TemporaryDirectory() as t:
+            for d, classes, left in (("h/a", self.A, "∗22·9,∗20·1"), ("h/b", self.HEAD + self.B.format(*fields), "∗23·9,∗21·1")):
+                (Path(t) / d).mkdir(parents=True)
+                (Path(t) / d / "ROUTE-CLASSES.csv").write_text(classes, encoding="utf8")
+                (Path(t) / d / "TACIT-STEPS.csv").write_text("number\n", encoding="utf8")
+                (Path(t) / d / "T4-STEPS.csv").write_text(self.T4 + left + ",x,T4,221,w,s\n", encoding="utf8")
+            was, bg.older_readings = bg.older_readings, lambda root: []
+            try:
+                rows, out = bg.apart(Path(t), ["h/a", "h/b"])
+            finally:
+                bg.older_readings = was
+            return out, bg.check_inherited(rows, out)
+
+    def test_the_five_are_different(self):
+        out, bad = self.result(self.GOOD)
+        self.assertEqual(bad, [])
+        self.assertEqual({k: v[2] for k, v in out["23.9"].items()}, {"printed": set(), "with_omitted": {"20.1"}, "substituted": set(),
+                                                                    "substituted_with_omitted": {"21.1"}, "combined": {"20.1", "21.1"}})
+
+    def test_a_wrong_class_or_source_is_found_in_every_field(self):
+        """Codex's second look, 4.2: the fields with the omitted references were not looked at."""
+        for i, name in enumerate(k for k in bg.READINGS if k != "combined"):
+            for at, wrong in ((2 * i, "UNRESOLVED"), (2 * i + 1, "∗22·1 ∗20·1 ∗21·1")):
+                fields = list(self.GOOD)
+                fields[at] = wrong
+                self.assertEqual(self.result(fields)[1], [("23.9", name)], (name, wrong))
+
+    def test_the_sources_of_the_combined_reading_are_not_those_of_the_audit(self):
+        fields = list(self.GOOD)
+        fields[3] = "∗20·1 ∗21·1"
+        self.assertEqual(self.result(fields)[1], [("23.9", "with_omitted")])
+
+
 class Importing(unittest.TestCase):
     """No row of the audits is dropped or relabelled in silence."""
 
@@ -262,7 +334,7 @@ class Committed(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.t = {f: bg.table(GRAPH, f + ".csv") for f in ("nodes", "declarations", "edges", "citation-status", "printed-citations", "fidelity", "impact-partial", "impact-routes", "impact-unaudited", "sensitivity-pairs", "sensitivity-sets")}
+        cls.t = {f: bg.table(GRAPH, f + ".csv") for f in ("nodes", "declarations", "edges", "citation-status", "printed-citations", "fidelity", "impact-partial", "impact-routes", "impact-unaudited", "sensitivity-pairs", "sensitivity-sets", "inheritance-readings", "audit-steps")}
 
     def test_layers(self):
         self.assertEqual({e["layer"] for e in self.t["edges"]}, {"printed", "lean", "reading", "assumption", "extension", "strength", "instance"})
@@ -290,7 +362,7 @@ class Committed(unittest.TestCase):
         fid = {f["number"]: f for f in self.t["fidelity"]}
         for r in self.t["impact-routes"]:
             f = fid[r["number"]]
-            self.assertEqual((bool(r["partial_behind_it"]), bool(r["partial_behind_it_with_omitted"])),
+            self.assertEqual((bool(r["partial_behind_it"]), bool(r["partial_behind_it_combined"])),
                              (f["inherited_class"] == "PARTIAL", f["inherited_class_with_omitted"] == "PARTIAL"), r["number"])
 
     def test_the_two_figures_are_those_of_the_audits(self):
@@ -298,13 +370,24 @@ class Committed(unittest.TestCase):
         a, b = (sum(f[c] == "PARTIAL" for f in exact) for c in ("inherited_class", "inherited_class_with_omitted"))
         self.assertIn(f"| **{a} of {len(exact)}** | **{b} of {len(exact)}** |", (GRAPH / "INHERITED-FIGURES.md").read_text(encoding="utf8"))
 
-    def test_from_24_on_only_what_p_221_names_is_left_out(self):
-        """Jack and Codex, 28 December 2026: the notice of p. 221 reaches ∗24 and later, for the four propositions that it names.
-        ∗25 has their counterparts, by the analogy of p. 241 (`STANDARD.md` §4.5)."""
-        star = lambda ks: {"∗" + k.replace(".", "·") for k in ks}
+    def test_what_is_left_out_has_a_notice_that_reaches_it(self):
+        """Each notice has its place, its targets and its authority. The general analogies carry it to ∗23 and ∗25 alone."""
         for e in self.t["edges"]:
-            if e["layer"] == "reading" and e["how"].startswith("left out") and int(e["source"][1:].split("·")[0]) >= 24:
-                self.assertIn(e["target"], star(ih.P221_REL if e["source"].startswith("∗25·") else ih.P221), e["source"])
+            if e["layer"] == "reading" and e["how"].startswith("left out"):
+                self.assertTrue(ih.permits(bg.num(e["source"]), bg.num(e["target"]), e["note"]), (e["source"], e["target"]))
+
+    def test_the_readings_are_the_same_as_their_sources_elsewhere(self):
+        """Codex's second look at CC-190, 4.1: a list of sources is compared with one of the same definition."""
+        mine = {r["number"]: r for r in self.t["inheritance-readings"]}
+        self.assertEqual(set(mine), {f["number"] for f in self.t["fidelity"]})
+        for f in self.t["fidelity"]:
+            r = mine[f["number"]]
+            self.assertEqual((f["inherited_class"], f["inherited_class_with_omitted"]), (r["printed_class"], r["with_omitted_class"]), f["number"])
+        for f in self.t["impact-routes"]:
+            r = mine[f["number"]]
+            self.assertEqual((f["partial_behind_it"], f["partial_behind_it_combined"]), (r["printed_partial"], r["combined_partial"]), f["number"])
+            if f["number"][:3] not in ("∗23", "∗25"):
+                self.assertEqual(r["with_omitted_partial"], r["combined_partial"], f["number"])
 
     def test_nothing_is_reckoned_from_a_slip_of_the_transcription(self):
         """Codex's review of CC-190, F2: ∗24·411 stood behind ∗24·42, where the page has ∗24·41."""
@@ -315,21 +398,28 @@ class Committed(unittest.TestCase):
             if wrong:
                 self.assertEqual(printed[st(n), st(wrong)], bg.SLIP)
                 self.assertNotIn(wrong, bg.cited_by(bg.as_printed(self.t["printed-citations"]))[n])
-        self.assertNotIn("∗24·411", {r["number"]: r for r in self.t["impact-routes"]}["∗24·42"]["partial_behind_it_with_omitted"].split())
+        self.assertNotIn("∗24·411", {r["number"]: r for r in self.t["impact-routes"]}["∗24·42"]["partial_behind_it_combined"].split())
+
+    def edge_rows(self):
+        return [tuple(e.values()) for e in self.t["edges"]]
 
     def test_every_step_of_the_audits_has_its_edge(self):
-        """Codex's review of CC-190, F3: steps of ∗25 were taken for steps of Lean only, and "as above" gave no edge.
-        The numbers are those of the tables at the commits in sources.json."""
-        how = defaultdict(set)
-        for e in self.t["edges"]:
-            if e["layer"] == "reading":
-                how[e["source"], e["how"]].add(e["target"])
-        for sec, eq in (("24", "∗20·43"), ("25", "∗21·43")):
-            for k in "103 14 15 38 4 45 47 48 481 49 493 494 57 6".split():
-                self.assertIn(eq, how[f"∗{sec}·{k}", "left out, as PM announce (T4.1)"], (sec, k))
-        self.assertFalse([k for k in how if k[0].startswith(("∗24·", "∗25·")) and k[1].startswith("in Lean only")])
-        tacit = lambda sec: {n.split("·")[1]: ks for (n, h), ks in how.items() if n.startswith(f"∗{sec}·") and h == "tacit (T3)"}
-        self.assertEqual(set(tacit("24")), set(tacit("25")))
+        """Codex's two reviews of CC-190 (F3, 4.3). Each step counts with its source, target, rule, whose it is and its lemma, and as often as
+        it occurs. `audit-steps.csv` is made from the tables of the audits, without the code that makes the edges."""
+        asks = {(r["number"], r["rests_on"], r["rule"], r["whose_step"], r["lean_lemma"]): int(r["times"]) for r in self.t["audit-steps"]}
+        self.assertEqual(asks, dict(bg.steps_in(self.edge_rows())))
+        self.assertFalse([k for k in asks if k[0].startswith(("∗24·", "∗25·")) and k[3] != "PM"])
+
+    def test_a_lost_edge_is_seen_even_if_another_step_has_the_same_target(self):
+        """The two examples of Codex's second look."""
+        rows = self.edge_rows()
+        whole = bg.steps_in(rows)
+        for source, target, lemma in (("∗25·21", "∗11·32", "lnA"), ("∗25·103", "∗21·43", "cEq1")):
+            gone = [e for e in rows if e[0] == "reading" and (e[1], e[2], e[5]) == (source, target, lemma)]
+            self.assertTrue(gone, source)
+            rest = list(rows)
+            rest.remove(gone[0])
+            self.assertEqual(sum((whole - bg.steps_in(rest)).values()), 1)
 
     def test_an_unnumbered_analogue_is_neither_printed_nor_numbered(self):
         """Codex, 29 December 2026: no invented ∗11 number, and not a printed proposition."""

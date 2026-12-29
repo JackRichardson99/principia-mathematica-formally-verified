@@ -50,3 +50,34 @@ The four alone give 137 of 193. The rest change nothing, since ∗10 has no clas
 
 Steps that PM neither cite nor announce as omitted: the tacit steps of the approved standard (T3), and references that an audit found missing. They are in the layer `reading`.
 If they were followed as well, the figure would be the same as for the expanded graph.
+
+## Five readings, kept apart by name
+
+The two figures above are about EXACT routes, and none of those is in ∗23 or ∗25 or goes back to them. For the routes of ∗23 and ∗25, and for later ones that cite them, "what stands behind it" can be read in more than one way.
+`inheritance-readings.csv` has for each route and each reading the inherited class, the routes that decide it and the PARTIAL routes behind it. All are made from the tables of the audits (`followed` in `build_graph.py`).
+
+| Reading | What is followed | Field of the audits |
+|---|---|---|
+| `printed` | what PM cite. A route of ∗23 or ∗25, where PM cite nothing, goes to its model in ∗22 or ∗24 and to nothing else | `inherited_class` |
+| `with_omitted` | the same, and what PM announce they leave out. A route of ∗23 or ∗25 still goes to its model only, so the omissions are those of the model | `inherited_class_with_omitted` |
+| `substituted` | what PM cite. A route of ∗23 or ∗25 goes to the counterpart of each citation of its model | `inherited_class_substituted` |
+| `substituted_with_omitted` | the same, and what PM announce they leave out, which for ∗23 and ∗25 is carried over with the citations | `inherited_class_substituted_with_omitted` |
+| `combined` | `with_omitted`, and for ∗23 and ∗25 also the omissions carried over to them. So a route there follows its model and its own relation proof at once | none: it is for impact analysis only |
+
+The first four are the audits' own, where they have the field. `build_graph.py` works each of them out again, class and deciding sources, and stops at any difference. The fifth is not the inherited class of any route and must not be quoted as one:
+`impact-*.csv` and `sensitivity-*.csv` use it, under the name `combined`.
+
+Routes that inherit PARTIAL, of any local class:
+
+|  | Routes | `printed` | `with_omitted` | `substituted` | `substituted_with_omitted` | `combined` | `combined` has further PARTIAL sources than `with_omitted` |
+|---|---|---|---|---|---|---|---|
+| ∗14 | 47 | 17 | 17 | 17 | 17 | 17 |  |
+| ∗20 | 55 | 28 | 28 | 28 | 28 | 28 |  |
+| ∗21 | 48 | 26 | 26 | 26 | 26 | 26 |  |
+| ∗22 | 72 | 39 | 63 | 39 | 63 | 63 |  |
+| ∗23 | 72 | 42 | 66 | 39 | 63 | 66 | 22 |
+| ∗24 | 70 | 64 | 66 | 64 | 66 | 66 |  |
+| ∗25 | 70 | 65 | 66 | 64 | 66 | 66 | 35 |
+| **all** | 434 | 281 | 332 | 277 | 329 | 332 | 57 |
+
+`with_omitted` and `combined` give the same class at every route, but not the same sources. Until 29 December 2026 the graph gave out the second under the name of the first; Codex found it.

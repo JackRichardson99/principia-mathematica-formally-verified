@@ -1,4 +1,4 @@
-rank,number,page,basis,why_partial,partial_behind_it,cited_directly_by,behind_exact,behind_exact_on_lines,behind_exact_on_references,behind_any,exact_freed_alone,any_freed_alone,share,behind_exact_with_omitted,exact_freed_alone_with_omitted,share_with_omitted
+rank,number,page,basis,why_partial,partial_behind_it,cited_directly_by,behind_exact,behind_exact_on_lines,behind_exact_on_references,behind_any,exact_freed_alone,any_freed_alone,share,behind_exact_combined,exact_freed_alone_combined,share_combined
 1,∗20·14,201,lines,not cited: ∗11·55 ∗13·16,,2,104,44,60,256,0,1,45.73,127,0,57.23
 2,∗20·13,201,lines,not cited: ∗11·55 ∗13·16,,1,89,44,45,233,0,0,40.89,112,0,52.39
 3,∗14·202,189,lines,not cited: ∗13·16,,5,8,6,2,14,8,14,8.00,8,8,8.00

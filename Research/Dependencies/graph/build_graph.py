@@ -23,7 +23,7 @@ from collections import Counter, defaultdict, deque
 from pathlib import Path
 
 from impact import assessment
-from inherited import page as inherited_page
+from inherited import page as inherited_page, permits
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
@@ -476,13 +476,16 @@ def cited_numbers(text):
 UNNUMBERED = "textually authorized, unnumbered analogue"
 
 
+LEAN_ONLY = "in Lean only, not a step of PM"
+
+
 def asked(r):
     """Whose the step is. "PM, in the model" is a step of PM: ∗25 has it as its model in ∗24 does."""
     who = r.get("asked_by") or "PM"
     if who == "PM" or who.startswith("PM,"):
         return "tacit (T3)"
     if who.startswith("ours"):
-        return "in Lean only, not a step of PM"
+        return LEAN_ONLY
     sys.exit(f"{r['number']}: asked by {who!r}, which is neither PM nor ours")
 
 
@@ -494,12 +497,12 @@ def derived_from(r):
     return list(dict.fromkeys(found))
 
 
-def readings(root):
+def readings(root, dirs=None):
     """What the hand-made tables say a printed proof uses without citing it: our reading.
     A number audited under the approved standard is read from its audit alone. For the others from
     ∗22·54 on, PR #198 has tested the forecasts of the inventory in Lean, and takes their place."""
-    done = set()
-    for d in AUDITED:
+    done, dirs = set(), AUDITED if dirs is None else dirs
+    for d in dirs:
         for r in table(root, f"{d}/ROUTE-CLASSES.csv"):
             done.add(r["number"])
             if not re.match(r"citations? not used|as in ", r["uncited"]):
@@ -651,22 +654,115 @@ def as_printed(rows):
         [dict(entry=n, page=page[n], citation=c, family="", place="demonstration") for n, c in ON_THE_PAGE if n in page]
 
 
-def check_substituted(root):
-    """∗23 and ∗25 also say what a route inherits when each citation of the model is replaced by its counterpart. Worked out again here
-    from the class tables alone, with the precedence of the standard. Returns the routes where class or sources differ."""
-    rows = {num(r["number"]): r for d in AUDITED for r in table(root, d + "/ROUTE-CLASSES.csv")}
-    g = {n: {num(k) for k in cited_numbers((r.get("citations_substituted") or r["printed_citations"]) + " " + r["discharged_by_definition"])} for n, r in rows.items()}
+# The four readings of "inherited" that the audits have, and a fifth that only the graph has. They are kept apart by name.
+# Codex, second look at CC-190, 4.1: the first and the last had been given out for the same record.
+READINGS = {
+    "printed": ("inherited_class", "inherits"),
+    "with_omitted": ("inherited_class_with_omitted", "inherits_with_omitted"),
+    "substituted": ("inherited_class_substituted", "inherits_substituted"),
+    "substituted_with_omitted": ("inherited_class_substituted_with_omitted", "inherits_substituted_with_omitted"),
+    "combined": (None, None)}
+
+
+def followed(root, dirs=None):
+    """reading -> number -> the numbers it follows, from the tables of the audits alone. A route "has a model" where PM print
+    no reference and send the reader to another number (∗23, ∗25: the tables with a column `citations_substituted`).
+      printed: what PM cite; for a route with a model, the model and nothing else;
+      with_omitted: the same, and what PM announce they leave out, each at the route that leaves it out. Again nothing but the
+        model for a route with a model, so the omissions are those of the model;
+      substituted: what PM cite, and for a route with a model the counterpart of each citation of the model;
+      substituted_with_omitted: the same, and what PM announce they leave out, for a route with a model as carried over to it;
+      combined: with_omitted, and for a route with a model also the omissions carried over to it. For impact analysis only."""
+    dirs = AUDITED if dirs is None else dirs
+    rows = {num(r["number"]): r for d in dirs for r in table(root, d + "/ROUTE-CLASSES.csv")}
+    left = defaultdict(set)
+    for e in readings(root, dirs):
+        if e[6].startswith("left out"):
+            left[num(e[1])].add(num(e[2]))
+    model = {n for n, r in rows.items() if "citations_substituted" in r}
+    say = lambda *ts: {num(k) for t in ts for k in cited_numbers(t)}
+    g = {"printed": {n: say(r["printed_citations"], "" if n in model else r["discharged_by_definition"]) for n, r in rows.items()},
+         "substituted": {n: say(r["citations_substituted"] if n in model else r["printed_citations"], r["discharged_by_definition"]) for n, r in rows.items()}}
+    g["with_omitted"] = {n: ks if n in model else ks | left[n] for n, ks in g["printed"].items()}
+    g["substituted_with_omitted"] = {n: ks | left[n] for n, ks in g["substituted"].items()}
+    g["combined"] = {n: ks | left[n] for n, ks in g["printed"].items()}
+    return rows, g
+
+
+def apart(root, dirs=None):
+    """number -> reading -> (weakest class behind it, the routes that have it, the PARTIAL routes behind it)."""
+    rows, g = followed(root, dirs)
+    out = {}
+    for n in rows:
+        out[n] = {}
+        for name in READINGS:
+            have = [k for k in back(g[name], n) - {n} if k in rows]
+            low = min((PRECEDENCE.index(rows[k]["local_class"]) for k in have), default=None)
+            out[n][name] = ("none" if low is None else PRECEDENCE[low], {k for k in have if PRECEDENCE.index(rows[k]["local_class"]) == low},
+                            {k for k in have if rows[k]["local_class"] == "PARTIAL"})
+    return rows, out
+
+
+def check_inherited(rows, out):
+    """Every inherited class of the audits, and the routes named as deciding it, against the same reading worked out again.
+    Returns (number, reading) wherever class or sources differ. A list may be missing only where the class is EXACT or none.
+    The column names what decides the class, so it can hold EXACT routes."""
     bad = []
     for n, r in rows.items():
-        if "inherited_class_substituted" not in r:
-            continue
-        have = [k for k in back(g, n) - {n} if k in rows]
-        low = min((PRECEDENCE.index(rows[k]["local_class"]) for k in have), default=None)
-        says = "none" if low is None else PRECEDENCE[low]
-        who = {k for k in have if PRECEDENCE.index(rows[k]["local_class"]) == low}
-        if says != r["inherited_class_substituted"] or says not in ("none", "EXACT") and who != {num(k) for k in cited_numbers(r["inherits_substituted"])}:
-            bad.append(n)
+        for name, (cls, who) in READINGS.items():
+            if cls is None or cls not in r:
+                continue
+            says, decide, _ = out[n][name]
+            named = {num(k) for k in cited_numbers(r[who])}
+            if says != r[cls] or named != decide and (named or says not in ("none", "EXACT")):
+                bad.append((n, name))
     return bad
+
+
+def check_copies(root, rows):
+    """An inherited class that a table of its own repeats (`INHERITED-FIDELITY.csv`) must be that of ROUTE-CLASSES.csv, field by field."""
+    bad = []
+    for d in AUDITED:
+        if (root / d / "INHERITED-FIDELITY.csv").exists():
+            copy = {num(r["number"]): r for r in table(root, d + "/INHERITED-FIDELITY.csv")}
+            mine = {num(r["number"]) for r in table(root, d + "/ROUTE-CLASSES.csv")}
+            bad += [(n, "in one table only") for n in mine ^ set(copy)]
+            bad += [(n, c) for n in mine & set(copy) for c in copy[n] if "inherit" in c and copy[n][c] != rows[n][c]]
+    return bad
+
+
+def steps(root):
+    """Every step that the audits record as tacit (T3) or left out (T4, T4.1), one item for each number that it rests on.
+    Read from the tables without `readings`, so that the two can be compared."""
+    out = []
+    for d in AUDITED:
+        for name in ("TACIT-STEPS", "T4-STEPS"):
+            if not (root / d / (name + ".csv")).exists():
+                continue
+            for r in table(root, f"{d}/{name}.csv"):
+                if name == "TACIT-STEPS":
+                    text, rule = r["pm_rule"] if r.get("pm_rule") else r["pm_rule_two_variables"], r["rules"]
+                    whose = "Lean only" if (r.get("asked_by") or "PM").startswith("ours") else "PM"
+                else:
+                    text, whose = r["derivation"], "PM"
+                    rule = "T4.1" if "T4.1" in (r["kind"] if "kind" in r else r["rule"]) else "T4"
+                section, seen = None, []
+                for a, b in re.findall(r"∗(\d+)|·(\d+)", text):
+                    section = a or section
+                    if b and f"∗{section}·{b}" not in seen:
+                        seen.append(f"∗{section}·{b}")
+                out += [(r["number"], k, rule, whose, r["lean_lemma"]) for k in seen]
+    return Counter(out)
+
+
+def steps_in(edges):
+    """The same count from the edges of the graph, as edges.csv has them."""
+    out = Counter()
+    for layer, source, target, _, _, through, how, note in edges:
+        if layer == "reading" and (how in ("tacit (T3)", LEAN_ONLY) or how.startswith("left out, as PM announce (")):
+            rule = note.split(": ", 1)[0] if not how.startswith("left out") else re.search(r"\((T4(?:\.1)?)\)$", how)[1]
+            out[source, target, rule, "Lean only" if how == LEAN_ONLY else "PM", through] += 1
+    return out
 
 
 def cited_by(rows):
@@ -846,8 +942,9 @@ def build(root, raw):
         return d[1].split(".")[1] if d[1].startswith("Research.") else "Section A"
 
     judged = class_rows(root)
-    if wrong := check_substituted(root):
-        sys.exit(f"inherited classes by the substituted citations are wrong at {', '.join(star(n) for n in wrong)}")
+    rows, inherits = apart(root)
+    if wrong := check_inherited(rows, inherits) + check_copies(root, rows):
+        sys.exit("inherited classes or their sources are wrong at " + ", ".join(f"{star(n)} ({what})" for n, what in wrong))
     transcribed, status = table(HERE, "printed-citations.csv"), []
     if missing := SLIPS - {(r["entry"], r["citation"]) for r in transcribed}:
         sys.exit(f"not in the transcription: {missing}")
@@ -891,6 +988,13 @@ def build(root, raw):
 
     edges += readings(root)
     edges += instances(root)
+    for e in edges:
+        if e[0] == "reading" and e[6].startswith("left out") and not permits(num(e[1]), num(e[2]), e[7]):
+            sys.exit(f"{e[1]} leaves out {e[2]}, and no notice that is applied there permits it: {e[7]}")
+    asks, has = steps(root), steps_in(set(edges))
+    if asks != has:
+        show = lambda c: "; ".join(" ".join(k) + f" ({m})" for k, m in list(c.items())[:10]) or "none"
+        sys.exit(f"steps of the audits and edges differ. Without an edge: {show(asks - has)}. Without a step: {show(has - asks)}")
     reached = printed_routes(cites)
     strong = strength(root, L, reached)
     edges += [("strength", r[0].rstrip("ab"), r[1], "elementary letters", r[2], "", "not derivable in Hist: proved in Lean",
@@ -909,7 +1013,8 @@ def build(root, raw):
                'PM print no reference: the proofs are "{1}" {2}∗{3}'.format(*ANALOGY[n.split(".")[0]][:2], "to those of " if n.startswith("23.") else "", ANALOGY[n.split(".")[0]][2])) for n, m in E.model.items()]
     also += list(E.model.items())                # ∗23 and ∗25 have no reference of their own (pp. 226, 241)
     kin = inheritance(cites, local, also)
-    left_out = inheritance(cites, local, also + [(num(e[1]), num(e[2])) for e in edges if e[0] == "reading" and e[6].startswith("left out")])
+    # a route with a model has the omissions of its model here, and not those carried over to it: see `followed`
+    left_out = inheritance(cites, local, also + [(num(e[1]), num(e[2])) for e in edges if e[0] == "reading" and e[6].startswith("left out") and num(e[1]) not in E.model])
     omitted = defaultdict(set)
     for e in edges:
         if e[0] == "reading" and e[6].startswith("left out"):
@@ -930,7 +1035,7 @@ def build(root, raw):
     for e in edges:
         if e[0] == "reading" and e[2].startswith("∗") and not e[6].startswith(("left out", "in Lean only")):
             read[num(e[1])].add(num(e[2]))
-    figures = inherited_page(judged, follow, omitted, read, order, star)
+    figures = inherited_page(judged, follow, omitted, read, order, star, rows, inherits)
     owned, uses = defaultdict(list), defaultdict(set)      # the Lean proofs of each number, and what each uses
     for x in decls:
         if x[4] == "theorem":
@@ -938,13 +1043,17 @@ def build(root, raw):
     for e in edges:
         if e[0] == "lean":
             uses[e[4]].add(e[5])
+    kept = [[star(n), rows[n]["local_class"]] + [x for name in READINGS for x in (
+        inherits[n][name][0], " ".join(star(k) for k in sorted(inherits[n][name][1], key=order)) if inherits[n][name][0] not in ("none", "EXACT") else "",
+        " ".join(star(k) for k in sorted(inherits[n][name][2], key=order)))] for n in sorted(rows, key=order)]
+    asked_for = [[*k, c] for k, c in sorted(asks.items(), key=lambda x: (order(num(x[0][0])), order(num(x[0][1])), x[0][2:]))]
     turns = sensitivity(judged, follow, omitted, E.kind, owned, uses, order, star)
     prop = lambda ms: [m for m in sorted(ms, key=order) if E.kind.get(m) == "proposition"]
     fidelity = [[star(n), c["local"], c["inherited"], c["omitted"], c["basis"], c["standard"], c["before"], c["discharge"], kin[n][0], left_out[n][0],
                  " ".join(star(m) for m in sorted(kin[n][1], key=order)) if kin[n][0] not in ("none", "EXACT") else "",
                  " ".join(star(m) for m in prop(kin[n][2]) if order(m)[0] >= 14), sum(order(m)[0] < 14 for m in prop(kin[n][2]))]
                 for n, c in sorted(judged.items(), key=lambda x: order(x[0]))]
-    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures
+    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for
 
 
 # ---------------------------------------------------------------- checks
@@ -1153,7 +1262,7 @@ def main():
     p.add_argument("--out", type=Path, default=HERE)
     p.add_argument("--check", action="store_true")
     a = p.parse_args()
-    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures = build(a.root, a.raw)
+    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for = build(a.root, a.raw)
     checked = check_axioms(a.root, L, ax)
     files = {
         "nodes.csv": text(["number", "section", "kind", "page", "route_older_wording", "class_cc126", "lean_results", "printed_route_results", "calculi", "calculus_classes"], nodes),
@@ -1172,6 +1281,8 @@ def main():
     files.update({f: text(*t) for f, t in turns[0].items()})
     files["SENSITIVITY.md"] = turns[1]
     files["INHERITED-FIGURES.md"] = figures
+    files["inheritance-readings.csv"] = text(["number", "local_class"] + [f"{name}_{x}" for name in READINGS for x in ("class", "decided_by", "partial")], kept)
+    files["audit-steps.csv"] = text(["number", "rests_on", "rule", "whose_step", "lean_lemma", "times"], asked_for)
     files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached, fidelity)
     print(f"{checked} axiom reports recomputed, all as recorded")
     print("calculi outside the classification (metatheory only):", " ".join(unknown))

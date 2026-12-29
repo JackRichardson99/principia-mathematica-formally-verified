@@ -10,6 +10,33 @@ P221 = {"20.43", "22.33", "22.34", "22.35"}
 # The same four carried over to relations, by the general analogies of p. 226 (∗23) and p. 241 (∗25)
 P221_REL = {"21.43", "23.33", "23.34", "23.35"}
 
+# Where PM announce that a reference will be left out, how far each notice reaches, and on whose authority (`omissions/NOTICES.csv`, ids as there).
+# (id, pages that the record must name, section of the route or None for every later one but ∗23 and ∗25, the place after which it holds, what it lets go, applied)
+# A notice holds from its place on and never before it. ∗23 and ∗25 have those of their models by pp. 226 and 241; no other section has that.
+# N22 and N24 are registered with their range. Nobody has decided yet how they are applied, so for now they permit nothing.
+NOTICES = [
+    ("N18", ("221",), None, "22.52", P221.__contains__, True),
+    ("N19", ("222",), "22", "22.621", lambda k: k.startswith("10.") or k in P221 - {"20.43"}, True),
+    ("N18 by p. 226", ("221", "226"), "23", "23.52", P221_REL.__contains__, True),
+    ("N19 by p. 226", ("222", "226"), "23", "23.621", lambda k: k.startswith(("10.", "11.")) or k in P221_REL - {"21.43"}, True),
+    ("N18 by p. 241", ("221", "241"), "25", "25", P221_REL.__contains__, True),
+    ("N22", ("257",), None, "32.133", {"20.57"}.__contains__, False),
+    ("N24", ("272",), None, "34.29999", {"11.11", "11.3", "21.43", "10.11", "20.43"}.__contains__, False)]
+
+
+def place(n):
+    """∗22·551 stands between ∗22·55 and ∗22·56."""
+    a, _, b = n.partition(".")
+    return int(a), b
+
+
+def permits(source, target, record=None, applied=True):
+    """The notices under which `source` may leave out `target`. `record`: the text of the authority, which must name the pages."""
+    sec = source.split(".")[0]
+    return [i for i, pages, only, after, what, now in NOTICES
+            if (sec == only if only else sec not in ("23", "25")) and place(source) > place(after) and what(target)
+            and (now or not applied) and (record is None or all(p in record for p in pages))]
+
 
 def inherits(judged, follow, more=None):
     """The EXACT routes with a PARTIAL route anywhere behind them. `more`: number -> further numbers to follow."""
@@ -28,7 +55,37 @@ def inherits(judged, follow, more=None):
     return out
 
 
-def page(judged, follow, omitted, read, order, star):
+def apart_table(rows, inherits, row):
+    """The section of the page on the readings that the graph keeps apart. `inherits`: see `apart` in build_graph.py."""
+    names = ("printed", "with_omitted", "substituted", "substituted_with_omitted", "combined")
+    what = {"printed": "what PM cite. A route of ∗23 or ∗25, where PM cite nothing, goes to its model in ∗22 or ∗24 and to nothing else",
+            "with_omitted": "the same, and what PM announce they leave out. A route of ∗23 or ∗25 still goes to its model only, so the omissions are those of the model",
+            "substituted": "what PM cite. A route of ∗23 or ∗25 goes to the counterpart of each citation of its model",
+            "substituted_with_omitted": "the same, and what PM announce they leave out, which for ∗23 and ∗25 is carried over with the citations",
+            "combined": "`with_omitted`, and for ∗23 and ∗25 also the omissions carried over to them. So a route there follows its model and its own relation proof at once"}
+    field = {"printed": "`inherited_class`", "with_omitted": "`inherited_class_with_omitted`", "substituted": "`inherited_class_substituted`",
+             "substituted_with_omitted": "`inherited_class_substituted_with_omitted`", "combined": "none: it is for impact analysis only"}
+    out = ["## Five readings, kept apart by name", "",
+           "The two figures above are about EXACT routes, and none of those is in ∗23 or ∗25 or goes back to them. For the routes of ∗23 and ∗25, and for later ones that cite them, \"what stands behind it\" can be read in more than one way.",
+           "`inheritance-readings.csv` has for each route and each reading the inherited class, the routes that decide it and the PARTIAL routes behind it. All are made from the tables of the audits (`followed` in `build_graph.py`).", "",
+           row(["Reading", "What is followed", "Field of the audits"]), "|---|---|---|"]
+    out += [row([f"`{k}`", what[k], field[k]]) for k in names]
+    out += ["", "The first four are the audits' own, where they have the field. `build_graph.py` works each of them out again, class and deciding sources, and stops at any difference. The fifth is not the inherited class of any route and must not be quoted as one:",
+            "`impact-*.csv` and `sensitivity-*.csv` use it, under the name `combined`.", "",
+            "Routes that inherit PARTIAL, of any local class:", "",
+            row(["", "Routes", *(f"`{k}`" for k in names), "`combined` has further PARTIAL sources than `with_omitted`"]), "|---" * 8 + "|"]
+    more = lambda n: inherits[n]["with_omitted"][2] != inherits[n]["combined"][2]
+    secs = sorted({n.split(".")[0] for n in rows}, key=int)
+    for s in [*secs, None]:
+        ns = [n for n in rows if s is None or n.split(".")[0] == s]
+        out.append(row([f"∗{s}" if s else "**all**", len(ns), *(sum(inherits[n][k][0] == "PARTIAL" for n in ns) for k in names), sum(map(more, ns)) or ""]))
+    if any(inherits[n]["with_omitted"][0] != inherits[n]["combined"][0] for n in rows):
+        raise SystemExit("`combined` and `with_omitted` give a different class: say so on the page")
+    out += ["", "`with_omitted` and `combined` give the same class at every route, but not the same sources. Until 29 December 2026 the graph gave out the second under the name of the first; Codex found it.", ""]
+    return out
+
+
+def page(judged, follow, omitted, read, order, star, rows, apart):
     """`read`: number -> what our tables say a proof uses without citing it, where PM announce no omission."""
     exact = {n for n in judged if judged[n]["local"] == "EXACT"}
     row = lambda xs: "| " + " | ".join(str(x) for x in xs) + " |"
@@ -64,10 +121,13 @@ def page(judged, follow, omitted, read, order, star):
     out += [row(["**all**", len(exact), len(a), len(b), len(b - a)]), "",
             row(["Compared on", "EXACT", "Printed citations", "Expanded graph"]), "|---|---|---|---|"]
     out += [row([w, *(sum(judged[n]["basis"] == k for n in s) for s in (exact, a, b))]) for w, k in (("printed lines", "lines"), ("references alone", "references"))]
+    if any(apart[n]["with_omitted"] != apart[n]["combined"] for n in exact):
+        raise SystemExit("for an EXACT route the readings `with_omitted` and `combined` differ")
     out += ["", f"## The {len(b - a)} routes that make the difference", "", " ".join(star(n) for n in sorted(b - a, key=order)), "",
             "The references that PM announce they will omit are of two kinds: the four that p. 221 names (∗22·33 ·34 ·35 and ∗20·43; for ∗23 and ∗25 their counterparts), and propositions of ∗10 under the notices of ∗22.",
             f"The four alone give {say(named)}." + (" The rest change nothing, since ∗10 has no classes." if named == b else ""), "",
             "## What neither figure counts", "",
             "Steps that PM neither cite nor announce as omitted: the tacit steps of the approved standard (T3), and references that an audit found missing. They are in the layer `reading`.",
             f"If they were followed as well, " + (f"the figure would be the same as for the expanded graph." if wide == b else f"{say(wide)} would inherit PARTIAL. This is a check on the scope and not a third figure to quote."), ""]
+    out += apart_table(rows, apart, row)
     return "\n".join(out)

@@ -1,4 +1,4 @@
-number,local_class,basis,partial_route,relation,relation_with_omitted,partial_routes_behind_it,gates,lean,lean_proof_without_it
+number,local_class,basis,partial_route,relation,relation_combined,partial_routes_behind_it,gates,lean,lean_proof_without_it
 ∗14·112,RECONSTRUCTED,as in,∗14·111,direct,direct,1,,a Lean proof does without it,M3.p14_112
 ∗14·113,EXACT,references,∗14·111,direct and transitive,direct and transitive,1,,a Lean proof does without it,M3.star14_113
 ∗14·144,PARTIAL,lines,∗14·111,direct,direct,1,,a Lean proof does without it,M3.p14_144
