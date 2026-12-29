@@ -122,7 +122,8 @@ Before ∗34·3, PM say that to prove two relations equal they establish xRy .�
 is announced for equality of classes.
 
 It speaks of the future, so on its wording it reaches from ∗34·3 on and not back to ∗20 to ∗25. It is
-already recorded and discussed in `handover/omissions/NOTICES.csv` (N21) and `CONVENTIONS.md` (#222). The first version
+already recorded and discussed in `handover/omissions/NOTICES.csv` and `CONVENTIONS.md` (#222). Its row there is N24 at
+commit `f4e998f`. It was N21 until five notices were added on 29 December and the rows numbered again. The first version
 of this section said that it was not recorded; that was wrong.
 
 ## 8. Errata of 1912 that bear on this repository
