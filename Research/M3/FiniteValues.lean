@@ -1,6 +1,6 @@
 import Research.M3.MedialModels
 /-
-CC-189 · Models with finitely many values do not separate `XTrace` from `GTrace`.
+CC-189 · Finitely many values: ∗1·2 passes through the quantifiers in the structures `PValues`.
 Experimental, AI-drafted, pending review by Codex. No calculus is changed.
 
 `contract_all` (CC-087) excluded the many-valued models of the scope laws whose quantifiers are defined for *every* function from
@@ -15,8 +15,9 @@ The proof. Let s be (∃x).p(x). From s ∨ ∼s, by the scope laws, "for some d
 after d. Do this once more than p has values: some value e comes twice. Take p(a) for t the first time and p(b) the second. That gives
 p(a) ⊃ e and p(b) ⊃ e, and p(a) ∨ p(b) .⊃. e ∨ e, .⊃. e, .⊃. s.
 
-This does not show that `XTrace` = `GTrace`. A separating model of this kind must have an existential whose function takes infinitely
-many values. The question stays open.
+The theorems are about the structures `PValues` and their values `Built` only. They bear on `XTrace` against `GTrace` as far as formulas can
+be interpreted in such a structure so that the theorems of `XTrace` hold. That link is not formalized here. Other models with finitely many
+values, where a law of `PValues` fails, are not covered. This does not show that `XTrace` = `GTrace`. The question stays open.
 -/
 namespace M3.InM2
 
@@ -145,8 +146,8 @@ inductive Built (V : PValues D) (P : V.A → Prop) : V.A → Prop
   | base {a : V.A} : P a → Built V P a
   | ex {p : D → V.A} : V.Fam p → (∀ d, Built V P (p d)) → Built V P (V.ex p)
   | all {p : D → V.A} : V.Fam p → (∀ d, Built V P (p d)) → Built V P (V.all p)
-/-- **No separation from finitely many values.** If ∗1·2 holds at the elementary values and the values are finitely many, it holds at every
-    value obtained from the elementary ones by the quantifiers. -/
+/-- **Finitely many values.** In a structure `PValues` whose values are finitely many, if ∗1·2 holds at the values in P, it holds at every value
+    built from them by the quantifiers. -/
 theorem contract_finite (l : List V.A) (fin : ∀ a, a ∈ l) {P : V.A → Prop} (h : ∀ a, P a → V.Contracts a) (b : Built V P a) : V.Contracts a := by
   induction b with
   | base k => exact h _ k

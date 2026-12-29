@@ -5,10 +5,10 @@ import Research.M2.StrengthLimits
 CC-189 · The practice calculus lies in `Trace`.
 Experimental, AI-drafted, pending review by Codex. No calculus is changed.
 
-`trace_ca`   : `Trace` proves every valid admissible formula in whose pushed-in form (`inner`) the variable of an ∃ is in the
+`trace_ca`   : in a context with enough names (`GenX.Supply G`), `Trace` proves every valid admissible formula in whose pushed-in form (`inner`) the variable of an ∃ is in the
                scope of no other quantifier, and what stands under an ∃ has one level of quantifiers at most (`Ca`).
-`prac_trace` : every admissible theorem of `Prac` is of that kind (`prac_ap`, `prac_two`), so `Prac` is contained in `Trace`, and so in
-               `XTrace` and `GTrace`. This closes point 1 of handover/cc-155/COMPARISON.md, §3.
+`prac_trace` : in such a context every admissible (`Fine G p`) theorem of `Prac` is of that kind (`prac_ap`, `prac_two`), so it is a
+               theorem of `Trace`, and so of `XTrace` and `GTrace`. Nothing is claimed without these two hypotheses. This closes point 1 of handover/cc-155/COMPARISON.md, §3.
 `trace_not_prac` : the formula that shows `Ap` not to be sufficient for `Prac` is a theorem of `Trace`.
 `candidate_trace` : so is the formula left open for `Prac` in handover/cc-177/STRENGTH-LIMITS.md.
 
@@ -503,12 +503,12 @@ theorem trace_ca (sup : GenX.Supply G) (h : Fine G p) (c : Ca (inner p)) : (Tr G
   have t : Valid G p → Tr G p := trace_calm sup _ p ⟨h, Nat.le_refl _, c⟩
   exact ⟨⟨fun d => gtrace_valid (.base d), t⟩, ⟨fun d => t (gtrace_valid (.ofX d)), .base⟩, ⟨fun d => t (gtrace_valid d), .base⟩⟩
 
-/-- The formula of `prac_two` and `prac_ap`: every admissible theorem of `Prac` is of the kind `Ca`. -/
+/-- The formula of `prac_two` and `prac_ap`: with enough names, every admissible theorem of `Prac` is of the kind `Ca`. -/
 theorem prac_ca (sup : GenX.Supply G) (h : Fine G p) (d : Prac G p) : Ca (inner p) := by
   obtain ⟨y, hy, _⟩ := sup p
   exact (ca_of _ (inner_fine hy h).1.good.adm).1 (prac_ap d) (prac_two d).1
 
-/-- **`Prac` is contained in `Trace`**, and so in `XTrace` and `GTrace`, for admissible formulas. -/
+/-- **`Prac` is contained in `Trace`**, and so in `XTrace` and `GTrace`, for admissible formulas in a context with enough names. -/
 theorem prac_trace (sup : GenX.Supply G) (h : Fine G p) (d : Prac G p) : Tr G p := (trace_ca sup h (prac_ca sup h d)).1.mpr (free_valid d)
 
 /-- **The inclusion is proper even among the formulas of this kind**: `Trace` has one that `Prac` has not. -/

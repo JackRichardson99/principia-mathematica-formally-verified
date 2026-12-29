@@ -566,6 +566,7 @@ theorems of `Prac`; no least calculus whatever functions are allowed; three lett
 ## CC-189 (29 Dec, the comparisons with `Trace`, `XTrace` and `GTrace`)
 
 Provisional, pending review by Codex; draft only, on `claude/m2-trace-cal-cc189`, which joins PR #209 and PR #221. See `handover/cc-189/TRACE-COMPARISON.md`.
-Every admissible theorem of `Prac` is a theorem of `Trace`, and `Trace` has more. Structures with finitely many truth values cannot separate `XTrace` from `GTrace`.
+In a context with enough names (`GenX.Supply G`), every admissible (`Fine G p`) theorem of `Prac` is a theorem of `Trace`, and `Trace` has more. In the structures `PValues` with finitely
+many values, ∗1·2 passes from the elementary values to all that are built by the quantifiers. The link from these structures to `XTrace` and `GTrace` is not formalized.
 Open: `XTrace` against `Trace`, `XTrace` against `GTrace`. `Near` of `CalculiCompare.lean` is called `NearCa` there, because of a clash of names.
 `scripts/check_cc012.py` now covers 3743 declarations.
