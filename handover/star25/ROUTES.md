@@ -1,7 +1,7 @@
 # ∗25, the universal relation, the null relation and the existence of relations: results and routes (CC-181 to CC-184)
 
 28 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** Base: `claude/star23-24-decisions-cc178` (PR #223, commit 7a30def), which has ∗24 (PR #218) with the decisions of 28 December. Both are unchanged.
+**Nothing here has been independently verified.** Base: `claude/star23-24-decisions-cc178` (PR #223, commit 225aa61), which has ∗24 (PR #218) with the decisions of 28 and 29 December. Both are unchanged.
 
 ## 1. Results
 
@@ -66,8 +66,8 @@ The 23 are ∗25·101 ·23 ·24 ·34 ·35 ·36 ·37 ·4 ·401 ·411 ·412 ·431 
 | by the printed citations: from ∗25·N to ∗24·N (p. 241), and on through the numbers cited there | **42** | ∗25·104 ·11 ·17 ·5 ·58 |
 | the same, and the references that PM say they omit (p. 221) | **43** | ∗25·104 ·11 ·5 ·58 |
 
-Counted through the citations put for two variables, the figures are the same, 42 and 43 (columns "…_substituted"). The sources are mostly ∗20·13 and ∗20·14, or ∗21·13 and ∗21·14. The five routes of ∗23 that became PARTIAL on 28 December (∗23·351 ·45 ·551 ·59 ·73) are now among
-the sources by that second way, and change no figure. The procedure was tried on ∗24 first, and gave all 140 recorded classes back.
+Counted through the citations put for two variables, the figures are the same, 42 and 43 (columns "…_substituted"). The sources are mostly ∗20·13 and ∗20·14, or ∗21·13 and ∗21·14. The five routes of ∗23 that were PARTIAL on 28 December (∗23·351 ·45 ·551 ·59 ·73)
+are EXACT-ANALOGUE again since 29 December, Jack having accepted p. 161, and are no longer among the sources. Neither change moved a class or a figure of ∗25. The procedure was tried on ∗24 first, and gave all 140 recorded classes back.
 
 ∗1 to ∗13 have no classes, and count for nothing. Neither figure is about derivability.
 
