@@ -27,6 +27,7 @@ The four questions are kept in four records, because a good answer to one says n
 |---|---|
 | `SPECIFICATION.md` | pages, misprints, definitions, types, premisses, readings that are ours, limits |
 | `SUBSTITUTIONS.csv` | for each citation in ∗24, what takes its place in ∗25, and by what authority |
+| `COUNTEREXAMPLES.csv` | the substitutions behind the 23 propositions that need ∗12·11 (§5) |
 | `CONCORDANCE.csv`, `TACIT-STEPS.csv`, `T4-STEPS.csv` | the lines of the proofs, and the uncited steps, read for two variables |
 | `ROUTE-CLASSES.csv` | the second to fourth records in one table, with the columns of ∗23, for the dependency graph. It adds nothing |
 | `VERIFIED-DECLARATIONS.csv` | the 112 theorems with their axioms |
@@ -56,7 +57,7 @@ The 23 are ∗25·101 ·23 ·24 ·34 ·35 ·36 ·37 ·4 ·401 ·411 ·412 ·431 
 
 - **∗25·47 has a second gap, which its model has not.** ∗24·47 uses ∗22·45 as an equivalence. ∗23·45 is printed with ⊃ only (p. 227), and the converse is needed. It is derivable (`p23_45_lines`), but not printed. So a proof "precisely as in ∗24" needs the ≡ in ∗23·45. This speaks for a misprint there.
   PM's errata do not list it. ∗23·74 has the same gap, and is PARTIAL for it since 29 December.
-- **∗25·37 and ∗25·412 are marked "author-corrected".** A correction by the authors in a printed list of errata does not of itself lower a class (`STANDARD.md` §4.7 on `claude/standard-decisions-cc172`, accepted by Codex on 29 December). The two are PARTIAL on account of their models.
+- **∗25·37 and ∗25·412 are marked "author-corrected".** A correction by the authors in a printed list of errata does not of itself lower a class (`STANDARD.md` §4.7 on `claude/standard-decisions-cc172`, the coordinator's decision of 29 December, in which Codex concurs). The two are PARTIAL on account of their models.
 - **T5 is not used.** No route of ∗25 itself needs a form for two variables that ∗11 does not state, so there is no table of such forms here.
 - **p. 221.** ∗21·43 and ∗23·33 ·34 ·35 are left out only where the model leaves out ∗20·43 and ∗22·33 ·34 ·35. `T4-STEPS.csv` has each case.
 - **Tacit steps.** 14, those of ∗24, by T3-06, T3-07 and T3-09. PM's page asks for each of them in the model, so the column "asked by" says "PM", as for ∗24. No quantifiers are exchanged.
@@ -71,6 +72,9 @@ The 23 are ∗25·101 ·23 ·24 ·34 ·35 ·36 ·37 ·4 ·401 ·411 ·412 ·431 
 
 Counted through the citations put for two variables, the figures are the same, 42 and 43 (columns "…_substituted"). The sources are mostly ∗20·13 and ∗20·14, or ∗21·13 and ∗21·14. The five routes of ∗23 that were PARTIAL on 28 December (∗23·351 ·45 ·551 ·59 ·73)
 are EXACT-ANALOGUE again since 29 December, by T5 (pp. 161 and 226), and are no longer among the sources. No route of ∗25 goes back to ∗23·74, which is PARTIAL now, or to ∗23·81. None of these changes moved a class or a figure of ∗25.
+
+**Two readings, not to be mixed.** "inherits_with_omitted" follows the *printed model*: ∗25·N to ∗24·N, and there ∗24's own citations and omissions. "…_substituted_with_omitted" follows the *substituted demonstration*, with the omissions carried over to ∗21 and ∗23. The classes agree in all but a few rows; the sources do not (∗25·14: ∗20·13 ∗20·14 by the first, ∗20·14 ∗21·13 ∗21·14 by the second).
+A list that joins both, as the impact table of the dependency graph did on 29 December for 35 routes of ∗25, is a third reading and not either of these.
 
 **Corrected on 29 December, on Codex's review (F1).** The columns "…_substituted" were computed with only PARTIAL and RECONSTRUCTED counted as weak, and with the transcription's citations for ∗20 and ∗21. Now they follow the recorded audits of ∗14, ∗20, ∗21 and ∗23, with every class in the order of §7 of the standard.
 - ∗25·101 ·104 ·11 ·17 inherit EXACT-ANALOGUE and not EXACT, by the citations put for two variables; ∗25·104 and ·11 also with the omitted references.
@@ -92,7 +96,9 @@ The procedure now gives back every class *and every list of sources* recorded fo
 
 So 46 need no reducibility, given strict comprehension, and ∗25·37 is a case by itself.
 
-**What is shown for the 23.** Each has an instance that is not derivable. In it the letter named in "shown_needed_at" is x̂ŷ f!(x,y), where f is a variable function *of two individuals* and of order 2 or more, and the other letters are V̇, Λ̇, the same relation, or any relation.
+**What is shown for the 23.** Each has an instance that is not derivable. In it the letter named in "shown_needed_at" is w, that is x̂ŷ f!(x,y), where f is a variable function *of two individuals* and of order 2 or more.
+**What is put for the other letters is in `COUNTEREXAMPLES.csv`, for each of the 27 parts of `star25_not_free`** (∗25·32 ·4 ·47 ·494 are tested at two letters each). Mostly it is V̇, Λ̇, w again or any relation, but not always: at ∗25·47 for Q, R is P ⊍ w, and at ∗25·492, R is V̇ ∸ w.
+Lean confirmed for each row that the proposition with these substitutions is the formula in `star25_not_free`.
 It is not derivable in the family `Hist G c r ks`: any of the three modes of comprehension (none, strict, by order), with reducibility only for functions of *at most one argument* (`∀ i ∈ ks, i ≤ 1`), so with ∗12·1 but without ∗12·11. Nothing is shown here about letters on other types, about
 functions f of the lowest order, or about systems outside this family.
 
@@ -104,7 +110,7 @@ functions f of the lowest order, or about systems outside this family.
 
 ## 6. Open questions, for Jack and Codex
 
-The class of a statement that PM correct, and the note on ∗23·45, were settled on 29 December and accepted by Codex (`handover/cc-167/ROUTES.md` §10).
+The class of a statement that PM correct, and the note on ∗23·45, were settled on 29 December by the project's coordinator, to whom Jack had delegated it. Codex concurs. Jack has not adopted them separately (`handover/cc-167/ROUTES.md` §10).
 
 1. **A second reader for pp. 241–243.** I read them once, on one copy.
 2. **May the work go on to ∗30?** It is not authorized.

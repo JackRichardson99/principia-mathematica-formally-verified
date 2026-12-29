@@ -53,7 +53,8 @@ instance : PrA (A2 .ind .ind) := prA2 trivial trivial
 /-- The relation x̂ŷ y!(x,y), for a function name y. -/
 def rlAt (G : RCtx) {y n : Nat} (hy : G y = some (two .ind .ind n)) : Rl G .ind .ind := ⟨lettN (A2 .ind .ind) y, ⟨_, .ap (.ap (.var hy) (.idx rfl)) (.idx rfl)⟩⟩
 /-- **The other 23 have instances that need ∗12·11.** w is x̂ŷ y!(x,y), for a function name y of order 2 or more, of two individuals. Whatever the comprehension, and with ∗12·1 if it
-    is wanted, none of the 23 is derivable with w for the letter in question (V̇, Λ̇ or any relation for the others). In the order of ∗25. -/
+    is wanted, none of the 23 is derivable with w for the letter in question in the instance written out below. The other letters
+    are V̇, Λ̇, w or any relation, but P ∪ w for R in the first at ∗25·47, and V̇ − w for R at ∗25·492. In the order of ∗25. -/
 theorem star25_not_free (hG : WFC G) (rich : Rich G) {c : CompMode} {r : RedMode} {ks : List Nat} (l : ∀ i ∈ ks, i ≤ 1) {y n : Nat} (hy : G y = some (two .ind .ind n)) (hn : 2 ≤ n) :
     let w : Rl G .ind .ind := rlAt G hy
     let V : Rl G .ind .ind := 𝐕
