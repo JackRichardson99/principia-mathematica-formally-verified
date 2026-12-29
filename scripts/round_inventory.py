@@ -54,13 +54,15 @@ ROUNDS = {"cc-145": [
     "cc-190": [
     (184, "838ead7e07cd17f0f067fa31135f29cc88d5083e", "a863a248", None, None),
     (185, "932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9", "5f04b2aa", None, None),        # moved on 29 December, texts and comments
-    (220, "6aff51eed9ab390e330856dd5ab58db4d4d5e007", "02d57f88", None, None),
+    (220, "1e34e7fb6e6b2313f357fc0e38580018251aadb6", "02d57f88", None, None),
     (221, "712434ce6881fb9857e06428dd14b47819405980", "5f7c0d7f", "cc-177", None),
-    (222, "aa073c275ec0f2442090f0aabb5e348e738281fe", "b9bb758a", "fidelity-standard", "ROUTE-CLASSES.csv"),
-    (223, "2b13fa6ddc8b372f8b07b37b9d24553bde094e35", "82052fb2", "cc-167", "ROUTE-CLASSES.csv"),
-    (224, "71a703752773fbc02bcba77db75e21e925807131", "2b13fa6d", "star25", "ROUTE-CLASSES.csv"),
+    (222, "5c5f77dace985ff67a0b1f42b593984c6a8712f2", "b9bb758a", "fidelity-standard", "ROUTE-CLASSES.csv"),
+    (223, "5a57990390dc6cd92a85d88170b1300958117874", "82052fb2", "cc-167", "ROUTE-CLASSES.csv"),
+    (224, "ee3bb33cdbb2ac2485d9f9bad0d61bea8fd1ee60", "5a57990", "star25", "ROUTE-CLASSES.csv"),
     (225, "b52f9008c870b6f672f569f06923c4642a8db4ba", "0a7ae8af", None, None),
     (226, "c28a21d7998eee73a4b74bcdf0be04e2cd97ce92", "8242a2ad", "cc-189", None)]}       # below it: #209 and #221 joined
+# Pull requests that a checkpoint cites and that are not in its round or an earlier one: where they stood then.
+STOOD_AT = {"cc-170": [(185, "5f04b2aaac34a12d5c60a25c6f19969a03bf2f36")]}
 # The columns of the approved standard, version 2.1. The last two are only in the table of ∗22; elsewhere the figures would be the same.
 APPROVED = ["number", "page", "basis", "local_class", "inherited_class", "inherits", "class_before", "standard", "tacit_steps", "exchanges",
             "discharged_by_definition", "emendations", "uncited", "lean_route", "lean_other_proof", "reason", "inherited_class_with_omitted", "inherits_with_omitted"]
@@ -116,10 +118,21 @@ def inventory(out, prs):
     return bad
 
 
+def heads_at(checkpoint):
+    """#pull request -> its head as that checkpoint has it: the head of its own round, or of the last round before it.
+    A later round may move a pull request. The evidence of the earlier one keeps the commit that it was written for."""
+    out = {}
+    for d, prs in ROUNDS.items():
+        out |= {f"#{pr}": head for pr, head in STOOD_AT.get(d, ())} | {f"#{pr}": head for pr, head, *_ in prs}
+        if d == checkpoint:
+            return out
+    raise KeyError(checkpoint)
+
+
 def evidence(path):
     """The register of evidence is written by hand. Its commits, its files and the theorems that it names must exist."""
     bad, seen = [], {}
-    heads = {f"#{pr}": head for prs in ROUNDS.values() for pr, head, *_ in prs} | {"#185": "5f04b2aaac34a12d5c60a25c6f19969a03bf2f36"}
+    heads = heads_at(path.parent.name)
     rows = list(csv.DictReader(io.StringIO(path.read_text(encoding="utf8"))))
     for r in rows:
         head = heads[r["pull_request"]]

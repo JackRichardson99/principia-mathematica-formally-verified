@@ -4,7 +4,7 @@
 **Nothing here has been independently verified.** Every pull request below is an open draft. Nothing was merged or published, `main` was not touched, and no earlier finding was removed.
 The theorems are about calculi defined in Lean, not about PM itself.
 
-This is the third edition. It takes in Codex's review of the second (`e253e0e1`), whose findings are in §6. The first is at `2262c5c7`. The questions of §7 keep their numbers.
+This is the fourth edition. It takes in Codex's two reviews: of the second edition (`e253e0e1`), and its second look, at the third (`ab583db6`). The findings of both are in §6. The first edition is at `2262c5c7`. The questions of §7 keep their numbers.
 
 This page can be read by itself. The earlier parts stay as they were written: `cc-170/CC-170-HANDOVER.md` for CC-146 to CC-170, and `cc-170-2/UPDATE.md` for the round after it. Where they differ from this page, this page is later.
 
@@ -20,7 +20,7 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 | | Decision of 28 December | Carried out | Effect |
 |---|---|---|---|
 | CC-171 | give both inherited figures, with their scope | `graph/INHERITED-FIGURES.md`, #220 | 114 and 137 of 193, each defined |
-| CC-172 | p. 221 reaches ∗24 and later, for four propositions only | `STANDARD.md` §4.5 (1), #222; a test in #220 | no class changes. Pp. 257 and 272 add to it later; none withdraws it |
+| CC-172 | p. 221 reaches ∗24 and later, for four propositions only | `STANDARD.md` §4.5 (1), #222; a test of its range in #220 | no class changes. Pp. 257 and 272 add to it later; none withdraws it |
 | CC-173 | uncited commutative and associative laws are not tacit | §4.5 (2), #222 | ∗24 keeps its classes |
 | CC-174 | ∗14·3 stays UNRESOLVED | `STAR14-3.md`, #222 | the truth-functional reading is documented apart |
 | CC-175 | restricted readings of ∗20·53 ·54, ∗21·53 ·54 | `ALTERNATIVE-READINGS.csv`, #222 | they stay EXACT. On the wider reading all four would be PARTIAL |
@@ -42,7 +42,7 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 | CC-187 | Literature | done as far as open sources go. The state of each work is in §7, 14 | held privately |
 | CC-188 | PM's notices about omitted references: 35 found (five of them on 29 December), each about something named; no general convention | done, for review | #222 |
 | CC-189 | Restricted calculi: two limits on `Prac`, no least calculus without a side condition, three letters at once | done; four points open | #221 |
-| CC-189 | M2 calculi | `Prac` lies within `Trace`; structures `PValues` with finitely many truth values do not separate `XTrace` from `GTrace` (§5). **Two inclusions stay open** | #226 |
+| CC-189 | M2 calculi | `Prac` lies within `Trace`; a limit on structures `PValues` with finitely many truth values; what follows for `XTrace` and `GTrace` depends on an interpretation that is not formalized (§5). **Two inclusions stay open** | #226 |
 | CC-190 | This package | | the pull request that holds this file, on #220 |
 
 ## 3. Exact commits
@@ -51,17 +51,17 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 |---|---|---|---|---|
 | #184 | `claude/wonderful-noether-6qdxbd` | `838ead7e07cd17f0f067fa31135f29cc88d5083e` | was `a863a248` | none; comments only |
 | #185 | `claude/historical-calculus-cc066` | `932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9` | was `5f04b2aa` | none; texts and comments only |
-| #220 | `claude/graph-review-decisions` | `6aff51eed9ab390e330856dd5ab58db4d4d5e007` | #219 `02d57f88` | none |
+| #220 | `claude/graph-review-decisions` | `1e34e7fb6e6b2313f357fc0e38580018251aadb6` | #219 `02d57f88` | none |
 | #221 | `claude/prac-adopted-cc177` | `712434ce6881fb9857e06428dd14b47819405980` | #217 `5f7c0d7f` | 31 |
-| #222 | `claude/standard-decisions-cc172` | `aa073c275ec0f2442090f0aabb5e348e738281fe` | #216 `b9bb758a` | 11 |
-| #223 | `claude/star23-24-decisions-cc178` | `2b13fa6ddc8b372f8b07b37b9d24553bde094e35` | #218 `82052fb2` | 10 |
-| #224 | `claude/project-thread-sygs6p` | `71a703752773fbc02bcba77db75e21e925807131` | #223 | 112 |
+| #222 | `claude/standard-decisions-cc172` | `5c5f77dace985ff67a0b1f42b593984c6a8712f2` | #216 `b9bb758a` | 11 |
+| #223 | `claude/star23-24-decisions-cc178` | `5a57990390dc6cd92a85d88170b1300958117874` | #218 `82052fb2` | 10 |
+| #224 | `claude/project-thread-sygs6p` | `ee3bb33cdbb2ac2485d9f9bad0d61bea8fd1ee60` | #223 | 112 |
 | #225 | `claude/page-review-cc186` | `b52f9008c870b6f672f569f06923c4642a8db4ba` | #191 `0a7ae8af` | none |
 | #226 | `claude/m2-trace-cal-cc189` | `c28a21d7998eee73a4b74bcdf0be04e2cd97ce92` | #221, with #209 `d6012248` joined to it | 46 |
 
-**The checkpoints #187 to #219 stand where `cc-170` §2 and `cc-170-2` §1 have them,** with #215 at `c45241aa` and #219 at `02d57f88`. #208 is at `63a14155`. Of the older ones only #184 and #185 have moved, in texts and comments. #185 and #220 to #226 have been continued since the edition before; their former heads are ancestors of the present ones.
+**The checkpoints #187 to #219 stand where `cc-170` §2 and `cc-170-2` §1 have them,** with #215 at `c45241aa` and #219 at `02d57f88`. #208 is at `63a14155`. Of the older ones only #184 and #185 have moved, in texts and comments. #220 and #222 to #224 have been continued since the edition before; their former heads are ancestors of the present ones.
 
-- **Files.** 130 changes in 106 files, 42 of them new. #226 contains #221, so three files of #221 are counted there again. No statement, definition or proof in an existing Lean file under `Research/` is changed, but for one name: #226 calls `Near` in `CalculiCompare.lean` `NearCa`, since #217 has another `Near`. #184 and #185 change comments in `MatrixPredicativity.lean`, and #221 in its own `StrengthLimits.lean`.
+- **Files.** 138 changes in 114 files, 45 of them new. #226 contains #221, so four files of #221 are counted there again (`StrengthLimits.lean` and three under `handover/cc-177/`), besides the shared lists. No statement, definition or proof in an existing Lean file under `Research/` is changed, but for one name: #226 calls `Near` in `CalculiCompare.lean` `NearCa`, since #217 has another `Near`. #184 and #185 change comments in `MatrixPredicativity.lean`, #223 one in `Star24Premisses.lean`, and #221 in its own `StrengthLimits.lean`.
 - **Theorems.** 210 new. None uses more than `propext`, `Classical.choice` and `Quot.sound`. No new trusted primitive.
 - **Checks.** None was removed or relaxed. No change to `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `verify.sh`, `Challenge*`, `Solution.lean` or the ledger.
 
@@ -76,7 +76,7 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 | UNRESOLVED | 1 | – | – | – | – | **1** | 1 |
 | All | 150 | 72 | 72 | 70 | 70 | **434** | 364 |
 
-**Inherited fidelity.** "Of the 193 routes with local class EXACT, 114 inherit PARTIAL through the printed citations, and 137 through the expanded graph, which adds the references PM say they omit." The expanded graph is not the graph of what the Lean proofs use. The four propositions of p. 221 account for the whole difference.
+**Inherited fidelity.** "Of the 193 routes with local class EXACT, 114 inherit PARTIAL through the printed citations, and 137 through the expanded graph, which adds the references PM say they omit." None of these routes is in ∗23 or ∗25. For the routes there, "what stands behind it" has further readings, which the graph now keeps apart by name: §6, 24. The expanded graph is not the graph of what the Lean proofs use. The four propositions of p. 221 account for the whole difference.
 
 | EXACT-ANALOGUE routes | inherit PARTIAL, printed citations | expanded graph |
 |---|---|---|
@@ -107,7 +107,7 @@ The ruling names pp. 161 and 226 and the five routes of ∗23. That p. 212 does 
 
 ∗1 to ∗13 have no classes and are cleared by nothing here. The audits of ∗24 and ∗25 worked out what their routes inherit, and the graph, from the transcription, gives the same at every one. Both were done by Claude.
 
-**Derivability is another question.** All 70 propositions of ∗25 are derivable, 68 as printed and two as PM themselves correct them. Given strict comprehension, 46 need no reducibility, and ∗25·37 needs none if x and y are of the same order; for different orders it is open. For the other 23, `star25_not_free` has counterexamples: with a relation letter of order 2 or more between individuals, none of them is derivable in the calculi `Hist` of the statement, where reducibility holds at no more than one argument.
+**Derivability is another question.** All 70 propositions of ∗25 are derivable, 68 as printed and two as PM themselves correct them. Given strict comprehension, 46 need no reducibility, and ∗25·37 needs none if x and y are of the same order; for different orders it is open. For the other 23, `star25_not_free` has counterexamples: 27 statements that something is not derivable, since four propositions are tested at two places. Each puts particular relations for the letters, listed in `star25/COUNTEREXAMPLES.csv`, among them one relation letter of order 2 or more between individuals. None of these instances is derivable in the calculi `Hist` of the statement, where reducibility holds at no more than one argument. So the general proposition is not derivable there. Nothing is said of other instances.
 
 ## 5. Results
 
@@ -117,7 +117,7 @@ The ruling names pp. 161 and 226 and the five routes of ∗23. That p. 212 does 
 For every n there is a formula with n+1 apparent variables, `tower n`, such that ∗1·5 and ∗1·6 with it for all three letters are at stage n+1 of `Own` and not at stage n (`own_three`). This is one family of examples, not every substitution of that size, and it is about `Own`, which is our reading of p. 135 (§7, 9).
 
 **∗9, the broader calculi.** If the context has enough names (`GenX.Supply G`) and p is admissible (`Fine G p`), then every theorem p of `Prac` is a theorem of `Trace` (`prac_trace`). That the inclusion is proper is shown in the context of the examples (`trace_not_prac`). So on those two conditions, and with that reading of ⊊, `Hist` ⊊ `HistX` ⊊ `Prac` ⊊ `Trace` ⊆ `XTrace` ⊆ `GTrace`. Where ⊆ is written, whether it is strict is open.
-The proof goes through validity and does not translate the derivations. In a structure `PValues` with finitely many values, if ∗1·2 holds at the values in P, it holds at every value built from them by the quantifiers (`Built`, `contract_finite`). So a finite structure of this kind does not separate `XTrace` from `GTrace`. Nothing is shown of finite models of another kind. That the theorems of `XTrace` hold in all `PValues` is a reading and is not in Lean.
+The proof goes through validity and does not translate the derivations. In a structure `PValues` with finitely many values, if ∗1·2 holds at the values in P, it holds at every value built from them by the quantifiers (`Built`, `contract_finite`). That is all that is proved. **If** formulas are interpreted in such a structure, with elementary formulas at values in P and quantified ones at `Built` values, **and if** the theorems of `XTrace` hold under that interpretation, **then** no finite structure of this kind separates `XTrace` from `GTrace`. Neither condition is in Lean. Nothing is shown of finite models of another kind.
 
 **PM's notices.** Rules of inference are left out first, then steps with quantifiers, then whole numbers by analogy, then what passes between a term and its members. That order is our summary and gives no authority. PM last cite ∗22·51 and ∗22·57 on p. 236 and say nothing about it: a reference that disappears does not show a convention.
 
@@ -148,13 +148,35 @@ The proof goes through validity and does not translate the derivations. In a str
 | 14 | the graph followed ∗24·42 → ∗24·411, a slip of the transcription, together with the ∗24·41 of the page | only the page is followed, also at ∗22·61. Repairing ∗20·13 and ∗20·14 frees **70** EXACT routes, not 69; with the omitted references **93**, not 92. If uncited ∗11·55 and ∗13·16 were allowed: **91** and **114**, not 90 and 113 | #220 |
 | 15 | 28 edges for tacit steps of ∗25 were labelled "in Lean only" | they are steps of PM, by the model | #220 |
 | 16 | 14 omitted uses of ∗20·43 in ∗24 and 14 of ∗21·43 in ∗25 gave no edge, since the table says "as above" | they do. The build now stops at a derivation without a number | #220 |
-| 17 | this page: 30 notices, 47 routes without reducibility, 124 uses of ∗9·1, and too wide a wording for `ap_not_enough`, `own_three`, `prac_trace` and `contract_finite` | corrected in §2 and §5 | here |
+| 17 | this page: 30 notices, 47 routes without reducibility, 124 uses of ∗9·1, and too wide a wording for `ap_not_enough`, `own_three`, `prac_trace`, `contract_finite` and the 23 counterexamples of ∗25 | corrected in §2, §4 and §5; the last two again after the second look (27) | here |
 | 18 | this page: Linsky's remark on identity "has not been compared with our results" | it had been, in CC-044 and CC-090 (§7, 15) | here |
-| 19 | ∗25: ∗25·101 ·104 ·11 ·17 inherit EXACT by the substituted citations; ∗20·13 and ∗14·202 stood in lists of sources without a path to them; ∗25·313 listed T4.1 | EXACT-ANALOGUE; the lists are worked out again; T4.1 is gone there. The graph now works out the substituted classes of ∗23 and ∗25 itself and stops at a difference | #224, #220 |
-| 20 | ∗22·45 ·551 ·59 and ∗23·45 ·551 ·59 did not record a use of ∗10·11 (T3-01) | recorded; no class changes | #223 |
+| 19 | ∗25: ∗25·101 ·104 ·11 ·17 inherit EXACT by the substituted citations; ∗20·13 and ∗14·202 stood in lists of sources without a path to them; ∗25·313 listed T4.1 | EXACT-ANALOGUE; the lists are worked out again; T4.1 is gone there. The graph now works out the substituted classes of ∗23 and ∗25 itself and stops at a difference. Until the second look it did so only without the omitted references (25) | #224, #220 |
+| 20 | ∗22·45 ·551 ·59 and ∗23·45 ·551 ·59 did not record a generalization (T3-01) | recorded: ∗10·11 at the three of ∗22, ∗11·11 at the three of ∗23. No class changes | #223 |
 | 21 | T5 (3) was shown for the two-variable forms only | also for the substitution at each of the seven uses, in the column "condition_3_at_this_use" | #222, #223 |
 | 22 | ∗20·631 listed ∗20·151 alone | also ∗20·01 and ∗10·121, all three in prose. By the same comparison we found ∗10·122 at ∗20·632, and ∗10·23 and ∗14·11 at ∗14·27. No class changes | #222 |
 | 23 | `Own` as our rendering of p. 135; the notice of p. 272 called N21; ∗20·6 unaudited in the entry of ∗22·95 | an experiment; N24; EXACT | #221, #225, #223 |
+
+**The rest of the first review.** These points were met, but the third edition did not list them here:
+
+| Point | What was done | Where |
+|---|---|---|
+| T5 at three or more variables | the rule covers two variables only; to go further it must be extended first, with the order of every binder | `STANDARD.md` §4.6, #222; §4 here |
+| that p. 212 does for ∗21 what p. 226 does for ∗23 | marked as our application of the ruling, not part of it | #222, #220; V76 |
+| tests that no step of the audits is lost, and the range of the notice of p. 221 | partly done then, now in full (25, 26) | #220 |
+| the version of the standard, and the audits' figures for ∗23 beside those of the index (33 and 55 of 61, against 31 and 53) | both in the README of the graph | #220 |
+| #185: sufficient is not necessary | row 1, and §7, 7 | #185 |
+| the literature, and the credit to Laan and Holmes | §7, 14 and 15; again after the second look (29) | here |
+
+**Found by Codex in its second look, at the third edition.** We reproduced each here too, and all of them hold. No class and no total changes.
+
+| | Said before | Now | Where |
+|---|---|---|---|
+| 24 | the graph's list of what stands behind a route "with the omitted references" was given out for the same as the audits' `inherits_with_omitted`. At 57 routes (22 of ∗23, 35 of ∗25) it has ∗21·13 and ∗21·14 besides | the two follow different things, and both are kept, by name. `with_omitted`: the printed model, with the omissions of the model. `substituted_with_omitted`: the relation proof, with the omissions carried over to it. `combined`: the model and the carried-over omissions together, for impact analysis only. `INHERITED-FIGURES.md` defines them, and `inheritance-readings.csv` has every route under each | #220; the audits' fields are defined in #223 and #224 |
+| 25 | the check of the substituted classes left out the fields with the omitted references, where 26 routes have another class (24 of ∗23, 2 of ∗25), and never read `INHERITED-FIDELITY.csv` | all four pairs of fields are worked out again, class and sources, each under its own definition; the two tables of ∗25 are compared. No difference at any of the 434 routes | #220 |
+| 26 | the test that every step has its edge passed when an edge was missing whose target another step also supplies. The test of p. 221 applied to every section from ∗24 on | steps are counted by source, target, rule, whose they are and lemma, and as often as they occur; the counts are Codex's. Each notice has its place, targets and pages. Those of pp. 257 and 272 are entered with their range and permit nothing until that is decided | #220 |
+| 27 | this page said without condition that finite structures `PValues` do not separate `XTrace` from `GTrace`; #224 described the substitutions of the 23 counterexamples incompletely | conditional wherever it occurs; a table of all 27 | here, #224 |
+| 28 | the choices of the coordinator were called "accepted" or "closed" after Codex's review | who decided, whether Codex concurs, and whether Jack has adopted it in his own words stand apart, in `AUDIT.md` §14 and `cc-167/ROUTES.md` §12 | #222, #223 |
+| 29 | this page: six uses of ∗10·11 (row 20), three files counted again (§3), a "cumulative" list of literature, one draft of Holmes. The audit of ∗22 asked for review of 14 steps of PM. `round_inventory.py` held #185 to one old commit | corrected; 19 steps of PM and 11 of ours; evidence is now checked against the commits of its own checkpoint | here, #223 |
 
 The totals 114 and 137 of 193, 33 and 55 of 61, and 42 and 43 of 47 did not change.
 
@@ -168,7 +190,7 @@ The totals 114 and 137 of 193, 33 and 55 of 61, and 42 and 43 of 47 did not chan
 
 **Provisional choices of the project's coordinator, which Codex's review supports**
 
-Jack asked the coordinator, which is a Claude session, to settle open points. Codex has since reviewed these four and agrees with each. Its review is not Jack's approval, as it says itself. Each can be changed without redoing any proof.
+Three things are kept apart. *Decided:* by the coordinator, which is a Claude session, under the authority that Jack delegated on 29 December for open points. *Concurrence:* Codex has reviewed these four and agrees with each; that is a reviewer's opinion. *Final adoption:* Jack has not adopted any of them in his own words, so all four are provisional. Each can be changed without redoing any proof.
 
 2. **∗14·111, p. 184: E1 stays.** The print has "x = c" twice. PM's errata change the second to "x = b"; E1 changes the first. The proposition needs b with φ and c with ψ, which is E1. It is recorded as departing from PM's own correction. The class is PARTIAL either way.
 3. **A correction by PM themselves does not by itself lower a class.** So ∗23·81 is EXACT-ANALOGUE, marked "author-corrected"; otherwise it is RECONSTRUCTED. ∗25·37 and ∗25·412 are PARTIAL already on other grounds.
@@ -178,8 +200,8 @@ Jack asked the coordinator, which is a Claude session, to settle open points. Co
 **Codex's answers to the open questions; what is left for Jack**
 
 6. **∗20·81 and ∗20·631.** Codex's review: keep RECONSTRUCTED for ∗20·81 and PARTIAL for ∗20·631. The Lean proof of ∗20·81 carries out a counterpart of the argument from significance (`p20_81_type`, `p20_81_3`). In that of ∗20·631 the reasoning by ∗20·151 and ∗10·121 is not there at all.
-7. **#184 and #185.** Codex's review accepts the corrected text of #184 and recommends the same correction in three places of #185. Done on 29 December (`932faa5`). Codex has not seen the text in #185.
-8. **∗30.** Not authorized, so not begun. Codex's review recommends a controlled start once its corrections are made, from PM's own demonstrations, with four separate records and p. 221 kept to its four propositions. That is for Jack to decide. From there on PM give their own demonstrations for relations, and no notice covers an omitted ∗23·33 ·34 ·35. The notices of pp. 257 and 272 will need a place in the standard.
+7. **#184 and #185.** Codex's review accepts the corrected text of #184 and recommends the same correction in three places of #185. Done on 29 December (`932faa5`). In its second look Codex accepts the correction there too, in all three places.
+8. **∗30.** Codex's second look supports a provisional start on six conditions: from PM's own demonstrations, with four separate records, and with p. 221 kept to its four propositions, among others. The coordinator has started it on 29 December in a draft of its own, under the authority that Jack delegated. Jack has not decided on it in his own words and can stop it. Nothing of ∗30 is in this package. From there on PM give their own demonstrations for relations, and no notice covers an omitted ∗23·33 ·34 ·35. The notices of pp. 257 and 272 will need a place in the standard.
 9. **`Own` and p. 135.** Codex's review does not endorse `Own` as an established rendering of the functions that PM allow at a repetition. It is kept as an experiment, for comparison. How many repetitions the text says are enough is one thing, and the least number that a chosen calculus needs is another. `Prac` stays provisional; what would reopen that choice is in `PRAC-ADOPTED.md` §5.
 
 **For a second reader or another copy**
@@ -191,21 +213,22 @@ Jack asked the coordinator, which is a Claude session, to settle open points. Co
 
 12. `Prac`: M(y) ∨ M(z) .⊃. (∃x).M(x), for the M of `STRENGTH-LIMITS.md` §1. Neither derived nor refuted. Two letters with n+1 variables at stage n. A *minimal* calculus with the four propositions. The strength of `Own n`.
     ∗25·37 for x and y of different orders. What the propositions of ∗23 to ∗25 need without comprehension.
-    Is `XTrace` within `Trace`? The candidate against it is still `blocks`. Is `GTrace` within `XTrace`? A formula that separates them must have a ∀ locked under an ∃. A structure `PValues` with finitely many values does not help. That is all that is shown about models; the link from `PValues` to the two calculi is not formalized. The arguments of `TRACE-COMPARISON.md` §3 are on paper only.
+    Is `XTrace` within `Trace`? The candidate against it is still `blocks`. Is `GTrace` within `XTrace`? A formula that separates them must have a ∀ locked under an ∃. Finite structures `PValues` would not help, **if** they interpret the two calculi as §5 says; that link is not formalized, and nothing else is shown about models. The arguments of `TRACE-COMPARISON.md` §3 are on paper only.
 
 **Sources and coverage**
 
 13. Pages 174, 199, 201, 203 and 214 of `cc-120/PAGE-IMAGE-LIST.md` were not looked at. ∗1 to ∗13 have no classes. None of the works read is taken as authority for a class.
-14. **Literature.** A cumulative list; earlier lists are in CC-044, CC-065, CC-090 and CC-120. "Closed" means that we met no open copy, not that there is none.
-    - *Read:* Klement 2010, Giaretta 2014, Soames (the manuscript of 2007 only), Linsky 1990–91 (since the first review), Urquhart 2016, Demopoulos 2007, Hessler 2026, a preprint of Elkind and one of Boyce.
-    - *In part:* Church 1976 (the public extract), O'Leary 1988 (searched for the primitives, not for tacit steps), Holmes 2011, Laan 1994, Collins 2005, Zach 1999, Moews and Shrager, and three encyclopedia entries.
+14. **Literature.** A selection: what this round read, and what we should most like to read next. The registers of CC-026, CC-027, CC-044, CC-065, CC-090 and CC-120 still hold for the rest. "Closed" means that we met no open copy, not that there is none.
+    - *Read:* Klement 2010, Giaretta 2014, Soames (the manuscript of 2007 only), Linsky 1990–91 (read again on 29 December; it had been read in full in CC-028 and CC-044), Urquhart 2016, Demopoulos 2007, Hessler 2026, a preprint of Elkind and one of Boyce; from earlier rounds Wahl 2011 and Holmes's draft of 2018. Klement, Giaretta and Soames were read by one reader, Claude; the notes are not in the repository.
+    - *In part:* Church 1976 (the public extract), O'Leary 1988 (searched for the primitives, not for tacit steps), Holmes 2011, Laan 1994, Collins 2005, Zach 1999, Moews and Shrager, three encyclopedia entries, Urquhart 1988 (pp. 88–90), Palmgren, and Dean and Walsh (§3.1).
     - *Unread, closed:* Landini 1998, 2000, 2005 and 2016, Church's reprint of 1984, Gödel 1944, Linsky 2016 and 2022, O'Leary 1991.
     - *Unread, free to read, but the site asks for a human visitor:* the rest of O'Leary 1988, Peressini 1997, Mares 2007, Jung 1994, and the early reviews of PM by Shaw, Bernstein and Church.
-    - *Unread, known at second hand:* Myhill 1951 and 1974, Ramsey 1925 in the original, Kamareddine, Laan and Nederpelt 2002.
+    - *Unread, known at second hand:* Bernays 1926; Myhill, "Report on some investigations concerning the consistency of the axiom of reducibility" (JSL 16, 1951, 35–42), and Myhill 1974; Ramsey 1925 in the original, Kamareddine, Laan and Nederpelt 2002.
 
     Landini 2000 is our first choice for ∗9. We have not shown that it matters most. Nothing here rests on an unread work.
-15. **Credit.** *Hereditary predicativity.* T. Laan, "A formalization of the ramified type theory" (Eindhoven, 1994), Def. 8.2, p. 27, has both features of our `Predicative`: the order is one above the greatest order of the arguments, and the arguments are so in their turn. Differences: his propositions have order 0 and ours 1, and he disregards the arrangement of the arguments.
-    M. R. Holmes states the hereditary and the top-only notion in 2011, pp. 4–5, and again in his draft of December 2025. The comparison is by reading, by one reader, and not in Lean; Codex could not check it, since the texts are not in the repository. `cc-090/HISTORICAL-CALCULUS.md` §3 calls the clause "our addition", while Holmes 2011 reads PM as having it. We claim no priority. Assumption A28 stays experimental.
+15. **Credit.** *Hereditary predicativity.* T. Laan, "A formalization of the ramified type theory" (Eindhoven, 1994), Def. 8.2, p. 27, has both features of our `Predicative`: the order is one above the greatest order of the arguments, and the arguments are so in their turn. Differences: his types of propositions may have any order from 0, and the predicative one has order 0; ours may have any order from 1, and the predicative one has order 1. He disregards the arrangement of the arguments.
+    M. R. Holmes has both notions, the hereditary one and the one about the top only, in "Polymorphic type-checking for the ramified theory of types of *Principia Mathematica*" (2 September 2011), pp. 4–5 and 27–28. Two later drafts of his are different works:
+    "A realization of the system of PM" (3 August 2018), where "predicative" is about the top only (note, p. 7) and all constituents of a type are predicative (p. 10); and "A Formal Introduction to the System of the PM" (13 December 2025), pp. 6 and 15, with "locally predicative" for the top only and "predicative" for the hereditary notion. The comparison is by reading, by one reader, and not in Lean; Codex could not check it, since the texts are not in the repository. `cc-090/HISTORICAL-CALCULUS.md` §3 calls the clause "our addition", while Holmes 2011 reads PM as having it. We claim no priority. Assumption A28 stays experimental.
     *Linsky 1990–91.* The second edition of this page said that his remark on identity had not been compared with our results. That was wrong: CC-044 (`LITERATURE-REVIEW.md` §4, 5, and `STAR-13-PROGRESS.md`) and CC-090 (`LITERATURE-COMPARISON.md` §3) compare it. He says, p. 137, that ∗12·1 is "possibly a stronger principle than is needed". `star13_101_not_reducibility` separates ∗13·101 from ∗12·1 over one theory of ours, and says nothing of identity in other senses.
 
 ## 8. Failed approaches and countermodels, kept
@@ -234,7 +257,7 @@ python3 -m unittest discover -s Tests
 
 213 modules compile together, and 4,781 recorded axiom reports are computed again from the proofs. All agree. The fourth command also checks that each commit, file and theorem named in `EVIDENCE.csv` exists. It does not check that the evidence bears out the claim: that is for the reviewer.
 
-For each pull request by itself, use the second block of `cc-170/CC-170-HANDOVER.md` §8 at its commit in §3. GitHub ran the workflows on each, and `CI-EVIDENCE.csv` has every run: 37 jobs on the commits of §3, all successful. One earlier commit of #220 (`cf679350`) failed the check of the graph, because `GRAPH.md` named an outdated commit. That was corrected; no figure was affected.
+For each pull request by itself, use the second block of `cc-170/CC-170-HANDOVER.md` §8 at its commit in §3. GitHub ran the workflows on each, and `CI-EVIDENCE.csv` has every run: 37 jobs on the commits of §3. When this was written 10 of them were still running and the other 27 had succeeded. One earlier commit of #220 (`cf679350`) failed the check of the graph, because `GRAPH.md` named an outdated commit. That was corrected; no figure was affected.
 
 **Joining.** No branch holds everything. Each adds to the same five shared lists (`comparator.yml`, `check_cc012.py`, `check_handover_names.py`, `CLAUDE-HANDOVER.md`, `CLAUDE-TASK-REGISTER.csv`). **Keep every entry of every branch:** to drop one would silently narrow a check. #226 has already joined #209 to #221; whoever joins #209 and #217 in another way needs the new name `NearCa` too.
 
@@ -245,6 +268,4 @@ For each pull request by itself, use the second block of `cc-170/CC-170-HANDOVER
 3. The seven unnumbered analogues against the five conditions: `UNNUMBERED-ANALOGUES.csv` (#222, #223), `Analogues21.lean`, `Analogues23.lean`, and `ROUTES.md` §9 and §10 for ∗23·74 and ∗23·81.
 4. ∗25: `SPECIFICATION.md`, then `star25_not_free` and the two refutations (#224).
 5. `none_least_all`, `ap_not_enough`, `own_three`, after the definitions `lev`, `hv`, `hi`, `Same` (#221). Then `Ca`, `settle`, `prac_trace` and the structure `PValues` (#226).
-6. The text of #185, which has not been reviewed since its correction.
-
-For a second look after the first review: §6, 14 to 23, and the commits of §3.
+6. For a third look: §6, 24 to 29, the commits of §3, and `inheritance-readings.csv` (#220).
