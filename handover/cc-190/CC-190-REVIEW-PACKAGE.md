@@ -4,6 +4,8 @@
 **Nothing here has been independently verified.** Every pull request below is an open draft. Nothing was merged or published, `main` was not touched, and no earlier finding was removed.
 The theorems are about calculi defined in Lean, not about PM itself.
 
+This edition has the ruling of 29 December on p. 161. The edition before it is at `2262c5c7`. The questions of §7 keep their numbers.
+
 This page can be read by itself. The earlier parts stay as they were written: `cc-170/CC-170-HANDOVER.md` for CC-146 to CC-170, and `cc-170-2/UPDATE.md` for the round after it. Where they differ from this page, this page is later.
 
 | File here | Contents |
@@ -25,7 +27,8 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 | CC-176 | definitions by proved equivalence | §5.1 and `DEFINITIONS-BY-EQUIVALENCE.csv`, #222 | one case, ∗10·01, with the reasoning it adds |
 | CC-177 | `Prac` is the provisional working reconstruction | `cc-177/PRAC-ADOPTED.md`, #221 | `Hist`, `LeftC`, `RightC`, `Own` are kept. No historical claim |
 | CC-178 | ∗23·84 ·85 stay RECONSTRUCTED | `cc-167/ROUTES.md` §8, #223 | unchanged. The typography is now read: §7, question 4 |
-| CC-179 | p. 212 authorizes analogy, but not missing ∗11 counterparts | the same, and `AUDIT.md` §10 | **five routes of ∗23 become PARTIAL.** ∗21·13 and ∗21·14, PARTIAL already, have a third ground |
+| CC-179 | p. 212 authorizes analogy, but not missing ∗11 counterparts | the same, and `AUDIT.md` §10 | on 28 December five routes of ∗23 became PARTIAL. **Superseded by the next row** |
+| CC-179, 29 December | pp. 161 and 226 authorize analogues that PM never state, on five conditions | `STANDARD.md` §4.6 (version 2.3), #222; `cc-167/ROUTES.md` §9 and `UNNUMBERED-ANALOGUES.csv`, #223; a kind of edge of its own, #220 | **the five routes are EXACT-ANALOGUE again.** ∗21·13 and ∗21·14 lose their third ground and stay PARTIAL |
 | CC-180 | #208's wording goes into #184 | #184, two commits that name their originals | texts and comments only; CI green. Codex has not seen the corrected text |
 
 ## 2. State of the other assignments
@@ -36,7 +39,7 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 | CC-185 | Graph through ∗25 | done, for review | #220 |
 | CC-186 | ∗23·81: PM's own errata of 1912 quote the misprint and correct it | a printed witness found; **no second physical copy** | #225 |
 | CC-187 | Pages | done, but for five pages (§7, 13) | #225 |
-| CC-187 | Literature | done as far as open sources go. Six works newly read, five read in part; what stays unread is in §7, 13 | held privately |
+| CC-187 | Literature | done as far as open sources go. Six works newly read, five read in part; what stays unread is in §7, 14 | held privately |
 | CC-188 | PM's notices about omitted references: 30 found, each about something named; no general convention | done, for review | #222 |
 | CC-189 | Restricted calculi: two limits on `Prac`, no least calculus without a side condition, three letters at once | done; four points open | #221 |
 | CC-189 | M2 calculi | `Prac` lies within `Trace`; models with finitely many truth values cannot separate `XTrace` from `GTrace`. **Two inclusions stay open** | #226 |
@@ -47,18 +50,18 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 | PR | Branch | Head | Built on | New theorems |
 |---|---|---|---|---|
 | #184 | `claude/wonderful-noether-6qdxbd` | `838ead7e07cd17f0f067fa31135f29cc88d5083e` | was `a863a248` | none; comments only |
-| #220 | `claude/graph-review-decisions` | `a81bf113eefa220ceb87f29023506bce893177d1` | #219 `02d57f88` | none |
+| #220 | `claude/graph-review-decisions` | `98b96c28297162028ca7bbdbbf7b592aafde3dee` | #219 `02d57f88` | none |
 | #221 | `claude/prac-adopted-cc177` | `dcffd413475576d9c8fb3d86e762d67aeb809b8a` | #217 `5f7c0d7f` | 31 |
-| #222 | `claude/standard-decisions-cc172` | `067d5eeda3fd50173443320d71cfe0e0fef2e88f` | #216 `b9bb758a` | 4 |
-| #223 | `claude/star23-24-decisions-cc178` | `7a30def545a5941f6b4b18c4bf69a98367851be2` | #218 `82052fb2` | none |
-| #224 | `claude/project-thread-sygs6p` | `654e33c75b39741850a4c1c91edde2f72872e839` | #223 | 112 |
+| #222 | `claude/standard-decisions-cc172` | `f4e998f6d39d1a5c25dc8b10a08c1e4f45e97a62` | #216 `b9bb758a` | 11 |
+| #223 | `claude/star23-24-decisions-cc178` | `1e150e1aca68f49a4fe7b68b2e784104d40c3a53` | #218 `82052fb2` | 10 |
+| #224 | `claude/project-thread-sygs6p` | `b333df3df348985d7caf691c01ff350cb9aab1bc` | #223 | 112 |
 | #225 | `claude/page-review-cc186` | `cfd0e022a5d256dd599c542aa175c6b956bb4116` | #191 `0a7ae8af` | none |
 | #226 | `claude/m2-trace-cal-cc189` | `6c63e1fd6ad3da019e8fba4b919ebc3d40b5b1a5` | #221, with #209 `d6012248` joined to it | 46 |
 
-**The checkpoints #187 to #219 stand where `cc-170` §2 and `cc-170-2` §1 have them,** with #215 at `c45241aa` and #219 at `02d57f88`. #185 is at `5f04b2aa` and #208 at `63a14155`. Only #184 has moved.
+**The checkpoints #187 to #219 stand where `cc-170` §2 and `cc-170-2` §1 have them,** with #215 at `c45241aa` and #219 at `02d57f88`. #185 is at `5f04b2aa` and #208 at `63a14155`. Only #184 has moved. #220, #222, #223 and #224 have each been continued since the edition before; their former heads are ancestors of the present ones.
 
-- **Files.** 102 changes, 38 of them new files. No statement, definition or proof in an existing Lean file under `Research/` is changed, but for one name: #226 calls `Near` in `CalculiCompare.lean` `NearCa`, since #217 has another `Near`. #184 changes comments in `MatrixPredicativity.lean`.
-- **Theorems.** 193 new. None uses more than `propext`, `Classical.choice` and `Quot.sound`. No new trusted primitive.
+- **Files.** 113 changes, 42 of them new files. No statement, definition or proof in an existing Lean file under `Research/` is changed, but for one name: #226 calls `Near` in `CalculiCompare.lean` `NearCa`, since #217 has another `Near`. #184 changes comments in `MatrixPredicativity.lean`.
+- **Theorems.** 210 new. None uses more than `propext`, `Classical.choice` and `Quot.sound`. No new trusted primitive.
 - **Checks.** None was removed or relaxed. No change to `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `verify.sh`, `Challenge*`, `Solution.lean` or the ledger.
 
 ## 4. Classes
@@ -66,9 +69,9 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 | Local class | ∗14, ∗20, ∗21 | ∗22 | ∗23 | ∗24 | ∗25 | All | in `cc-170-2` |
 |---|---|---|---|---|---|---|---|
 | EXACT | 89 | 58 | – | 46 | – | **193** | 193 |
-| EXACT-ANALOGUE | 16 | 4 | 56 | 1 | 47 | **124** | 82 |
-| RECONSTRUCTED | 16 | 2 | 3 | – | – | **21** | 21 |
-| PARTIAL | 28 | 8 | 13 | 23 | 23 | **95** | 67 |
+| EXACT-ANALOGUE | 16 | 4 | 61 | 1 | 47 | **129** | 82 |
+| RECONSTRUCTED | 16 | 2 | 2 | – | – | **20** | 21 |
+| PARTIAL | 28 | 8 | 9 | 23 | 23 | **91** | 67 |
 | UNRESOLVED | 1 | – | – | – | – | **1** | 1 |
 | All | 150 | 72 | 72 | 70 | 70 | **434** | 364 |
 
@@ -76,8 +79,30 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 
 | EXACT-ANALOGUE routes | inherit PARTIAL, printed citations | expanded graph |
 |---|---|---|
-| ∗23 | 31 of 56 | 50 of 56 |
+| ∗23 | 33 of 61 | 55 of 61 |
 | ∗25 | 42 of 47 | 43 of 47 |
+
+**History of ∗23.** The earlier classes are kept in the column "class_before".
+
+| ∗23 | #211 | 28 December | now |
+|---|---|---|---|
+| EXACT-ANALOGUE | 61 | 56 | **61** |
+| RECONSTRUCTED | 3 | 3 | **2** |
+| PARTIAL | 8 | 13 | **9** |
+
+The 61 are not the same as in #211. ∗23·351 ·45 ·551 ·59 ·73 left and came back. ∗23·81 went from RECONSTRUCTED to EXACT-ANALOGUE, by the coordinator's provisional choice (§7, 3). ∗23·74 went to PARTIAL, a finding of ours: its model uses ∗22·45 as an equivalence, and ∗23·45 is printed with ⊃ only (§7, 5).
+
+**Unnumbered analogues.** Seven uses, each with a row for the five conditions and the form for (x, y) proved by itself in Lean, without comprehension or reducibility:
+
+| Route | Analogue of | Pages |
+|---|---|---|
+| ∗21·13 | ∗10·321 | 161, 212 |
+| ∗21·14 | ∗10·322 | 161, 212 |
+| ∗23·351 | ∗10·251 | 161, 226 |
+| ∗23·45, ∗23·59 | ∗10·413 | 161, 226 |
+| ∗23·551, ∗23·73 | ∗10·411 | 161, 226 |
+
+The ruling names pp. 161 and 226 and the five routes of ∗23. That p. 212 does for ∗21 what p. 226 does for ∗23 is our application of it. It changes no class. At ∗23·45 and ∗23·59 a further step is recorded, ∗11·33 for ∗10·271 (T3-07); the same step is now recorded at ∗22·45 and ∗22·59.
 
 ∗1 to ∗13 have no classes and are cleared by nothing here. The audits of ∗24 and ∗25 worked out what their routes inherit, and the graph, from the transcription, gives the same at every one. Both were done by Claude.
 
@@ -102,9 +127,9 @@ The proof goes through validity and does not translate the derivations. With fin
 | | Said before | Now | Where |
 |---|---|---|---|
 | 1 | #184: the two readings of "predicative" agree with reducibility | only with reducibility at every number of arguments. **#185 and the branches on it still have the old wording** | #184 |
-| 2 | #211: an analogue in two variables may be taken where ∗11 has none (five routes of ∗23) | not without authority: PARTIAL | #223 |
-| 3 | #206: ∗21·13 and ∗21·14 lack two references | three: also ∗10·321 and ∗10·322 for two variables | #222 |
-| 4 | `cc-170-2`: if uncited ∗11·55 and ∗13·16 were both allowed, 90 EXACT routes would be freed | 77, because of 3. Neither is allowed | #220 |
+| 2 | #211: an analogue in two variables may be taken where ∗11 has none (five routes of ∗23) | PARTIAL on 28 December. Since 29 December EXACT-ANALOGUE again, but on another ground: pp. 161 and 226, and not the citations at ∗21·3 and ∗21·21 | #222, #223 |
+| 3 | #206: ∗21·13 and ∗21·14 lack two references | three on 28 December, two again since 29 December | #222 |
+| 4 | `cc-170-2`: if uncited ∗11·55 and ∗13·16 were both allowed, 90 EXACT routes would be freed | 77 on 28 December, because of 3; **90** again. Neither is allowed | #220 |
 | 5 | #212: 123 uses of ∗9·1 | 124 | #221 |
 | 6 | #217: no least calculus, if functions without their variable are left out | without that condition | #221 |
 | 7 | #212: whether the necessary condition for `Prac` is sufficient was open | it is not, and the sufficient one is not necessary | #221 |
@@ -112,8 +137,10 @@ The proof goes through validity and does not translate the derivations. With fin
 | 9 | the graph: citations of ∗5·11 and ∗5·12 as printed | the transcription has PM's errata worked in; the page has ∗2·51 and ∗2·52. The two edges say so | #220 |
 | 10 | #209: `Prac` ⊆ `Trace` open in the gap of `Prac` | proved | #226 |
 | 11 | CC-092, CC-120: earlier work on hereditary predicativity credited to Holmes 2025 or to nobody | Laan 1994, Def. 8.2, is earlier | here; §7, 15 |
+| 12 | #211: ∗23·74 is EXACT-ANALOGUE | PARTIAL: it needs the converse of ∗23·45, which is not printed | #223 |
+| 13 | #211: ∗23·81 is RECONSTRUCTED, being emended | EXACT-ANALOGUE, author-corrected; provisional choice of the coordinator | #223 |
 
-**Assumptions.** Three rules changed what counts as authorized, and all are the decisions of §1: the reach of p. 221, analogues without a counterpart in ∗11, and definitions by proved equivalence. The version of the standard stays 2.2. No mathematical assumption was added to any earlier theorem.
+**Assumptions.** Four rules say what counts as authorized. Three are the decisions of §1: the reach of p. 221, definitions by proved equivalence, and analogues without a counterpart in ∗11 (T5, which makes the standard version 2.3). The fourth, that a correction by the authors does not lower a class (§4.7 of the standard), is the coordinator's and provisional. No mathematical assumption was added to any earlier theorem.
 
 ## 7. Unresolved
 
@@ -126,9 +153,9 @@ The proof goes through validity and does not translate the derivations. With fin
 Jack asked the coordinator, which is a Claude session, to settle open points. These four await Codex's confirmation. Each can be changed without redoing any proof.
 
 2. **∗14·111, p. 184: E1 stays.** The print has "x = c" twice. PM's errata change the second to "x = b"; E1 changes the first. The proposition needs b with φ and c with ψ, which is E1. It is recorded as departing from PM's own correction. The class is PARTIAL either way.
-3. **A correction by PM themselves does not by itself lower a class.** This bears on ∗23·81. ∗25·37 and ∗25·412 are PARTIAL already on other grounds.
+3. **A correction by PM themselves does not by itself lower a class.** So ∗23·81 is EXACT-ANALOGUE, marked "author-corrected"; otherwise it is RECONSTRUCTED. ∗25·37 and ∗25·412 are PARTIAL already on other grounds.
 4. **∗23·84 and ∗23·85 stay RECONSTRUCTED.** At ∗22·84 ·85 both editions print ∨, no errata mention it, and PM use ∗22·84 with ∪ at ∗24·493 and ∗93·38. So ∪ is a supported emendation, and still ours.
-5. **∗23·45:** the record notes that only ⊃ is printed, while a proof of ∗25·47 "precisely as in ∗24" needs ≡.
+5. **∗23·45:** the record notes that only ⊃ is printed, while proofs by analogy of ∗23·74 and ∗25·47 need ≡. Both are PARTIAL for it.
 
 **For a decision by Jack and Codex**
 
@@ -179,7 +206,7 @@ python3 scripts/round_inventory.py --check
 python3 -m unittest discover -s Tests
 ```
 
-211 modules compile together, and 4,764 recorded axiom reports are computed again from the proofs. All agree. The fourth command also checks that each commit, file and theorem named in `EVIDENCE.csv` exists. It does not check that the evidence bears out the claim: that is for the reviewer.
+213 modules compile together, and 4,781 recorded axiom reports are computed again from the proofs. All agree. The fourth command also checks that each commit, file and theorem named in `EVIDENCE.csv` exists. It does not check that the evidence bears out the claim: that is for the reviewer.
 
 For each pull request by itself, use the second block of `cc-170/CC-170-HANDOVER.md` §8 at its commit in §3. GitHub ran the workflows on each, and `CI-EVIDENCE.csv` has every run: 33 jobs on the commits of §3, all successful. One earlier commit of #220 (`cf679350`) failed the check of the graph, because `GRAPH.md` named an outdated commit. That was corrected; no figure was affected.
 
@@ -187,9 +214,9 @@ For each pull request by itself, use the second block of `cc-170/CC-170-HANDOVER
 
 ## 10. Order of review
 
-1. `STANDARD.md` §4.5 and §5.1 (#222), against the words of the decisions.
+1. `STANDARD.md` §4.5, §4.6 and §5.1 (#222), against the words of the decisions; then §4.7, which is not Codex's.
 2. `INHERITED-FIGURES.md` (#220) and `PRAC-ADOPTED.md` (#221), since other work will quote them.
-3. The five routes of ∗23 (#223, `ROUTES.md` §8) with p. 161, question 1.
+3. The seven unnumbered analogues against the five conditions: `UNNUMBERED-ANALOGUES.csv` (#222, #223), `Analogues21.lean`, `Analogues23.lean`, and `ROUTES.md` §9 and §10 for ∗23·74 and ∗23·81.
 4. ∗25: `SPECIFICATION.md`, then `star25_not_free` and the two refutations (#224).
 5. `none_least_all`, `ap_not_enough`, `own_three`, after the definitions `lev`, `hv`, `hi`, `Same` (#221). Then `Ca`, `settle`, `prac_trace` and the structure `PValues` (#226).
 6. The text of #184.

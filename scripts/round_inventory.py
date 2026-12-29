@@ -53,11 +53,11 @@ ROUNDS = {"cc-145": [
     (219, "a276db9c4368be762678f9daf9acf24bc07f68b2", "c45241aa", None, None)],       # the graph; the handover is a later commit
     "cc-190": [
     (184, "838ead7e07cd17f0f067fa31135f29cc88d5083e", "a863a248", None, None),
-    (220, "a81bf113eefa220ceb87f29023506bce893177d1", "02d57f88", None, None),
+    (220, "98b96c28297162028ca7bbdbbf7b592aafde3dee", "02d57f88", None, None),
     (221, "dcffd413475576d9c8fb3d86e762d67aeb809b8a", "5f7c0d7f", "cc-177", None),
-    (222, "067d5eeda3fd50173443320d71cfe0e0fef2e88f", "b9bb758a", "fidelity-standard", "ROUTE-CLASSES.csv"),
-    (223, "7a30def545a5941f6b4b18c4bf69a98367851be2", "82052fb2", "cc-167", "ROUTE-CLASSES.csv"),
-    (224, "654e33c75b39741850a4c1c91edde2f72872e839", "7a30def5", "star25", "ROUTE-CLASSES.csv"),
+    (222, "f4e998f6d39d1a5c25dc8b10a08c1e4f45e97a62", "b9bb758a", "fidelity-standard", "ROUTE-CLASSES.csv"),
+    (223, "1e150e1aca68f49a4fe7b68b2e784104d40c3a53", "82052fb2", "cc-167", "ROUTE-CLASSES.csv"),
+    (224, "b333df3df348985d7caf691c01ff350cb9aab1bc", "1e150e1a", "star25", "ROUTE-CLASSES.csv"),
     (225, "cfd0e022a5d256dd599c542aa175c6b956bb4116", "0a7ae8af", None, None),
     (226, "6c63e1fd6ad3da019e8fba4b919ebc3d40b5b1a5", "8242a2ad", "cc-189", None)]}       # below it: #209 and #221 joined
 # The columns of the approved standard, version 2.1. The last two are only in the table of ∗22; elsewhere the figures would be the same.
