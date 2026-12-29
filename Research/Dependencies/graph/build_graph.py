@@ -476,6 +476,27 @@ def cited_numbers(text):
 UNNUMBERED = "textually authorized, unnumbered analogue"
 
 
+def asked(r):
+    """Whose the step is. "PM, in the model" is a step of PM: ∗25 has it as its model in ∗24 does."""
+    who = r.get("asked_by") or "PM"
+    if who == "PM" or who.startswith("PM,"):
+        return "tacit (T3)"
+    if who.startswith("ours"):
+        return "in Lean only, not a step of PM"
+    sys.exit(f"{r['number']}: asked by {who!r}, which is neither PM nor ours")
+
+
+def derived_from(r, steps):
+    """The numbers from which a left-out step is derived. "Turned round and joined, as above" has those of the rows
+    that turn round and join; any other row without a number is an error, and no edge is lost in silence."""
+    found = cited_numbers(r["derivation"])
+    if r["derivation"] == "turned round and joined, as above":
+        found = [k for x in steps if x["what_is_done"] in ("turned round", "joined to another") for k in cited_numbers(x["derivation"])]
+    if not found:
+        sys.exit(f"{r['number']}: no number in the derivation {r['derivation']!r}")
+    return list(dict.fromkeys(found))
+
+
 def readings(root):
     """What the hand-made tables say a printed proof uses without citing it: our reading.
     A number audited under the approved standard is read from its audit alone. For the others from
@@ -488,17 +509,18 @@ def readings(root):
                 for k in cited_numbers(re.sub(r"for the printed \S+", "", r["uncited"])):
                     yield ("reading", r["number"], k, d.split("/")[1], "", "", "used, not cited", r["uncited"])
         for r in table(root, f"{d}/TACIT-STEPS.csv"):
-            how = "tacit (T3)" if r.get("asked_by", "PM") == "PM" else "in Lean only, not a step of PM"
+            how = asked(r)
             for k in cited_numbers(r.get("pm_rule") or r["pm_rule_two_variables"]):
                 yield ("reading", r["number"], k, d.split("/")[1], r.get("where") or r.get("lean_theorem") or r["step"], r["lean_lemma"], how, f"{r['rules']}: {r.get('printed_before') or r['before']} | {r.get('printed_after') or r['after']}")
         if (root / d / "T4-STEPS.csv").exists():
-            for r in table(root, f"{d}/T4-STEPS.csv"):
+            steps = table(root, f"{d}/T4-STEPS.csv")
+            for r in steps:
                 how = "left out, as PM announce (T4.1)" if "T4.1" in (r.get("kind") or r["rule"]) else "left out, as PM announce (T4)"
                 if "page" not in r:             # ∗23, ∗25: the authority is that of the model, carried over
                     sec = num(r["number"]).split(".")[0]
                     r["page"] = re.search(r"\(.*?p{1,2}\. (\d[\d–; ]*)", r["authority"])[1].strip() + ", " + ANALOGY[sec][0]
                     r["scope"] = f"∗{sec}, by the general analogy of p. {ANALOGY[sec][0]}"
-                for k in cited_numbers(r["derivation"]):
+                for k in derived_from(r, steps):
                     yield ("reading", r["number"], k, d.split("/")[1], "", r["lean_lemma"], how, f"p. {r['page']}: {r['authority']} | scope: {r['scope']}")
         if (root / d / "UNNUMBERED-ANALOGUES.csv").exists():
             for r in table(root, f"{d}/UNNUMBERED-ANALOGUES.csv"):
@@ -581,8 +603,11 @@ def second_table(root, L):
     return out
 
 
-# Citations that the page has and the transcription garbles (page notes of PR #195 and #218).
-MISPRINTED = [("22.59", "10.22"), ("22.61", "22.44"), ("22.61", "22.58"), ("24.42", "24.41")]
+# Slips of the transcription, by the page notes of PR #195 and #218: what the page of 1910 has, and what stands in its place there.
+# The slip stays in printed-citations.csv and in the graph, under its own name. Nothing is reckoned from it: see `as_printed`.
+ON_THE_PAGE = {("22.59", "10.22"): "", ("22.61", "22.44"): "44.58", ("22.61", "22.58"): "44.58", ("24.42", "24.41"): "24.411"}
+SLIPS = {(n, wrong) for (n, _), wrong in ON_THE_PAGE.items() if wrong}
+SLIP = "in the transcription only, not in PM"
 # Citations where the transcription has PM's own correction and not what the page of 1910 prints. Its note says that the
 # errata of all three volumes are worked in. These two are known from the errata; PR #225 has the list.
 CORRECTED = {("5.11", "2.5"): "as corrected in PM's errata of 1912; ∗2·51 is printed", ("5.12", "2.51"): "as corrected in PM's errata of 1912; ∗2·52 is printed"}
@@ -621,6 +646,13 @@ def inheritance(rows, local, more=()):
         low = min((PRECEDENCE.index(local[m]) for m in have), default=None)
         out[n] = ("none" if low is None else PRECEDENCE[low], [m for m in have if PRECEDENCE.index(local[m]) == low], [m for m in behind if m not in local])
     return out
+
+
+def as_printed(rows):
+    """The citations of the transcription with its known slips put right from the page."""
+    page = {r["entry"]: r["page"] for r in rows}
+    return [r for r in rows if (r["entry"], r["citation"]) not in SLIPS] + \
+        [dict(entry=n, page=page[n], citation=c, family="", place="demonstration") for n, c in ON_THE_PAGE if n in page]
 
 
 def cited_by(rows):
@@ -800,12 +832,17 @@ def build(root, raw):
         return d[1].split(".")[1] if d[1].startswith("Research.") else "Section A"
 
     judged = class_rows(root)
-    cites, status = [r for r in table(HERE, "printed-citations.csv")], []
+    transcribed, status = table(HERE, "printed-citations.csv"), []
+    if missing := SLIPS - {(r["entry"], r["citation"]) for r in transcribed}:
+        sys.exit(f"not in the transcription: {missing}")
+    edges += [("printed", star(r["entry"]), star(r["citation"]), SLIP, "", "", f"p. {r['page']}", "the page has " + " ".join(star(c) for (n, c), w in ON_THE_PAGE.items() if (n, w) == (r["entry"], r["citation"])))
+              for r in transcribed if (r["entry"], r["citation"]) in SLIPS]
+    cites = as_printed(transcribed)
     for r in cites:
         n, c = r["entry"], r["citation"]
         if not c or n not in E.kind:
             continue
-        edges.append(("printed", star(n), star(c) if "." in c else c, r["place"], "", "", f"p. {r['page']}", " ".join(star(x) for x in r["family"].split()) or CORRECTED.get((r["entry"], r["citation"]), "")))
+        edges.append(("printed", star(n), star(c) if "." in c else c, r["place"], "", "", f"p. {r['page']}", " ".join(star(x) for x in r["family"].split()) or CORRECTED.get((n, c), "") or ("read from the page; the transcription has " + (star(ON_THE_PAGE[n, c]) if ON_THE_PAGE[n, c] else "no such number") if (n, c) in ON_THE_PAGE else "")))
         members = r["family"].split() or [c]
         got = set().union(*(reach[n][m] for m in members))
         roles = set(E.results[n].values())
@@ -838,7 +875,7 @@ def build(root, raw):
 
     edges += readings(root)
     edges += instances(root)
-    reached = printed_routes(table(HERE, "printed-citations.csv"))
+    reached = printed_routes(cites)
     strong = strength(root, L, reached)
     edges += [("strength", r[0].rstrip("ab"), r[1], "elementary letters", r[2], "", "not derivable in Hist: proved in Lean",
                "wider scope definitions suffice instead" if r[3] == "yes" else "") for r in strong if r[1] != "in Hist"]
@@ -850,8 +887,8 @@ def build(root, raw):
         nodes.append([star(n), n.split(".")[0], E.kind[n], E.page.get(n, ""), E.route.get(n, ""), E.fidelity.get(n, ""), len(ds),
                       sum(v == "printed route" for v in ds.values()), " ".join(sorted(calc)), " ".join(sorted(classes))])
     local = {n: c["local"] for n, c in judged.items()}
-    # "Proof as in ∗n" is running text in the index, and four citations are misprinted in the transcription
-    also = [(r["entry"], r["citation"]) for r in cites if r["place"] == "prose" and judged.get(r["entry"], {}).get("basis") == "as in"] + MISPRINTED
+    # "Proof as in ∗n" is running text in the index
+    also = [(r["entry"], r["citation"]) for r in cites if r["place"] == "prose" and judged.get(r["entry"], {}).get("basis") == "as in"]
     edges += [("printed", star(n), star(m), "general analogy", "", "", "p. " + ANALOGY[n.split(".")[0]][0],
                'PM print no reference: the proofs are "{1}" {2}∗{3}'.format(*ANALOGY[n.split(".")[0]][:2], "to those of " if n.startswith("23.") else "", ANALOGY[n.split(".")[0]][2])) for n, m in E.model.items()]
     also += list(E.model.items())                # ∗23 and ∗25 have no reference of their own (pp. 226, 241)
@@ -973,7 +1010,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     out += ["", "## From section to section", "",
             "Printed: pairs of numbers, demonstrations only, families such as *Syll* left out. Lean: pairs of numbers, definitions",
             "and rules of the calculus left out. Rows depend on columns; an empty cell is 0.", ""]
-    printed = {(e[1], e[2]) for e in edges if e[0] == "printed" and e[3] != "prose" and e[2].startswith("∗")}
+    printed = {(e[1], e[2]) for e in edges if e[0] == "printed" and e[3] not in ("prose", SLIP) and e[2].startswith("∗")}
     lean = {(e[1], e[2]) for e in edges if e[0] == "lean" and "definition" not in e[7] and "rule of" not in e[7] and "together" not in e[7]}
     for title, pairs in (("Printed", printed), ("Lean", lean)):
         k = Counter((sec(a), sec(b)) for a, b in pairs)

@@ -60,12 +60,12 @@ demonstrations and definitions cited in a proof; "comment" is the running text, 
 | Status | Demonstration | Comment |
 |---|---|---|
 | used in a proof | 732 | 25 |
-| used on the printed route | 462 | 28 |
+| used on the printed route | 465 | 28 |
 | propositional step, not under its number | 257 | 31 |
-| not used under its number | 213 | 71 |
-| cited entry formalized only in the other calculus | 148 | 11 |
+| not used under its number | 212 | 71 |
+| cited entry formalized only in the other calculus | 149 | 11 |
 | discharged by definition (T2) | 65 | 2 |
-| cited entry has no Lean result | 7 | 37 |
+| cited entry has no Lean result | 6 | 37 |
 | definition: written out | 27 | 12 |
 | stated in the theorem, as a premiss | 18 | 7 |
 | one Lean theorem serves both | 21 | 3 |
@@ -91,7 +91,7 @@ and rules of the calculus left out. Rows depend on columns; an empty cell is 0.
 | **∗14** |  |  | 4 | 23 | 4 |  | 68 | 19 | 2 | 26 | 76 |  |  |  |  |  |  |
 | **∗20** |  |  | 1 | 10 |  |  | 51 | 3 | 9 | 6 | 8 | 75 |  |  |  |  |  |
 | **∗21** |  |  |  | 5 |  |  | 18 | 2 | 5 | 3 | 4 | 17 | 50 |  |  |  |  |
-| **∗22** | 1 | 3 | 3 | 27 | 4 |  | 30 |  |  |  |  | 26 |  | 57 |  |  |  |
+| **∗22** | 1 | 3 | 3 | 27 | 4 |  | 31 |  |  |  |  | 26 |  | 59 |  |  |  |
 | **∗23** |  |  |  |  |  |  |  |  |  |  |  |  |  | 79 |  |  |  |
 | **∗24** |  | 1 | 1 | 13 | 2 |  | 22 |  |  | 4 |  | 7 |  | 93 |  | 91 |  |
 | **∗25** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 73 |  |
@@ -149,17 +149,17 @@ One count for each number used in a step, by the reading of the audits. Authorit
 
 | How it stands | Numbers | Routes |
 |---|---|---|
-| tacit (T3) | 281 | 104 |
-| left out, as PM announce (T4.1) | 277 | 77 |
+| tacit (T3) | 309 | 113 |
+| left out, as PM announce (T4.1) | 305 | 87 |
 | left out, as PM announce (T4) | 148 | 48 |
 | used, not cited | 147 | 87 |
-| in Lean only, not a step of PM | 70 | 31 |
+| in Lean only, not a step of PM | 42 | 22 |
 | textually authorized, unnumbered analogue | 7 | 7 |
 | exchange, forced by the analogy that PM direct to | 6 | 4 |
 
 ## Classified routes with a citation that the Lean proofs do not use under its number
 
-64 of the 434. For these the Lean proof takes the step from an unnumbered lemma instead of
+63 of the 434. For these the Lean proof takes the step from an unnumbered lemma instead of
 the Lean result for the number cited. This does not show that the route is wrong: it lists steps to look at.
 
 - ∗14·112 (RECONSTRUCTED): ∗14·111
@@ -222,7 +222,6 @@ the Lean result for the number cited. This does not show that the route is wrong
 - ∗24·27 (EXACT): ∗24·11
 - ∗24·37 (PARTIAL): ∗13·191
 - ∗24·38 (EXACT): ∗22·481
-- ∗24·42 (EXACT): ∗24·411
 - ∗24·492 (PARTIAL): ∗22·481
 - ∗24·57 (EXACT): ∗22·481
 - ∗24·63 (EXACT-ANALOGUE): ∗13·191
@@ -274,7 +273,7 @@ and not about PM itself. It concerns ∗10 and ∗11 as derived from ∗9, not t
 | ∗11 | 0 | 4 | 48 |
 | all | 32 | 25 | 73 |
 
-Printed proofs that go back to one of ∗9·21, ∗9·22, ∗9·3, ∗9·31, none of which is in `Hist`: ∗9 9, ∗10 37, ∗11 48, ∗13 22, ∗14 42, ∗20 47, ∗21 40, ∗22 39, ∗24 67.
+Printed proofs that go back to one of ∗9·21, ∗9·22, ∗9·3, ∗9·31, none of which is in `Hist`: ∗9 9, ∗10 37, ∗11 48, ∗13 22, ∗14 42, ∗20 47, ∗21 40, ∗22 41, ∗24 67.
 Numbers cited in first demonstrations and definitions are followed; second demonstrations and names such as *Syll* are not.
 From ∗12 on the counts say what the print goes back to. The Lean proofs there are in another object language and do not
 depend on these results. By CC-134, 25 propositions are in `Hist` although their printed proof goes this way.
