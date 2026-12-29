@@ -54,7 +54,7 @@ Standard: CC-126, version 2.3. The basis is "as in" for every route.
 The 23 are ∗25·101 ·23 ·24 ·34 ·35 ·36 ·37 ·4 ·401 ·411 ·412 ·431 ·432 ·45 ·47 ·48 ·481 ·49 ·491 ·492 ·493 ·494 ·495. In most of them the uncited step is a commutative or associative law (∗23·51 ·52 ·57 ·7), which is not tacit by the decision of 28 December.
 
 - **∗25·47 has a second gap, which its model has not.** ∗24·47 uses ∗22·45 as an equivalence. ∗23·45 is printed with ⊃ only (p. 227), and the converse is needed. It is derivable (`p23_45_lines`), but not printed. So a proof "precisely as in ∗24" needs the ≡ in ∗23·45. This speaks for a misprint there.
-  PM's errata do not list it, and no record of ∗23 is changed.
+  PM's errata do not list it. ∗23·74 has the same gap, and is PARTIAL for it since 29 December.
 - **∗25·37 and ∗25·412 are marked "author-corrected".** A correction by the authors in a printed list of errata does not of itself lower a class (`STANDARD.md` §4.7 on `claude/standard-decisions-cc172`, provisional). The two are PARTIAL on account of their models.
 - **T5 is not used.** No route of ∗25 itself needs a form for two variables that ∗11 does not state, so there is no table of such forms here.
 - **p. 221.** ∗21·43 and ∗23·33 ·34 ·35 are left out only where the model leaves out ∗20·43 and ∗22·33 ·34 ·35. `T4-STEPS.csv` has each case.
