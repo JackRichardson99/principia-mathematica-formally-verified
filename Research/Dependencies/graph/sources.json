@@ -33,8 +33,8 @@
       "what": "PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)"
     },
     {
-      "commit": "067d5eeda3fd50173443320d71cfe0e0fef2e88f",
-      "what": "PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 December 2026 in the standard (CC-172 to CC-176, CC-188)"
+      "commit": "f4e998f6d39d1a5c25dc8b10a08c1e4f45e97a62",
+      "what": "PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)"
     },
     {
       "commit": "a74fe8680866942cef2ad82b946590a359e08d3b",
@@ -73,11 +73,11 @@
       "what": "PR #211 on #201, ∗23, the calculus of relations (CC-159 to CC-167)"
     },
     {
-      "commit": "7a30def545a5941f6b4b18c4bf69a98367851be2",
-      "what": "PR #223 on #218 on #211: ∗24, the universal class, the null-class and the existence of classes; ∗23 and ∗24 after the decisions of 28 December 2026 (CC-178, CC-179)"
+      "commit": "1e150e1aca68f49a4fe7b68b2e784104d40c3a53",
+      "what": "PR #223 on #218 on #211: ∗24, the universal class, the null-class and the existence of classes; ∗23 and ∗24 after the decisions of 28 and 29 December 2026 (CC-178, CC-179)"
     },
     {
-      "commit": "654e33c75b39741850a4c1c91edde2f72872e839",
+      "commit": "b333df3df348985d7caf691c01ff350cb9aab1bc",
       "what": "PR #224 on #223, ∗25, the universal relation, the null relation and the existence of relations (CC-181 to CC-184)"
     }
   ]

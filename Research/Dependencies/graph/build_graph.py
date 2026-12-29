@@ -471,6 +471,11 @@ def cited_numbers(text):
     return [f"∗{m[1]}·{k}" for m in re.finditer(r"∗(\d+)((?:·\d+)+)", text) for k in re.findall(r"\d+", m[2])]
 
 
+# A form for two or more variables that PM never state: authorized by p. 161 with p. 212 or p. 226, on five conditions
+# (the standard, T5). The edge leads to the proposition of ∗10 whose analogue it is. It has no number in ∗11.
+UNNUMBERED = "textually authorized, unnumbered analogue"
+
+
 def readings(root):
     """What the hand-made tables say a printed proof uses without citing it: our reading.
     A number audited under the approved standard is read from its audit alone. For the others from
@@ -495,6 +500,13 @@ def readings(root):
                     r["scope"] = f"∗{sec}, by the general analogy of p. {ANALOGY[sec][0]}"
                 for k in cited_numbers(r["derivation"]):
                     yield ("reading", r["number"], k, d.split("/")[1], "", r["lean_lemma"], how, f"p. {r['page']}: {r['authority']} | scope: {r['scope']}")
+        if (root / d / "UNNUMBERED-ANALOGUES.csv").exists():
+            for r in table(root, f"{d}/UNNUMBERED-ANALOGUES.csv"):
+                bad = [c for c in r if c.startswith("condition_") and not r[c].startswith("met")]
+                if bad:
+                    sys.exit(f"{r['number']}, analogue of {r['analogue_of']}: {bad} not met")
+                yield ("reading", r["number"], r["analogue_of"], d.split("/")[1], "", r["lean_lemma"], UNNUMBERED,
+                       f"for ({r['variables']}): not {r['analogue_of']} itself, and not printed in PM | {r['authority']} | {r['statement_for_two']}")
         if (root / d / "EXCHANGES.csv").exists():
             for r in table(root, f"{d}/EXCHANGES.csv"):
                 yield ("reading", r["number"], "∗11·2", d.split("/")[1], "", r["lean"], "exchange, forced by the analogy that PM direct to",

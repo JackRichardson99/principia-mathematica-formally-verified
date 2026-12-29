@@ -269,7 +269,7 @@ class Committed(unittest.TestCase):
         """The class of a node is the local one, and an inherited class never replaces it."""
         shown = {n["number"]: n["class_cc126"] for n in self.t["nodes"] if n["class_cc126"]}
         self.assertEqual(shown, {f["number"]: f["local_class"] for f in self.t["fidelity"]})
-        self.assertTrue(all(f["inherited_class"] and f["standard"] in ("2.1", "2.2") and f["basis"] in ("lines", "references", "as in") for f in self.t["fidelity"]))
+        self.assertTrue(all(f["inherited_class"] and f["standard"] in ("2.1", "2.2", "2.3") and f["basis"] in ("lines", "references", "as in") for f in self.t["fidelity"]))
 
     def test_the_impact_agrees_with_the_audits(self):
         fid = {f["number"]: f for f in self.t["fidelity"]}
@@ -290,6 +290,20 @@ class Committed(unittest.TestCase):
         for e in self.t["edges"]:
             if e["layer"] == "reading" and e["how"].startswith("left out") and int(e["source"][1:].split("·")[0]) >= 24:
                 self.assertIn(e["target"], star(ih.P221_REL if e["source"].startswith("∗25·") else ih.P221), e["source"])
+
+    def test_an_unnumbered_analogue_is_neither_printed_nor_numbered(self):
+        """Codex, 29 December 2026: no invented ∗11 number, and not a printed proposition."""
+        those = [e for e in self.t["edges"] if e["how"] == bg.UNNUMBERED]
+        self.assertTrue(those)
+        fid = {f["number"]: f["local_class"] for f in self.t["fidelity"]}
+        missing = {(e["source"], e["target"]) for e in self.t["edges"] if e["how"] == "used, not cited"}
+        for e in those:
+            self.assertEqual(e["layer"], "reading")
+            self.assertTrue(e["target"].startswith("∗10·"), e["target"])
+            self.assertIn("not printed in PM", e["note"])
+            self.assertIn("p. 161", e["note"])
+            self.assertNotIn((e["source"], e["target"]), missing)
+            self.assertNotEqual(fid[e["source"]], "EXACT")
 
     def test_each_route_is_in_one_jointly_necessary_set(self):
         """And that set is what IMPACT.md has behind the route."""
