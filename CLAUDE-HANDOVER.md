@@ -569,3 +569,9 @@ All provisional, pending review by Codex; draft only, on `claude/project-thread-
 ∗25·37 and ∗25·412 are misprinted on p. 242 and refutable as printed; they are proved as PM correct them in Vol. II (1912), "Additional errata to Volume I". PM print no demonstration, so no route is EXACT: 47 EXACT-ANALOGUE, 23 PARTIAL.
 Of the 47, 42 inherit PARTIAL by the printed citations, and 43 with the omitted references. 46 propositions follow from strict comprehension without reducibility, and ∗25·37 when x and y are of the same order (otherwise open); the other 23 have instances, with a letter of order 2 or more on two individuals, that are not derivable without ∗12·11. Statement fidelity, local fidelity, inherited fidelity and derivability have
 separate tables. ∗25 is the last number before ∗30, which is not begun. `scripts/check_cc012.py` now covers 3175 declarations.
+
+## ∗30, descriptive functions (29 Dec)
+
+All provisional, pending review by Codex; draft only, on `claude/project-thread-ph4lth`, stacked on `claude/project-thread-sygs6p` (PR #224). The coordinator started ∗30 under the authority Jack delegated, on Codex's six conditions; Jack has not approved it in his own words. No CC number was given.
+Files in `handover/star30/`; start with `ROUTES.md`. ∗30 is complete: 2 definitions, 31 propositions, all proved as printed. PM print lines for 5 and references for 26. 27 EXACT, 4 PARTIAL (∗30·41 ·501 ·51 ·52, for uncited ∗14·131 and ∗10·33, a change of scope, ∗13·16 and ∗10·35, ∗14·13). Of the 27, 15 inherit PARTIAL, by the printed citations and equally with omitted references.
+18 follow from strict comprehension alone; the other 13 also ask for ∗13·101 at some function, which ∗12·1 gives. No proposition was found to need ∗12·11. The table for the dependency graph has the four inherited readings by name. `scripts/check_cc012.py` now covers 3298 declarations. Nothing beyond ∗30 is begun.

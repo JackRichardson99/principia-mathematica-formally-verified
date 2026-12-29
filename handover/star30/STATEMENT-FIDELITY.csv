@@ -1,0 +1,34 @@
+number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emendation,authority_for_emendation,page_note,lean
+∗30·01,248,definition,Rʻy = (ιx)(xRy),"Rʻy = (ιx)(xRy), in every proposition in which Rʻy occurs",AS PRINTED,,,also p. 245,star30_01
+∗30·02,248,definition,RʻSʻy = Rʻ(Sʻy),"RʻSʻy = Rʻ(Sʻy), Rʻ being eliminated first and Sʻy after it",AS PRINTED,,,also p. 246; the order of elimination is PM's direction (p. 248),star30_02
+∗30·1,248,proposition,[Rʻy] . f(Rʻy) .≡. [(ιx)(xRy)] . f(ιx)(xRy),[Rʻy] . f(Rʻy) .≡. [(ιx)(xRy)] . f(ιx)(xRy),AS PRINTED,,,,p30_1
+∗30·11,248,proposition,[Rʻy] . f(Rʻy) .≡: (∃b) : xRy .≡ₓ. x = b : fb,[Rʻy] . f(Rʻy) .≡: (∃b) : xRy .≡ₓ. x = b : fb,AS PRINTED,,,,p30_11
+∗30·12,248,proposition,E! Rʻy .⊃:. [Rʻy] . p ∨ χ(Rʻy) .≡: p .∨. [Rʻy] . χ(Rʻy),E! Rʻy .⊃:. [Rʻy] . p ∨ χ(Rʻy) .≡: p .∨. [Rʻy] . χ(Rʻy),AS PRINTED,,,the transcription has the sign ∃! for E! here; the page has E!,p30_12
+∗30·13,248,proposition,E! Rʻy .⊃:. [Rʻy] . ∼χ(Rʻy) .≡. ∼{[Rʻy] . χ(Rʻy)},E! Rʻy .⊃:. [Rʻy] . ∼χ(Rʻy) .≡. ∼{[Rʻy] . χ(Rʻy)},AS PRINTED,,,the transcription has the sign ∃! for E! here; the page has E!,p30_13
+∗30·14,248,proposition,E! Rʻy .⊃:. [Rʻy] . p ⊃ χ(Rʻy) .≡: p .⊃. [Rʻy] . χ(Rʻy),E! Rʻy .⊃:. [Rʻy] . p ⊃ χ(Rʻy) .≡: p .⊃. [Rʻy] . χ(Rʻy),AS PRINTED,,,the transcription has the sign ∃! for E! here; the page has E!,p30_14
+∗30·141,248,proposition,E! Rʻy .⊃:. [Rʻy] . χ(Rʻy) ⊃ p .≡: [Rʻy] . χ(Rʻy) .⊃. p,E! Rʻy .⊃:. [Rʻy] . χ(Rʻy) ⊃ p .≡: [Rʻy] . χ(Rʻy) .⊃. p,AS PRINTED,,,the transcription has the sign ∃! for E! here; the page has E!,p30_141
+∗30·142,248,proposition,E! Rʻy .⊃:. [Rʻy] . p ≡ χ(Rʻy) .≡: p .≡. [Rʻy] . χ(Rʻy),E! Rʻy .⊃:. [Rʻy] . p ≡ χ(Rʻy) .≡: p .≡. [Rʻy] . χ(Rʻy),AS PRINTED,,,the transcription has the sign ∃! for E! here; the page has E!,p30_142
+∗30·15,248,proposition,p : [Rʻy] . χ(Rʻy) :≡: [Rʻy] . p . χ(Rʻy),p : [Rʻy] . χ(Rʻy) :≡: [Rʻy] . p . χ(Rʻy),AS PRINTED,,,,p30_15
+∗30·16,248,proposition,"[Rʻy] . f(Rʻy, Sʻz) .≡. [Sʻz] . f(Rʻy, Sʻz)","[Rʻy] . f(Rʻy, Sʻz) .≡. [Sʻz] . f(Rʻy, Sʻz)",AS PRINTED,,,,p30_16
+∗30·17,248,proposition,"[Rʻy] . f(Rʻy, Sʻz) .≡: (∃b,c) : xRy .≡ₓ. x = b : xSz .≡ₓ. x = c : f(b,c)","[Rʻy] . f(Rʻy, Sʻz) .≡: (∃b,c) : xRy .≡ₓ. x = b : xSz .≡ₓ. x = c : f(b,c)",AS PRINTED,,,,p30_17
+∗30·18,248,proposition,E! Rʻy : (z) . φz :⊃. φ(Rʻy),E! Rʻy : (z) . φz :⊃. φ(Rʻy),AS PRINTED,,,the transcription has the sign ∃! for E! here; the page has E!,p30_18
+∗30·19,249,proposition,Rʻy = b .⊃: ψ(Rʻy) .≡. ψb,Rʻy = b .⊃: ψ(Rʻy) .≡. ψb,AS PRINTED,,,,p30_19
+∗30·2,249,proposition,E! Rʻy .≡: (∃b) : xRy .≡ₓ. x = b,E! Rʻy .≡: (∃b) : xRy .≡ₓ. x = b,AS PRINTED,,,,p30_2
+∗30·21,249,proposition,"E! Rʻy .≡:. (∃x) . xRy : xRy . zRy .⊃ₓ,z. x = z","E! Rʻy .≡:. (∃x) . xRy : xRy . zRy .⊃ₓ,z. x = z",AS PRINTED,,,,p30_21
+∗30·22,249,proposition,E! Rʻy .≡. Rʻy = (ιx)(xRy),E! Rʻy .≡. Rʻy = (ιx)(xRy),AS PRINTED,,,"the proposition has two occurrences of the description, and each is eliminated, the first with the larger scope",p30_22
+∗30·3,249,proposition,x = Rʻy .≡: zRy .≡_z. z = x,x = Rʻy .≡: zRy .≡_z. z = x,AS PRINTED,,,,p30_3
+∗30·31,249,proposition,x = Rʻy .≡: xRy : zRy .⊃_z. z = x,x = Rʻy .≡: xRy : zRy .⊃_z. z = x,AS PRINTED,,,,p30_31
+∗30·32,249,proposition,E! Rʻy .≡. (Rʻy)Ry,E! Rʻy .≡. (Rʻy)Ry,AS PRINTED,,,,p30_32
+∗30·33,249,proposition,E! Rʻy .⊃:. ψ(Rʻy) :≡: (∃x) . xRy . ψx :≡: xRy .⊃ₓ. ψx,E! Rʻy .⊃:. ψ(Rʻy) :≡: (∃x) . xRy . ψx :≡: xRy .⊃ₓ. ψx,AS PRINTED,,,"""p ≡ q ≡ r"" is read ""p ≡ q . q ≡ r""",p30_33
+∗30·34,249,proposition,xRy .≡ₓ. xSy :⊃: E! Rʻy .≡. E! Sʻy,xRy .≡ₓ. xSy :⊃: E! Rʻy .≡. E! Sʻy,AS PRINTED,,,,p30_34
+∗30·341,249,proposition,xRy .≡ₓ. xSy :⊃: E! Rʻy .≡. Rʻy = Sʻy,xRy .≡ₓ. xSy :⊃: E! Rʻy .≡. Rʻy = Sʻy,AS PRINTED,,,the transcription at Project Gutenberg has a stray dot in line (2); the page has not,p30_341
+∗30·35,249,proposition,R = S .⊃: E! Rʻy .≡. E! Sʻy,R = S .⊃: E! Rʻy .≡. E! Sʻy,AS PRINTED,,,,p30_35
+∗30·36,249,proposition,E! Rʻy . R = S .⊃. Rʻy = Sʻy,E! Rʻy . R = S .⊃. Rʻy = Sʻy,AS PRINTED,,,,p30_36
+∗30·37,249,proposition,E! Rʻy . y = z .⊃. Rʻy = Rʻz,E! Rʻy . y = z .⊃. Rʻy = Rʻz,AS PRINTED,,,,p30_37
+∗30·4,249,proposition,E! Rʻy .⊃: a = Rʻy .≡. aRy,E! Rʻy .⊃: a = Rʻy .≡. aRy,AS PRINTED,,,"PM call it ""a very important proposition, of which the use is constant""; proved with x for the letter a",p30_4
+∗30·41,250,proposition,(y) . Rʻy = Sʻy .≡: (y) . E! Rʻy : R = S,(y) . Rʻy = Sʻy .≡: (y) . E! Rʻy : R = S,AS PRINTED,,,"probable misprints in the demonstration: ""∗14·13·142"" for ""∗14·131·142"", and ""∗10·11·27·35"" for ""·33"". The emendations are ours and are not used to raise the class",p30_41
+∗30·42,250,proposition,(y) . E! Rʻy .⊃: (y) . Rʻy = Sʻy .≡. R = S,(y) . E! Rʻy .⊃: (y) . Rʻy = Sʻy .≡. R = S,AS PRINTED,,,,p30_42
+∗30·5,250,proposition,E! PʻQʻz .⊃. E! Qʻz,E! PʻQʻz .⊃. E! Qʻz,AS PRINTED,,,,p30_5
+∗30·501,250,proposition,"φ(PʻQʻz) .≡. (∃b,c) . c = Qʻz . b = Pʻc . φb","φ(PʻQʻz) .≡. (∃b,c) . c = Qʻz . b = Pʻc . φb",AS PRINTED,,,"""On the meaning of φ(PʻQʻz) see note to the definition ∗30·02""",p30_501
+∗30·51,250,proposition,b = PʻQʻz .≡. (∃c) . b = Pʻc . c = Qʻz,b = PʻQʻz .≡. (∃c) . b = Pʻc . c = Qʻz,AS PRINTED,,,proved with x for the letter b,p30_51
+∗30·52,250,proposition,"E! PʻQʻz .≡. (∃b,c) . b = Pʻc . c = Qʻz","E! PʻQʻz .≡. (∃b,c) . b = Pʻc . c = Qʻz",AS PRINTED,,,,p30_52
