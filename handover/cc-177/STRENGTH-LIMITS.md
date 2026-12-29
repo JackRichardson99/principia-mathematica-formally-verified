@@ -49,7 +49,17 @@ Together with `own_linear`: one letter with n+1 variables, stage n; three letter
 2. Two letters with n+1 variables at stage n.
 3. Whether there is a minimal calculus that gives the four propositions. Only a least one is excluded.
 4. The exact strength of `Own n`, and whether all its stages together give `GTrace`.
-5. The inventory `handover/cc-151/STAR-9-1-USES.csv` against page images of pp. 141 to 167.
+5. A second reading of the inventory of ∗9·1. The first one is reported next.
+
+**The inventory of ∗9·1 against the pages.** Another Claude thread compared `handover/cc-151/STAR-9-1-USES.csv` with page images (Michigan copy) of
+pp. 141, 142, 145 to 156 and 159 to 167. Its record is §5 of `handover/page-readings/CC-186-187-PAGE-REVIEW.md` in draft PR #225. This is one reader and
+not an independent verification. The citations agree, with three exceptions, corrected in `STAR-9-1-USES-CORRECTED.csv` here. PR #212 is a frozen checkpoint and keeps its file.
+- ∗11·53, p. 164, cites ∗10·21·271 and had no row. So there are **124 rows, not 123**: 9 explicit and 115 implicit. Of the 51 rows of ∗11, 44 have x inside another quantifier.
+  The class of the new row is our reading: by ∗9·04 both sides are φx̂ ⊃ (y).ψy, with x outside every quantifier, as at ∗11·54. `Prac` has ∗11·53 (`p11_53`).
+- ∗11·32 to ∗11·37 are on p. 162, not p. 161 (nine rows).
+- The line of ∗9·5 is numbered (2) on the page. "(1)" is a slip of the transcription.
+
+"As above" at ∗9·501 and both uses of ∗10·1 at ∗11·1 are confirmed. Nothing in the evidence for or against `Prac` changes.
 
 ## 6. Review in this order
 
