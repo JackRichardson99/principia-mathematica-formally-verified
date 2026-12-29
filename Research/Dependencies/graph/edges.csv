@@ -50096,6 +50096,7 @@ printed,∗22·57,∗10·11,demonstration,,,p. 222,
 printed,∗22·57,∗4·31,demonstration,,,p. 222,
 printed,∗22·58,∗1·3,demonstration,,,p. 222,
 printed,∗22·58,∗2·2,demonstration,,,p. 222,
+printed,∗22·59,∗10·22,demonstration,,,p. 222,read from the page; the transcription has no such number
 printed,∗22·59,∗10·271,demonstration,,,p. 222,
 printed,∗22·59,∗10·413,demonstration,,,p. 222,
 printed,∗22·59,∗22·1,demonstration,,,p. 222,
@@ -50111,7 +50112,9 @@ printed,∗22·6,∗10·11,demonstration,,,p. 222,
 printed,∗22·6,∗10·21,demonstration,,,p. 222,
 printed,∗22·6,∗22·58,demonstration,,,p. 222,
 printed,∗22·6,∗22·59,demonstration,,,p. 222,
-printed,∗22·61,∗44·58,demonstration,,,p. 222,
+printed,∗22·61,∗22·44,demonstration,,,p. 222,read from the page; the transcription has ∗44·58
+printed,∗22·61,∗22·58,demonstration,,,p. 222,read from the page; the transcription has ∗44·58
+printed,∗22·61,∗44·58,"in the transcription only, not in PM",,,p. 222,the page has ∗22·44 ∗22·58
 printed,∗22·62,∗10·271,demonstration,,,p. 222,
 printed,∗22·62,∗20·43,demonstration,,,p. 222,
 printed,∗22·62,∗22·34,demonstration,,,p. 222,
@@ -50406,7 +50409,8 @@ printed,∗24·412,∗24·3,demonstration,,,p. 235,
 printed,∗24·412,∗24·41,demonstration,,,p. 235,
 printed,∗24·412,∗24·411,demonstration,,,p. 235,
 printed,∗24·42,∗22·59,demonstration,,,p. 235,
-printed,∗24·42,∗24·411,demonstration,,,p. 235,
+printed,∗24·42,∗24·41,demonstration,,,p. 235,read from the page; the transcription has ∗24·411
+printed,∗24·42,∗24·411,"in the transcription only, not in PM",,,p. 235,the page has ∗24·41
 printed,∗24·43,∗10·11,demonstration,,,p. 235,
 printed,∗24·43,∗10·271,demonstration,,,p. 235,
 printed,∗24·43,∗22·33,demonstration,,,p. 235,
@@ -51854,8 +51858,11 @@ reading,∗23·93,∗11·32,cc-167,"the instance of p22_93 at (a, b)",lines,"in 
 reading,∗23·94,∗12·11,cc-167,,,"used, not cited","∗21·17, for the printed ∗10·1; change of scope, by ∗12·11"
 reading,∗23·94,∗21·17,cc-167,,,"used, not cited","∗21·17, for the printed ∗10·1; change of scope, by ∗12·11"
 reading,∗24·101,∗20·2,star24,,,"used, not cited",∗20·2
+reading,∗24·103,∗20·43,star24,,cEq1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·103,∗20·43,star24,,eqTurn,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
+reading,∗24·14,∗20·43,star24,,cEq1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·141,∗20·43,star24,,eqTurn,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
+reading,∗24·15,∗20·43,star24,,cEq1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·21,∗10·11,star24,Prop,lnA,tacit (T3),T3-06: (x) . x ∼∈ (α ∩ −α) | (x) . ∼(x ∈ α . x ∈ −α)
 reading,∗24·21,∗10·27,star24,Prop,lnA,tacit (T3),T3-06: (x) . x ∼∈ (α ∩ −α) | (x) . ∼(x ∈ α . x ∈ −α)
 reading,∗24·21,∗22·33,star24,,fcap,"left out, as PM announce (T4)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
@@ -51890,10 +51897,12 @@ reading,∗24·37,∗11·11,star24,4,lines_iff,tacit (T3),"T3-07 T3-07: x = y .�
 reading,∗24·37,∗11·33,star24,4,lines_iff,tacit (T3),"T3-07 T3-07: x = y .⊃ₓ,ᵧ. ∼(x ∈ α . y ∈ β) | x ∈ α . y ∈ β .⊃ₓ,ᵧ. x ≠ y"
 reading,∗24·37,∗13·16,star24,,,"used, not cited",∗13·16
 reading,∗24·38,∗20·43,star24,,cCap2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
+reading,∗24·38,∗20·43,star24,,cEq1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·38,∗20·43,star24,,eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·38,∗22·33,star24,,cCap2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·39,∗10·11,star24,Prop,lnE,tacit (T3),T3-07: α ⊂ −β | x ∈ α .⊃ₓ. x ∼∈ β
 reading,∗24·39,∗10·271,star24,Prop,lnE,tacit (T3),T3-07: α ⊂ −β | x ∈ α .⊃ₓ. x ∼∈ β
+reading,∗24·4,∗20·43,star24,,cEq1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·4,∗20·43,star24,,n1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·4,∗20·43,star24,,tr,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·4,∗22·33,star24,,n1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
@@ -51953,8 +51962,11 @@ reading,∗24·432,∗22·57,star24,,,"used, not cited",∗22·51 ∗22·52 ∗2
 reading,∗24·432,∗22·7,star24,,,"used, not cited",∗22·51 ∗22·52 ∗22·7 ∗22·57
 reading,∗24·44,∗20·43,star24,,eqSy,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·44,∗20·43,star24,,tr,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
+reading,∗24·45,∗20·43,star24,,cEq1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·45,∗22·51,star24,,,"used, not cited",∗22·51
+reading,∗24·47,∗20·43,star24,,cEq1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·47,∗22·51,star24,,,"used, not cited",∗22·51
+reading,∗24·48,∗20·43,star24,,cEq1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·48,∗20·43,star24,,cSub2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·48,∗20·43,star24,,eqJoin tr,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·48,∗20·43,star24,,eqTurn eqSy,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
@@ -51964,8 +51976,10 @@ reading,∗24·48,∗22·34,star24,,u1 cCup1,"left out, as PM announce (T4.1)","
 reading,∗24·48,∗22·34,star24,,u2 cCup2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·48,∗22·51,star24,,,"used, not cited",∗22·51 ∗22·57
 reading,∗24·48,∗22·57,star24,,,"used, not cited",∗22·51 ∗22·57
+reading,∗24·481,∗20·43,star24,,cEq1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·481,∗22·51,star24,,,"used, not cited",∗22·51
 reading,∗24·49,∗20·43,star24,,cCup1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
+reading,∗24·49,∗20·43,star24,,cEq2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·49,∗20·43,star24,,eqJoin tr,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·49,∗20·43,star24,,eqTurn,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·49,∗22·34,star24,,cCup1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
@@ -51987,10 +52001,12 @@ reading,∗24·492,∗22·35,star24,,cNeg,"left out, as PM announce (T4.1)","p. 
 reading,∗24·492,∗22·51,star24,,,"used, not cited",∗22·51 ∗22·57
 reading,∗24·492,∗22·57,star24,,,"used, not cited",∗22·51 ∗22·57
 reading,∗24·493,∗20·43,star24,,cCap2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
+reading,∗24·493,∗20·43,star24,,cEq1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·493,∗20·43,star24,,eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·493,∗20·43,star24,,eqTurn eqSy,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·493,∗22·33,star24,,cCap2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·493,∗22·8,star24,,,"used, not cited",∗22·8
+reading,∗24·494,∗20·43,star24,,cEq1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·494,∗20·43,star24,,eqJoin tr,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·494,∗20·43,star24,,eqSy,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·494,∗20·43,star24,,n1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
@@ -52021,9 +52037,11 @@ reading,∗24·56,∗10·281,star24,Prop,n10_281,tacit (T3),T3-09: (∃x) . x �
 reading,∗24·561,∗10·11,star24,Prop,n10_281,tacit (T3),T3-09: (∃x) . x ∈ (α ∩ β) | (∃x) . x ∈ α . x ∈ β
 reading,∗24·561,∗10·281,star24,Prop,n10_281,tacit (T3),T3-09: (∃x) . x ∈ (α ∩ β) | (∃x) . x ∈ α . x ∈ β
 reading,∗24·57,∗20·43,star24,,cCap2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
+reading,∗24·57,∗20·43,star24,,cEq1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·57,∗20·43,star24,,eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·57,∗22·33,star24,,cCap2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·6,∗20·43,star24,,cCap1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
+reading,∗24·6,∗20·43,star24,,cEq1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·6,∗22·33,star24,,cCap1,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·61,∗20·43,star24,,cCup2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
 reading,∗24·61,∗20·43,star24,,eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; that it reaches ∗24 was accepted on 28 December 2026 for the four propositions it names"
@@ -52036,28 +52054,31 @@ reading,∗24·63,∗10·11,star24,3,all_iff,tacit (T3),T3-07: α ∈ κ .⊃_α
 reading,∗24·63,∗10·271,star24,2,all_iff,tacit (T3),T3-07: α = Λ .⊃_α. α ∼∈ κ | α ∈ κ .⊃_α. α ≠ Λ
 reading,∗24·63,∗10·271,star24,3,all_iff,tacit (T3),T3-07: α ∈ κ .⊃_α. α ≠ Λ | α ∈ κ .⊃_α. ∃!α
 reading,∗25·101,∗21·2,star25,,,"used, not cited",∗21·2
+reading,∗25·103,∗21·43,star25,,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·103 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·103,∗21·43,star25,,eqTurn,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·103 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
+reading,∗25·14,∗21·43,star25,,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·14 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·141,∗21·43,star25,,eqTurn,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·141 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
-reading,∗25·21,∗11·11,star25,"p24_21 at (a, b)",lnA,"in Lean only, not a step of PM","T3-06: (x,y) . ∼x(R ∩̇ ∸R)y | (x,y) . ∼(xRy . x(∸R)y)"
-reading,∗25·21,∗11·32,star25,"p24_21 at (a, b)",lnA,"in Lean only, not a step of PM","T3-06: (x,y) . ∼x(R ∩̇ ∸R)y | (x,y) . ∼(xRy . x(∸R)y)"
+reading,∗25·15,∗21·43,star25,,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·15 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
+reading,∗25·21,∗11·11,star25,"p24_21 at (a, b)",lnA,tacit (T3),"T3-06: (x,y) . ∼x(R ∩̇ ∸R)y | (x,y) . ∼(xRy . x(∸R)y)"
+reading,∗25·21,∗11·32,star25,"p24_21 at (a, b)",lnA,tacit (T3),"T3-06: (x,y) . ∼x(R ∩̇ ∸R)y | (x,y) . ∼(xRy . x(∸R)y)"
 reading,∗25·21,∗23·33,star25,,fcap,"left out, as PM announce (T4)","p. 221, 241: the model ∗24·21 has it by T4 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
-reading,∗25·22,∗11·11,star25,"p24_22 at (a, b)",lnA,"in Lean only, not a step of PM","T3-06: (x,y) . x(R ⊍ ∸R)y | (x,y) : xRy .∨. x(∸R)y"
-reading,∗25·22,∗11·32,star25,"p24_22 at (a, b)",lnA,"in Lean only, not a step of PM","T3-06: (x,y) . x(R ⊍ ∸R)y | (x,y) : xRy .∨. x(∸R)y"
+reading,∗25·22,∗11·11,star25,"p24_22 at (a, b)",lnA,tacit (T3),"T3-06: (x,y) . x(R ⊍ ∸R)y | (x,y) : xRy .∨. x(∸R)y"
+reading,∗25·22,∗11·32,star25,"p24_22 at (a, b)",lnA,tacit (T3),"T3-06: (x,y) . x(R ⊍ ∸R)y | (x,y) : xRy .∨. x(∸R)y"
 reading,∗25·22,∗23·34,star25,,fcup,"left out, as PM announce (T4)","p. 221, 241: the model ∗24·22 has it by T4 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·23,∗21·43,star25,,tr,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·23 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·23,∗23·51,star25,,,"used, not cited",∗23·51
 reading,∗25·24,∗21·43,star25,,tr,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·24 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·24,∗23·57,star25,,,"used, not cited",∗23·57
-reading,∗25·31,∗11·11,star25,"p24_31 at (a, b)",lnE,"in Lean only, not a step of PM","T3-07: (x,y) : x(∸R)y .∨. xSy | (x,y) . x(∸R ⊍ S)y"
-reading,∗25·31,∗11·11,star25,"p24_31 at (a, b)",lnE,"in Lean only, not a step of PM","T3-07: (x,y) : ∼(xRy) .∨. xSy | (x,y) : x(∸R)y .∨. xSy"
-reading,∗25·31,∗11·33,star25,"p24_31 at (a, b)",lnE,"in Lean only, not a step of PM","T3-07: (x,y) : x(∸R)y .∨. xSy | (x,y) . x(∸R ⊍ S)y"
-reading,∗25·31,∗11·33,star25,"p24_31 at (a, b)",lnE,"in Lean only, not a step of PM","T3-07: (x,y) : ∼(xRy) .∨. xSy | (x,y) : x(∸R)y .∨. xSy"
-reading,∗25·312,∗11·11,star25,"p24_312 at (a, b)",lnE,"in Lean only, not a step of PM","T3-07: (x,y) : xRy .∨. xSy | (x,y) . x(R ⊍ S)y"
-reading,∗25·312,∗11·11,star25,"p24_312 at (a, b)",lnE,"in Lean only, not a step of PM","T3-07: ∸R ⋐ S | ∼(xRy) .⊃ₓ,ᵧ. xSy"
-reading,∗25·312,∗11·11,star25,"p24_312 at (a, b)",lnE,"in Lean only, not a step of PM","T3-07: ∼(xRy) .⊃ₓ,ᵧ. xSy | (x,y) : xRy .∨. xSy"
-reading,∗25·312,∗11·33,star25,"p24_312 at (a, b)",lnE,"in Lean only, not a step of PM","T3-07: (x,y) : xRy .∨. xSy | (x,y) . x(R ⊍ S)y"
-reading,∗25·312,∗11·33,star25,"p24_312 at (a, b)",lnE,"in Lean only, not a step of PM","T3-07: ∸R ⋐ S | ∼(xRy) .⊃ₓ,ᵧ. xSy"
-reading,∗25·312,∗11·33,star25,"p24_312 at (a, b)",lnE,"in Lean only, not a step of PM","T3-07: ∼(xRy) .⊃ₓ,ᵧ. xSy | (x,y) : xRy .∨. xSy"
+reading,∗25·31,∗11·11,star25,"p24_31 at (a, b)",lnE,tacit (T3),"T3-07: (x,y) : x(∸R)y .∨. xSy | (x,y) . x(∸R ⊍ S)y"
+reading,∗25·31,∗11·11,star25,"p24_31 at (a, b)",lnE,tacit (T3),"T3-07: (x,y) : ∼(xRy) .∨. xSy | (x,y) : x(∸R)y .∨. xSy"
+reading,∗25·31,∗11·33,star25,"p24_31 at (a, b)",lnE,tacit (T3),"T3-07: (x,y) : x(∸R)y .∨. xSy | (x,y) . x(∸R ⊍ S)y"
+reading,∗25·31,∗11·33,star25,"p24_31 at (a, b)",lnE,tacit (T3),"T3-07: (x,y) : ∼(xRy) .∨. xSy | (x,y) : x(∸R)y .∨. xSy"
+reading,∗25·312,∗11·11,star25,"p24_312 at (a, b)",lnE,tacit (T3),"T3-07: (x,y) : xRy .∨. xSy | (x,y) . x(R ⊍ S)y"
+reading,∗25·312,∗11·11,star25,"p24_312 at (a, b)",lnE,tacit (T3),"T3-07: ∸R ⋐ S | ∼(xRy) .⊃ₓ,ᵧ. xSy"
+reading,∗25·312,∗11·11,star25,"p24_312 at (a, b)",lnE,tacit (T3),"T3-07: ∼(xRy) .⊃ₓ,ᵧ. xSy | (x,y) : xRy .∨. xSy"
+reading,∗25·312,∗11·33,star25,"p24_312 at (a, b)",lnE,tacit (T3),"T3-07: (x,y) : xRy .∨. xSy | (x,y) . x(R ⊍ S)y"
+reading,∗25·312,∗11·33,star25,"p24_312 at (a, b)",lnE,tacit (T3),"T3-07: ∸R ⋐ S | ∼(xRy) .⊃ₓ,ᵧ. xSy"
+reading,∗25·312,∗11·33,star25,"p24_312 at (a, b)",lnE,tacit (T3),"T3-07: ∼(xRy) .⊃ₓ,ᵧ. xSy | (x,y) : xRy .∨. xSy"
 reading,∗25·33,∗21·43,star25,,eqJoin tr,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·33 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·34,∗21·43,star25,,eqJoin tr,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·34 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·34,∗23·51,star25,,,"used, not cited",∗23·51
@@ -52065,16 +52086,18 @@ reading,∗25·35,∗21·43,star25,,eqJoin tr,"left out, as PM announce (T4.1)",
 reading,∗25·35,∗23·51,star25,,,"used, not cited",∗23·51
 reading,∗25·36,∗21·43,star25,,eqJoin tr,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·36 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·36,∗23·57,star25,,,"used, not cited",∗23·57
-reading,∗25·37,∗11·11,star25,p25_37,lines_iff,"in Lean only, not a step of PM","T3-07 T3-07: x = z . y = w .⊃ₓ,ᵧ,z,w. ∼(xRy . zSw) | xRy . zSw .⊃ₓ,ᵧ,z,w: x ≠ z .∨. y ≠ w"
-reading,∗25·37,∗11·11,star25,p25_37,lnE,"in Lean only, not a step of PM","T3-07: (x,y) . ∼x(R ∩̇ S)y | (x,y) . ∼(xRy . xSy)"
-reading,∗25·37,∗11·33,star25,p25_37,lines_iff,"in Lean only, not a step of PM","T3-07 T3-07: x = z . y = w .⊃ₓ,ᵧ,z,w. ∼(xRy . zSw) | xRy . zSw .⊃ₓ,ᵧ,z,w: x ≠ z .∨. y ≠ w"
-reading,∗25·37,∗11·33,star25,p25_37,lnE,"in Lean only, not a step of PM","T3-07: (x,y) . ∼x(R ∩̇ S)y | (x,y) . ∼(xRy . xSy)"
+reading,∗25·37,∗11·11,star25,p25_37,lines_iff,tacit (T3),"T3-07 T3-07: x = z . y = w .⊃ₓ,ᵧ,z,w. ∼(xRy . zSw) | xRy . zSw .⊃ₓ,ᵧ,z,w: x ≠ z .∨. y ≠ w"
+reading,∗25·37,∗11·11,star25,p25_37,lnE,tacit (T3),"T3-07: (x,y) . ∼x(R ∩̇ S)y | (x,y) . ∼(xRy . xSy)"
+reading,∗25·37,∗11·33,star25,p25_37,lines_iff,tacit (T3),"T3-07 T3-07: x = z . y = w .⊃ₓ,ᵧ,z,w. ∼(xRy . zSw) | xRy . zSw .⊃ₓ,ᵧ,z,w: x ≠ z .∨. y ≠ w"
+reading,∗25·37,∗11·33,star25,p25_37,lnE,tacit (T3),"T3-07: (x,y) . ∼x(R ∩̇ S)y | (x,y) . ∼(xRy . xSy)"
 reading,∗25·37,∗13·16,star25,,,"used, not cited",∗13·16
 reading,∗25·38,∗21·43,star25,,cCap2,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·38 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
+reading,∗25·38,∗21·43,star25,,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·38 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·38,∗21·43,star25,,eqJoin,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·38 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·38,∗23·33,star25,,cCap2,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·38 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
-reading,∗25·39,∗11·11,star25,"p24_39 at (a, b)",lnE,"in Lean only, not a step of PM","T3-07: R ⋐ ∸S | xRy .⊃ₓ,ᵧ. ∼(xSy)"
-reading,∗25·39,∗11·33,star25,"p24_39 at (a, b)",lnE,"in Lean only, not a step of PM","T3-07: R ⋐ ∸S | xRy .⊃ₓ,ᵧ. ∼(xSy)"
+reading,∗25·39,∗11·11,star25,"p24_39 at (a, b)",lnE,tacit (T3),"T3-07: R ⋐ ∸S | xRy .⊃ₓ,ᵧ. ∼(xSy)"
+reading,∗25·39,∗11·33,star25,"p24_39 at (a, b)",lnE,tacit (T3),"T3-07: R ⋐ ∸S | xRy .⊃ₓ,ᵧ. ∼(xSy)"
+reading,∗25·4,∗21·43,star25,,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·4 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·4,∗21·43,star25,,n1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·4 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·4,∗21·43,star25,,tr,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·4 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·4,∗23·33,star25,,n1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·4 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
@@ -52134,9 +52157,12 @@ reading,∗25·432,∗23·57,star25,,,"used, not cited",∗23·51 ∗23·52 ∗2
 reading,∗25·432,∗23·7,star25,,,"used, not cited",∗23·51 ∗23·52 ∗23·7 ∗23·57
 reading,∗25·44,∗21·43,star25,,eqSy,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·44 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·44,∗21·43,star25,,tr,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·44 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
+reading,∗25·45,∗21·43,star25,,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·45 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·45,∗23·51,star25,,,"used, not cited",∗23·51
+reading,∗25·47,∗21·43,star25,,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·47 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·47,∗23·45,star25,,,"used, not cited",∗23·51 ∗23·45 (⊂)
 reading,∗25·47,∗23·51,star25,,,"used, not cited",∗23·51 ∗23·45 (⊂)
+reading,∗25·48,∗21·43,star25,,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·48 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·48,∗21·43,star25,,cSub2,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·48 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·48,∗21·43,star25,,eqJoin tr,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·48 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·48,∗21·43,star25,,eqTurn eqSy,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·48 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
@@ -52146,8 +52172,10 @@ reading,∗25·48,∗23·34,star25,,u1 cCup1,"left out, as PM announce (T4.1)","
 reading,∗25·48,∗23·34,star25,,u2 cCup2,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·48 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·48,∗23·51,star25,,,"used, not cited",∗23·51 ∗23·57
 reading,∗25·48,∗23·57,star25,,,"used, not cited",∗23·51 ∗23·57
+reading,∗25·481,∗21·43,star25,,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·481 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·481,∗23·51,star25,,,"used, not cited",∗23·51
 reading,∗25·49,∗21·43,star25,,cCup1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·49 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
+reading,∗25·49,∗21·43,star25,,cEq2,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·49 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·49,∗21·43,star25,,eqJoin tr,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·49 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·49,∗21·43,star25,,eqTurn,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·49 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·49,∗23·34,star25,,cCup1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·49 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
@@ -52169,10 +52197,12 @@ reading,∗25·492,∗23·35,star25,,cNeg,"left out, as PM announce (T4.1)","p. 
 reading,∗25·492,∗23·51,star25,,,"used, not cited",∗23·51 ∗23·57
 reading,∗25·492,∗23·57,star25,,,"used, not cited",∗23·51 ∗23·57
 reading,∗25·493,∗21·43,star25,,cCap2,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·493 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
+reading,∗25·493,∗21·43,star25,,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·493 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·493,∗21·43,star25,,eqJoin,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·493 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·493,∗21·43,star25,,eqTurn eqSy,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·493 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·493,∗23·33,star25,,cCap2,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·493 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·493,∗23·8,star25,,,"used, not cited",∗23·8
+reading,∗25·494,∗21·43,star25,,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·494 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·494,∗21·43,star25,,eqJoin tr,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·494 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·494,∗21·43,star25,,eqSy,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·494 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·494,∗21·43,star25,,n1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·494 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
@@ -52198,14 +52228,16 @@ reading,∗25·495,∗23·52,star25,,,"used, not cited",∗23·51 ∗23·52 ∗2
 reading,∗25·495,∗25·23,star25,,,"used, not cited",∗23·51 ∗23·52 ∗25·23 ∗25·24
 reading,∗25·495,∗25·24,star25,,,"used, not cited",∗23·51 ∗23·52 ∗25·23 ∗25·24
 reading,∗25·52,∗21·43,star25,,eqTurn,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·52 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
-reading,∗25·56,∗11·11,star25,"p24_56 at (a, b)",n10_281,"in Lean only, not a step of PM","T3-09: (∃x,y) . x(R ⊍ S)y | (∃x,y) : xRy .∨. xSy"
-reading,∗25·56,∗11·341,star25,"p24_56 at (a, b)",n10_281,"in Lean only, not a step of PM","T3-09: (∃x,y) . x(R ⊍ S)y | (∃x,y) : xRy .∨. xSy"
-reading,∗25·561,∗11·11,star25,"p24_561 at (a, b)",n10_281,"in Lean only, not a step of PM","T3-09: (∃x,y) . x(R ∩̇ S)y | (∃x,y) . xRy . xSy"
-reading,∗25·561,∗11·341,star25,"p24_561 at (a, b)",n10_281,"in Lean only, not a step of PM","T3-09: (∃x,y) . x(R ∩̇ S)y | (∃x,y) . xRy . xSy"
+reading,∗25·56,∗11·11,star25,"p24_56 at (a, b)",n10_281,tacit (T3),"T3-09: (∃x,y) . x(R ⊍ S)y | (∃x,y) : xRy .∨. xSy"
+reading,∗25·56,∗11·341,star25,"p24_56 at (a, b)",n10_281,tacit (T3),"T3-09: (∃x,y) . x(R ⊍ S)y | (∃x,y) : xRy .∨. xSy"
+reading,∗25·561,∗11·11,star25,"p24_561 at (a, b)",n10_281,tacit (T3),"T3-09: (∃x,y) . x(R ∩̇ S)y | (∃x,y) . xRy . xSy"
+reading,∗25·561,∗11·341,star25,"p24_561 at (a, b)",n10_281,tacit (T3),"T3-09: (∃x,y) . x(R ∩̇ S)y | (∃x,y) . xRy . xSy"
 reading,∗25·57,∗21·43,star25,,cCap2,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·57 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
+reading,∗25·57,∗21·43,star25,,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·57 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·57,∗21·43,star25,,eqJoin,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·57 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·57,∗23·33,star25,,cCap2,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·57 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·6,∗21·43,star25,,cCap1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·6 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
+reading,∗25·6,∗21·43,star25,,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·6 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·6,∗23·33,star25,,cCap1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·6 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·61,∗21·43,star25,,cCup2,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·61 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·61,∗21·43,star25,,eqJoin,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·61 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
@@ -52213,10 +52245,10 @@ reading,∗25·61,∗23·34,star25,,cCup2,"left out, as PM announce (T4.1)","p. 
 reading,∗25·62,∗21·43,star25,,cCap2,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·62 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·62,∗21·43,star25,,eqJoin,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·62 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·62,∗23·33,star25,,cCap2,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·62 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
-reading,∗25·63,∗10·11,star25,"p24_63 at (a, b)",all_iff,"in Lean only, not a step of PM",T3-07: R = Λ̇ .⊃_R. R ∼∈ κ | R ∈ κ .⊃_R. R ≠ Λ̇
-reading,∗25·63,∗10·11,star25,"p24_63 at (a, b)",all_iff,"in Lean only, not a step of PM",T3-07: R ∈ κ .⊃_R. R ≠ Λ̇ | R ∈ κ .⊃_R. ∃̇!R
-reading,∗25·63,∗10·271,star25,"p24_63 at (a, b)",all_iff,"in Lean only, not a step of PM",T3-07: R = Λ̇ .⊃_R. R ∼∈ κ | R ∈ κ .⊃_R. R ≠ Λ̇
-reading,∗25·63,∗10·271,star25,"p24_63 at (a, b)",all_iff,"in Lean only, not a step of PM",T3-07: R ∈ κ .⊃_R. R ≠ Λ̇ | R ∈ κ .⊃_R. ∃̇!R
+reading,∗25·63,∗10·11,star25,"p24_63 at (a, b)",all_iff,tacit (T3),T3-07: R = Λ̇ .⊃_R. R ∼∈ κ | R ∈ κ .⊃_R. R ≠ Λ̇
+reading,∗25·63,∗10·11,star25,"p24_63 at (a, b)",all_iff,tacit (T3),T3-07: R ∈ κ .⊃_R. R ≠ Λ̇ | R ∈ κ .⊃_R. ∃̇!R
+reading,∗25·63,∗10·271,star25,"p24_63 at (a, b)",all_iff,tacit (T3),T3-07: R = Λ̇ .⊃_R. R ∼∈ κ | R ∈ κ .⊃_R. R ≠ Λ̇
+reading,∗25·63,∗10·271,star25,"p24_63 at (a, b)",all_iff,tacit (T3),T3-07: R ∈ κ .⊃_R. R ≠ Λ̇ | R ∈ κ .⊃_R. ∃̇!R
 strength,∗10·01,∗9·1 at further quantified matrices,elementary letters,M2.SectionB.Hist.t10_01,,not derivable in Hist: proved in Lean,
 strength,∗10·14,∗9·1 at (∃y).elementary,elementary letters,M2.SectionB.Hist.t10_14,,not derivable in Hist: proved in Lean,
 strength,∗10·2,∗9·1 at further quantified matrices,elementary letters,M2.SectionB.Hist.t10_2,,not derivable in Hist: proved in Lean,

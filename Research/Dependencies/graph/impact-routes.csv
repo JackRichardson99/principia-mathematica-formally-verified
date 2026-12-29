@@ -331,7 +331,7 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗24·41,EXACT,lines,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗24·411,PARTIAL,lines,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗24·412,PARTIAL,lines,∗20·13 ∗20·14 ∗24·23 ∗24·411,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·23 ∗24·411,,PARTIAL behind it
-∗24·42,EXACT,lines,∗20·13 ∗20·14 ∗24·411,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·411,,PARTIAL behind it
+∗24·42,EXACT,lines,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗24·43,EXACT,lines,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗24·431,PARTIAL,lines,∗20·13 ∗20·14 ∗24·24,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·24,,PARTIAL behind it
 ∗24·432,PARTIAL,lines,∗20·13 ∗20·14 ∗22·48 ∗24·35,,PARTIAL behind it,∗20·13 ∗20·14 ∗22·48 ∗24·35,,PARTIAL behind it
@@ -372,9 +372,9 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗25·11,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗25·12,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗25·13,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
-∗25·14,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·14,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
 ∗25·141,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
-∗25·15,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·15,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
 ∗25·17,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,∗20·13 ∗20·14,,PARTIAL behind it
 ∗25·21,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗25·22,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
@@ -401,16 +401,16 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗25·41,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
 ∗25·411,PARTIAL,as in,∗20·13 ∗20·14 ∗24·411,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·411,,PARTIAL behind it
 ∗25·412,PARTIAL,as in,∗20·13 ∗20·14 ∗24·23 ∗24·411 ∗24·412,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·23 ∗24·411 ∗24·412,,PARTIAL behind it
-∗25·42,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗24·411,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·411,,PARTIAL behind it
+∗25·42,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
 ∗25·43,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗25·431,PARTIAL,as in,∗20·13 ∗20·14 ∗24·24 ∗24·431,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·24 ∗24·431,,PARTIAL behind it
 ∗25·432,PARTIAL,as in,∗20·13 ∗20·14 ∗22·48 ∗24·35 ∗24·432,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48 ∗24·35 ∗24·432,,PARTIAL behind it
 ∗25·44,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗22·48 ∗24·24 ∗24·35 ∗24·431 ∗24·432,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48 ∗24·24 ∗24·35 ∗24·431 ∗24·432,,PARTIAL behind it
-∗25·45,PARTIAL,as in,∗20·13 ∗20·14 ∗24·45,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·45,,PARTIAL behind it
+∗25·45,PARTIAL,as in,∗20·13 ∗20·14 ∗24·45,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·45,,PARTIAL behind it
 ∗25·46,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗24·45,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·45,,PARTIAL behind it
-∗25·47,PARTIAL,as in,∗20·13 ∗20·14 ∗24·47,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·47,,PARTIAL behind it
+∗25·47,PARTIAL,as in,∗20·13 ∗20·14 ∗24·47,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·47,,PARTIAL behind it
 ∗25·48,PARTIAL,as in,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48,,PARTIAL behind it
-∗25·481,PARTIAL,as in,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48 ∗24·481,,PARTIAL behind it,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48 ∗24·481,,PARTIAL behind it
+∗25·481,PARTIAL,as in,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48 ∗24·481,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48 ∗24·481,,PARTIAL behind it
 ∗25·482,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48,,PARTIAL behind it,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48,,PARTIAL behind it
 ∗25·49,PARTIAL,as in,∗20·13 ∗20·14 ∗24·24 ∗24·49,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·24 ∗24·49,,PARTIAL behind it
 ∗25·491,PARTIAL,as in,∗20·13 ∗20·14 ∗22·48 ∗24·4 ∗24·491,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48 ∗24·4 ∗24·491,,PARTIAL behind it

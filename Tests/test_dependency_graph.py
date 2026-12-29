@@ -242,6 +242,25 @@ class Inherited(unittest.TestCase):
         self.assertEqual(ih.inherits(self.J, {"24.1": {"24.2"}, "24.2": {"24.1"}}), set())
 
 
+class Importing(unittest.TestCase):
+    """No row of the audits is dropped or relabelled in silence."""
+
+    def test_whose_step_it_is(self):
+        for who, says in ((None, "tacit"), ("PM", "tacit"), ("PM, in the model", "tacit"), ("ours: x is free in PM", "in Lean only")):
+            self.assertTrue(bg.asked({"number": "n", "asked_by": who}).startswith(says), who)
+        with self.assertRaises(SystemExit):
+            bg.asked({"number": "n", "asked_by": "someone"})
+
+    def test_a_derivation_without_a_number_stops_the_build(self):
+        steps = [{"number": "a", "what_is_done": "turned round", "derivation": "∗20·43; T3-07; ∗20·43"}, {"number": "b", "what_is_done": "carried", "derivation": "turned round and joined, as above"},
+                 {"number": "c", "what_is_done": "carried", "derivation": "as before"}]
+        self.assertEqual(bg.derived_from(steps[1], steps), ["∗20·43"])
+        with self.assertRaises(SystemExit):
+            bg.derived_from(steps[2], steps)
+        with self.assertRaises(SystemExit):
+            bg.derived_from(steps[1], steps[1:])
+
+
 class Committed(unittest.TestCase):
     """The committed tables agree with one another."""
 
@@ -290,6 +309,31 @@ class Committed(unittest.TestCase):
         for e in self.t["edges"]:
             if e["layer"] == "reading" and e["how"].startswith("left out") and int(e["source"][1:].split("·")[0]) >= 24:
                 self.assertIn(e["target"], star(ih.P221_REL if e["source"].startswith("∗25·") else ih.P221), e["source"])
+
+    def test_nothing_is_reckoned_from_a_slip_of_the_transcription(self):
+        """Codex's review of CC-190, F2: ∗24·411 stood behind ∗24·42, where the page has ∗24·41."""
+        printed = {(e["source"], e["target"]): e["role_or_place"] for e in self.t["edges"] if e["layer"] == "printed"}
+        st = lambda k: "∗" + k.replace(".", "·")
+        for (n, right), wrong in bg.ON_THE_PAGE.items():
+            self.assertEqual(printed[st(n), st(right)], "demonstration")
+            if wrong:
+                self.assertEqual(printed[st(n), st(wrong)], bg.SLIP)
+                self.assertNotIn(wrong, bg.cited_by(bg.as_printed(self.t["printed-citations"]))[n])
+        self.assertNotIn("∗24·411", {r["number"]: r for r in self.t["impact-routes"]}["∗24·42"]["partial_behind_it_with_omitted"].split())
+
+    def test_every_step_of_the_audits_has_its_edge(self):
+        """Codex's review of CC-190, F3: steps of ∗25 were taken for steps of Lean only, and "as above" gave no edge.
+        The numbers are those of the tables at the commits in sources.json."""
+        how = defaultdict(set)
+        for e in self.t["edges"]:
+            if e["layer"] == "reading":
+                how[e["source"], e["how"]].add(e["target"])
+        for sec, eq in (("24", "∗20·43"), ("25", "∗21·43")):
+            for k in "103 14 15 38 4 45 47 48 481 49 493 494 57 6".split():
+                self.assertIn(eq, how[f"∗{sec}·{k}", "left out, as PM announce (T4.1)"], (sec, k))
+        self.assertFalse([k for k in how if k[0].startswith(("∗24·", "∗25·")) and k[1].startswith("in Lean only")])
+        tacit = lambda sec: {n.split("·")[1]: ks for (n, h), ks in how.items() if n.startswith(f"∗{sec}·") and h == "tacit (T3)"}
+        self.assertEqual(set(tacit("24")), set(tacit("25")))
 
     def test_an_unnumbered_analogue_is_neither_printed_nor_numbered(self):
         """Codex, 29 December 2026: no invented ∗11 number, and not a printed proposition."""

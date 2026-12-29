@@ -25,7 +25,7 @@ uses, states or cannot do without, by the compiled files. **Experimental** ones 
 `citation-status.csv` sets `printed` and `lean` side by side. That is a comparison, not a further layer.
 
 **Classes: `fidelity.csv`.** One row for each of the 434 routes that have been audited one by one under the standard that Jack approved
-with amendments (`handover/fidelity-standard/STANDARD.md`, version 2.2; the table of ∗22 was written under 2.1, and a class given under 2.1 stands under 2.2). The class is *local*: it is about the route's own demonstration, and `basis` says whether it was
+with amendments (`handover/fidelity-standard/STANDARD.md`, version 2.3; the column `standard` says under which version a class was given, and one given under 2.1 or 2.2 stands under 2.3 unless it turned on a missing counterpart in ∗11). The class is *local*: it is about the route's own demonstration, and `basis` says whether it was
 compared by lines, by references or as an analogue. What the route inherits stands in columns of its own and never replaces it:
 
 - `inherited_class`: the weakest local class that the printed citations go back to, as the audit gives it; "none" if nothing behind the route has a class.
@@ -54,12 +54,18 @@ takes the place of each citation is in `cc-167/SUBSTITUTIONS.csv`, and what each
 one is false. PM themselves make the same correction in the errata of 1912, and so it is EXACT-ANALOGUE since 29 December 2026: a provisional choice of the project's coordinator, not of Codex. At ∗23·391 and ·392 audit and index differ as they do at their models.
 
 **Textually authorized, unnumbered analogues.** Seven routes want a proposition of ∗10 for two variables that PM never state: ∗21·13 (∗10·321), ∗21·14 (∗10·322), ∗23·351 (∗10·251), ∗23·45 ·59 (∗10·413) and ∗23·551 ·73 (∗10·411).
-Codex ruled on 29 December 2026 that p. 161 with p. 212 or p. 226 authorizes such a form on five conditions (`fidelity-standard/STANDARD.md` §4.6). Each is one `reading` edge whose `how` is "textually authorized, unnumbered analogue".
+Codex ruled on 29 December 2026 that p. 161 with p. 226 authorizes such a form in ∗23 on five conditions (`fidelity-standard/STANDARD.md` §4.6). That p. 212 does the same for ∗21 was the project's application of the ruling, which Codex has since supported in its review of CC-190. Each is one `reading` edge whose `how` is "textually authorized, unnumbered analogue".
 It leads to the proposition of ∗10, and the note says that the route uses the analogue and not that proposition. No number of ∗11 is invented, and no edge is `printed`. The tables are the two files `UNNUMBERED-ANALOGUES.csv`;
 `build_graph.py` stops if a condition there is not met. Earlier classes of the five in ∗23: EXACT-ANALOGUE (PR #211), PARTIAL from 28 December 2026, EXACT-ANALOGUE again since 29 December. ∗21·13 ·14 stay PARTIAL on ∗11·55 and ∗13·16.
 
 **∗24.** The audit computed what its routes inherit from the graph of PR #214 and its own citations. The graph, computed again from the transcription, agrees at all 70. The transcription has two slips there: ∗24·42 cites
-∗24·411 where the page has ∗24·41 (the page is followed too), and ∗24·51 is headed "∗24∗51".
+∗24·411 where the page has ∗24·41, and ∗24·51 is headed "∗24∗51".
+
+**Slips of the transcription.** At ∗22·61 it has ∗44·58 for ∗22·44·58, at ∗24·42 it has ∗24·411 for ∗24·41, and at ∗22·59 it lacks ∗10·22. Everything is reckoned from the page. The two wrong citations stay in `printed-citations.csv` and as `printed` edges whose `role_or_place` is
+"in the transcription only, not in PM". Until 29 December 2026 they were followed together with the right ones. So ∗24·411 stood behind ∗24·42 and ∗25·42, and four figures were one too low: repairing ∗20·13 and ∗20·14 frees 70 EXACT routes (93 with the omitted references), not 69 (92); and if uncited ∗11·55 and ∗13·16 were
+allowed, 91 (114) would be freed, not 90 (113). 114 and 137 of 193 did not change. The error was found by Codex. Earlier reports keep the old figures.
+
+**Figures for ∗23.** Quote those of the audit: 33 and 55 of the 61 EXACT-ANALOGUE routes inherit PARTIAL. The index of the transcription alone (`computed_inherited`) gives 31 and 53, for the reason given above for ∗23·391 and ·392.
 
 **∗25 has no printed reference either.** "Proofs will not be given, as they proceed precisely as in ∗24" (p. 241). It is treated as ∗23 is, with ∗24 for its model. What takes the place of each
 citation is in `star25/SUBSTITUTIONS.csv` of PR #224. ∗25·37 and ∗25·412 are proved as PM correct them in the errata of 1912; as printed they are false. The audit computed what its
