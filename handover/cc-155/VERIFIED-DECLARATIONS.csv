@@ -9,15 +9,15 @@ M2.SectionB.Hist.inner_asteps,Research/M2/CalculiCompare.lean,"propext, Classica
 M2.SectionB.Hist.pre_univ,Research/M2/CalculiCompare.lean,"propext, Quot.sound",CC-155
 M2.SectionB.Hist.pre_exist,Research/M2/CalculiCompare.lean,"propext, Quot.sound",CC-155
 M2.SectionB.Hist.cnt_asteps,Research/M2/CalculiCompare.lean,"propext, Quot.sound",CC-155
-M2.SectionB.Hist.Near.steps,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
-M2.SectionB.Hist.Near.valid,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
-M2.SectionB.Hist.Near.open,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.NearCa.steps,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.NearCa.valid,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.NearCa.open,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
 M2.SectionB.Hist.miss_ok,Research/M2/CalculiCompare.lean,none,CC-155
-M2.SectionB.Hist.Near.hyp,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.NearCa.hyp,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
 M2.SectionB.Hist.pre_hyp,Research/M2/CalculiCompare.lean,none,CC-155
 M2.SectionB.Hist.ev_below,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
-M2.SectionB.Hist.Near.plain,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
-M2.SectionB.Hist.Near.drink,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.NearCa.plain,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.NearCa.drink,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
 M2.SectionB.Hist.weaken,Research/M2/CalculiCompare.lean,none,CC-155
 M2.SectionB.Hist.trace_near,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
 M2.SectionB.Hist.trace_fl,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155

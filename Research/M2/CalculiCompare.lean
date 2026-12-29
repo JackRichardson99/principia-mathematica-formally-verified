@@ -165,15 +165,15 @@ theorem cnt_asteps (s : ASteps u w) : cnt u = cnt w := by
   | step e _ ih => exact (cnt_step e).trans ih
 
 /-- What the induction carries: n quantifiers come out as ∀, every ∃ stands before an elementary matrix. -/
-structure Near (G : Ctx) (n : Nat) (p : F) : Prop where
+structure NearCa (G : Ctx) (n : Nat) (p : F) : Prop where
   fine : Fine G p
   num : (cnt p).2 = n
   fl : Fl (inner p)
-theorem Near.steps (h : Near G n p) (s : ASteps p w) (g : Fine G w) : Near G n w :=
+theorem NearCa.steps (h : NearCa G n p) (s : ASteps p w) (g : Fine G w) : NearCa G n w :=
   ⟨g, by rw [← cnt_asteps s]; exact h.num, by rw [← inner_asteps s]; exact h.fl⟩
-theorem Near.valid (s : ASteps p w) (v : Valid G p) : Valid G w := fun V D ne a g => ((asteps_keep s).2.2 V D ne a).mp (v V D ne a g)
+theorem NearCa.valid (s : ASteps p w) (v : Valid G p) : Valid G w := fun V D ne a g => ((asteps_keep s).2.2 V D ne a).mp (v V D ne a g)
 /-- Under a quantifier, opened at a name. -/
-theorem Near.open (h : Near G n (.bind c .ind w)) (hz : G z = some .ind) :
+theorem NearCa.open (h : NearCa G n (.bind c .ind w)) (hz : G z = some .ind) :
     Fine G (at' z w) ∧ Fl (inner (at' z w)) ∧ (cnt (at' z w)).2 = (cnt w).2 := by
   have ⟨hw, ow⟩ := body_of h.fine
   refine ⟨hw.at' hz, ?_, by rw [at', instantiateF, cnt_apply]⟩
@@ -188,8 +188,8 @@ theorem miss_ok (hm : Body G m) (om : GenX.Uses 0 m) (l : Plain m) (hz : G z = s
     Body G (miss z m) ∧ GenX.Uses 0 (miss z m) ∧ Plain (miss z m) :=
   ⟨((Body.shift (hm.at' hz)).disj hm.neg).neg, .inr om, plain_sh plainAct_weak (inst_plain l z), l⟩
 /-- That hypothesis in front of a formula of the sort. -/
-theorem Near.hyp (h : Near G n r) (hm : Body G m) (om : GenX.Uses 0 m) (l : Plain m) (hz : G z = some .ind) :
-    Near G n (disj (.neg (at' z (below m))) r) := by
+theorem NearCa.hyp (h : NearCa G n r) (hm : Body G m) (om : GenX.Uses 0 m) (l : Plain m) (hz : G z = some .ind) :
+    NearCa G n (disj (.neg (at' z (below m))) r) := by
   obtain ⟨b, o, lb⟩ := miss_ok hm om l hz
   have hB : Body G (below m) := body2' .univ hm hm.neg om
   refine ⟨(hB.at' hz).neg.disj h.fine, ?_, ?_, h.fl⟩
@@ -215,11 +215,11 @@ theorem ev_below {V : T → Prop} {D : Ty → T → Prop} {s : Action} : ev V D 
   refine forall_congr' fun t => forall_congr' fun _ => ?_
   rw [ev_shift, ev_insert]
   exact ⟨fun h k => h.resolve_right (absurd k), fun h => (Classical.em _).elim (fun k => .inl (h k)) .inr⟩
-theorem Near.plain (h : Near G n r) (k : PF G p) : Near G n (disj p r) :=
+theorem NearCa.plain (h : NearCa G n r) (k : PF G p) : NearCa G n (disj p r) :=
   ⟨k.1.disj h.fine, by show (cnt p).2 + (cnt r).2 = n; rw [cnt_plain k.2, h.num]; exact Nat.zero_add _,
     by show Fl (inner p); rw [inner_plain k.2]; exact (fl_plain k.2).1, h.fl⟩
 /-- For the variable of the first ∃ there is an elementary σ, as in `grow`. -/
-theorem Near.drink (sup : GenX.Supply G) (h : Near G n (ex w)) : ∃ m, Body G m ∧ GenX.Uses 0 m ∧ Plain m ∧
+theorem NearCa.drink (sup : GenX.Supply G) (h : NearCa G n (ex w)) : ∃ m, Body G m ∧ GenX.Uses 0 m ∧ Plain m ∧
     ∀ (V : T → Prop) (D : Ty → T → Prop), (∀ k, ∃ d, D k d) → ∀ s t t', (ev V D (cons t' s) m → ev V D (cons t s) m) → ev V D (cons t' s) w → ev V D (cons t s) w := by
   have ⟨hw, ow⟩ := body_of h.fine
   obtain ⟨y, hy, _⟩ := sup w
@@ -248,13 +248,13 @@ theorem weaken (sup : GenX.Supply G) (hy : G y = some .ind) (hm : Body G b) (l :
   exact .context (.right (.root (.d06 pe.2))) (.pm91 hx hR.body)
 
 /-- **A valid admissible formula in which every ∃ stands before an elementary matrix is a theorem of `Trace`.** -/
-theorem trace_near (sup : GenX.Supply G) : ∀ n p, Near G n p → Valid G p → Tr G p := by
+theorem trace_near (sup : GenX.Supply G) : ∀ n p, NearCa G n p → Valid G p → Tr G p := by
   intro n
   induction n with
   | zero => exact fun p h v => trace_complete sup _ p (Nat.le_refl _) h.fine (by rw [pre_exist p h.num]; exact ae_rep _) v
   | succ n ih =>
     -- a ∀ in front is opened at a new name
-    have peel : ∀ p l, pre p = univ :: l → Near G (n+1) p → Valid G p → Tr G p := by
+    have peel : ∀ p l, pre p = univ :: l → NearCa G (n+1) p → Valid G p → Tr G p := by
       intro p l m h v
       obtain ⟨q, w, s, fw, _⟩ := fine_first h.fine (by rw [← pre_length, m]; exact Nat.succ_pos _)
       have k1 : univ :: l = q :: pre w := m.symm.trans (asteps_keep s).1
@@ -264,9 +264,9 @@ theorem trace_near (sup : GenX.Supply G) : ∀ n p, Near G n p → Valid G p →
       refine s.fold ?_
       obtain ⟨z, hz, fz⟩ := sup w
       obtain ⟨a1, a2, a3⟩ := hw.open hz
-      exact gen hz fz (body_of fw).2 (ih _ ⟨a1, a3.trans (Nat.succ.inj hw.num), a2⟩ fun V D ne s' k => (ev_at z).mpr (Near.valid s v V D ne s' k _ (k z _ hz)))
+      exact gen hz fz (body_of fw).2 (ih _ ⟨a1, a3.trans (Nat.succ.inj hw.num), a2⟩ fun V D ne s' k => (ev_at z).mpr (NearCa.valid s v V D ne s' k _ (k z _ hz)))
     -- the hypotheses for the other ∃ in front are brought in one after the other
-    have more : ∀ m r E, GenX.qc r ≤ m → Near G (n+1) r → Body G E → GenX.Uses 0 E → Plain E → Valid G (ex (disj E (shift r))) → Tr G (ex (disj E (shift r))) := by
+    have more : ∀ m r E, GenX.qc r ≤ m → NearCa G (n+1) r → Body G E → GenX.Uses 0 E → Plain E → Valid G (ex (disj E (shift r))) → Tr G (ex (disj E (shift r))) := by
       intro m
       induction m with
       | zero => intro r E c h; have := cnt_qc r; have := h.num; omega
@@ -348,10 +348,10 @@ theorem trace_near (sup : GenX.Supply G) : ∀ n p, Near G n p → Valid G p →
       obtain ⟨z, hz, fz⟩ := sup (disj (below σ) w)
       refine .detach (reorder sup hm om l) (mono_ex hz (fun o => fz (.inl o)) (fun o => fz (.inr o)) hB bw (.inl (uses_sh (n := 0) om)) ?_)
       obtain ⟨a1, a2, a3⟩ := hw.open hz
-      have hz' : Near G (n+1) (at' z w) := ⟨a1, a3.trans hw.num, a2⟩
+      have hz' : NearCa G (n+1) (at' z w) := ⟨a1, a3.trans hw.num, a2⟩
       have vz : Valid G (disj (.neg (at' z (below σ))) (at' z w)) := fun V D ne s' g => by
         by_cases hb : ev V D s' (at' z (below σ))
-        · obtain ⟨t, ht, k⟩ := Near.valid s v V D ne s' g
+        · obtain ⟨t, ht, k⟩ := NearCa.valid s v V D ne s' g
           exact .inr ((ev_at z).mpr (i V D ne s' _ t (ev_below.mp hb t ht) k))
         · exact .inl hb
       obtain ⟨q, u, s2, fu, _⟩ := fine_first a1 (by rw [← cnt_qc, hz'.num]; omega)
@@ -365,7 +365,7 @@ theorem trace_near (sup : GenX.Supply G) : ∀ n p, Near G n p → Valid G p →
         have st : ASteps (at' z (below σ) ⇒ at' z w) (ex (disj (miss z σ) (shift (ex u)))) := by
           rw [e]
           exact .step (.left (.root .d01)) ((s2.map .right).trans (.step .bothExist (.refl _)))
-        exact st.fold (more _ (ex u) (miss z σ) (Nat.le_refl _) (hz'.steps s2 fu) hM oM lM (Near.valid st vz))
+        exact st.fold (more _ (ex u) (miss z σ) (Nat.le_refl _) (hz'.steps s2 fu) hM oM lM (NearCa.valid st vz))
 
 /-- **`Prac`, `Trace`, `XTrace` and `GTrace` prove the same** where every ∃ of the pushed-in form stands before an elementary matrix. -/
 theorem trace_fl (sup : GenX.Supply G) (h : Fine G p) (f : Fl (inner p)) :
@@ -578,15 +578,15 @@ end M2.SectionB.Hist
 #print axioms M2.SectionB.Hist.pre_univ
 #print axioms M2.SectionB.Hist.pre_exist
 #print axioms M2.SectionB.Hist.cnt_asteps
-#print axioms M2.SectionB.Hist.Near.steps
-#print axioms M2.SectionB.Hist.Near.valid
-#print axioms M2.SectionB.Hist.Near.open
+#print axioms M2.SectionB.Hist.NearCa.steps
+#print axioms M2.SectionB.Hist.NearCa.valid
+#print axioms M2.SectionB.Hist.NearCa.open
 #print axioms M2.SectionB.Hist.miss_ok
-#print axioms M2.SectionB.Hist.Near.hyp
+#print axioms M2.SectionB.Hist.NearCa.hyp
 #print axioms M2.SectionB.Hist.pre_hyp
 #print axioms M2.SectionB.Hist.ev_below
-#print axioms M2.SectionB.Hist.Near.plain
-#print axioms M2.SectionB.Hist.Near.drink
+#print axioms M2.SectionB.Hist.NearCa.plain
+#print axioms M2.SectionB.Hist.NearCa.drink
 #print axioms M2.SectionB.Hist.weaken
 #print axioms M2.SectionB.Hist.trace_near
 #print axioms M2.SectionB.Hist.trace_fl

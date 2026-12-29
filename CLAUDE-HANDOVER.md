@@ -562,3 +562,10 @@ By Codex's direction, passed on by Jack, `Prac` is the provisional working recon
 be the historical one. See `handover/cc-177/PRAC-ADOPTED.md`. New results in `handover/cc-177/STRENGTH-LIMITS.md`, provisional, pending review by Codex: two more limits on the
 theorems of `Prac`; no least calculus whatever functions are allowed; three letters with n+1 variables take one application more. Draft only, on
 `claude/prac-adopted-cc177`, stacked on PR #217. `scripts/check_cc012.py` now covers 3660 declarations.
+
+## CC-189 (29 Dec, the comparisons with `Trace`, `XTrace` and `GTrace`)
+
+Provisional, pending review by Codex; draft only, on `claude/m2-trace-cal-cc189`, which joins PR #209 and PR #221. See `handover/cc-189/TRACE-COMPARISON.md`.
+Every admissible theorem of `Prac` is a theorem of `Trace`, and `Trace` has more. Structures with finitely many truth values cannot separate `XTrace` from `GTrace`.
+Open: `XTrace` against `Trace`, `XTrace` against `GTrace`. `Near` of `CalculiCompare.lean` is called `NearCa` there, because of a clash of names.
+`scripts/check_cc012.py` now covers 3743 declarations.
