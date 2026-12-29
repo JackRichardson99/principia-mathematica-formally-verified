@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""Check that every Lean name cited in handover/cc-065 exists in the sources.
+"""Check that every Lean name cited in handover/cc-065, cc-090 and cc-120 exists in the sources.
 
 A citation is a word in backquotes in a Markdown file there, or a word with an
-underscore in the columns `lean_positive` and `lean_negative` of
-STAR-13-STRENGTH.csv. File names, commit hashes and WORDS are left out. Says nothing about whether the prose describes the theorem rightly.
+underscore in a column of a CSV table there whose name begins with `lean`. File names, commit hashes and WORDS are left out. Says nothing about whether the prose describes the theorem rightly.
 """
 import csv, glob, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DIR = os.path.join(ROOT, "handover", "cc-065")
+DIRS = [os.path.join(ROOT, "handover", d) for d in ("cc-065", "cc-090", "cc-120")]
 NAME = re.compile(r"[A-Za-z][\w'.]*")
-WORDS = {"sorry", "admit", "Ax"}  # keywords, and the variable for a set of axioms
+# keywords, Lean's own axioms, a file, the variable for a set of axioms, values of
+# `CompMode` and `RedMode`, a column of a table, words of Lean and Coq
+WORDS = {"off", "strict", "order", "letters", "expressions", "evidence_class", "Prop", "Admitted", "native_decide", "sorry", "admit", "axiom", "propext", "Classical.choice", "Quot.sound", "SHA256SUMS", "Ax"}
 
 
 def declared():
@@ -25,17 +26,21 @@ def declared():
 
 
 def cited():
-    for f in glob.glob(os.path.join(DIR, "*.md")):
-        with open(f, encoding="utf8") as h:
-            text = re.sub(r"```.*?```", "", h.read(), flags=re.S)
-        for w in re.findall(r"`([^`\n]+)`", text):
-            if NAME.fullmatch(w) and w not in WORDS and not w.endswith((".md", ".csv", ".py", ".lean", ".sh")) and not re.fullmatch(r"[0-9a-f]{7,40}", w):
-                yield os.path.basename(f), w
-    with open(os.path.join(DIR, "STAR-13-STRENGTH.csv"), encoding="utf8", newline="") as h:
-        for r in csv.DictReader(h):
-            for w in NAME.findall(r["lean_positive"] + " " + r["lean_negative"]):
-                if "_" in w:
-                    yield "STAR-13-STRENGTH.csv", w
+    for d in DIRS:
+        for f in sorted(glob.glob(os.path.join(d, "*.md"))):
+            with open(f, encoding="utf8") as h:
+                text = re.sub(r"```.*?```", "", h.read(), flags=re.S)
+            for w in re.findall(r"`([^`\n]+)`", text):
+                if NAME.fullmatch(w) and w not in WORDS and not w.endswith((".md", ".csv", ".py", ".lean", ".sh")) and not re.fullmatch(r"[0-9a-f]{7,64}", w):
+                    yield os.path.relpath(f, ROOT), w
+        for f in sorted(glob.glob(os.path.join(d, "*.csv"))):
+            with open(f, encoding="utf8", newline="") as h:
+                for r in csv.DictReader(h):
+                    for k in r:
+                        if k.startswith("lean"):
+                            for w in NAME.findall(r[k]):
+                                if "_" in w:
+                                    yield os.path.relpath(f, ROOT), w
 
 
 def main():

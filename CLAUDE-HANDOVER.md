@@ -481,3 +481,23 @@ readings of "predicative" and restrictions on bound variables; "∗12·11 gives
 ∗12·1" fails under PM's own restriction (p. 173) when ∗12·11 is taken at function
 letters. Comprehension and reducibility add no first-order theorem.
 `scripts/check_cc012.py` now covers 1378 declarations.
+
+## CC-066 to CC-090 (24 Dec, fifth instruction)
+
+All provisional, pending review by Codex; draft only, on
+`claude/historical-calculus-cc066`, stacked on PR #184. Files in `handover/cc-090/`;
+start with `CC-090-HANDOVER.md`. A historical calculus combines strict matrices,
+predicative apparent variables and ∗12·1, ∗12·11 for expressions. With reducibility at
+one and two arguments the matrix and the order reading of "predicative" are not
+equivalent. ∗14 is derived with descriptions as incomplete symbols; ∗13·101, weaker
+than ∗12·1, is the most that any of its propositions needs. `scripts/check_cc012.py` now covers 1807 declarations.
+
+## CC-091 to CC-120 (25 Dec, sixth instruction)
+
+All provisional, pending review by Codex; draft only, on
+`claude/historical-classes-cc091`, merged into PR #185 on 26 Dec (#186). Files in `handover/cc-120/`;
+start with `STATUS-2026-12-26.md`, then `CC-120-HANDOVER.md`. Order comprehension with apparent variables of all types is
+conservative. The printed demonstrations of ∗14 are followed for all 47 propositions, 9 of
+them in part. ∗20 and ∗21 are proved with classes and relations as incomplete symbols and no
+new primitive; 25 of their printed routes are not reconstructed. `XTrace` against `GTrace`
+is still open, but narrower. `scripts/check_cc012.py` now covers 2398 declarations.

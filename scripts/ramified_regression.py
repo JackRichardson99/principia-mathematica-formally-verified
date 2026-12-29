@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression controls for the ramified calculus M3 (CC-043, CC-065).
+"""Regression controls for the ramified calculus M3 (CC-043, CC-065, CC-090, CC-120).
 
 Each control names a defect D as a Lean proposition and checks two things:
   baseline  the calculus as it stands proves ¬ D;
@@ -82,6 +82,36 @@ CONTROLS = [
      "  | .bind _ a p => a = .ind ∧ IndB p\n", "  | .bind _ _ p => IndB p\n",
      "IndB (.bind univ (one .ind 1) (.atom (bound 0)))",
      "fun h => by cases h.1", "trivial"),
+    ("∗12·1 for every expression under the name of the function-letter form", "Historical",
+     "  | .letters => HRed G\n", "  | .letters => ERed G\n",
+     "RedAx (G0 2) .letters 1 (compN (.cons .ind .nil) 1 (.neg (.atom (app (free 0) (bound 0)))))",
+     "fun h => by\n    generalize e : compN (.cons .ind .nil) 1 (.neg (.atom (app (free 0) (bound 0)))) = u at h\n"
+     "    cases h with\n    | mk l a k => injection e with _ e1 e2; injection e1 with e3 _; subst e3; injection e2 with _ _ e2; simp [allN, rapply] at e2",
+     ".mk rfl ⟨trivial, trivial⟩ ⟨2, .ap (.var rfl) (.idx rfl)⟩ trivial"),
+    ("strict comprehension at a quantified expression", "Historical",
+     "PredicativeA as → Matrix p → HMat G", "PredicativeA as → PBound p → HMat G",
+     "HMat (G0 1) (compN (.cons .ind .nil) 1 (.bind exist .ind (.atom (app (free 0) (bound 0)))))",
+     "fun h => by\n    generalize e : compN (.cons .ind .nil) 1 (.bind exist .ind (.atom (app (free 0) (bound 0)))) = u at h\n"
+     "    cases h with\n    | @mk as p l a k => injection e with _ e1 e2; injection e1 with e3 _; subst e3; injection e2 with _ _ e2; cases p with | bind => exact k | _ => simp [allN, rapply] at e2",
+     ".mk ⟨⟨⟨trivial, trivial⟩, by decide⟩, ⟨trivial, 1, .ap (.var rfl) (.idx rfl)⟩, by decide⟩ ⟨trivial, trivial⟩ ⟨trivial, trivial⟩"),
+    ("description without the condition of uniqueness", "Descriptions",
+     ".ex a (.conj (isThe a (elim φ)) (elim ψ))\n", ".ex a (.conj (elim φ) (elim ψ))\n",
+     "elim (.scope .ind (.base (.atom (app (free 0) (bound 0)))) (.base (.atom (bound 0)))) = .ex .ind (.conj (.atom (app (free 0) (bound 0))) (.atom (bound 0)))",
+     "fun h => by cases h", "rfl"),
+    ("arguments of any order allowed under the name of the hereditary restriction", "RamifiedTypes",
+     "PredicativeA as ∧ n = maxOrder as + 1", "True ∧ n = maxOrder as + 1",
+     "Predicative (.pred (.cons (.pred (.cons .ind .nil) 2) .nil) 3)",
+     "fun h => absurd h.1.1.2 (by decide)", "⟨trivial, by decide⟩"),
+    ("class symbol without the condition φ!x .≡ₓ. ψx", "Classes",
+     ".bind .exist (cl as) (.conj (allD as (.iff (.base (cv as)) (dapply (undN (lenA as) weak) (celim ψ)))) (celim f))\n",
+     ".bind .exist (cl as) (celim f)\n",
+     "cel (.cls (.cons .ind .nil) (.base (.atom (app (free 0) (bound 0)))) (.base (.atom (app (bound 0) (free 1))))) = .ex (cl (.cons .ind .nil)) (.atom (app (bound 0) (free 1)))",
+     "fun h => by cases h", "rfl"),
+    ("capture of a variable when a class symbol is eliminated", "Classes",
+     ".bind .exist (cl as) (.conj (allD as (.iff (.base (cv as)) (dapply (undN (lenA as) weak) (celim ψ)))) (celim f))\n",
+     ".bind .exist (cl as) (.conj (allD as (.iff (.base (cv as)) (celim ψ))) (celim f))\n",
+     "cel (.cls (.cons .ind .nil) (.base (.atom (app (bound 1) (bound 0)))) (.base (.atom (app (bound 0) (free 1))))) = .ex (cl (.cons .ind .nil)) (.conj (.all .ind (.iff (.atom (app (bound 1) (bound 0))) (.atom (app (bound 1) (bound 0))))) (.atom (app (bound 0) (free 1))))",
+     "fun h => by cases h", "rfl"),
 ]
 
 
@@ -108,7 +138,7 @@ def control(c):
         return [f"{name}: the guarded definition is no longer found once in {module}.lean; review the control"]
     ctx = CTX if module != "RamifiedTypes" else ""
     head = src if module != "RamifiedTypes" else src + "\nabbrev M3.one (a : M3.RTy) (n : Nat) : M3.RTy := .pred (.cons a .nil) n\nabbrev M3.RCtx := Nat → Option M3.RTy\n"
-    good, out = lean(result("import Research.M3.Audit\nimport Research.M3.ModelAudit\n", f"¬ ({defect})", guard))
+    good, out = lean(result("import Research.M3.Audit\nimport Research.M3.ModelAudit\nimport Research.M3.Descriptions\nimport Research.M3.Classes\n", f"¬ ({defect})", guard))
     bad = [] if good else [f"{name}: the baseline no longer refutes the defect\n{out[:1500]}"]
     if lean(result(head, defect, exploit))[0]:
         bad.append(f"{name}: the defect is provable in the calculus as it stands")
