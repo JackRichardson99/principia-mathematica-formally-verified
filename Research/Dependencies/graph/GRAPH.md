@@ -19,15 +19,14 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `0bbd9a5`: PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)
 - `1b24939`: PR #203 on #197, second round on ∗9·1 for elementary functions only (CC-129 to CC-135, continued)
 - `97022f7`: PR #212 on #203, the calculus of the printed practice in ∗9 (CC-151 to CC-154, CC-156, CC-157)
-- `dcffd41`: PR #221 on #217 on #212: no least calculus for the four propositions, the count of p. 135 (CC-152, CC-156, second round), and limits of strength (CC-177, CC-189)
-- `d601224`: PR #209 on #212, the calculi of ∗9 compared in strength (CC-155)
+- `6c63e1f`: PR #226 on #221 on #217 on #212, with #209: no least calculus for the four propositions and the count of p. 135 (CC-152, CC-156, second round), the calculi of ∗9 compared (CC-155), limits of strength (CC-177), and Prac within Trace (CC-189)
 - `7678bde`: PR #198 on #195, the rest of ∗22 (CC-142, continued)
 - `e1eb9db`: PR #201 on #198, the routes of ∗22 under the approved standard
 - `a9a6f42`: PR #211 on #201, ∗23, the calculus of relations (CC-159 to CC-167)
 - `7a30def`: PR #223 on #218 on #211: ∗24, the universal class, the null-class and the existence of classes; ∗23 and ∗24 after the decisions of 28 December 2026 (CC-178, CC-179)
 - `654e33c`: PR #224 on #223, ∗25, the universal relation, the null relation and the existence of relations (CC-181 to CC-184)
 
-4718 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
+4764 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
 ## By section
 

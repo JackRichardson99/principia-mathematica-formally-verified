@@ -57,12 +57,8 @@
       "what": "PR #212 on #203, the calculus of the printed practice in ∗9 (CC-151 to CC-154, CC-156, CC-157)"
     },
     {
-      "commit": "dcffd413475576d9c8fb3d86e762d67aeb809b8a",
-      "what": "PR #221 on #217 on #212: no least calculus for the four propositions, the count of p. 135 (CC-152, CC-156, second round), and limits of strength (CC-177, CC-189)"
-    },
-    {
-      "commit": "d6012248aa24ddb9a735143e2b234966c0a5c12a",
-      "what": "PR #209 on #212, the calculi of ∗9 compared in strength (CC-155)"
+      "commit": "6c63e1fd6ad3da019e8fba4b919ebc3d40b5b1a5",
+      "what": "PR #226 on #221 on #217 on #212, with #209: no least calculus for the four propositions and the count of p. 135 (CC-152, CC-156, second round), the calculi of ∗9 compared (CC-155), limits of strength (CC-177), and Prac within Trace (CC-189)"
     },
     {
       "commit": "7678bde8c97e9cd4073fac6930cef4fd688227b9",
