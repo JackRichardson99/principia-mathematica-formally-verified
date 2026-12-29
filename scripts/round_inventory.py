@@ -2,13 +2,14 @@
 """CC-145: inventories of the draft pull requests of CC-125 to CC-143, read from their commits.
 
 Writes, in handover/cc-145 (#191 to #196), handover/cc-145-2 (#197 to #200),
-handover/cc-145-3 (#201 to #204), handover/cc-145-4 (#205 and #206), handover/cc-170 (#207 to #214)
-and handover/cc-170-2 (#216 to #219):
+handover/cc-145-3 (#201 to #204), handover/cc-145-4 (#205 and #206), handover/cc-170 (#207 to #214),
+handover/cc-170-2 (#216 to #219)
+and handover/cc-190 (#184 and #220 on):
   CHANGED-FILES.csv       every file that each pull request changes against the one below it
   THEOREMS.csv            every theorem that is new in these pull requests, with its axioms as recorded
   HISTORICAL-CLASSES.csv  every route that has a class of CC-126; from cc-145-3 on with its local and its inherited class
 Nothing is judged here: the records of each pull request are copied, with the commit they come from.
-`EVIDENCE.csv` in the last two is written by hand; only its references are checked.
+`EVIDENCE.csv` in the last three is written by hand; only its references are checked.
 `--check` writes nothing and fails if a file differs. The commits must have been fetched.
 """
 import csv, io, re, subprocess, sys
@@ -49,7 +50,16 @@ ROUNDS = {"cc-145": [
     (216, "b9bb758ad915089ed637a001f8998570425a8bf4", "bdb10a11", "fidelity-standard", "ROUTE-CLASSES.csv"),
     (217, "5f7c0d7fd99e0e4de2b454d637bec4073458fe12", "97022f7f", "cc-152-2", None),
     (218, "82052fb269d724a470529acdd0958349de5ba3de", "a9a6f42d", "star24", "ROUTE-CLASSES.csv"),
-    (219, "a276db9c4368be762678f9daf9acf24bc07f68b2", "c45241aa", None, None)]}       # the graph; the handover is a later commit
+    (219, "a276db9c4368be762678f9daf9acf24bc07f68b2", "c45241aa", None, None)],       # the graph; the handover is a later commit
+    "cc-190": [
+    (184, "838ead7e07cd17f0f067fa31135f29cc88d5083e", "a863a248", None, None),
+    (220, "a81bf113eefa220ceb87f29023506bce893177d1", "02d57f88", None, None),
+    (221, "dcffd413475576d9c8fb3d86e762d67aeb809b8a", "5f7c0d7f", "cc-177", None),
+    (222, "067d5eeda3fd50173443320d71cfe0e0fef2e88f", "b9bb758a", "fidelity-standard", "ROUTE-CLASSES.csv"),
+    (223, "7a30def545a5941f6b4b18c4bf69a98367851be2", "82052fb2", "cc-167", "ROUTE-CLASSES.csv"),
+    (224, "654e33c75b39741850a4c1c91edde2f72872e839", "7a30def5", "star25", "ROUTE-CLASSES.csv"),
+    (225, "cfd0e022a5d256dd599c542aa175c6b956bb4116", "0a7ae8af", None, None),
+    (226, "6c63e1fd6ad3da019e8fba4b919ebc3d40b5b1a5", "8242a2ad", "cc-189", None)]}       # below it: #209 and #221 joined
 # The columns of the approved standard, version 2.1. The last two are only in the table of ∗22; elsewhere the figures would be the same.
 APPROVED = ["number", "page", "basis", "local_class", "inherited_class", "inherits", "class_before", "standard", "tacit_steps", "exchanges",
             "discharged_by_definition", "emendations", "uncited", "lean_route", "lean_other_proof", "reason", "inherited_class_with_omitted", "inherits_with_omitted"]
@@ -127,7 +137,7 @@ def evidence(path):
 
 def main():
     bad = [b for d, prs in ROUNDS.items() for b in inventory(ROOT / "handover" / d, prs)]
-    for d in ("cc-170", "cc-170-2"):
+    for d in ("cc-170", "cc-170-2", "cc-190"):
         bad += evidence(ROOT / "handover" / d / "EVIDENCE.csv")
     if bad:
         sys.exit(f"differs from the commits: {'; '.join(bad)}")
