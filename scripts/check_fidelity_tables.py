@@ -76,6 +76,13 @@ def main():
     for f in ("STAR-14-ROUTES", "STAR-20-INVENTORY", "STAR-21-INVENTORY"):
         for r in table("cc-120", f + ".csv"):
             cited.setdefault(r["number"], numbers(r["printed_citations"]))
+    for r in table("fidelity-standard", "CONCORDANCE.csv"):
+        route = routes.get(r["number"])
+        if route and route["basis"] != "as in":
+            printed = numbers(re.sub(r"\([^()]*∗[^()]*\)", " ", r["printed_citation"]))
+            for m in printed:
+                if m not in cited[r["number"]]:
+                    bad.append(r["number"] + ": %s is cited on a printed line and not in ROUTE-CLASSES.csv" % m)
     for n, r in routes.items():
         c = r["local_class"]
         if c not in ORDER or r["standard"] not in VERSIONS:
@@ -119,7 +126,7 @@ def main():
         conditions = [r[c] for c in r if c.startswith("condition_")]
         if n not in routes or not all(v.strip() for v in r.values()) or r["lean_lemma"] not in code or r["lean_one_variable"] not in code:
             bad.append(n + ": an unnumbered analogue with an empty field, or without its route or Lean theorem")
-        if len(conditions) != 5 or not all(c.startswith("met") for c in conditions) or not r["analogue_of"].startswith("∗10·"):
+        if len(conditions) != 6 or not r["condition_3_at_this_use"] or not all(c.startswith("met") for c in conditions) or not r["analogue_of"].startswith("∗10·"):
             bad.append(n + ": an unnumbered analogue that does not meet the five conditions of T5")
         if "p. 161" not in r["authority"] or "(use)" not in r["authority"]:
             bad.append(n + ": an unnumbered analogue without both passages")

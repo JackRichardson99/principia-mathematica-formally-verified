@@ -188,14 +188,17 @@ The laws of ∗4 for ∨ and for the product of propositions are T1, as before.
 **T5.** Where PM direct an analogy, and the model cites a proposition of ∗10 of which ∗11 has no counterpart, its form for two variables may be used if all five conditions are met. The route is at best EXACT-ANALOGUE.
 
 - **Two passages are needed.** One is for the form: "All the propositions of ∗10 have analogues which hold for two or more variables" (p. 161). The other directs the analogy at that place: p. 226 for ∗23, p. 212 for ∗21. Page 161 alone does not make T5 apply.
-- **How the conditions are read.** (1) The model's own line or bracket cites the number. (2) (x, y) stands for x throughout, in the order of ∗11·01, and nothing else changes. (3) and (4) The form is stated by itself in Lean, with its quantifiers written out, and proved with no axiom of comprehension or reducibility. (5) If the route draws more from it
+- **How the conditions are read.** (1) The model's own line or bracket cites the number. (2) (x, y) stands for x throughout, in the order of ∗11·01, and nothing else changes. (3) and (4) The form is stated by itself in Lean, with its quantifiers written out, and proved with no axiom of comprehension or reducibility. That proves the schema and not its use: **(3) must be checked again for what the route puts into it** (below). (5) If the route draws more from it
   than it says, the further step is recorded and must be allowed on its own account.
+- **The instantiation is checked at each use** (clarified on 29 December 2026, after Codex's review). A well-typed schema does not show that a particular substitution meets its side conditions. For each use the register says what the route puts for each function, and that these are functions of (x, y) at the types of the schema, that x and y are bound where the schema binds them,
+  and that no variable of what is put in is caught by them or by a prefix of the route. The Lean proof of the route has to make that same substitution.
+- **Two variables only.** For three or more, this section must first be extended, with the order of all the binders. The notice on p. 157 (`../omissions/NOTICES.csv`), that ∗11 can be extended "to any finite number of variables", bears on it and does not settle it.
 - **It is recorded** in `UNNUMBERED-ANALOGUES.csv`, a row for each use, and in the column "tacit_steps" as "T5 ∗10·N for (x, y)". The Lean names begin with "xy". They are ours, and no number of ∗11 is given.
 - **What it does not do.** Where the model itself leaves the proposition of ∗10 out, the route stays as the model is: ∗23·48 and ∗23·49 stay PARTIAL. It does not touch the commutative and associative laws, ∗13·16 or ∗11·55, which are not forms of ∗10 for more variables.
 
-### 4.7 A correction by the authors (provisional)
+### 4.7 A correction by the authors
 
-29 December 2026. Jack asked the project's coordinator, another Claude, to settle the open decisions. This is its choice, provisional until Codex has checked it.
+29 December 2026. Jack asked the project's coordinator, another Claude, to settle the open decisions. This was its choice, provisional until Codex had checked it. Codex accepted it in its review of the same day.
 
 - RECONSTRUCTED is for a route where something printed "had to be emended or supplied by us" (version 1, §2). **Where PM themselves correct a statement in a printed list of errata, that correction alone does not lower the class.** The route is marked "author-corrected" in the column "emendations", with the list, and classed on its other grounds.
 - Our own emendations still lower it, also where they are well supported. So ∗23·84 and ∗23·85 stay RECONSTRUCTED.
@@ -262,7 +265,7 @@ tacit_steps, exchanges, discharged_by_definition, emendations, uncited, lean_rou
 | 2.2 | 26 December 2026 | T3.1 (§4.3), by Jack, relaying Codex. It answers the question that 2.1 had left open. The list T3-1.0 is as it was, and a class given under 2.1 stands under 2.2 |
 | 2.3 | 29 December 2026 | T5 (§4.6), by Jack, relaying Codex, on five conditions. It amends §4.5 (3) and nothing else, so a class given under 2.2 stands under 2.3 unless it turned on a missing counterpart in ∗11 |
 
-**Under 2.3, provisional:** 29 December 2026, a correction by the authors themselves (§4.7).
+**Under 2.3, without a new version:** 29 December 2026, a correction by the authors themselves (§4.7), provisional at first and then accepted by Codex; and the clarification of T5 (3), that the instantiation is checked at each use (§4.6).
 
 **Decisions under 2.2, without a new version:** 26 December 2026, ∗13·16 and ∗11·55 stay substantive (§4.4).
 28 December 2026, by Jack, relaying Codex: the reach of p. 221, commutative and associative laws, transfer by analogy, ∗14·3, the readings of ∗20·53 ·54 and ∗21·53 ·54 (§4.5), and definitions by proved equivalence (§5.1).

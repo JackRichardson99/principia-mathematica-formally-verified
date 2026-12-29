@@ -230,7 +230,7 @@ In ∗23 five routes go back to EXACT-ANALOGUE (`../cc-167/ROUTES.md` §9, on `c
 
 ## 12. E1 and the authors' own correction
 
-29 December 2026, a choice of the project's coordinator at Jack's request, provisional until Codex has checked it: **E1 is kept, and recorded as departing from the authors' own errata.** ∗14·111 stays PARTIAL.
+29 December 2026, a choice of the project's coordinator at Jack's request, provisional until Codex had checked it, and accepted in its review of the same day (§13): **E1 is kept, and recorded as departing from the authors' own errata.** ∗14·111 stays PARTIAL.
 
 | Last line of the demonstration, p. 184 | after φ | after ψ |
 |---|---|---|
@@ -240,3 +240,19 @@ In ∗23 five routes go back to EXACT-ANALOGUE (`../cc-167/ROUTES.md` §9, on `c
 | the proposition itself, and the line before | b | c |
 
 The matrix is f(b, c), with b belonging to φ and c to ψ. The authors' correction exchanges the two; E1 agrees with the proposition. ∗14·112, "as in ∗14·111", carries E1, which is ours, and stays RECONSTRUCTED.
+
+## 13. After Codex's review of the CC-190 package
+
+29 December 2026. Codex read the records and selected Lean proofs of PR #227 and what it rests on, and wrote that it did not open the printed pages or run Lean. We reproduced each finding below before changing anything. **No local or inherited class changes, and no count.**
+
+| Finding | Reproduced? | Done |
+|---|---|---|
+| T5 (3): a proved schema does not show that a substitution meets the side conditions | yes; the register spoke of the schema only | `STANDARD.md` §4.6; new column "condition_3_at_this_use" in `UNNUMBERED-ANALOGUES.csv` |
+| ∗20·81 RECONSTRUCTED, ∗20·631 PARTIAL: keep both (§9, question 4) | yes: `p20_81_3` and `p20_81_lines` use the equality of types that `p20_81_type` proves; `g_631` puts typing evidence together again and uses no citation | the question is closed |
+| ∗20·631: the citations should include ∗20·01 and ∗10·121 | yes, p. 207 read again | corrected, and marked as references in prose |
+| "30 notices" is out of date | yes, once, in `CLAUDE-HANDOVER.md` | 35 |
+
+Codex also accepted what had been provisional: E1 at ∗14·111 (§12), the rule on the authors' corrections (`STANDARD.md` §4.7), and the use of T5 through p. 212 for ∗21·13 and ∗21·14. That use was ours: the ruling as relayed named pp. 161 and 226.
+
+**Two more of the same kind, found by comparing all of `CONCORDANCE.csv` with `ROUTE-CLASSES.csv`.** ∗20·632 lacked ∗10·122, which PM name in prose (p. 207). ∗14·27 lacked ∗10·23 and ∗14·11, which PM cite before "Prop" (p. 192). Neither changes a class: ∗14·11 is EXACT and rests on no other route.
+`scripts/check_fidelity_tables.py` now compares the two tables. It leaves out routes "as in" another, whose lines are the model's, and definitions that PM put in round brackets, which come under T2.
