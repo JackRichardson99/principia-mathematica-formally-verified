@@ -9,7 +9,7 @@ Experimental, AI-drafted, pending review by Codex. No earlier calculus is change
 `prac_not_fl`: and `Fl`, which was known to be sufficient, is not necessary.
 `no_least_all` : the result `no_least` without the condition that the functions contain their variable.
 `own_two`    : in a theorem of `Own n` at most two ∃ have n further ∃ one inside the other in their scope.
-`own_three`  : so ∗1·5 and ∗1·6 with n+1 apparent variables in each of the three letters are not all at stage n, for any n. They are at stage n+1.
+`own_three`  : so for every n the instance p = q = r = `tower n` of ∗1·5 and of ∗1·6, n+1 variables in each letter, is not at stage n but at n+1. A family, not every p.
 -/
 namespace M2.SectionB.Hist
 open T F Q Scope921 XScope GenX GenC GenP Quant S10E Star10 TRules G911X S11B S11 Multi
@@ -375,7 +375,7 @@ theorem tower_spec (n : Nat) : Fine Obs.ctxO (tower n) ∧ GenX.qc (tower n) = n
   have z : hi n (nest n) = (0, 0) := hi_low (Nat.le_trans (dep_qc _) (Nat.le_of_eq a))
   show (hi n (inner (ex (nest n)))).1 = 1
   rw [e]; simp only [hi, z, c, Nat.le_refl, ite_true]
-/-- **Three letters with n+1 apparent variables each take the next stage**, for every n: ∗1·5 and ∗1·6 at p = q = r = `tower n` are not at stage n, but at stage n+1. -/
+/-- **Some instances with n+1 apparent variables in each of three letters take the next stage**, for every n: ∗1·5 and ∗1·6 at p = q = r = `tower n` are not at stage n, but at stage n+1. -/
 theorem own_three (n : Nat) : let p := tower n
     (¬ Own n Obs.ctxO (disj p (disj p p) ⇒ disj p (disj p p)) ∧ ¬ Own n Obs.ctxO ((p ⇒ p) ⇒ disj p p ⇒ disj p p)) ∧
     Own (n + 1) Obs.ctxO (disj p (disj p p) ⇒ disj p (disj p p)) ∧ Own (n + 1) Obs.ctxO ((p ⇒ p) ⇒ disj p p ⇒ disj p p) := by
