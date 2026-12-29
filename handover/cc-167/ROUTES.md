@@ -1,7 +1,7 @@
 # ∗23: results and routes (CC-159 to CC-167)
 
 26 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** **Amended twice:** on 28 December 2026 five routes of §3 became PARTIAL (§8), and on 29 December they went back to EXACT-ANALOGUE (§9). On the same day ∗23·81 and ∗23·74 changed (§10). **The present figures are in §10:** 61 EXACT-ANALOGUE, 2 RECONSTRUCTED, 9 PARTIAL. Those of §§1 to 9 are kept as they were given. Base: `claude/star22-audit-cc142` (PR #201), which is unchanged.
+**Nothing here has been independently verified.** **Amended twice:** on 28 December 2026 five routes of §3 became PARTIAL (§8), and on 29 December they went back to EXACT-ANALOGUE (§9). On the same day ∗23·81 and ∗23·74 changed (§10), and Codex reviewed the records (§11). **The present figures are in §10:** 61 EXACT-ANALOGUE, 2 RECONSTRUCTED, 9 PARTIAL. Those of §§1 to 9 are kept as they were given. Base: `claude/star22-audit-cc142` (PR #201), which is unchanged.
 
 ## 1. Results
 
@@ -146,9 +146,9 @@ They are T5, version 2.3 of the standard (`STANDARD.md` §4.6, on `claude/standa
 
 **New Lean:** `Research/M3/Analogues23.lean`, ten theorems.
 
-## 10. Choices of 29 December 2026, provisional until Codex has checked them
+## 10. Choices of 29 December 2026, provisional at first, then accepted by Codex
 
-Jack asked the project's coordinator, another Claude, to settle the open decisions. These are its choices and not Jack's or Codex's own words. Each can be undone: "class_before" has the class that it replaces. The last item is a finding of ours.
+Jack asked the project's coordinator, another Claude, to settle the open decisions. These are its choices and not Jack's or Codex's own words. Codex accepted them in its review of the same day (§11). Each can be undone: "class_before" has the class that it replaces. The last item is a finding of ours.
 
 - **∗23·81: RECONSTRUCTED → EXACT-ANALOGUE, author-corrected.** The page has "∸R ⋐ ∸S", which is false. The "Additional errata to Volume I" in Volume II (1912) say: 'p. 228, in ∗23·81, for "∸R ⋐ ∸S" read "∸S ⋐ ∸R"'. A correction by the authors does not of itself lower the class (`STANDARD.md` §4.7).
   On its other grounds the route is as ∗22·81, which is EXACT on references alone. The printed form and its refutation stay on record.
@@ -164,3 +164,11 @@ Jack asked the project's coordinator, another Claude, to settle the open decisio
 | PARTIAL | 8 | **9** |
 
 Of the 61, **33** inherit PARTIAL by the printed citations and 28 do not; with the references that PM say they leave out in ∗22 it is **55** and 6. No other route cites ∗23·74 or ∗23·81.
+
+## 11. After Codex's review of the CC-190 package
+
+29 December 2026. Codex read the records and selected Lean proofs; it wrote that it did not open the printed pages or run Lean. We reproduced each finding before changing anything. **No class and no count of §10 changes.**
+
+- **Accepted by Codex:** the five routes of §9 on each of the five conditions, and the choices of §10, with ∗23·74.
+- **T5 (3), the instantiation.** That a schema is well typed does not show that what a route puts into it meets the conditions. `UNNUMBERED-ANALOGUES.csv` now says for each route what is put for each function, in the column "condition_3_at_this_use". All five meet the condition. The standard says so in §4.6.
+- **T3-01 at ∗23·45 ·551 ·59.** The side that does not change is ∗4·2 with ∗11·11, `sm_refl` in the models. It was not in `TACIT-STEPS.csv`; it is now, there and for ∗22·45 ·551 ·59. Uncited quantifier steps: 30, for the 27 of §9.
