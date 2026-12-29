@@ -183,7 +183,7 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
         rest = [r[0] for r in unaudited if not (r[2] or r[5])]
         out += ["", "No EXACT route goes back to: " + (", ".join(rest) or "none") + ".", ""]
     else:
-        out += ["Every proposition of ∗14 and ∗20 to ∗24 that has a Lean route, or stands behind one, has been audited. ∗1 to ∗13 have not been, and nothing here clears them.", ""]
+        out += ["Every proposition of ∗14 and ∗20 to ∗25 that has a Lean route, or stands behind one, has been audited. ∗1 to ∗13 have not been, and nothing here clears them.", ""]
     if unsettled:
         out += [f"UNRESOLVED: {', '.join(star(m) for m in sorted(unsettled, key=order))}. The text does not settle the class, so it counts neither as PARTIAL nor as cleared. No route that has a class goes back to it.", ""]
     heads = (["rank", "number", "page", "basis", "why_partial", "partial_behind_it", "cited_directly_by", "behind_exact", "behind_exact_on_lines", "behind_exact_on_references", "behind_any", "exact_freed_alone",

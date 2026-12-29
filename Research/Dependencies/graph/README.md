@@ -1,8 +1,8 @@
 # Cross-section dependency graph (CC-143)
 
 27 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** Covers the formalized material through ∗24, the existence of classes:
-all propositions of ∗22 (72, PR #198), ∗23 (72, PR #211) and ∗24 (70, PR #218) have Lean results.
+**Nothing here has been independently verified.** Covers the formalized material through ∗25, the existence of relations:
+all propositions of ∗22 (72, PR #198), ∗23 (72, PR #211), ∗24 (70, PR #218) and ∗25 (70, PR #224) have Lean results.
 
 `GRAPH.md` gives the figures. This file says what they mean.
 
@@ -20,26 +20,26 @@ uses, states or cannot do without, by the compiled files. **Experimental** ones 
 | `assumption` | the *statement* of a result for n mentions a reconstruction assumption (`handover/cc-120/ASSUMPTION-REGISTER.csv`) or states a premiss | the compiled statement, definitions written out |
 | `extension` | a result for n is stated for a calculus, or with an assumption, that goes beyond the text | the same, with the table `CALCULI` in `build_graph.py` |
 | `strength` | n is not derivable in the calculus with ∗9·1 at elementary functions only, for elementary letters; the target says what ∗9·1 would have to allow. ∗9 to ∗11 only | `cc-135/STAR-9-10-11-DEPENDENCIES.csv`, checked against the statement of the Lean theorem it names |
-| `instance` | the printed proof of n applies ∗9·1 or ∗9·11 here, itself or through the theorem in `through`, to a function of the kind in `how`. ∗9 to ∗11 only | the inventory of PR #212, `cc-151/STAR-9-1-USES.csv`: a reading |
+| `instance` | the printed proof of n applies ∗9·1 or ∗9·11 here, itself or through the theorem in `through`, to a function of the kind in `how`. ∗9 to ∗11 only | the inventory of PR #212 as corrected in PR #221, `cc-177/STAR-9-1-USES-CORRECTED.csv`: a reading |
 
 `citation-status.csv` sets `printed` and `lean` side by side. That is a comparison, not a further layer.
 
-**Classes: `fidelity.csv`.** One row for each of the 364 routes that have been audited one by one under the standard that Jack approved
+**Classes: `fidelity.csv`.** One row for each of the 434 routes that have been audited one by one under the standard that Jack approved
 with amendments (`handover/fidelity-standard/STANDARD.md`, version 2.2; the table of ∗22 was written under 2.1, and a class given under 2.1 stands under 2.2). The class is *local*: it is about the route's own demonstration, and `basis` says whether it was
 compared by lines, by references or as an analogue. What the route inherits stands in columns of its own and never replaces it:
 
 - `inherited_class`: the weakest local class that the printed citations go back to, as the audit gives it; "none" if nothing behind the route has a class.
-- `inherited_class_with_omitted`: the same with the references that PM say they leave out. It differs in ∗22, ∗23 and ∗24 only.
+- `inherited_class_with_omitted`: the same with the references that PM say they leave out. It differs in ∗22 to ∗25 only.
   **Both figures are to be quoted, each with its scope: `INHERITED-FIGURES.md`** (CC-171).
 - `computed_inherited`, `computed_with_omitted`: both again, from `printed-citations.csv`. `decided_by` names the routes that decide.
 - `behind_it_without_a_class`: numbers of ∗14 and later behind the route that have no class. They count for nothing in the class, so they are named.
-  None is left: every proposition from ∗14 to ∗24 (PM have no ∗15 to ∗19) has been audited. ∗1 to ∗13 have no classes; `earlier_sections_behind_it` counts them.
+  None is left: every proposition from ∗14 to ∗25 (PM have no ∗15 to ∗19) has been audited. ∗1 to ∗13 have no classes; `earlier_sections_behind_it` counts them.
 - One class is UNRESOLVED, that of ∗14·3: the text does not settle it. It counts neither as PARTIAL nor as cleared. If a classed route ever goes back to it, `build_graph.py` stops.
 
 Audit and index differ at three numbers, and at two more in ∗23. At ∗20·631 the audit follows ∗20·151, which PM name in the sentence and not as a citation. At ∗22·391 and ·392 PM print
 "similar proof", and only the audit takes ∗22·39 for its model. None of these touches a local class. A fourth, ∗21·633, was a slip of the audit that PR #213 corrects.
 
-**What a repair would change: `IMPACT.md`,** with `impact-partial.csv` (the 72 PARTIAL routes, ranked), `impact-routes.csv` (what stands behind each of the 364) and
+**What a repair would change: `IMPACT.md`,** with `impact-partial.csv` (the 72 PARTIAL routes, ranked), `impact-routes.csv` (what stands behind each of the 434) and
 `impact-unaudited.csv`. Three rules hold there. A route is freed only when every PARTIAL route behind it is repaired; so overlaps are never counted twice. An unaudited number is
 never taken as cleared, and is never added to the PARTIAL ones: `standing` says which of the two stands behind a route. EXACT routes compared on printed lines and EXACT routes that
 have references alone are counted apart. The page also counts by omission: which uncited reference is behind the inherited PARTIAL classes. The figures there agree with the inherited classes of the audits at every route.
@@ -55,6 +55,10 @@ one is false. At ∗23·391 and ·392 audit and index differ as they do at their
 
 **∗24.** The audit computed what its routes inherit from the graph of PR #214 and its own citations. The graph, computed again from the transcription, agrees at all 70. The transcription has two slips there: ∗24·42 cites
 ∗24·411 where the page has ∗24·41 (the page is followed too), and ∗24·51 is headed "∗24∗51".
+
+**∗25 has no printed reference either.** "Proofs will not be given, as they proceed precisely as in ∗24" (p. 241). It is treated as ∗23 is, with ∗24 for its model. What takes the place of each
+citation is in `star25/SUBSTITUTIONS.csv` of PR #224. ∗25·37 and ∗25·412 are proved as PM correct them in the errata of 1912; as printed they are false. The audit computed what its
+routes inherit from this graph and its own citations, and the graph computes it again.
 
 **Second proofs.** Where PM add another proof to an entry, its references are "second demonstration" and do not count for what the route inherits. Until PR #214 those of ∗14·131 (p. 187, "may also be proved as follows") were
 counted with the first proof. It had no class then, so no figure was wrong; the first proof goes back to nothing PARTIAL.
@@ -80,12 +84,12 @@ names the number all the same, the status says that too.
 
 1. "Not used under its number" does not mean that the step is missing or that the route is wrong. The Lean proof may
    prove the step again in an unnumbered lemma. It marks a place to look at. Whether a route follows PM is a
-   judgement. The classes of CC-126 (`class_cc126`, the local class) cover 364 routes: the 25 of PR #189, the
-   102 that PR #186 called exact, the 72 of ∗22, the 72 of ∗23, the 70 of ∗24, ∗14·111 and ∗20·6 (PR #213), and 21 others of ∗14, ∗20 and ∗21 (PR #216). The other words, in `route_older_wording`, are older and looser and are
+   judgement. The classes of CC-126 (`class_cc126`, the local class) cover 434 routes: the 25 of PR #189, the
+   102 that PR #186 called exact, the 72 of ∗22, the 72 of ∗23, the 70 of ∗24, the 70 of ∗25, ∗14·111 and ∗20·6 (PR #213), and 21 others of ∗14, ∗20 and ∗21 (PR #216). The other words, in `route_older_wording`, are older and looser and are
    not classes. Where the audit of PR #200 proved a route again as printed, the new proof is the "printed route" and the
    older one is only a "proof".
 2. A number used by Lean need not be *needed*. For necessity see `handover/cc-120/MINIMAL-DEPENDENCIES.csv`.
-3. M2 (∗9 to ∗11) and M3 (∗12 to ∗24) are separate object languages. A theorem of one is not a premiss in the other,
+3. M2 (∗9 to ∗11) and M3 (∗12 to ∗25) are separate object languages. A theorem of one is not a premiss in the other,
    so where ∗14 cites ∗10·35 there can be no Lean edge, and the status says so.
 4. M3 takes detachment and ∗1·2 to ∗1·6 as rules, and tautologies are proved in one step. A cited proposition of ∗2 to ∗5
    then has no trace: "propositional step, not under its number".
@@ -95,7 +99,9 @@ names the number all the same, the status says that too.
    elementary, p. 136 introduces ∗9·1 as the passage from elementary to first-order propositions, and line (3) of ∗9·21, p. 139, goes beyond both.
    So `Hist` is called the elementary-restriction reconstruction, and not the historical calculus. `Prac` is a separate reconstruction of the practice that PM's printed proofs show.
    How the calculi compare in strength is not in the graph: see `handover/cc-155/COMPARISON.md` of PR #209.
-6. The transcription is Project Gutenberg no. 78050, not page images. A family name such as *Transp* is kept as a
+6. The transcription is Project Gutenberg no. 78050, not page images. It has PM's own errata of all three volumes worked in, without a mark. In ∗1 to ∗25 this
+   touches two citations: ∗5·11 cites ∗2·5 and ∗5·12 cites ∗2·51, where the page of 1910 has ∗2·51 and ∗2·52 according to the errata. These edges say so in `note` (PR #225, §8).
+   A family name such as *Transp* is kept as a
    name, with its members beside it; PM do not say which is meant. "Comment" takes in remarks on later sections.
 7. The premisses are those listed in `PREMISSES` and the register. A condition of another kind, such as a typing
    condition, is not an edge.
@@ -107,7 +113,7 @@ names the number all the same, the status says that too.
 | `sources.json` | the commits put together; no branch is merged or changed |
 | `assemble.py` | lays them over one another in a scratch directory, compiles, extracts |
 | `ExtractDeps.lean` | reads types and proof terms from the compiled modules |
-| `printed_citations.py`, `printed-citations.csv` | index of the printed citations of ∗1 to ∗14 and ∗20 to ∗24 |
+| `printed_citations.py`, `printed-citations.csv` | index of the printed citations of ∗1 to ∗14 and ∗20 to ∗25 |
 | `build_graph.py` | builds the tables below, and runs the checks of §5 |
 | `nodes.csv`, `edges.csv`, `declarations.csv`, `citation-status.csv` | the graph |
 | `fidelity.csv` | local and inherited class of each audited route |

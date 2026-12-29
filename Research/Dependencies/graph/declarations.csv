@@ -1578,3 +1578,92 @@ number,declaration,module,role,kind,calculi,axioms,proof_stops_at,uses_numbers
 ∗24·62,M3.f24_62,Research.M3.Star24Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·01 ∗21·08 ∗21·081 ∗22·02 ∗22·03 ∗22·04 ∗24·01 ∗24·02 ∗24·03 ∗24·104 ∗24·105
 ∗24·62,M3.p24_62,Research.M3.Star24,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·31 ∗20·43 ∗21·01 ∗21·08 ∗21·081 ∗21·31 ∗21·43 ∗22·02 ∗22·33 ∗24·01 ∗24·02 ∗24·03 ∗24·23 ∗24·51
 ∗24·63,M3.p24_63,Research.M3.Star24,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·1 ∗9·12 ∗9·13 ∗10·01 ∗10·1 ∗10·11 ∗10·12 ∗10·24 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗20·08 ∗20·081 ∗20·1 ∗20·13 ∗20·14 ∗20·15 ∗20·18 ∗20·3 ∗20·31 ∗21·01 ∗21·08 ∗21·081 ∗21·082 ∗21·083 ∗21·1 ∗21·15 ∗21·18 ∗24·01 ∗24·02 ∗24·03 ∗24·54
+∗25·01,M3.star25_01,Research.M3.Star25,definition,theorem,,Quot.sound propext,,∗24·01
+∗25·02,M3.star25_02,Research.M3.Star25,definition,theorem,,Quot.sound propext,,∗24·02
+∗25·03,M3.star25_03,Research.M3.Star25,definition,theorem,,none,,∗24·03
+∗25·1,M3.p25_1,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·1
+∗25·101,M3.p25_101,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·101
+∗25·102,M3.f25_102,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·102
+∗25·102,M3.p25_102,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·102
+∗25·103,M3.f25_103,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·103
+∗25·103,M3.p25_103,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·103
+∗25·104,M3.p25_104,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·104
+∗25·105,M3.p25_105,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·105
+∗25·11,M3.p25_11,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·11
+∗25·12,M3.p25_12,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·12
+∗25·13,M3.p25_13,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·13
+∗25·14,M3.f25_14,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·14
+∗25·14,M3.p25_14,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·14
+∗25·141,M3.f25_141,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·141
+∗25·141,M3.p25_141,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·141
+∗25·15,M3.p25_15,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·15
+∗25·17,M3.f25_17,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·17
+∗25·17,M3.p25_17,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·17
+∗25·21,M3.p25_21,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·21
+∗25·22,M3.p25_22,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·22
+∗25·23,M3.p25_23,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·23
+∗25·24,M3.p25_24,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·24
+∗25·26,M3.p25_26,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·26
+∗25·27,M3.p25_27,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·27
+∗25·3,M3.p25_3,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·3
+∗25·31,M3.p25_31,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·31
+∗25·311,M3.p25_311,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·311
+∗25·312,M3.p25_312,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·312
+∗25·313,M3.p25_313,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗13·01 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·01 ∗21·08 ∗21·081 ∗22·02 ∗22·04 ∗22·621 ∗24·02 ∗24·311
+∗25·32,M3.p25_32,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·32
+∗25·33,M3.f25_33,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·33
+∗25·33,M3.p25_33,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·33
+∗25·34,M3.f25_34,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·34
+∗25·34,M3.p25_34,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·34
+∗25·35,M3.p25_35,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·35
+∗25·36,M3.p25_36,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·36
+∗25·37,M3.p25_37,Research.M3.Star25,printed route,theorem,M3.HTrace M3.QTrace,Classical.choice Quot.sound propext,completeness transfer,∗1·1 ∗1·11 ∗1·2 ∗1·3 ∗1·4 ∗1·5 ∗1·6 ∗9·12 ∗9·13 ∗10·1 ∗10·11 ∗10·12 ∗13·01 ∗13·21 ∗14·01 ∗14·02 ∗14·03 ∗14·04 ∗20·01 ∗21·01 ∗21·08 ∗21·081 ∗22·02 ∗22·33 ∗24·02 ∗24·15
+∗25·38,M3.f25_38,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·38
+∗25·38,M3.p25_38,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·38
+∗25·39,M3.p25_39,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·39
+∗25·4,M3.p25_4,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·4
+∗25·401,M3.p25_401,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·401
+∗25·402,M3.p25_402,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·402
+∗25·41,M3.p25_41,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·41
+∗25·411,M3.p25_411,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·411
+∗25·412,M3.f25_412,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·412
+∗25·412,M3.p25_412,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·412
+∗25·42,M3.f25_42,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·42
+∗25·42,M3.p25_42,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·42
+∗25·43,M3.p25_43,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·43
+∗25·431,M3.p25_431,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·431
+∗25·432,M3.p25_432,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·432
+∗25·44,M3.p25_44,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·44
+∗25·45,M3.p25_45,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·45
+∗25·46,M3.f25_46,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·46
+∗25·46,M3.p25_46,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·46
+∗25·47,M3.p25_47,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·47
+∗25·48,M3.p25_48,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·48
+∗25·481,M3.p25_481,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·481
+∗25·482,M3.p25_482,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·482
+∗25·49,M3.f25_49,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·49
+∗25·49,M3.p25_49,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·49
+∗25·491,M3.p25_491,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·491
+∗25·492,M3.p25_492,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·492
+∗25·493,M3.p25_493,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·493
+∗25·494,M3.p25_494,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·494
+∗25·495,M3.f25_495,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·495
+∗25·495,M3.p25_495,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·495
+∗25·5,M3.p25_5,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·5
+∗25·51,M3.p25_51,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·51
+∗25·52,M3.p25_52,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·52
+∗25·53,M3.p25_53,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·53
+∗25·54,M3.p25_54,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·54
+∗25·55,M3.p25_55,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·55
+∗25·56,M3.p25_56,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·56
+∗25·561,M3.p25_561,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·561
+∗25·57,M3.f25_57,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·57
+∗25·57,M3.p25_57,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·57
+∗25·571,M3.f25_571,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·571
+∗25·571,M3.p25_571,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·571
+∗25·58,M3.p25_58,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·58
+∗25·6,M3.p25_6,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·6
+∗25·61,M3.p25_61,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·61
+∗25·62,M3.f25_62,Research.M3.Star25Premisses,proof,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·62
+∗25·62,M3.p25_62,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·62
+∗25·63,M3.p25_63,Research.M3.Star25,printed route,theorem,M3.QTrace,Classical.choice Quot.sound propext,,∗24·63

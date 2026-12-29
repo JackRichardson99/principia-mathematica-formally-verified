@@ -7,7 +7,7 @@ Give both figures, each with its scope. (Decision of Jack and Codex, 28 December
 |  | Printed citations | Expanded graph |
 |---|---|---|
 | **EXACT routes that inherit PARTIAL** | **114 of 193** | **137 of 193** |
-| What is followed | the numbers that PM cite in the first demonstration or the definition, all the way back; also "proof as in", and for ∗23 the proposition of ∗22 with the same number (p. 226) | the same, and the references that PM announce they will leave out, where an audit found one left out |
+| What is followed | the numbers that PM cite in the first demonstration or the definition, all the way back; also "proof as in", and for ∗23 the proposition of ∗22 with the same number (p. 226), for ∗25 that of ∗24 (p. 241) | the same, and the references that PM announce they will leave out, where an audit found one left out |
 | What it says | a chain of references that PM print leads from the route to one that is PARTIAL | a chain of references that PM print, or that they announce they will omit, does so |
 | Column of `fidelity.csv` | `inherited_class` | `inherited_class_with_omitted` |
 
@@ -31,6 +31,7 @@ Give both figures, each with its scope. (Decision of Jack and Codex, 28 December
 | ∗22 | 58 | 30 | 52 | 22 |
 | ∗23 | 0 | 0 | 0 |  |
 | ∗24 | 46 | 41 | 42 | 1 |
+| ∗25 | 0 | 0 | 0 |  |
 | **all** | 193 | 114 | 137 | 23 |
 
 | Compared on | EXACT | Printed citations | Expanded graph |
@@ -42,7 +43,7 @@ Give both figures, each with its scope. (Decision of Jack and Codex, 28 December
 
 ∗22·551 ∗22·56 ∗22·57 ∗22·58 ∗22·61 ∗22·63 ∗22·65 ∗22·66 ∗22·7 ∗22·72 ∗22·73 ∗22·8 ∗22·81 ∗22·811 ∗22·82 ∗22·83 ∗22·831 ∗22·86 ∗22·87 ∗22·88 ∗22·89 ∗22·9 ∗24·17
 
-The references that PM announce they will omit are of two kinds: the four that p. 221 names (∗22·33 ·34 ·35 and ∗20·43; for ∗23 their counterparts), and propositions of ∗10 under the notices of ∗22.
+The references that PM announce they will omit are of two kinds: the four that p. 221 names (∗22·33 ·34 ·35 and ∗20·43; for ∗23 and ∗25 their counterparts), and propositions of ∗10 under the notices of ∗22.
 The four alone give 137 of 193. The rest change nothing, since ∗10 has no classes.
 
 ## What neither figure counts

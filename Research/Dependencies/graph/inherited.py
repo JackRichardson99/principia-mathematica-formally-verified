@@ -7,7 +7,7 @@ from collections import Counter
 
 # "References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted" (p. 221, after ∗22·52)
 P221 = {"20.43", "22.33", "22.34", "22.35"}
-# The same four carried over to relations, by the general analogy of p. 226
+# The same four carried over to relations, by the general analogies of p. 226 (∗23) and p. 241 (∗25)
 P221_REL = {"21.43", "23.33", "23.34", "23.35"}
 
 
@@ -44,7 +44,7 @@ def page(judged, follow, omitted, read, order, star):
            "Give both figures, each with its scope. (Decision of Jack and Codex, 28 December 2026, CC-171.)", "",
            row(["", "Printed citations", "Expanded graph"]), "|---|---|---|",
            row(["**EXACT routes that inherit PARTIAL**", f"**{say(a)}**", f"**{say(b)}**"]),
-           row(["What is followed", "the numbers that PM cite in the first demonstration or the definition, all the way back; also \"proof as in\", and for ∗23 the proposition of ∗22 with the same number (p. 226)",
+           row(["What is followed", "the numbers that PM cite in the first demonstration or the definition, all the way back; also \"proof as in\", and for ∗23 the proposition of ∗22 with the same number (p. 226), for ∗25 that of ∗24 (p. 241)",
                 "the same, and the references that PM announce they will leave out, where an audit found one left out"]),
            row(["What it says", "a chain of references that PM print leads from the route to one that is PARTIAL", "a chain of references that PM print, or that they announce they will omit, does so"]),
            row(["Column of `fidelity.csv`", "`inherited_class`", "`inherited_class_with_omitted`"]), "",
@@ -65,7 +65,7 @@ def page(judged, follow, omitted, read, order, star):
             row(["Compared on", "EXACT", "Printed citations", "Expanded graph"]), "|---|---|---|---|"]
     out += [row([w, *(sum(judged[n]["basis"] == k for n in s) for s in (exact, a, b))]) for w, k in (("printed lines", "lines"), ("references alone", "references"))]
     out += ["", f"## The {len(b - a)} routes that make the difference", "", " ".join(star(n) for n in sorted(b - a, key=order)), "",
-            "The references that PM announce they will omit are of two kinds: the four that p. 221 names (∗22·33 ·34 ·35 and ∗20·43; for ∗23 their counterparts), and propositions of ∗10 under the notices of ∗22.",
+            "The references that PM announce they will omit are of two kinds: the four that p. 221 names (∗22·33 ·34 ·35 and ∗20·43; for ∗23 and ∗25 their counterparts), and propositions of ∗10 under the notices of ∗22.",
             f"The four alone give {say(named)}." + (" The rest change nothing, since ∗10 has no classes." if named == b else ""), "",
             "## What neither figure counts", "",
             "Steps that PM neither cite nor announce as omitted: the tacit steps of the approved standard (T3), and references that an audit found missing. They are in the layer `reading`.",

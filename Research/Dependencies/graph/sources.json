@@ -57,7 +57,7 @@
       "what": "PR #212 on #203, the calculus of the printed practice in ∗9 (CC-151 to CC-154, CC-156, CC-157)"
     },
     {
-      "commit": "dbc7b3ae184af4d3f5b02a8ab66f64ec97760a0d",
+      "commit": "dcffd413475576d9c8fb3d86e762d67aeb809b8a",
       "what": "PR #221 on #217 on #212: no least calculus for the four propositions, the count of p. 135 (CC-152, CC-156, second round), and limits of strength (CC-177, CC-189)"
     },
     {
@@ -79,6 +79,10 @@
     {
       "commit": "7a30def545a5941f6b4b18c4bf69a98367851be2",
       "what": "PR #223 on #218 on #211: ∗24, the universal class, the null-class and the existence of classes; ∗23 and ∗24 after the decisions of 28 December 2026 (CC-178, CC-179)"
+    },
+    {
+      "commit": "654e33c75b39741850a4c1c91edde2f72872e839",
+      "what": "PR #224 on #223, ∗25, the universal relation, the null relation and the existence of relations (CC-181 to CC-184)"
     }
   ]
 }

@@ -27,7 +27,7 @@ from inherited import page as inherited_page
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -286,6 +286,7 @@ class Entries:
         self.star22(root)
         self.star23(root)
         self.star24(root)
+        self.star25(root)
         if self.missing:
             sys.exit("named in a table, not declared in Lean:\n  " + "\n  ".join(self.missing))
 
@@ -446,6 +447,16 @@ class Entries:
                 for t in r["lean"].split():
                     self.add(n, "M3." + t, "definition", "Research.M3")
 
+    def star25(self, root):
+        """∗25 (PR #224). As ∗23: PM print neither demonstration nor reference, and p. 241 points to ∗24."""
+        for r in table(root, STAR25 + "/STATEMENT-FIDELITY.csv"):
+            n = num(r["number"])
+            self.entry(n, r["kind"], r["page"])
+            self.model[n] = num(r["model"])
+            if r["kind"] == "definition":
+                for t in r["lean"].split():
+                    self.add(n, "M3." + t, "definition", "Research.M3")
+
     def star24(self, root):
         """∗24 (PR #218). The proofs come with the audit."""
         for r in table(root, STAR24 + "/STAR-24-INVENTORY.csv"):
@@ -478,9 +489,10 @@ def readings(root):
         if (root / d / "T4-STEPS.csv").exists():
             for r in table(root, f"{d}/T4-STEPS.csv"):
                 how = "left out, as PM announce (T4.1)" if "T4.1" in (r.get("kind") or r["rule"]) else "left out, as PM announce (T4)"
-                if "page" not in r:             # ∗23: the authority is that of the model, carried over
-                    r["page"] = re.search(r"\(.*?p{1,2}\. (\d[\d–; ]*)", r["authority"])[1].strip() + ", 226"
-                    r["scope"] = "∗23, by the general analogy of p. 226"
+                if "page" not in r:             # ∗23, ∗25: the authority is that of the model, carried over
+                    sec = num(r["number"]).split(".")[0]
+                    r["page"] = re.search(r"\(.*?p{1,2}\. (\d[\d–; ]*)", r["authority"])[1].strip() + ", " + ANALOGY[sec][0]
+                    r["scope"] = f"∗{sec}, by the general analogy of p. {ANALOGY[sec][0]}"
                 for k in cited_numbers(r["derivation"]):
                     yield ("reading", r["number"], k, d.split("/")[1], "", r["lean_lemma"], how, f"p. {r['page']}: {r['authority']} | scope: {r['scope']}")
         if (root / d / "EXCHANGES.csv").exists():
@@ -519,9 +531,12 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25"]
 STAR23 = "handover/cc-167"
 STAR24 = "handover/star24"
+STAR25 = "handover/star25"
+# Where PM print no reference at all: the page that sends the reader to another number, and its words.
+ANALOGY = {"23": ("226", "precisely analogous", "22"), "25": ("241", "precisely as in", "24")}
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
 RESTRICTED = "handover/cc-135/STAR-9-10-11-DEPENDENCIES.csv"
 PRACTICE = "handover/cc-151"                                  # PR #212: ∗9·1 as the printed proofs use it
@@ -556,6 +571,9 @@ def second_table(root, L):
 
 # Citations that the page has and the transcription garbles (page notes of PR #195 and #218).
 MISPRINTED = [("22.59", "10.22"), ("22.61", "22.44"), ("22.61", "22.58"), ("24.42", "24.41")]
+# Citations where the transcription has PM's own correction and not what the page of 1910 prints. Its note says that the
+# errata of all three volumes are worked in. These two are known from the errata; PR #225 has the list.
+CORRECTED = {("5.11", "2.5"): "as corrected in PM's errata of 1912; ∗2·51 is printed", ("5.12", "2.51"): "as corrected in PM's errata of 1912; ∗2·52 is printed"}
 # Weakest first: the precedence of CC-126, which Jack and Codex approved.
 PRECEDENCE = ["UNRESOLVED", "ALTERNATIVE", "PARTIAL", "RECONSTRUCTED", "EXACT-ANALOGUE", "EXACT"]
 
@@ -635,7 +653,7 @@ def third_table(root, L):
 
 def instances(root):
     """Where the printed proofs apply ∗9·1 or ∗9·11, and to what kind of function (CC-153): a reading of the text."""
-    for r in table(root, PRACTICE + "/STAR-9-1-USES.csv"):
+    for r in table(root, "handover/cc-177/STAR-9-1-USES-CORRECTED.csv"):      # PR #221; the table of PR #212 has no row for ∗11·53
         yield ("instance", r["proposition"], "∗9·11" if r["cited"] == "∗9·11" else "∗9·1", r["kind"], "", "" if r["cited"] in ("∗9·1", "∗9·11") else r["cited"], r["class"],
                f"p. {r['page']}, {r['line']}: {r['function']}" + (f" | {r['note']}" if r["note"] else ""))
 
@@ -775,7 +793,7 @@ def build(root, raw):
         n, c = r["entry"], r["citation"]
         if not c or n not in E.kind:
             continue
-        edges.append(("printed", star(n), star(c) if "." in c else c, r["place"], "", "", f"p. {r['page']}", " ".join(star(x) for x in r["family"].split())))
+        edges.append(("printed", star(n), star(c) if "." in c else c, r["place"], "", "", f"p. {r['page']}", " ".join(star(x) for x in r["family"].split()) or CORRECTED.get((r["entry"], r["citation"]), "")))
         members = r["family"].split() or [c]
         got = set().union(*(reach[n][m] for m in members))
         roles = set(E.results[n].values())
@@ -822,8 +840,9 @@ def build(root, raw):
     local = {n: c["local"] for n, c in judged.items()}
     # "Proof as in ∗n" is running text in the index, and four citations are misprinted in the transcription
     also = [(r["entry"], r["citation"]) for r in cites if r["place"] == "prose" and judged.get(r["entry"], {}).get("basis") == "as in"] + MISPRINTED
-    edges += [("printed", star(n), star(m), "general analogy", "", "", "p. 226", "PM print no reference: the proofs are \"precisely analogous\" to those of ∗22") for n, m in E.model.items()]
-    also += list(E.model.items())                # ∗23 has no reference of its own (p. 226)
+    edges += [("printed", star(n), star(m), "general analogy", "", "", "p. " + ANALOGY[n.split(".")[0]][0],
+               'PM print no reference: the proofs are "{1}" {2}∗{3}'.format(*ANALOGY[n.split(".")[0]][:2], "to those of " if n.startswith("23.") else "", ANALOGY[n.split(".")[0]][2])) for n, m in E.model.items()]
+    also += list(E.model.items())                # ∗23 and ∗25 have no reference of their own (pp. 226, 241)
     kin = inheritance(cites, local, also)
     left_out = inheritance(cites, local, also + [(num(e[1]), num(e[2])) for e in edges if e[0] == "reading" and e[6].startswith("left out")])
     omitted = defaultdict(set)
@@ -933,7 +952,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
     out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
-            "One count for each citation of an entry through ∗24, by place in the text. \"Demonstration\" takes in second",
+            "One count for each citation of an entry through ∗25, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
             row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
     c = Counter((r[3], r[2] == "prose") for r in status)
