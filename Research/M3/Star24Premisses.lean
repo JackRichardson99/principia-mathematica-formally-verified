@@ -282,7 +282,7 @@ instance : PrA (A1 .ind) := prA1 trivial
 def klsAt (G : RCtx) {y n : Nat} (hy : G y = some (one .ind n)) : Kls G (A1 .ind) := ⟨lettN (A1 .ind) y, ⟨_, .ap (.var hy) (.idx rfl)⟩⟩
 /-- **And they fail without it.** w is x̂(y!x), for a function name y of order 2 or more, of individuals. Whatever the comprehension,
     and with no reducibility for functions with arguments, none of the 23 is derivable with w for the letter in question
-    (V, Λ or any class for the others). The order is that of the theorems `need_24_…` above. -/
+    (for the others mostly V, Λ, w or any class; but γ is α ∪ w in ∗24·47 at β, and V − w in ∗24·492). The order is that of the theorems `need_24_…` above. -/
 theorem star24_not_free (hG : WFC G) (rich : Rich G) {c : CompMode} {r : RedMode} {ks : List Nat} (l : ∀ i ∈ ks, i ≤ 0) {y n : Nat} (hy : G y = some (one .ind n)) (hn : 2 ≤ n) :
     let w : Kls G (A1 .ind) := klsAt G hy
     let V : Kls G (A1 .ind) := 𝐕
