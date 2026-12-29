@@ -33,8 +33,8 @@
       "what": "PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)"
     },
     {
-      "commit": "b9bb758ad915089ed637a001f8998570425a8bf4",
-      "what": "PR #216 on #213 on #210, ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited"
+      "commit": "f0279dd1d29683e7c7c2fa032bb1960806effd0d",
+      "what": "PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 December 2026 in the standard (CC-172 to CC-176, CC-188)"
     },
     {
       "commit": "a74fe8680866942cef2ad82b946590a359e08d3b",
@@ -57,8 +57,8 @@
       "what": "PR #212 on #203, the calculus of the printed practice in ∗9 (CC-151 to CC-154, CC-156, CC-157)"
     },
     {
-      "commit": "5f7c0d7fd99e0e4de2b454d637bec4073458fe12",
-      "what": "PR #217 on #212, no least calculus for the four propositions, and the count of p. 135 (CC-152, CC-156, second round)"
+      "commit": "dbc7b3ae184af4d3f5b02a8ab66f64ec97760a0d",
+      "what": "PR #221 on #217 on #212: no least calculus for the four propositions, the count of p. 135 (CC-152, CC-156, second round), and limits of strength (CC-177, CC-189)"
     },
     {
       "commit": "d6012248aa24ddb9a735143e2b234966c0a5c12a",
@@ -77,8 +77,8 @@
       "what": "PR #211 on #201, ∗23, the calculus of relations (CC-159 to CC-167)"
     },
     {
-      "commit": "82052fb269d724a470529acdd0958349de5ba3de",
-      "what": "PR #218 on #211, ∗24, the universal class, the null-class and the existence of classes"
+      "commit": "7a30def545a5941f6b4b18c4bf69a98367851be2",
+      "what": "PR #223 on #218 on #211: ∗24, the universal class, the null-class and the existence of classes; ∗23 and ∗24 after the decisions of 28 December 2026 (CC-178, CC-179)"
     }
   ]
 }

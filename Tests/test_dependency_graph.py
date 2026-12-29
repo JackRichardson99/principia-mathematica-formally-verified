@@ -284,11 +284,12 @@ class Committed(unittest.TestCase):
         self.assertIn(f"| **{a} of {len(exact)}** | **{b} of {len(exact)}** |", (GRAPH / "INHERITED-FIGURES.md").read_text(encoding="utf8"))
 
     def test_from_24_on_only_what_p_221_names_is_left_out(self):
-        """Jack and Codex, 28 December 2026: the notice of p. 221 reaches ∗24 and later, for the four propositions that it names."""
-        named = {"∗" + k.replace(".", "·") for k in ih.P221}
+        """Jack and Codex, 28 December 2026: the notice of p. 221 reaches ∗24 and later, for the four propositions that it names.
+        ∗25 has their counterparts, by the analogy of p. 241 (`STANDARD.md` §4.5)."""
+        star = lambda ks: {"∗" + k.replace(".", "·") for k in ks}
         for e in self.t["edges"]:
             if e["layer"] == "reading" and e["how"].startswith("left out") and int(e["source"][1:].split("·")[0]) >= 24:
-                self.assertIn(e["target"], named, e["source"])
+                self.assertIn(e["target"], star(ih.P221_REL if e["source"].startswith("∗25·") else ih.P221), e["source"])
 
     def test_each_route_is_in_one_jointly_necessary_set(self):
         """And that set is what IMPACT.md has behind the route."""

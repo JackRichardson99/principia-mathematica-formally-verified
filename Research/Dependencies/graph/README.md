@@ -39,7 +39,7 @@ compared by lines, by references or as an analogue. What the route inherits stan
 Audit and index differ at three numbers, and at two more in ∗23. At ∗20·631 the audit follows ∗20·151, which PM name in the sentence and not as a citation. At ∗22·391 and ·392 PM print
 "similar proof", and only the audit takes ∗22·39 for its model. None of these touches a local class. A fourth, ∗21·633, was a slip of the audit that PR #213 corrects.
 
-**What a repair would change: `IMPACT.md`,** with `impact-partial.csv` (the 67 PARTIAL routes, ranked), `impact-routes.csv` (what stands behind each of the 364) and
+**What a repair would change: `IMPACT.md`,** with `impact-partial.csv` (the 72 PARTIAL routes, ranked), `impact-routes.csv` (what stands behind each of the 364) and
 `impact-unaudited.csv`. Three rules hold there. A route is freed only when every PARTIAL route behind it is repaired; so overlaps are never counted twice. An unaudited number is
 never taken as cleared, and is never added to the PARTIAL ones: `standing` says which of the two stands behind a route. EXACT routes compared on printed lines and EXACT routes that
 have references alone are counted apart. The page also counts by omission: which uncited reference is behind the inherited PARTIAL classes. The figures there agree with the inherited classes of the audits at every route.
@@ -49,7 +49,7 @@ names the single citations and classes on which most hangs. "Necessary" is about
 for each whether some Lean proof does without it. No class is changed by any of this.
 
 **∗23 has no printed reference.** PM say on p. 226 that its proofs are "precisely analogous" to those of ∗22. So each entry of ∗23 has one `printed` edge, "general analogy", to
-the entry of ∗22 with the same number, and `inherited_class` goes back through it. No route of ∗23 is EXACT, since there is nothing printed to compare: the best is EXACT-ANALOGUE. What
+the entry of ∗22 with the same number, and `inherited_class` goes back through it. No route of ∗23 is EXACT, since there is nothing printed to compare: the best is EXACT-ANALOGUE. Five routes that want a proposition of ∗10 for two variables, for which ∗11 has no counterpart, are PARTIAL since the decision of 28 December 2026 (∗23·351 ·45 ·551 ·59 ·73, PR #223). What
 takes the place of each citation is in `cc-167/SUBSTITUTIONS.csv`, and what each proposition needs in `cc-167/DEPENDENCIES.csv`. ∗23·81 is proved in an emended form, since the printed
 one is false. At ∗23·391 and ·392 audit and index differ as they do at their models.
 
