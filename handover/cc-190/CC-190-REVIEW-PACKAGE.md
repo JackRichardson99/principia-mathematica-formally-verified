@@ -36,7 +36,7 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 | CC-185 | Graph through ∗25 | done, for review | #220 |
 | CC-186 | ∗23·81: PM's own errata of 1912 quote the misprint and correct it | a printed witness found; **no second physical copy** | #225 |
 | CC-187 | Pages | done, but for five pages (§7, 13) | #225 |
-| CC-187 | Literature | **not finished.** It waits for Jack's answer to a request for access to six hosts. Until then the states of `cc-170` §6, 13 stand | held privately |
+| CC-187 | Literature | done as far as open sources go. Six works newly read, five read in part; what stays unread is in §7, 13 | held privately |
 | CC-188 | PM's notices about omitted references: 30 found, each about something named; no general convention | done, for review | #222 |
 | CC-189 | Restricted calculi: two limits on `Prac`, no least calculus without a side condition, three letters at once | done; four points open | #221 |
 | CC-189 | M2 calculi | `Prac` lies within `Trace`; models with finitely many truth values cannot separate `XTrace` from `GTrace`. **Two inclusions stay open** | #226 |
@@ -111,18 +111,27 @@ The proof goes through validity and does not translate the derivations. With fin
 | 8 | the emendation of ∗23·81 rests on our reading of one copy | PM's errata of 1912 make the same correction | #225 |
 | 9 | the graph: citations of ∗5·11 and ∗5·12 as printed | the transcription has PM's errata worked in; the page has ∗2·51 and ∗2·52. The two edges say so | #220 |
 | 10 | #209: `Prac` ⊆ `Trace` open in the gap of `Prac` | proved | #226 |
+| 11 | CC-092, CC-120: earlier work on hereditary predicativity credited to Holmes 2025 or to nobody | Laan 1994, Def. 8.2, is earlier | here; §7, 15 |
 
 **Assumptions.** Three rules changed what counts as authorized, and all are the decisions of §1: the reach of p. 221, analogues without a counterpart in ∗11, and definitions by proved equivalence. The version of the standard stays 2.2. No mathematical assumption was added to any earlier theorem.
 
 ## 7. Unresolved
 
+**Decided on 29 December 2026 by Jack and Codex**
+
+1. **P. 161 and p. 226 together authorize analogues that PM never state.** Five conditions, in Codex's words: "1. The corresponding ∗10 proposition is identifiable. 2. The multivariable transformation is structurally faithful. 3. All binding, scope, freshness and typing conditions are met. 4. The analogue is independently derivable in the relevant calculus without introducing a new primitive. 5. No additional substantive inference is concealed by the generalization." They are recorded as textually authorized, unnumbered analogues, with no ∗11 number and not as printed theorems. The rule is no general licence for uncited reasoning.
+
+**Provisional choices of the project's coordinator, not of Codex**
+
+Jack asked the coordinator, which is a Claude session, to settle open points. These four await Codex's confirmation. Each can be changed without redoing any proof.
+
+2. **∗14·111, p. 184: E1 stays.** The print has "x = c" twice. PM's errata change the second to "x = b"; E1 changes the first. The proposition needs b with φ and c with ψ, which is E1. It is recorded as departing from PM's own correction. The class is PARTIAL either way.
+3. **A correction by PM themselves does not by itself lower a class.** This bears on ∗23·81. ∗25·37 and ∗25·412 are PARTIAL already on other grounds.
+4. **∗23·84 and ∗23·85 stay RECONSTRUCTED.** At ∗22·84 ·85 both editions print ∨, no errata mention it, and PM use ∗22·84 with ∪ at ∗24·493 and ∗93·38. So ∪ is a supported emendation, and still ours.
+5. **∗23·45:** the record notes that only ⊃ is printed, while a proof of ∗25·47 "precisely as in ∗24" needs ≡.
+
 **For a decision by Jack and Codex**
 
-1. **Does p. 161 authorize the missing analogues?** "All the propositions of ∗10 have analogues which hold for two or more variables. The more important of these are proved in what follows." If it does, the five routes of ∗23 go back to EXACT-ANALOGUE. We did not rely on it: it says that they hold, not that they may be used unstated.
-2. **∗14·111, p. 184: our emendation E1 is not the authors'.** The print has "x = c" twice. PM's errata change the second to "x = b"; E1 changes the first. The proposition needs b with φ and c with ψ, which is E1. Is E1 to stand, recorded as departing from PM's own correction? The class is PARTIAL either way.
-3. **What class has a statement that PM themselves correct?** ∗23·81 is RECONSTRUCTED because it is emended. ∗25·37 and ∗25·412 are PARTIAL already on other grounds.
-4. **∗23·84 and ∗23·85.** Their class was to wait for the typography of ∗22·84 ·85. That is now read: ∨ is printed there in both editions, no errata mention it, and PM use ∗22·84 with ∪ at ∗24·493 and ∗93·38. So ∪ is a supported emendation, and still ours. ∗23·84 ·85 themselves are printed rightly. RECONSTRUCTED or EXACT-ANALOGUE?
-5. **∗23·45** is printed with ⊃, and a proof of ∗25·47 "precisely as in ∗24" needs ≡. Is its record to say so?
 6. **∗20·81** against ∗20·631 (`AUDIT.md` §9, question 4, of #216).
 7. **#184:** Codex's review of the corrected text, and whether #185 is to have the same words in three places (`cc-170` §5, 2).
 8. **∗30.** Not authorized, so not begun. From there on PM give their own demonstrations for relations, and no notice covers an omitted ∗23·33 ·34 ·35. The notices of pp. 257 and 272 will need a place in the standard.
@@ -141,7 +150,10 @@ The proof goes through validity and does not translate the derivations. With fin
 
 **Sources and coverage**
 
-13. Pages 174, 199, 201, 203 and 214 of `cc-120/PAGE-IMAGE-LIST.md` were not looked at. ∗1 to ∗13 have no classes. The literature: unread are Landini 1998, 2000 and 2016, O'Leary 1988, Gödel 1944, Linsky 2016 and 2022, Peressini 1997 and Mares 2007, as `cc-170` has them. Nothing here is attributed to them.
+13. Pages 174, 199, 201, 203 and 214 of `cc-120/PAGE-IMAGE-LIST.md` were not looked at. ∗1 to ∗13 have no classes. None of the works read is taken as authority for a class.
+14. **Literature still unread.** Closed: Landini 1998, 2000, 2005 and 2016, Church 1976 (1984 reprint), Gödel 1944, Linsky 2016 and 2022, O'Leary 1991. Free to read, but the site asks for a human visitor: O'Leary 1988, Peressini 1997, Mares 2007, Jung 1994 (MIT thesis), and the early reviews of PM by Shaw, Bernstein and Church.
+    Landini 2000 is the one that bears most on ∗9. Nothing here is attributed to an unread work. Newly read: Urquhart 2016, Demopoulos 2007, Linsky 1990–91, Hessler 2026, a preprint of Elkind and one of Boyce. In part: Laan 1994, Collins 2005, Zach 1999, Moews and Shrager, and three encyclopedia entries.
+15. **Two points of credit and comparison.** Our notion of hereditary predicativity is already in T. Laan, "A formalization of the ramified type theory" (Eindhoven, 1994), Def. 8.2. The handovers of CC-092 and CC-120 name Holmes 2025 at most. And B. Linsky (1990–91, p. 137) notes that identity needs less than reducibility; this has not been compared with our results on identity.
 
 ## 8. Failed approaches and countermodels, kept
 
