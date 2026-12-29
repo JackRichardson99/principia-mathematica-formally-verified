@@ -4,7 +4,7 @@
 **Nothing here has been independently verified.** Every pull request below is an open draft. Nothing was merged or published, `main` was not touched, and no earlier finding was removed.
 The theorems are about calculi defined in Lean, not about PM itself.
 
-This is the fourth edition. It takes in Codex's two reviews: of the second edition (`e253e0e1`), and its second look, at the third (`ab583db6`). The findings of both are in §6. The first edition is at `2262c5c7`. The questions of §7 keep their numbers.
+This is the fifth edition. It takes in Codex's reviews of the second edition (`e253e0e1`), of the third (`ab583db6`) and, together with ∗30, of the fourth (`52f7a181`). The findings of all three are in §6. The first edition is at `2262c5c7`. The questions of §7 keep their numbers.
 
 This page can be read by itself. The earlier parts stay as they were written: `cc-170/CC-170-HANDOVER.md` for CC-146 to CC-170, and `cc-170-2/UPDATE.md` for the round after it. Where they differ from this page, this page is later.
 
@@ -51,7 +51,7 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 |---|---|---|---|---|
 | #184 | `claude/wonderful-noether-6qdxbd` | `838ead7e07cd17f0f067fa31135f29cc88d5083e` | was `a863a248` | none; comments only |
 | #185 | `claude/historical-calculus-cc066` | `932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9` | was `5f04b2aa` | none; texts and comments only |
-| #220 | `claude/graph-review-decisions` | `1e34e7fb6e6b2313f357fc0e38580018251aadb6` | #219 `02d57f88` | none |
+| #220 | `claude/graph-review-decisions` | `73fde5352bf764f3018dd5152b20f0e8940b7f2f` | #219 `02d57f88` | none |
 | #221 | `claude/prac-adopted-cc177` | `712434ce6881fb9857e06428dd14b47819405980` | #217 `5f7c0d7f` | 31 |
 | #222 | `claude/standard-decisions-cc172` | `5c5f77dace985ff67a0b1f42b593984c6a8712f2` | #216 `b9bb758a` | 11 |
 | #223 | `claude/star23-24-decisions-cc178` | `5a57990390dc6cd92a85d88170b1300958117874` | #218 `82052fb2` | 10 |
@@ -178,6 +178,15 @@ The proof goes through validity and does not translate the derivations. In a str
 | 28 | the choices of the coordinator were called "accepted" or "closed" after Codex's review | who decided, whether Codex concurs, and whether Jack has adopted it in his own words stand apart, in `AUDIT.md` §14 and `cc-167/ROUTES.md` §12 | #222, #223 |
 | 29 | this page: six uses of ∗10·11 (row 20), three files counted again (§3), a "cumulative" list of literature, one draft of Holmes. The audit of ∗22 asked for review of 14 steps of PM. `round_inventory.py` held #185 to one old commit | corrected; 19 steps of PM and 11 of ours; evidence is now checked against the commits of its own checkpoint | here, #223 |
 
+**Found by Codex with its review of ∗30, at the fourth edition.** Rows 24 to 29 it calls resolved, but for the literature (33). We reproduced 30 to 32; no class, no edge and no total changes.
+
+| | Said before | Now | Where |
+|---|---|---|---|
+| 30 | the graph had the notice after ∗22·63 under p. 222. The paragraph begins there, but the words that restrict the references are on p. 223. The audits' records say 222–223, which hid it | p. 223. A record that names p. 222 alone is refused | #220 |
+| 31 | the pages of a record were compared as strings, so p. 1221 passed for p. 221. ∗23 and ∗25 could leave out what a notice allows without a look at the model. The notice of p. 272 had no condition, and lacked ∗10·21 | pages are numbers and short ranges. What ∗23 or ∗25 leaves out must be left out in the model, and as often: so it is at every step recorded. The notice of p. 272 asks for the bare equivalence as the last printed line and the equality of the same two as the proposition. It still permits nothing | #220 |
+| 32 | the inherited fields of an audit were checked only if they were there. Without the last pair the table of ∗23 passed | each audit must have the fields that its kind of proof calls for | #220 |
+| 33 | Holmes's draft of 2018 stood among the works read, while CC-120 has it as read in part | **it stays there, and the reason is now given** (§7, 14): there was a later, complete reading. Its record is not in the repository, so Codex could not see it | here |
+
 The totals 114 and 137 of 193, 33 and 55 of 61, and 42 and 43 of 47 did not change.
 
 **Assumptions.** Four rules say what counts as authorized. Three are the decisions of §1: the reach of p. 221, definitions by proved equivalence, and analogues without a counterpart in ∗11 (T5, which makes the standard version 2.3). The fourth, that a correction by the authors does not lower a class (§4.7 of the standard), is the coordinator's and provisional; Codex's review supports it. No mathematical assumption was added to any earlier theorem.
@@ -219,7 +228,7 @@ Three things are kept apart. *Decided:* by the coordinator, which is a Claude se
 
 13. Pages 174, 199, 201, 203 and 214 of `cc-120/PAGE-IMAGE-LIST.md` were not looked at. ∗1 to ∗13 have no classes. None of the works read is taken as authority for a class.
 14. **Literature.** A selection: what this round read, and what we should most like to read next. The registers of CC-026, CC-027, CC-044, CC-065, CC-090 and CC-120 still hold for the rest. "Closed" means that we met no open copy, not that there is none.
-    - *Read:* Klement 2010, Giaretta 2014, Soames (the manuscript of 2007 only), Linsky 1990–91 (read again on 29 December; it had been read in full in CC-028 and CC-044), Urquhart 2016, Demopoulos 2007, Hessler 2026, a preprint of Elkind and one of Boyce; from earlier rounds Wahl 2011 and Holmes's draft of 2018. Klement, Giaretta and Soames were read by one reader, Claude; the notes are not in the repository.
+    - *Read:* Klement 2010, Giaretta 2014, Soames (the manuscript of 2007 only), Linsky 1990–91 (read again on 29 December; it had been read in full in CC-028 and CC-044), Urquhart 2016, Demopoulos 2007, Hessler 2026, a preprint of Elkind and one of Boyce; from earlier rounds Wahl 2011 and Holmes's draft of 2018. The last was read in part in CC-118 (§§2, 5–7; so `cc-120/LITERATURE-COMPARISON.md` has it, with the rest searched) and in full in CC-138. Klement, Giaretta, Soames and, the second time, Holmes 2018 were read by one reader, Claude; the notes are not in the repository, so these readings are our report and cannot be checked there.
     - *In part:* Church 1976 (the public extract), O'Leary 1988 (searched for the primitives, not for tacit steps), Holmes 2011, Laan 1994, Collins 2005, Zach 1999, Moews and Shrager, three encyclopedia entries, Urquhart 1988 (pp. 88–90), Palmgren, and Dean and Walsh (§3.1).
     - *Unread, closed:* Landini 1998, 2000, 2005 and 2016, Church's reprint of 1984, Gödel 1944, Linsky 2016 and 2022, O'Leary 1991.
     - *Unread, free to read, but the site asks for a human visitor:* the rest of O'Leary 1988, Peressini 1997, Mares 2007, Jung 1994, and the early reviews of PM by Shaw, Bernstein and Church.
