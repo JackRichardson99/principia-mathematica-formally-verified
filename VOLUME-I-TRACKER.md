@@ -1,16 +1,37 @@
 # Volume I Formalization Tracker
 
-**Section A · 19 December 2026**
+**Updated 29 December 2026.** `main` holds Section A only. Work on ∗9–∗25 is in draft pull requests: provisional, not merged and not independently verified.
+
+## Where each part stands
+
+| Text | On `main` | In draft |
+|---|---|---|
+| ∗1–∗5 · Section A | [189 of 189 theorem entries](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/18a14c93ed0c2667229beca59f119d443aba0fb3/ledger/ledger-m1.csv), [run 50578686073](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50578686073) at `18a14c9` | Revised proofs that follow the printed steps more closely, among [#14](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/14)–[#106](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/106), brought together in [#159](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/159) |
+| ∗9–∗11 · Quantifiers | – | [#190](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/190), [#184](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/184); restricted readings of ∗9·1 in [#221](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/221); comparison of the calculi in [#226](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/226) |
+| ∗12, ∗13 | – | [#184](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/184), [#185](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/185) |
+| ∗14, ∗20, ∗21 | – | 47, 55 and 48 propositions, [#185](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/185); routes and standard in [#222](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/222) |
+| ∗22 | – | 72 propositions, [#195](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/195), [#198](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/198), [#201](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/201) |
+| ∗23, ∗24 | – | 72 and 70 propositions, [#211](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/211), [#218](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/218), with later decisions in [#223](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/223) |
+| ∗25 | – | 70 propositions, [#224](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/224) |
+| ∗30–∗97 | – | No proofs begun |
+
+**Reading the drafts.** About 200 pull requests are open, and most are stacked checkpoints kept for the record. Start with the [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/ab583db658ca50720f18fe7208682e6884619683/handover/cc-190/CC-190-REVIEW-PACKAGE.md) in [#227](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/227): it names the current head of each line of work, corrections to earlier drafts, open questions and the commands to reproduce the checks. [#220](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/220) holds the dependency graph through ∗25 and [#225](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/225) the readings of the printed pages.
+
+**Provisional fidelity classes** of the 434 routes of ∗14 and ∗20–∗25: 193 EXACT, 129 EXACT-ANALOGUE, 20 RECONSTRUCTED, 91 PARTIAL, 1 UNRESOLVED. Of the 193 routes with local class EXACT, 114 inherit PARTIAL through the printed citations, and 137 through the expanded graph, which adds the references PM say they omit. ∗1–∗13 have no classes under this standard. The [README](README.md#work-in-draft--9-to-25) explains the terms.
+
+## Section A
 
 | Evidence | Coverage | Interpretation |
 |---|---:|---|
-| [Merged ledger](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/33ea37a378989e3760b49e7e4c0a46de6fe98949/ledger/ledger-m1.csv) | 67/189 (35.45%) | All 67 numbered theorems of ∗2. ∗2·33 is a definition. |
-| [PR #13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13) · [CI run 83](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50407403189) | 189/189 | The proposed merge passed CI. It adds 26 entries in ∗3, 58 in ∗4 and 38 in ∗5. ∗3·03 is a derived rule counted once. |
-| Independent historical review | Pending | The candidate includes the ∗3 pilot from #10. No separate credit is due for that pilot. |
+| [Merged ledger](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/18a14c93ed0c2667229beca59f119d443aba0fb3/ledger/ledger-m1.csv) | 189/189 | 67 theorems in ∗2, 26 in ∗3, 58 in ∗4 and 38 in ∗5. ∗2·33 is a definition; ∗3·03 is a derived rule counted once. |
+| [Comparator run 50578686073](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50578686073) | 191 targets | Passed on the merge commit `18a14c9`. The two extra targets are controls. |
+| Independent historical review | Pending | A first AI-assisted reading is recorded below. |
 
 The denominator covers Section A alone. The other 17 of its 206 entries comprise seven definitions, five primitive propositions and five primitive rules. No percentage for Volume I follows from this count.
 
-## M1-R · Review before merging
+## M1-R · Historical review
+
+*The rest of this section was written on 18 and 19 December, before [#13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13) was merged on 20 December 2026. “Candidate” means revision `d08019c` of that pull request.*
 
 **First reading complete for 121 classified routes plus the ∗3·03 pilot.** The [84-entry comparison](SECTION-A-COLLATION.md) complements the 37 priority readings below. The [second-edition record](SECTION-A-COLLATION.md#second-edition-collation-record) confirms E-001 through E-003 in the 1963 printing and preserves the earlier OCR notes. The first-edition proof of ∗3·24 cites ∗3·14 after ∗2·11. The revised Lean term now follows both substitutions.
 
@@ -148,13 +169,13 @@ The [chapter register](https://github.com/JackRichardson99/principia-mathematica
 |---|---|---|
 | ∗2·06 · E-001 | ∗2·04 and ∗2·05, then ∗1·11, give (p ⊃ q) ⊃ ((q ⊃ r) ⊃ (p ⊃ r)). | The marked reading ends in p ⊃ q. The same detachment fails there, but Add proves that reading separately. Derivability alone cannot decide the text. |
 | ∗2·08 · Identity | In ∗2·05 substitute p ∨ p for q and p for r. Apply Taut, then ∗2·07, detaching each time. | Verified p ⊃ p. This tests the historical inference chain even though Lean can prove modern identity directly. |
-| ∗2·15 | Preserve the printed order in the source ledger. | The proof uses the later ∗2·16 at ¬p. Recover a proof using only earlier results before claiming a faithful replay. |
+| ∗2·15 | ∗2·12 and Syll, ∗2·03, then ∗2·14 and Syll. | An earlier proof used the later ∗2·16. The merged proof uses only earlier results, in print order. |
 | ∗2·33 · Triple disjunction | Read p ∨ q ∨ r as (p ∨ q) ∨ r. | Definition with no proof premises. ∗2·31 and ∗2·32 justify changes of grouping in opposite directions. |
 | ∗2·43 | Test both scopes against ∗2·42. | Right nesting failed the type check. Unfolding supports (p ⊃ (p ⊃ q)) ⊃ (p ⊃ q). |
-| ∗2·67 | Printed route cites ∗2·54 and ∗2·24. | Lean detaches ∗2·2 from an instance of ∗2·06. Replay the printed pair separately. |
+| ∗2·67 | Printed route cites ∗2·54 and ∗2·24. | An earlier proof detached ∗2·2 from an instance of ∗2·06. The merged proof uses the printed pair with Syll. |
 | ∗2·83 → ∗2·85 → ∗2·86 | ∗2·83 uses ∗2·82 with ∗2·31–32 to regroup. ∗2·85 needs a common hypothesis. | Add supplies the missing hypothesis in ∗2·85. Substituting ¬p in ∗2·85 yields ∗2·86 by unfolding implication. |
 
-**Proof fidelity · 58 direct, 7 with supplementary steps, 2 alternative.** Supplementary steps occur at ∗2·37, ∗2·38, ∗2·74, ∗2·75, ∗2·82, ∗2·83 and ∗2·85. The alternatives are ∗2·15 and ∗2·67. All three categories count toward Lean coverage.
+**Proof fidelity in ∗2 · 60 direct, 7 with supplementary steps.** Supplementary steps occur at ∗2·37, ∗2·38, ∗2·74, ∗2·75, ∗2·82, ∗2·83 and ∗2·85. ∗2·15 and ∗2·67 were alternatives until they were rewritten in print order; see [CHAPTER-2.md](CHAPTER-2.md).
 
 ## Original text and modern logic
 
@@ -167,7 +188,7 @@ The [chapter register](https://github.com/JackRichardson99/principia-mathematica
 
 ## Volume I roadmap and remaining effort
 
-The estimates below predate PR #13. Reassess M1 after review.
+The estimates below predate [#13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13) and the drafts of ∗9–∗25, and use an earlier division into phases. The milestones in force are those of the [roadmap](ROADMAP.md).
 
 The earlier proposal allowed about 50 working weeks. These **new planning estimates** assume 10–20 focused hours per week, including transcription, proof work and review. They exclude completed work. Re-estimate after ∗3 using actual hours and counts by entry type.
 
@@ -188,6 +209,7 @@ The earlier proposal allowed about 50 working weeks. These **new planning estima
 | Date | Evidence reviewed | Coverage change | Open handoff |
 |---|---|---|---|
 | 17 Dec 2026 | Initial ledger of 206 ∗1–∗5 entries | Inventory only | Establish a reproducible historical proof. |
+| 29 Dec 2026 | `main`, the open pull requests and the [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/ab583db658ca50720f18fe7208682e6884619683/handover/cc-190/CC-190-REVIEW-PACKAGE.md) | This tracker brought up to date. Section A 189/189 on `main` since 20 December; nothing merged there since. | Independent review of Section A; review of the ∗9–∗25 drafts. |
 | 18 Dec 2026 | PR #13 and CI run 83 | 189 candidate signatures checked. Merged coverage unchanged. | Review the 24 reconstructions first. |
 | 18 Dec 2026 | Project notes, comparator configuration, Calculus.lean and Solution.lean | Baseline confirmed at 67/189. No new proofs in this review. | Begin ∗3·01–03. Keep scan review and alternative proofs open. |
 
