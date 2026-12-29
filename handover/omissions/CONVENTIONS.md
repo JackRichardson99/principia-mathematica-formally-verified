@@ -10,7 +10,7 @@ proof. We found no further one that names a reference.
 
 | File | What it lists |
 |---|---|
-| `NOTICES.csv` | the 30 notices found, pp. 101–602, with their words, extent and use in the standard. All were read in page images of the Michigan copy |
+| `NOTICES.csv` | the 35 notices found, pp. 101–602, with their words, extent and use in the standard. All were read in page images of the Michigan copy |
 | `PRACTICE.csv` | how often 22 references are printed, before and after the notice about them. Made by `scripts/count_citations.py` |
 
 ## 1. What kind of notices, and where
@@ -18,11 +18,17 @@ proof. We found no further one that names a reference.
 | Kind | pp. 101–199 | pp. 200–299 | pp. 300–602 |
 |---|---|---|---|
 | a reference is left out | 4 | 5 | 0 |
-| a routine step is left out | 2 | 1 | 1 |
+| a routine step is left out | 4 | 1 | 1 |
 | only references are given | 3 | 0 | 1 |
 | the proof is left out, as analogous or easy | 0 | 4 | 5 |
-| a proposition is left unstated, or quoted by another number | 1 | 1 | 1 |
+| a proposition is left unstated, or quoted by another number | 2 | 1 | 2 |
 | a sign is left out | 1 | 0 | 0 |
+| a definition is taken as given | 0 | 0 | 1 |
+
+**Five were added on 29 December 2026,** pp. 107, 109, 157, 318 and 518. The work on the literature (CC-187) pointed out three of them, and we found p. 157 while reading the page and p. 107 with p. 109. Our first search had missed them. We gave the rows new numbers, in the order of the pages. The answer above does not change.
+
+**Two general remarks name nothing.** Page 102: "Although certain abbreviating processes will be gradually introduced, proofs will be given very fully". The Preface (p. vii, in the transcription only) says that proofs are "gradually compressed", keeping enough detail for the reader, "by the help of the references", to restore every step.
+They announce that there will be abbreviations, and p. vii relies on the references for the rest. Neither says that a reference may be left out where the text does not say so, and we do not count them as notices.
 
 There is an order in this, and it is that of the subject:
 
@@ -85,7 +91,7 @@ The definition ∗22·53 of α ∩ β ∩ γ "serves merely for the avoidance of
 1. T4 stays a list of names. A notice allows what it names, from where it stands, as far as it says.
 2. Two notices will be needed from ∗32 on, p. 257 and p. 272. The second has a condition, that the equivalence itself is printed. They are recorded and not yet applied, since no route after ∗25 has been classed.
 3. PM have a form of words for assuming a proposition that they do not state: at p. 426, for t³ and so on, "We shall not prove these analogues, but if occasion arises we shall assume them, referring to the corresponding propositions for t² and t₂." On p. 161 they say of ∗10 only that such analogues hold, and that
-   the more important are proved. That difference bore on the question of `../fidelity-standard/STANDARD.md` §4.5 (3). Jack decided it on 29 December 2026: p. 161 is enough.
+   the more important are proved. That difference bore on a question that Jack and Codex have since decided (29 December 2026): p. 161 is enough, on five conditions and where PM direct the analogy (`../fidelity-standard/STANDARD.md` §4.6).
 4. ∗25 comes before both. Nothing in this study bears on its classes except p. 241.
 5. For ∗13·16 and ∗11·55 the finding of `REPORT.md` stands: no notice.
 

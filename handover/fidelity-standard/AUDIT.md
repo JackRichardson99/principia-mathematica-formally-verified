@@ -211,7 +211,32 @@ Both routes are PARTIAL already, on ∗11·55 and ∗13·16. This is a third gro
 **E1 (∗14·111, p. 184).** Reported on the same day by the work on the printed pages (CC-186, CC-187), which will have its own record: the authors' "Additional errata to Volume I", in Volume II (1912), have for the last line 'for second "x = c" read "x = b"'. That confirms that x = c is printed twice. But the second
 stands after ψ, so the authors' correction gives φ the c and ψ the b, and the proposition has it the other way. E1 changes the first, which is what the proposition needs. It is kept, and is ours and not theirs. ∗14·111 is PARTIAL either way.
 
-## 11. Page 161 accepted
+## 11. Page 161 accepted, and T5
 
-29 December 2026. Jack accepted p. 161 as authority for two-variable forms that ∗11 does not state (`STANDARD.md` §4.5 (3)). The third ground that §10 gives for ∗21·13 (∗10·321) and ∗21·14 (∗10·322) therefore falls: the lines of ∗20·13 and ∗20·14 cite the two propositions, and p. 161 supplies the form for two variables.
-**Both routes stay PARTIAL,** on the uncited ∗11·55 and ∗13·16, by the decision of 26 December. No class and no count of the 150 routes changes. In ∗23 five routes go back to EXACT-ANALOGUE (`../cc-167/ROUTES.md` §9, on `claude/star23-24-decisions-cc178`).
+29 December 2026. Jack accepted p. 161 as authority for two-variable forms that ∗11 does not state, and relayed Codex's five conditions (`STANDARD.md` §4.6, version 2.3). In the 150 routes it concerns two, ∗21·13 (∗10·321) and ∗21·14 (∗10·322), which §10 had given a third ground for being PARTIAL.
+
+| Condition | ∗10·321 at ∗21·13 | ∗10·322 at ∗21·14 |
+|---|---|---|
+| 1. identifiable | cited in the third line of ∗20·13 | cited in the last line of ∗20·14 |
+| 2. structure | (x, y) for x, and nothing else | the same |
+| 3. binding, scope, freshness, types | `xy_10_321`: (x) over (y), as ∗11·01; types predicative; unused variables by `Rich` | `xy_10_322`: the same |
+| 4. derivable | `analogues21_pure`, without any further axiom | the same |
+| 5. nothing concealed | the route draws no more from it than it says | the same |
+
+The authority for the use is p. 212, where that for ∗23 is p. 226. So the third ground falls, and "uncited" no longer names the two. **Both routes stay PARTIAL,** on the uncited ∗11·55 and ∗13·16, by the decision of 26 December. No class and no count of the 150 routes changes.
+In ∗23 five routes go back to EXACT-ANALOGUE (`../cc-167/ROUTES.md` §9, on `claude/star23-24-decisions-cc178`).
+
+**New Lean:** `Research/M3/Analogues21.lean`, seven theorems: the two propositions for one variable as printed, for two, and for any list of arguments.
+
+## 12. E1 and the authors' own correction
+
+29 December 2026, a choice of the project's coordinator at Jack's request, provisional until Codex has checked it: **E1 is kept, and recorded as departing from the authors' own errata.** ∗14·111 stays PARTIAL.
+
+| Last line of the demonstration, p. 184 | after φ | after ψ |
+|---|---|---|
+| as printed | φx .≡ₓ. x = c | ψx .≡ₓ. x = c |
+| "Additional errata to Volume I" (Volume II, 1912): 'for second "x = c" read "x = b"' | φx .≡ₓ. x = c | ψx .≡ₓ. x = **b** |
+| E1 | φx .≡ₓ. x = **b** | ψx .≡ₓ. x = c |
+| the proposition itself, and the line before | b | c |
+
+The matrix is f(b, c), with b belonging to φ and c to ψ. The authors' correction exchanges the two; E1 agrees with the proposition. ∗14·112, "as in ∗14·111", carries E1, which is ours, and stays RECONSTRUCTED.

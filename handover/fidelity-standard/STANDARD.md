@@ -1,13 +1,13 @@
-# The standard of historical fidelity (CC-126), version 2.2
+# The standard of historical fidelity (CC-126), version 2.3
 
 26 December 2026 · Claude (AI-assisted).
 **Status of CC-126: APPROVED-WITH-AMENDMENTS**, by Jack on 26 December 2026, after Codex's review of
 PR #193. This page takes in the amendments. The wording and structure of version 2.1 were approved by Codex, as Jack reported
-on 26 December 2026, subject to T3.1, which is version 2.2 (§4.3). Every route classified under it is provisional until its audit
+on 26 December 2026, subject to T3.1, which is version 2.2 (§4.3). Version 2.3 adds T5 (§4.6). Every route classified under it is provisional until its audit
 has been independently reviewed.
 
 Version 1 is `../cc-126/CLASSIFICATION.md`. It is unchanged, and so are the classes given under it.
-A table says in its column "standard" which version it uses: `2.2`, `2.1` or `2.0`.
+A table says in its column "standard" which version it uses: `2.3`, `2.2`, `2.1` or `2.0`.
 
 ## 1. What is classified
 
@@ -29,6 +29,7 @@ these is given: UNRESOLVED, ALTERNATIVE, PARTIAL, RECONSTRUCTED, EXACT-ANALOGUE,
 | T2 | putting definiens for definiendum | as in version 1, with §5 below |
 | T3 | an uncited quantifier step | only on the conditions of §4 |
 | T4 | a proposition that PM have said, earlier in the text, they will leave out of references | as in version 1, with T4.1 in §4.2 |
+| T5 | a form for two variables of a proposition of ∗10 that the model cites and ∗11 does not state | only on the conditions of §4.6 |
 
 ## 4. T3: when an uncited quantifier step keeps a route EXACT
 
@@ -164,18 +165,42 @@ The laws of ∗4 for ∨ and for the product of propositions are T1, as before.
 - Each case is recorded, with the number that is wanting.
 - One passage may bear on such cases, and we have not relied on it: "All the propositions of ∗10 have analogues which hold for two or more variables. The more important of these are proved in what follows" (p. 161). It says that the analogues hold. It gives them no numbers, and does not say that they may be used without being stated. Whether it is enough is for Jack or Codex.
 
-**Amended on 29 December 2026.** Jack was asked "Accept page 161 as authority for two-variable forms PM never state?" and chose "Yes, page 161 is enough". The second and the last point above are superseded so far as they say otherwise, and are kept as they were written. What holds now:
-
-- Where PM direct an analogy and the model cites a proposition of ∗10, its form for two variables may be used though ∗11 does not state it. The authority is p. 161 for the form, and the direction of the analogy (p. 212, 226 or 241) for its use. The route is at best EXACT-ANALOGUE.
-- The form has to be the proposition of ∗10 with (x, y) for x, and it has to be proved in Lean. "Analogues which hold" is not taken for more than that.
-- It does not make an uncited reference tacit. Where the model itself leaves the proposition of ∗10 out, the route stays as the model is.
-- Each case is still recorded, with the number that ∗11 does not have.
+**Amended on 29 December 2026.** Page 161 has been accepted, on conditions. They are in §4.6. The second and the last point above are superseded so far as they say otherwise, and are kept as they were written.
 
 **(4) ∗14·3** stays UNRESOLVED. The reconstruction for truth-functions is documented apart from it, in `STAR14-3.md`.
 
 **(5) ∗20·53 ·54 and ∗21·53 ·54.** The restricted readings, α as ẑ(φ!z) and R as x̂ŷφ!(x, y), are accepted, and the classes given on them stand. The alternatives for any class or relation are kept in `ALTERNATIVE-READINGS.csv`.
 
 **(6) Definitions as proved equivalences.** See §5.1.
+
+### 4.6 T5: analogues that PM authorize and do not number (version 2.3)
+
+29 December 2026. Jack was asked "Accept page 161 as authority for two-variable forms PM never state?" and chose "Yes, page 161 is enough"; we had recommended the opposite. The same day he relayed that Codex approves it "with qualifications", and asked to "amend the fidelity standard to recognize expressly authorized but unenumerated multivariable analogues":
+
+> 1. The corresponding ∗10 proposition is identifiable.
+> 2. The multivariable transformation is structurally faithful.
+> 3. All binding, scope, freshness and typing conditions are met.
+> 4. The analogue is independently derivable in the relevant calculus without introducing a new primitive.
+> 5. No additional substantive inference is concealed by the generalization.
+>
+> Record these dependencies as textually authorized, unnumbered analogues. Do not invent ∗11 identifiers or represent them as individually printed theorems. […] Apply this rule prospectively wherever the same textual authorization genuinely applies. Do not extend it into a general licence for uncited mathematical reasoning.
+
+**T5.** Where PM direct an analogy, and the model cites a proposition of ∗10 of which ∗11 has no counterpart, its form for two variables may be used if all five conditions are met. The route is at best EXACT-ANALOGUE.
+
+- **Two passages are needed.** One is for the form: "All the propositions of ∗10 have analogues which hold for two or more variables" (p. 161). The other directs the analogy at that place: p. 226 for ∗23, p. 212 for ∗21. Page 161 alone does not make T5 apply.
+- **How the conditions are read.** (1) The model's own line or bracket cites the number. (2) (x, y) stands for x throughout, in the order of ∗11·01, and nothing else changes. (3) and (4) The form is stated by itself in Lean, with its quantifiers written out, and proved with no axiom of comprehension or reducibility. (5) If the route draws more from it
+  than it says, the further step is recorded and must be allowed on its own account.
+- **It is recorded** in `UNNUMBERED-ANALOGUES.csv`, a row for each use, and in the column "tacit_steps" as "T5 ∗10·N for (x, y)". The Lean names begin with "xy". They are ours, and no number of ∗11 is given.
+- **What it does not do.** Where the model itself leaves the proposition of ∗10 out, the route stays as the model is: ∗23·48 and ∗23·49 stay PARTIAL. It does not touch the commutative and associative laws, ∗13·16 or ∗11·55, which are not forms of ∗10 for more variables.
+
+### 4.7 A correction by the authors (provisional)
+
+29 December 2026. Jack asked the project's coordinator, another Claude, to settle the open decisions. This is its choice, provisional until Codex has checked it.
+
+- RECONSTRUCTED is for a route where something printed "had to be emended or supplied by us" (version 1, §2). **Where PM themselves correct a statement in a printed list of errata, that correction alone does not lower the class.** The route is marked "author-corrected" in the column "emendations", with the list, and classed on its other grounds.
+- Our own emendations still lower it, also where they are well supported. So ∗23·84 and ∗23·85 stay RECONSTRUCTED.
+- The printed form, and its refutation if there is one, stay on record.
+- It concerns ∗23·81, and ∗25·37 and ∗25·412, which are PARTIAL on other grounds. In the 150 routes of ∗14, ∗20 and ∗21 it changes nothing: there the 1912 list has only ∗14·111, where E1 departs from it (`AUDIT.md` §12).
 
 ## 5. Discharged by definition
 
@@ -235,7 +260,9 @@ tacit_steps, exchanges, discharged_by_definition, emendations, uncited, lean_rou
 | 2.0 | 26 December 2026 | Jack's approval of CC-126 with amendments (after Codex's review of PR #193): T3 on five conditions, list T3-1.0, §§5 to 7 and 9 |
 | 2.1 | 26 December 2026 | T4.1 (§4.2), by Jack, relaying Codex. It closes the one question that 2.0 had left open. Nothing else changes, so that a class given under 2.0 stands under 2.1 |
 | 2.2 | 26 December 2026 | T3.1 (§4.3), by Jack, relaying Codex. It answers the question that 2.1 had left open. The list T3-1.0 is as it was, and a class given under 2.1 stands under 2.2 |
+| 2.3 | 29 December 2026 | T5 (§4.6), by Jack, relaying Codex, on five conditions. It amends §4.5 (3) and nothing else, so a class given under 2.2 stands under 2.3 unless it turned on a missing counterpart in ∗11 |
+
+**Under 2.3, provisional:** 29 December 2026, a correction by the authors themselves (§4.7).
 
 **Decisions under 2.2, without a new version:** 26 December 2026, ∗13·16 and ∗11·55 stay substantive (§4.4).
 28 December 2026, by Jack, relaying Codex: the reach of p. 221, commutative and associative laws, transfer by analogy, ∗14·3, the readings of ∗20·53 ·54 and ∗21·53 ·54 (§4.5), and definitions by proved equivalence (§5.1).
-29 December 2026, by Jack: p. 161 is authority for a two-variable form that ∗11 does not state (§4.5 (3)).
