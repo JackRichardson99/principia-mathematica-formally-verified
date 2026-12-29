@@ -541,6 +541,13 @@ quantifier. It proves ∗9·21, ∗9·22, ∗9·3, ∗9·31 and 85 of the 130 pr
 It is one reconstruction, not *the* historical calculus. PR #203 was wrong that PM gives no way to count repetitions: p. 135 does.
 `scripts/check_cc012.py` now covers 3550 declarations.
 
+## CC-155 (26 Dec)
+
+Provisional, pending review by Codex; draft only, on `claude/calculi-strength-cc155`, stacked on `claude/practice-calculus-cc151`. See
+`handover/cc-155/COMPARISON.md`. For admissible formulas `HistX` is contained in `Trace`. `Prac` and `Trace` prove the same wherever the
+strength of `Prac` is known, and `Prac` and `Stage` are incomparable. Open: `Prac` in `Trace` for the rest, `XTrace` against `Trace`, `XTrace` against `GTrace`.
+`scripts/check_cc012.py` now covers 3587 declarations.
+
 ## CC-152 and CC-156, second round (27 Dec, no least calculus, and the count of p. 135)
 
 Provisional, pending review by Codex; draft only, on `claude/practice-least-cc152`, stacked on PR #212. See
@@ -555,3 +562,11 @@ By Codex's direction, passed on by Jack, `Prac` is the provisional working recon
 be the historical one. See `handover/cc-177/PRAC-ADOPTED.md`. New results in `handover/cc-177/STRENGTH-LIMITS.md`, provisional, pending review by Codex: two more limits on the
 theorems of `Prac`; no least calculus whatever functions are allowed; in the experimental calculus `Own`, some instances with n+1 variables in all three letters take one application more, for every n. Revised on 29 December after Codex's review: `Own` is kept for comparison and is not an established rendering of p. 135. Draft only, on
 `claude/prac-adopted-cc177`, stacked on PR #217. `scripts/check_cc012.py` now covers 3660 declarations.
+
+## CC-189 (29 Dec, the comparisons with `Trace`, `XTrace` and `GTrace`)
+
+Provisional, pending review by Codex; draft only, on `claude/m2-trace-cal-cc189`, which joins PR #209 and PR #221. See `handover/cc-189/TRACE-COMPARISON.md`.
+In a context with enough names (`GenX.Supply G`), every admissible (`Fine G p`) theorem of `Prac` is a theorem of `Trace`, and `Trace` has more. In the structures `PValues` with finitely
+many values, ∗1·2 passes from the elementary values to all that are built by the quantifiers. The link from these structures to `XTrace` and `GTrace` is not formalized.
+Open: `XTrace` against `Trace`, `XTrace` against `GTrace`. `Near` of `CalculiCompare.lean` is called `NearCa` there, because of a clash of names.
+`scripts/check_cc012.py` now covers 3743 declarations.
