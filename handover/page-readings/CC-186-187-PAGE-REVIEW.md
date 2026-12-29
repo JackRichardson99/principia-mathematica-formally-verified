@@ -115,14 +115,15 @@ on the page too, and no row changes status.** Six rows quote the transcription w
 | S088 | ∗84·135, p. 542 | "Cls ex² excl"; the transcription drops "ex" from ∗84·13 to ∗84·135 |
 | Q028, Q029 | ∗37·24, p. 299 | (∃y, β), not (∃x, β) |
 
-## 7. An omission notice on p. 272 not recorded in the handover files
+## 7. The omission notice on p. 272
 
 Before ∗34·3, PM say that to prove two relations equal they establish xRy .≡. xSy, then pass to the equation by
 ∗11·11 (with ∗11·3 under a hypothesis) and ∗21·43, and then: "We shall in future omit these steps". A like ellipsis
 is announced for equality of classes.
 
-It speaks of the future, so on its wording it reaches from ∗34·3 on and not back to ∗20 to ∗25. A search of `handover/` on
-the project's branches found no mention of it. It will matter from ∗34 on.
+It speaks of the future, so on its wording it reaches from ∗34·3 on and not back to ∗20 to ∗25. It is
+already recorded and discussed in `handover/omissions/NOTICES.csv` (N21) and `CONVENTIONS.md` (#222). The first version
+of this section said that it was not recorded; that was wrong.
 
 ## 8. Errata of 1912 that bear on this repository
 
