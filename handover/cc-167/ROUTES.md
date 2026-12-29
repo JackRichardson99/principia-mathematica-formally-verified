@@ -1,7 +1,7 @@
 # ∗23: results and routes (CC-159 to CC-167)
 
 26 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** **Amended twice:** on 28 December 2026 five routes of §3 became PARTIAL (§8), and on 29 December they went back to EXACT-ANALOGUE (§9). **The figures of §§1 to 7 hold again;** those of §8 are superseded and kept. Base: `claude/star22-audit-cc142` (PR #201), which is unchanged.
+**Nothing here has been independently verified.** **Amended twice:** on 28 December 2026 five routes of §3 became PARTIAL (§8), and on 29 December they went back to EXACT-ANALOGUE (§9). On the same day ∗23·81 and ∗23·74 changed (§10). **The present figures are in §10:** 61 EXACT-ANALOGUE, 2 RECONSTRUCTED, 9 PARTIAL. Those of §§1 to 9 are kept as they were given. Base: `claude/star22-audit-cc142` (PR #201), which is unchanged.
 
 ## 1. Results
 
@@ -123,20 +123,44 @@ So the emendation of ∗22·84 ·85 is supported and still editorial, and RECONS
 
 **The notice of p. 221** names ∗22·33 ·34 ·35 and ∗20·43 and no number of ∗21 or ∗23. In ∗23 a reference is left out where the model leaves it out, on the strength of p. 226.
 
-## 9. Decision of 29 December 2026: p. 161 is enough
+## 9. Decision of 29 December 2026: T5, and the five routes again
 
-The question left open in §8 was put to Jack: "Accept page 161 as authority for two-variable forms PM never state?" The answer: "Yes, page 161 is enough". We had recommended the opposite. The passage is "All the propositions of ∗10 have analogues which hold for two or more variables. The more important of these are proved in what follows."
+The question left open in §8 was put to Jack: "Accept page 161 as authority for two-variable forms PM never state?" The answer was "Yes, page 161 is enough"; we had recommended the opposite. He then relayed Codex's approval: "The combined authority of pp. 161 and 226 permits restoration of the five affected ∗23 routes to EXACT-ANALOGUE", on five conditions.
+They are T5, version 2.3 of the standard (`STANDARD.md` §4.6, on `claude/standard-decisions-cc172`). Each route was checked against them, and `UNNUMBERED-ANALOGUES.csv` has the finding for each.
 
-| Route | Wanted for (x, y) | #211 | 28 December | Now |
-|---|---|---|---|---|
-| ∗23·351 | ∗10·251 | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
-| ∗23·45 | ∗10·413 | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
-| ∗23·551 | ∗10·411 | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
-| ∗23·59 | ∗10·413 | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
-| ∗23·73 | ∗10·411 | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
+| Route | 1. Identifiable | Unnumbered analogue, in Lean | 5. Anything more drawn from it? | #211 | 28 December | Now |
+|---|---|---|---|---|---|---|
+| ∗23·351 | ∗10·251, in a line of ∗22·351 | `xy_10_251` | no | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
+| ∗23·45 | ∗10·413, in the last line of ∗22·45 | `xy_10_413` | ∗11·33, by T3-07 | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
+| ∗23·551 | ∗10·411, the reference of ∗22·551 | `xy_10_411` | no | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
+| ∗23·59 | ∗10·413, in the last line of ∗22·59 | `xy_10_413` | ∗11·33, by T3-07 | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
+| ∗23·73 | ∗10·411, the reference of ∗22·73 | `xy_10_411` | no | EXACT-ANALOGUE | PARTIAL | **EXACT-ANALOGUE** |
 
-- **Counts:** 61 EXACT-ANALOGUE, 3 RECONSTRUCTED, 8 PARTIAL. Of the 61, 34 inherit PARTIAL by the printed citations, and 55 with the references that PM say they leave out in ∗22.
-- **The ground is not the one of #211.** Then we argued from ∗21·3 and ∗21·21, where PM cite ∗10·43 and ∗10·32 for two variables themselves. That argument stays given up. The authority now is p. 161, for the form, with p. 226 for the analogy.
-- **What it does not do.** Page 161 supplies the two-variable form of a proposition that the model cites. It does not excuse a reference that the model leaves out: ∗23·48 and ∗23·49, which want an uncited ∗10·413 as their models do, stay PARTIAL.
-- ∗23·6, ·633 and ·74 cite one of the five; the columns "…_substituted" are as in #211 again. In the five rows "class_before" has both earlier classes.
-- PM print no number for these forms, so the column "no_printed_counterpart" still marks the five.
+- **2 and 3, structure, binding, scope, freshness, types.** Each is stated with "(x)" over "(y)" written out, and has (x, y) for x and no other change. The originals were read on pp. 149 and 154. The form for one variable and the form for two are instances of one Lean theorem. No order of quantifiers is changed.
+- **4, derivable.** `analogues_pure` proves the three in the calculus with no axiom of comprehension, reducibility or ∗13·101. Nothing is added to the calculus.
+- **5 turned something up.** ∗10·413 ends in "≡ₓ", and ∗22·45 ·59 and ∗23·45 ·59 need "≡" between the closed expressions. That is ∗10·271, or ∗11·33, which our lemma `n10_413` made silently. It is allowed by T3-07, on the same conditions as at ∗22·43. It is now a row in `TACIT-STEPS.csv` for each of the four, and `use_10_413` makes it by itself. No class turns on it.
+- **Counts:** 61 EXACT-ANALOGUE, 3 RECONSTRUCTED, 8 PARTIAL. Of the 61, 34 inherit PARTIAL by the printed citations, and 55 with the references that PM say they leave out in ∗22. Uncited quantifier steps: 27, for the 25 of §3.
+- **The ground is not the one of #211.** Then we argued from ∗21·3 and ∗21·21, where PM cite ∗10·43 and ∗10·32 for two variables themselves. That argument stays given up.
+- **What it does not do.** ∗23·48 and ∗23·49 want an uncited ∗10·413, as their models do, and stay PARTIAL. T5 gives a form of what the model cites, and excuses no reference that the model leaves out.
+- ∗23·6, ·633 and ·74 cite one of the five; the columns "…_substituted" are as in #211 again. In the five rows "class_before" has both earlier classes, and "no_printed_counterpart" still marks them.
+
+**New Lean:** `Research/M3/Analogues23.lean`, ten theorems.
+
+## 10. Choices of 29 December 2026, provisional until Codex has checked them
+
+Jack asked the project's coordinator, another Claude, to settle the open decisions. These are its choices and not Jack's or Codex's own words. Each can be undone: "class_before" has the class that it replaces. The last item is a finding of ours.
+
+- **∗23·81: RECONSTRUCTED → EXACT-ANALOGUE, author-corrected.** The page has "∸R ⋐ ∸S", which is false. The "Additional errata to Volume I" in Volume II (1912) say: 'p. 228, in ∗23·81, for "∸R ⋐ ∸S" read "∸S ⋐ ∸R"'. A correction by the authors does not of itself lower the class (`STANDARD.md` §4.7).
+  On its other grounds the route is as ∗22·81, which is EXACT on references alone. The printed form and its refutation stay on record.
+- **∗23·84 and ∗23·85 stay RECONSTRUCTED.** Their models rest on our own emendation of ∨ to ∪, which no list of the authors' errata has.
+- **∗23·45 is printed with ⊃ only** (p. 227), and no list of errata mentions it. ∗25·47 needs the converse. Its class stands, since the route proves what is printed.
+- **∗23·74: EXACT-ANALOGUE → PARTIAL.** Found while recording ∗23·45. ∗22·74 uses ∗22·45 twice as an equivalence, and so does the proof of ∗23·74 by analogy, but ∗23·45 gives only ⊃. The converse is derivable (`p23_45_lines`) and neither printed nor cited. ∗25·47 has the same gap and it is counted there, so it has to be counted here. We had overlooked it in #211.
+  If ∗23·45 is one day read with ≡, ∗23·74 goes back.
+
+| Local class | #211, and §9 | Now |
+|---|---|---|
+| EXACT-ANALOGUE | 61 | **61** (with ∗23·81, without ∗23·74) |
+| RECONSTRUCTED | 3 | **2** |
+| PARTIAL | 8 | **9** |
+
+Of the 61, **33** inherit PARTIAL by the printed citations and 28 do not; with the references that PM say they leave out in ∗22 it is **55** and 6. No other route cites ∗23·74 or ∗23·81.

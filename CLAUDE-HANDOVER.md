@@ -556,11 +556,13 @@ Jack relayed Codex's directions. ∗24 keeps all its classes (`handover/star24/R
 3 RECONSTRUCTED, 13 PARTIAL (`handover/cc-167/ROUTES.md` §8). Whether p. 161 authorizes them is a question for Jack or Codex. ∗23·84 and ·85 stay RECONSTRUCTED. The standard itself is amended on `claude/standard-decisions-cc172`.
 Provisional; draft only, on `claude/star23-24-decisions-cc178`, stacked on PR #218. No Lean file changes.
 
-**29 December 2026.** Jack accepted p. 161 as authority for the two-variable forms that ∗11 does not state. The five routes (∗23·351 ·45 ·551 ·59 ·73) go back to EXACT-ANALOGUE, so ∗23 has 61, 3 and 8 again (`handover/cc-167/ROUTES.md` §9). The paragraph above is superseded on that point.
+**29 December 2026.** Jack, relaying Codex: pp. 161 and 226 together authorize the two-variable forms that ∗11 does not state, on five conditions (T5, version 2.3 of the standard). The five routes (∗23·351 ·45 ·551 ·59 ·73) meet them and go back to EXACT-ANALOGUE, so ∗23 has 61, 3 and 8 again (`handover/cc-167/ROUTES.md` §9, `UNNUMBERED-ANALOGUES.csv`, `Research/M3/Analogues23.lean`).
+The check showed a step that we had not recorded, ∗10·271 after ∗10·413 in ∗22·45 ·59 and ∗23·45 ·59. It is allowed by T3-07 and changes no class. The paragraph above is superseded on the five routes.
+Provisional choices of the same day by the project's coordinator, at Jack's request, for Codex to check: ∗23·81 is author-corrected and EXACT-ANALOGUE; ∗23·84 ·85 stay RECONSTRUCTED. We found that ∗23·74 needs the converse of ∗23·45, which is printed with ⊃ only, and made it PARTIAL. **∗23 has now 61 EXACT-ANALOGUE, 2 RECONSTRUCTED, 9 PARTIAL** (`handover/cc-167/ROUTES.md` §10).
 
 ## ∗25, the universal relation, the null relation and existence of relations (CC-181 to CC-184, 28 Dec)
 
 All provisional, pending review by Codex; draft only, on `claude/project-thread-sygs6p`, stacked on `claude/star23-24-decisions-cc178` (PR #223). Files in `handover/star25/`; start with `ROUTES.md`. ∗25 is complete: 3 definitions, 70 propositions, all proved.
 ∗25·37 and ∗25·412 are misprinted on p. 242 and refutable as printed; they are proved as PM correct them in Vol. II (1912), "Additional errata to Volume I". PM print no demonstration, so no route is EXACT: 47 EXACT-ANALOGUE, 23 PARTIAL.
 Of the 47, 42 inherit PARTIAL by the printed citations, and 43 with the omitted references. 47 propositions follow from strict comprehension without reducibility; the other 23 need ∗12·11 at a letter. Statement fidelity, local fidelity, inherited fidelity and derivability have
-separate tables. ∗25 is the last number before ∗30, which is not begun. `scripts/check_cc012.py` now covers 3165 declarations.
+separate tables. ∗25 is the last number before ∗30, which is not begun. `scripts/check_cc012.py` now covers 3175 declarations.

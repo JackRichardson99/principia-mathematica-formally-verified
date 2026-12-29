@@ -1,7 +1,7 @@
 # ∗25, the universal relation, the null relation and the existence of relations: results and routes (CC-181 to CC-184)
 
 28 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** Base: `claude/star23-24-decisions-cc178` (PR #223, commit 225aa61), which has ∗24 (PR #218) with the decisions of 28 and 29 December. Both are unchanged.
+**Nothing here has been independently verified.** Base: `claude/star23-24-decisions-cc178` (PR #223, commit 1e150e1), which has ∗24 (PR #218) with the decisions of 28 and 29 December. Both are unchanged.
 
 ## 1. Results
 
@@ -44,7 +44,7 @@ Citations are replaced thus: ∗24·N by ∗25·N, ∗22·N by ∗23·N, ∗20·
 
 ## 3. Local classes
 
-Standard: CC-126, version 2.2. The basis is "as in" for every route.
+Standard: CC-126, version 2.3. The basis is "as in" for every route.
 
 | Class | Routes | |
 |---|---|---|
@@ -53,9 +53,10 @@ Standard: CC-126, version 2.2. The basis is "as in" for every route.
 
 The 23 are ∗25·101 ·23 ·24 ·34 ·35 ·36 ·37 ·4 ·401 ·411 ·412 ·431 ·432 ·45 ·47 ·48 ·481 ·49 ·491 ·492 ·493 ·494 ·495. In most of them the uncited step is a commutative or associative law (∗23·51 ·52 ·57 ·7), which is not tacit by the decision of 28 December.
 
-- **∗25·47 has a second gap, which its model has not.** ∗24·47 uses ∗22·45 as an equivalence. ∗23·45 is printed with ⊃ only (p. 228), and the converse is needed. It is derivable (`p23_45_lines`), but not printed. So a proof "precisely as in ∗24" needs the ≡ in ∗23·45. This speaks for a misprint there.
+- **∗25·47 has a second gap, which its model has not.** ∗24·47 uses ∗22·45 as an equivalence. ∗23·45 is printed with ⊃ only (p. 227), and the converse is needed. It is derivable (`p23_45_lines`), but not printed. So a proof "precisely as in ∗24" needs the ≡ in ∗23·45. This speaks for a misprint there.
   PM's errata do not list it, and no record of ∗23 is changed.
-- **The two emended routes** are PARTIAL already on account of their models. So the question what class an emendation by PM themselves should have does not arise here. It does for ∗23·81 (§6).
+- **∗25·37 and ∗25·412 are marked "author-corrected".** A correction by the authors in a printed list of errata does not of itself lower a class (`STANDARD.md` §4.7 on `claude/standard-decisions-cc172`, provisional). The two are PARTIAL on account of their models.
+- **T5 is not used.** No route of ∗25 itself needs a form for two variables that ∗11 does not state, so there is no table of such forms here.
 - **p. 221.** ∗21·43 and ∗23·33 ·34 ·35 are left out only where the model leaves out ∗20·43 and ∗22·33 ·34 ·35. `T4-STEPS.csv` has each case.
 - **Tacit steps.** 14, those of ∗24, by T3-06, T3-07 and T3-09. No quantifiers are exchanged.
 
@@ -67,7 +68,7 @@ The 23 are ∗25·101 ·23 ·24 ·34 ·35 ·36 ·37 ·4 ·401 ·411 ·412 ·431 
 | the same, and the references that PM say they omit (p. 221) | **43** | ∗25·104 ·11 ·5 ·58 |
 
 Counted through the citations put for two variables, the figures are the same, 42 and 43 (columns "…_substituted"). The sources are mostly ∗20·13 and ∗20·14, or ∗21·13 and ∗21·14. The five routes of ∗23 that were PARTIAL on 28 December (∗23·351 ·45 ·551 ·59 ·73)
-are EXACT-ANALOGUE again since 29 December, Jack having accepted p. 161, and are no longer among the sources. Neither change moved a class or a figure of ∗25. The procedure was tried on ∗24 first, and gave all 140 recorded classes back.
+are EXACT-ANALOGUE again since 29 December, by T5 (pp. 161 and 226), and are no longer among the sources. No route of ∗25 goes back to ∗23·74, which is PARTIAL now, or to ∗23·81. None of these changes moved a class or a figure of ∗25. The procedure was tried on ∗24 first, and gave all 140 recorded classes back.
 
 ∗1 to ∗13 have no classes, and count for nothing. Neither figure is about derivability.
 
@@ -87,10 +88,10 @@ are EXACT-ANALOGUE again since 29 December, Jack having accepted p. 161, and are
 
 ## 6. Open questions, for Jack and Codex
 
-1. **What class has a statement that PM themselves correct?** The same errata list ∗23·81, with the correction we had made. It is RECONSTRUCTED because its statement is emended. Should an emendation on PM's own authority still lower the class? I have left ∗23 as it is.
-2. **∗23·45:** should its record say that ∗25·47 needs ≡ there?
-3. **A second reader for pp. 241–243.** I read them once, on one copy.
-4. **May the work go on to ∗30?** It is not authorized.
+The class of a statement that PM correct, and the note on ∗23·45, were settled provisionally on 29 December (`handover/cc-167/ROUTES.md` §10).
+
+1. **A second reader for pp. 241–243.** I read them once, on one copy.
+2. **May the work go on to ∗30?** It is not authorized.
 
 ## 7. Not shown
 

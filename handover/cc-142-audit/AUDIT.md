@@ -37,7 +37,7 @@ without "inherits PARTIAL".
 | File | Contents |
 |---|---|
 | `ROUTE-CLASSES.csv` | all of ∗22 in one table, with the columns of the standard and four more (§5) |
-| `TACIT-STEPS.csv` | the 25 uncited quantifier steps, each with the print before and after, the rule and the Lean lemma |
+| `TACIT-STEPS.csv` | the 27 uncited quantifier steps (25 until 29 December 2026, see §3), each with the print before and after, the rule and the Lean lemma |
 | `T4-STEPS.csv` | every reference that PM say they leave out, in 29 routes: what it does, the Lean lemma, PM's authority, page and scope |
 | `CONCORDANCE.csv` | each printed line beside the Lean statement of it; one row where there is only a bracket |
 | `Star22Audit.lean` | the identities by which a citation is discharged by definition |
@@ -54,6 +54,9 @@ since a real variable x of PM is bound in Lean, and PM's own step is only a deta
 4. *No further premiss.* The lemmas have none. In the six routes that turn an equation round, only `sm_symm` is the T3 step;
    the passage between = and ≡ₓ before and after it is ∗20·43, which is a matter for T4.1.
 5. *Named.* In the table.
+
+**Added on 29 December 2026.** ∗10·413 ends in "φx ⊃ ψx .≡ₓ. χx ⊃ θx" (p. 154), and the last lines of ∗22·45 and ∗22·59 have "≡" between the closed expressions. The step between is ∗10·271, by T3-07. `n10_413` makes it together with ∗10·413, and the table did not say so. It has now two rows more, both PM's.
+The conditions are met as for ∗22·43, and no class changes. The figures 25 and 14 in this section are from before, and are now 27 and 16.
 
 `lines`, `lines_imp` and `n10_413` are not named in the list. They are made of `necN`, `kN` and `under2`, which are.
 From ∗22·63 on, steps with ∗10 are under PM's own notice (p. 223) and so under T4. They are named in the column
