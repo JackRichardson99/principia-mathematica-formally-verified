@@ -1,0 +1,31 @@
+id,assignment,status,where,note
+DU-001,Inventory of outstanding verification requests,COMPLETED-PROVISIONAL,Historical/VERIFICATION-REQUESTS.csv,
+DU-002,∗23·81 witness,INDEPENDENTLY-CHECKED,Historical/ERRATA-REGISTER.csv,"authors' errata of 1912, p. viii"
+DU-003,∗22·84 and ∗22·85,INDEPENDENTLY-CHECKED,Historical/ERRATA-REGISTER.csv,one 1910 copy and the second edition
+DU-004,"Pages for ∗14·111, ∗14·16, ∗20·63, ∗9·3",REQUIRES-ADJUDICATION,Historical/ERRATA-REGISTER.csv,three settled; ∗14·111 depends on how the erratum is counted (F-10)
+DU-005,"∗24, pp. 231-240, against the ledger",COMPLETED-PROVISIONAL,Historical/VERIFICATION-REQUESTS.csv,
+DU-006,"Notices on pp. 161, 212, 221, 226",INDEPENDENTLY-CHECKED,Historical/OMISSION-CONVENTIONS.md,
+DU-007,Catalogue of authorized omissions,COMPLETED-PROVISIONAL,Historical/OMISSION-CONVENTIONS.md,volumes II and III not searched
+DU-008,Errata register,COMPLETED-PROVISIONAL,Historical/ERRATA-REGISTER.csv,no second copy of the first edition could be opened
+DU-009,Fidelity standard,COMPLETED-PROVISIONAL,Fidelity/STANDARD-REVIEW.md,"F-01, F-02, F-04, F-09"
+DU-010,Five routes of ∗23,INDEPENDENTLY-CHECKED,Fidelity/STANDARD-REVIEW.md,
+DU-011,"∗20·13, ∗20·14, ∗21·13, ∗21·14",INDEPENDENTLY-CHECKED,Fidelity/STANDARD-REVIEW.md,
+DU-012,Uncited reversal of identity,COMPLETED-PROVISIONAL,Fidelity/STANDARD-REVIEW.md,F-07
+DU-013,∗14·3,COMPLETED-PROVISIONAL,Fidelity/STANDARD-REVIEW.md,
+DU-014,Blind audit of 100 routes,COMPLETED-PROVISIONAL,Fidelity/BLIND-AUDIT.csv,sample drawn and answers frozen before the project's classes were opened; the auditor is a language model
+DU-015,Agreement and kappa,INDEPENDENTLY-CHECKED,"Fidelity/DISAGREEMENTS.csv, Fidelity/MCGINNIS-COMPARISON.csv","87 of 100, kappa 0.80"
+DU-016,Inherited fidelity reproduced,INDEPENDENTLY-CHECKED,Fidelity/DEPENDENCY-AUDIT.md,114 and 137 of 193
+DU-017,Warrant for restricted and generalized ∗9·1 and ∗9·11,REQUIRES-ADJUDICATION,Foundations/CALCULUS-REVIEW.md,three readings; Landini not read in full
+DU-018,"Hist, Prac, LeftC, RightC, Own",COMPLETED-PROVISIONAL,Foundations/CALCULUS-REVIEW.md,
+DU-019,XTrace and GTrace,PARTIAL,Foundations/CALCULUS-REVIEW.md,"GTrace settled (Lean). Trace = XTrace settled for three classes of formulas (Lean, by another session, rebuilt here), residue open. XTrace = GTrace open"
+DU-020,Soundness and vacuous hypotheses,COMPLETED-PROVISIONAL,Foundations/SOUNDNESS-REVIEW.md,both heads rebuilt
+DU-021,Predicative by order and by matrix,COMPLETED-PROVISIONAL,Foundations/REDUCIBILITY-REVIEW.md,
+DU-022,Hierarchy of comprehension and reducibility,COMPLETED-PROVISIONAL,Foundations/REDUCIBILITY-REVIEW.md,hereditary reading open
+DU-023,∗13 by strength,INDEPENDENTLY-CHECKED,Foundations/REDUCIBILITY-REVIEW.md,24 of 25 agree; F-12 on ∗13·192
+DU-024,Assumptions in ∗14,COMPLETED-PROVISIONAL,"Foundations/SOUNDNESS-REVIEW.md, section 4",∗14·3 not tested on models
+DU-025,"Church, Landini, Mares, Peressini",PARTIAL,"Literature/PRIOR-ART.md, Literature/BIBLIOGRAPHY.bib","two abstracts, one encyclopedia report; full texts BLOCKED"
+DU-026,Other formalizations,COMPLETED-PROVISIONAL,Literature/PRIOR-ART.md,"source of four read, none compiled; l-pommeret not read"
+DU-027,Formalization as historical method,COMPLETED-PROVISIONAL,Literature/PRIOR-ART.md,
+DU-028,Originality of the three contributions,COMPLETED-PROVISIONAL,Literature/NOVELTY-ASSESSMENT.md,must be revised once Landini 2000 is read
+DU-029,Referee report,COMPLETED-PROVISIONAL,Philosophy/REFEREE-REPORT.md,
+DU-030,Consolidated package,COMPLETED-PROVISIONAL,Final/,

@@ -1,0 +1,14 @@
+number,stratum,duet_blind,repository,kind,explanation,resolution
+∗14·131,∗14,PARTIAL,EXACT,ARTEFACT,"Duet judged p14_131, the proof in the tree of 466cb65. The class belongs to p14_131_lines (Star14AuditedB.lean, only on the chain #200 to #222), which does use ∗11·6",repository right about its own proof
+∗14·2,∗14,PARTIAL,EXACT,ARTEFACT,as above: p14_2_lines (Star14Audited.lean) uses ∗13·195,repository right
+∗20·18,∗20,PARTIAL,EXACT,ARTEFACT,as above: p20_18_lines (Star20AuditedB.lean) uses ∗20·15,repository right
+∗20·33,∗20,PARTIAL,EXACT,ARTEFACT,as above: p20_33_lines uses ∗20·31,repository right
+∗21·33,∗21,PARTIAL,EXACT,ARTEFACT,as ∗20·33,repository right
+∗14·33,∗14,EXACT,EXACT-ANALOGUE,BOUNDARY,"the bracket gives references, and the text says ""in precisely the same way as ∗14·31"". The standard does not say which basis wins",either; the standard should say
+∗20·59,∗20,EXACT-ANALOGUE,PARTIAL,CONCEDED,Duet missed two uncited uses of ∗11·23,repository right
+∗20·632,∗20,RECONSTRUCTED,PARTIAL,CONCEDED,the cited ∗10·122 is not used; precedence puts PARTIAL before RECONSTRUCTED,repository right
+∗21·632,∗21,RECONSTRUCTED,PARTIAL,CONCEDED,as ∗20·632,repository right
+∗22·55,∗22,EXACT,PARTIAL,SUBSTANTIVE,"the function γ ⊂ α̂ has α̂ under a quantifier, so ∗20·18 needs a change of scope by ∗12·1. Duet had passed over it",repository right by STANDARD §4.1
+∗22·6,∗22,EXACT-ANALOGUE,PARTIAL,SUBSTANTIVE,∗10·1 for ∗20·17 is allowed by p. 206; the scope of γ in the instance is not,"repository right by STANDARD §4.1; the reason is thin, since PM never discuss it"
+∗23·94,∗23,EXACT-ANALOGUE,PARTIAL,SUBSTANTIVE,"as ∗22·6, for relations",repository right by STANDARD §4.1
+∗23·43,∗23,EXACT-ANALOGUE,PARTIAL,SUBSTANTIVE,"the model ∗22·43 stands two lines before the notice of p. 221 and leaves out ∗22·33, so it is PARTIAL; ∗23·43 comes after the notice, but p. 221 does not name ∗23·33",REQUIRES-ADJUDICATION

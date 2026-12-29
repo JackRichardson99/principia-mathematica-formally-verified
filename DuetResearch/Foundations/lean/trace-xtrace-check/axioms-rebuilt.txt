@@ -1,0 +1,215 @@
+'M2.SectionB.Words.upd_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.padF_plain' does not depend on any axioms
+'M2.SectionB.Words.padF_typed' does not depend on any axioms
+'M2.SectionB.Words.padF_scope' does not depend on any axioms
+'M2.SectionB.Words.padF_nat' does not depend on any axioms
+'M2.SectionB.Words.padF_uses' does not depend on any axioms
+'M2.SectionB.Words.padF_ev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.uses_lift' does not depend on any axioms
+'M2.SectionB.Words.lift_ty' does not depend on any axioms
+'M2.SectionB.Words.lift_plain' does not depend on any axioms
+'M2.SectionB.Words.upd_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.form_uses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.form_typed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.form_scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.plain_good' does not depend on any axioms
+'M2.SectionB.Words.form_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.form_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Ind.upd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Rep.fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.form_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.form_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.rep_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.WinP.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.winP_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.valid_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.rep_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.mixL_nil' does not depend on any axioms
+'M2.SectionB.Words.ASteps.apply' does not depend on any axioms
+'M2.SectionB.Words.ev_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.rep_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.elim_l' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.elim_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.rep_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Ent.refl' does not depend on any axioms
+'M2.SectionB.Words.Same.holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Same.elim' does not depend on any axioms
+'M2.SectionB.Words.re_dual' depends on axioms: [propext]
+'M2.SectionB.Words.upd_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.win_sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.win_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.rep_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.le_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.le_sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.tr_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.le_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.le_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.name' does not depend on any axioms
+'M2.SectionB.Words.le_del_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.le_del_ex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.a_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Pr.of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Pr.ent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Pr.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Pr.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Pr.ex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.le_ins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.le_ins2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.del' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.mix_flat' depends on axioms: [propext]
+'M2.SectionB.Words.re_flat' depends on axioms: [propext]
+'M2.SectionB.Words.dual_flat' depends on axioms: [propext]
+'M2.SectionB.Words.re_app' depends on axioms: [propext]
+'M2.SectionB.Words.dual_app' depends on axioms: [propext]
+'M2.SectionB.Words.win_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.cut2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.raw_word' depends on axioms: [propext]
+'M2.SectionB.Words.drinker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.opt_all' does not depend on any axioms
+'M2.SectionB.Words.opt_comp' depends on axioms: [Quot.sound]
+'M2.SectionB.Words.matF_plain' does not depend on any axioms
+'M2.SectionB.Words.matF_typed' does not depend on any axioms
+'M2.SectionB.Words.matF_scope' does not depend on any axioms
+'M2.SectionB.Words.matF_nat' depends on axioms: [Quot.sound]
+'M2.SectionB.Words.mem_pick' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.mem_dual' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.dual_dual' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.dual_pick' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.dual_so' depends on axioms: [propext]
+'M2.SectionB.Words.so_inj' depends on axioms: [propext]
+'M2.SectionB.Words.le_cov' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.pick_app' depends on axioms: [propext]
+'M2.SectionB.Words.mem_lft' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.mem_rgt' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.read_flat' depends on axioms: [propext]
+'M2.SectionB.Words.rep_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.rep_irrel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Pr.re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Pr.irrel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.win_triv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.unpair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.idt_el' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.idt_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.idt_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.pick_so' does not depend on any axioms
+'M2.SectionB.Words.so_mem' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.read1' depends on axioms: [propext]
+'M2.SectionB.Words.idt_all1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.split_none' does not depend on any axioms
+'M2.SectionB.Words.idt_all2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.idt_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.idt_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.push_allI' depends on axioms: [Quot.sound]
+'M2.SectionB.Words.clo_open' does not depend on any axioms
+'M2.SectionB.Words.clo_shift' does not depend on any axioms
+'M2.SectionB.Words.scoped_any' does not depend on any axioms
+'M2.SectionB.Words.scope_any' does not depend on any axioms
+'M2.SectionB.Words.clo_fine' does not depend on any axioms
+'M2.SectionB.Words.act_same' does not depend on any axioms
+'M2.SectionB.Words.form_same' does not depend on any axioms
+'M2.SectionB.Words.fine_adg' does not depend on any axioms
+'M2.SectionB.Words.mixL_map' depends on axioms: [propext]
+'M2.SectionB.Words.pick_map' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.pick_some' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.pick_none' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.pick_cons' depends on axioms: [propext]
+'M2.SectionB.Words.pick_one' depends on axioms: [propext]
+'M2.SectionB.Words.pick_mix_l' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.pick_mix_r' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.mix_ord' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.mix_ord'' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.so_mix' depends on axioms: [propext]
+'M2.SectionB.Words.so_lbl' depends on axioms: [propext]
+'M2.SectionB.Words.At.atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.At.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.At.or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.inr_opt' depends on axioms: [Quot.sound]
+'M2.SectionB.Words.under_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.At.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.pick_map'' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.re_re' depends on axioms: [propext, Quot.sound]
+'M2.SectionB.Words.At.stepL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.At.stepR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Adg.neg' does not depend on any axioms
+'M2.SectionB.Words.Adg.left' does not depend on any axioms
+'M2.SectionB.Words.Adg.right' does not depend on any axioms
+'M2.SectionB.Words.Adg.body' depends on axioms: [Quot.sound]
+'M2.SectionB.Words.at_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.xstep_split' does not depend on any axioms
+'M2.SectionB.Words.XE.x' does not depend on any axioms
+'M2.SectionB.Words.XE.adg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.xe_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.usesT_act' does not depend on any axioms
+'M2.SectionB.Words.hole_of' depends on axioms: [Quot.sound]
+'M2.SectionB.Words.xe_hole' depends on axioms: [Quot.sound]
+'M2.SectionB.Words.at_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.step_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.step_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.trace_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.blocks_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.mixed_fine' does not depend on any axioms
+'M2.SectionB.Words.mixed_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.usesT_inv' depends on axioms: [propext]
+'M2.SectionB.Words.lift_inv' depends on axioms: [propext]
+'M2.SectionB.Words.uses_inv' depends on axioms: [propext]
+'M2.SectionB.Words.term_fix' does not depend on any axioms
+'M2.SectionB.Words.form_fix' does not depend on any axioms
+'M2.SectionB.Words.scopeT_uses' does not depend on any axioms
+'M2.SectionB.Words.scope_uses' does not depend on any axioms
+'M2.SectionB.Words.down_shift' does not depend on any axioms
+'M2.SectionB.Words.shift_down' does not depend on any axioms
+'M2.SectionB.Words.shift_zero' depends on axioms: [propext]
+'M2.SectionB.Words.mkb_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.mkb_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Mild.under' does not depend on any axioms
+'M2.SectionB.Words.Mild.no' does not depend on any axioms
+'M2.SectionB.Words.mild_weak' does not depend on any axioms
+'M2.SectionB.Words.mild_down' does not depend on any axioms
+'M2.SectionB.Words.mild_open' does not depend on any axioms
+'M2.SectionB.Words.mkb_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.mild_plain' does not depend on any axioms
+'M2.SectionB.Words.mild_has' depends on axioms: [propext]
+'M2.SectionB.Words.mild_ok' depends on axioms: [propext]
+'M2.SectionB.Words.inst_lift' does not depend on any axioms
+'M2.SectionB.Words.under_lift' does not depend on any axioms
+'M2.SectionB.Words.tr_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.tr_post' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.tr_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.tr_shift'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.tr_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.adg_plain' does not depend on any axioms
+'M2.SectionB.Words.allI_typed' does not depend on any axioms
+'M2.SectionB.Words.Adg.act' does not depend on any axioms
+'M2.SectionB.Words.mkb_adg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.tr_adg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.tr_uses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.fine_of' does not depend on any axioms
+'M2.SectionB.Words.tr_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.tr_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.xsteps_map' does not depend on any axioms
+'M2.SectionB.Words.xsteps_trans' does not depend on any axioms
+'M2.SectionB.Words.xstep_act' does not depend on any axioms
+'M2.SectionB.Words.mkb_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Tz.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Tz.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Tz.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Tz.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.Tz.bind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.tz_l' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.tz_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.tz_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.step_tz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.steps_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.xin_of' does not depend on any axioms
+'M2.SectionB.Words.Sorts.inst' does not depend on any axioms
+'M2.SectionB.Words.Sorts.set' does not depend on any axioms
+'M2.SectionB.Words.tr_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.body_mkb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.down_open' does not depend on any axioms
+'M2.SectionB.Words.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.tr_same_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.elem_of' depends on axioms: [Quot.sound]
+'M2.SectionB.Words.trace_of_xin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.trace_xtrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M2.SectionB.Words.trace_xind' depends on axioms: [propext, Classical.choice, Quot.sound]

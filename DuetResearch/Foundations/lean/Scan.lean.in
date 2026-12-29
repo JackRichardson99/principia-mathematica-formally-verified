@@ -1,0 +1,33 @@
+/- One line for each theorem of MODULE: axioms, head symbols of its hypotheses, head symbol of its conclusion.
+   One line for each axiom, opaque constant or unsafe definition it declares. -/
+open Lean Meta Elab Command
+partial def Duet.head (e : Expr) : MetaM String := do
+  let e := e.consumeMData
+  if e.isForall then
+    if e.isArrow && e.bindingBody!.isConstOf ``False then return "¬" ++ (← Duet.head e.bindingDomain!)
+    return ← forallTelescope e fun _ b => return "∀" ++ (← Duet.head b)
+  match e.getAppFn with
+  | .const n _ =>
+    if n == ``Not then return "¬" ++ (← Duet.head e.appArg!)
+    if n == ``Exists then return "∃"
+    return n.toString
+  | .fvar _ => return "var"
+  | _ => return "?"
+run_cmd liftTermElabM do
+  let env ← getEnv
+  let some i := env.getModuleIdx? `MODULE | throwError "no module"
+  for c in env.header.moduleData[i.toNat]!.constNames do
+    let some ci := env.find? c | continue
+    match ci with
+    | .axiomInfo _ => IO.println s!"A|MODULE|{c}|axiom"
+    | .opaqueInfo _ => IO.println s!"A|MODULE|{c}|opaque"
+    | .thmInfo t =>
+      if c.isInternal then continue
+      let ax ← collectAxioms c
+      forallTelescope t.type fun xs b => do
+        let mut hs : Array String := #[]
+        for x in xs do
+          let ty ← inferType x
+          if ← isProp ty then hs := hs.push (← Duet.head ty)
+        IO.println s!"T|MODULE|{c}|{",".intercalate (ax.toList.map (·.toString))}|{",".intercalate hs.toList}|{← Duet.head b}"
+    | ci => if ci.isUnsafe then IO.println s!"A|MODULE|{c}|unsafe"

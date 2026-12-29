@@ -1,0 +1,27 @@
+id,request,asked_in,page_1910,answer,read_by,status,missing_evidence
+HV-01,∗14·17 line (4) and ∗14·171: instance of ∗12·1,cc-090,"188, 189",printed as transcribed,Codex; Duet S1,INDEPENDENTLY-CHECKED,
+HV-02,"""A function is said to be predicative when it is a matrix.""",cc-090,172,"confirmed: ""A function is said to be predicative when it is a matrix."" followed by ""“Matrix” or “predicative function” is a primitive idea.""",Duet S1,INDEPENDENTLY-CHECKED,
+HV-03,"three or more variables ""not indispensable for our purpose, and are therefore not made in this work""",cc-090,174,"confirmed; the words stand BEFORE ∗12·1, not after ∗12·11 as the list has it",Duet S1,INDEPENDENTLY-CHECKED,
+HV-04,"""an argument u, which may itself be either an individual or a function of any order""",cc-120; left open in PR #225 and CC-190 §7(13),174,"confirmed word for word; stands before ∗12·1, not after it",Duet S1,INDEPENDENTLY-CHECKED,
+HV-05,∗13·192 line (2): no citation of ∗13·16,cc-090,179,"confirmed: ""b = c . ψc"", then [∗13·13] ⊃ : ψb; no ∗13·16",Duet S1,INDEPENDENTLY-CHECKED,
+HV-06,"∗13·21, ·22 citations",cc-090,179-180,"confirmed: ∗13·21 cites ∗11·62, ∗13·191 twice; ∗13·22 cites ∗11·55, ∗13·195 twice",Duet S1,INDEPENDENTLY-CHECKED,
+HV-07,∗14·111 last line; ∗14·131; ∗14·15; ∗14·32; ∗20·03; ∗21·111; ∗21·702,cc-090 and cc-120 PAGE-IMAGE-LIST.md,184-216,see ERRATA-REGISTER.csv,Duet S1,INDEPENDENTLY-CHECKED,
+HV-08,"""merely repeating the proofs"" after ∗20·08",cc-120; open in CC-190,199,confirmed: the first set (∗20·1 to ·43) is repeated for classes of classes,Duet S1,INDEPENDENTLY-CHECKED,
+HV-09,which of two class symbols has the larger scope,cc-120; open in CC-190,201,"confirmed, in the note to ∗20·13 (not before ∗20·1): ""remembering the convention that ẑ(ψz) is to have a larger scope than ẑ(χz) because it occurs first""",Duet S1,INDEPENDENTLY-CHECKED,
+HV-10,"∗20·3: the four lines, ∗12·1 cited last","cc-090, cc-120; open in CC-190",203,confirmed: ∗20·1; (∗20·02); ∗10·43; ∗10·35; ∗12·1,Duet S1,INDEPENDENTLY-CHECKED,
+HV-11,∗20·61 and the text there,cc-120,206,read; the paragraph before ∗20·6 is in OMISSION-CONVENTIONS.md,Duet S1,INDEPENDENTLY-CHECKED,
+HV-12,"∗21·3; ""It is ∗12·1, not ∗12·11, which is required""","cc-090, cc-120; open in CC-190",214,confirmed,Duet S1,INDEPENDENTLY-CHECKED,
+HV-13,"∗33·13, ∗34·1, ∗37·1, ∗40·1, ∗40·11 compound conditions",cc-090,"263, 270, 296, 320",not looked at by Duet; outside the formalized part,none,PARTIAL,page images are reachable; only needed when ∗33 is begun
+HV-14,∗23·81: an unannotated or second first-edition witness,CC-186,228,printed ∸R ⋐ ∸S; authors' errata quote and correct it; second edition has the corrected form,"Duet S1, S2, S3",INDEPENDENTLY-CHECKED,a second physical 1910 copy
+HV-15,"∗22·84, ·85 typography",CC-187,224; 2nd ed. 211,∨ in both editions,"Duet S1, S3",INDEPENDENTLY-CHECKED,
+HV-16,"second reader for ∗14·16, ∗20·63, ∗14·203, ∗20·703, ∗20·81, ∗9·3",PR #225 §9,140-209,all agree with the record,Duet S1 (∗14·144 only at normal size),COMPLETED-PROVISIONAL,
+HV-17,second reader for pp. 241-243 (∗25),CC-190 §7(11),241-243,statements and the two misprints agree,Duet S1,INDEPENDENTLY-CHECKED,
+HV-18,second reader for the 119 rows of omissions,CC-190 §7(11),various,not repeated by Duet,Claude Code,PARTIAL,a reader who is not Claude
+HV-19,second reader for the notices N01-N30,CC-190 §7(11),101-602,"N05, N07-N09, N11-N18, N21 read on the 1910 page; N01, N03, N15, N17-N21, N23-N28, N30 found again in S3 by search","Duet S1, S3",INDEPENDENTLY-CHECKED,
+HV-20,∗3·3: is ∗2·15 applied directly,OPEN-QUESTIONS.md 2,117,not looked at,none,PARTIAL,page 117
+HV-21,∗4·71: which projection is explicit,OPEN-QUESTIONS.md 3,126,not looked at,none,PARTIAL,page 126
+HV-22,pp. 95-102 against the calculus specification (#109),OPEN-QUESTIONS.md 4,95-102,not looked at,none,PARTIAL,pages 95-102
+HV-23,"∗2·75 to ·83, ∗2·85, ·86, ∗3·03, ·22, ·26, ∗4·87, ∗5·53 to ·55, ·71, ·74, ·75 (Section A)","CL-008, CL-147",104-131,most still open in the register,Claude Code in part,PARTIAL,Section A pages; ∗3·22 and ∗5·54 are the two marked ambiguous
+HV-24,"∗10, ∗11, ∗13 ledgers: 53 and 61 entries without a page","CC-016, CC-017, CC-056",144-180,"PR #225 reads 141-142, 145-156, 159-167 and finds agreement; Duet read 151, 161, 162",Claude Code; Duet in part,PARTIAL,
+HV-25,did PM presuppose that individuals exist,CL-025,,see Foundations/SOUNDNESS-REVIEW.md; ∗10·25 and ∗24·52 with the remark on p. 239 are the textual evidence,Duet S1 (p. 239),COMPLETED-PROVISIONAL,
+HV-26,Codex's copy for its confirmations,CC-125,,not named in the repository,none,BLOCKED,"Codex or Jack must say which copy or scan was used; until then ""two readers"" may be one scan"
