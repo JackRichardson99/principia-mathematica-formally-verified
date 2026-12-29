@@ -1,0 +1,71 @@
+number,derivable_as_proved,derivable_as_printed,premisses_on_route,premisses_enough,reducibility_at_letters_on_the_route,without_reducibility,reducibility_needed,shown_needed_at,lean
+∗25·1,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_1
+∗25·101,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_101
+∗25·102,yes,yes,Cal with ∗12·11 at R,strict comprehension,R,"by another proof, ours","no, given strict comprehension",,p25_102 f25_102
+∗25·103,yes,yes,Cal with ∗12·11 at R,strict comprehension,R,"by another proof, ours","no, given strict comprehension",,p25_103 f25_103
+∗25·104,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_104
+∗25·105,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_105
+∗25·11,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_11
+∗25·12,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_12
+∗25·13,yes,yes,Cal with ∗12·11 at R,strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R,no,"yes, at a letter",R,p25_13 need_24_13 star25_not_free
+∗25·14,yes,yes,Cal with ∗12·11 at R,strict comprehension,R,"by another proof, ours","no, given strict comprehension",,p25_14 f25_14
+∗25·141,yes,yes,Cal with ∗12·11 at R,strict comprehension,R,"by another proof, ours","no, given strict comprehension",,p25_141 f25_141
+∗25·15,yes,yes,Cal with ∗12·11 at R,strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R,no,"yes, at a letter",R,p25_15 need_24_15 star25_not_free
+∗25·17,yes,yes,Cal with ∗12·11 at R,strict comprehension,R,"by another proof, ours","no, given strict comprehension",,p25_17 f25_17
+∗25·21,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_21
+∗25·22,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_22
+∗25·23,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_23
+∗25·24,yes,yes,Cal with ∗12·11 at R,strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R,no,"yes, at a letter",R,p25_24 need_24_24 star25_not_free
+∗25·26,yes,yes,Cal with ∗12·11 at R,strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R,no,"yes, at a letter",R,p25_26 need_24_26 star25_not_free
+∗25·27,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_27
+∗25·3,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_3
+∗25·31,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_31
+∗25·311,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_311
+∗25·312,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_312
+∗25·313,yes,yes,Cal with ∗12·11 at R,strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R,no,"yes, at a letter",R,p25_313 need_25_313 star25_not_free
+∗25·32,yes,yes,"Cal with ∗12·11 at R, S",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R S,no,"yes, at a letter",R S,p25_32 need_24_32 need_24_32' star25_not_free
+∗25·33,yes,yes,Cal with ∗12·11 at R,strict comprehension,R,"by another proof, ours","no, given strict comprehension",,p25_33 f25_33
+∗25·34,yes,yes,Cal with ∗12·11 at R,strict comprehension,R,"by another proof, ours","no, given strict comprehension",,p25_34 f25_34
+∗25·35,yes,yes,"Cal with ∗12·11 at R, S",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R S,no,"yes, at a letter",S,p25_35 need_24_35 star25_not_free
+∗25·36,yes,yes,"Cal with ∗12·11 at R, S",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R S,no,"yes, at a letter",S,p25_36 need_24_36 star25_not_free
+∗25·37,yes,no: its denial is derivable for V̇ and Λ̇,"Cal; ∗13·16 at the types of x and y; ∗13·101 at xSy, in x and in y",strict comprehension if x and y are of the same order; ∗12·1 and ∗12·11 at expressions in every case,,the route itself,"no, given strict comprehension and x, y of the same order; for other orders not shown",,p25_37 p25_37_strict p25_37_red need_25_37 star25_37_printed star25_37_refuted
+∗25·38,yes,yes,"Cal with ∗12·11 at R, S",strict comprehension,R S,"by another proof, ours","no, given strict comprehension",,p25_38 f25_38
+∗25·39,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_39
+∗25·4,yes,yes,"Cal with ∗12·11 at P, Q",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,P Q,no,"yes, at a letter",P Q,p25_4 need_24_4 need_24_4' star25_not_free
+∗25·401,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_401
+∗25·402,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_402
+∗25·41,yes,yes,Cal with ∗12·11 at R,strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R,no,"yes, at a letter",R,p25_41 need_24_41 star25_not_free
+∗25·411,yes,yes,"Cal with ∗12·11 at R, S",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R S,no,"yes, at a letter",R,p25_411 need_24_411 star25_not_free
+∗25·412,yes,no: its denial is derivable for V̇ and Λ̇,"Cal with ∗12·11 at P, Q",strict comprehension,P Q,"by another proof, ours","no, given strict comprehension",,p25_412 f25_412 star25_412_printed star25_412_refuted
+∗25·42,yes,yes,Cal with ∗12·11 at P,strict comprehension,P,"by another proof, ours","no, given strict comprehension",,p25_42 f25_42
+∗25·43,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_43
+∗25·431,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_431
+∗25·432,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_432
+∗25·44,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_44
+∗25·45,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_45
+∗25·46,yes,yes,Cal with ∗12·11 at Q,strict comprehension,Q,"by another proof, ours","no, given strict comprehension",,p25_46 f25_46
+∗25·47,yes,yes,"Cal with ∗12·11 at Q, R",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,Q R,no,"yes, at a letter",Q R,p25_47 need_24_47 need_24_47' star25_not_free
+∗25·48,yes,yes,"Cal with ∗12·11 at S, S', R, R'",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,S S' R R',no,"yes, at a letter",R,p25_48 need_24_48 star25_not_free
+∗25·481,yes,yes,"Cal with ∗12·11 at P, Q, R",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,P Q R,no,"yes, at a letter",Q,p25_481 need_24_481 star25_not_free
+∗25·482,yes,yes,"Cal with ∗12·11 at P, Q, S, R",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,P Q S R,no,"yes, at a letter",P,p25_482 need_24_482 star25_not_free
+∗25·49,yes,yes,Cal with ∗12·11 at P,strict comprehension,P,"by another proof, ours","no, given strict comprehension",,p25_49 f25_49
+∗25·491,yes,yes,"Cal with ∗12·11 at P, Q, R",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,P Q R,no,"yes, at a letter",P,p25_491 need_24_491 star25_not_free
+∗25·492,yes,yes,"Cal with ∗12·11 at P, Q, R",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,P Q R,no,"yes, at a letter",Q,p25_492 need_24_492 star25_not_free
+∗25·493,yes,yes,Cal with ∗12·11 at P,strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,P,no,"yes, at a letter",P,p25_493 need_24_493 star25_not_free
+∗25·494,yes,yes,"Cal with ∗12·11 at S, R",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,S R,no,"yes, at a letter",R S,p25_494 need_24_494 need_24_494' star25_not_free
+∗25·495,yes,yes,Cal with ∗12·11 at P,strict comprehension,P,"by another proof, ours","no, given strict comprehension",,p25_495 f25_495
+∗25·5,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_5
+∗25·51,yes,yes,Cal with ∗12·11 at R,strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R,no,"yes, at a letter",R,p25_51 need_24_51 star25_not_free
+∗25·52,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_52
+∗25·53,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_53
+∗25·54,yes,yes,Cal with ∗12·11 at R,strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R,no,"yes, at a letter",R,p25_54 need_24_54 star25_not_free
+∗25·55,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_55
+∗25·56,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_56
+∗25·561,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_561
+∗25·57,yes,yes,"Cal with ∗12·11 at R, S",strict comprehension,R S,"by another proof, ours","no, given strict comprehension",,p25_57 f25_57
+∗25·571,yes,yes,"Cal with ∗12·11 at R, S",strict comprehension,R S,"by another proof, ours","no, given strict comprehension",,p25_571 f25_571
+∗25·58,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_58
+∗25·6,yes,yes,"Cal with ∗12·11 at R, S",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R S,no,"yes, at a letter",R,p25_6 need_24_6 star25_not_free
+∗25·61,yes,yes,"Cal with ∗12·11 at R, S",strict comprehension with ∗12·11 at a letter; or ∗12·1 and ∗12·11 at expressions,R S,no,"yes, at a letter",R,p25_61 need_24_61 star25_not_free
+∗25·62,yes,yes,Cal with ∗12·11 at S,strict comprehension,S,"by another proof, ours","no, given strict comprehension",,p25_62 f25_62
+∗25·63,yes,yes,Cal,strict comprehension,,the route itself,"no, given strict comprehension",,p25_63

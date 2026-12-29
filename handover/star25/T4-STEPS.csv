@@ -1,0 +1,95 @@
+number,rule,what_is_done,before,after,derivation,lean_lemma,uses_in_lean,authority
+∗25·103,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqTurn,1,the model ∗24·103 has it by T4.1 (p. 221); carried over by p. 241
+∗25·103,T4.1,carried to the left of =,R = S,R = T .≡. S = T,"turned round and joined, as above",cEq1,1,the model ∗24·103 has it by T4.1 (p. 221); carried over by p. 241
+∗25·14,T4.1,carried to the left of =,R = S,R = T .≡. S = T,"turned round and joined, as above",cEq1,1,the model ∗24·14 has it by T4.1 (p. 221); carried over by p. 241
+∗25·141,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqTurn,1,the model ∗24·141 has it by T4.1 (p. 221); carried over by p. 241
+∗25·15,T4.1,carried to the left of =,R = S,R = T .≡. S = T,"turned round and joined, as above",cEq1,1,the model ∗24·15 has it by T4.1 (p. 221); carried over by p. 241
+∗25·21,T4,omitted reference,"∼x(R ∩̇ ∸R)y, of ∗23·89","∼(xRy . x(∸R)y), the ∼φ(x,y) of ∗25·103",∗23·33; T3-06,fcap,1,the model ∗24·21 has it by T4 (p. 221); carried over by p. 241
+∗25·22,T4,omitted reference,"x(R ⊍ ∸R)y, of ∗23·88","xRy .∨. x(∸R)y, the φ(x,y) of ∗25·102",∗23·34; T3-06,fcup,1,the model ∗24·22 has it by T4 (p. 221); carried over by p. 241
+∗25·23,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,tr,1,the model ∗24·23 has it by T4.1 (p. 221); carried over by p. 241
+∗25·24,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,tr,1,the model ∗24·24 has it by T4.1 (p. 221); carried over by p. 241
+∗25·33,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin tr,2,the model ∗24·33 has it by T4.1 (p. 221); carried over by p. 241
+∗25·34,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin tr,2,the model ∗24·34 has it by T4.1 (p. 221); carried over by p. 241
+∗25·35,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin tr,2,the model ∗24·35 has it by T4.1 (p. 221); carried over by p. 241
+∗25·36,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin tr,2,the model ∗24·36 has it by T4.1 (p. 221); carried over by p. 241
+∗25·38,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin,1,the model ∗24·38 has it by T4.1 (p. 221); carried over by p. 241
+∗25·38,T4.1,"carried into ∩̇, factor before",R = S,T ∩̇ R = T ∩̇ S,∗21·43; ∗23·33 twice; T3-06; ∗21·43,cCap2,1,the model ∗24·38 has it by T4.1 (p. 221); carried over by p. 241
+∗25·38,T4.1,carried to the left of =,R = S,R = T .≡. S = T,"turned round and joined, as above",cEq1,1,the model ∗24·38 has it by T4.1 (p. 221); carried over by p. 241
+∗25·4,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,tr,1,the model ∗24·4 has it by T4.1 (p. 221); carried over by p. 241
+∗25·4,T4.1,"carried into ∩̇, factor after",R = S,R ∩̇ T = S ∩̇ T,∗21·43; ∗23·33 twice; T3-06; ∗21·43,n1,2,the model ∗24·4 has it by T4.1 (p. 221); carried over by p. 241
+∗25·4,T4.1,carried to the left of =,R = S,R = T .≡. S = T,"turned round and joined, as above",cEq1,4,the model ∗24·4 has it by T4.1 (p. 221); carried over by p. 241
+∗25·401,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqSy,1,the model ∗24·401 has it by T4.1 (p. 221); carried over by p. 241
+∗25·401,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin tr,6,the model ∗24·401 has it by T4.1 (p. 221); carried over by p. 241
+∗25·401,T4.1,"carried into ⊍, summand after",R = S,R ⊍ T = S ⊍ T,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u1 cCup1,2,the model ∗24·401 has it by T4.1 (p. 221); carried over by p. 241
+∗25·401,T4.1,"carried into ⊍, summand before",R = S,T ⊍ R = T ⊍ S,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u2,1,the model ∗24·401 has it by T4.1 (p. 221); carried over by p. 241
+∗25·41,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqSy,1,the model ∗24·41 has it by T4.1 (p. 221); carried over by p. 241
+∗25·41,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,tr,2,the model ∗24·41 has it by T4.1 (p. 221); carried over by p. 241
+∗25·41,T4.1,"carried into ∩̇, factor before",R = S,T ∩̇ R = T ∩̇ S,∗21·43; ∗23·33 twice; T3-06; ∗21·43,n2,1,the model ∗24·41 has it by T4.1 (p. 221); carried over by p. 241
+∗25·411,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqTurn eqSy,2,the model ∗24·411 has it by T4.1 (p. 221); carried over by p. 241
+∗25·411,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin,2,the model ∗24·411 has it by T4.1 (p. 221); carried over by p. 241
+∗25·411,T4.1,"carried into ⊍, summand after",R = S,R ⊍ T = S ⊍ T,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u1,1,the model ∗24·411 has it by T4.1 (p. 221); carried over by p. 241
+∗25·412,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqTurn,1,the model ∗24·412 has it by T4.1 (p. 221); carried over by p. 241
+∗25·412,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin tr,12,the model ∗24·412 has it by T4.1 (p. 221); carried over by p. 241
+∗25·412,T4.1,"carried into ∩̇, factor after",R = S,R ∩̇ T = S ∩̇ T,∗21·43; ∗23·33 twice; T3-06; ∗21·43,cCap1,1,the model ∗24·412 has it by T4.1 (p. 221); carried over by p. 241
+∗25·412,T4.1,"carried into ∩̇, factor before",R = S,T ∩̇ R = T ∩̇ S,∗21·43; ∗23·33 twice; T3-06; ∗21·43,n2 cCap2,2,the model ∗24·412 has it by T4.1 (p. 221); carried over by p. 241
+∗25·412,T4.1,"carried into ⊍, summand after",R = S,R ⊍ T = S ⊍ T,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u1 cCup1,4,the model ∗24·412 has it by T4.1 (p. 221); carried over by p. 241
+∗25·412,T4.1,"carried into ⊍, summand before",R = S,T ⊍ R = T ⊍ S,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u2,1,the model ∗24·412 has it by T4.1 (p. 221); carried over by p. 241
+∗25·42,T4.1,carried to the left of ⋐,R = S,R ⋐ T .≡. S ⋐ T,∗21·43; T3-06,cSub1,1,the model ∗24·42 has it by T4.1 (p. 221); carried over by p. 241
+∗25·431,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqSy,5,the model ∗24·431 has it by T4.1 (p. 221); carried over by p. 241
+∗25·431,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,tr,12,the model ∗24·431 has it by T4.1 (p. 221); carried over by p. 241
+∗25·431,T4.1,"carried into ⊍, summand after",R = S,R ⊍ T = S ⊍ T,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u1,3,the model ∗24·431 has it by T4.1 (p. 221); carried over by p. 241
+∗25·431,T4.1,"carried into ⊍, summand before",R = S,T ⊍ R = T ⊍ S,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u2,5,the model ∗24·431 has it by T4.1 (p. 221); carried over by p. 241
+∗25·432,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqSy,4,the model ∗24·432 has it by T4.1 (p. 221); carried over by p. 241
+∗25·432,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,tr,14,the model ∗24·432 has it by T4.1 (p. 221); carried over by p. 241
+∗25·432,T4.1,"carried into ∩̇, factor before",R = S,T ∩̇ R = T ∩̇ S,∗21·43; ∗23·33 twice; T3-06; ∗21·43,n2,1,the model ∗24·432 has it by T4.1 (p. 221); carried over by p. 241
+∗25·432,T4.1,"carried into ⊍, summand after",R = S,R ⊍ T = S ⊍ T,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u1,1,the model ∗24·432 has it by T4.1 (p. 221); carried over by p. 241
+∗25·432,T4.1,"carried into ⊍, summand before",R = S,T ⊍ R = T ⊍ S,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u2,3,the model ∗24·432 has it by T4.1 (p. 221); carried over by p. 241
+∗25·44,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqSy,1,the model ∗24·44 has it by T4.1 (p. 221); carried over by p. 241
+∗25·44,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,tr,1,the model ∗24·44 has it by T4.1 (p. 221); carried over by p. 241
+∗25·45,T4.1,carried to the left of =,R = S,R = T .≡. S = T,"turned round and joined, as above",cEq1,1,the model ∗24·45 has it by T4.1 (p. 221); carried over by p. 241
+∗25·47,T4.1,carried to the left of =,R = S,R = T .≡. S = T,"turned round and joined, as above",cEq1,1,the model ∗24·47 has it by T4.1 (p. 221); carried over by p. 241
+∗25·48,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqTurn eqSy,2,the model ∗24·48 has it by T4.1 (p. 221); carried over by p. 241
+∗25·48,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin tr,11,the model ∗24·48 has it by T4.1 (p. 221); carried over by p. 241
+∗25·48,T4.1,"carried into ⊍, summand after",R = S,R ⊍ T = S ⊍ T,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u1 cCup1,2,the model ∗24·48 has it by T4.1 (p. 221); carried over by p. 241
+∗25·48,T4.1,"carried into ⊍, summand before",R = S,T ⊍ R = T ⊍ S,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u2 cCup2,2,the model ∗24·48 has it by T4.1 (p. 221); carried over by p. 241
+∗25·48,T4.1,carried to the right of ⋐,R = S,T ⋐ R .≡. T ⋐ S,∗21·43; T3-06,cSub2,1,the model ∗24·48 has it by T4.1 (p. 221); carried over by p. 241
+∗25·48,T4.1,carried to the left of =,R = S,R = T .≡. S = T,"turned round and joined, as above",cEq1,1,the model ∗24·48 has it by T4.1 (p. 221); carried over by p. 241
+∗25·481,T4.1,carried to the left of =,R = S,R = T .≡. S = T,"turned round and joined, as above",cEq1,1,the model ∗24·481 has it by T4.1 (p. 221); carried over by p. 241
+∗25·49,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqTurn,2,the model ∗24·49 has it by T4.1 (p. 221); carried over by p. 241
+∗25·49,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin tr,2,the model ∗24·49 has it by T4.1 (p. 221); carried over by p. 241
+∗25·49,T4.1,"carried into ⊍, summand after",R = S,R ⊍ T = S ⊍ T,∗21·43; ∗23·34 twice; T3-06; ∗21·43,cCup1,1,the model ∗24·49 has it by T4.1 (p. 221); carried over by p. 241
+∗25·49,T4.1,carried to the right of =,R = S,T = R .≡. T = S,"turned round and joined, as above",cEq2,2,the model ∗24·49 has it by T4.1 (p. 221); carried over by p. 241
+∗25·491,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqTurn,2,the model ∗24·491 has it by T4.1 (p. 221); carried over by p. 241
+∗25·491,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin,5,the model ∗24·491 has it by T4.1 (p. 221); carried over by p. 241
+∗25·491,T4.1,"carried into ∩̇, factor before",R = S,T ∩̇ R = T ∩̇ S,∗21·43; ∗23·33 twice; T3-06; ∗21·43,n2 cCap2,2,the model ∗24·491 has it by T4.1 (p. 221); carried over by p. 241
+∗25·492,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqTurn eqSy,3,the model ∗24·492 has it by T4.1 (p. 221); carried over by p. 241
+∗25·492,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin tr,10,the model ∗24·492 has it by T4.1 (p. 221); carried over by p. 241
+∗25·492,T4.1,"carried into ∩̇, factor after",R = S,R ∩̇ T = S ∩̇ T,∗21·43; ∗23·33 twice; T3-06; ∗21·43,n1,3,the model ∗24·492 has it by T4.1 (p. 221); carried over by p. 241
+∗25·492,T4.1,"carried into ∩̇, factor before",R = S,T ∩̇ R = T ∩̇ S,∗21·43; ∗23·33 twice; T3-06; ∗21·43,n2 cCap2,3,the model ∗24·492 has it by T4.1 (p. 221); carried over by p. 241
+∗25·492,T4.1,carried into ∸,R = S,∸R = ∸S,∗21·43; ∗23·35 twice; T3-06; ∗21·43,cNeg,2,the model ∗24·492 has it by T4.1 (p. 221); carried over by p. 241
+∗25·493,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqTurn eqSy,2,the model ∗24·493 has it by T4.1 (p. 221); carried over by p. 241
+∗25·493,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin,2,the model ∗24·493 has it by T4.1 (p. 221); carried over by p. 241
+∗25·493,T4.1,"carried into ∩̇, factor before",R = S,T ∩̇ R = T ∩̇ S,∗21·43; ∗23·33 twice; T3-06; ∗21·43,cCap2,1,the model ∗24·493 has it by T4.1 (p. 221); carried over by p. 241
+∗25·493,T4.1,carried to the left of =,R = S,R = T .≡. S = T,"turned round and joined, as above",cEq1,2,the model ∗24·493 has it by T4.1 (p. 221); carried over by p. 241
+∗25·494,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqSy,1,the model ∗24·494 has it by T4.1 (p. 221); carried over by p. 241
+∗25·494,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin tr,8,the model ∗24·494 has it by T4.1 (p. 221); carried over by p. 241
+∗25·494,T4.1,"carried into ∩̇, factor after",R = S,R ∩̇ T = S ∩̇ T,∗21·43; ∗23·33 twice; T3-06; ∗21·43,n1,1,the model ∗24·494 has it by T4.1 (p. 221); carried over by p. 241
+∗25·494,T4.1,"carried into ⊍, summand after",R = S,R ⊍ T = S ⊍ T,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u1 cCup1,2,the model ∗24·494 has it by T4.1 (p. 221); carried over by p. 241
+∗25·494,T4.1,"carried into ⊍, summand before",R = S,T ⊍ R = T ⊍ S,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u2 cCup2,2,the model ∗24·494 has it by T4.1 (p. 221); carried over by p. 241
+∗25·494,T4.1,carried to the left of =,R = S,R = T .≡. S = T,"turned round and joined, as above",cEq1,2,the model ∗24·494 has it by T4.1 (p. 221); carried over by p. 241
+∗25·495,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqSy,5,the model ∗24·495 has it by T4.1 (p. 221); carried over by p. 241
+∗25·495,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin tr,15,the model ∗24·495 has it by T4.1 (p. 221); carried over by p. 241
+∗25·495,T4.1,"carried into ∩̇, factor after",R = S,R ∩̇ T = S ∩̇ T,∗21·43; ∗23·33 twice; T3-06; ∗21·43,n1 cCap1,2,the model ∗24·495 has it by T4.1 (p. 221); carried over by p. 241
+∗25·495,T4.1,"carried into ∩̇, factor before",R = S,T ∩̇ R = T ∩̇ S,∗21·43; ∗23·33 twice; T3-06; ∗21·43,n2,3,the model ∗24·495 has it by T4.1 (p. 221); carried over by p. 241
+∗25·495,T4.1,"carried into ⊍, summand after",R = S,R ⊍ T = S ⊍ T,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u1,2,the model ∗24·495 has it by T4.1 (p. 221); carried over by p. 241
+∗25·495,T4.1,"carried into ⊍, summand before",R = S,T ⊍ R = T ⊍ S,∗21·43; ∗23·34 twice; T3-06; ∗21·43,u2,3,the model ∗24·495 has it by T4.1 (p. 221); carried over by p. 241
+∗25·52,T4.1,turned round,R = S,S = R,∗21·43; T3-07 (or T3-10); ∗21·43,eqTurn,1,the model ∗24·52 has it by T4.1 (p. 221); carried over by p. 241
+∗25·57,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin,1,the model ∗24·57 has it by T4.1 (p. 221); carried over by p. 241
+∗25·57,T4.1,"carried into ∩̇, factor before",R = S,T ∩̇ R = T ∩̇ S,∗21·43; ∗23·33 twice; T3-06; ∗21·43,cCap2,1,the model ∗24·57 has it by T4.1 (p. 221); carried over by p. 241
+∗25·57,T4.1,carried to the left of =,R = S,R = T .≡. S = T,"turned round and joined, as above",cEq1,1,the model ∗24·57 has it by T4.1 (p. 221); carried over by p. 241
+∗25·6,T4.1,"carried into ∩̇, factor after",R = S,R ∩̇ T = S ∩̇ T,∗21·43; ∗23·33 twice; T3-06; ∗21·43,cCap1,1,the model ∗24·6 has it by T4.1 (p. 221); carried over by p. 241
+∗25·6,T4.1,carried to the left of =,R = S,R = T .≡. S = T,"turned round and joined, as above",cEq1,1,the model ∗24·6 has it by T4.1 (p. 221); carried over by p. 241
+∗25·61,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin,1,the model ∗24·61 has it by T4.1 (p. 221); carried over by p. 241
+∗25·61,T4.1,"carried into ⊍, summand before",R = S,T ⊍ R = T ⊍ S,∗21·43; ∗23·34 twice; T3-06; ∗21·43,cCup2,1,the model ∗24·61 has it by T4.1 (p. 221); carried over by p. 241
+∗25·62,T4.1,joined to another,R = S . S = T,R = T,∗21·43 at both; T3-06 twice; ∗21·43,eqJoin,1,the model ∗24·62 has it by T4.1 (p. 221); carried over by p. 241
+∗25·62,T4.1,"carried into ∩̇, factor before",R = S,T ∩̇ R = T ∩̇ S,∗21·43; ∗23·33 twice; T3-06; ∗21·43,cCap2,1,the model ∗24·62 has it by T4.1 (p. 221); carried over by p. 241

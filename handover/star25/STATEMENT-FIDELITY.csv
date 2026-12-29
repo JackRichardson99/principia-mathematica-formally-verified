@@ -1,0 +1,74 @@
+number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emendation,authority_for_emendation,model,statement_against_model,page_note,lean
+∗25·01,241,definition,V̇ = x̂ŷ(x = x . y = y),V̇ = x̂ŷ(x = x . y = y),AS PRINTED,,,∗24·01,"the same, for two arguments",,star25_01
+∗25·02,241,definition,Λ̇ = ∸V̇,Λ̇ = ∸V̇,AS PRINTED,,,∗24·02,"the same, for two arguments",,star25_02
+∗25·03,241,definition,"∃̇!R .=. (∃x,y) . xRy","∃̇!R .=. (∃x,y) . xRy",AS PRINTED,,,∗24·03,"the same, for two arguments",,star25_03
+∗25·1,241,proposition,Λ̇ ≠ V̇,Λ̇ ≠ V̇,AS PRINTED,,,∗24·1,"the same, with the signs of ∗25",,p25_1
+∗25·101,241,proposition,V̇ = ∸Λ̇,V̇ = ∸Λ̇,AS PRINTED,,,∗24·101,"the same, with the signs of ∗25",,p25_101
+∗25·102,241,proposition,"(x,y) . φ(x,y) .≡. x̂ŷφ(x,y) = V̇","(x,y) . φ(x,y) .≡. x̂ŷφ(x,y) = V̇",AS PRINTED,,,∗24·102,"the same, with the signs of ∗25",,p25_102
+∗25·103,241,proposition,"(x,y) . ∼φ(x,y) .≡. x̂ŷφ(x,y) = Λ̇","(x,y) . ∼φ(x,y) .≡. x̂ŷφ(x,y) = Λ̇",AS PRINTED,,,∗24·103,"the same, with the signs of ∗25",,p25_103
+∗25·104,241,proposition,"(x,y) . xV̇y","(x,y) . xV̇y",AS PRINTED,,,∗24·104,"the same, with the signs of ∗25",,p25_104
+∗25·105,241,proposition,"(x,y) . ∼(xΛ̇y)","(x,y) . ∼(xΛ̇y)",AS PRINTED,,,∗24·105,"the same, with the signs of ∗25",,p25_105
+∗25·11,241,proposition,(R) . R ⋐ V̇,(R) . R ⋐ V̇,AS PRINTED,,,∗24·11,"the same, with the signs of ∗25",,p25_11
+∗25·12,241,proposition,(R) . Λ̇ ⋐ R,(R) . Λ̇ ⋐ R,AS PRINTED,,,∗24·12,"the same, with the signs of ∗25",,p25_12
+∗25·13,242,proposition,R = Λ̇ .≡. R ⋐ Λ̇,R = Λ̇ .≡. R ⋐ Λ̇,AS PRINTED,,,∗24·13,"the same, with the signs of ∗25",,p25_13
+∗25·14,242,proposition,"(x,y) . xRy .≡. R = V̇","(x,y) . xRy .≡. R = V̇",AS PRINTED,,,∗24·14,"the same, with the signs of ∗25",,p25_14
+∗25·141,242,proposition,V̇ ⋐ R .≡. V̇ = R,V̇ ⋐ R .≡. V̇ = R,AS PRINTED,,,∗24·141,"the same, with the signs of ∗25",,p25_141
+∗25·15,242,proposition,"(x,y) . ∼(xRy) .≡. R = Λ̇","(x,y) . ∼(xRy) .≡. R = Λ̇",AS PRINTED,,,∗24·15,"the same, with the signs of ∗25",,p25_15
+∗25·17,242,proposition,R = V̇ .≡. ∸R = Λ̇,R = V̇ .≡. ∸R = Λ̇,AS PRINTED,,,∗24·17,"the same, with the signs of ∗25",,p25_17
+∗25·21,242,proposition,R ∩̇ ∸R = Λ̇,R ∩̇ ∸R = Λ̇,AS PRINTED,,,∗24·21,"the same, with the signs of ∗25",,p25_21
+∗25·22,242,proposition,R ⊍ ∸R = V̇,R ⊍ ∸R = V̇,AS PRINTED,,,∗24·22,"the same, with the signs of ∗25",,p25_22
+∗25·23,242,proposition,R ∩̇ Λ̇ = Λ̇,R ∩̇ Λ̇ = Λ̇,AS PRINTED,,,∗24·23,"the same, with the signs of ∗25",,p25_23
+∗25·24,242,proposition,R ⊍ Λ̇ = R,R ⊍ Λ̇ = R,AS PRINTED,,,∗24·24,"the same, with the signs of ∗25",,p25_24
+∗25·26,242,proposition,R ∩̇ V̇ = R,R ∩̇ V̇ = R,AS PRINTED,,,∗24·26,"the same, with the signs of ∗25",,p25_26
+∗25·27,242,proposition,R ⊍ V̇ = V̇,R ⊍ V̇ = V̇,AS PRINTED,,,∗24·27,"the same, with the signs of ∗25",,p25_27
+∗25·3,242,proposition,R ⋐ S .≡. R ∸ S = Λ̇,R ⋐ S .≡. R ∸ S = Λ̇,AS PRINTED,,,∗24·3,"the same, with the signs of ∗25",,p25_3
+∗25·31,242,proposition,R ⋐ S .≡. ∸R ⊍ S = V̇,R ⋐ S .≡. ∸R ⊍ S = V̇,AS PRINTED,,,∗24·31,"the same, with the signs of ∗25",,p25_31
+∗25·311,242,proposition,R ⋐ ∸S .≡. R ∩̇ S = Λ̇,R ⋐ ∸S .≡. R ∩̇ S = Λ̇,AS PRINTED,,,∗24·311,"the same, with the signs of ∗25",,p25_311
+∗25·312,242,proposition,∸R ⋐ S .≡. R ⊍ S = V̇,∸R ⋐ S .≡. R ⊍ S = V̇,AS PRINTED,,,∗24·312,"the same, with the signs of ∗25",,p25_312
+∗25·313,242,proposition,R ∩̇ S = Λ̇ .≡. R ∸ S = R,R ∩̇ S = Λ̇ .≡. R ∸ S = R,AS PRINTED,,,∗24·313,"turned round: ""R ∸ S = R"", where ∗24·313 has ""α = α − β""",,p25_313
+∗25·32,242,proposition,R ⊍ S = Λ̇ .≡. R = Λ̇ . S = Λ̇,R ⊍ S = Λ̇ .≡. R = Λ̇ . S = Λ̇,AS PRINTED,,,∗24·32,"the same, with the signs of ∗25",,p25_32
+∗25·33,242,proposition,R = V̇ .⊃. R ⊍ S = V̇,R = V̇ .⊃. R ⊍ S = V̇,AS PRINTED,,,∗24·33,"the same, with the signs of ∗25",,p25_33
+∗25·34,242,proposition,R = Λ̇ .⊃. R ∩̇ S = Λ̇,R = Λ̇ .⊃. R ∩̇ S = Λ̇,AS PRINTED,,,∗24·34,"the same, with the signs of ∗25",,p25_34
+∗25·35,242,proposition,R = V̇ .⊃. R ∩̇ S = S,R = V̇ .⊃. R ∩̇ S = S,AS PRINTED,,,∗24·35,"the same, with the signs of ∗25",,p25_35
+∗25·36,242,proposition,R = Λ̇ .⊃. R ⊍ S = S,R = Λ̇ .⊃. R ⊍ S = S,AS PRINTED,,,∗24·36,"the same, with the signs of ∗25",,p25_36
+∗25·37,242,proposition,"R ∩̇ S = Λ̇ .≡: xRy . zRw .⊃ₓ,ᵧ,z,w: x ≠ z .∨. y ≠ w","R ∩̇ S = Λ̇ .≡: xRy . zSw .⊃ₓ,ᵧ,z,w: x ≠ z .∨. y ≠ w","EMENDED, BY PM THEMSELVES","S for R in ""zRw""","PM, ""Additional errata to Volume I"", in Vol. II (1912), read on the image",∗24·37,"x, y, z, w for x, y, and ""x ≠ z .∨. y ≠ w"" for ""x ≠ y""",the transcription prints the corrected reading without saying so,p25_37 star25_37_refuted
+∗25·38,242,proposition,R ∩̇ S = Λ̇ .⊃: R ≠ S .∨. R = Λ̇ . S = Λ̇,R ∩̇ S = Λ̇ .⊃: R ≠ S .∨. R = Λ̇ . S = Λ̇,AS PRINTED,,,∗24·38,"the same, with the signs of ∗25",,p25_38
+∗25·39,242,proposition,"R ∩̇ S = Λ̇ .≡: xRy .⊃ₓ,ᵧ. ∼(xSy)","R ∩̇ S = Λ̇ .≡: xRy .⊃ₓ,ᵧ. ∼(xSy)",AS PRINTED,,,∗24·39,"the same, with the signs of ∗25",,p25_39
+∗25·4,242,proposition,P ∩̇ Q = Λ̇ .≡. (P ⊍ Q) ∸ P = Q .≡. (P ⊍ Q) ∸ Q = P,P ∩̇ Q = Λ̇ .≡. (P ⊍ Q) ∸ P = Q .≡. (P ⊍ Q) ∸ Q = P,AS PRINTED,,,∗24·4,"the same, with the signs of ∗25",,p25_4
+∗25·401,242,proposition,Q ⋐ P .⊃. (Q ⊍ R) ∸ P = R ∸ P,Q ⋐ P .⊃. (Q ⊍ R) ∸ P = R ∸ P,AS PRINTED,,,∗24·401,"the same, with the signs of ∗25",,p25_401
+∗25·402,242,proposition,P ∩̇ Q = Λ̇ . R ⋐ P . S ⋐ Q .⊃. R ∩̇ S = Λ̇,P ∩̇ Q = Λ̇ . R ⋐ P . S ⋐ Q .⊃. R ∩̇ S = Λ̇,AS PRINTED,,,∗24·402,"the same, with the signs of ∗25",,p25_402
+∗25·41,242,proposition,R = (R ∩̇ S) ⊍ (R ∸ S),R = (R ∩̇ S) ⊍ (R ∸ S),AS PRINTED,,,∗24·41,"the same, with the signs of ∗25",,p25_41
+∗25·411,242,proposition,S ⋐ R .⊃. R = S ⊍ (R ∸ S),S ⋐ R .⊃. R = S ⊍ (R ∸ S),AS PRINTED,,,∗24·411,"the same, with the signs of ∗25",,p25_411
+∗25·412,242,proposition,Q ⋐ P . R ⋐ Q .⊃. (P ∸ Q) ⊍ (Q ∸ S) = P ∸ S,Q ⋐ P . S ⋐ Q .⊃. (P ∸ Q) ⊍ (Q ∸ S) = P ∸ S,"EMENDED, BY PM THEMSELVES","S for R in ""R ⋐ Q""","PM, ""Additional errata to Volume I"", in Vol. II (1912), read on the image",∗24·412,"the same, with the signs of ∗25",the transcription prints the corrected reading without saying so,p25_412 star25_412_refuted
+∗25·42,242,proposition,P ∩̇ Q ⋐ R . P ∸ Q ⋐ R .≡. P ⋐ R,P ∩̇ Q ⋐ R . P ∸ Q ⋐ R .≡. P ⋐ R,AS PRINTED,,,∗24·42,"the same, with the signs of ∗25",,p25_42
+∗25·43,242,proposition,P ∸ Q ⋐ R .≡. P ⋐ Q ⊍ R,P ∸ Q ⋐ R .≡. P ⋐ Q ⊍ R,AS PRINTED,,,∗24·43,"the same, with the signs of ∗25",,p25_43
+∗25·431,242,proposition,(P ⊍ R) ∩̇ (Q ⊍ ∸R) = (P ∩̇ Q) ⊍ (P ∸ R) ⊍ (Q ∩̇ R),(P ⊍ R) ∩̇ (Q ⊍ ∸R) = (P ∩̇ Q) ⊍ (P ∸ R) ⊍ (Q ∩̇ R),AS PRINTED,,,∗24·431,"the same, with the signs of ∗25",,p25_431
+∗25·432,242,proposition,(P ∸ R) ⊍ (Q ∩̇ R) = (P ∩̇ Q) ⊍ (P ∸ R) ⊍ (Q ∩̇ R),(P ∸ R) ⊍ (Q ∩̇ R) = (P ∩̇ Q) ⊍ (P ∸ R) ⊍ (Q ∩̇ R),AS PRINTED,,,∗24·432,"the same, with the signs of ∗25",,p25_432
+∗25·44,242,proposition,(P ⊍ R) ∩̇ (Q ⊍ ∸R) = (P ∩̇ ∸R) ⊍ (Q ∩̇ R),(P ⊍ R) ∩̇ (Q ⊍ ∸R) = (P ∩̇ ∸R) ⊍ (Q ∩̇ R),AS PRINTED,,,∗24·44,"the same, with the signs of ∗25",,p25_44
+∗25·45,243,proposition,(P ∩̇ R) ⊍ (Q ∸ R) = Λ̇ .≡. Q ⋐ R . R ⋐ ∸P,(P ∩̇ R) ⊍ (Q ∸ R) = Λ̇ .≡. Q ⋐ R . R ⋐ ∸P,AS PRINTED,,,∗24·45,"the same, with the signs of ∗25",,p25_45
+∗25·46,243,proposition,(P ∩̇ R) ⊍ (Q ∸ R) = Λ̇ .⊃. P ∩̇ Q = Λ̇,(P ∩̇ R) ⊍ (Q ∸ R) = Λ̇ .⊃. P ∩̇ Q = Λ̇,AS PRINTED,,,∗24·46,"the same, with the signs of ∗25",,p25_46
+∗25·47,243,proposition,P ∩̇ Q = Λ̇ . P ⊍ Q = R .≡. P ⋐ R . Q = R ∸ P,P ∩̇ Q = Λ̇ . P ⊍ Q = R .≡. P ⋐ R . Q = R ∸ P,AS PRINTED,,,∗24·47,"the same, with the signs of ∗25",the page has no parentheses round P ∩̇ Q; the transcription has,p25_47
+∗25·48,243,proposition,R ⋐ P . R' ⋐ P . S ⋐ Q . S' ⋐ Q . P ∩̇ Q = Λ̇ .⊃: R ⊍ S = R' ⊍ S' .≡. R = R' . S = S',R ⋐ P . R' ⋐ P . S ⋐ Q . S' ⋐ Q . P ∩̇ Q = Λ̇ .⊃: R ⊍ S = R' ⊍ S' .≡. R = R' . S = S',AS PRINTED,,,∗24·48,"the same, with the signs of ∗25",,p25_48
+∗25·481,243,proposition,P ∩̇ Q = Λ̇ . P ∩̇ R = Λ̇ .⊃: P ⊍ Q = P ⊍ R .≡. Q = R,P ∩̇ Q = Λ̇ . P ∩̇ R = Λ̇ .⊃: P ⊍ Q = P ⊍ R .≡. Q = R,AS PRINTED,,,∗24·481,"the same, with the signs of ∗25",,p25_481
+∗25·482,243,proposition,R ⋐ P . S ⋐ Q . P ∩̇ Q = Λ̇ .⊃: R ⊍ S = P ⊍ Q .≡. R = P . S = Q,R ⋐ P . S ⋐ Q . P ∩̇ Q = Λ̇ .⊃: R ⊍ S = P ⊍ Q .≡. R = P . S = Q,AS PRINTED,,,∗24·482,"the same, with the signs of ∗25",,p25_482
+∗25·49,243,proposition,P ∩̇ Q = Λ̇ .⊃: P ⋐ Q ⊍ R .≡. P ⋐ R,P ∩̇ Q = Λ̇ .⊃: P ⋐ Q ⊍ R .≡. P ⋐ R,AS PRINTED,,,∗24·49,"the same, with the signs of ∗25",,p25_49
+∗25·491,243,proposition,Q ∩̇ R = Λ̇ . P ⋐ Q ⊍ R .⊃. P ∸ Q = P ∩̇ R . P ∸ R = P ∩̇ Q . P = (P ∸ Q) ⊍ (P ∸ R),Q ∩̇ R = Λ̇ . P ⋐ Q ⊍ R .⊃. P ∸ Q = P ∩̇ R . P ∸ R = P ∩̇ Q . P = (P ∸ Q) ⊍ (P ∸ R),AS PRINTED,,,∗24·491,"the same, with the signs of ∗25",,p25_491
+∗25·492,243,proposition,Q ⋐ P . P ∸ Q = R .⊃. P ∸ R = Q,Q ⋐ P . P ∸ Q = R .⊃. P ∸ R = Q,AS PRINTED,,,∗24·492,"the same, with the signs of ∗25",,p25_492
+∗25·493,243,proposition,Q ∩̇ R = Λ̇ .⊃. P = (P ∸ Q) ⊍ (P ∸ R),Q ∩̇ R = Λ̇ .⊃. P = (P ∸ Q) ⊍ (P ∸ R),AS PRINTED,,,∗24·493,"the same, with the signs of ∗25",,p25_493
+∗25·494,243,proposition,R ⋐ P . S ⋐ Q . P ∩̇ Q = Λ̇ .⊃. (R ⊍ S) ∸ P = S . (R ⊍ S) ∸ Q = R,R ⋐ P . S ⋐ Q . P ∩̇ Q = Λ̇ .⊃. (R ⊍ S) ∸ P = S . (R ⊍ S) ∸ Q = R,AS PRINTED,,,∗24·494,"the same, with the signs of ∗25",,p25_494
+∗25·495,243,proposition,P ∩̇ R = Λ̇ .⊃. (P ⊍ R) ∸ (Q ⊍ R) = P ∸ Q,P ∩̇ R = Λ̇ .⊃. (P ⊍ R) ∸ (Q ⊍ R) = P ∸ Q,AS PRINTED,,,∗24·495,"the same, with the signs of ∗25",,p25_495
+∗25·5,243,proposition,"∃̇!R .≡. (∃x,y) . xRy","∃̇!R .≡. (∃x,y) . xRy",AS PRINTED,,,∗24·5,"the same, with the signs of ∗25",,p25_5
+∗25·51,243,proposition,∼∃̇!R .≡. R = Λ̇,∼∃̇!R .≡. R = Λ̇,AS PRINTED,,,∗24·51,"the same, with the signs of ∗25",,p25_51
+∗25·52,243,proposition,∃̇!V̇,∃̇!V̇,AS PRINTED,,,∗24·52,"the same, with the signs of ∗25",,p25_52
+∗25·53,243,proposition,∼∃̇!Λ̇,∼∃̇!Λ̇,AS PRINTED,,,∗24·53,"the same, with the signs of ∗25",,p25_53
+∗25·54,243,proposition,∃̇!R .≡. R ≠ Λ̇,∃̇!R .≡. R ≠ Λ̇,AS PRINTED,,,∗24·54,"the same, with the signs of ∗25",,p25_54
+∗25·55,243,proposition,∼(R ⋐ S) .≡. ∃̇!R ∸ S,∼(R ⋐ S) .≡. ∃̇!R ∸ S,AS PRINTED,,,∗24·55,"the same, with the signs of ∗25",,p25_55
+∗25·56,243,proposition,∃̇!(R ⊍ S) .≡: ∃̇!R .∨. ∃̇!S,∃̇!(R ⊍ S) .≡: ∃̇!R .∨. ∃̇!S,AS PRINTED,,,∗24·56,"the same, with the signs of ∗25",the page has ∃̇!(R ⊍ S); the transcription leaves the parentheses out,p25_56
+∗25·561,243,proposition,∃̇!(R ∩̇ S) .⊃. ∃̇!R . ∃̇!S,∃̇!(R ∩̇ S) .⊃. ∃̇!R . ∃̇!S,AS PRINTED,,,∗24·561,"the same, with the signs of ∗25",,p25_561
+∗25·57,243,proposition,R ∩̇ S = Λ̇ .⊃: ∃̇!R .⊃. R ≠ S,R ∩̇ S = Λ̇ .⊃: ∃̇!R .⊃. R ≠ S,AS PRINTED,,,∗24·57,"the same, with the signs of ∗25",,p25_57
+∗25·571,243,proposition,∃̇!R . R = S .⊃. ∃̇!(R ∩̇ S),∃̇!R . R = S .⊃. ∃̇!(R ∩̇ S),AS PRINTED,,,∗24·571,"the same, with the signs of ∗25",,p25_571
+∗25·58,243,proposition,R ⋐ S .⊃: ∃̇!R .⊃. ∃̇!S,R ⋐ S .⊃: ∃̇!R .⊃. ∃̇!S,AS PRINTED,,,∗24·58,"the same, with the signs of ∗25",,p25_58
+∗25·6,243,proposition,R ⋐ S .⊃: R ≠ S .≡. ∃̇!S ∸ R,R ⋐ S .⊃: R ≠ S .≡. ∃̇!S ∸ R,AS PRINTED,,,∗24·6,"the same, with the signs of ∗25",,p25_6
+∗25·61,243,proposition,∼∃̇!S .⊃. R ⊍ S = R,∼∃̇!S .⊃. R ⊍ S = R,AS PRINTED,,,∗24·61,"the same, with the signs of ∗25",,p25_61
+∗25·62,243,proposition,∼∃̇!S .⊃. R ∩̇ S = Λ̇,∼∃̇!S .⊃. R ∩̇ S = Λ̇,AS PRINTED,,,∗24·62,"the same, with the signs of ∗25",,p25_62
+∗25·63,243,proposition,Λ̇ ∼∈ κ .≡: R ∈ κ .⊃_R. ∃̇!R,Λ̇ ∼∈ κ .≡: R ∈ κ .⊃_R. ∃̇!R,AS PRINTED,,,∗24·63,"the same, with the signs of ∗25",,p25_63
