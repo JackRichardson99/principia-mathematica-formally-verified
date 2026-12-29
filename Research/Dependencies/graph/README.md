@@ -67,6 +67,8 @@ allowed, 91 (114) would be freed, not 90 (113). 114 and 137 of 193 did not chang
 
 **Figures for ∗23.** Quote those of the audit: 33 and 55 of the 61 EXACT-ANALOGUE routes inherit PARTIAL. The index of the transcription alone (`computed_inherited`) gives 31 and 53, for the reason given above for ∗23·391 and ·392.
 
+**The substituted classes.** For ∗23 and ∗25 the audits also say what a route inherits when each citation of the model is replaced by its counterpart. `build_graph.py` works this out again from the class tables and stops if a class or a list of sources differs.
+
 **∗25 has no printed reference either.** "Proofs will not be given, as they proceed precisely as in ∗24" (p. 241). It is treated as ∗23 is, with ∗24 for its model. What takes the place of each
 citation is in `star25/SUBSTITUTIONS.csv` of PR #224. ∗25·37 and ∗25·412 are proved as PM correct them in the errata of 1912; as printed they are false. The audit computed what its
 routes inherit from this graph and its own citations, and the graph computes it again.
