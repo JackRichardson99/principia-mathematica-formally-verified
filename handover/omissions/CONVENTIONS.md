@@ -85,7 +85,7 @@ The definition ∗22·53 of α ∩ β ∩ γ "serves merely for the avoidance of
 1. T4 stays a list of names. A notice allows what it names, from where it stands, as far as it says.
 2. Two notices will be needed from ∗32 on, p. 257 and p. 272. The second has a condition, that the equivalence itself is printed. They are recorded and not yet applied, since no route after ∗25 has been classed.
 3. PM have a form of words for assuming a proposition that they do not state: at p. 426, for t³ and so on, "We shall not prove these analogues, but if occasion arises we shall assume them, referring to the corresponding propositions for t² and t₂." On p. 161 they say of ∗10 only that such analogues hold, and that
-   the more important are proved. That difference bears on the open question of `../fidelity-standard/STANDARD.md` §4.5 (3).
+   the more important are proved. That difference bore on the question of `../fidelity-standard/STANDARD.md` §4.5 (3). Jack decided it on 29 December 2026: p. 161 is enough.
 4. ∗25 comes before both. Nothing in this study bears on its classes except p. 241.
 5. For ∗13·16 and ∗11·55 the finding of `REPORT.md` stands: no notice.
 

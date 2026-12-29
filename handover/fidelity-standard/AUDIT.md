@@ -210,3 +210,8 @@ Both routes are PARTIAL already, on ∗11·55 and ∗13·16. This is a third gro
 
 **E1 (∗14·111, p. 184).** Reported on the same day by the work on the printed pages (CC-186, CC-187), which will have its own record: the authors' "Additional errata to Volume I", in Volume II (1912), have for the last line 'for second "x = c" read "x = b"'. That confirms that x = c is printed twice. But the second
 stands after ψ, so the authors' correction gives φ the c and ψ the b, and the proposition has it the other way. E1 changes the first, which is what the proposition needs. It is kept, and is ours and not theirs. ∗14·111 is PARTIAL either way.
+
+## 11. Page 161 accepted
+
+29 December 2026. Jack accepted p. 161 as authority for two-variable forms that ∗11 does not state (`STANDARD.md` §4.5 (3)). The third ground that §10 gives for ∗21·13 (∗10·321) and ∗21·14 (∗10·322) therefore falls: the lines of ∗20·13 and ∗20·14 cite the two propositions, and p. 161 supplies the form for two variables.
+**Both routes stay PARTIAL,** on the uncited ∗11·55 and ∗13·16, by the decision of 26 December. No class and no count of the 150 routes changes. In ∗23 five routes go back to EXACT-ANALOGUE (`../cc-167/ROUTES.md` §9, on `claude/star23-24-decisions-cc178`).

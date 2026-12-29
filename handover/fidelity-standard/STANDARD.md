@@ -164,6 +164,13 @@ The laws of ∗4 for ∨ and for the product of propositions are T1, as before.
 - Each case is recorded, with the number that is wanting.
 - One passage may bear on such cases, and we have not relied on it: "All the propositions of ∗10 have analogues which hold for two or more variables. The more important of these are proved in what follows" (p. 161). It says that the analogues hold. It gives them no numbers, and does not say that they may be used without being stated. Whether it is enough is for Jack or Codex.
 
+**Amended on 29 December 2026.** Jack was asked "Accept page 161 as authority for two-variable forms PM never state?" and chose "Yes, page 161 is enough". The second and the last point above are superseded so far as they say otherwise, and are kept as they were written. What holds now:
+
+- Where PM direct an analogy and the model cites a proposition of ∗10, its form for two variables may be used though ∗11 does not state it. The authority is p. 161 for the form, and the direction of the analogy (p. 212, 226 or 241) for its use. The route is at best EXACT-ANALOGUE.
+- The form has to be the proposition of ∗10 with (x, y) for x, and it has to be proved in Lean. "Analogues which hold" is not taken for more than that.
+- It does not make an uncited reference tacit. Where the model itself leaves the proposition of ∗10 out, the route stays as the model is.
+- Each case is still recorded, with the number that ∗11 does not have.
+
 **(4) ∗14·3** stays UNRESOLVED. The reconstruction for truth-functions is documented apart from it, in `STAR14-3.md`.
 
 **(5) ∗20·53 ·54 and ∗21·53 ·54.** The restricted readings, α as ẑ(φ!z) and R as x̂ŷφ!(x, y), are accepted, and the classes given on them stand. The alternatives for any class or relation are kept in `ALTERNATIVE-READINGS.csv`.
@@ -231,3 +238,4 @@ tacit_steps, exchanges, discharged_by_definition, emendations, uncited, lean_rou
 
 **Decisions under 2.2, without a new version:** 26 December 2026, ∗13·16 and ∗11·55 stay substantive (§4.4).
 28 December 2026, by Jack, relaying Codex: the reach of p. 221, commutative and associative laws, transfer by analogy, ∗14·3, the readings of ∗20·53 ·54 and ∗21·53 ·54 (§4.5), and definitions by proved equivalence (§5.1).
+29 December 2026, by Jack: p. 161 is authority for a two-variable form that ∗11 does not state (§4.5 (3)).
