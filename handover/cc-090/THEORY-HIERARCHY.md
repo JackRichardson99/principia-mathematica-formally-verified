@@ -61,7 +61,7 @@ from propositions alone remain uncovered.
 |---|---|---|
 | letters, any arities | no: not even ∗13·16 (`letters_not_symm`) | no (`higher_types_survive`) |
 | expressions, arity k | at k: **yes**, by definition. At every other arity from 1: no (`tilt_independent`) | no |
-| literal reading ("any matrix") | — | **yes**: it is reducibility (`literal_is_reducibility`, CC-047) |
+| literal reading ("any matrix") | — | **yes**, for function letters at **every** number of arguments (`RedN`), in a well-formed context (`red_is_literal`). With enough names of every type as well, it has the same theorems as order comprehension with `RedN` (`literal_is_reducibility`, CC-047) |
 
 So "independent" is right for letters; for expressions it is right between different
 arities only.

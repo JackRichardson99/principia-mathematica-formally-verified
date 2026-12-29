@@ -30,7 +30,7 @@ A28,hereditary predicativity,Experimental extension,—,"pp. 172, 175 for; p. 17
 A29,predicativity at the top only,Experimental extension,—,p. 173,disputed,TopPred; NHist,
 A30,apparent variables of all orders,Experimental extension,—,contrary to p. 173,contrary,RTrace,
 A31,reducibility at every number of arguments,Experimental extension,—,contrary to p. 174,contrary,SRed; VComp,
-A32,literal reading: every matrix has a predicative witness,Experimental extension,—,p. 172,interpretation,LitComp,contains reducibility
+A32,literal reading: every matrix has a predicative witness,Experimental extension,—,p. 172,interpretation,LitComp,contains reducibility at every number of arguments (RedN) in a well-formed context: red_is_literal
 A33,propositions as values of apparent variables (∗14·3),Explicitly stated convention,∗14·3,"p. 194; p. 172 ""a few isolated cases""",explicit,PF,the calculus has no such variables: treated as a schema
 A34,the context has names enough of every type,Metatheoretical assumption,—,none,none,Rich,satisfiable: GR_ok
 A35,the context is well formed,Metatheoretical assumption,—,none,none,WFC,satisfiable: GR_ok
