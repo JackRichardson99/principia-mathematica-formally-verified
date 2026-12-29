@@ -560,7 +560,7 @@ needed and suffice for p ⊃ p with k variables. The functions allowed at later 
 
 By Codex's direction, passed on by Jack, `Prac` is the provisional working reconstruction of ∗9. `Hist`, `LeftC`, `RightC` and `Own` are kept, and no calculus is claimed to
 be the historical one. See `handover/cc-177/PRAC-ADOPTED.md`. New results in `handover/cc-177/STRENGTH-LIMITS.md`, provisional, pending review by Codex: two more limits on the
-theorems of `Prac`; no least calculus whatever functions are allowed; three letters with n+1 variables take one application more. Draft only, on
+theorems of `Prac`; no least calculus whatever functions are allowed; in the experimental calculus `Own`, some instances with n+1 variables in all three letters take one application more, for every n. Revised on 29 December after Codex's review: `Own` is kept for comparison and is not an established rendering of p. 135. Draft only, on
 `claude/prac-adopted-cc177`, stacked on PR #217. `scripts/check_cc012.py` now covers 3660 declarations.
 
 ## CC-189 (29 Dec, the comparisons with `Trace`, `XTrace` and `GTrace`)
