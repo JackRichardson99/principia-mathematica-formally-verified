@@ -79,6 +79,10 @@
     {
       "commit": "ee3bb33cdbb2ac2485d9f9bad0d61bea8fd1ee60",
       "what": "PR #224 on #223, ∗25, the universal relation, the null relation and the existence of relations (CC-181 to CC-184)"
+    },
+    {
+      "commit": "fc10eb3a94ca1c1fe3179c0309ef59702f7fac89",
+      "what": "PR #229 on #224, ∗30, descriptive functions"
     }
   ]
 }

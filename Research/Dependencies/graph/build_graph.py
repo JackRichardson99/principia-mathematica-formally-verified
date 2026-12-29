@@ -27,7 +27,7 @@ from inherited import page as inherited_page, permits
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -287,6 +287,7 @@ class Entries:
         self.star23(root)
         self.star24(root)
         self.star25(root)
+        self.star30(root)
         if self.missing:
             sys.exit("named in a table, not declared in Lean:\n  " + "\n  ".join(self.missing))
 
@@ -457,6 +458,15 @@ class Entries:
                 for t in r["lean"].split():
                     self.add(n, "M3." + t, "definition", "Research.M3")
 
+    def star30(self, root):
+        """∗30 (PR #229). PM print a demonstration or references for each proposition, so there is no model. The proofs come with the audit."""
+        for r in table(root, STAR30 + "/STATEMENT-FIDELITY.csv"):
+            n = num(r["number"])
+            self.entry(n, r["kind"], r["page"])
+            if r["kind"] == "definition":
+                for t in r["lean"].split():
+                    self.add(n, "M3." + t, "definition", "Research.M3")
+
     def star24(self, root):
         """∗24 (PR #218). The proofs come with the audit."""
         for r in table(root, STAR24 + "/STAR-24-INVENTORY.csv"):
@@ -564,10 +574,11 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30"]
 STAR23 = "handover/cc-167"
 STAR24 = "handover/star24"
 STAR25 = "handover/star25"
+STAR30 = "handover/star30"
 # Where PM print no reference at all: the page that sends the reader to another number, and its words.
 ANALOGY = {"23": ("226", "precisely analogous", "22"), "25": ("241", "precisely as in", "24")}
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
@@ -1126,7 +1137,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
     out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
-            "One count for each citation of an entry through ∗25, by place in the text. \"Demonstration\" takes in second",
+            "One count for each citation of an entry through ∗30, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
             row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
     c = Counter((r[3], r[2] == "prose") for r in status)

@@ -121,6 +121,9 @@ def page(judged, follow, omitted, read, order, star, rows, apart):
     out += [row(["**all**", len(exact), len(a), len(b), len(b - a)]), "",
             row(["Compared on", "EXACT", "Printed citations", "Expanded graph"]), "|---|---|---|---|"]
     out += [row([w, *(sum(judged[n]["basis"] == k for n in s) for s in (exact, a, b))]) for w, k in (("printed lines", "lines"), ("references alone", "references"))]
+    old = {n for n in exact if order(n)[0] <= 25}
+    if old != exact:
+        out += ["", f"The figures quoted before ∗30 was taken in are those through ∗25: {len(a & old)} and {len(b & old)} of {len(old)}. Say which range is meant."]
     if any(apart[n]["with_omitted"] != apart[n]["combined"] for n in exact):
         raise SystemExit("for an EXACT route the readings `with_omitted` and `combined` differ")
     out += ["", f"## The {len(b - a)} routes that make the difference", "", " ".join(star(n) for n in sorted(b - a, key=order)), "",
