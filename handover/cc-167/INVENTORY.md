@@ -50,7 +50,7 @@ is derivable for one R and one S (`star23_81_refuted`). ∗22·81 has the right 
 | | |
 |---|---|
 | ∗23·81 | Read by me alone, on one copy, at high magnification. The transcription has the right form without a note. The errata of Vol. I, as the transcription gives them, do not mention it. **A second reader is wanted.** The errata of the later volumes and the second edition were not seen: the host of the scan is not reachable from here |
-| ∗23·45 | ⊃ on the page and in the transcription. Whether PM meant ≡ cannot be told |
+| ∗23·45 | ⊃ on the page (227) and in the transcription, and not in the errata of Volume II. Whether PM meant ≡ cannot be told. ∗23·74 and ∗25·47 need the converse (`ROUTES.md` §10) |
 | ∗23·02 | The transcription lacks the first R. The page has it |
 | ∗23·86 | No stop after the number on the page. Harmless |
 
