@@ -4,7 +4,7 @@
 Writes, in handover/cc-145 (#191 to #196), handover/cc-145-2 (#197 to #200),
 handover/cc-145-3 (#201 to #204), handover/cc-145-4 (#205 and #206), handover/cc-170 (#207 to #214),
 handover/cc-170-2 (#216 to #219)
-and handover/cc-190 (#184 and #220 on):
+and handover/cc-190 (#184, #185 and #220 on):
   CHANGED-FILES.csv       every file that each pull request changes against the one below it
   THEOREMS.csv            every theorem that is new in these pull requests, with its axioms as recorded
   HISTORICAL-CLASSES.csv  every route that has a class of CC-126; from cc-145-3 on with its local and its inherited class
@@ -53,6 +53,7 @@ ROUNDS = {"cc-145": [
     (219, "a276db9c4368be762678f9daf9acf24bc07f68b2", "c45241aa", None, None)],       # the graph; the handover is a later commit
     "cc-190": [
     (184, "838ead7e07cd17f0f067fa31135f29cc88d5083e", "a863a248", None, None),
+    (185, "932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9", "5f04b2aa", None, None),        # moved on 29 December, texts and comments
     (220, "98b96c28297162028ca7bbdbbf7b592aafde3dee", "02d57f88", None, None),
     (221, "dcffd413475576d9c8fb3d86e762d67aeb809b8a", "5f7c0d7f", "cc-177", None),
     (222, "f4e998f6d39d1a5c25dc8b10a08c1e4f45e97a62", "b9bb758a", "fidelity-standard", "ROUTE-CLASSES.csv"),

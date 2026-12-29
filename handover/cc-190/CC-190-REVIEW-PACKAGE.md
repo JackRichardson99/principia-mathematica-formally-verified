@@ -50,6 +50,7 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 | PR | Branch | Head | Built on | New theorems |
 |---|---|---|---|---|
 | #184 | `claude/wonderful-noether-6qdxbd` | `838ead7e07cd17f0f067fa31135f29cc88d5083e` | was `a863a248` | none; comments only |
+| #185 | `claude/historical-calculus-cc066` | `932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9` | was `5f04b2aa` | none; texts and comments only |
 | #220 | `claude/graph-review-decisions` | `98b96c28297162028ca7bbdbbf7b592aafde3dee` | #219 `02d57f88` | none |
 | #221 | `claude/prac-adopted-cc177` | `dcffd413475576d9c8fb3d86e762d67aeb809b8a` | #217 `5f7c0d7f` | 31 |
 | #222 | `claude/standard-decisions-cc172` | `f4e998f6d39d1a5c25dc8b10a08c1e4f45e97a62` | #216 `b9bb758a` | 11 |
@@ -58,9 +59,9 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 | #225 | `claude/page-review-cc186` | `cfd0e022a5d256dd599c542aa175c6b956bb4116` | #191 `0a7ae8af` | none |
 | #226 | `claude/m2-trace-cal-cc189` | `6c63e1fd6ad3da019e8fba4b919ebc3d40b5b1a5` | #221, with #209 `d6012248` joined to it | 46 |
 
-**The checkpoints #187 to #219 stand where `cc-170` §2 and `cc-170-2` §1 have them,** with #215 at `c45241aa` and #219 at `02d57f88`. #185 is at `5f04b2aa` and #208 at `63a14155`. Only #184 has moved. #220, #222, #223 and #224 have each been continued since the edition before; their former heads are ancestors of the present ones.
+**The checkpoints #187 to #219 stand where `cc-170` §2 and `cc-170-2` §1 have them,** with #215 at `c45241aa` and #219 at `02d57f88`. #208 is at `63a14155`. Of the older ones only #184 and #185 have moved, in texts and comments. #220, #222, #223 and #224 have each been continued since the edition before; their former heads are ancestors of the present ones.
 
-- **Files.** 113 changes, 42 of them new files. No statement, definition or proof in an existing Lean file under `Research/` is changed, but for one name: #226 calls `Near` in `CalculiCompare.lean` `NearCa`, since #217 has another `Near`. #184 changes comments in `MatrixPredicativity.lean`.
+- **Files.** 113 changes, 42 of them new files. No statement, definition or proof in an existing Lean file under `Research/` is changed, but for one name: #226 calls `Near` in `CalculiCompare.lean` `NearCa`, since #217 has another `Near`. #184 and #185 change comments in `MatrixPredicativity.lean`.
 - **Theorems.** 210 new. None uses more than `propext`, `Classical.choice` and `Quot.sound`. No new trusted primitive.
 - **Checks.** None was removed or relaxed. No change to `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `verify.sh`, `Challenge*`, `Solution.lean` or the ledger.
 
@@ -126,7 +127,7 @@ The proof goes through validity and does not translate the derivations. In a str
 
 | | Said before | Now | Where |
 |---|---|---|---|
-| 1 | #184: the two readings of "predicative" agree with reducibility | with reducibility at every number of arguments they do, and with the weaker assumption stated before they do not. That nothing else would suffice is not shown. **#185 and the branches on it still have the old wording** | #184 |
+| 1 | #184, #185: the two readings of "predicative" agree with reducibility. `cc-170` and the first editions of this page: "only with" reducibility at every number of arguments | reducibility at every number of arguments is sufficient (`strict_with_reducibility`), and ∗12·1 with ∗12·11 alone is not enough (`general_separate`). That nothing else would do is not shown. Branches built on #185 before 29 December still have the old wording | #184, #185 |
 | 2 | #211: an analogue in two variables may be taken where ∗11 has none (five routes of ∗23) | PARTIAL on 28 December. Since 29 December EXACT-ANALOGUE again, but on another ground: pp. 161 and 226, and not the citations at ∗21·3 and ∗21·21 | #222, #223 |
 | 3 | #206: ∗21·13 and ∗21·14 lack two references | three on 28 December, two again since 29 December | #222 |
 | 4 | `cc-170-2`: if uncited ∗11·55 and ∗13·16 were both allowed, 90 EXACT routes would be freed | 77 on 28 December, because of 3; then 90 again; **91**, because of 14. Neither is allowed | #220 |
@@ -172,7 +173,7 @@ Jack asked the coordinator, which is a Claude session, to settle open points. Co
 **For a decision by Jack and Codex**
 
 6. **∗20·81 and ∗20·631.** Codex's review: keep RECONSTRUCTED for ∗20·81 and PARTIAL for ∗20·631. The Lean proof of ∗20·81 carries out a counterpart of the argument from significance (`p20_81_type`, `p20_81_3`). In that of ∗20·631 the reasoning by ∗20·151 and ∗10·121 is not there at all.
-7. **#184 and #185.** Codex's review accepts the corrected text of #184 and recommends the same correction in three places of #185. State: §3.
+7. **#184 and #185.** Codex's review accepts the corrected text of #184 and recommends the same correction in three places of #185. Done on 29 December (`932faa5`). Codex has not seen the text in #185.
 8. **∗30.** Not authorized, so not begun. Codex's review recommends a controlled start once its corrections are made, from PM's own demonstrations, with four separate records and p. 221 kept to its four propositions. That is for Jack to decide. From there on PM give their own demonstrations for relations, and no notice covers an omitted ∗23·33 ·34 ·35. The notices of pp. 257 and 272 will need a place in the standard.
 9. **`Own` and p. 135.** Codex's review does not endorse `Own` as an established rendering of the functions that PM allow at a repetition. It is kept as an experiment, for comparison. How many repetitions the text says are enough is one thing, and the least number that a chosen calculus needs is another. `Prac` stays provisional; what would reopen that choice is in `PRAC-ADOPTED.md` §5.
 
