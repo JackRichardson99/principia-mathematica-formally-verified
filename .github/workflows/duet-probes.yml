@@ -1,0 +1,32 @@
+name: Duet probes
+# Independent review only. Reads two research commits, compiles them again and scans every theorem. Nothing here is for merging.
+on:
+  push:
+    branches: [duet/lean-probes]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        commit: [6c63e1fd6ad3da019e8fba4b919ebc3d40b5b1a5, b333df3df348985d7caf691c01ff350cb9aab1bc]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: { path: probes, persist-credentials: false }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: { path: target, ref: "${{ matrix.commit }}", persist-credentials: false }
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with: { build: false, use-mathlib-cache: false, lake-package-directory: target }
+      - name: Compile the project's libraries
+        run: cd target && lake build Challenge Solution Calculus
+      - name: Compile and scan the research files
+        run: python3 probes/DuetResearch/lean/build.py target "$RUNNER_TEMP/out"
+      - name: The probe on GTrace
+        if: startsWith(matrix.commit, '6c63e1f')
+        run: cp probes/DuetResearch/lean/GTraceComplete.lean "$RUNNER_TEMP/P.lean" && cd target && lake env lean "$RUNNER_TEMP/P.lean"
+      - name: Rows
+        if: always()
+        run: gzip -9 -c "$RUNNER_TEMP/out/scan.txt" | base64 -w 180 | sed 's/^/ROW /'
