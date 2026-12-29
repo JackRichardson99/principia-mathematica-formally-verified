@@ -13,7 +13,7 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `798a3e9`: PR #202 on #200, the approved standard of CC-126, version 2.1, and the routes of ∗14, ∗20 and ∗21 under it
 - `99a9534`: PR #206 on #202, version 2.2 of the standard (T3.1) and the reconstruction of ∗20·13 and ∗20·14
 - `21f1a18`: PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)
-- `067d5ee`: PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 December 2026 in the standard (CC-172 to CC-176, CC-188)
+- `f4e998f`: PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)
 - `a74fe86`: PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)
 - `da0372d`: PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)
 - `0bbd9a5`: PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)
@@ -23,10 +23,10 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `7678bde`: PR #198 on #195, the rest of ∗22 (CC-142, continued)
 - `e1eb9db`: PR #201 on #198, the routes of ∗22 under the approved standard
 - `a9a6f42`: PR #211 on #201, ∗23, the calculus of relations (CC-159 to CC-167)
-- `7a30def`: PR #223 on #218 on #211: ∗24, the universal class, the null-class and the existence of classes; ∗23 and ∗24 after the decisions of 28 December 2026 (CC-178, CC-179)
-- `654e33c`: PR #224 on #223, ∗25, the universal relation, the null relation and the existence of relations (CC-181 to CC-184)
+- `1e150e1`: PR #223 on #218 on #211: ∗24, the universal class, the null-class and the existence of classes; ∗23 and ∗24 after the decisions of 28 and 29 December 2026 (CC-178, CC-179)
+- `b333df3`: PR #224 on #223, ∗25, the universal relation, the null relation and the existence of relations (CC-181 to CC-184)
 
-4764 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
+4781 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
 ## By section
 
@@ -117,7 +117,7 @@ and rules of the calculus left out. Rows depend on columns; an empty cell is 0.
 ## Classes of CC-126
 
 434 routes are classed, each by an audit of its own under the approved standard (CC-126, approved with amendments;
-`handover/fidelity-standard/STANDARD.md`): EXACT 193; EXACT-ANALOGUE 124; PARTIAL 95; RECONSTRUCTED 21; UNRESOLVED 1. All are provisional, pending review.
+`handover/fidelity-standard/STANDARD.md`): EXACT 193; EXACT-ANALOGUE 129; PARTIAL 91; RECONSTRUCTED 20; UNRESOLVED 1. All are provisional, pending review.
 Of the 193 called EXACT, 109 rest on references alone: PM print no lines to compare.
 0 routes are not audited. They keep the older word, "partial" or "in part", which is not a class.
 
@@ -128,17 +128,17 @@ The two tables give two figures. `INHERITED-FIGURES.md` defines the scope of eac
 | Local class; inherits, by the printed citations | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | ALTERNATIVE | UNRESOLVED | none |
 |---|---|---|---|---|---|---|---|
 | EXACT | 43 |  | 1 | 114 |  |  | 35 |
-| EXACT-ANALOGUE | 36 | 2 |  | 86 |  |  |  |
-| RECONSTRUCTED | 5 | 1 | 9 | 2 |  |  | 4 |
-| PARTIAL | 12 |  |  | 78 |  |  | 5 |
+| EXACT-ANALOGUE | 39 | 2 |  | 88 |  |  |  |
+| RECONSTRUCTED | 4 | 1 | 9 | 2 |  |  | 4 |
+| PARTIAL | 10 |  |  | 76 |  |  | 5 |
 | UNRESOLVED |  |  |  | 1 |  |  |  |
 
 | Local class; inherits, with the references that PM say they leave out | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | ALTERNATIVE | UNRESOLVED | none |
 |---|---|---|---|---|---|---|---|
 | EXACT | 38 |  | 1 | 137 |  |  | 17 |
-| EXACT-ANALOGUE | 16 | 2 |  | 106 |  |  |  |
-| RECONSTRUCTED | 4 | 1 | 6 | 7 |  |  | 3 |
-| PARTIAL | 9 |  |  | 81 |  |  | 5 |
+| EXACT-ANALOGUE | 16 | 2 |  | 111 |  |  |  |
+| RECONSTRUCTED | 4 | 1 | 6 | 6 |  |  | 3 |
+| PARTIAL | 9 |  |  | 77 |  |  | 5 |
 | UNRESOLVED |  |  |  | 1 |  |  |  |
 
 The inherited classes of the audits were computed again from the index of the transcription. They differ at ∗20·631 (audit PARTIAL, index none); ∗22·391 (audit PARTIAL, index none); ∗22·392 (audit PARTIAL, index none); ∗23·391 (audit PARTIAL, index EXACT-ANALOGUE); ∗23·392 (audit PARTIAL, index EXACT-ANALOGUE). `README.md` §1 says why.
@@ -149,11 +149,12 @@ One count for each number used in a step, by the reading of the audits. Authorit
 
 | How it stands | Numbers | Routes |
 |---|---|---|
+| tacit (T3) | 281 | 104 |
 | left out, as PM announce (T4.1) | 277 | 77 |
-| tacit (T3) | 273 | 100 |
-| used, not cited | 153 | 91 |
 | left out, as PM announce (T4) | 148 | 48 |
+| used, not cited | 147 | 87 |
 | in Lean only, not a step of PM | 70 | 31 |
+| textually authorized, unnumbered analogue | 7 | 7 |
 | exchange, forced by the analogy that PM direct to | 6 | 4 |
 
 ## Classified routes with a citation that the Lean proofs do not use under its number

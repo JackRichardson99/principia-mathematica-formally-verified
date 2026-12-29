@@ -16,7 +16,7 @@ uses, states or cannot do without, by the compiled files. **Experimental** ones 
 |---|---|---|
 | `printed` | PM cite this number or name in the entry n | the transcription (`printed-citations.csv`) |
 | `lean` | the elaborated Lean proof of a result for n uses the result or rule for that number | the compiled modules |
-| `reading` | in our reading, the printed proof of n uses this number and does not cite it | the audits under the approved standard: `fidelity-standard/` for ∗14, ∗20 and ∗21, `cc-142-audit/` for ∗22, `cc-167/` for ∗23 and `star24/` for ∗24 (classes, `TACIT-STEPS.csv`, `T4-STEPS.csv`, `EXCHANGES.csv`). Only for the routes that have a class. `how` keeps apart what is used and not cited, a tacit step (T3), what PM say they leave out (T4, T4.1; authority, page and scope in `note`), an exchange of quantifiers that the analogy forces, and a step that only Lean needs |
+| `reading` | in our reading, the printed proof of n uses this number and does not cite it | the audits under the approved standard: `fidelity-standard/` for ∗14, ∗20 and ∗21, `cc-142-audit/` for ∗22, `cc-167/` for ∗23 and `star24/` for ∗24 (classes, `TACIT-STEPS.csv`, `T4-STEPS.csv`, `EXCHANGES.csv`). Only for the routes that have a class. `how` keeps apart what is used and not cited, a tacit step (T3), what PM say they leave out (T4, T4.1; authority, page and scope in `note`), an exchange of quantifiers that the analogy forces, a step that only Lean needs, and a textually authorized, unnumbered analogue (below) |
 | `assumption` | the *statement* of a result for n mentions a reconstruction assumption (`handover/cc-120/ASSUMPTION-REGISTER.csv`) or states a premiss | the compiled statement, definitions written out |
 | `extension` | a result for n is stated for a calculus, or with an assumption, that goes beyond the text | the same, with the table `CALCULI` in `build_graph.py` |
 | `strength` | n is not derivable in the calculus with ∗9·1 at elementary functions only, for elementary letters; the target says what ∗9·1 would have to allow. ∗9 to ∗11 only | `cc-135/STAR-9-10-11-DEPENDENCIES.csv`, checked against the statement of the Lean theorem it names |
@@ -39,7 +39,7 @@ compared by lines, by references or as an analogue. What the route inherits stan
 Audit and index differ at three numbers, and at two more in ∗23. At ∗20·631 the audit follows ∗20·151, which PM name in the sentence and not as a citation. At ∗22·391 and ·392 PM print
 "similar proof", and only the audit takes ∗22·39 for its model. None of these touches a local class. A fourth, ∗21·633, was a slip of the audit that PR #213 corrects.
 
-**What a repair would change: `IMPACT.md`,** with `impact-partial.csv` (the 72 PARTIAL routes, ranked), `impact-routes.csv` (what stands behind each of the 434) and
+**What a repair would change: `IMPACT.md`,** with `impact-partial.csv` (the PARTIAL routes, ranked), `impact-routes.csv` (what stands behind each of the 434) and
 `impact-unaudited.csv`. Three rules hold there. A route is freed only when every PARTIAL route behind it is repaired; so overlaps are never counted twice. An unaudited number is
 never taken as cleared, and is never added to the PARTIAL ones: `standing` says which of the two stands behind a route. EXACT routes compared on printed lines and EXACT routes that
 have references alone are counted apart. The page also counts by omission: which uncited reference is behind the inherited PARTIAL classes. The figures there agree with the inherited classes of the audits at every route.
@@ -49,9 +49,14 @@ names the single citations and classes on which most hangs. "Necessary" is about
 for each whether some Lean proof does without it. No class is changed by any of this.
 
 **∗23 has no printed reference.** PM say on p. 226 that its proofs are "precisely analogous" to those of ∗22. So each entry of ∗23 has one `printed` edge, "general analogy", to
-the entry of ∗22 with the same number, and `inherited_class` goes back through it. No route of ∗23 is EXACT, since there is nothing printed to compare: the best is EXACT-ANALOGUE. Five routes that want a proposition of ∗10 for two variables, for which ∗11 has no counterpart, are PARTIAL since the decision of 28 December 2026 (∗23·351 ·45 ·551 ·59 ·73, PR #223). What
+the entry of ∗22 with the same number, and `inherited_class` goes back through it. No route of ∗23 is EXACT, since there is nothing printed to compare: the best is EXACT-ANALOGUE. What
 takes the place of each citation is in `cc-167/SUBSTITUTIONS.csv`, and what each proposition needs in `cc-167/DEPENDENCIES.csv`. ∗23·81 is proved in an emended form, since the printed
-one is false. At ∗23·391 and ·392 audit and index differ as they do at their models.
+one is false. PM themselves make the same correction in the errata of 1912, and so it is EXACT-ANALOGUE since 29 December 2026: a provisional choice of the project's coordinator, not of Codex. At ∗23·391 and ·392 audit and index differ as they do at their models.
+
+**Textually authorized, unnumbered analogues.** Seven routes want a proposition of ∗10 for two variables that PM never state: ∗21·13 (∗10·321), ∗21·14 (∗10·322), ∗23·351 (∗10·251), ∗23·45 ·59 (∗10·413) and ∗23·551 ·73 (∗10·411).
+Codex ruled on 29 December 2026 that p. 161 with p. 212 or p. 226 authorizes such a form on five conditions (`fidelity-standard/STANDARD.md` §4.6). Each is one `reading` edge whose `how` is "textually authorized, unnumbered analogue".
+It leads to the proposition of ∗10, and the note says that the route uses the analogue and not that proposition. No number of ∗11 is invented, and no edge is `printed`. The tables are the two files `UNNUMBERED-ANALOGUES.csv`;
+`build_graph.py` stops if a condition there is not met. Earlier classes of the five in ∗23: EXACT-ANALOGUE (PR #211), PARTIAL from 28 December 2026, EXACT-ANALOGUE again since 29 December. ∗21·13 ·14 stay PARTIAL on ∗11·55 and ∗13·16.
 
 **∗24.** The audit computed what its routes inherit from the graph of PR #214 and its own citations. The graph, computed again from the transcription, agrees at all 70. The transcription has two slips there: ∗24·42 cites
 ∗24·411 where the page has ∗24·41 (the page is followed too), and ∗24·51 is headed "∗24∗51".
