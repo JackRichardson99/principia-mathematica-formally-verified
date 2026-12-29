@@ -234,7 +234,7 @@ python3 -m unittest discover -s Tests
 
 213 modules compile together, and 4,781 recorded axiom reports are computed again from the proofs. All agree. The fourth command also checks that each commit, file and theorem named in `EVIDENCE.csv` exists. It does not check that the evidence bears out the claim: that is for the reviewer.
 
-For each pull request by itself, use the second block of `cc-170/CC-170-HANDOVER.md` §8 at its commit in §3. GitHub ran the workflows on each, and `CI-EVIDENCE.csv` has every run: 33 jobs on the commits of §3, all successful. One earlier commit of #220 (`cf679350`) failed the check of the graph, because `GRAPH.md` named an outdated commit. That was corrected; no figure was affected.
+For each pull request by itself, use the second block of `cc-170/CC-170-HANDOVER.md` §8 at its commit in §3. GitHub ran the workflows on each, and `CI-EVIDENCE.csv` has every run: 37 jobs on the commits of §3, all successful. One earlier commit of #220 (`cf679350`) failed the check of the graph, because `GRAPH.md` named an outdated commit. That was corrected; no figure was affected.
 
 **Joining.** No branch holds everything. Each adds to the same five shared lists (`comparator.yml`, `check_cc012.py`, `check_handover_names.py`, `CLAUDE-HANDOVER.md`, `CLAUDE-TASK-REGISTER.csv`). **Keep every entry of every branch:** to drop one would silently narrow a check. #226 has already joined #209 to #221; whoever joins #209 and #217 in another way needs the new name `NearCa` too.
 
