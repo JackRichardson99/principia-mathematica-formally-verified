@@ -1370,7 +1370,7 @@ number,citation,place,status
 ∗14·27,∗14·202,demonstration,used on the printed route
 ∗14·27,∗14·242,demonstration,used on the printed route
 ∗14·27,∗10·23,demonstration,cited entry formalized only in the other calculus
-∗14·27,∗14·11,demonstration,not used under its number
+∗14·27,∗14·11,demonstration,discharged by definition (T2)
 ∗14·271,∗4·86,demonstration,"propositional step, not under its number"
 ∗14·271,∗10·11,demonstration,used on the printed route
 ∗14·271,∗10·27,demonstration,cited entry formalized only in the other calculus

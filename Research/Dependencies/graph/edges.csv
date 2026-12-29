@@ -51559,6 +51559,7 @@ reading,∗22·43,∗10·11,cc-142-audit,p22_43,n10_413,tacit (T3),T3-07: x ∈ 
 reading,∗22·43,∗10·271,cc-142-audit,p22_43,n10_413,tacit (T3),T3-07: x ∈ α . x ∈ β .⊃ₓ. x ∈ α | x ∈ α ∩ β .⊃ₓ. x ∈ α
 reading,∗22·43,∗22·33,cc-142-audit,,,"used, not cited",∗22·33
 reading,∗22·45,∗10·11,cc-142-audit,p22_45,n10_413,tacit (T3),T3-07: x ∈ α .⊃. x ∈ β . x ∈ γ :≡ₓ: x ∈ α .⊃. x ∈ β ∩ γ | the same with (x) before each side of ≡
+reading,∗22·45,∗10·11,cc-142-audit,p22_45,sm_refl,tacit (T3),"T3-01: x ∈ α .≡. x ∈ α [∗4·2] | x ∈ α .≡ₓ. x ∈ α, the first hypothesis of ∗10·413"
 reading,∗22·45,∗10·271,cc-142-audit,p22_45,n10_413,tacit (T3),T3-07: x ∈ α .⊃. x ∈ β . x ∈ γ :≡ₓ: x ∈ α .⊃. x ∈ β ∩ γ | the same with (x) before each side of ≡
 reading,∗22·45,∗10·32,cc-142-audit,p22_45,sm_symm,"in Lean only, not a step of PM",T3-10: x ∈ β ∩ γ .≡. x ∈ β . x ∈ γ | the same turned round
 reading,∗22·48,∗10·413,cc-142-audit,,,"used, not cited",∗22·33; ∗10·413
@@ -51574,6 +51575,7 @@ reading,∗22·52,∗10·27,cc-142-audit,p22_52,under2,"in Lean only, not a step
 reading,∗22·54,∗12·1,cc-142-audit,,,"used, not cited","change of scope, by ∗12·1"
 reading,∗22·55,∗12·1,cc-142-audit,,,"used, not cited","change of scope, by ∗12·1"
 reading,∗22·551,∗10·11,cc-142-audit,p22_551,lines_imp,tacit (T3),T3-06: x ∈ α .∨. x ∈ γ :≡ₓ: x ∈ β .∨. x ∈ γ [∗10·411] | x ∈ α ∪ γ .≡ₓ. x ∈ β ∪ γ
+reading,∗22·551,∗10·11,cc-142-audit,p22_551,sm_refl,tacit (T3),"T3-01: x ∈ γ .≡. x ∈ γ [∗4·2] | x ∈ γ .≡ₓ. x ∈ γ, the second hypothesis of ∗10·411"
 reading,∗22·551,∗10·27,cc-142-audit,p22_551,lines_imp,tacit (T3),T3-06: x ∈ α .∨. x ∈ γ :≡ₓ: x ∈ β .∨. x ∈ γ [∗10·411] | x ∈ α ∪ γ .≡ₓ. x ∈ β ∪ γ
 reading,∗22·551,∗20·43,cc-142-audit,,c20_43,"left out, as PM announce (T4)",p. 221: PM: 'References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted' | scope: from after ∗22·52; no end is stated; used here in ∗22 only
 reading,∗22·551,∗22·34,cc-142-audit,,f_cup,"left out, as PM announce (T4)",p. 221: PM: 'References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted' | scope: from after ∗22·52; no end is stated; used here in ∗22 only
@@ -51584,6 +51586,7 @@ reading,∗22·57,∗22·34,cc-142-audit,,f_cup,"left out, as PM announce (T4)",
 reading,∗22·58,∗10·11,cc-142-audit,p22_58,lines,tacit (T3),"T3-01: x ∈ α .⊃. x ∈ α ∪ β, for any x | x ∈ α .⊃ₓ. x ∈ α ∪ β, which is α ⊂ α ∪ β"
 reading,∗22·58,∗22·34,cc-142-audit,,f_cup,"left out, as PM announce (T4)",p. 221: PM: 'References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted' | scope: from after ∗22·52; no end is stated; used here in ∗22 only
 reading,∗22·59,∗10·11,cc-142-audit,p22_59,n10_413,tacit (T3),T3-07: x ∈ α .∨. x ∈ β : ⊃. x ∈ γ :≡ₓ: x ∈ α ∪ β .⊃. x ∈ γ | the same with (x) before each side of ≡
+reading,∗22·59,∗10·11,cc-142-audit,p22_59,sm_refl,tacit (T3),"T3-01: x ∈ γ .≡. x ∈ γ [∗4·2] | x ∈ γ .≡ₓ. x ∈ γ, the second hypothesis of ∗10·413"
 reading,∗22·59,∗10·271,cc-142-audit,p22_59,n10_413,tacit (T3),T3-07: x ∈ α .∨. x ∈ β : ⊃. x ∈ γ :≡ₓ: x ∈ α ∪ β .⊃. x ∈ γ | the same with (x) before each side of ≡
 reading,∗22·59,∗10·32,cc-142-audit,p22_59,sm_symm,"in Lean only, not a step of PM",T3-10: x ∈ α ∪ β .≡: x ∈ α .∨. x ∈ β | the same turned round
 reading,∗22·6,∗12·1,cc-142-audit,,,"used, not cited","∗20·17, for the printed ∗10·1; change of scope, by ∗12·1"
@@ -51713,6 +51716,7 @@ reading,∗23·43,∗11·33,cc-167,"the instance of p22_43 at (a, b)",n10_413,ta
 reading,∗23·43,∗23·33,cc-167,,,"used, not cited",∗23·33
 reading,∗23·45,∗10·413,cc-167,,xy_10_413,"textually authorized, unnumbered analogue","for (x, y): not ∗10·413 itself, and not printed in PM | p. 161 (form); p. 226 (use) | φ(x, y) ≡ₓ,ᵧ χ(x, y) . ψ(x, y) ≡ₓ,ᵧ θ(x, y) .⊃: φ(x, y) ⊃ ψ(x, y) .≡ₓ,ᵧ. χ(x, y) ⊃ θ(x, y)"
 reading,∗23·45,∗11·11,cc-167,"the instance of p22_45 at (a, b)",n10_413,tacit (T3),"T3-07: xRy .⊃. xSy . xTy :≡ₓ,ᵧ: xRy .⊃. x(S ∩̇ T)y | the same with (x, y) before each side of ≡"
+reading,∗23·45,∗11·11,cc-167,"the instance of p22_45 at (a, b)",sm_refl,tacit (T3),"T3-01: xRy .≡. xRy [∗4·2] | xRy .≡ₓ,ᵧ. xRy, the first hypothesis of ∗10·413 for (x, y)"
 reading,∗23·45,∗11·33,cc-167,"the instance of p22_45 at (a, b)",n10_413,tacit (T3),"T3-07: xRy .⊃. xSy . xTy :≡ₓ,ᵧ: xRy .⊃. x(S ∩̇ T)y | the same with (x, y) before each side of ≡"
 reading,∗23·45,∗11·33,cc-167,"the instance of p22_45 at (a, b)",sm_symm,"in Lean only, not a step of PM",T3-10: x(S ∩̇ T)y .≡. xSy . xTy | the same turned round
 reading,∗23·45,∗4·21,cc-167,"the instance of p22_45 at (a, b)",sm_symm,"in Lean only, not a step of PM",T3-10: x(S ∩̇ T)y .≡. xSy . xTy | the same turned round
@@ -51730,6 +51734,7 @@ reading,∗23·54,∗12·11,cc-167,,,"used, not cited","change of scope, by ∗1
 reading,∗23·55,∗12·11,cc-167,,,"used, not cited","change of scope, by ∗12·11"
 reading,∗23·551,∗10·411,cc-167,,xy_10_411,"textually authorized, unnumbered analogue","for (x, y): not ∗10·411 itself, and not printed in PM | p. 161 (form); p. 226 (use) | φ(x, y) ≡ₓ,ᵧ χ(x, y) . ψ(x, y) ≡ₓ,ᵧ θ(x, y) .⊃: φ(x, y) ∨ ψ(x, y) .≡ₓ,ᵧ. χ(x, y) ∨ θ(x, y)"
 reading,∗23·551,∗11·11,cc-167,"the instance of p22_551 at (a, b)",lines_imp,tacit (T3),"T3-06: xRy .∨. xTy :≡ₓ,ᵧ: xSy .∨. xTy [∗10·411] | x(R ⊍ T)y .≡ₓ,ᵧ. x(S ⊍ T)y"
+reading,∗23·551,∗11·11,cc-167,"the instance of p22_551 at (a, b)",sm_refl,tacit (T3),"T3-01: xTy .≡. xTy [∗4·2] | xTy .≡ₓ,ᵧ. xTy, the second hypothesis of ∗10·411 for (x, y)"
 reading,∗23·551,∗11·32,cc-167,"the instance of p22_551 at (a, b)",lines_imp,tacit (T3),"T3-06: xRy .∨. xTy :≡ₓ,ᵧ: xSy .∨. xTy [∗10·411] | x(R ⊍ T)y .≡ₓ,ᵧ. x(S ⊍ T)y"
 reading,∗23·551,∗21·43,cc-167,,c20_43,"left out, as PM announce (T4)","p. 221, 226: the model ∗22·551 has it by T4 (p. 221); carried over by p. 226 | scope: ∗23, by the general analogy of p. 226"
 reading,∗23·551,∗23·34,cc-167,,f_cup,"left out, as PM announce (T4)","p. 221, 226: the model ∗22·551 has it by T4 (p. 221); carried over by p. 226 | scope: ∗23, by the general analogy of p. 226"
@@ -51741,6 +51746,7 @@ reading,∗23·58,∗11·11,cc-167,"the instance of p22_58 at (a, b)",lines,taci
 reading,∗23·58,∗23·34,cc-167,,f_cup,"left out, as PM announce (T4)","p. 221, 226: the model ∗22·58 has it by T4 (p. 221); carried over by p. 226 | scope: ∗23, by the general analogy of p. 226"
 reading,∗23·59,∗10·413,cc-167,,xy_10_413,"textually authorized, unnumbered analogue","for (x, y): not ∗10·413 itself, and not printed in PM | p. 161 (form); p. 226 (use) | φ(x, y) ≡ₓ,ᵧ χ(x, y) . ψ(x, y) ≡ₓ,ᵧ θ(x, y) .⊃: φ(x, y) ⊃ ψ(x, y) .≡ₓ,ᵧ. χ(x, y) ⊃ θ(x, y)"
 reading,∗23·59,∗11·11,cc-167,"the instance of p22_59 at (a, b)",n10_413,tacit (T3),"T3-07: xRy .∨. xSy : ⊃. xTy :≡ₓ,ᵧ: x(R ⊍ S)y .⊃. xTy | the same with (x, y) before each side of ≡"
+reading,∗23·59,∗11·11,cc-167,"the instance of p22_59 at (a, b)",sm_refl,tacit (T3),"T3-01: xTy .≡. xTy [∗4·2] | xTy .≡ₓ,ᵧ. xTy, the second hypothesis of ∗10·413 for (x, y)"
 reading,∗23·59,∗11·33,cc-167,"the instance of p22_59 at (a, b)",n10_413,tacit (T3),"T3-07: xRy .∨. xSy : ⊃. xTy :≡ₓ,ᵧ: x(R ⊍ S)y .⊃. xTy | the same with (x, y) before each side of ≡"
 reading,∗23·59,∗11·33,cc-167,"the instance of p22_59 at (a, b)",sm_symm,"in Lean only, not a step of PM",T3-10: x(R ⊍ S)y .≡: xRy .∨. xSy | the same turned round
 reading,∗23·59,∗4·21,cc-167,"the instance of p22_59 at (a, b)",sm_symm,"in Lean only, not a step of PM",T3-10: x(R ⊍ S)y .≡: xRy .∨. xSy | the same turned round

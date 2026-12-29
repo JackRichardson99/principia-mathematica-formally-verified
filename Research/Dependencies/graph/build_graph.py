@@ -486,12 +486,9 @@ def asked(r):
     sys.exit(f"{r['number']}: asked by {who!r}, which is neither PM nor ours")
 
 
-def derived_from(r, steps):
-    """The numbers from which a left-out step is derived. "Turned round and joined, as above" has those of the rows
-    that turn round and join; any other row without a number is an error, and no edge is lost in silence."""
+def derived_from(r):
+    """The numbers from which a left-out step is derived. A row without any is an error: no edge is lost in silence."""
     found = cited_numbers(r["derivation"])
-    if r["derivation"] == "turned round and joined, as above":
-        found = [k for x in steps if x["what_is_done"] in ("turned round", "joined to another") for k in cited_numbers(x["derivation"])]
     if not found:
         sys.exit(f"{r['number']}: no number in the derivation {r['derivation']!r}")
     return list(dict.fromkeys(found))
@@ -513,14 +510,13 @@ def readings(root):
             for k in cited_numbers(r.get("pm_rule") or r["pm_rule_two_variables"]):
                 yield ("reading", r["number"], k, d.split("/")[1], r.get("where") or r.get("lean_theorem") or r["step"], r["lean_lemma"], how, f"{r['rules']}: {r.get('printed_before') or r['before']} | {r.get('printed_after') or r['after']}")
         if (root / d / "T4-STEPS.csv").exists():
-            steps = table(root, f"{d}/T4-STEPS.csv")
-            for r in steps:
+            for r in table(root, f"{d}/T4-STEPS.csv"):
                 how = "left out, as PM announce (T4.1)" if "T4.1" in (r.get("kind") or r["rule"]) else "left out, as PM announce (T4)"
                 if "page" not in r:             # ∗23, ∗25: the authority is that of the model, carried over
                     sec = num(r["number"]).split(".")[0]
                     r["page"] = re.search(r"\(.*?p{1,2}\. (\d[\d–; ]*)", r["authority"])[1].strip() + ", " + ANALOGY[sec][0]
                     r["scope"] = f"∗{sec}, by the general analogy of p. {ANALOGY[sec][0]}"
-                for k in derived_from(r, steps):
+                for k in derived_from(r):
                     yield ("reading", r["number"], k, d.split("/")[1], "", r["lean_lemma"], how, f"p. {r['page']}: {r['authority']} | scope: {r['scope']}")
         if (root / d / "UNNUMBERED-ANALOGUES.csv").exists():
             for r in table(root, f"{d}/UNNUMBERED-ANALOGUES.csv"):
@@ -653,6 +649,24 @@ def as_printed(rows):
     page = {r["entry"]: r["page"] for r in rows}
     return [r for r in rows if (r["entry"], r["citation"]) not in SLIPS] + \
         [dict(entry=n, page=page[n], citation=c, family="", place="demonstration") for n, c in ON_THE_PAGE if n in page]
+
+
+def check_substituted(root):
+    """∗23 and ∗25 also say what a route inherits when each citation of the model is replaced by its counterpart. Worked out again here
+    from the class tables alone, with the precedence of the standard. Returns the routes where class or sources differ."""
+    rows = {num(r["number"]): r for d in AUDITED for r in table(root, d + "/ROUTE-CLASSES.csv")}
+    g = {n: {num(k) for k in cited_numbers((r.get("citations_substituted") or r["printed_citations"]) + " " + r["discharged_by_definition"])} for n, r in rows.items()}
+    bad = []
+    for n, r in rows.items():
+        if "inherited_class_substituted" not in r:
+            continue
+        have = [k for k in back(g, n) - {n} if k in rows]
+        low = min((PRECEDENCE.index(rows[k]["local_class"]) for k in have), default=None)
+        says = "none" if low is None else PRECEDENCE[low]
+        who = {k for k in have if PRECEDENCE.index(rows[k]["local_class"]) == low}
+        if says != r["inherited_class_substituted"] or says not in ("none", "EXACT") and who != {num(k) for k in cited_numbers(r["inherits_substituted"])}:
+            bad.append(n)
+    return bad
 
 
 def cited_by(rows):
@@ -832,6 +846,8 @@ def build(root, raw):
         return d[1].split(".")[1] if d[1].startswith("Research.") else "Section A"
 
     judged = class_rows(root)
+    if wrong := check_substituted(root):
+        sys.exit(f"inherited classes by the substituted citations are wrong at {', '.join(star(n) for n in wrong)}")
     transcribed, status = table(HERE, "printed-citations.csv"), []
     if missing := SLIPS - {(r["entry"], r["citation"]) for r in transcribed}:
         sys.exit(f"not in the transcription: {missing}")

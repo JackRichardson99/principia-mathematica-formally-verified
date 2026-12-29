@@ -13,18 +13,18 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `798a3e9`: PR #202 on #200, the approved standard of CC-126, version 2.1, and the routes of ∗14, ∗20 and ∗21 under it
 - `99a9534`: PR #206 on #202, version 2.2 of the standard (T3.1) and the reconstruction of ∗20·13 and ∗20·14
 - `21f1a18`: PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)
-- `f4e998f`: PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)
+- `aa073c2`: PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)
 - `a74fe86`: PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)
 - `da0372d`: PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)
 - `0bbd9a5`: PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)
 - `1b24939`: PR #203 on #197, second round on ∗9·1 for elementary functions only (CC-129 to CC-135, continued)
 - `97022f7`: PR #212 on #203, the calculus of the printed practice in ∗9 (CC-151 to CC-154, CC-156, CC-157)
-- `6c63e1f`: PR #226 on #221 on #217 on #212, with #209: no least calculus for the four propositions and the count of p. 135 (CC-152, CC-156, second round), the calculi of ∗9 compared (CC-155), limits of strength (CC-177), and Prac within Trace (CC-189)
+- `c28a21d`: PR #226 on #221 on #217 on #212, with #209: no least calculus for the four propositions and the count of p. 135 (CC-152, CC-156, second round), the calculi of ∗9 compared (CC-155), limits of strength (CC-177), and Prac within Trace (CC-189)
 - `7678bde`: PR #198 on #195, the rest of ∗22 (CC-142, continued)
 - `e1eb9db`: PR #201 on #198, the routes of ∗22 under the approved standard
 - `a9a6f42`: PR #211 on #201, ∗23, the calculus of relations (CC-159 to CC-167)
-- `1e150e1`: PR #223 on #218 on #211: ∗24, the universal class, the null-class and the existence of classes; ∗23 and ∗24 after the decisions of 28 and 29 December 2026 (CC-178, CC-179)
-- `b333df3`: PR #224 on #223, ∗25, the universal relation, the null relation and the existence of relations (CC-181 to CC-184)
+- `2b13fa6`: PR #223 on #218 on #211: ∗24, the universal class, the null-class and the existence of classes; ∗23 and ∗24 after the decisions of 28 and 29 December 2026 (CC-178, CC-179)
+- `71a7037`: PR #224 on #223, ∗25, the universal relation, the null relation and the existence of relations (CC-181 to CC-184)
 
 4781 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
@@ -62,9 +62,9 @@ demonstrations and definitions cited in a proof; "comment" is the running text, 
 | used in a proof | 732 | 25 |
 | used on the printed route | 465 | 28 |
 | propositional step, not under its number | 257 | 31 |
-| not used under its number | 212 | 71 |
+| not used under its number | 211 | 71 |
 | cited entry formalized only in the other calculus | 149 | 11 |
-| discharged by definition (T2) | 65 | 2 |
+| discharged by definition (T2) | 66 | 2 |
 | cited entry has no Lean result | 6 | 37 |
 | definition: written out | 27 | 12 |
 | stated in the theorem, as a premiss | 18 | 7 |
@@ -149,7 +149,7 @@ One count for each number used in a step, by the reading of the audits. Authorit
 
 | How it stands | Numbers | Routes |
 |---|---|---|
-| tacit (T3) | 309 | 113 |
+| tacit (T3) | 315 | 113 |
 | left out, as PM announce (T4.1) | 305 | 87 |
 | left out, as PM announce (T4) | 148 | 48 |
 | used, not cited | 147 | 87 |
@@ -159,7 +159,7 @@ One count for each number used in a step, by the reading of the audits. Authorit
 
 ## Classified routes with a citation that the Lean proofs do not use under its number
 
-63 of the 434. For these the Lean proof takes the step from an unnumbered lemma instead of
+62 of the 434. For these the Lean proof takes the step from an unnumbered lemma instead of
 the Lean result for the number cited. This does not show that the route is wrong: it lists steps to look at.
 
 - ∗14·112 (RECONSTRUCTED): ∗14·111
@@ -182,7 +182,6 @@ the Lean result for the number cited. This does not show that the route is wrong
 - ∗14·241 (PARTIAL): ∗13·191
 - ∗14·25 (EXACT): ∗13·191
 - ∗14·26 (EXACT): ∗13·195
-- ∗14·27 (EXACT): ∗14·11
 - ∗14·28 (EXACT): ∗13·15
 - ∗20·13 (PARTIAL): ∗13·195
 - ∗20·14 (PARTIAL): ∗13·195

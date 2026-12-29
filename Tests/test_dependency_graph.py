@@ -252,13 +252,9 @@ class Importing(unittest.TestCase):
             bg.asked({"number": "n", "asked_by": "someone"})
 
     def test_a_derivation_without_a_number_stops_the_build(self):
-        steps = [{"number": "a", "what_is_done": "turned round", "derivation": "∗20·43; T3-07; ∗20·43"}, {"number": "b", "what_is_done": "carried", "derivation": "turned round and joined, as above"},
-                 {"number": "c", "what_is_done": "carried", "derivation": "as before"}]
-        self.assertEqual(bg.derived_from(steps[1], steps), ["∗20·43"])
+        self.assertEqual(bg.derived_from({"number": "a", "derivation": "∗20·43; T3-07 (or T3-10); ∗20·43"}), ["∗20·43"])
         with self.assertRaises(SystemExit):
-            bg.derived_from(steps[2], steps)
-        with self.assertRaises(SystemExit):
-            bg.derived_from(steps[1], steps[1:])
+            bg.derived_from({"number": "b", "derivation": "turned round and joined, as above"})
 
 
 class Committed(unittest.TestCase):
