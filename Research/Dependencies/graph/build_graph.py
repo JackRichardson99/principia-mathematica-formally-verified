@@ -23,7 +23,7 @@ from collections import Counter, defaultdict, deque
 from pathlib import Path
 
 from impact import assessment
-from inherited import page as inherited_page, permits
+from inherited import not_carried, page as inherited_page, permits
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
@@ -730,6 +730,23 @@ def check_inherited(rows, out):
     return bad
 
 
+def check_columns(root, dirs=None):
+    """The inherited fields that an audit must have, whether or not it has them. (directory, table, column) for each that is missing.
+    All need the first pair; an audit with a table of left-out steps the pair with omitted references; ∗23 and ∗25, whose proofs
+    PM leave to a model, all four pairs and the substituted citations. A separate table must repeat every field that the other has."""
+    bad = []
+    for d in AUDITED if dirs is None else dirs:
+        rows = table(root, d + "/ROUTE-CLASSES.csv")
+        model = any(num(r["number"]).split(".")[0] in ANALOGY for r in rows) or "citations_substituted" in rows[0]
+        pairs = ["printed"] + ["with_omitted"] * (model or (root / d / "T4-STEPS.csv").exists()) + ["substituted", "substituted_with_omitted"] * model
+        need = [c for p in pairs for c in READINGS[p]] + ["citations_substituted"] * model
+        bad += [(d, "ROUTE-CLASSES.csv", c) for c in need if c not in rows[0]]
+        if (root / d / "INHERITED-FIDELITY.csv").exists():
+            copy = table(root, d + "/INHERITED-FIDELITY.csv")
+            bad += [(d, "INHERITED-FIDELITY.csv", c) for c in {**dict.fromkeys(need), **dict.fromkeys(rows[0])} if "inherit" in c and c not in copy[0]]
+    return bad
+
+
 def check_copies(root, rows):
     """An inherited class that a table of its own repeats (`INHERITED-FIDELITY.csv`) must be that of ROUTE-CLASSES.csv, field by field."""
     bad = []
@@ -953,6 +970,8 @@ def build(root, raw):
         return d[1].split(".")[1] if d[1].startswith("Research.") else "Section A"
 
     judged = class_rows(root)
+    if wrong := check_columns(root):
+        sys.exit("missing in the audits: " + ", ".join(" ".join(w) for w in wrong))
     rows, inherits = apart(root)
     if wrong := check_inherited(rows, inherits) + check_copies(root, rows):
         sys.exit("inherited classes or their sources are wrong at " + ", ".join(f"{star(n)} ({what})" for n, what in wrong))
@@ -1002,6 +1021,8 @@ def build(root, raw):
     for e in edges:
         if e[0] == "reading" and e[6].startswith("left out") and not permits(num(e[1]), num(e[2]), e[7]):
             sys.exit(f"{e[1]} leaves out {e[2]}, and no notice that is applied there permits it: {e[7]}")
+    if wrong := not_carried([(num(e[1]), num(e[2]), e[7]) for e in edges if e[0] == "reading" and e[6].startswith("left out")]):
+        sys.exit("left out in ∗23 or ∗25 and not in the model: " + ", ".join(f"{star(n)} {star(k)}" for n, k in wrong))
     asks, has = steps(root), steps_in(set(edges))
     if asks != has:
         show = lambda c: "; ".join(" ".join(k) + f" ({m})" for k, m in list(c.items())[:10]) or "none"

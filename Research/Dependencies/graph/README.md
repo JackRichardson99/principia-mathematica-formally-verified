@@ -160,7 +160,10 @@ names the number all the same, the status says that too.
   `INHERITED-FIDELITY.csv` and `ROUTE-CLASSES.csv` of one section disagree. This checks the audits against their own citations. It does not check the citations against the page.
 - Every tacit or left-out step of the audits is counted by source, target, rule, whose it is and lemma, and as often as it occurs (`audit-steps.csv`), and compared with the edges. So a lost edge is seen even where another step has the same target.
 - Every left-out reference must have a notice of PM that reaches it: its place, its targets and the pages named in the record (`NOTICES` in `inherited.py`). The analogies of pp. 226 and 241 carry the notice of p. 221 to ∗23 and ∗25 and no further.
+  Pages are read as numbers and short ranges. What ∗23 or ∗25 leaves out must be left out in the model as well, and as often, and the record must name that model (`not_carried`).
   The notices of p. 257 (∗20·57, after ∗32·133) and p. 272 (the ends of proofs of equality, from ∗34·3) are entered with their range and permit nothing until it is decided how they are applied.
+  That of p. 272 also has its condition: the last printed line must be the bare equivalence, and the proposition the equality of the same two (`equality_ending`). A record without the two never passes. The notation it reads is that of the audits, and it refuses what it cannot read.
+- Every audit must have the inherited fields that its kind of proof calls for (`check_columns`). Until 29 December 2026 a field was compared only if it was there; Codex found it, and that the notice of p. 223 was entered as p. 222. No figure changed.
 - `Tests/test_dependency_graph.py` has the negative controls.
 
 ## 6. Reproduction
