@@ -106,3 +106,7 @@ Jack relayed Codex's directions. **No class of ∗24 changes, and no figure.**
 The columns "class_if_notices_of_star22_end_there" and "class_if_commutative_and_associative_laws_are_tacit" are kept as a record of the readings that were not adopted. They are not classes.
 
 Later notices, on pp. 257 and 272, come after ∗24 and do not reach back to it. Question 3, which inherited figure to quote, was answered too: both, each with its scope. Question 4 is open.
+
+## 9. A correction of 29 December 2026
+
+14 rows of `T4-STEPS.csv` had "turned round and joined, as above" for their derivation and named no proposition, so a reader of the table, or the dependency graph, missed ∗20·43 there. At ∗24·14 ·15 ·45 ·47 ·481 it was the only sign of ∗20·43. Codex found it. The rows now name the propositions and rules, after the proofs of `cEq1` and `cEq2`, which turn round once and join twice. No class changes.

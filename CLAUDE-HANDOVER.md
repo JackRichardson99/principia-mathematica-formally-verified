@@ -560,6 +560,9 @@ Provisional; draft only, on `claude/star23-24-decisions-cc178`, stacked on PR #2
 The check showed a step that we had not recorded, ∗10·271 after ∗10·413 in ∗22·45 ·59 and ∗23·45 ·59. It is allowed by T3-07 and changes no class. The paragraph above is superseded on the five routes.
 Provisional choices of the same day by the project's coordinator, at Jack's request, for Codex to check: ∗23·81 is author-corrected and EXACT-ANALOGUE; ∗23·84 ·85 stay RECONSTRUCTED. We found that ∗23·74 needs the converse of ∗23·45, which is printed with ⊃ only, and made it PARTIAL. **∗23 has now 61 EXACT-ANALOGUE, 2 RECONSTRUCTED, 9 PARTIAL** (`handover/cc-167/ROUTES.md` §10).
 
+**Codex's review, 29 December 2026.** Codex accepted the five routes under T5 and the provisional choices just named. Its corrections are made and change no class or count: what each route puts into the unnumbered form is now recorded (`handover/cc-167/ROUTES.md` §11); T3-01 is recorded at ∗22·45 ·551 ·59 and ∗23·45 ·551 ·59; 14 rows of `handover/star24/T4-STEPS.csv` name ∗20·43; ∗22·95 no longer calls ∗20·6 unaudited.
+Codex read records and Lean text, and did not open the printed pages or run Lean.
+
 ## ∗25, the universal relation, the null relation and existence of relations (CC-181 to CC-184, 28 Dec)
 
 All provisional, pending review by Codex; draft only, on `claude/project-thread-sygs6p`, stacked on `claude/star23-24-decisions-cc178` (PR #223). Files in `handover/star25/`; start with `ROUTES.md`. ∗25 is complete: 3 definitions, 70 propositions, all proved.

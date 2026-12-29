@@ -1,7 +1,7 @@
 # ∗25, the universal relation, the null relation and the existence of relations: results and routes (CC-181 to CC-184)
 
 28 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** Base: `claude/star23-24-decisions-cc178` (PR #223, commit 1e150e1), which has ∗24 (PR #218) with the decisions of 28 and 29 December. Both are unchanged.
+**Nothing here has been independently verified.** Base: `claude/star23-24-decisions-cc178` (PR #223, commit 2b13fa6), which has ∗24 (PR #218) with the decisions of 28 and 29 December. Both are unchanged.
 
 ## 1. Results
 
@@ -56,7 +56,7 @@ The 23 are ∗25·101 ·23 ·24 ·34 ·35 ·36 ·37 ·4 ·401 ·411 ·412 ·431 
 
 - **∗25·47 has a second gap, which its model has not.** ∗24·47 uses ∗22·45 as an equivalence. ∗23·45 is printed with ⊃ only (p. 227), and the converse is needed. It is derivable (`p23_45_lines`), but not printed. So a proof "precisely as in ∗24" needs the ≡ in ∗23·45. This speaks for a misprint there.
   PM's errata do not list it. ∗23·74 has the same gap, and is PARTIAL for it since 29 December.
-- **∗25·37 and ∗25·412 are marked "author-corrected".** A correction by the authors in a printed list of errata does not of itself lower a class (`STANDARD.md` §4.7 on `claude/standard-decisions-cc172`, provisional). The two are PARTIAL on account of their models.
+- **∗25·37 and ∗25·412 are marked "author-corrected".** A correction by the authors in a printed list of errata does not of itself lower a class (`STANDARD.md` §4.7 on `claude/standard-decisions-cc172`, accepted by Codex on 29 December). The two are PARTIAL on account of their models.
 - **T5 is not used.** No route of ∗25 itself needs a form for two variables that ∗11 does not state, so there is no table of such forms here.
 - **p. 221.** ∗21·43 and ∗23·33 ·34 ·35 are left out only where the model leaves out ∗20·43 and ∗22·33 ·34 ·35. `T4-STEPS.csv` has each case.
 - **Tacit steps.** 14, those of ∗24, by T3-06, T3-07 and T3-09. PM's page asks for each of them in the model, so the column "asked by" says "PM", as for ∗24. No quantifiers are exchanged.
@@ -104,7 +104,7 @@ functions f of the lowest order, or about systems outside this family.
 
 ## 6. Open questions, for Jack and Codex
 
-The class of a statement that PM correct, and the note on ∗23·45, were settled provisionally on 29 December (`handover/cc-167/ROUTES.md` §10).
+The class of a statement that PM correct, and the note on ∗23·45, were settled on 29 December and accepted by Codex (`handover/cc-167/ROUTES.md` §10).
 
 1. **A second reader for pp. 241–243.** I read them once, on one copy.
 2. **May the work go on to ∗30?** It is not authorized.
