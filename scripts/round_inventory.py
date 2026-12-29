@@ -54,13 +54,13 @@ ROUNDS = {"cc-145": [
     "cc-190": [
     (184, "838ead7e07cd17f0f067fa31135f29cc88d5083e", "a863a248", None, None),
     (185, "932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9", "5f04b2aa", None, None),        # moved on 29 December, texts and comments
-    (220, "98b96c28297162028ca7bbdbbf7b592aafde3dee", "02d57f88", None, None),
-    (221, "dcffd413475576d9c8fb3d86e762d67aeb809b8a", "5f7c0d7f", "cc-177", None),
-    (222, "f4e998f6d39d1a5c25dc8b10a08c1e4f45e97a62", "b9bb758a", "fidelity-standard", "ROUTE-CLASSES.csv"),
-    (223, "1e150e1aca68f49a4fe7b68b2e784104d40c3a53", "82052fb2", "cc-167", "ROUTE-CLASSES.csv"),
-    (224, "b333df3df348985d7caf691c01ff350cb9aab1bc", "1e150e1a", "star25", "ROUTE-CLASSES.csv"),
-    (225, "cfd0e022a5d256dd599c542aa175c6b956bb4116", "0a7ae8af", None, None),
-    (226, "6c63e1fd6ad3da019e8fba4b919ebc3d40b5b1a5", "8242a2ad", "cc-189", None)]}       # below it: #209 and #221 joined
+    (220, "6aff51eed9ab390e330856dd5ab58db4d4d5e007", "02d57f88", None, None),
+    (221, "712434ce6881fb9857e06428dd14b47819405980", "5f7c0d7f", "cc-177", None),
+    (222, "aa073c275ec0f2442090f0aabb5e348e738281fe", "b9bb758a", "fidelity-standard", "ROUTE-CLASSES.csv"),
+    (223, "2b13fa6ddc8b372f8b07b37b9d24553bde094e35", "82052fb2", "cc-167", "ROUTE-CLASSES.csv"),
+    (224, "71a703752773fbc02bcba77db75e21e925807131", "2b13fa6d", "star25", "ROUTE-CLASSES.csv"),
+    (225, "b52f9008c870b6f672f569f06923c4642a8db4ba", "0a7ae8af", None, None),
+    (226, "c28a21d7998eee73a4b74bcdf0be04e2cd97ce92", "8242a2ad", "cc-189", None)]}       # below it: #209 and #221 joined
 # The columns of the approved standard, version 2.1. The last two are only in the table of ∗22; elsewhere the figures would be the same.
 APPROVED = ["number", "page", "basis", "local_class", "inherited_class", "inherits", "class_before", "standard", "tacit_steps", "exchanges",
             "discharged_by_definition", "emendations", "uncited", "lean_route", "lean_other_proof", "reason", "inherited_class_with_omitted", "inherits_with_omitted"]

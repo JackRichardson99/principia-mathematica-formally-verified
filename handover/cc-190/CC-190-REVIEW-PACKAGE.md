@@ -29,7 +29,7 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 | CC-178 | ∗23·84 ·85 stay RECONSTRUCTED | `cc-167/ROUTES.md` §8, #223 | unchanged. The typography is now read: §7, question 4 |
 | CC-179 | p. 212 authorizes analogy, but not missing ∗11 counterparts | the same, and `AUDIT.md` §10 | on 28 December five routes of ∗23 became PARTIAL. **Superseded by the next row** |
 | CC-179, 29 December | pp. 161 and 226 authorize analogues that PM never state, on five conditions | `STANDARD.md` §4.6 (version 2.3), #222; `cc-167/ROUTES.md` §9 and `UNNUMBERED-ANALOGUES.csv`, #223; a kind of edge of its own, #220 | **the five routes are EXACT-ANALOGUE again.** Codex has reviewed and accepts all five. ∗21·13 and ∗21·14 lose their third ground and stay PARTIAL |
-| CC-180 | #208's wording goes into #184 | #184, two commits that name their originals | texts and comments only; CI green. Codex has not seen the corrected text |
+| CC-180 | #208's wording goes into #184 | #184, two commits that name their originals | texts and comments only. Codex's review accepts the corrected text |
 
 ## 2. State of the other assignments
 
@@ -51,17 +51,17 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 |---|---|---|---|---|
 | #184 | `claude/wonderful-noether-6qdxbd` | `838ead7e07cd17f0f067fa31135f29cc88d5083e` | was `a863a248` | none; comments only |
 | #185 | `claude/historical-calculus-cc066` | `932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9` | was `5f04b2aa` | none; texts and comments only |
-| #220 | `claude/graph-review-decisions` | `98b96c28297162028ca7bbdbbf7b592aafde3dee` | #219 `02d57f88` | none |
-| #221 | `claude/prac-adopted-cc177` | `dcffd413475576d9c8fb3d86e762d67aeb809b8a` | #217 `5f7c0d7f` | 31 |
-| #222 | `claude/standard-decisions-cc172` | `f4e998f6d39d1a5c25dc8b10a08c1e4f45e97a62` | #216 `b9bb758a` | 11 |
-| #223 | `claude/star23-24-decisions-cc178` | `1e150e1aca68f49a4fe7b68b2e784104d40c3a53` | #218 `82052fb2` | 10 |
-| #224 | `claude/project-thread-sygs6p` | `b333df3df348985d7caf691c01ff350cb9aab1bc` | #223 | 112 |
-| #225 | `claude/page-review-cc186` | `cfd0e022a5d256dd599c542aa175c6b956bb4116` | #191 `0a7ae8af` | none |
-| #226 | `claude/m2-trace-cal-cc189` | `6c63e1fd6ad3da019e8fba4b919ebc3d40b5b1a5` | #221, with #209 `d6012248` joined to it | 46 |
+| #220 | `claude/graph-review-decisions` | `6aff51eed9ab390e330856dd5ab58db4d4d5e007` | #219 `02d57f88` | none |
+| #221 | `claude/prac-adopted-cc177` | `712434ce6881fb9857e06428dd14b47819405980` | #217 `5f7c0d7f` | 31 |
+| #222 | `claude/standard-decisions-cc172` | `aa073c275ec0f2442090f0aabb5e348e738281fe` | #216 `b9bb758a` | 11 |
+| #223 | `claude/star23-24-decisions-cc178` | `2b13fa6ddc8b372f8b07b37b9d24553bde094e35` | #218 `82052fb2` | 10 |
+| #224 | `claude/project-thread-sygs6p` | `71a703752773fbc02bcba77db75e21e925807131` | #223 | 112 |
+| #225 | `claude/page-review-cc186` | `b52f9008c870b6f672f569f06923c4642a8db4ba` | #191 `0a7ae8af` | none |
+| #226 | `claude/m2-trace-cal-cc189` | `c28a21d7998eee73a4b74bcdf0be04e2cd97ce92` | #221, with #209 `d6012248` joined to it | 46 |
 
-**The checkpoints #187 to #219 stand where `cc-170` §2 and `cc-170-2` §1 have them,** with #215 at `c45241aa` and #219 at `02d57f88`. #208 is at `63a14155`. Of the older ones only #184 and #185 have moved, in texts and comments. #220, #222, #223 and #224 have each been continued since the edition before; their former heads are ancestors of the present ones.
+**The checkpoints #187 to #219 stand where `cc-170` §2 and `cc-170-2` §1 have them,** with #215 at `c45241aa` and #219 at `02d57f88`. #208 is at `63a14155`. Of the older ones only #184 and #185 have moved, in texts and comments. #185 and #220 to #226 have been continued since the edition before; their former heads are ancestors of the present ones.
 
-- **Files.** 113 changes, 42 of them new files. No statement, definition or proof in an existing Lean file under `Research/` is changed, but for one name: #226 calls `Near` in `CalculiCompare.lean` `NearCa`, since #217 has another `Near`. #184 and #185 change comments in `MatrixPredicativity.lean`.
+- **Files.** 130 changes in 106 files, 42 of them new. #226 contains #221, so three files of #221 are counted there again. No statement, definition or proof in an existing Lean file under `Research/` is changed, but for one name: #226 calls `Near` in `CalculiCompare.lean` `NearCa`, since #217 has another `Near`. #184 and #185 change comments in `MatrixPredicativity.lean`, and #221 in its own `StrengthLimits.lean`.
 - **Theorems.** 210 new. None uses more than `propext`, `Classical.choice` and `Quot.sound`. No new trusted primitive.
 - **Checks.** None was removed or relaxed. No change to `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `verify.sh`, `Challenge*`, `Solution.lean` or the ledger.
 
@@ -139,7 +139,7 @@ The proof goes through validity and does not translate the derivations. In a str
 | 10 | #209: `Prac` ⊆ `Trace` open in the gap of `Prac` | proved | #226 |
 | 11 | CC-090, CC-092, CC-120: the hereditary clause of `Predicative` is "our addition", or has no credit | Laan 1994 and Holmes 2011 have it | here; §7, 15 |
 | 12 | #211: ∗23·74 is EXACT-ANALOGUE | PARTIAL: it needs the converse of ∗23·45, which is not printed | #223 |
-| 13 | #211: ∗23·81 is RECONSTRUCTED, being emended | EXACT-ANALOGUE, author-corrected; provisional choice of the coordinator | #223 |
+| 13 | #211: ∗23·81 is RECONSTRUCTED, being emended | EXACT-ANALOGUE, author-corrected; provisional choice of the coordinator, supported by Codex's review | #223 |
 
 **Found by Codex in its review of the second edition.** We reproduced each before changing anything. All of them hold.
 
@@ -150,10 +150,15 @@ The proof goes through validity and does not translate the derivations. In a str
 | 16 | 14 omitted uses of ∗20·43 in ∗24 and 14 of ∗21·43 in ∗25 gave no edge, since the table says "as above" | they do. The build now stops at a derivation without a number | #220 |
 | 17 | this page: 30 notices, 47 routes without reducibility, 124 uses of ∗9·1, and too wide a wording for `ap_not_enough`, `own_three`, `prac_trace` and `contract_finite` | corrected in §2 and §5 | here |
 | 18 | this page: Linsky's remark on identity "has not been compared with our results" | it had been, in CC-044 and CC-090 (§7, 15) | here |
-@@OTHERS@@
+| 19 | ∗25: ∗25·101 ·104 ·11 ·17 inherit EXACT by the substituted citations; ∗20·13 and ∗14·202 stood in lists of sources without a path to them; ∗25·313 listed T4.1 | EXACT-ANALOGUE; the lists are worked out again; T4.1 is gone there. The graph now works out the substituted classes of ∗23 and ∗25 itself and stops at a difference | #224, #220 |
+| 20 | ∗22·45 ·551 ·59 and ∗23·45 ·551 ·59 did not record a use of ∗10·11 (T3-01) | recorded; no class changes | #223 |
+| 21 | T5 (3) was shown for the two-variable forms only | also for the substitution at each of the seven uses, in the column "condition_3_at_this_use" | #222, #223 |
+| 22 | ∗20·631 listed ∗20·151 alone | also ∗20·01 and ∗10·121, all three in prose. By the same comparison we found ∗10·122 at ∗20·632, and ∗10·23 and ∗14·11 at ∗14·27. No class changes | #222 |
+| 23 | `Own` as our rendering of p. 135; the notice of p. 272 called N21; ∗20·6 unaudited in the entry of ∗22·95 | an experiment; N24; EXACT | #221, #225, #223 |
+
 The totals 114 and 137 of 193, 33 and 55 of 61, and 42 and 43 of 47 did not change.
 
-**Assumptions.** Four rules say what counts as authorized. Three are the decisions of §1: the reach of p. 221, definitions by proved equivalence, and analogues without a counterpart in ∗11 (T5, which makes the standard version 2.3). The fourth, that a correction by the authors does not lower a class (§4.7 of the standard), is the coordinator's and provisional. No mathematical assumption was added to any earlier theorem.
+**Assumptions.** Four rules say what counts as authorized. Three are the decisions of §1: the reach of p. 221, definitions by proved equivalence, and analogues without a counterpart in ∗11 (T5, which makes the standard version 2.3). The fourth, that a correction by the authors does not lower a class (§4.7 of the standard), is the coordinator's and provisional; Codex's review supports it. No mathematical assumption was added to any earlier theorem.
 
 ## 7. Unresolved
 
@@ -170,7 +175,7 @@ Jack asked the coordinator, which is a Claude session, to settle open points. Co
 4. **∗23·84 and ∗23·85 stay RECONSTRUCTED.** At ∗22·84 ·85 both editions print ∨, no errata mention it, and PM use ∗22·84 with ∪ at ∗24·493 and ∗93·38. So ∪ is a supported emendation, and still ours.
 5. **∗23·45:** the record notes that only ⊃ is printed, while proofs by analogy of ∗23·74 and ∗25·47 need ≡. Both are PARTIAL for it.
 
-**For a decision by Jack and Codex**
+**Codex's answers to the open questions; what is left for Jack**
 
 6. **∗20·81 and ∗20·631.** Codex's review: keep RECONSTRUCTED for ∗20·81 and PARTIAL for ∗20·631. The Lean proof of ∗20·81 carries out a counterpart of the argument from significance (`p20_81_type`, `p20_81_3`). In that of ∗20·631 the reasoning by ∗20·151 and ∗10·121 is not there at all.
 7. **#184 and #185.** Codex's review accepts the corrected text of #184 and recommends the same correction in three places of #185. Done on 29 December (`932faa5`). Codex has not seen the text in #185.
@@ -235,9 +240,11 @@ For each pull request by itself, use the second block of `cc-170/CC-170-HANDOVER
 
 ## 10. Order of review
 
-1. `STANDARD.md` §4.5, §4.6 and §5.1 (#222), against the words of the decisions; then §4.7, which is not Codex's.
+1. `STANDARD.md` §4.5, §4.6 and §5.1 (#222), against the words of the decisions; then §4.7, which is the coordinator's.
 2. `INHERITED-FIGURES.md` (#220) and `PRAC-ADOPTED.md` (#221), since other work will quote them.
 3. The seven unnumbered analogues against the five conditions: `UNNUMBERED-ANALOGUES.csv` (#222, #223), `Analogues21.lean`, `Analogues23.lean`, and `ROUTES.md` §9 and §10 for ∗23·74 and ∗23·81.
 4. ∗25: `SPECIFICATION.md`, then `star25_not_free` and the two refutations (#224).
 5. `none_least_all`, `ap_not_enough`, `own_three`, after the definitions `lev`, `hv`, `hi`, `Same` (#221). Then `Ca`, `settle`, `prac_trace` and the structure `PValues` (#226).
-6. The text of #184.
+6. The text of #185, which has not been reviewed since its correction.
+
+For a second look after the first review: §6, 14 to 23, and the commits of §3.
