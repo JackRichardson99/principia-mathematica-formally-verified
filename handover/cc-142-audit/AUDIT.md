@@ -130,5 +130,5 @@ and the check of hashes in the workflow cover this directory too; no check was r
 
 1. Are the derivations of §4 within T4.1?
 2. Which of the two inherited figures should be quoted (§1)?
-3. The 14 steps that are PM's in `TACIT-STEPS.csv`, first ∗22·551 and ∗22·62.
+3. The 19 steps that are PM's in `TACIT-STEPS.csv`, first ∗22·551 and ∗22·62. The other 11 are ours. (14 and 11 until 29 December 2026: §3.)
 4. A second reader for ∗22·84 and ·85 (p. 224).

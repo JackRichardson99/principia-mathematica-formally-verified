@@ -1,7 +1,7 @@
 # ∗23: results and routes (CC-159 to CC-167)
 
 26 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** **Amended twice:** on 28 December 2026 five routes of §3 became PARTIAL (§8), and on 29 December they went back to EXACT-ANALOGUE (§9). On the same day ∗23·81 and ∗23·74 changed (§10), and Codex reviewed the records (§11). **The present figures are in §10:** 61 EXACT-ANALOGUE, 2 RECONSTRUCTED, 9 PARTIAL. Those of §§1 to 9 are kept as they were given. Base: `claude/star22-audit-cc142` (PR #201), which is unchanged.
+**Nothing here has been independently verified.** **Amended twice:** on 28 December 2026 five routes of §3 became PARTIAL (§8), and on 29 December they went back to EXACT-ANALOGUE (§9). On the same day ∗23·81 and ∗23·74 changed (§10), and Codex reviewed the records (§§11, 12). **The present figures are in §10:** 61 EXACT-ANALOGUE, 2 RECONSTRUCTED, 9 PARTIAL. Those of §§1 to 9 are kept as they were given. Base: `claude/star22-audit-cc142` (PR #201), which is unchanged.
 
 ## 1. Results
 
@@ -146,9 +146,9 @@ They are T5, version 2.3 of the standard (`STANDARD.md` §4.6, on `claude/standa
 
 **New Lean:** `Research/M3/Analogues23.lean`, ten theorems.
 
-## 10. Choices of 29 December 2026, provisional at first, then accepted by Codex
+## 10. Choices of 29 December 2026, provisional
 
-Jack asked the project's coordinator, another Claude, to settle the open decisions. These are its choices and not Jack's or Codex's own words. Codex accepted them in its review of the same day (§11). Each can be undone: "class_before" has the class that it replaces. The last item is a finding of ours.
+Jack asked the project's coordinator, another Claude, to settle the open decisions. These are its choices and not Jack's or Codex's own words. Codex concurs in them, and Jack has not adopted them in his own words: they stay provisional (§12). Each can be undone: "class_before" has the class that it replaces. The last item is a finding of ours.
 
 - **∗23·81: RECONSTRUCTED → EXACT-ANALOGUE, author-corrected.** The page has "∸R ⋐ ∸S", which is false. The "Additional errata to Volume I" in Volume II (1912) say: 'p. 228, in ∗23·81, for "∸R ⋐ ∸S" read "∸S ⋐ ∸R"'. A correction by the authors does not of itself lower the class (`STANDARD.md` §4.7).
   On its other grounds the route is as ∗22·81, which is EXACT on references alone. The printed form and its refutation stay on record.
@@ -169,6 +169,22 @@ Of the 61, **33** inherit PARTIAL by the printed citations and 28 do not; with t
 
 29 December 2026. Codex read the records and selected Lean proofs; it wrote that it did not open the printed pages or run Lean. We reproduced each finding before changing anything. **No class and no count of §10 changes.**
 
-- **Accepted by Codex:** the five routes of §9 on each of the five conditions, and the choices of §10, with ∗23·74.
+- **Codex concurs** (for what that decides, see §12) in the five routes of §9 on each of the five conditions, and in the choices of §10, with ∗23·74.
 - **T5 (3), the instantiation.** That a schema is well typed does not show that what a route puts into it meets the conditions. `UNNUMBERED-ANALOGUES.csv` now says for each route what is put for each function, in the column "condition_3_at_this_use". All five meet the condition. The standard says so in §4.6.
 - **T3-01 at ∗23·45 ·551 ·59.** The side that does not change is ∗4·2 with ∗11·11, `sm_refl` in the models. It was not in `TACIT-STEPS.csv`; it is now, there and for ∗22·45 ·551 ·59. Uncited quantifier steps: 30, for the 27 of §9.
+
+## 12. Who decided what, and which reading the columns give
+
+29 December 2026, after Codex's second look. **No class or count changes.**
+
+| Question | Decided by | Codex | Adopted by Jack in his own words |
+|---|---|---|---|
+| T5, and with it the five routes of §9 | Jack, who relayed Codex's approval | approved | **yes** |
+| ∗23·84 and ∗23·85 stay RECONSTRUCTED | Jack, relaying Codex, on 28 December, "pending resolution" of the print of ∗22; that they stay so now that the ∨ is confirmed, the coordinator on the 29th | its direction; concurs in the second | the first **yes**, the second no |
+| ∗23·81 author-corrected, EXACT-ANALOGUE | the coordinator, under the authority that Jack delegated on 29 December | concurs | no |
+| ∗23·45 keeps its class, though printed with ⊃ only | the same | concurs | no |
+| ∗23·74 PARTIAL | us: a finding made under the rules already in force | concurs | no |
+
+"No" means that he has not been asked, or has not said so. What stands with "no" is provisional.
+
+**The columns of inheritance in `ROUTE-CLASSES.csv`.** "inherits_with_omitted" follows the printed reference to the model in ∗22, and what the model cites and leaves out. "inherits_substituted_with_omitted" follows instead what takes their place in ∗23. A reading that joins the two, as the dependency graph does, has more sources: for ∗23 the class comes out the same, but ∗21·13 and ∗21·14 are added to the first column's list in 22 routes.

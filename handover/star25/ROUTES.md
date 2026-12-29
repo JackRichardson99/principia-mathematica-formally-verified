@@ -1,7 +1,7 @@
 # ∗25, the universal relation, the null relation and the existence of relations: results and routes (CC-181 to CC-184)
 
 28 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** Base: `claude/star23-24-decisions-cc178` (PR #223, commit 2b13fa6), which has ∗24 (PR #218) with the decisions of 28 and 29 December. Both are unchanged.
+**Nothing here has been independently verified.** Base: `claude/star23-24-decisions-cc178` (PR #223, commit ae1d7d6), which has ∗24 (PR #218) with the decisions of 28 and 29 December. Both are unchanged.
 
 ## 1. Results
 
