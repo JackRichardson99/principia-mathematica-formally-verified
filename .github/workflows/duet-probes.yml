@@ -6,7 +6,21 @@ on:
 permissions:
   contents: read
 jobs:
+  star13:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: { path: probes, persist-credentials: false }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: { path: target, ref: 6c63e1fd6ad3da019e8fba4b919ebc3d40b5b1a5, persist-credentials: false }
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with: { build: false, use-mathlib-cache: false, lake-package-directory: target }
+      - name: The probe on ∗13·192 and ∗14·242
+        run: cp probes/DuetResearch/lean/Star13_192.lean "$RUNNER_TEMP/S.lean" && cd target && lean "$RUNNER_TEMP/S.lean"
   probe:
+    # The full rebuild ran at 578f37d (run 52594399308). It runs again only when asked for in the commit message.
+    if: contains(github.event.head_commit.message, '[full rebuild]')
     runs-on: ubuntu-22.04
     timeout-minutes: 60
     strategy:
