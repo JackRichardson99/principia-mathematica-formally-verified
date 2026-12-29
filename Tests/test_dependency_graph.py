@@ -382,6 +382,31 @@ class Importing(unittest.TestCase):
             bg.derived_from({"number": "b", "derivation": "turned round and joined, as above"})
 
 
+class PrintedCitations(unittest.TestCase):
+    """The citations of an audit against the index of the transcription (Codex's review of PR #230)."""
+    INDEX = [dict(entry="30.1", page="1", citation=c, family="", place=p) for c, p in (("14.1", "demonstration"), ("30.01", "definition"), ("Comm", "demonstration"), ("14.5", "prose"))] + \
+        [dict(entry="30.2", page="1", citation="Imp", family="", place="demonstration")]
+
+    def differences(self, cited, lines=None):
+        with tempfile.TemporaryDirectory() as t:
+            d = Path(t) / "h/star30"
+            d.mkdir(parents=True)
+            (d / "ROUTE-CLASSES.csv").write_text(f"number,printed_citations,discharged_by_definition\n∗30·1,{cited},\n", encoding="utf8")
+            if lines:
+                (d / "CONCORDANCE.csv").write_text(f"number,citation_as_printed_or_what_is_added\n∗30·1,{lines}\n", encoding="utf8")
+            return [(b, c) for _, _, b, c in bg.audited_citations(Path(t), self.INDEX, ["h/star30"])]
+
+    def test_a_lost_or_an_added_citation_is_found(self):
+        self.assertEqual(self.differences("∗14·1 ∗30·01", "∗14·1 . Comm . (∗30·01)"), [])
+        self.assertEqual(self.differences("∗14·1"), [(set(), {"30.01"})])
+        self.assertEqual(self.differences("∗14·1·5 ∗30·01"), [({"14.5"}, set())])
+        self.assertEqual(self.differences("∗14·1 ∗30·01", "∗14·1 . (∗30·01)"), [(set(), {"Comm"})])
+        self.assertEqual(self.differences("∗14·1 ∗30·01", "∗14·1 . Comm . Imp . (∗30·01)"), [({"Imp"}, set())])
+
+    def test_star_30_is_covered(self):
+        self.assertIn("handover/star30", bg.AUDITED)
+
+
 class Committed(unittest.TestCase):
     """The committed tables agree with one another."""
 

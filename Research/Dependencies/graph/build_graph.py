@@ -980,6 +980,8 @@ def build(root, raw):
         sys.exit(f"not in the transcription: {missing}")
     edges += [("printed", star(r["entry"]), star(r["citation"]), SLIP, "", "", f"p. {r['page']}", "the page has " + " ".join(star(c) for (n, c), w in ON_THE_PAGE.items() if (n, w) == (r["entry"], r["citation"])))
               for r in transcribed if (r["entry"], r["citation"]) in SLIPS]
+    if wrong := audited_citations(root, transcribed):
+        sys.exit("printed citations of an audit and of the index differ: " + "; ".join(f"{star(n)} in {d}, only there {sorted(a)}, only in the index {sorted(b)}" for n, d, a, b in wrong))
     cites = as_printed(transcribed)
     for r in cites:
         n, c = r["entry"], r["citation"]
@@ -1133,6 +1135,55 @@ def cross_check(root):
             more = {x for x in seen - hand}
             if only or more:
                 out.append([star(n), Path(path).parent.name + "/" + Path(path).name, " ".join(star(x) if "." in x else x for x in sorted(only)), " ".join(star(x) if "." in x else x for x in sorted(more))])
+    return out
+
+
+# Where an audit and the index differ in the numbers that a printed proof cites, and why. (number: only in the audit, only in the index)
+KNOWN_DIFFERENCES = {
+    "14.111": ("", "14.03 14.04"),                     # definitions, which the audit has as T2
+    "20.631": ("20.01 10.121 20.151", ""), "20.632": ("20.01 10.122", ""), "20.633": ("11.07", ""),      # PM name them in the sentence
+    "20.701": ("", "12.1"),                            # "∗12·11 for ∗12·1": the one that is replaced
+    "22.391": ("22.39", ""), "22.392": ("22.39", ""),  # "similar proof"
+    "22.621": ("22.62", ""), "22.69": ("22.68", "")}   # the proof is "as in" that number
+
+# Names that PM print and the list by lines of ∗24 (#218) leaves out. They are propositional and stand there under T1. No class turns on them.
+NAMES_NOT_LISTED = {"24.52": {"Transp"}, "24.54": {"Transp"}, "24.55": {"Transp"}, "24.57": {"Transp", "Exp"}, "24.571": {"Imp"}}
+
+
+def cites_in_proof(rows):
+    """number -> what its first demonstration or its definition cites, names included, from the index put right from the page."""
+    out = defaultdict(set)
+    for r in as_printed(rows):
+        if r["citation"] and r["place"] not in ("prose", "second demonstration"):
+            out[r["entry"]].add(r["citation"])
+    return out
+
+
+def audited_citations(root, rows, dirs=None):
+    """The printed citations of the audits against the index: every audit whose routes have demonstrations of their own, so not ∗23 and ∗25.
+    Returns (number, table, only in the audit, only in the index), numbers alone, for each difference that is not a known one.
+    Names of propositions of ∗2 to ∗5 are compared where the audit has a list by lines (`CONCORDANCE.csv`) with what is printed."""
+    index, out = cites_in_proof(rows), []
+    names = {r["citation"] for r in rows if r["citation"] and "." not in r["citation"]}
+    for d in AUDITED if dirs is None else dirs:
+        routes = [r for r in table(root, d + "/ROUTE-CLASSES.csv") if num(r["number"]).split(".")[0] not in ANALOGY]
+        lines, column = defaultdict(str), "citation_as_printed_or_what_is_added"
+        if (root / d / "CONCORDANCE.csv").exists():
+            for r in table(root, d + "/CONCORDANCE.csv"):
+                lines[num(r["number"])] += " " + (r.get(column) or "")
+        for r in routes:
+            n = num(r["number"])
+            hand = {num(k) for k in cited_numbers(r["printed_citations"] + " " + r["discharged_by_definition"])} - {n}
+            seen = {c for c in index[n] if "." in c} - {n}
+            known = tuple(set(x.split()) for x in KNOWN_DIFFERENCES.get(n, ("", "")))
+            if (hand - seen, seen - hand) != known:
+                out.append((n, d, hand - seen, seen - hand))
+            if lines[n].strip():
+                text = lines[n] + " " + r["printed_citations"]
+                said = {w for w in names if re.search(rf"\b{w}\b", text)}
+                lost = index[n] - {num(k) for k in cited_numbers(text)} - said - {n}
+                if lost != NAMES_NOT_LISTED.get(n, set()) or said - index[n]:
+                    out.append((n, d + "/CONCORDANCE.csv", said - index[n], lost))
     return out
 
 

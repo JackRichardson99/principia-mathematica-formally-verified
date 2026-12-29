@@ -163,6 +163,9 @@ names the number all the same, the status says that too.
   Pages are read as numbers and short ranges. What ∗23 or ∗25 leaves out must be left out in the model as well, and as often, and the record must name that model (`not_carried`).
   The notices of p. 257 (∗20·57, after ∗32·133) and p. 272 (the ends of proofs of equality, from ∗34·3) are entered with their range and permit nothing until it is decided how they are applied.
   That of p. 272 also has its condition: the last printed line must be the bare equivalence, and the proposition the equality of the same two (`equality_ending`). A record without the two never passes. The notation it reads is that of the audits, and it refuses what it cannot read.
+- The printed citations of every audit whose routes have demonstrations of their own (∗14, ∗20 to ∗22, ∗24, ∗30) are compared with the index, number by number (`audited_citations`). It stops at any difference but the nine in `KNOWN_DIFFERENCES`, each with its reason.
+  For ∗24 and ∗30 names such as *Comm* are compared as well. ∗30 has no difference at all. The list by lines of ∗24 leaves out a printed *Transp*, *Exp* or *Imp* at five numbers (`NAMES_NOT_LISTED`); these are propositional steps, and no class turns on them.
+  `citation-crosscheck.csv` is the older comparison, with the hand-made tables of ∗10 to ∗22.
 - Every audit must have the inherited fields that its kind of proof calls for (`check_columns`). Until 29 December 2026 a field was compared only if it was there; Codex found it, and that the notice of p. 223 was entered as p. 222. No figure changed.
 - `Tests/test_dependency_graph.py` has the negative controls.
 
