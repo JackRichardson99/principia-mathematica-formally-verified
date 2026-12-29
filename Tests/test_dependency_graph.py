@@ -261,15 +261,47 @@ class Notices(unittest.TestCase):
         self.assertEqual(ih.permits("25.1", "11.11"), [])
 
     def test_a_later_notice_has_its_place_and_is_not_applied_yet(self):
+        end = ("xRy ≡ xSy", "R = S")
         for k, before, after in (("20.57", "32.133", "32.14"), ("21.43", "34.29", "34.3")):
-            self.assertEqual(ih.permits(before, k, applied=False), [])
-            self.assertTrue(ih.permits(after, k, applied=False))
-            self.assertEqual(ih.permits(after, k), [])
+            self.assertEqual(ih.permits(before, k, applied=False, ending=end), [])
+            self.assertTrue(ih.permits(after, k, applied=False, ending=end))
+            self.assertEqual(ih.permits(after, k, ending=end), [])
         self.assertEqual(ih.permits("30.1", "20.57", applied=False), [])
 
     def test_the_record_must_name_the_pages(self):
         self.assertEqual(ih.permits("25.1", "21.43", "p. 221: words"), [])
         self.assertTrue(ih.permits("25.1", "21.43", "p. 221, 241: words"))
+
+    def test_page_223_and_not_222_restricts_the_references(self):
+        """Codex's review of ∗30, 9: the paragraph begins on p. 222, the words are on p. 223."""
+        for record, holds in (("p. 223", True), ("pp. 222–223", True), ("p. 221 ; 222–223", True), ("p. 222", False), ("p. 1223", False), ("p. 2231", False), ("223", False)):
+            self.assertEqual(bool(ih.permits("22.64", "10.11", record)), holds, record)
+
+    def test_pages_are_numbers_and_not_strings(self):
+        """The same review: pages 1221 and 1241 had passed for 221 and 241."""
+        self.assertEqual(ih.permits("25.1", "21.43", "pp. 1221, 1241"), [])
+        self.assertTrue(ih.permits("25.1", "21.43", "pp. 221, 241"))
+        self.assertEqual(ih.pages_named("p. 221 ; 222–223, 226: PM (p. 241), ∗22·33"), {"221", "222", "223", "226", "241"})
+        self.assertEqual(ih.pages_named("pp. 1–999, 223–222"), set())
+
+    def test_the_condition_of_page_272(self):
+        rel, cls = {"11.11", "21.43"}, {"10.11", "20.43"}
+        for line, prop, gives in (
+                ("⊢: xRy .≡. xSy", "⊢. R = S", rel), ("Hp .⊃: xRy .≡. xSy", "Hp .⊃. R = S", rel | {"11.3"}), ("x{P|(Q⊍R)}y ≡ x{P|Q⊍P|R}y", "P|(Q⊍R) = P|Q⊍P|R", rel),
+                ("x∈α ≡ x∈β", "α = β", cls), ("Hp ⊃: x∈α ≡ x∈β", "Hp ⊃ α = β", cls | {"10.21"}),
+                ("xRy ≡ xSy", "S = R", set()), ("xRy ≡ xSy", "R = T", set()), ("xRy ≡ ySx", "R = S", set()), ("xRy ⊃ xSy", "R ⋐ S", set()), ("xRy ≡ₓ xSy", "R = S", set()),
+                ("(x,y): xRy ≡ xSy", "R = S", set()), ("Hp ⊃: xRy ≡ xSy", "R = S", set()), ("xRy ≡ xSy", "R = S ≡ S = R", set()), ("xRx ≡ xSx", "R = S", set()),
+                ("xTy ⊃: xRy ≡ xSy", "xTy ⊃ R = S", set()), ("R = S", "R = S", set())):
+            self.assertEqual(ih.equality_ending(line, prop), gives, (line, prop))
+            for k in rel | cls | {"11.3", "10.21"}:
+                self.assertEqual(bool(ih.permits("34.3", k, applied=False, ending=(line, prop))), k in gives or k in ih.P221, (line, prop, k))
+        self.assertEqual(ih.permits("34.3", "21.43", applied=False), [])
+
+    def test_the_analogies_carry_only_what_the_model_leaves_out(self):
+        good = [("22.64", "20.43", "p. 221"), ("23.64", "21.43", "the model ∗22·64 has it")]
+        self.assertEqual(ih.not_carried(good), [])
+        for bad in (good[1:], good + good[1:], [good[0], ("23.64", "21.43", "the model ∗22·6 has it")], [good[0], ("23.64", "21.43", "the model ∗22·641 has it")], [good[0], ("23.64", "23.33", good[1][2])]):
+            self.assertTrue(ih.not_carried(bad), bad)
 
 
 class Readings(unittest.TestCase):
@@ -307,6 +339,27 @@ class Readings(unittest.TestCase):
                 fields = list(self.GOOD)
                 fields[at] = wrong
                 self.assertEqual(self.result(fields)[1], [("23.9", name)], (name, wrong))
+
+    def test_a_missing_field_is_found(self):
+        """Codex's review of ∗30, 8.2: a field was checked only if it was there."""
+        with tempfile.TemporaryDirectory() as t:
+            d = Path(t) / "h/b"
+            d.mkdir(parents=True)
+            head = self.HEAD.strip().split(",")
+            row = self.B.format(*self.GOOD).strip().split(",")
+            def write(name, without=()):
+                keep = [i for i, c in enumerate(head) if c not in without]
+                (d / name).write_text("\n".join(",".join(x[i] for i in keep) for x in (head, row)) + "\n", encoding="utf8")
+            fields = [c for k, p in bg.READINGS.items() if k != "combined" for c in p]
+            write("ROUTE-CLASSES.csv")
+            self.assertEqual(bg.check_columns(Path(t), ["h/b"]), [])
+            for c in [*fields, "citations_substituted"]:
+                write("ROUTE-CLASSES.csv", [c])
+                self.assertEqual(bg.check_columns(Path(t), ["h/b"]), [("h/b", "ROUTE-CLASSES.csv", c)])
+            write("ROUTE-CLASSES.csv")
+            for c in fields:
+                write("INHERITED-FIDELITY.csv", [c])
+                self.assertEqual(bg.check_columns(Path(t), ["h/b"]), [("h/b", "INHERITED-FIDELITY.csv", c)])
 
     def test_the_sources_of_the_combined_reading_are_not_those_of_the_audit(self):
         fields = list(self.GOOD)
@@ -375,6 +428,11 @@ class Committed(unittest.TestCase):
         for e in self.t["edges"]:
             if e["layer"] == "reading" and e["how"].startswith("left out"):
                 self.assertTrue(ih.permits(bg.num(e["source"]), bg.num(e["target"]), e["note"]), (e["source"], e["target"]))
+
+    def test_what_is_carried_over_is_left_out_in_the_model(self):
+        left = [(bg.num(e["source"]), bg.num(e["target"]), e["note"]) for e in self.t["edges"] if e["layer"] == "reading" and e["how"].startswith("left out")]
+        self.assertTrue(any(n.startswith("25.") for n, _, _ in left))
+        self.assertEqual(ih.not_carried(left), [])
 
     def test_the_readings_are_the_same_as_their_sources_elsewhere(self):
         """Codex's second look at CC-190, 4.1: a list of sources is compared with one of the same definition."""
