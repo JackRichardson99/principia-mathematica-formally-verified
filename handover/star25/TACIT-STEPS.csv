@@ -1,15 +1,15 @@
 number,step_of_the_model,before,after,rules,pm_rule_two_variables,lean_lemma,where,asked_by
-∗25·21,Prop,"(x,y) . ∼x(R ∩̇ ∸R)y","(x,y) . ∼(xRy . x(∸R)y)",T3-06,∗11·11·32,lnA,"p24_21 at (a, b)","PM, in the model"
-∗25·22,Prop,"(x,y) . x(R ⊍ ∸R)y","(x,y) : xRy .∨. x(∸R)y",T3-06,∗11·11·32,lnA,"p24_22 at (a, b)","PM, in the model"
-∗25·31,3,"(x,y) : ∼(xRy) .∨. xSy","(x,y) : x(∸R)y .∨. xSy",T3-07,∗11·11·33,lnE,"p24_31 at (a, b)","PM, in the model"
-∗25·31,4,"(x,y) : x(∸R)y .∨. xSy","(x,y) . x(∸R ⊍ S)y",T3-07,∗11·11·33,lnE,"p24_31 at (a, b)","PM, in the model"
-∗25·312,1,∸R ⋐ S,"∼(xRy) .⊃ₓ,ᵧ. xSy",T3-07,∗11·11·33,lnE,"p24_312 at (a, b)","PM, in the model"
-∗25·312,2,"∼(xRy) .⊃ₓ,ᵧ. xSy","(x,y) : xRy .∨. xSy",T3-07,∗11·11·33,lnE,"p24_312 at (a, b)","PM, in the model"
-∗25·312,3,"(x,y) : xRy .∨. xSy","(x,y) . x(R ⊍ S)y",T3-07,∗11·11·33,lnE,"p24_312 at (a, b)","PM, in the model"
-∗25·37,2,"(x,y) . ∼x(R ∩̇ S)y","(x,y) . ∼(xRy . xSy)",T3-07,∗11·11·33,lnE,p25_37,"PM, in the model"
-∗25·37,4,"x = z . y = w .⊃ₓ,ᵧ,z,w. ∼(xRy . zSw)","xRy . zSw .⊃ₓ,ᵧ,z,w: x ≠ z .∨. y ≠ w",T3-07 T3-07,∗11·11·33 twice,lines_iff,p25_37,"PM, in the model"
-∗25·39,Prop,R ⋐ ∸S,"xRy .⊃ₓ,ᵧ. ∼(xSy)",T3-07,∗11·11·33,lnE,"p24_39 at (a, b)","PM, in the model"
-∗25·56,Prop,"(∃x,y) . x(R ⊍ S)y","(∃x,y) : xRy .∨. xSy",T3-09,∗11·11·341,n10_281,"p24_56 at (a, b)","PM, in the model"
-∗25·561,Prop,"(∃x,y) . x(R ∩̇ S)y","(∃x,y) . xRy . xSy",T3-09,∗11·11·341,n10_281,"p24_561 at (a, b)","PM, in the model"
-∗25·63,2,R = Λ̇ .⊃_R. R ∼∈ κ,R ∈ κ .⊃_R. R ≠ Λ̇,T3-07,∗10·11·271,all_iff,"p24_63 at (a, b)","PM, in the model"
-∗25·63,3,R ∈ κ .⊃_R. R ≠ Λ̇,R ∈ κ .⊃_R. ∃̇!R,T3-07,∗10·11·271,all_iff,"p24_63 at (a, b)","PM, in the model"
+∗25·21,Prop,"(x,y) . ∼x(R ∩̇ ∸R)y","(x,y) . ∼(xRy . x(∸R)y)",T3-06,∗11·11·32,lnA,"p24_21 at (a, b)",PM
+∗25·22,Prop,"(x,y) . x(R ⊍ ∸R)y","(x,y) : xRy .∨. x(∸R)y",T3-06,∗11·11·32,lnA,"p24_22 at (a, b)",PM
+∗25·31,3,"(x,y) : ∼(xRy) .∨. xSy","(x,y) : x(∸R)y .∨. xSy",T3-07,∗11·11·33,lnE,"p24_31 at (a, b)",PM
+∗25·31,4,"(x,y) : x(∸R)y .∨. xSy","(x,y) . x(∸R ⊍ S)y",T3-07,∗11·11·33,lnE,"p24_31 at (a, b)",PM
+∗25·312,1,∸R ⋐ S,"∼(xRy) .⊃ₓ,ᵧ. xSy",T3-07,∗11·11·33,lnE,"p24_312 at (a, b)",PM
+∗25·312,2,"∼(xRy) .⊃ₓ,ᵧ. xSy","(x,y) : xRy .∨. xSy",T3-07,∗11·11·33,lnE,"p24_312 at (a, b)",PM
+∗25·312,3,"(x,y) : xRy .∨. xSy","(x,y) . x(R ⊍ S)y",T3-07,∗11·11·33,lnE,"p24_312 at (a, b)",PM
+∗25·37,2,"(x,y) . ∼x(R ∩̇ S)y","(x,y) . ∼(xRy . xSy)",T3-07,∗11·11·33,lnE,p25_37,PM
+∗25·37,4,"x = z . y = w .⊃ₓ,ᵧ,z,w. ∼(xRy . zSw)","xRy . zSw .⊃ₓ,ᵧ,z,w: x ≠ z .∨. y ≠ w",T3-07 T3-07,∗11·11·33 twice,lines_iff,p25_37,PM
+∗25·39,Prop,R ⋐ ∸S,"xRy .⊃ₓ,ᵧ. ∼(xSy)",T3-07,∗11·11·33,lnE,"p24_39 at (a, b)",PM
+∗25·56,Prop,"(∃x,y) . x(R ⊍ S)y","(∃x,y) : xRy .∨. xSy",T3-09,∗11·11·341,n10_281,"p24_56 at (a, b)",PM
+∗25·561,Prop,"(∃x,y) . x(R ∩̇ S)y","(∃x,y) . xRy . xSy",T3-09,∗11·11·341,n10_281,"p24_561 at (a, b)",PM
+∗25·63,2,R = Λ̇ .⊃_R. R ∼∈ κ,R ∈ κ .⊃_R. R ≠ Λ̇,T3-07,∗10·11·271,all_iff,"p24_63 at (a, b)",PM
+∗25·63,3,R ∈ κ .⊃_R. R ≠ Λ̇,R ∈ κ .⊃_R. ∃̇!R,T3-07,∗10·11·271,all_iff,"p24_63 at (a, b)",PM

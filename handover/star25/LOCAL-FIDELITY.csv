@@ -22,7 +22,7 @@ number,basis,local_class,standard,model,model_class,model_basis,model_citations,
 ∗25·31,as in,EXACT-ANALOGUE,2.3,∗24·31,EXACT,lines,∗4·6 ∗10·11 ∗10·271 ∗22·35 ∗22·34 ∗24·14,∗4·6 ∗11·11 ∗11·33 ∗23·35 ∗23·34 ∗25·14,,,T1; T2; T3-07,,,"step for step as ∗24·31, which is EXACT",p25_31
 ∗25·311,as in,EXACT-ANALOGUE,2.3,∗24·311,EXACT,lines,∗22·35 ∗4·51 ∗4·62 ∗22·33 ∗10·11 ∗10·271 ∗24·15,∗23·35 ∗4·51 ∗4·62 ∗23·33 ∗11·11 ∗11·33 ∗25·15,,,T1; T2,,,"step for step as ∗24·311, which is EXACT",p25_311
 ∗25·312,as in,EXACT-ANALOGUE,2.3,∗24·312,EXACT,lines,∗22·35 ∗4·64 ∗22·34 ∗24·14,∗23·35 ∗4·64 ∗23·34 ∗25·14,,,T1; T2; T3-07,,,"step for step as ∗24·312, which is EXACT",p25_312
-∗25·313,as in,EXACT-ANALOGUE,2.3,∗24·313,EXACT,references,∗24·311 ∗22·621,∗25·311 ∗23·621,,,T1; T4.1,,,"step for step as ∗24·313, which is EXACT. The last line, ∗20·43 to turn the equation round, falls away",p25_313
+∗25·313,as in,EXACT-ANALOGUE,2.3,∗24·313,EXACT,references,∗24·311 ∗22·621,∗25·311 ∗23·621,,,T1,,,"step for step as ∗24·313, which is EXACT. The last line, ∗20·43 to turn the equation round, falls away",p25_313
 ∗25·32,as in,EXACT-ANALOGUE,2.3,∗24·32,EXACT,lines,∗24·13 ∗22·59,∗25·13 ∗23·59,,,T1,,,"step for step as ∗24·32, which is EXACT",p25_32
 ∗25·33,as in,EXACT-ANALOGUE,2.3,∗24·33,EXACT,lines,∗22·551 ∗24·27 ∗22·57,∗23·551 ∗25·27 ∗23·57,,,T1; T4.1,,,"step for step as ∗24·33, which is EXACT",p25_33
 ∗25·34,as in,PARTIAL,2.3,∗24·34,PARTIAL,references,∗22·481 ∗24·23,∗23·481 ∗25·23,,∗23·51,T1; T4.1,,,"as ∗24·34, which is PARTIAL: the same reference is wanting",p25_34

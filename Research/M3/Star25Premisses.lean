@@ -4,7 +4,8 @@ import Research.M3.Star24Premisses
 CC-182, CC-184 · What ∗25 rests on, and the two misprints of p. 242. Experimental, AI-drafted, pending review by Codex. No existing file is changed.
 
   §1  the premisses of `Star25`, from ∗12·1 and ∗12·11 or from strict comprehension. The results of `Star24Premisses` at two arguments:
-      16 propositions hold without the ∗12·11 that the route asks for (`f25_…`), and 23 need ∗12·11 at a letter (`star25_not_free`)
+      16 propositions hold without the ∗12·11 that the route asks for (`f25_…`), and 23 have instances that are not derivable without ∗12·11:
+      a letter for a function of order 2 or more of two individuals, with reducibility at one argument at most (`star25_not_free`)
   §2  ∗25·37. Unlike ∗24·37 it needs ∗13·101 at "xSy" in each place. This is not a weakness of the route: ∗25·37 at S and ∸S gives it back
       (`need_25_37`). Strict comprehension supplies it if x and y are of the same order; ∗12·1 always does
   §3  the printed forms of ∗25·37 and ∗25·412 are false: for V̇ and Λ̇ their denials are derivable
@@ -51,7 +52,7 @@ theorem need_25_313 {as : Args} [P : PrA as] [E : Cal G Ax as] (R S : Kls G as) 
 instance : PrA (A2 .ind .ind) := prA2 trivial trivial
 /-- The relation x̂ŷ y!(x,y), for a function name y. -/
 def rlAt (G : RCtx) {y n : Nat} (hy : G y = some (two .ind .ind n)) : Rl G .ind .ind := ⟨lettN (A2 .ind .ind) y, ⟨_, .ap (.ap (.var hy) (.idx rfl)) (.idx rfl)⟩⟩
-/-- **The other 23 need ∗12·11.** w is x̂ŷ y!(x,y), for a function name y of order 2 or more, of two individuals. Whatever the comprehension, and with ∗12·1 if it
+/-- **The other 23 have instances that need ∗12·11.** w is x̂ŷ y!(x,y), for a function name y of order 2 or more, of two individuals. Whatever the comprehension, and with ∗12·1 if it
     is wanted, none of the 23 is derivable with w for the letter in question (V̇, Λ̇ or any relation for the others). In the order of ∗25. -/
 theorem star25_not_free (hG : WFC G) (rich : Rich G) {c : CompMode} {r : RedMode} {ks : List Nat} (l : ∀ i ∈ ks, i ≤ 1) {y n : Nat} (hy : G y = some (two .ind .ind n)) (hn : 2 ≤ n) :
     let w : Rl G .ind .ind := rlAt G hy

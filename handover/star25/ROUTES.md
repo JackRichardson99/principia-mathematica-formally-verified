@@ -9,7 +9,8 @@
   "Additional errata to Volume I" of Vol. II (1912).
 - **No route can be EXACT, because PM print no demonstration in ∗25.** Provisional classes: **47 EXACT-ANALOGUE, 23 PARTIAL.**
 - **Of the 47, 42 inherit PARTIAL by the printed citations, and 43 when the references that PM say they omit are followed too.**
-- **47 of the 70 follow from strict comprehension without any axiom of reducibility** (∗25·37 only if x and y are of the same order). The other 23 need ∗12·11 at a letter.
+- **46 of the 70 follow from strict comprehension without any axiom of reducibility and without any other restriction. ∗25·37 does too when x and y are of the same order; the unrestricted ∗25·37 is open.** The other 23 have instances that are not derivable
+  without ∗12·11. §5 says which instances, and in what calculus.
 - **No new primitive** was needed.
 - **∗25 is the last number before ∗30** (contents of Vol. I: ∗25 at p. 241, Section D at p. 244, ∗30 at p. 245). So CC-183 has no further number to take up.
 
@@ -58,7 +59,8 @@ The 23 are ∗25·101 ·23 ·24 ·34 ·35 ·36 ·37 ·4 ·401 ·411 ·412 ·431 
 - **∗25·37 and ∗25·412 are marked "author-corrected".** A correction by the authors in a printed list of errata does not of itself lower a class (`STANDARD.md` §4.7 on `claude/standard-decisions-cc172`, provisional). The two are PARTIAL on account of their models.
 - **T5 is not used.** No route of ∗25 itself needs a form for two variables that ∗11 does not state, so there is no table of such forms here.
 - **p. 221.** ∗21·43 and ∗23·33 ·34 ·35 are left out only where the model leaves out ∗20·43 and ∗22·33 ·34 ·35. `T4-STEPS.csv` has each case.
-- **Tacit steps.** 14, those of ∗24, by T3-06, T3-07 and T3-09. No quantifiers are exchanged.
+- **Tacit steps.** 14, those of ∗24, by T3-06, T3-07 and T3-09. PM's page asks for each of them in the model, so the column "asked by" says "PM", as for ∗24. No quantifiers are exchanged.
+- **∗25·313 has no T4.1.** Its model turns an equation round. ∗25·313 does not, and since 29 December its row no longer lists that step.
 
 ## 4. Inherited classes
 
@@ -68,7 +70,14 @@ The 23 are ∗25·101 ·23 ·24 ·34 ·35 ·36 ·37 ·4 ·401 ·411 ·412 ·431 
 | the same, and the references that PM say they omit (p. 221) | **43** | ∗25·104 ·11 ·5 ·58 |
 
 Counted through the citations put for two variables, the figures are the same, 42 and 43 (columns "…_substituted"). The sources are mostly ∗20·13 and ∗20·14, or ∗21·13 and ∗21·14. The five routes of ∗23 that were PARTIAL on 28 December (∗23·351 ·45 ·551 ·59 ·73)
-are EXACT-ANALOGUE again since 29 December, by T5 (pp. 161 and 226), and are no longer among the sources. No route of ∗25 goes back to ∗23·74, which is PARTIAL now, or to ∗23·81. None of these changes moved a class or a figure of ∗25. The procedure was tried on ∗24 first, and gave all 140 recorded classes back.
+are EXACT-ANALOGUE again since 29 December, by T5 (pp. 161 and 226), and are no longer among the sources. No route of ∗25 goes back to ∗23·74, which is PARTIAL now, or to ∗23·81. None of these changes moved a class or a figure of ∗25.
+
+**Corrected on 29 December, on Codex's review (F1).** The columns "…_substituted" were computed with only PARTIAL and RECONSTRUCTED counted as weak, and with the transcription's citations for ∗20 and ∗21. Now they follow the recorded audits of ∗14, ∗20, ∗21 and ∗23, with every class in the order of §7 of the standard.
+- ∗25·101 ·104 ·11 ·17 inherit EXACT-ANALOGUE and not EXACT, by the citations put for two variables; ∗25·104 and ·11 also with the omitted references.
+- ∗20·13 was wrongly among the sources of 41 routes, and of 53 with the omitted references; ∗14·202 of 51 of these. They come from ∗20·14, ∗21·13 and ∗21·14, as the audit of ∗21 has it.
+- The columns by the printed citations, and the figures 42 and 43, are as before.
+
+The procedure now gives back every class *and every list of sources* recorded for ∗24, by both readings, and for ∗23 by the citations put for two variables.
 
 ∗1 to ∗13 have no classes, and count for nothing. Neither figure is about derivability.
 
@@ -76,9 +85,16 @@ are EXACT-ANALOGUE again since 29 December, by T5 (pp. 161 and 226), and are no 
 
 | | Routes | |
 |---|---|---|
-| the route needs no reducibility at a letter | 31 | |
+| the route needs no reducibility at a letter | 30 | |
+| the same, but only if x and y are of the same order | 1 | ∗25·37; for other orders it is open |
 | it does, and another proof does without | 16 | `f25_102` and so on; these proofs are ours and not PM's |
-| ∗12·11 is needed at a letter | 23 | `star25_not_free`: none of them is derivable for x̂ŷ y!(x,y), with x and y individuals and the function y of order 2 or more, unless ∗12·11 is assumed |
+| instances fail without ∗12·11 | 23 | `star25_not_free` |
+
+So 46 need no reducibility, given strict comprehension, and ∗25·37 is a case by itself.
+
+**What is shown for the 23.** Each has an instance that is not derivable. In it the letter named in "shown_needed_at" is x̂ŷ f!(x,y), where f is a variable function *of two individuals* and of order 2 or more, and the other letters are V̇, Λ̇, the same relation, or any relation.
+It is not derivable in the family `Hist G c r ks`: any of the three modes of comprehension (none, strict, by order), with reducibility only for functions of *at most one argument* (`∀ i ∈ ks, i ≤ 1`), so with ∗12·1 but without ∗12·11. Nothing is shown here about letters on other types, about
+functions f of the lowest order, or about systems outside this family.
 
 **∗25·37 needs more than ∗24·37.** Besides ∗13·16, it needs "x = z .⊃: xSw .⊃. zSw", and the same in the other place. This is not a weakness of the proof: ∗25·37 for S and ∸S gives it back (`need_25_37`). Strict comprehension supplies it if x and y are of the same order (`p25_37_strict`), and
 ∗12·1 always (`p25_37_red`).
@@ -97,9 +113,11 @@ The class of a statement that PM correct, and the note on ∗23·45, were settle
 
 - Whether ∗25·37 fails from strict comprehension alone when x and y are of different orders.
 - For the 23, whether ∗12·11 is needed at *every* letter where the route uses it. The column "shown_needed_at" says at which it is.
-- What the 47 need when comprehension is dropped as well.
+- What the 46, and ∗25·37, need when comprehension is dropped as well.
 
 ## 8. Checks
+
+The tables were made anew on 29 December after Codex's review; the statements and proofs in Lean are unchanged.
 
 112 theorems. Axioms: 3 none, 7 `propext` and `Quot.sound`, 102 also `Classical.choice`. No `sorry`, `admit` or new axiom, and no earlier Lean file is changed.
 `check_cc012.py`, `check_handover_names.py` and the check of hashes in the workflow cover this directory too. No check was removed or relaxed.
