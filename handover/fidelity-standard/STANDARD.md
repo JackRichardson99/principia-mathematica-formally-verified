@@ -196,9 +196,16 @@ The laws of ∗4 for ∨ and for the product of propositions are T1, as before.
 - **It is recorded** in `UNNUMBERED-ANALOGUES.csv`, a row for each use, and in the column "tacit_steps" as "T5 ∗10·N for (x, y)". The Lean names begin with "xy". They are ours, and no number of ∗11 is given.
 - **What it does not do.** Where the model itself leaves the proposition of ∗10 out, the route stays as the model is: ∗23·48 and ∗23·49 stay PARTIAL. It does not touch the commutative and associative laws, ∗13·16 or ∗11·55, which are not forms of ∗10 for more variables.
 
-### 4.7 A correction by the authors
+### 4.7 A correction by the authors (provisional)
 
-29 December 2026. Jack asked the project's coordinator, another Claude, to settle the open decisions. This was its choice, provisional until Codex had checked it. Codex accepted it in its review of the same day.
+Status, three things kept apart:
+
+- **Decided** on 29 December 2026 by the project's coordinator, another Claude, under the authority that Jack delegated that day for the open decisions.
+- **Codex concurs**, in its reviews of the same day. That is a reviewer's opinion and does not adopt the rule.
+- **Not adopted by Jack in his own words.** Until he does, the rule is provisional.
+
+The rule:
+
 
 - RECONSTRUCTED is for a route where something printed "had to be emended or supplied by us" (version 1, §2). **Where PM themselves correct a statement in a printed list of errata, that correction alone does not lower the class.** The route is marked "author-corrected" in the column "emendations", with the list, and classed on its other grounds.
 - Our own emendations still lower it, also where they are well supported. So ∗23·84 and ∗23·85 stay RECONSTRUCTED.
@@ -265,7 +272,7 @@ tacit_steps, exchanges, discharged_by_definition, emendations, uncited, lean_rou
 | 2.2 | 26 December 2026 | T3.1 (§4.3), by Jack, relaying Codex. It answers the question that 2.1 had left open. The list T3-1.0 is as it was, and a class given under 2.1 stands under 2.2 |
 | 2.3 | 29 December 2026 | T5 (§4.6), by Jack, relaying Codex, on five conditions. It amends §4.5 (3) and nothing else, so a class given under 2.2 stands under 2.3 unless it turned on a missing counterpart in ∗11 |
 
-**Under 2.3, without a new version:** 29 December 2026, a correction by the authors themselves (§4.7), provisional at first and then accepted by Codex; and the clarification of T5 (3), that the instantiation is checked at each use (§4.6).
+**Under 2.3, without a new version:** 29 December 2026, a correction by the authors themselves (§4.7), provisional: decided by the coordinator, Codex concurs, not adopted by Jack in his own words; and the clarification of T5 (3), that the instantiation is checked at each use (§4.6).
 
 **Decisions under 2.2, without a new version:** 26 December 2026, ∗13·16 and ∗11·55 stay substantive (§4.4).
 28 December 2026, by Jack, relaying Codex: the reach of p. 221, commutative and associative laws, transfer by analogy, ∗14·3, the readings of ∗20·53 ·54 and ∗21·53 ·54 (§4.5), and definitions by proved equivalence (§5.1).

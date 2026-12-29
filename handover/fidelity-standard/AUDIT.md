@@ -230,7 +230,7 @@ In ∗23 five routes go back to EXACT-ANALOGUE (`../cc-167/ROUTES.md` §9, on `c
 
 ## 12. E1 and the authors' own correction
 
-29 December 2026, a choice of the project's coordinator at Jack's request, provisional until Codex had checked it, and accepted in its review of the same day (§13): **E1 is kept, and recorded as departing from the authors' own errata.** ∗14·111 stays PARTIAL.
+29 December 2026, decided by the project's coordinator under the authority that Jack delegated; Codex concurs; not adopted by Jack in his own words, so provisional (§14): **E1 is kept, and recorded as departing from the authors' own errata.** ∗14·111 stays PARTIAL.
 
 | Last line of the demonstration, p. 184 | after φ | after ψ |
 |---|---|---|
@@ -248,11 +248,26 @@ The matrix is f(b, c), with b belonging to φ and c to ψ. The authors' correcti
 | Finding | Reproduced? | Done |
 |---|---|---|
 | T5 (3): a proved schema does not show that a substitution meets the side conditions | yes; the register spoke of the schema only | `STANDARD.md` §4.6; new column "condition_3_at_this_use" in `UNNUMBERED-ANALOGUES.csv` |
-| ∗20·81 RECONSTRUCTED, ∗20·631 PARTIAL: keep both (§9, question 4) | yes: `p20_81_3` and `p20_81_lines` use the equality of types that `p20_81_type` proves; `g_631` puts typing evidence together again and uses no citation | the question is closed |
+| ∗20·81 RECONSTRUCTED, ∗20·631 PARTIAL: keep both (§9, question 4) | yes: `p20_81_3` and `p20_81_lines` use the equality of types that `p20_81_type` proves; `g_631` puts typing evidence together again and uses no citation | both kept; Codex concurs with the classes as they were. For the status see §14 |
 | ∗20·631: the citations should include ∗20·01 and ∗10·121 | yes, p. 207 read again | corrected, and marked as references in prose |
 | "30 notices" is out of date | yes, once, in `CLAUDE-HANDOVER.md` | 35 |
 
-Codex also accepted what had been provisional: E1 at ∗14·111 (§12), the rule on the authors' corrections (`STANDARD.md` §4.7), and the use of T5 through p. 212 for ∗21·13 and ∗21·14. That use was ours: the ruling as relayed named pp. 161 and 226.
+Codex also concurred in what was decided provisionally, which does not adopt it (§14): E1 at ∗14·111 (§12), the rule on the authors' corrections (`STANDARD.md` §4.7), and the use of T5 through p. 212 for ∗21·13 and ∗21·14. That use was ours: the ruling as relayed named pp. 161 and 226.
 
 **Two more of the same kind, found by comparing all of `CONCORDANCE.csv` with `ROUTE-CLASSES.csv`.** ∗20·632 lacked ∗10·122, which PM name in prose (p. 207). ∗14·27 lacked ∗10·23 and ∗14·11, which PM cite before "Prop" (p. 192). Neither changes a class: ∗14·11 is EXACT and rests on no other route.
 `scripts/check_fidelity_tables.py` now compares the two tables. It leaves out routes "as in" another, whose lines are the model's, and definitions that PM put in round brackets, which come under T2.
+
+## 14. Who decided what
+
+29 December 2026, after Codex's second look, which found that §§12 and 13 and `STANDARD.md` §4.7 ran three things together. Its first review "supported those recommendations. It did not exercise Jack's authority." So they are kept apart here. **No class changes.**
+
+| Question | Decided by | Codex | Adopted by Jack in his own words |
+|---|---|---|---|
+| T5, on five conditions (`STANDARD.md` §4.6) | Jack, who chose p. 161 and relayed Codex's approval | approved it with the five conditions | **yes** |
+| T5 through p. 212, at ∗21·13 and ∗21·14 (§11) | us, applying T5 | concurs | no |
+| a correction by the authors does not of itself lower a class (`STANDARD.md` §4.7) | the coordinator, under the authority that Jack delegated on 29 December | concurs | no |
+| E1 at ∗14·111 is kept (§12) | the same | concurs | no |
+| ∗20·81 RECONSTRUCTED and ∗20·631 PARTIAL (§9, question 4) | us, on 27 December; left to Codex by the coordinator | concurs | no |
+| T5 (3), that the instantiation is checked at each use | us, on Codex's advice | its proposal | no |
+
+"No" means that he has not been asked, or has not said so, and not that he objects. What stands with "no" is in force as provisional, and he can undo it. The decisions on ∗23 are in `../cc-167/ROUTES.md` §12, on `claude/star23-24-decisions-cc178`.
