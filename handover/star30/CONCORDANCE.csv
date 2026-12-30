@@ -1,0 +1,51 @@
+number,step,line,citation_as_printed_or_what_is_added,lean_theorem
+∗30·1,Prop,the two sides are the same by ∗30·01,∗4·2 . (∗30·01),p30_1
+∗30·11,l1,[Rʻy] . f(Rʻy) .≡. [(ιx)(xRy)] . f(ιx)(xRy),∗30·1,p30_11
+∗30·11,l2,[(ιx)(xRy)] . f(ιx)(xRy) .≡: (∃b) : xRy .≡ₓ. x = b : fb,∗14·1,p30_11
+∗30·12,Prop,E! Rʻy .⊃:. [Rʻy] . p ∨ χ(Rʻy) .≡: p .∨. [Rʻy] . χ(Rʻy),∗14·31,p30_12
+∗30·13,Prop,E! Rʻy .⊃:. [Rʻy] . ∼χ(Rʻy) .≡. ∼{[Rʻy] . χ(Rʻy)},∗14·32,p30_13
+∗30·14,Prop,E! Rʻy .⊃:. [Rʻy] . p ⊃ χ(Rʻy) .≡: p .⊃. [Rʻy] . χ(Rʻy),∗14·33,p30_14
+∗30·141,Prop,E! Rʻy .⊃:. [Rʻy] . χ(Rʻy) ⊃ p .≡: [Rʻy] . χ(Rʻy) .⊃. p,∗14·331,p30_141
+∗30·142,Prop,E! Rʻy .⊃:. [Rʻy] . p ≡ χ(Rʻy) .≡: p .≡. [Rʻy] . χ(Rʻy),∗14·332,p30_142
+∗30·15,Prop,p : [Rʻy] . χ(Rʻy) :≡: [Rʻy] . p . χ(Rʻy),∗14·34,p30_15
+∗30·16,Prop,"[Rʻy] . f(Rʻy, Sʻz) .≡. [Sʻz] . f(Rʻy, Sʻz)",∗14·113,p30_16
+∗30·17,Prop,"[Rʻy] . f(Rʻy, Sʻz) .≡: (∃b,c) : xRy .≡ₓ. x = b : xSz .≡ₓ. x = c : f(b,c)",∗14·112,p30_17
+∗30·18,Prop,E! Rʻy : (z) . φz :⊃. φ(Rʻy),∗14·18,p30_18
+∗30·19,Prop,Rʻy = b .⊃: ψ(Rʻy) .≡. ψb,∗14·15,p30_19
+∗30·2,Prop,E! Rʻy .≡: (∃b) : xRy .≡ₓ. x = b,∗4·2 ∗14·11 ∗30·01,p30_2
+∗30·21,Prop,"E! Rʻy .≡:. (∃x) . xRy : xRy . zRy .⊃ₓ,z. x = z",∗14·203 ∗30·01,p30_21
+∗30·22,Prop,E! Rʻy .≡. Rʻy = (ιx)(xRy),"∗14·28 ∗30·01; uncited: ∗10·24, for the second elimination (`two_28`)",p30_22
+∗30·3,Prop,x = Rʻy .≡: zRy .≡_z. z = x,∗14·202,p30_3
+∗30·31,l1,zRy .≡_z. z = x :≡: xRy : zRy .⊃_z. z = x,∗14·122,p30_31
+∗30·31,l2,x = Rʻy .≡: zRy .≡_z. z = x,∗30·3,p30_31
+∗30·32,Prop,E! Rʻy .≡. (Rʻy)Ry,∗14·22,p30_32
+∗30·33,Prop,E! Rʻy .⊃:. ψ(Rʻy) :≡: (∃x) . xRy . ψx :≡: xRy .⊃ₓ. ψx,∗14·26,p30_33
+∗30·34,Prop,xRy .≡ₓ. xSy :⊃: E! Rʻy .≡. E! Sʻy,∗14·271,p30_34
+∗30·341,l1,Rʻy = Sʻy .⊃. E! Rʻy,(1) ∗14·21,p30_341
+∗30·341,l2,Hp .⊃: E! Rʻy .⊃. Rʻy = Sʻy,(2) ∗14·27 . Comm,p30_341
+∗30·35,l1,xRy .≡ₓ. xSy :⊃: E! Rʻy .≡. E! Sʻy,∗30·34,p30_35
+∗30·35,l2,"R = S .≡: (x,y) : xRy .≡. xSy",∗21·43,p30_35
+∗30·36,l1,E! Rʻy .⊃: xRy .≡ₓ. xSy :≡. Rʻy = Sʻy,∗14·27 . Imp,p30_36
+∗30·36,l2,"R = S .≡: (x,y) : xRy .≡. xSy",∗21·43,p30_36
+∗30·37,l1,E! Rʻy .⊃. Rʻy = Rʻy,"(1) ∗14·28; uncited: ∗10·24, for the second elimination (`two_28`)",p30_37
+∗30·37,l2,y = z .⊃: Rʻy = Rʻy .≡. Rʻy = Rʻz,(2) ∗13·12,p30_37
+∗30·37,Prop,E! Rʻy . y = z .⊃. Rʻy = Rʻz,(1) . (2) . Ass,p30_37
+∗30·4,Prop,E! Rʻy .⊃: a = Rʻy .≡. aRy,∗14·241,p30_4
+∗30·41,l1,(y) . Rʻy = Sʻy .⊃. (y) . E! Rʻy,(1) ∗14·21 . ∗10·11·27,p30_41
+∗30·41,l2a,"(y) . Rʻy = Sʻy .⊃: (x,y) : xRy .≡. xSy","∗14·142 . (1) . ∗30·4; uncited: ∗14·131, and ∗14·21 after it. PM's middle line ""(x,y) : x = Rʻy .≡. x = Sʻy"" is inside the step",p30_41
+∗30·41,l2,(y) . Rʻy = Sʻy .⊃. R = S,(2) ∗21·43,p30_41
+∗30·41,l3,(y) . E! Rʻy : R = S :⊃. (y) . Rʻy = Sʻy,(3) ∗30·36; ∗10·1 and ∗10·11·21 for the printed ∗10·11·27·35. `line3_by_35` has the line by ∗10·11·27·35 with ∗10·01,p30_41
+∗30·42,Prop,(y) . E! Rʻy .⊃: (y) . Rʻy = Sʻy .≡. R = S,∗30·41,p30_42
+∗30·5,l1,E! PʻQʻz .≡: (∃b) : xP(Qʻz) .≡ₓ. x = b,∗30·2,p30_5
+∗30·5,l2,⊃: (∃b) : bP(Qʻz) .≡. b = b,∗10·1,p30_5
+∗30·5,l3,⊃: (∃b) . bP(Qʻz),∗13·15,p30_5
+∗30·5,l4,⊃: E! Qʻz,∗14·21,p30_5
+∗30·501,l1,xP(Qʻz) .≡ₓ. x = b :≡: bP(Qʻz) : xP(Qʻz) .⊃ₓ. x = b,∗14·1·122,p30_501
+∗30·501,l2,bP(Qʻz) : xP(Qʻz) .⊃ₓ. x = b : φb :≡:. [Qʻz] :. bP(Qʻz) : xP(Qʻz) .⊃ₓ. x = b : φb,"uncited: the change of scope (`scope_501`), by ∗14·242",p30_501
+∗30·501,l3,≡:. (∃c) :. c = Qʻz : bPc : xPc .⊃ₓ. x = b : φb,∗14·205,p30_501
+∗30·501,l4,≡: (∃c) . c = Qʻz . b = Pʻc . φb,∗14·122·202,p30_501
+∗30·51,l1,"b = PʻQʻz .≡. (∃b',c) . c = Qʻz . b' = Pʻc . b = b'",∗30·501,p30_51
+∗30·51,l2,≡. (∃b') . b = b' . (∃c) . b' = Pʻc . c = Qʻz,uncited: ∗10·35,p30_51
+∗30·51,l3,≡. (∃c) . b = Pʻc . c = Qʻz,∗13·195; uncited: ∗13·16,p30_51
+∗30·52,l1,E! PʻQʻz .≡. (∃b) . PʻQʻz = b,∗14·204,p30_52
+∗30·52,l2,"≡. (∃b,c) . b = Pʻc . c = Qʻz",∗30·51; uncited: ∗14·13,p30_52
