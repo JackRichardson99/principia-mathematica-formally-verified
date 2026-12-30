@@ -423,7 +423,7 @@ theorem apply_memVV (s : Action) (p : RF) : rapply (undN 2 s) (memVV as b p) = m
   show rapply (under (under s)) (ClS _ _ _ _) = _
   rw [apply_ClS (law_S1 P0.pa b), apply_lN, apply_lN, apply_Cl0, apply_lN, apply_lN, under_cv']; rfl
 omit P in
-theorem open_memVV (h : TY G (pushN (A2 (cl as) b) rnil) p) (g y : Nat) : rat2 g y (memVV as b p) = MemK as b p (lett as g) y := by
+theorem open_memVV (_h : TY G (pushN (A2 (cl as) b) rnil) p) (g y : Nat) : rat2 g y (memVV as b p) = MemK as b p (lett as g) y := by
   show rat y (rapply (under (openA (free g))) (ClS _ _ _ _)) = _
   have e : ∀ q, rapply (undN (lenA (A2 (cl as) b)) (under (openA (free g)))) (lN (A2 (cl as) b) q) = lN (A2 (cl as) b) (rapply (undN (lenA (A2 (cl as) b)) (openA (free g))) q) := fun q => apply_lN _ _ _
   rw [apply_ClS (law_S1 P0.pa b), e, open_lN]
@@ -522,6 +522,7 @@ def MemK2 (S : RF → RF) (cs ds : Args) (p ψ χ : RF) : RF :=
   ClS (S2 S cs ds) (A2 (cl cs) (cl ds)) p (ClS S cs (lN cs ψ) (Cl0 ds (lN ds (lN ds χ)) (.atom (app (app (bound 2) (bound 1)) (bound 0)))))
 section Both
 variable {S : RF → RF} {cs ds : Args} [Pc : PrA cs] [Pd : PrA ds] {p q ψ χ ψ' χ' : RF}
+omit Pc Pd in
 theorem open_S2 (L : Law S cs) (g h : Nat) (p : RF) : rat2 g h (S2 S cs ds p) = B2 S cs ds (lett cs g) (lett ds h) p := by
   show rapply (openA (free h)) (rapply (under (openA (free g))) (ClS _ _ _ _)) = _
   rw [apply_ClS L, apply_lN, open_cv, apply_ClS L, open_lN, apply_Cl0, apply_lN, under_cv', apply_Cl0, apply_lN, open_cv]

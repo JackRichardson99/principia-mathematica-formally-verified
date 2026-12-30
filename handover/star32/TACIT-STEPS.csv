@@ -1,0 +1,22 @@
+number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
+∗32·11,before ∗30·3,αR⃗y .≡. α = x̂(xRy),αR⃗y .≡_α. α = x̂(xRy),T3-01,∗10·11,q1_all,PM
+∗32·111,before ∗30·3,βR⃖x .≡. β = ŷ(xRy),βR⃖x .≡_β. β = ŷ(xRy),T3-01,∗10·11,q1_all,PM
+∗32·14,second line,αR⃗y .≡. α = x̂(xRy) : αS⃗y .≡. α = x̂(xSy),"αR⃗y .≡_{α,y}. αS⃗y :≡: α = x̂(xRy) .≡_{α,y}. α = x̂(xSy)",T3-07,∗11·11·33,lnE,PM
+∗32·14,fourth line,α = x̂(xRy) .≡_α. α = x̂(xSy) :≡: x̂(xRy) = x̂(xSy),(y) : α = x̂(xRy) .≡_α. α = x̂(xSy) :≡: (y) : x̂(xRy) = x̂(xSy),T3-07,∗10·11·271,all_iff,PM
+∗32·14,fifth line,x̂(xRy) = x̂(xSy) .≡: xRy .≡ₓ. xSy,(y) : x̂(xRy) = x̂(xSy) :≡: (y) : xRy .≡ₓ. xSy,T3-07,∗10·11·271,all_iff,PM
+∗32·15,"second line, as at ∗32·14",βR⃖x .≡. β = ŷ(xRy) : βS⃖x .≡. β = ŷ(xSy),"βR⃖x .≡_{β,x}. βS⃖x :≡: β = ŷ(xRy) .≡_{β,x}. β = ŷ(xSy)",T3-07,∗11·11·33,lnE,"PM, in the model"
+∗32·15,"fourth line, as at ∗32·14",β = ŷ(xRy) .≡_β. β = ŷ(xSy) :≡: ŷ(xRy) = ŷ(xSy),(x) : β = ŷ(xRy) .≡_β. β = ŷ(xSy) :≡: (x) : ŷ(xRy) = ŷ(xSy),T3-07,∗10·11·271,all_iff,"PM, in the model"
+∗32·15,"fifth line, as at ∗32·14",ŷ(xRy) = ŷ(xSy) .≡: xRy .≡ᵧ. xSy,(x) : ŷ(xRy) = ŷ(xSy) :≡: (x) : xRy .≡ᵧ. xSy,T3-07,∗10·11·271,all_iff,"PM, in the model"
+∗32·18,after ∗20·33,x ∈ R⃗ʻy .≡ₓ. xRy,x ∈ R⃗ʻy .≡. xRy,T3-03,∗10·1,QTrace.inst,PM
+∗32·181,after ∗20·33,y ∈ R⃖ʻx .≡ᵧ. xRy,y ∈ R⃖ʻx .≡. xRy,T3-03,∗10·1,QTrace.inst,PM
+∗32·19,"first line, Hp","xRy .⊃ₓ,ᵧ. xSy",xRy .⊃. xSy,T3-03,∗11·1,at_y,PM
+∗32·19,first line,R ⋐ S .⊃: x ∈ R⃗ʻy .⊃. x ∈ S⃗ʻy,R ⋐ S .⊃: x ∈ R⃗ʻy .⊃ₓ. x ∈ S⃗ʻy,T3-02,∗10·11·21,at_y,PM
+∗32·19,"third line, Hp","xRy .⊃ₓ,ᵧ. xSy",xRy .⊃. xSy,T3-03,∗11·1,at_fst,PM
+∗32·19,third line,R ⋐ S .⊃: y ∈ R⃖ʻx .⊃. y ∈ S⃖ʻx,R ⋐ S .⊃: y ∈ R⃖ʻx .⊃ᵧ. y ∈ S⃖ʻx,T3-02,∗10·11·21,at_fst,PM
+∗32·2,"Prop, in the elimination of A","(R) . A = R⃗, A being F!(α̂,ŷ), with the whole for the scope of R .≡. A = R⃗, with ""xRy"" for it",the same under (∃F),T3-09,∗10·11·281,ex_iff,ours: ∗21·3 is applied at a predicative F and A is then put in
+∗32·201,"Prop, in the elimination of A","(R) . A = R⃖, A being F!(α̂,ŷ), with the whole for the scope of R .≡. A = R⃖, with ""xRy"" for it",the same under (∃F),T3-09,∗10·11·281,ex_iff,ours: ∗21·3 is applied at a predicative F and A is then put in
+∗32·21,before ∗30·3,A sg R .≡. A = R⃗,A sg R .≡_A. A = R⃗,T3-01,∗10·11,g2_all,PM
+∗32·211,before ∗30·3,A gs R .≡. A = R⃖,A gs R .≡_A. A = R⃖,T3-01,∗10·11,g2_all,PM
+∗32·4,the first half,xRz .≡. x ∈ R⃗ʻz,(∃x) . xRz .≡. (∃x) . x ∈ R⃗ʻz,T3-09,∗10·11·281,ex_iff,PM
+∗32·4,the second half,"xRz . yRz .⊃. x = y :≡: x, y ∈ R⃗ʻz .⊃. x = y","xRz . yRz .⊃ₓ,ᵧ. x = y :≡: x, y ∈ R⃗ʻz .⊃ₓ,ᵧ. x = y",T3-07,∗11·11·33,uniq_iff,PM
+∗32·42,after ∗32·18,x ∈ R⃗ʻy .≡. xRy : x ∈ S⃗ʻy .≡. xSy,x ∈ R⃗ʻy .≡ₓ. x ∈ S⃗ʻy :≡: xRy .≡ₓ. xSy,T3-07,∗10·11·271,ref_18,PM

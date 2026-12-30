@@ -102,6 +102,7 @@ def secL (a : RTy) (p : RF) : RF := allN (A1 a) (.iff (.atom (app (bound 2) (bou
 def sgL (a b : RTy) (p : RF) : RF := allN (Xs a b) (.iff (So a (.atom (app (app (bound 3) (bound 1)) (bound 0)))) (So a (sectF a p)))
 section Low
 variable [P0 : PrA (A2 a b)] [Pa : PrA (A1 a)] [Px : PrA (Xs a b)]
+omit Pa in
 theorem sect_two (p : RF) (h y : Nat) : rat2 h y (sectF a p) = Cl0 (A1 a) (rat y p) (identT (cl (A1 a)) (free h) (bound 0)) := by
   show rat y (rapply (under (openA (free h))) (Cl0 _ _ _)) = _
   rw [apply_Cl0, r_ident]
@@ -110,17 +111,19 @@ theorem sect_two (p : RF) (h y : Nat) : rat2 h y (sectF a p) = Cl0 (A1 a) (rat y
   refine congrArg (fun w => Cl0 (A1 a) w (identT (cl (A1 a)) (free h) (bound 0))) ?_
   rw [rapply_then (s := rotA) (e := ⟨free, fun | 0 => bound 1 | 1 => bound 0 | i+2 => bound (i+2)⟩) (d := undN (lenA (A1 a)) (under (openA (free h)))) ⟨fun _ => rfl, fun i => by match i with | 0 => rfl | 1 => rfl | _+2 => rfl⟩]
   exact rapply_then ⟨fun _ => rfl, fun i => by match i with | 0 => rfl | 1 => rfl | _+2 => rfl⟩
+omit Pa in
 theorem secL_two (p : RF) (h y : Nat) : rat2 h y (secL a p) = Coex (A1 a) (lett (A1 a) h) (rat y p) := by
   show RF.all a (.iff (.atom _) (rapply (under (openA (free y))) (rapply (under (under (openA (free h)))) (rapply rotA p)))) = _
   rw [rapply_then (s := rotA) (e := ⟨free, fun | 0 => bound 1 | 1 => bound 0 | i+2 => bound (i+2)⟩) (d := under (under (openA (free h)))) ⟨fun _ => rfl, fun i => by match i with | 0 => rfl | 1 => rfl | _+2 => rfl⟩]
   refine congrArg (fun w => RF.all a (.iff (lett (A1 a) h) w)) ?_
   exact rapply_then ⟨fun _ => rfl, fun i => by match i with | 0 => rfl | 1 => rfl | _+2 => rfl⟩
+omit Pa Px in
 theorem ty_secL {p : RF} (h : TY G (pushN (A2 a b) rnil) p) : TY G (pushN (Xs a b) rnil) (secL a p) := by
   have t : TY G (rpush a (pushN (Xs a b) rnil)) (.atom (app (bound 2) (bound 0))) := ⟨_, .ap (.idx (a := cl (A1 a)) rfl) (.idx rfl)⟩
   have t' : TY G (rpush a (pushN (Xs a b) rnil)) (rapply rotA p) := q_rot (d := b) (c := a) (B := rnil) h (cl (A1 a))
   exact ⟨P0.pa.1, ⟨t, t'⟩, t', t⟩
 theorem secL_eq [Ea : Cal G Ax (A1 a)] {p : RF} (hp : TY G (pushN (A2 a b) rnil) p) : Pr G Ax (allN (Xs a b) (.iff (secL a p) (sectF a p))) := by
-  have t1 := ty_secL (Pa := Pa) (Px := Px) hp; have t2 := ty_sectF (Pa := Pa) hp
+  have t1 := ty_secL hp; have t2 := ty_sectF (Pa := Pa) hp
   refine gen0 Ea.rich Px.pa.1 (u := .all b (.iff (secL a p) (sectF a p))) fun g hg => gen0 Ea.rich Px.pa.2.1 (u := rapply (under (openA (free g))) (.iff (secL a p) (sectF a p))) fun y hy => ?_
   show Pr G Ax (.iff (rat2 g y (secL a p)) (rat2 g y (sectF a p)))
   rw [secL_two, sect_two]
@@ -206,6 +209,7 @@ theorem ty_sgL : TY G (pushN (Ys a b c d) rnil) (sgL a b W.p) := by
   have t : TY G (pushN (Xs a b) (rpush (cl (A2 c d)) (rpush (cl (Xs a b)) rnil))) (.atom (app (app (bound 3) (bound 1)) (bound 0))) := ⟨_, .ap (.ap (.idx rfl) (.idx rfl)) (.idx rfl)⟩
   have t1 := L.ty t; have t2 := L.ty (ty_sectF (Pa := Pa) (q_more1 W.ty (rpush (cl (Xs a b)) rnil)))
   exact allN_q Px.pa ⟨⟨t1, t2⟩, t2, t1⟩
+omit Px in
 theorem sgL_two {g h : Nat} (hh : G h = some (cl (A2 c d))) : rat2 g h (sgL a b W.p) = CoS (So a) (Xs a b) (lett (Xs a b) g) (sect (W.obj (Kls.var (A2 c d) h hh))).f := by
   have L := LS a b
   show rapply (openA (free h)) (rapply (under (openA (free g))) (allN _ _)) = _
@@ -221,7 +225,7 @@ theorem sgL_two {g h : Nat} (hh : G h = some (cl (A2 c d))) : rat2 g h (sgL a b 
     show rapply (undN 2 _) _ = _
     rw [apply_sectF, W.op hh]; rfl
   rw [e]; rfl
-theorem sgL_eq [Ea : Cal G Ax (A1 a)] [Ex : Cal G Ax (Xs a b)] [Ec : Cal G Ax (A2 c d)] : Pr G Ax (allN (Ys a b c d) (.iff (sgL a b W.p) (sgF a b W.p))) := by
+theorem sgL_eq [Ea : Cal G Ax (A1 a)] [Ex : Cal G Ax (Xs a b)] [Cal G Ax (A2 c d)] : Pr G Ax (allN (Ys a b c d) (.iff (sgL a b W.p) (sgF a b W.p))) := by
   have t1 := ty_sgL W; have t2 := ty_sgF W
   refine gen0 Ea.rich (cl_pred Px.pa) (u := .all (cl (A2 c d)) (.iff (sgL a b W.p) (sgF a b W.p))) fun g hg => gen0 Ea.rich (cl_pred Pc.pa) (u := rapply (under (openA (free g))) (.iff (sgL a b W.p) (sgF a b W.p))) fun h hh => ?_
   show Pr G Ax (.iff (rat2 g h (sgL a b W.p)) (rat h (rapply (under (openA (free g))) (sgF a b W.p))))
@@ -246,7 +250,7 @@ theorem arr11_order (e : order b ≤ order a) : letI := prA2 pa pb; letI := prA1
     show max (max (look G g) (order a)) (look G y) ≤ max (order a) 0 + 1
     rw [hy', hg']; omega
   · have hp := q_lett (G := G) hg
-    have t := ty_secL (Pa := prA1 pa) (Px := Px) hp
+    have t := ty_secL hp
     have t' := qtyped_predicative.mp t
     exact red_ext t (ty_sectF (Pa := prA1 pa) hp) (.ax (.inl (.mk ⟨⟨predicativeA_wf _ Px.pa, Nat.lt_succ_self _⟩, t'.1, ord_secL hg⟩ Px.pa t'.2))) (secL_eq hp)
 include hG rich in
@@ -469,7 +473,7 @@ theorem need_32_2 [t : RdC Ax (sect (W.obj R))] (k : Pr G Ax (isSg W (sect (W.ob
   have e : Pr G Ax (eqRef (sect (W.obj R)) (sect (W.obj R))) := eqS_refl (Lso (Ea := Ea)) (sect (W.obj R)).ty t.red
   exact lin1 Ea.cc k fun _ => lin1 Ea.cc e fun _ => lin1 Ea.cc (sg_needs W (sect (W.obj R)) R) fun _ => lin0 (by sig) (by prop)
 /-- **∗32·24, ·241**: the second description. -/
-theorem need_32_24 {c' d' : RTy} [Pc' : PrA (A2 c' d')] [Ec' : Cal G Ax (A2 c' d')] (W' : Arr G Ax a b c' d') (R' : Rl G c' d') : Pr G Ax (SgEq W' R' W R ⊃ᶠ hasPhi R) := by
+theorem need_32_24 {c' d' : RTy} [Pc' : PrA (A2 c' d')] [Cal G Ax (A2 c' d')] (W' : Arr G Ax a b c' d') (R' : Rl G c' d') : Pr G Ax (SgEq W' R' W R ⊃ᶠ hasPhi R) := by
   have hu' := ty_sgV W' R'
   refine exE Ea.rich (cl_pred Px.pa) (ok_hasPhi R) (u := .conj (IsVS (So a) (Xs a b) (sgV W' R')) _) ⟨q_IsVS (LS a b) hu', ty_IotaEq1 (LS a b) (ty_sgV W R)⟩ fun g hg => ?_
   show Pr G Ax (.imp (.conj (rat g (IsVS (So a) (Xs a b) (sgV W' R'))) (rat g (.ex _ _))) _)
@@ -521,11 +525,17 @@ section Discharged
 variable [PrA (A2 a b)] [PrA (A2 b a)] [PrA (A1 a)] [PrA (A1 b)] (R : Rl G a b) (α : Kls G (A1 a)) (y : Nat)
 /-- ∗32·01 at ·1 and ∗32·02 at ·101: "αR⃗y" is α{α̂ŷ(α = x̂(xRy))}y by ∗21·08; -/
 theorem dis32_1 (β : Kls G (A1 b)) (x : Nat) : ofR R α y = MemK (A1 a) b R.arr.f α.f y ∧ ofL R β x = MemK (A1 b) a R.arl.f β.f x := ⟨rfl, rfl⟩
+omit [PrA (A2 b a)] [PrA (A1 b)] in
 /-- ∗32·03 at ·2 and ∗32·04 at ·201; -/
 theorem dis32_2 [PrA (Xs a b)] [Cal G Ax (A2 a b)] (A : Rl G (cl (A1 a)) b) : isSg (sgW G Ax a b) A R = MemK2 (So a) (Xs a b) (A2 a b) (SG (sgW G Ax a b)).f A.f R.f := rfl
+omit [PrA (A1 a)] in
 theorem dis32_201 [PrA (Xs b a)] [Cal G Ax (A2 a b)] (B : Rl G (cl (A1 b)) a) : isSg (gsW G Ax a b) B R = MemK2 (So b) (Xs b a) (A2 a b) (SG (gsW G Ax a b)).f B.f R.f := rfl
+omit [PrA (A2 b a)] [PrA (A1 b)] in
+omit [PrA (A2 a b)] in
 /-- ∗30·01 with ∗20·072 and ∗14·02: the descriptions; -/
 theorem dis32_11 (P : Rl G a b) (h : RF) : RefD P y h = .ex (cl (A1 a)) (.conj (IsVS id (A1 a) (refV P y)) h) ∧ RefE P y = .ex (cl (A1 a)) (IsVS id (A1 a) (refV P y)) := ⟨rfl, rfl⟩
+omit [PrA (A2 b a)] [PrA (A1 b)] in
+omit [PrA (A2 a b)] in
 /-- ∗22·02 ·03 ·04 with R⃗ʻy and S⃗ʻy, each with the smallest scope; -/
 theorem dis32_3 (P Q : Rl G a b) [PrA (Xs a b)] (hy : G y = some b) : (capY P Q hy).f = .conj (inRef P y) (inRef Q y) ∧ (cupY P Q hy).f = .disj (inRef P y) (inRef Q y) ∧ (negY P hy).f = .neg (inRef P y) := ⟨rfl, rfl, rfl⟩
 omit [PrA (A2 b a)] [PrA (A1 b)] in

@@ -1,0 +1,43 @@
+number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emendation,authority_for_emendation,page_note,lean
+∗32·01,257,definition,R⃗ = α̂ŷ{α = x̂(xRy)},R⃗ = α̂ŷ{α = x̂(xRy)},AS PRINTED,,,,star32_01
+∗32·02,257,definition,R⃖ = β̂x̂{β = ŷ(xRy)},R⃖ = β̂x̂{β = ŷ(xRy)},AS PRINTED,,,,star32_02
+∗32·03,257,definition,sg = ÂR̂(A = R⃗),sg = ÂR̂(A = R⃗),AS PRINTED,,,,star32_03
+∗32·04,257,definition,gs = ÂR̂(A = R⃖),gs = ÂR̂(A = R⃖),AS PRINTED,,,,star32_04
+∗32·1,257,proposition,αR⃗y .≡. α = x̂(xRy),αR⃗y .≡. α = x̂(xRy),AS PRINTED,,,"also p. 256, in words",p32_1
+∗32·101,257,proposition,βR⃖x .≡. β = ŷ(xRy),βR⃖x .≡. β = ŷ(xRy),AS PRINTED,,,,p32_101
+∗32·11,257,proposition,x̂(xRy) = R⃗ʻy,x̂(xRy) = R⃗ʻy,AS PRINTED,,,,p32_11
+∗32·111,257,proposition,ŷ(xRy) = R⃖ʻx,ŷ(xRy) = R⃖ʻx,AS PRINTED,,,,p32_111
+∗32·12,257,proposition,E! R⃗ʻy,E! R⃗ʻy,AS PRINTED,,,also p. 255,p32_12
+∗32·121,257,proposition,E! R⃖ʻx,E! R⃖ʻx,AS PRINTED,,,also p. 255,p32_121
+∗32·13,257,proposition,R⃗ʻy = x̂(xRy),R⃗ʻy = x̂(xRy),AS PRINTED,,,also p. 255; the example in the notice after ∗32·133,p32_13
+∗32·131,257,proposition,R⃖ʻx = ŷ(xRy),R⃖ʻx = ŷ(xRy),AS PRINTED,,,also p. 255,p32_131
+∗32·132,257,proposition,αR⃗y .≡. α = R⃗ʻy .≡. α = x̂(xRy),αR⃗y .≡. α = R⃗ʻy .≡. α = x̂(xRy),AS PRINTED,,,,p32_132
+∗32·133,257,proposition,βR⃖x .≡. β = R⃖ʻx .≡. β = ŷ(xRy),βR⃖x .≡. β = R⃖ʻx .≡. β = ŷ(xRy),AS PRINTED,,,,p32_133
+∗32·14,257,proposition,R⃗ = S⃗ .≡. R = S,R⃗ = S⃗ .≡. R = S,AS PRINTED,,,,p32_14
+∗32·15,258,proposition,R⃖ = S⃖ .≡. R = S,R⃖ = S⃖ .≡. R = S,AS PRINTED,,,,p32_15
+∗32·16,258,proposition,R⃗ = S⃗ .≡. R⃖ = S⃖ .≡. R = S,R⃗ = S⃗ .≡. R⃖ = S⃖ .≡. R = S,AS PRINTED,,,also p. 256,p32_16
+∗32·18,258,proposition,x ∈ R⃗ʻy .≡. xRy,x ∈ R⃗ʻy .≡. xRy,AS PRINTED,,,also p. 256,p32_18
+∗32·181,258,proposition,y ∈ R⃖ʻx .≡. xRy,y ∈ R⃖ʻx .≡. xRy,AS PRINTED,,,also p. 256,p32_181
+∗32·182,258,proposition,x ∈ R⃗ʻy .≡. y ∈ R⃖ʻx,x ∈ R⃗ʻy .≡. y ∈ R⃖ʻx,AS PRINTED,,,also p. 256,p32_182
+∗32·19,258,proposition,R ⋐ S .⊃. R⃗ʻy ⊂ S⃗ʻy . R⃖ʻx ⊂ S⃖ʻx,R ⋐ S .⊃. R⃗ʻy ⊂ S⃗ʻy . R⃖ʻx ⊂ S⃖ʻx,AS PRINTED,,,"also p. 256, in words",p32_19
+∗32·2,258,proposition,A sg R .≡. A = R⃗,A sg R .≡. A = R⃗,AS PRINTED,,,,p32_2
+∗32·201,258,proposition,A gs R .≡. A = R⃖,A gs R .≡. A = R⃖,AS PRINTED,,,,p32_201
+∗32·21,258,proposition,R⃗ = sgʻR,R⃗ = sgʻR,AS PRINTED,,,,p32_21
+∗32·211,258,proposition,R⃖ = gsʻR,R⃖ = gsʻR,AS PRINTED,,,,p32_211
+∗32·22,258,proposition,E! sgʻR,E! sgʻR,AS PRINTED,,,,p32_22
+∗32·221,258,proposition,E! gsʻR,E! gsʻR,AS PRINTED,,,,p32_221
+∗32·23,258,proposition,sgʻR = R⃗,sgʻR = R⃗,AS PRINTED,,,,p32_23
+∗32·231,258,proposition,gsʻR = R⃖,gsʻR = R⃖,AS PRINTED,,,,p32_231
+∗32·24,258,proposition,sgʻR̆ = gsʻR,sgʻR̆ = gsʻR,AS PRINTED,,,,p32_24
+∗32·241,259,proposition,gsʻR̆ = sgʻR,gsʻR̆ = sgʻR,AS PRINTED,,,,p32_241
+∗32·25,259,proposition,A sg R .≡. A = sgʻR,A sg R .≡. A = sgʻR,AS PRINTED,,,,p32_25
+∗32·251,259,proposition,A gs R .≡. A = gsʻR,A gs R .≡. A = gsʻR,AS PRINTED,,,,p32_251
+∗32·3,259,proposition,{sgʻ(R ∩̇ S)}ʻy = R⃗ʻy ∩ S⃗ʻy,{sgʻ(R ∩̇ S)}ʻy = R⃗ʻy ∩ S⃗ʻy,AS PRINTED,,,"PM add: ""Note that we do not have sgʻ(R ∩̇ S) = sgʻR ∩̇ sgʻS""",p32_3
+∗32·31,259,proposition,{gsʻ(R ∩̇ S)}ʻx = R⃖ʻx ∩ S⃖ʻx,{gsʻ(R ∩̇ S)}ʻx = R⃖ʻx ∩ S⃖ʻx,AS PRINTED,,,,p32_31
+∗32·32,259,proposition,{sgʻ(R ⊍ S)}ʻy = R⃗ʻy ∪ S⃗ʻy,{sgʻ(R ⊍ S)}ʻy = R⃗ʻy ∪ S⃗ʻy,AS PRINTED,,,,p32_32
+∗32·33,259,proposition,{gsʻ(R ⊍ S)}ʻx = R⃖ʻx ∪ S⃖ʻx,{gsʻ(R ⊍ S)}ʻx = R⃖ʻx ∪ S⃖ʻx,AS PRINTED,,,,p32_33
+∗32·34,259,proposition,{sgʻ(∸R)}ʻy = −R⃗ʻy,{sgʻ(∸R)}ʻy = −R⃗ʻy,AS PRINTED,,,,p32_34
+∗32·35,259,proposition,{gsʻ(∸R)}ʻx = −R⃖ʻx,{gsʻ(∸R)}ʻx = −R⃖ʻx,AS PRINTED,,,,p32_35
+∗32·4,259,proposition,"E! Rʻz .≡: ∃! R⃗ʻz : x, y ∈ R⃗ʻz .⊃ₓ,ᵧ. x = y","E! Rʻz .≡: ∃! R⃗ʻz : x, y ∈ R⃗ʻz .⊃ₓ,ᵧ. x = y",AS PRINTED,,,,p32_4
+∗32·41,259,proposition,E! Sʻy .⊃: R⃗ʻy = S⃗ʻy .≡. Rʻy = Sʻy,E! Sʻy .⊃: R⃗ʻy = S⃗ʻy .≡. Rʻy = Sʻy,AS PRINTED,,,,p32_41
+∗32·42,259,proposition,R⃗ʻy = S⃗ʻy .⊃: E! Rʻy .≡. E! Sʻy,R⃗ʻy = S⃗ʻy .⊃: E! Rʻy .≡. E! Sʻy,AS PRINTED,,,,p32_42

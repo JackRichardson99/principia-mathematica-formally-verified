@@ -40,6 +40,7 @@ abbrev So (a : RTy) : RF → RF := S1 (A1 a)
 
 section Sect
 variable [P0 : PrA (A2 a b)] [Pa : PrA (A1 a)]
+omit P0 in
 theorem ty_sectF {B : RCtx} {p : RF} (h : TY G (pushN (A2 a b) B) p) : TY G (pushN (Xs a b) B) (sectF a p) :=
   q_Cl0 (as := A1 a) Pa.pa (q_rot h _) (q_ident (cl_pred Pa.pa) (.idx rfl) (.idx rfl))
 omit P0 Pa in
@@ -137,7 +138,10 @@ variable [P0 : PrA (A2 a b)] [Pa : PrA (A1 a)] [Px : PrA (Xs a b)] (P Q R : Rl G
 def isRef (P : Rl G a b) (α : Kls G (A1 a)) (y : Nat) : RF := MemK (A1 a) b (sect P).f α.f y
 /-- "αR⃗y", α the loose variable. -/
 def refV (P : Rl G a b) (y : Nat) : RF := memKV (A1 a) b (sect P).f y
+omit P0 in
 theorem ty_refV (hy : G y = some b) : TY G (rpush (cl (A1 a)) rnil) (refV P y) := ty_memKV (sect P).ty hy
+omit Px in
+omit P0 in
 theorem open_refV (g y : Nat) : rat g (refV P y) = MemK (A1 a) b (sect P).f (lett (A1 a) g) y := (open_memKV _ g y).trans (open_memVV (sect P).ty g y)
 /-- [R⃗ʻy] . h(R⃗ʻy), by **∗30·01** and ∗20·072. -/
 def RefD (P : Rl G a b) (y : Nat) (h : RF) : RF := IotaS id (A1 a) (refV P y) h
@@ -146,13 +150,15 @@ def RefE (P : Rl G a b) (y : Nat) : RF := ES id (A1 a) (refV P y)
 variable [Ea : Cal G Ax (A1 a)] [Ex : Cal G Ax (Xs a b)]
 abbrev Lid (Ax : RF → Prop) [Pa : PrA (A1 a)] : Lawful G Ax id (A1 a) := lawful_id G Ax Pa.pa
 omit P0 Ex in
-theorem Lso [Ea : Cal G Ax (A1 a)] : Lawful G Ax (So a) (Xs a b) := cong_S1 Ea.rich Ea.cc Pa.pa Px.pa.2.1
+theorem Lso : Lawful G Ax (So a) (Xs a b) := cong_S1 Ea.rich Ea.cc Pa.pa Px.pa.2.1
 include hy
+omit P0 in
 /-- **∗21·3 . (∗32·01)**: αR⃗y .≡. α = x̂{p(x,y)}. -/
 theorem q1 [d : RdC Ax (sect P)] : Pr G Ax (isRef P α y ≡ᶠ α ≐ P.sec y hy) := by
   have k := g21_3 (Ax := Ax) (sect P).ty d.red α.ty hy
   have e : Cl0 (A1 a) α.f (rat y (sect P).f) = (α ≐ P.sec y hy) := sect_at _ _ _
   rwa [e] at k
+omit P0 in
 /-- The same for every α. -/
 theorem q1_all [d : RdC Ax (sect P)] : Pr G Ax (IsCS id (A1 a) (refV P y) (rat y P.f)) := by
   have t := q_isV (G := G) (law_id (A1 a)) (P.sec y hy).ty
@@ -246,6 +252,7 @@ variable [P0 : PrA (A2 a b)] [Pa : PrA (A1 a)] [Px : PrA (Xs a b)] [Ea : Cal G A
 abbrev inRef (P : Rl G a b) (y : Nat) : RF := xIn a (refV P y)
 omit Ea Ex in
 include hy in
+omit P0 in
 theorem ty_inRef : TY G (pushN (A1 a) rnil) (inRef P y) := ty_xIn (ty_refV P hy)
 include hy
 /-- x ∈ R⃗ʻy .≡. xRy [∗32·13 . ∗20·33], for every x. -/
@@ -266,16 +273,12 @@ omit Ex Px in
 theorem at_y {p : RF} (h : TY G (pushN (A2 a b) rnil) p) : TY G (pushN (A1 a) rnil) (rat y p) ∧ Pr G Ax (allN (A2 a b) p ⊃ᶠ allN (A1 a) (rat y p)) := by
   have t : TY G (rpush a rnil) (rat y p) := qtyped_apply (open_maps hy) h
   exact ⟨t, genC Ea.rich P0.pa.1 ⟨P0.pa.1, P0.pa.2.1, h⟩ t fun x hx => by show Pr G Ax (.imp _ (rat x (rat y p))); rw [open_swap]; exact at_two (Ax := Ax) Ea.cc P0.pa.1 P0.pa.2.1 h hx hy⟩
+omit Px Ex in
 theorem at_yf {p : RF} (h : TY G (pushN (A2 a b) rnil) p ∧ Pr G Ax (allN (A2 a b) p)) : TY G (pushN (A1 a) rnil) (rat y p) ∧ Pr G Ax (allN (A1 a) (rat y p)) :=
   ⟨(at_y (Ax := Ax) hy h.1).1, .mp h.2 (at_y hy h.1).2⟩
-/-- R ⋐ S .⊃. R⃗ʻy ⊂ S⃗ʻy, p. 258. -/
-theorem q19 [RdC Ax (sect P)] [Sec1 Ax P] [RdC Ax (sect Q)] [Sec1 Ax Q] : Pr G Ax (allN (A2 a b) (P.f ⊃ᶠ Q.f) ⊃ᶠ allN (A1 a) (inRef P y ⊃ᶠ inRef Q y)) := by
-  have t1 := ty_inRef P hy; have t2 := ty_inRef Q hy
-  have s1 := (P.sec y hy).ty; have s2 := (Q.sec y hy).ty
-  have p1 := P.ty; have p2 := Q.ty
-  have k0 := (at_y (Ax := Ax) hy (p := P.f ⊃ᶠ Q.f) ⟨p1, p2⟩).2
-  have k1 : Pr G Ax (allN (A1 a) (rat y P.f ⊃ᶠ rat y Q.f) ⊃ᶠ allN (A1 a) (inRef P y ⊃ᶠ inRef Q y)) := lnI (fc (q18 P hy) (fc (q18 Q hy) f0)) (p := rat y P.f ⊃ᶠ rat y Q.f) (q := inRef P y ⊃ᶠ inRef Q y) ⟨s1, s2⟩ ⟨t1, t2⟩ (by tauto5) -- ∗32·18
-  exact s_impT Ea.cc k0 k1
+/-- xRy .⊃ₓ. xSy :⊃: R⃗ʻy ⊂ S⃗ʻy, p. 258: ∗32·18 under the quantifier. -/
+theorem q19 [RdC Ax (sect P)] [Sec1 Ax P] [RdC Ax (sect Q)] [Sec1 Ax Q] : Pr G Ax (allN (A1 a) (rat y P.f ⊃ᶠ rat y Q.f) ⊃ᶠ allN (A1 a) (inRef P y ⊃ᶠ inRef Q y)) :=
+  lnI (fc (q18 P hy) (fc (q18 Q hy) f0)) (p := rat y P.f ⊃ᶠ rat y Q.f) (q := inRef P y ⊃ᶠ inRef Q y) ⟨(P.sec y hy).ty, (Q.sec y hy).ty⟩ ⟨ty_inRef P hy, ty_inRef Q hy⟩ (by tauto5)
 end One
 
 /-! ### R⃗ = S⃗ -/
@@ -285,6 +288,8 @@ variable [P0 : PrA (A2 a b)] [Pa : PrA (A1 a)] [Px : PrA (Xs a b)] [Ea : Cal G A
 def eqRef (K L : Rl G (cl (A1 a)) b) : RF := EqS (So a) (Xs a b) K.f L.f
 omit P0 in
 theorem ok_eqRef (K L : Rl G (cl (A1 a)) b) : OK G (eqRef K L) := q_EqS (B := rnil) (law_S1 Pa.pa b) Px.pa K.ty L.ty
+omit Px in
+omit P0 in
 theorem ty_So : TY G (pushN (Xs a b) rnil) (So a (sect P).f) := (law_S1 (as := A1 a) Pa.pa b).ty (sect P).ty
 /-- x̂(xRy) = x̂(xSy), as a function of y. -/
 def eqSec (P Q : Rl G a b) : RF := EqS id (A1 a) (exch P.f) (exch Q.f)
@@ -299,6 +304,7 @@ theorem open_eqSec (y : Nat) : rat y (eqSec P Q) = EqS id (A1 a) (rat y P.f) (ra
   show rapply _ (EqS _ _ _ _) = _
   rw [apply_EqS (law_id _), exch_at, exch_at]
 omit Px Ea Ex in
+omit P0 in
 theorem ty_eqSec : TY G (rpush b rnil) (eqSec P Q) := q_EqS (law_id _) Pa.pa (cs := A1 a) (B := rpush b rnil) (q_swap P.ty) (q_swap Q.ty)
 /-- **∗32·14** and ·15, p. 257, line by line, up to the last. -/
 theorem q14 [RdC Ax (sect P)] [RdC Ax (sect Q)] [s : Sec1 Ax P] [s' : Sec1 Ax Q] : Pr G Ax (eqRef (sect P) (sect Q) ≡ᶠ allN (A2 a b) (P.f ≡ᶠ Q.f)) := by
@@ -358,6 +364,7 @@ class Sg11 [PrA (A2 a b)] [PrA (A2 c d)] (W : Arr G Ax a b c d) : Prop where
 
 section Ext
 variable [P0 : PrA (A2 a b)] [Pa : PrA (A1 a)] [Px : PrA (Xs a b)] [Ea : Cal G Ax (A1 a)] (P Q : Rl G a b)
+omit Px in
 /-- xPy .≡ₓ,ᵧ. xQy :⊃: α = x̂(xPy) .≡_{α,y}. α = x̂(xQy). No axiom of reducibility is used. -/
 theorem sect_ext : Pr G Ax (.imp (allN (A2 a b) (P.f ≡ᶠ Q.f)) (CoS (So a) (Xs a b) (sect P).f (sect Q).f)) := by
   have pa : Predicative a := P0.pa.1; have pb : Predicative b := P0.pa.2.1; have pc := cl_pred Pa.pa
@@ -384,6 +391,7 @@ theorem open_sgV (g : Nat) : rat g (sgV W R) = MemK2 (So a) (Xs a b) (A2 c d) (S
   show rapply _ (ClS _ _ _ _) = _
   rw [apply_ClS (law_S2 (LS a b) Px.pa Pc.pa), lN_fix (SG W).ty _ (fun _ => rfl), apply_ClS (LS a b), apply_lN, open_cv, apply_Cl0, apply_lN, apply_lN, open_lN]
   rfl
+omit Px in
 /-- "A = R⃗", A a name and R the loose variable. -/
 theorem open_sgF (g : Nat) : rapply (under (openA (free g))) (sgF a b W.p) = ClS (So a) (Xs a b) (sectF a W.p) (identT (cl (Xs a b)) (free g) (bound 0)) := by
   show rapply _ (ClS _ _ _ _) = _
@@ -393,6 +401,7 @@ theorem open_sgF (g : Nat) : rapply (under (openA (free g))) (sgF a b W.p) = ClS
     rw [apply_sectF]
     exact congrArg (sectF a) (q_fix (fun _ => rfl) (fun j c e => by match j, e with | 0, _ => rfl | 1, _ => rfl | 2, _ => rfl | _+3, e => cases e) W.ty)
   rw [e, r_ident]; rfl
+omit Px in
 theorem open_sgF2 {h : Nat} (hh : G h = some (cl (A2 c d))) (g : Nat) :
     rat h (ClS (So a) (Xs a b) (sectF a W.p) (identT (cl (Xs a b)) (free g) (bound 0))) = ClS (So a) (Xs a b) (sect (W.obj (Kls.var (A2 c d) h hh))).f (identT (cl (Xs a b)) (free g) (bound 0)) := by
   show rapply _ (ClS _ _ _ _) = _
@@ -483,6 +492,7 @@ theorem open3 (K g y : Nat) (p : RF) : rat K (rat2 g y p) = rat2 g y (rapply (un
 variable [Pa : PrA (A1 a)] [Px : PrA (Xs a b)] (hu : TY G (rpush (cl (Xs a b)) rnil) u) (hw : TY G (rpush (cl (Xs a b)) rnil) w)
 /-- αKy, α and y names, K the loose variable. -/
 abbrev relK (a b : RTy) (g y : Nat) : RF := rat2 g y (memVV (A1 a) b (cv (Xs a b)))
+omit Px in
 theorem open_relK {K : Nat} (hK : G K = some (cl (Xs a b))) (g y : Nat) : rat K (relK a b g y) = MemK (A1 a) b (lett (Xs a b) K) (lett (A1 a) g) y := by
   rw [open3, apply_memVV]
   have e : rapply (undN 2 (openA (free K))) (cv (Xs a b)) = lett (Xs a b) K := open_cv (Xs a b) K
@@ -557,9 +567,11 @@ def sgY (W : Arr G Ax a b c d) (R : Rl G c d) (y : Nat) : RF := rat y (xDD a b (
 def SgY (W : Arr G Ax a b c d) (R : Rl G c d) (y : Nat) (h : RF) : RF := IotaS id (A1 a) (sgY W R y) h
 variable {y : Nat} (hy : G y = some b)
 include hy in
+omit Ea Ex Ec w Py Ey in
 theorem ty_sgY : TY G (rpush (cl (A1 a)) rnil) (sgY W R y) := qtyped_apply (open_maps hy) (ty_xDD (ty_sgV W R))
 variable [r : RdC Ax R] [t : RdC Ax (sect (W.obj R))] [s : Sec1 Ax (W.obj R)]
 include hy in
+omit s in
 theorem sgY_all : Pr G Ax (IsCS id (A1 a) (sgY W R y) (rat y (W.obj R).f)) := by
   refine gen0 Ea.rich (cl_pred Pa.pa) (u := .iff (sgY W R y) (isV id (A1 a) (rat y (W.obj R).f))) fun g hg => ?_
   show Pr G Ax (.iff (rat g (rat y (xDD a b (sgV W R)))) (rat g (isV id (A1 a) (rat y (W.obj R).f))))
@@ -586,8 +598,9 @@ variable [Ea : Cal G Ax (A1 a)] [Ex : Cal G Ax (Xs a b)] [Pc : PrA (A2 c d)] (W 
   [r : RdC Ax T] [t : RdC Ax (sect (W.obj T))] [s : Sec1 Ax (W.obj T)] [s1 : Sec1 Ax P] [s2 : Sec1 Ax Q] [t1 : RdC Ax (sect P)] [t2 : RdC Ax (sect Q)]
 omit Px Ex Q in
 include hy in
+omit t1 in
 /-- ∗20·3 at x̂(xRy). -/
-theorem sec_3 [s1 : Sec1 Ax P] : TY G (pushN (A1 a) rnil) (∊(P.sec y hy) ≡ᶠ rat y P.f) ∧ Pr G Ax (allN (A1 a) (∊(P.sec y hy) ≡ᶠ rat y P.f)) :=
+theorem sec_3 : TY G (pushN (A1 a) rnil) (∊(P.sec y hy) ≡ᶠ rat y P.f) ∧ Pr G Ax (allN (A1 a) (∊(P.sec y hy) ≡ᶠ rat y P.f)) :=
   haveI := s1.at_ y hy
   fI (tyM (P.sec y hy)) (P.sec y hy).ty (k20_3 (P.sec y hy))
 include hy in
@@ -641,7 +654,7 @@ variable [P0 : PrA (A2 a b)] [Pa : PrA (A1 a)] [Px : PrA (Xs a b)] [Ea : Cal G A
 /-- "R⃗ʻy = S⃗ʻy", each description with the scope of the whole. -/
 def RefEq (P Q : Rl G a b) (y : Nat) : RF := IotaEq id (A1 a) (refV P y) (refV Q y)
 omit P0 Pa Px Ea Ex d1 d2 s1 s2 in
-theorem ok_RefEq [P0 : PrA (A2 a b)] [Pa : PrA (A1 a)] [Px : PrA (Xs a b)] (hy : G y = some b) : OK G (RefEq P Q y) := ok_IotaEq (law_id _) (ty_refV P hy) (ty_refV Q hy)
+theorem ok_RefEq [PrA (A2 a b)] [Pa : PrA (A1 a)] [Px : PrA (Xs a b)] (hy : G y = some b) : OK G (RefEq P Q y) := ok_IotaEq (law_id _) (ty_refV P hy) (ty_refV Q hy)
 include hy
 /-- **∗20·43** at R⃗ʻy and S⃗ʻy, by ∗20·57: R⃗ʻy = S⃗ʻy .≡: x ∈ R⃗ʻy .≡ₓ. x ∈ S⃗ʻy. -/
 theorem ref_43 : Pr G Ax (RefEq P Q y ≡ᶠ allN (A1 a) (inRef P y ≡ᶠ inRef Q y)) := by
@@ -755,7 +768,7 @@ instance [PrA (A2 a b)] [PrA (A1 a)] [K : Arr11 G Ax a b] (P : Rl G a b) [RdC Ax
 /-- "xRy" has its predicative equivalent whatever R is (`Cal.hat`): ∗12·11 at the letter R is not used. -/
 instance rdHat [PrA (A2 a b)] [E : Cal G Ax (A2 a b)] (R : Rl G a b) : RdC Ax R.hat := ⟨E.hat R⟩
 instance [PrA (A2 a b)] [E : Cal G Ax (A2 a b)] (R : Rl G a b) : RdC Ax ((wR (Ax := Ax)).obj R) := rdHat R
-instance [PrA (A2 a b)] [PrA (A2 b a)] [E : Cal G Ax (A2 a b)] [Conv11 G Ax a b] (R : Rl G a b) : RdC Ax ((wL (Ax := Ax)).obj R) := (inferInstance : RdC Ax R.cnv)
+instance [PrA (A2 a b)] [PrA (A2 b a)] [Cal G Ax (A2 a b)] [Conv11 G Ax a b] (R : Rl G a b) : RdC Ax ((wL (Ax := Ax)).obj R) := (inferInstance : RdC Ax R.cnv)
 
 /-- αR⃗y; βR⃖x. -/
 abbrev ofR [PrA (A2 a b)] [PrA (A1 a)] (R : Rl G a b) (α : Kls G (A1 a)) (y : Nat) : RF := isRef R.hat α y
@@ -767,58 +780,68 @@ abbrev RlD [PrA (A2 a b)] [PrA (A2 b a)] [PrA (A1 b)] (R : Rl G a b) (x : Nat) (
 abbrev isK (K : Kls G as) : RF := isV id as K.f
 abbrev kIs (K : Kls G as) : RF := visV id as K.f
 
-/-- ∗11·2 for one-sided implication: xRy .⊃ₓ,ᵧ. xSy gives it for (y,x). -/
-theorem conv_imp [P0 : PrA (A2 a b)] [E0 : Cal G Ax (A2 a b)] {p : RF} (t : TY G (pushN (A2 a b) rnil) p) : Pr G Ax (allN (A2 a b) p ⊃ᶠ allN (A2 b a) (exch p)) :=
-  s_iff1 E0.cc (c11_2 t)
+/-- What holds of every x and y holds of every y, x being given: ∗10·1, with no exchange of quantifiers. -/
+theorem at_fst [P0 : PrA (A2 a b)] {p : RF} (t : TY G (pushN (A2 a b) rnil) p) {x : Nat} (hx : G x = some a) : Pr G Ax (allN (A2 a b) p ⊃ᶠ allN (A1 b) (rat x (exch p))) := by
+  have i := QTrace.inst (Ax := Ax) hx (u := .all b p) ⟨P0.pa.2.1, t⟩ P0.pa.1
+  have e : rapply (under (openA (free x))) p = rat x (exch p) := by
+    have h := exch_at (a := a) (exch p) x
+    rw [exch2] at h; exact h
+  rw [← e]; exact i
 
 section Referents
 variable [P0 : PrA (A2 a b)] [Pa : PrA (A1 a)] [Px : PrA (Xs a b)] [E0 : Cal G Ax (A2 a b)] [Ea : Cal G Ax (A1 a)] [Ex : Cal G Ax (Xs a b)] [K : Arr11 G Ax a b]
   (R S : Rl G a b) (α : Kls G (A1 a)) {x y : Nat} (hx : G x = some a) (hy : G y = some b)
 /-- **∗32·1**: αR⃗y .≡. α = x̂(xRy) [∗21·3 . (∗32·01)]. -/
 theorem p32_1 : Pr G Ax (ofR R α y ≡ᶠ α ≐ R.hat.sec y hy) := q1 R.hat α hy
-/-- **∗32·11**: x̂(xRy) = R⃗ʻy [∗32·1 . ∗30·3]. -/
+/-- **∗32·11**: x̂(xRy) = R⃗ʻy [∗32·1 . ∗30·3]; uncited: a change of scope by ∗12·1, x̂(xRy) being put for the letter x of ∗30·3. -/
 theorem p32_11 : Pr G Ax (RrD R y (kIs (R.hat.sec y hy))) := q11 R.hat hy
 include hy in
 /-- **∗32·12**: E! R⃗ʻy [∗32·11 . ∗14·21]. -/
 theorem p32_12 : Pr G Ax (RefE R.hat y) := q12 R.hat hy
 /-- **∗32·13**: R⃗ʻy = x̂(xRy) [∗32·11 . ∗20·59]. -/
 theorem p32_13 : Pr G Ax (RrD R y (isK (R.hat.sec y hy))) := q13 R.hat hy
-/-- **∗32·132**: αR⃗y .≡. α = R⃗ʻy .≡. α = x̂(xRy) [∗32·1·13 . ∗20·57]. -/
+/-- **∗32·132**: αR⃗y .≡. α = R⃗ʻy .≡. α = x̂(xRy) [∗32·1·13 . ∗20·57]; uncited: ∗20·59, since ∗20·57 has the class first. -/
 theorem p32_132 [RdC Ax α] : Pr G Ax ((ofR R α y ≡ᶠ RrD R y (kIs α)) ⋏ (RrD R y (kIs α) ≡ᶠ α ≐ R.hat.sec y hy)) := q132 R.hat α hy
 /-- **∗32·14**: R⃗ = S⃗ .≡. R = S. -/
 theorem p32_14 [RdC Ax R] [RdC Ax S] : Pr G Ax (eqRef R.arr S.arr ≡ᶠ R ≐ S) := iff_syll Ea.cc (q14 R.hat S.hat) (iff_comm' Ea.cc ((wR (Ax := Ax)).iff R S)) -- the last line is ∗21·43
 include hx hy in
-/-- **∗32·18**: x ∈ R⃗ʻy .≡. xRy [∗32·13 . ∗20·33]. -/
+/-- **∗32·18**: x ∈ R⃗ʻy .≡. xRy [∗32·13 . ∗20·33]; left out by the notice of p. 257: ∗20·57; uncited: ∗20·59. -/
 theorem p32_18 : Pr G Ax (RrD R y (inAt a x) ≡ᶠ rat2 x y ∊R) := q18_at R.hat hy hx
 include hy in
-/-- **∗32·4** -/
+/-- **∗32·4** [∗30·21 . ∗32·18]. -/
 theorem p32_4 (sy : HSymm G Ax a) (sR : HSubs G Ax a (R.yat y)) : Pr G Ax (elim (EDs R y) ≡ᶠ .conj (.ex a (inRef R.hat y)) (uniq a (inRef R.hat y))) := g4 R hy sy sR
 include hy in
-/-- **∗32·41** -/
+/-- **∗32·41**, p. 259 (`g41`). -/
 theorem p32_41 (sy : HSymm G Ax a) : Pr G Ax (elim (EDs S y) ⊃ᶠ (RefEq R.hat S.hat y ≡ᶠ elim (DD R y S y))) := g41 R S hy sy
 include hy in
-/-- **∗32·42** -/
+/-- **∗32·42** [∗30·34 . ∗32·18]; left out: ∗20·43 (p. 221) and ∗20·57 (p. 257), but the identity ∗32·13 is not cited either. -/
 theorem p32_42 : Pr G Ax (RefEq R.hat S.hat y ⊃ᶠ (elim (EDs R y) ≡ᶠ elim (EDs S y))) := g42 R S hy
 end Referents
 
 section Relata
 variable [P0 : PrA (A2 a b)] [P1 : PrA (A2 b a)] [Pb : PrA (A1 b)] [Pz : PrA (Xs b a)] [E0 : Cal G Ax (A2 a b)] [Eb : Cal G Ax (A1 b)] [Ez : Cal G Ax (Xs b a)] [C : Conv11 G Ax a b] [K' : Arr11 G Ax b a]
   (R S : Rl G a b) (β : Kls G (A1 b)) {x y : Nat} (hx : G x = some a) (hy : G y = some b)
+omit E0 in
 /-- **∗32·101**: βR⃖x .≡. β = ŷ(xRy) [∗21·3 . (∗32·02)]. -/
 theorem p32_101 : Pr G Ax (ofL R β x ≡ᶠ β ≐ R.cnv.sec x hx) := q1 R.cnv β hx
-/-- **∗32·111**: ŷ(xRy) = R⃖ʻx [∗32·101 . ∗30·3]. -/
+omit E0 in
+/-- **∗32·111**: ŷ(xRy) = R⃖ʻx [∗32·101 . ∗30·3]; uncited: the change of scope, as at ·11. -/
 theorem p32_111 : Pr G Ax (RlD R x (kIs (R.cnv.sec x hx))) := q11 R.cnv hx
 include hx in
+omit E0 in
 /-- **∗32·121**: E! R⃖ʻx [∗32·111 . ∗14·21]. -/
 theorem p32_121 : Pr G Ax (RefE R.cnv x) := q12 R.cnv hx
+omit E0 in
 /-- **∗32·131**: R⃖ʻx = ŷ(xRy) [∗32·111 . ∗20·59]. -/
 theorem p32_131 : Pr G Ax (RlD R x (isK (R.cnv.sec x hx))) := q13 R.cnv hx
-/-- **∗32·133**: βR⃖x .≡. β = R⃖ʻx .≡. β = ŷ(xRy) [∗32·101·131 . ∗20·57]. -/
+omit E0 in
+/-- **∗32·133**: βR⃖x .≡. β = R⃖ʻx .≡. β = ŷ(xRy) [∗32·101·131 . ∗20·57]; uncited: ∗20·59, as at ·132. -/
 theorem p32_133 [RdC Ax β] : Pr G Ax ((ofL R β x ≡ᶠ RlD R x (kIs β)) ⋏ (RlD R x (kIs β) ≡ᶠ β ≐ R.cnv.sec x hx)) := q132 R.cnv β hx
 /-- **∗32·15**: R⃖ = S⃖ .≡. R = S ["Similar proof"]. -/
 theorem p32_15 [RdC Ax R] [RdC Ax S] : Pr G Ax (eqRef R.arl S.arl ≡ᶠ R ≐ S) := iff_syll Eb.cc (q14 R.cnv S.cnv) (iff_comm' Eb.cc ((wL (Ax := Ax)).iff R S))
 include hx hy in
-/-- **∗32·181**: y ∈ R⃖ʻx .≡. xRy [∗32·131 . ∗20·33]. -/
+omit E0 in
+/-- **∗32·181**: y ∈ R⃖ʻx .≡. xRy [∗32·131 . ∗20·33]; as at ·18. -/
 theorem p32_181 : Pr G Ax (RlD R x (inAt b y) ≡ᶠ rat2 x y ∊R) := by
   have k := q18_at (Ax := Ax) R.cnv hx hy
   have e : rat2 y x R.cnv.f = rat2 x y ∊R := cv_at R y x
@@ -837,9 +860,9 @@ theorem p32_182 : Pr G Ax (RrD R y (inAt a x) ≡ᶠ RlD R x (inAt b y)) := iff_
 include hx hy in
 /-- **∗32·19**: R ⋐ S .⊃. R⃗ʻy ⊂ S⃗ʻy . R⃖ʻx ⊂ S⃖ʻx, p. 258, line by line. -/
 theorem p32_19 : Pr G Ax (R ⋐ S ⊃ᶠ allN (A1 a) (inRef R.hat y ⊃ᶠ inRef S.hat y) ⋏ allN (A1 b) (inRef R.cnv x ⊃ᶠ inRef S.cnv x)) := by
-  have l1 : Pr G Ax (R ⋐ S ⊃ᶠ allN (A1 a) (inRef R.hat y ⊃ᶠ inRef S.hat y)) := q19 R.hat S.hat hy -- (1)
-  have k : Pr G Ax (R ⋐ S ⊃ᶠ allN (A2 b a) (R.cnv.f ⊃ᶠ S.cnv.f)) := conv_imp (p := ∊R ⊃ᶠ ∊S) (by oks)
-  have l2 : Pr G Ax (R ⋐ S ⊃ᶠ allN (A1 b) (inRef R.cnv x ⊃ᶠ inRef S.cnv x)) := s_impT Ea.cc k (q19 R.cnv S.cnv hx) -- (2)
+  have t : TY G (pushN (A2 a b) rnil) (∊R ⊃ᶠ ∊S) := by oks
+  have l1 : Pr G Ax (R ⋐ S ⊃ᶠ allN (A1 a) (inRef R.hat y ⊃ᶠ inRef S.hat y)) := s_impT Ea.cc (at_y (Ax := Ax) hy t).2 (q19 R.hat S.hat hy) -- (1)
+  have l2 : Pr G Ax (R ⋐ S ⊃ᶠ allN (A1 b) (inRef R.cnv x ⊃ᶠ inRef S.cnv x)) := s_impT Ea.cc (at_fst t hx) (q19 R.cnv S.cnv hx) -- (2)
   exact lin1 Ea.cc l1 fun _ => lin1 Ea.cc l2 fun _ => lin0 (by sig) (by prop)
 end Both2
 
@@ -848,18 +871,19 @@ variable [P0 : PrA (A2 a b)] [Pa : PrA (A1 a)] [Px : PrA (Xs a b)] [Py : PrA (Ys
   [K : Arr11 G Ax a b] [w : Sg11 (wR (G := G) (Ax := Ax) (a := a) (b := b))] (A : Rl G (cl (A1 a)) b) (R S : Rl G a b) [r : RdC Ax R] {y : Nat} (hy : G y = some b)
 /-- sg, for relations of the types a and b. -/
 abbrev sgW (G : RCtx) (Ax : RF → Prop) (a b : RTy) [PrA (A2 a b)] [Cal G Ax (A2 a b)] : Arr G Ax a b a b := wR
-/-- **∗32·2**: A sg R .≡. A = R⃗ [∗21·3 . (∗32·03)]. -/
+omit K in
+/-- **∗32·2**: A sg R .≡. A = R⃗ [∗21·3 . (∗32·03)]; uncited: the scope of R (`sg_scope`), by ∗12·11. -/
 theorem p32_2 : Pr G Ax (isSg (sgW G Ax a b) A R ≡ᶠ eqRef A R.arr) := g2 _ A R
-/-- **∗32·21**: R⃗ = sgʻR [∗32·2 . ∗30·3]. -/
+/-- **∗32·21**: R⃗ = sgʻR [∗32·2 . ∗30·3]; uncited: a change of scope by ∗12·11, as at ·11. -/
 theorem p32_21 : Pr G Ax (SgD (sgW G Ax a b) R (visV (So a) (Xs a b) R.arr.f)) := g21 _ R
 /-- **∗32·22**: E! sgʻR [∗32·21 . ∗14·21]. -/
 theorem p32_22 : Pr G Ax (SgE (sgW G Ax a b) R) := g22 _ R
 /-- **∗32·23**: sgʻR = R⃗ [∗32·21 . ∗21·2·57]. -/
 theorem p32_23 : Pr G Ax (SgD (sgW G Ax a b) R (isV (So a) (Xs a b) R.arr.f)) := g23 _ R
-/-- **∗32·25**: A sg R .≡. A = sgʻR [∗30·4 . ∗32·22]. -/
+/-- **∗32·25**: A sg R .≡. A = sgʻR [∗30·4 . ∗32·22]; uncited: the scope of A, by ∗12·11, if A is any relation. -/
 theorem p32_25 [RdC Ax A] : Pr G Ax (isSg (sgW G Ax a b) A R ≡ᶠ SgD (sgW G Ax a b) R (visV (So a) (Xs a b) A.f)) := g25 _ A R
 omit r in
-/-- **∗32·3**: {sgʻ(R ∩̇ S)}ʻy = R⃗ʻy ∩ S⃗ʻy. -/
+/-- **∗32·3**: {sgʻ(R ∩̇ S)}ʻy = R⃗ʻy ∩ S⃗ʻy, p. 259, line by line (`g3`); uncited: ∗21·57 at sgʻ(R ∩̇ S), and ∗20·15. -/
 theorem p32_3 : Pr G Ax (SgY (sgW G Ax a b) (R ∩ᶜ S) y (isK (capY R.hat S.hat hy))) := haveI : RdC Ax (R ∩ᶜ S) := ⟨E0.cap R S⟩; g3 R.hat S.hat hy (sgW G Ax a b) (R ∩ᶜ S) (fcap R S) -- ∗23·33
 omit r in
 /-- **∗32·32**: {sgʻ(R ⊍ S)}ʻy = R⃗ʻy ∪ S⃗ʻy. -/
@@ -874,15 +898,16 @@ variable [P0 : PrA (A2 a b)] [P1 : PrA (A2 b a)] [Pb : PrA (A1 b)] [Pz : PrA (Xs
   [Ew : Cal G Ax (Ys b a a b)] [C : Conv11 G Ax a b] [K' : Arr11 G Ax b a] [w' : Sg11 (wL (G := G) (Ax := Ax) (a := a) (b := b))] (B : Rl G (cl (A1 b)) a) (R S : Rl G a b) [r : RdC Ax R] {x : Nat} (hx : G x = some a)
 /-- gs, for relations of the types a and b. -/
 abbrev gsW (G : RCtx) (Ax : RF → Prop) (a b : RTy) [PrA (A2 a b)] [PrA (A2 b a)] [Cal G Ax (A2 a b)] : Arr G Ax b a a b := wL
-/-- **∗32·201**: A gs R .≡. A = R⃖ [∗21·3 . (∗32·04)]. -/
+omit C K' in
+/-- **∗32·201**: A gs R .≡. A = R⃖ [∗21·3 . (∗32·04)]; uncited: the scope of R. -/
 theorem p32_201 : Pr G Ax (isSg (gsW G Ax a b) B R ≡ᶠ eqRef B R.arl) := g2 _ B R
-/-- **∗32·211**: R⃖ = gsʻR [∗32·201 . ∗30·3]. -/
+/-- **∗32·211**: R⃖ = gsʻR [∗32·201 . ∗30·3]; uncited: the same. -/
 theorem p32_211 : Pr G Ax (SgD (gsW G Ax a b) R (visV (So b) (Xs b a) R.arl.f)) := g21 _ R
 /-- **∗32·221**: E! gsʻR [∗32·211 . ∗14·21]. -/
 theorem p32_221 : Pr G Ax (SgE (gsW G Ax a b) R) := g22 _ R
 /-- **∗32·231**: gsʻR = R⃖ [∗32·211 . ∗21·2·57]. -/
 theorem p32_231 : Pr G Ax (SgD (gsW G Ax a b) R (isV (So b) (Xs b a) R.arl.f)) := g23 _ R
-/-- **∗32·251**: A gs R .≡. A = gsʻR [∗30·4 . ∗32·221]. -/
+/-- **∗32·251**: A gs R .≡. A = gsʻR [∗30·4 . ∗32·221]; uncited: the same. -/
 theorem p32_251 [RdC Ax B] : Pr G Ax (isSg (gsW G Ax a b) B R ≡ᶠ SgD (gsW G Ax a b) R (visV (So b) (Xs b a) B.f)) := g25 _ B R
 omit r in
 /-- **∗32·31**: {gsʻ(R ∩̇ S)}ʻx = R⃖ʻx ∩ S⃖ʻx. -/
@@ -897,7 +922,7 @@ end Gs
 
 section Cnv
 variable [P0 : PrA (A2 a b)] [P1 : PrA (A2 b a)] [E0 : Cal G Ax (A2 a b)] [E1 : Cal G Ax (A2 b a)] [C : Conv11 G Ax a b] (R : Rl G a b) [r : RdC Ax R]
-/-- **∗32·24**: sgʻR̆ = gsʻR, p. 258, line by line. -/
+/-- **∗32·24**: sgʻR̆ = gsʻR, p. 258, line by line (`g24`); uncited: ∗21·57 where sgʻR̆ and gsʻR stand for relations, and ∗20·25 after ∗20·15. -/
 theorem p32_24 [Pb : PrA (A1 b)] [Pz : PrA (Xs b a)] [Py : PrA (Ys b a b a)] [Pw : PrA (Ys b a a b)] [Eb : Cal G Ax (A1 b)] [Ez : Cal G Ax (Xs b a)] [Ey : Cal G Ax (Ys b a b a)] [Ew : Cal G Ax (Ys b a a b)]
     [K' : Arr11 G Ax b a] [Sg11 (sgW G Ax b a)] [Sg11 (gsW G Ax a b)] : Pr G Ax (SgEq (sgW G Ax b a) R.cnv (gsW G Ax a b) R) :=
   g24 _ R.cnv _ R (f31_11 R).2
@@ -915,15 +940,19 @@ end Cnv
 /-! ### The definitions, written out -/
 section Defs
 variable [P0 : PrA (A2 a b)] [P1 : PrA (A2 b a)] [Pa : PrA (A1 a)] [Pb : PrA (A1 b)]
+omit P1 Pb in
 /-- **∗32·01**: R⃗ = α̂ŷ{α = x̂(xRy)}. In "α = x̂(xRy)" α is determined by the function that is the loose variable 1, y is the variable 0; within "=" x comes before y and is the variable 0. -/
 theorem star32_01 (R : Rl G a b) : R.arr.f = Cl0 (A1 a) (rapply rotA ∊R) (identT (cl (A1 a)) (bound 2) (bound 0)) := rfl
+omit Pa in
 /-- **∗32·02**: R⃖ = β̂x̂{β = ŷ(xRy)}. -/
 theorem star32_02 (R : Rl G a b) : R.arl.f = Cl0 (A1 b) (rapply rotA (exch ∊R)) (identT (cl (A1 b)) (bound 2) (bound 0)) := rfl
+omit P1 Pb in
 /-- **∗32·03**: sg = ÂR̂(A = R⃗); and what "A = R⃗" is at names: A = R⃗ by ∗21·08. -/
 theorem star32_03 [Px : PrA (Xs a b)] [E0 : Cal G Ax (A2 a b)] {g h : Nat} (hh : G h = some (cl (A2 a b))) :
     rat2 g h (SG (sgW G Ax a b)).f = ClS (So a) (Xs a b) (Kls.arr (Kls.var (A2 a b) h hh)).f (identT (cl (Xs a b)) (free g) (bound 0)) := by
   show rat h (rapply (under (openA (free g))) (sgF a b _)) = _
   rw [open_sgF, open_sgF2 _ hh]; rfl
+omit Pa in
 /-- **∗32·04**: gs = ÂR̂(A = R⃖). -/
 theorem star32_04 [Pz : PrA (Xs b a)] [E0 : Cal G Ax (A2 a b)] {g h : Nat} (hh : G h = some (cl (A2 a b))) :
     rat2 g h (SG (gsW G Ax a b)).f = ClS (So b) (Xs b a) (Kls.arl (Kls.var (A2 a b) h hh)).f (identT (cl (Xs b a)) (free g) (bound 0)) := by
@@ -1011,7 +1040,7 @@ end M3
 #print axioms M3.g4
 #print axioms M3.g42
 #print axioms M3.g41
-#print axioms M3.conv_imp
+#print axioms M3.at_fst
 #print axioms M3.p32_1
 #print axioms M3.p32_11
 #print axioms M3.p32_12
