@@ -243,7 +243,7 @@ PM name the numbers for relations only. Those for classes are ours, as the like 
 
 - **Conditions.** The equivalence is the last line before "Prop". Its sides are the sides of the equation, in the same order. x and y are real variables, different from each other, and occur neither in the hypothesis nor in what is equated. The hypothesis and its scope do not change: "p .⊃. xRy :≡: xSy" is another formula and does not count. The types are right.
 - **Not covered:** an implication one way, an inclusion, an equation turned round, extensionality in the middle of a proof, or any further step.
-- **Switched off.** The check in the dependency graph (`equality_ending`) still accepts malformed evidence: brackets that do not match, an empty side, a missing hypothesis (Codex's review of ∗31, §4.2). **Until it is corrected and Codex has reviewed it, no route may rely on p. 272,** and one that leaves out ∗21·43 there is not to be classed EXACT on the strength of this page. No route has reached ∗34 yet.
+- **Switched off.** The check of such endings in the dependency graph still accepts malformed evidence: brackets that do not match, an empty side, a missing hypothesis (Codex's review of ∗31, §4.2). **Until it is corrected and Codex has reviewed it, no route may rely on p. 272,** and one that leaves out ∗21·43 there is not to be classed EXACT on the strength of this page. No route has reached ∗34 yet.
 - ∗20·43 is covered by p. 221 as well, on its own terms (§4.5 (1)). One occurrence is recorded once.
 
 **Nothing changes in the classes given so far.** No route of ∗14 to ∗31 uses either notice.
