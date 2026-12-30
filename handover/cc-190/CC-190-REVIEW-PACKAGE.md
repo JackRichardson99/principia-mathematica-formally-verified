@@ -1,10 +1,10 @@
 # Review package for CC-171 to CC-190
 
-29 December 2026 · Claude (AI-assisted) · provisional, for review by Jack and Codex.
+29 and 30 December 2026 · Claude (AI-assisted) · provisional, for review by Jack and Codex.
 **Nothing here has been independently verified.** Every pull request below is an open draft. Nothing was merged or published, `main` was not touched, and no earlier finding was removed.
 The theorems are about calculi defined in Lean, not about PM itself.
 
-This is the sixth edition. It takes in Codex's reviews of the second edition (`e253e0e1`), of the third (`ab583db6`) and, together with ∗30, of the fourth (`52f7a181`) and the fifth (`7a7ff70a`). The findings of all four are in §6. The first edition is at `2262c5c7`. The questions of §7 keep their numbers.
+This is the seventh edition. It takes in Codex's reviews of the second edition (`e253e0e1`), of the third (`ab583db6`) and, together with ∗30, of the fourth (`52f7a181`) and the fifth (`7a7ff70a`), and what its review of ∗31 says about the material here. The findings are in §6. The first edition is at `2262c5c7`. The questions of §7 keep their numbers.
 
 This page can be read by itself. The earlier parts stay as they were written: `cc-170/CC-170-HANDOVER.md` for CC-146 to CC-170, and `cc-170-2/UPDATE.md` for the round after it. Where they differ from this page, this page is later.
 
@@ -53,13 +53,13 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 | #185 | `claude/historical-calculus-cc066` | `932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9` | was `5f04b2aa` | none; texts and comments only |
 | #220 | `claude/graph-review-decisions` | `a07f556c97d086a610937402981327d5e886c699` | #219 `02d57f88` | none |
 | #221 | `claude/prac-adopted-cc177` | `712434ce6881fb9857e06428dd14b47819405980` | #217 `5f7c0d7f` | 31 |
-| #222 | `claude/standard-decisions-cc172` | `5c5f77dace985ff67a0b1f42b593984c6a8712f2` | #216 `b9bb758a` | 11 |
+| #222 | `claude/standard-decisions-cc172` | `2ee7eaa3feb477ec873e4507ba76e02275bedfe8` | #216 `b9bb758a` | 11 |
 | #223 | `claude/star23-24-decisions-cc178` | `5a57990390dc6cd92a85d88170b1300958117874` | #218 `82052fb2` | 10 |
 | #224 | `claude/project-thread-sygs6p` | `ee3bb33cdbb2ac2485d9f9bad0d61bea8fd1ee60` | #223 | 112 |
 | #225 | `claude/page-review-cc186` | `b52f9008c870b6f672f569f06923c4642a8db4ba` | #191 `0a7ae8af` | none |
 | #226 | `claude/m2-trace-cal-cc189` | `c28a21d7998eee73a4b74bcdf0be04e2cd97ce92` | #221, with #209 `d6012248` joined to it | 46 |
 
-**The checkpoints #187 to #219 stand where `cc-170` §2 and `cc-170-2` §1 have them,** with #215 at `c45241aa` and #219 at `02d57f88`. #208 is at `63a14155`. Of the older ones only #184 and #185 have moved, in texts and comments. #220 and #222 to #224 have been continued since the edition before; their former heads are ancestors of the present ones.
+**The checkpoints #187 to #219 stand where `cc-170` §2 and `cc-170-2` §1 have them,** with #215 at `c45241aa` and #219 at `02d57f88`. #208 is at `63a14155`. Of the older ones only #184 and #185 have moved, in texts and comments. #220 and #222 to #224 have been continued since the first edition; their former heads are ancestors of the present ones. Since the sixth only #222 has moved, from `5c5f77da`, in texts and in two rows of `NOTICES.csv`. The graph of #220 still pins `5c5f77da`; no class table and no Lean file differs.
 
 - **Files.** 138 changes in 114 files, 45 of them new. #226 contains #221, so four files of #221 are counted there again (`StrengthLimits.lean` and three under `handover/cc-177/`), besides the shared lists. No statement, definition or proof in an existing Lean file under `Research/` is changed, but for one name: #226 calls `Near` in `CalculiCompare.lean` `NearCa`, since #217 has another `Near`. #184 and #185 change comments in `MatrixPredicativity.lean`, #223 one in `Star24Premisses.lean`, and #221 in its own `StrengthLimits.lean`.
 - **Theorems.** 210 new. None uses more than `propext`, `Classical.choice` and `Quot.sound`. No new trusted primitive.
@@ -194,6 +194,14 @@ The proof goes through validity and does not translate the derivations. In a str
 | 34 | the check of the condition of p. 272 dropped PM's dots, so that "p .⊃. xRy :≡: xSy" passed for "p .⊃: xRy .≡. xSy". It began at a number put just before ∗34·3 | the scope is read from the dots, and what they do not settle is refused. The hypothesis must be written out, to see that the argument letters are not in it. It begins at ∗34·3 inclusive. Still switched off (§7, 16) | #220 |
 | 35 | an audit that is not bound to a model could lose a pair of inherited fields unseen | from ∗30 on, and wherever an audit gives one substituted field, all four pairs are required | #220 |
 
+**Found by Codex with its review of ∗31,** so far as it touches what is here. It found no changed class and reproduced the figures. The corrections are in the graph with ∗31, draft PR #233, and not in #220, which stays as it was reviewed.
+
+| | Said before | Now | Where |
+|---|---|---|---|
+| 36 | the check of p. 272, as corrected in row 34, still took malformed lines: brackets of two kinds or in the wrong order, an empty bracket, an implication with nothing before it | such a line is refused, and the grammar that is accepted is stated. The audit must confirm that the line is PM's last, that the argument letters have the right types, and that they are not free in the hypothesis. Codex has not looked at this yet; still switched off | #233 |
+| 37 | the check of p. 257 could not tell an identity of relations from one of classes | the record must say that it is one of classes; a bare capital letter or Cnvʻ on a side is refused; the lemma must be a theorem that the Lean proof uses. Whether the lemma proves that identity is for the audit to see | #233 |
+| 38 | where two readings of "inherited" name different routes, nothing asked why | the difference must come from a route with a model. This matters only from ∗31 on: up to ∗30 no EXACT route goes back to ∗23 or ∗25 | #233 |
+
 The totals 114 and 137 of 193, 33 and 55 of 61, and 42 and 43 of 47 did not change.
 
 **Assumptions.** Four rules say what counts as authorized. Three are the decisions of §1: the reach of p. 221, definitions by proved equivalence, and analogues without a counterpart in ∗11 (T5, which makes the standard version 2.3). The fourth, that a correction by the authors does not lower a class (§4.7 of the standard), is the coordinator's and provisional; Codex's review supports it. No mathematical assumption was added to any earlier theorem.
@@ -217,7 +225,7 @@ Three things are kept apart. *Decided:* by the coordinator, which is a Claude se
 
 6. **∗20·81 and ∗20·631.** Codex's review: keep RECONSTRUCTED for ∗20·81 and PARTIAL for ∗20·631. The Lean proof of ∗20·81 carries out a counterpart of the argument from significance (`p20_81_type`, `p20_81_3`). In that of ∗20·631 the reasoning by ∗20·151 and ∗10·121 is not there at all.
 7. **#184 and #185.** Codex's review accepts the corrected text of #184 and recommends the same correction in three places of #185. Done on 29 December (`932faa5`). In its second look Codex accepts the correction there too, in all three places.
-8. **∗30.** Codex's second look supports a provisional start on six conditions: from PM's own demonstrations, with four separate records, and with p. 221 kept to its four propositions, among others. The coordinator has started it on 29 December in a draft of its own, under the authority that Jack delegated. Jack has not decided on it in his own words and can stop it. Nothing of ∗30 is in this package. From there on PM give their own demonstrations for relations, and no notice covers an omitted ∗23·33 ·34 ·35. On the notices of pp. 257 and 272 see 16.
+8. **∗30.** Codex's second look supports a provisional start on six conditions: from PM's own demonstrations, with four separate records, and with p. 221 kept to its four propositions, among others. The coordinator has started it on 29 December in a draft of its own, under the authority that Jack delegated. Jack has not decided on it in his own words and can stop it. Nothing of ∗30 is in this package, nor of ∗31, which the coordinator started in the same way after Codex's review of ∗30. From there on PM give their own demonstrations for relations, and no notice covers an omitted ∗23·33 ·34 ·35. On the notices of pp. 257 and 272 see 16.
 9. **`Own` and p. 135.** Codex's review does not endorse `Own` as an established rendering of the functions that PM allow at a repetition. It is kept as an experiment, for comparison. How many repetitions the text says are enough is one thing, and the least number that a chosen calculus needs is another. `Prac` stays provisional; what would reopen that choice is in `PRAC-ADOPTED.md` §5.
 
 **For a second reader or another copy**
@@ -251,7 +259,7 @@ Three things are kept apart. *Decided:* by the coordinator, which is a Claude se
 
 16. **The notices of p. 257 and p. 272.** Provisional choice of the project's coordinator on 30 December, under the delegated authority; it follows Codex's reading. Jack has not adopted it in his own words. Both notices were read again on the page images (Michigan copy; one reader, Claude), and the transcription agrees.
     P. 257 lets ∗20·57 go, and nothing else, from ∗32·14 on, where a descriptive expression has been shown identical with a class and a property of the class is asserted of it. P. 272 lets the last steps of a proof of equality go, from ∗34·3 inclusive.
-    It is entered in the graph and switched off, until the check of its condition has been reviewed. A route that uses either still inherits what stands behind the omitted reference; ∗20·57 is itself PARTIAL. No route here is late enough for either. The standard (#222) and `NOTICES.csv` still say "not yet applied" and need the entry when #222 next changes.
+    It is entered in the graph and switched off, until the check of its condition has been reviewed. A route that uses either still inherits what stands behind the omitted reference; ∗20·57 is itself PARTIAL. No route here is late enough for either. The standard has the choice in §4.8 (#222, `2ee7eaa3`). Codex's review of ∗31 asks that p. 272 stay off, and names what its check still let pass; the corrected check is in #233 and waits for a further look (§6, 36). It is needed before ∗34·3.
 
 ## 8. Failed approaches and countermodels, kept
 
