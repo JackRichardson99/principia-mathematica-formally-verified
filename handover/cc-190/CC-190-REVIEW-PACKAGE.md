@@ -4,7 +4,7 @@
 **Nothing here has been independently verified.** Every pull request below is an open draft. Nothing was merged or published, `main` was not touched, and no earlier finding was removed.
 The theorems are about calculi defined in Lean, not about PM itself.
 
-This is the fifth edition. It takes in Codex's reviews of the second edition (`e253e0e1`), of the third (`ab583db6`) and, together with ∗30, of the fourth (`52f7a181`). The findings of all three are in §6. The first edition is at `2262c5c7`. The questions of §7 keep their numbers.
+This is the sixth edition. It takes in Codex's reviews of the second edition (`e253e0e1`), of the third (`ab583db6`) and, together with ∗30, of the fourth (`52f7a181`) and the fifth (`7a7ff70a`). The findings of all four are in §6. The first edition is at `2262c5c7`. The questions of §7 keep their numbers.
 
 This page can be read by itself. The earlier parts stay as they were written: `cc-170/CC-170-HANDOVER.md` for CC-146 to CC-170, and `cc-170-2/UPDATE.md` for the round after it. Where they differ from this page, this page is later.
 
@@ -51,7 +51,7 @@ This page can be read by itself. The earlier parts stay as they were written: `c
 |---|---|---|---|---|
 | #184 | `claude/wonderful-noether-6qdxbd` | `838ead7e07cd17f0f067fa31135f29cc88d5083e` | was `a863a248` | none; comments only |
 | #185 | `claude/historical-calculus-cc066` | `932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9` | was `5f04b2aa` | none; texts and comments only |
-| #220 | `claude/graph-review-decisions` | `73fde5352bf764f3018dd5152b20f0e8940b7f2f` | #219 `02d57f88` | none |
+| #220 | `claude/graph-review-decisions` | `a07f556c97d086a610937402981327d5e886c699` | #219 `02d57f88` | none |
 | #221 | `claude/prac-adopted-cc177` | `712434ce6881fb9857e06428dd14b47819405980` | #217 `5f7c0d7f` | 31 |
 | #222 | `claude/standard-decisions-cc172` | `5c5f77dace985ff67a0b1f42b593984c6a8712f2` | #216 `b9bb758a` | 11 |
 | #223 | `claude/star23-24-decisions-cc178` | `5a57990390dc6cd92a85d88170b1300958117874` | #218 `82052fb2` | 10 |
@@ -187,6 +187,13 @@ The proof goes through validity and does not translate the derivations. In a str
 | 32 | the inherited fields of an audit were checked only if they were there. Without the last pair the table of ∗23 passed | each audit must have the fields that its kind of proof calls for | #220 |
 | 33 | Holmes's draft of 2018 stood among the works read, while CC-120 has it as read in part | **it stays there, and the reason is now given** (§7, 14): there was a later, complete reading. Its record is not in the repository, so Codex could not see it | here |
 
+**Found by Codex with its second review of ∗30, at the fifth edition.** It calls rows 30, 32 and 33 resolved, and 31 but for the condition of p. 272. Again no class, no edge and no total changes. Its points on ∗30 itself are met in #229 and #230.
+
+| | Said before | Now | Where |
+|---|---|---|---|
+| 34 | the check of the condition of p. 272 dropped PM's dots, so that "p .⊃. xRy :≡: xSy" passed for "p .⊃: xRy .≡. xSy". It began at a number put just before ∗34·3 | the scope is read from the dots, and what they do not settle is refused. The hypothesis must be written out, to see that the argument letters are not in it. It begins at ∗34·3 inclusive. Still switched off (§7, 16) | #220 |
+| 35 | an audit that is not bound to a model could lose a pair of inherited fields unseen | from ∗30 on, and wherever an audit gives one substituted field, all four pairs are required | #220 |
+
 The totals 114 and 137 of 193, 33 and 55 of 61, and 42 and 43 of 47 did not change.
 
 **Assumptions.** Four rules say what counts as authorized. Three are the decisions of §1: the reach of p. 221, definitions by proved equivalence, and analogues without a counterpart in ∗11 (T5, which makes the standard version 2.3). The fourth, that a correction by the authors does not lower a class (§4.7 of the standard), is the coordinator's and provisional; Codex's review supports it. No mathematical assumption was added to any earlier theorem.
@@ -210,7 +217,7 @@ Three things are kept apart. *Decided:* by the coordinator, which is a Claude se
 
 6. **∗20·81 and ∗20·631.** Codex's review: keep RECONSTRUCTED for ∗20·81 and PARTIAL for ∗20·631. The Lean proof of ∗20·81 carries out a counterpart of the argument from significance (`p20_81_type`, `p20_81_3`). In that of ∗20·631 the reasoning by ∗20·151 and ∗10·121 is not there at all.
 7. **#184 and #185.** Codex's review accepts the corrected text of #184 and recommends the same correction in three places of #185. Done on 29 December (`932faa5`). In its second look Codex accepts the correction there too, in all three places.
-8. **∗30.** Codex's second look supports a provisional start on six conditions: from PM's own demonstrations, with four separate records, and with p. 221 kept to its four propositions, among others. The coordinator has started it on 29 December in a draft of its own, under the authority that Jack delegated. Jack has not decided on it in his own words and can stop it. Nothing of ∗30 is in this package. From there on PM give their own demonstrations for relations, and no notice covers an omitted ∗23·33 ·34 ·35. The notices of pp. 257 and 272 will need a place in the standard.
+8. **∗30.** Codex's second look supports a provisional start on six conditions: from PM's own demonstrations, with four separate records, and with p. 221 kept to its four propositions, among others. The coordinator has started it on 29 December in a draft of its own, under the authority that Jack delegated. Jack has not decided on it in his own words and can stop it. Nothing of ∗30 is in this package. From there on PM give their own demonstrations for relations, and no notice covers an omitted ∗23·33 ·34 ·35. On the notices of pp. 257 and 272 see 16.
 9. **`Own` and p. 135.** Codex's review does not endorse `Own` as an established rendering of the functions that PM allow at a repetition. It is kept as an experiment, for comparison. How many repetitions the text says are enough is one thing, and the least number that a chosen calculus needs is another. `Prac` stays provisional; what would reopen that choice is in `PRAC-ADOPTED.md` §5.
 
 **For a second reader or another copy**
@@ -239,6 +246,12 @@ Three things are kept apart. *Decided:* by the coordinator, which is a Claude se
     M. R. Holmes has both notions, the hereditary one and the one about the top only, in "Polymorphic type-checking for the ramified theory of types of *Principia Mathematica*" (2 September 2011), pp. 4–5 and 27–28. Two later drafts of his are different works:
     "A realization of the system of PM" (3 August 2018), where "predicative" is about the top only (note, p. 7) and all constituents of a type are predicative (p. 10); and "A Formal Introduction to the System of the PM" (13 December 2025), pp. 6 and 15, with "locally predicative" for the top only and "predicative" for the hereditary notion. The comparison is by reading, by one reader, and not in Lean; Codex could not check it, since the texts are not in the repository. `cc-090/HISTORICAL-CALCULUS.md` §3 calls the clause "our addition", while Holmes 2011 reads PM as having it. We claim no priority. Assumption A28 stays experimental.
     *Linsky 1990–91.* The second edition of this page said that his remark on identity had not been compared with our results. That was wrong: CC-044 (`LITERATURE-REVIEW.md` §4, 5, and `STAR-13-PROGRESS.md`) and CC-090 (`LITERATURE-COMPARISON.md` §3) compare it. He says, p. 137, that ∗12·1 is "possibly a stronger principle than is needed". `star13_101_not_reducibility` separates ∗13·101 from ∗12·1 over one theory of ours, and says nothing of identity in other senses.
+
+**Decided later, after Codex's second review of ∗30**
+
+16. **The notices of p. 257 and p. 272.** Provisional choice of the project's coordinator on 30 December, under the delegated authority; it follows Codex's reading. Jack has not adopted it in his own words. Both notices were read again on the page images (Michigan copy; one reader, Claude), and the transcription agrees.
+    P. 257 lets ∗20·57 go, and nothing else, from ∗32·14 on, where a descriptive expression has been shown identical with a class and a property of the class is asserted of it. P. 272 lets the last steps of a proof of equality go, from ∗34·3 inclusive.
+    It is entered in the graph and switched off, until the check of its condition has been reviewed. A route that uses either still inherits what stands behind the omitted reference; ∗20·57 is itself PARTIAL. No route here is late enough for either. The standard (#222) and `NOTICES.csv` still say "not yet applied" and need the entry when #222 next changes.
 
 ## 8. Failed approaches and countermodels, kept
 
