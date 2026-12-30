@@ -16,10 +16,10 @@ pull_request,commit,workflow,job,event,run,result,completed_at
 #221,712434ce6881fb9857e06428dd14b47819405980,Comparator,Quantifier and ramified calculi,pull_request,52598906336,success,2026-12-29T19:46:54Z
 #221,712434ce6881fb9857e06428dd14b47819405980,Comparator,Quantifier and ramified calculi,push,52598897197,success,2026-12-29T19:45:34Z
 #221,712434ce6881fb9857e06428dd14b47819405980,Comparator,Comparator,push,52598897197,success,2026-12-29T19:59:06Z
-#222,b70a543df16944fa10f8b90843200bf8238e0087,Comparator,Comparator,pull_request,52709828558,success,2026-12-30T08:34:46Z
-#222,b70a543df16944fa10f8b90843200bf8238e0087,Comparator,Quantifier and ramified calculi,pull_request,52709828558,success,2026-12-30T08:18:32Z
-#222,b70a543df16944fa10f8b90843200bf8238e0087,Comparator,Comparator,push,52709826140,success,2026-12-30T08:34:39Z
-#222,b70a543df16944fa10f8b90843200bf8238e0087,Comparator,Quantifier and ramified calculi,push,52709826140,success,2026-12-30T08:18:27Z
+#222,86e61b6d2e85a9a099fb6a1506f6e9408b958e9f,Comparator,Quantifier and ramified calculi,pull_request,52721979571,success,2026-12-30T09:38:03Z
+#222,86e61b6d2e85a9a099fb6a1506f6e9408b958e9f,Comparator,Comparator,pull_request,52721979571,success,2026-12-30T09:44:38Z
+#222,86e61b6d2e85a9a099fb6a1506f6e9408b958e9f,Comparator,Quantifier and ramified calculi,push,52721976579,success,2026-12-30T09:40:05Z
+#222,86e61b6d2e85a9a099fb6a1506f6e9408b958e9f,Comparator,Comparator,push,52721976579,success,2026-12-30T09:52:53Z
 #223,5a57990390dc6cd92a85d88170b1300958117874,Comparator,Quantifier and ramified calculi,pull_request,52608435954,success,2026-12-29T20:39:24Z
 #223,5a57990390dc6cd92a85d88170b1300958117874,Comparator,Comparator,pull_request,52608435954,success,2026-12-29T20:55:54Z
 #223,5a57990390dc6cd92a85d88170b1300958117874,Comparator,Comparator,push,52608427419,success,2026-12-29T20:55:43Z
