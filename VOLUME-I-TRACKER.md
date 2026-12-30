@@ -1,6 +1,6 @@
 # Volume I Formalization Tracker
 
-**Updated 30 December 2026.** `main` holds Section A only. Work on ∗9–∗25 and ∗30 is in draft pull requests: provisional, not merged and not independently verified.
+**Updated 30 December 2026.** `main` holds Section A only. Work on ∗9–∗25 and ∗30–∗32 is in draft pull requests: provisional, not merged and not independently verified.
 
 ## Where each part stands
 
@@ -14,11 +14,13 @@
 | ∗23, ∗24 | – | 72 and 70 propositions, [#211](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/211), [#218](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/218), with later decisions in [#223](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/223) |
 | ∗25 | – | 70 propositions, [#224](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/224) |
 | ∗30 | – | 31 propositions, [#229](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/229) |
-| ∗31–∗97 | – | No results yet |
+| ∗31 | – | 25 propositions, [#232](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/232) |
+| ∗32 | – | 38 propositions, [#234](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/234) |
+| ∗33–∗97 | – | No results yet |
 
-**Reading the drafts.** About 200 pull requests are open, and most are stacked checkpoints kept for the record. Start with the [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/f59946952189634242d5d3e332ba6be122039442/handover/cc-190/CC-190-REVIEW-PACKAGE.md) in [#227](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/227): it names the current head of each line of work, corrections to earlier drafts, open questions and the commands to reproduce the checks. The package ends at ∗25. [#230](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/230) holds the dependency graph through ∗30 and [#225](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/225) the readings of the printed pages.
+**Reading the drafts.** About 200 pull requests are open, and most are stacked checkpoints kept for the record. Start with the [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/8296644f5e7fd3c7615af6ca6e58f6e2d58202fd/handover/cc-190/CC-190-REVIEW-PACKAGE.md) in [#227](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/227): it names the current head of each line of work, corrections to earlier drafts, open questions and the commands to reproduce the checks. The package ends at ∗25. [#235](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/235) holds the dependency graph through ∗32 and [#225](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/225) the readings of the printed pages.
 
-**Provisional fidelity classes** of the 465 routes of ∗14, ∗20–∗25 and ∗30: 218 EXACT, 129 EXACT-ANALOGUE, 20 RECONSTRUCTED, 97 PARTIAL, 1 UNRESOLVED. Of the 218 routes with local class EXACT, 129 inherit PARTIAL through the printed citations, and 152 through the expanded graph, which adds the references PM say they omit. ∗1–∗13 have no classes under this standard. The [README](README.md#work-in-draft--9-to-30) explains the terms.
+**Provisional fidelity classes** of the 528 routes of ∗14, ∗20–∗25 and ∗30–∗32: 233 EXACT, 141 EXACT-ANALOGUE, 20 RECONSTRUCTED, 133 PARTIAL, 1 UNRESOLVED. Of the 233 routes with local class EXACT, 142 inherit PARTIAL through the printed citations, and 165 through the expanded graph, which adds the references PM say they omit. ∗1–∗13 have no classes under this standard. The [README](README.md#work-in-draft--9-to-32) explains the terms.
 
 ## Section A
 
