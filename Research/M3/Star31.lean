@@ -581,7 +581,7 @@ theorem p31_131 [RdC Ax P] {x y : Nat} (hx : G x = some b) (hy : G y = some a) :
   have i : Pr G Ax (allN (A2 b a) (cnvM P ≡ᶠ P.cv) ⊃ᶠ (rat2 x y (cnvM P) ≡ᶠ rat2 x y P.cv)) := i
   rw [show rat2 x y (cnvM P) = cnvAt P x y from open_xDy (G := G) (ty_cnvV P) x y, cv_at P x y] at i
   exact .mp (f31_131 P).2 i
-/-- **∗31·132**: Q Cnv P .≡. Q = CnvʻP .≡. Q = P̆ [∗30·4 . ∗31·13·12]; uncited: ∗21·57. -/
+/-- **∗31·132**: Q Cnv P .≡. Q = CnvʻP .≡. Q = P̆ [∗30·4 . ∗31·13·12]; uncited: ∗21·57, and a change of scope by ∗12·11. -/
 theorem p31_132 [RdC Ax P] [RdC Ax Q] : Pr G Ax ((Q Cnvᵣ P ≡ᶠ CnvD P (relIs (A2 b a) Q)) ⋏ (CnvD P (relIs (A2 b a) Q) ≡ᶠ Q ≐ P.cnv)) := by
   have cc := E1.cc
   have k1 := r30_4 (Ax := Ax) (ty_cnvV P) Q (ok_isCnv Q P) fun g hg => by rw [open_cnvV P hg]; exact cnv_ext _ _ P
@@ -662,7 +662,7 @@ omit P1 E1 C in
 theorem f16 : TY G (pushN (A2 b a) rnil) ((−ᶜP).cv ≡ᶠ ∼ᶠP.cv) ∧ Pr G Ax (allN (A2 b a) ((−ᶜP).cv ≡ᶠ ∼ᶠP.cv)) := swapped (fneg P)
 omit P0 E0 C in
 theorem f_K (K : Rl G b a) [RdC Ax K] : TY G (pushN (A2 b a) rnil) (∊K ≡ᶠ K.f) ∧ Pr G Ax (allN (A2 b a) (∊K ≡ᶠ K.f)) := ⟨⟨⟨tyM K, K.ty⟩, K.ty, tyM K⟩, k20_3 K⟩
-/-- **∗31·14**: Cnvʻ(P ∩̇ Q) = CnvʻP ∩̇ CnvʻQ, p. 252, line by line; uncited: ∗21·57. -/
+/-- **∗31·14**: Cnvʻ(P ∩̇ Q) = CnvʻP ∩̇ CnvʻQ, p. 252, line by line; uncited: ∗21·57, ∗21·2. -/
 theorem p31_14 [RdC Ax P] [RdC Ax Q] : Pr G Ax (CnvD (P ∩ᶜ Q) (isRel (A2 b a) (capD P Q))) := by
   haveI := rd_capD (Ax := Ax) P Q
   have t := ty_cnvM (P ∩ᶜ Q)
@@ -864,7 +864,7 @@ end Twice
 
 section Last
 variable [P0 : PrA (A2 a b)] [P1 : PrA (A2 b a)] [E0 : Cal G Ax (A2 a b)] [E1 : Cal G Ax (A2 b a)] [C : Cnv11 G Ax a b] [C' : Cnv11 G Ax b a] (P : Rl G a b) (Q : Rl G b a)
-/-- **∗31·34**: P = Q̆ .≡. Q = P̆, p. 254, line by line; uncited: ∗21·57, ∗21·21. -/
+/-- **∗31·34**: P = Q̆ .≡. Q = P̆, p. 254, line by line; uncited: ∗21·57, ∗21·21, ∗21·22 (`cEq2`, or ∗21·18). -/
 theorem p31_34 [RdC Ax P] [RdC Ax Q] : Pr G Ax (P ≐ Q.cnv ≡ᶠ Q ≐ P.cnv) := by
   have cc := E1.cc
   have k1 := p31_32 (Ax := Ax) P Q.cnv
@@ -875,7 +875,7 @@ theorem p31_34 [RdC Ax P] [RdC Ax Q] : Pr G Ax (P ≐ Q.cnv ≡ᶠ Q ≐ P.cnv) 
   have k4 : Pr G Ax (P.cnv ≐ Q.cnv.cnv ≡ᶠ P.cnv ≐ Q) := .mp (r31_33 (P0 := P1) (P1 := P0) Q) (cEq2 (Ax := Ax) Q.cnv.cnv Q P.cnv)
   have l3 : Pr G Ax (Cnv2D Q (relIs (A2 b a) P.cnv) ≡ᶠ P.cnv ≐ Q) := iff_syll cc k3 k4 -- ∗31·33: = Q
   exact iff_syll cc l1 (iff_syll cc l2 (iff_syll cc l3 (eqTurn P.cnv Q))) -- uncited: ∗21·21
-/-- **∗31·41**: P ⋐ Q̆ .≡. P̆ ⋐ Q [∗31·4·33·12]; uncited: ∗21·57 (∗21·43). -/
+/-- **∗31·41**: P ⋐ Q̆ .≡. P̆ ⋐ Q [∗31·4·33·12]; uncited: ∗21·57, ∗21·18. -/
 theorem p31_41 [RdC Ax P] [RdC Ax Q] : Pr G Ax (P ⋐ Q.cnv ≡ᶠ P.cnv ⋐ Q) :=
   iff_syll E1.cc (p31_4 P Q.cnv) (.mp (r31_33 (P0 := P1) (P1 := P0) Q) (cSub2 (Ax := Ax) Q.cnv.cnv Q P.cnv))
 end Last
@@ -951,7 +951,7 @@ theorem all_w [Conv11 G Ax b a] (Q : Rl G b a) [r : RdC Ax Q] : Pr G Ax (.all (c
   rw [f.open_w hg] at i
   have e : Pr G Ax (Coex (A2 b a) (lett (A2 b a) g) Q.f ≡ᶠ Kls.var (A2 b a) g hg ≐ Q) := k20_15 (Kls.var (A2 b a) g hg) Q
   exact lin1 E1.cc e fun _ => lin1 E1.cc i fun _ => lin1 E1.cc (p31_32 (P0 := P1) (P1 := P0) (Kls.var (A2 b a) g hg) Q) fun _ => lin1 E1.cc (f.ext (Kls.var (A2 b a) g hg).cnv Q.cnv) fun _ => lin0 (by sig) (by prop)
-/-- **∗31·51**: (P) . fP̆ .≡. (P) . fP, p. 254, line by line; uncited: ∗21·57 (∗21·18). -/
+/-- **∗31·51**: (P) . fP̆ .≡. (P) . fP, p. 254, line by line; uncited: ∗21·57, ∗21·18, ∗21·17. -/
 theorem p31_51 : Pr G Ax (.all (cl (A2 b a)) f.w ≡ᶠ .all (cl (A2 a b)) f.v) := by
   have cc := E0.cc
   have o1 : OK G (.all (cl (A2 a b)) f.v) := ⟨cl_pred P0.pa, f.tv⟩

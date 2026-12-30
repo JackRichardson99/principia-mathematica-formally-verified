@@ -4,7 +4,7 @@
 
 ## 1. The pages
 
-∗31 is on pp. 251–254 of the first edition (1910). I read all four once, on the scan of the Michigan copy, beside the transcription at Project Gutenberg (no. 78050), and found no difference that matters.
+∗31 is on pp. 251–254 of the first edition (1910). I read all four once, on the scan of the Michigan copy, beside the transcription at Project Gutenberg (no. 78050). There is one difference in a reference, at ∗31·16: the page has "∗21·35" in the 2nd and in the 4th line, and the transcription has ∗23·35 in the 2nd and ∗21·35 in the 4th. PM's correction of 1912, below, has ∗23·35 in both. The transcription has thus taken in half of it. I found no other difference that matters.
 
 | | |
 |---|---|
@@ -37,7 +37,12 @@ The "Additional errata to Volume I" in Vol. II (1912), read on the image, have o
 ## 4. Types
 
 - **P** is given by a significant function of any order that determines it (`Rl G a b`), as in ∗21, ∗23, ∗25 and ∗30. In xPy, x has the type a and y the type b. They may differ, and P̆ is then of the type b, a.
-- **f in ∗31·51 ·52** is a function of relations of one type. (P) . fP̆ and (P) . fP then have variables of different types if a and b differ. `RelFn` asks only that fR be the same for equal relations (∗21·18). `ofF` gives one for every function of predicative functions, by ∗21·01.
+- **f in ∗31·51 ·52** is a function of relations of one type. (P) . fP̆ and (P) . fP then have variables of different types if a and b differ. `RelFn` is the function together with what is asked of it:
+  - two formulas, fR with R a predicative variable of the type a, b and fR̆ with R one of the type b, a, each well typed ("tv", "tw"), and fR well formed for every R ("ok");
+  - the two correspondences: the first formula, opened at a letter R, is fR ("open_v"), and the second, opened at a letter R of the type b, a, is fR̆ ("open_w");
+  - fR .≡. fS for equal relations R and S, which is ∗21·18 ("ext").
+
+  So ∗31·51 ·52 are proved for functions that come with these. `ofF` gives them for every function of predicative functions, by ∗21·01, and `RelFn.not` for ∼f.
 
 ## 5. Premisses
 

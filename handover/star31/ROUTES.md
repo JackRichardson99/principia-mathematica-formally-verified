@@ -1,6 +1,6 @@
 # ∗31, converses of relations: results and routes
 
-30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified or reviewed.**
+30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.** Codex reviewed commit de57673 by reading and did not run Lean. What that changed is in §9.
 Base: `claude/project-thread-ph4lth` (PR #229, commit 429f64f), which has ∗30; it is unchanged.
 The project's coordinator started ∗31 on 30 December under the authority that Jack delegated, on the six conditions of Codex's reply of that day (§4). Jack has not approved ∗31 in his own words. Nothing beyond ∗31 is begun.
 
@@ -24,7 +24,7 @@ The project's coordinator started ∗31 on 30 December under the authority that 
 |---|---|
 | `SPECIFICATION.md` | pages, definitions, scopes, types, premisses, readings that are ours |
 | `CONCORDANCE.csv` | the lines of each proof beside the printed references, with what is added |
-| `TACIT-STEPS.csv` | 11 uncited quantifier steps that the standard allows, in ten routes |
+| `TACIT-STEPS.csv` | 15 uncited quantifier steps that the standard allows, in twelve routes |
 | `UNAUDITED-DEPENDENCIES.csv` | for each route, the numbers of ∗1 to ∗13 behind it, which have no class |
 | `T4-STEPS.csv` | empty: no reference is left out under a notice of PM |
 | `ROUTE-CLASSES.csv` | the second to fourth records in one table, for the dependency graph |
@@ -49,13 +49,15 @@ Standard: CC-126, version 2.3.
 **CnvʻP for a relation: ∗31·131 ·132 ·14 ·15 ·16 ·21 ·22 ·33 ·34 ·41 ·51.** ∗31·12 gives P̆ = CnvʻP. To pass from there to x(CnvʻP)y, or from (1) to Cnvʻ(P ∩̇ Q) = … by ∗21·43, a description must take the place of a relation letter. For classes PM prove this as ∗20·57 and for relations as **∗21·57**. In ∗31 it is never cited.
 - The notice that lets ∗20·57 go is on p. 257. It speaks of what follows it, and does not reach back to ∗31.
 - In Lean it is one lemma, `iota_put`, and every use of it can be found.
-- If a passage before p. 251 allows it, ∗31·131 ·16 ·21 ·22 ·33 would have no other uncited step.
+- **The strongest evidence the other way is on p. 247**, on ∗30·18, E! Rʻy : (z) . φz :⊃. φ(Rʻy). PM say that, if Rʻy exists, its being an incomplete symbol "does not prevent its being substituted as a value of z whenever we have (z).φz, or an assertion of the propositional function φz". That is a rule about putting descriptions for variables, it is printed before ∗31, and by p. 206 it may be read of relations. Codex pointed to it.
+- **We do not take it as enough**, for two reasons. (1) It asks that the description exist. For CnvʻP that is ∗31·13, which only ∗31·132 cites. (2) It puts the description into φ as a whole. In ∗31 each "CnvʻP" has the smallest scope, inside an equivalence, a product or a negation. At ∗31·131, ∗21·43 with CnvʻP for the scope of the whole is not yet the line with "P̆ = CnvʻP" and "x(CnvʻP)y" eliminated apart. That is the work of `isCnv`, `iota_put` and `put_43'`. Standard 2.3 has no class of permitted steps for it.
+- If a later ruling allows it, with existence and scope shown at each use, ∗31·131 ·16 ·21 ·33 would be EXACT and ·22 EXACT-ANALOGUE: 13, 3 and 9 in all. ∗31·132 ·14 ·15 ·34 ·41 ·51 would stay PARTIAL on their other grounds.
 
 **A change of scope: ∗31·1 ·12 ·132.** ∗21·3, for a relation of relations, gives "xQy .≡ₓ,ᵧ. yPx" with the whole expression for the scope of Q and of P. The print has each with the smallest scope. If Q and P are any relations, that takes **∗12·11** (`cnv_scope`). At ∗31·12 the same happens when P̆ is put into ∗30·31, and at ∗31·132 when Q is put into ∗30·4. This is the ground on which ∗20·25 is PARTIAL. If the letters stood for predicative functions only, ∗31·1 would be EXACT-ANALOGUE.
 
 **The other uncited steps.**
 - *∗31·4*: **∗11·2**. ∗31·11 and ∗11·33 give "yP̆x .⊃. yQ̆x" for all x and y, and P̆ ⋐ Q̆ has the variables in the other order. PM cite ∗11·2 for the same step at ·23 and ·32. An exchange of quantifiers is not tacit (standard §4.1).
-- *∗31·34*: **∗21·21**, at the end. The lines arrive at P̆ = Q, and the proposition has Q = P̆.
+- *∗31·34*: **∗21·22 with ∗21·21, or ∗21·18**, where Q is put for (Q̆)˘ beside "=" (`cEq2`), and **∗21·21** at the end. The lines arrive at P̆ = Q, and the proposition has Q = P̆.
 - *∗31·41 ·51*: **∗21·18**, to put a relation for an equal one, beside "⋐" and in "fP".
 - *∗31·51*: **∗21·17**, which rests on ∗12·11, where "∗10·1" puts P̆ for the apparent variable P.
 - *∗31·14 ·15*: **∗21·2**. See the next point.
@@ -93,14 +95,14 @@ The figures are worked out with `build_graph.py` of PR #230 (commit 0de895b) ove
 
 - **∗12·11 at P cannot be spared at ∗31·1 ·111 ·12 ·13 ·24 ·32 ·33 ·34.** Each has an instance that gives it back. For a function of two individuals of order 2 or more, none of these is derivable by any comprehension here, with ∗12·1 if wanted (`star31_not_free`). The reason is short: "Q Cnv P" already says that P has a predicative equivalent (`cnv_needs`). "The converse of any relation exists" thus holds, in this reading, of any relation only by ∗12·11.
 - **That there is such a relation as Cnv** is needed at ∗31·1 ·111 to ·16 ·21 ·22 ·33 (`need_rel`). It is ∗21·703 at "xQy .≡ₓ,ᵧ. yPx". That expression has apparent variables, so it is not a case of strict comprehension.
-- **P̆ asks for less than CnvʻP.** "yPx" always has a predicative equivalent by strict comprehension (`conv11_strict`), in our reading of xPy. So (P̆)˘ = P comes without Cnv (`f31_33`).
+- **P̆ asks for less than CnvʻP.** "yPx" always has a predicative equivalent by strict comprehension (`conv11_strict`), in our reading of xPy. So (P̆)˘ = P comes without Cnv (`f31_33`). That is not the same as from strict comprehension alone: **`f31_33` keeps the hypothesis `[RdC Ax P]`**, which is ∗12·11 at P.
 
 ## 6. Open questions, for Jack and Codex
 
-1. **CnvʻP for a relation without ∗21·57.** Is there a passage before p. 251 that allows it? It decides ∗31·131 ·16 ·21 ·22 ·33, and would leave ·132 ·14 ·15 ·34 ·41 ·51 with a smaller gap.
+1. **CnvʻP for a relation without ∗21·57.** Is p. 247 on ∗30·18 (§3) to be taken as leave for it? Codex and we say not under the present standard; neither found a better passage. It decides ∗31·131 ·16 ·21 ·22 ·33. The class stands until there is a ruling.
 2. **Relation letters in propositions quoted one type up** (∗31·1 ·12 ·132): may they stand for any relation without a further reference? We say no, after ∗20·25.
-3. **A second reader for pp. 251–254.** I read them once, on one copy.
-4. **May the work go on beyond ∗31?** It is not authorized. The question on p. 257 (N22) has to be settled before ∗32·14.
+3. **A second reader for pp. 251–254.** I read them once, on one copy. Codex compared the statements and proofs with the transcription only.
+4. **May the work go on beyond ∗31?** Codex supports a provisional start on ∗32, and the coordinator has begun it in a thread of its own. The notice of p. 257 (N22) has to be entered in the standard before ∗32·14.
 
 ## 7. Not shown
 
@@ -113,3 +115,19 @@ The figures are worked out with `build_graph.py` of PR #230 (commit 0de895b) ove
 
 148 theorems. Axioms: 10 none, 38 `propext` and `Quot.sound`, 100 `propext`, `Classical.choice` and `Quot.sound`. No `sorry`, `admit` or new axiom, and no earlier Lean file is changed.
 `check_cc012.py`, `check_handover_names.py` and the check of hashes in the workflow cover this directory too. No check was removed or relaxed.
+
+## 9. What Codex's review changed
+
+Codex reviewed commit de57673 on 30 December (`star31-review-reply.md` in the project's files). **No class, inherited figure, statement or proof changed.** I checked each point before I took it up.
+
+| Point | Correction |
+|---|---|
+| ∗31·34 | the congruence at the third line was missing: ∗21·22 with ∗21·21, or ∗21·18. It is in the Lean proof as `cEq2` |
+| ∗31·14 ·15 | ∗21·33 gives the line for all x and y. The four places where PM take one case are now in `TACIT-STEPS.csv`, as T3-03 |
+| ∗31·23 ·4, and ·24 by its model | ∗11·33 is cited, so only ∗11·11 is tacit: T3-01, where the table had T3-07 |
+| CnvʻP and ∗21·57 | p. 247 is recorded, with the reasons why it is not taken as enough (§3) |
+| `f31_33` | its hypothesis is stated (§5) |
+| `RelFn` | all that it asks is stated (`SPECIFICATION.md` §4) |
+| ∗31·16 | the transcription is mixed (`SPECIFICATION.md` §1) |
+
+In `Star31.lean` five comments now name every uncited step. No line of proof is changed.

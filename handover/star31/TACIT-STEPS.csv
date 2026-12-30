@@ -4,9 +4,13 @@ number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
 ∗31·17,after ∗30·3,zP̆x .≡. xPz,zP̆x .≡_z. z = y :≡: xPz .≡_z. z = y,T3-07,∗10·11·271,isN_z,PM
 ∗31·18,after ∗30·2,zP̆x .≡. xPz,zP̆x .≡_z. z = y :≡: xPz .≡_z. z = y,T3-07,∗10·11·271,isN_z,PM
 ∗31·18,after that,zP̆x .≡_z. z = y :≡: xPz .≡_z. z = y,(∃y) : zP̆x .≡_z. z = y :≡: (∃y) : xPz .≡_z. z = y,T3-09,∗10·11·281,ex_iff,PM
+∗31·14,"(1), second line","(x,y) : x(P ∩̇ Q)y .≡. xPy . xQy",y(P ∩̇ Q)x .≡. yPx . yQx,T3-03,∗11·1,by_21_33,PM
+∗31·14,"(1), fourth line","(x,y) : x{CnvʻP ∩̇ CnvʻQ}y .≡. x(CnvʻP)y . x(CnvʻQ)y",x{CnvʻP ∩̇ CnvʻQ}y .≡. x(CnvʻP)y . x(CnvʻQ)y,T3-03,∗11·1,by_21_33,PM
+∗31·15,"(1), second line, as at ∗31·14","(x,y) : x(P ⊍ Q)y .≡. xPy .∨. xQy",y(P ⊍ Q)x .≡. yPx .∨. yQx,T3-03,∗11·1,by_21_33,"PM, in the model"
+∗31·15,"(1), fourth line, as at ∗31·14","(x,y) : x{CnvʻP ⊍ CnvʻQ}y .≡. x(CnvʻP)y .∨. x(CnvʻQ)y",x{CnvʻP ⊍ CnvʻQ}y .≡. x(CnvʻP)y .∨. x(CnvʻQ)y,T3-03,∗11·1,by_21_33,"PM, in the model"
 ∗31·21,"(1), second line","(x,y) . ∼(xΛ̇y)",∼(yΛ̇x),T3-03,∗11·1,swapped,PM
 ∗31·22,"(1), second line, as at ∗31·21","(x,y) . xV̇y",yV̇x,T3-03,∗11·1,swapped,"PM, in the model"
-∗31·23,second line,xP̆y .≡. yPx,"(x,y) . xP̆y .≡. (x,y) . yPx",T3-07,∗11·11·33,lnE,PM
-∗31·24,"second line, as at ∗31·23",xP̆y .≡. yPx,"(x,y) . ∼(xP̆y) .≡. (x,y) . ∼(yPx)",T3-07,∗11·11·33,lnE,"PM, in the model"
+∗31·23,"second line, before the cited ∗11·33",xP̆y .≡. yPx,"xP̆y .≡ₓ,ᵧ. yPx",T3-01,∗11·11,f31_11,PM
+∗31·24,"second line, as at ∗31·23, before its ∗11·33",∼(xP̆y) .≡. ∼(yPx),"∼(xP̆y) .≡ₓ,ᵧ. ∼(yPx)",T3-01,∗11·11,f31_11,"PM, in the model"
 ∗31·32,second line,yP̆x .≡. xPy : yQ̆x .≡. xQy,"xPy .≡ₓ,ᵧ. xQy :≡: yP̆x .≡ₓ,ᵧ. yQ̆x",T3-07,∗11·11·33,lnE,PM
-∗31·4,Prop,yP̆x .≡. xPy : yQ̆x .≡. xQy,"xPy .⊃ₓ,ᵧ. xQy :≡: yP̆x .⊃ₓ,ᵧ. yQ̆x",T3-07,∗11·11·33,lnE,PM
+∗31·4,"Prop, before the cited ∗11·33",xPy .⊃. xQy :≡: yP̆x .⊃. yQ̆x,"(x,y) :. xPy .⊃. xQy :≡: yP̆x .⊃. yQ̆x",T3-01,∗11·11,f31_11',PM

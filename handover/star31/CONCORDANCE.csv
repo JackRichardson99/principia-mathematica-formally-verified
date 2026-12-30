@@ -45,7 +45,7 @@ number,step,line,citation_as_printed_or_what_is_added,lean_theorem
 ∗31·33,Prop,CnvʻCnvʻP = P,(1) . ∗11·11 . ∗21·43; uncited: ∗21·57 (`put_43`),p31_33
 ∗31·34,l1,P = Q̆ .≡. P̆ = CnvʻQ̆,∗31·32; uncited: ∗21·57 with ∗31·12,p31_34
 ∗31·34,l2,= CnvʻCnvʻQ,∗31·12·32; uncited: ∗21·57,p31_34
-∗31·34,l3,= Q,∗31·33; then the uncited ∗21·21,p31_34
+∗31·34,l3,= Q,"∗31·33; uncited: ∗21·22 with ∗21·21 (`cEq2`), or ∗21·18; then ∗21·21 (`eqTurn`)",p31_34
 ∗31·4,Prop,P ⋐ Q .≡. P̆ ⋐ Q̆,∗31·11 . ∗11·33; uncited: ∗11·2,p31_4
 ∗31·41,Prop,P ⋐ Q̆ .≡. P̆ ⋐ Q,∗31·4·33·12; uncited: ∗21·57 (`r31_33`) and ∗21·18,p31_41
 ∗31·5,Prop,∃̇!P .≡. ∃̇!P̆,∗31·24 . Transp . ∗25·54,p31_5
