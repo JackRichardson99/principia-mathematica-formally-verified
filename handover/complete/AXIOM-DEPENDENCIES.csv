@@ -1,0 +1,555 @@
+declaration,axioms
+$decl,none
+M2.$decl,none
+M2.ExistentialImport.$decl,"propext, Classical.choice, Quot.sound"
+M2.ExpandsSemantics.$decl,none
+M2.ExpandsSemantics.expands_iff,"propext, Classical.choice, Quot.sound"
+M2.SectionB.$decl,none
+M2.SectionB.Cert.control_empty_domain,none
+M2.SectionB.Cert.control_function_types,none
+M2.SectionB.Cert.control_global_hypothesis,"propext, Quot.sound"
+M2.SectionB.Cert.control_unsound_derivation,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Cert.mono_in_singleton,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Cert.soundS_nonvacuous,propext
+M2.SectionB.Cons911.A_sub_C,none
+M2.SectionB.Cons911.B_sub_A,none
+M2.SectionB.Cons911.B_sub_D,none
+M2.SectionB.Cons911.C_sub_E,none
+M2.SectionB.Cons911.D_sub_C,none
+M2.SectionB.Cons911.D_sub_GS,none
+M2.SectionB.Cons911.GS_sub_E,none
+M2.SectionB.Cons911.gtrace_iff_xc,none
+M2.SectionB.Cons911.of_XC,none
+M2.SectionB.Cons911.plain_conservative,none
+M2.SectionB.Cons911.to_XC,none
+M2.SectionB.Cons911.to_double,none
+M2.SectionB.Defect.bad_step,none
+M2.SectionB.Defect.bad_step_fails,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Defect.ctxF_no_model,none
+M2.SectionB.Defect.ctxI_no_model_empty,none
+M2.SectionB.Defect.em0_true,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Defect.empty_ctx_model,none
+M2.SectionB.Defect.empty_domain_vacuous,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Defect.impossible_hypothesis,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Defect.sound_given_steps_vacuous,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Defect.stepsHold_iff,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Defect.unsatisfiable_context,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Defect.xsound_vacuous,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Defect.xstepsHold_iff,"propext, Classical.choice, Quot.sound"
+M2.SectionB.G911S.GTraceS.toG,none
+M2.SectionB.G911S.ctxO_no_empty_model,none
+M2.SectionB.G911S.g911_valid,"propext, Classical.choice, Quot.sound"
+M2.SectionB.G911S.gsoundS,"propext, Classical.choice, Quot.sound"
+M2.SectionB.G911S.gsoundS_nonvacuous,"propext, Classical.choice, Quot.sound"
+M2.SectionB.G911S.instM_derived,none
+M2.SectionB.G911S.instN_derived,none
+M2.SectionB.G911S.unsound_still_excluded,"propext, Classical.choice, Quot.sound"
+M2.SectionB.G911X.GTrace.ofTrace,none
+M2.SectionB.G911X.GTrace.ofX,none
+M2.SectionB.G911X.con_allG,none
+M2.SectionB.G911X.con_existG,none
+M2.SectionB.G911X.con_generalG,none
+M2.SectionB.G911X.con_univG,none
+M2.SectionB.G911X.g911_obligation,none
+M2.SectionB.G911X.of_stepsG,none
+M2.SectionB.G911X.relative_discharged,none
+M2.SectionB.G911X.transportC_in_G,none
+M2.SectionB.G911X.transportG,none
+M2.SectionB.G911X.transport_pm303,none
+M2.SectionB.GenC.ESteps.con,none
+M2.SectionB.GenC.chainCon,none
+M2.SectionB.GenC.chainConE,none
+M2.SectionB.GenC.con_exist,none
+M2.SectionB.GenC.con_four,none
+M2.SectionB.GenC.con_general,none
+M2.SectionB.GenC.con_univ,none
+M2.SectionB.GenC.g911_plain,none
+M2.SectionB.GenC.two_fresh,none
+M2.SectionB.GenP.apply_plug,none
+M2.SectionB.GenP.lift_all,none
+M2.SectionB.GenP.linB_ok,none
+M2.SectionB.GenP.plug_congr,none
+M2.SectionB.GenP.pm13_general,none
+M2.SectionB.GenP.pm14_general,none
+M2.SectionB.GenP.pm15_general,none
+M2.SectionB.GenP.pm16_general,none
+M2.SectionB.GenP.pm21_general,none
+M2.SectionB.GenP.pull,none
+M2.SectionB.GenP.schema,none
+M2.SectionB.GenP.step_both,none
+M2.SectionB.GenP.step_onlyE,none
+M2.SectionB.GenP.step_onlyU,none
+M2.SectionB.GenP.taut_not_linear,none
+M2.SectionB.GenX.EStep.toX,none
+M2.SectionB.GenX.ESteps.id,none
+M2.SectionB.GenX.adm_apply,none
+M2.SectionB.GenX.beq_ok,none
+M2.SectionB.GenX.chain921,none
+M2.SectionB.GenX.close_fresh_under,none
+M2.SectionB.GenX.close_shift_under,none
+M2.SectionB.GenX.comp_formula,none
+M2.SectionB.GenX.estep_good,none
+M2.SectionB.GenX.estep_qc,none
+M2.SectionB.GenX.estep_ready,none
+M2.SectionB.GenX.esteps_all,none
+M2.SectionB.GenX.extract,none
+M2.SectionB.GenX.goodB_ok,none
+M2.SectionB.GenX.id_exist,none
+M2.SectionB.GenX.id_general,none
+M2.SectionB.GenX.id_univ,none
+M2.SectionB.GenX.insert_comm,none
+M2.SectionB.GenX.isInd_ok,none
+M2.SectionB.GenX.nonvac_apply,none
+M2.SectionB.GenX.occurs_apply,none
+M2.SectionB.GenX.of_and,none
+M2.SectionB.GenX.of_or,none
+M2.SectionB.GenX.open_insert,none
+M2.SectionB.GenX.open_shift_under,none
+M2.SectionB.GenX.plainTB_ok,none
+M2.SectionB.GenX.plain_of,none
+M2.SectionB.GenX.pm921_general,none
+M2.SectionB.GenX.pm921_general_valid,"propext, Classical.choice, Quot.sound"
+M2.SectionB.GenX.qc_apply,none
+M2.SectionB.GenX.same_formula,none
+M2.SectionB.GenX.shift_comm,none
+M2.SectionB.GenX.supplyO,none
+M2.SectionB.GenX.t_alternating,none
+M2.SectionB.GenX.t_contraction_body,none
+M2.SectionB.GenX.t_elementary,none
+M2.SectionB.GenX.t_mixed,none
+M2.SectionB.GenX.t_nested_exist,none
+M2.SectionB.GenX.t_nested_univ,none
+M2.SectionB.GenX.t_obstruction,none
+M2.SectionB.GenX.t_repeated,none
+M2.SectionB.GenX.t_single,none
+M2.SectionB.GenX.usesB_ok,none
+M2.SectionB.GenX.usesTB_ok,none
+M2.SectionB.Guards.guard_empty_domain,none
+M2.SectionB.Guards.guard_function_types,none
+M2.SectionB.Guards.guard_models,propext
+M2.SectionB.Guards.guard_soundS_applied,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Guards.guard_sound_assert,none
+M2.SectionB.Guards.guard_stepsHold_impossible,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Guards.guard_taut_independent,propext
+M2.SectionB.Guards.guard_trace_unsound,"propext, Quot.sound"
+M2.SectionB.Guards.guard_unsound_excluded,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Guards.guard_xsoundS_applied,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Guards.guard_xstepsHold_impossible,"propext, Classical.choice, Quot.sound"
+M2.SectionB.ISound.con_valid,"propext, Classical.choice, Quot.sound"
+M2.SectionB.ISound.ext03_empty_ok,"propext, Classical.choice, Quot.sound"
+M2.SectionB.ISound.exw_of_exInd,none
+M2.SectionB.ISound.id_generalT,none
+M2.SectionB.ISound.pm921_needs_names,none
+M2.SectionB.ISound.pm921_valid,"propext, Classical.choice, Quot.sound"
+M2.SectionB.ISound.pm921_valid_empty,"propext, Classical.choice, Quot.sound"
+M2.SectionB.ISound.stepsHold_ctxO_false,"propext, Quot.sound"
+M2.SectionB.ISound.trace_empty,none
+M2.SectionB.ISound.xatstep_ind,"propext, Classical.choice, Quot.sound"
+M2.SectionB.ISound.xstepsHold_ctxO_false,"propext, Quot.sound"
+M2.SectionB.ISound.xtrace_empty,none
+M2.SectionB.Obs.$decl,none
+M2.SectionB.Obs.MCI_opens,propext
+M2.SectionB.Obs.MI_opens,propext
+M2.SectionB.Obs.contraction_instance_invalid,"propext, Quot.sound"
+M2.SectionB.Obs.contraction_instance_not_derivable,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Obs.instance_invalid,"propext, Quot.sound"
+M2.SectionB.Obs.instance_not_derivable,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Obs.matched_instance_valid,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Obs.mono_valid,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Obs.prenex_valid,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Obs.taut_valid,"propext, Classical.choice, Quot.sound"
+M2.SectionB.RX.PR_traced,none
+M2.SectionB.RX.RStep.toX,none
+M2.SectionB.RX.RSteps.toX,none
+M2.SectionB.RX.RTrace.toX,none
+M2.SectionB.RX.chain921_R,none
+M2.SectionB.RX.chainR,none
+M2.SectionB.RX.chainX_step2_outside,none
+M2.SectionB.RX.extractR,none
+M2.SectionB.RX.id_general_R,none
+M2.SectionB.RX.of_rsteps,none
+M2.SectionB.RX.pm921_R,none
+M2.SectionB.RX.pm921_obstruction_R,none
+M2.SectionB.RX.prenex921_R,none
+M2.SectionB.RX.r_elementary,none
+M2.SectionB.RX.r_obstruction_route_outside,none
+M2.SectionB.RX.r_single,none
+M2.SectionB.RX.topU_apply,none
+M2.SectionB.Recover137.TraceS.toTrace,none
+M2.SectionB.Recover137.eu_instance_not_derivableS,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Recover137.exw_of_exS,none
+M2.SectionB.Recover137.soundS,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Recover137.uu_instance_not_derivableS,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Recover137.witnessed_sup,none
+M2.SectionB.Restricted.MEI_opens,propext
+M2.SectionB.Restricted.MUI_opens,propext
+M2.SectionB.Restricted.PR_traced,none
+M2.SectionB.Restricted.chainEU,none
+M2.SectionB.Restricted.chainR,none
+M2.SectionB.Restricted.chainUU,none
+M2.SectionB.Restricted.eu_instance_invalid,"propext, Quot.sound"
+M2.SectionB.Restricted.eu_instance_not_derivable,"propext, Classical.choice, Quot.sound"
+M2.SectionB.Restricted.pm921_univ_exist,none
+M2.SectionB.Restricted.uu_instance_invalid,"propext, Quot.sound"
+M2.SectionB.Restricted.uu_instance_not_derivable,"propext, Classical.choice, Quot.sound"
+M2.SectionB.RouteA.badF_false_any,"propext, Classical.choice, Quot.sound"
+M2.SectionB.RouteA.dom_default,none
+M2.SectionB.RouteA.dom_nonempty,none
+M2.SectionB.RouteA.existing_bad_step_fails,none
+M2.SectionB.RouteA.not_all_witnessed,none
+M2.SectionB.RouteA.trace_unsound_every_domain,"propext, Classical.choice, Quot.sound"
+M2.SectionB.RouteA.typed_bad_step,none
+M2.SectionB.RouteA.typed_d05,none
+M2.SectionB.RouteA.typed_d06,propext
+M2.SectionB.RouteA.witnessed_iff_sup,none
+M2.SectionB.RouteA.σA_models,propext
+M2.SectionB.S911.g911_iff_con,none
+M2.SectionB.S911.g911_of_con,none
+M2.SectionB.S911.syll,none
+M2.SectionB.S911.toDerives0,none
+M2.SectionB.S911.transportC,none
+M2.SectionB.SupS.PX_tracedS,none
+M2.SectionB.SupS.PX_true,"propext, Classical.choice, Quot.sound"
+M2.SectionB.SupS.TraceS.toTrace,none
+M2.SectionB.SupS.XTraceS.toX,none
+M2.SectionB.SupS.badF_false,"propext, Quot.sound"
+M2.SectionB.SupS.badF_not_supported,"propext, Classical.choice, Quot.sound"
+M2.SectionB.SupS.bad_source_unsupported,none
+M2.SectionB.SupS.chainXS,none
+M2.SectionB.SupS.contraction_instance_not_derivableS,"propext, Classical.choice, Quot.sound"
+M2.SectionB.SupS.ctxO_models,propext
+M2.SectionB.SupS.exw_of_exS,none
+M2.SectionB.SupS.instance_not_derivableS,"propext, Classical.choice, Quot.sound"
+M2.SectionB.SupS.of_stepsS,none
+M2.SectionB.SupS.pm921_exampleS,none
+M2.SectionB.SupS.pm921_example_true,"propext, Classical.choice, Quot.sound"
+M2.SectionB.SupS.singleton_witnesses,none
+M2.SectionB.SupS.soundS,"propext, Classical.choice, Quot.sound"
+M2.SectionB.SupS.trace_derives_badF,none
+M2.SectionB.SupS.trace_unsound,"propext, Quot.sound"
+M2.SectionB.SupS.witnessed_sup,none
+M2.SectionB.SupS.xsoundS,"propext, Classical.choice, Quot.sound"
+M2.SectionB.SupS.σ1_models,none
+M2.SectionB.SupS.σ2_models,none
+M2.SectionB.Transport.Derives0.toDerives,none
+M2.SectionB.Transport.good_instA,none
+M2.SectionB.Transport.pm205_quantified,none
+M2.SectionB.Transport.pm208_quantified,none
+M2.SectionB.Transport.ready_instA,none
+M2.SectionB.Transport.syll_quantified,none
+M2.SectionB.Transport.transport,none
+M2.SectionB.Transport.transport0,none
+M2.SectionB.Transport.transport_911,none
+M2.SectionB.XScope.PEX_traced,none
+M2.SectionB.XScope.PUX_traced,none
+M2.SectionB.XScope.PX_traced,none
+M2.SectionB.XScope.chainEUX,none
+M2.SectionB.XScope.chainUUX,none
+M2.SectionB.XScope.chainX,none
+M2.SectionB.XScope.d07_via,none
+M2.SectionB.XScope.d08_via,none
+M2.SectionB.XScope.embed,none
+M2.SectionB.XScope.ext03_iff,"propext, Classical.choice, Quot.sound"
+M2.SectionB.XScope.ext05_empty,none
+M2.SectionB.XScope.ext05_iff,none
+M2.SectionB.XScope.no_swap,none
+M2.SectionB.XScope.pm921_example,none
+M2.SectionB.XScope.pm921_exist_univ,none
+M2.SectionB.XScope.pm921_univ_univ,none
+M2.SectionB.XScope.unlifted03_wrong,none
+M2.SectionB.XScope.xatstep_iff,"propext, Classical.choice, Quot.sound"
+M2.SectionB.XScope.xhead_kept,none
+M2.SectionB.XScope.xsound,"propext, Classical.choice, Quot.sound"
+M2.TraceSoundness.$decl,"propext, Classical.choice, Quot.sound"
+Principia.NoTaut.C_PM_2_02,none
+Principia.NoTaut.C_PM_2_04,none
+Principia.NoTaut.C_PM_2_05,none
+Principia.NoTaut.C_PM_2_06,none
+Principia.NoTaut.C_PM_2_07,none
+Principia.NoTaut.C_PM_2_2,none
+Principia.NoTaut.C_PM_2_21,none
+Principia.NoTaut.C_PM_2_24,none
+Principia.NoTaut.C_PM_2_3,none
+Principia.NoTaut.C_PM_2_31,none
+Principia.NoTaut.C_PM_2_32,none
+Principia.NoTaut.C_PM_2_36,none
+Principia.NoTaut.C_PM_2_37,none
+Principia.NoTaut.C_PM_2_38,none
+Principia.NoTaut.DerivesC.toDerives,none
+Principia.NoTaut.Lift.D_PM_2_02,none
+Principia.NoTaut.Lift.D_PM_2_04,none
+Principia.NoTaut.Lift.D_PM_2_05,none
+Principia.NoTaut.Lift.D_PM_2_06,none
+Principia.NoTaut.Lift.D_PM_2_07,none
+Principia.NoTaut.Lift.D_PM_2_13,none
+Principia.NoTaut.Lift.D_PM_2_14,none
+Principia.NoTaut.Lift.D_PM_2_2,none
+Principia.NoTaut.Lift.D_PM_2_21,none
+Principia.NoTaut.Lift.D_PM_2_24,none
+Principia.NoTaut.Lift.D_PM_2_3,none
+Principia.NoTaut.Lift.D_PM_2_31,none
+Principia.NoTaut.Lift.D_PM_2_32,none
+Principia.NoTaut.Lift.D_PM_2_36,none
+Principia.NoTaut.Lift.D_PM_2_37,none
+Principia.NoTaut.Lift.D_PM_2_38,none
+Principia.NoTaut.Lift.D_PM_2_45,none
+Principia.NoTaut.Lift.D_PM_2_46,none
+Principia.NoTaut.Lift.D_PM_2_53,none
+Principia.NoTaut.Lift.D_PM_2_54,none
+Principia.NoTaut.Lift.D_PM_2_55,none
+Principia.NoTaut.Lift.D_PM_2_56,none
+Principia.NoTaut.Lift.D_PM_2_67,none
+Principia.NoTaut.Lift.D_PM_2_68,none
+Principia.NoTaut.Lift.D_PM_2_8,none
+Principia.NoTaut.Lift.D_PM_3_03,none
+Principia.NoTaut.Lift.D_PM_3_24,none
+Principia.NoTaut.Lift.D_PM_3_26,none
+Principia.NoTaut.Lift.D_PM_3_31,none
+Principia.NoTaut.Lift.D_PM_3_33,none
+Principia.NoTaut.Lift.D_PM_3_34,none
+Principia.NoTaut.Lift.D_PM_3_35,none
+Principia.NoTaut.Lift.D_PM_3_41,none
+Principia.NoTaut.Lift.D_PM_3_45,none
+Principia.NoTaut.Lift.D_PM_4_13,none
+Principia.NoTaut.Lift.D_PM_4_2,none
+Principia.NoTaut.Lift.D_PM_4_31,none
+Principia.NoTaut.Lift.D_PM_4_33,none
+Principia.NoTaut.Lift.D_PM_4_5,none
+Principia.NoTaut.Lift.D_PM_4_6,none
+Principia.NoTaut.Lift.D_PM_4_62,none
+Principia.NoTaut.Lift.D_PM_4_64,none
+Principia.NoTaut.Lift.D_PM_4_66,none
+Principia.NoTaut.Lift.D_PM_5_31,none
+Principia.NoTaut.Lift.D_eqv,none
+Principia.NoTaut.Lift.D_syll,none
+Principia.NoTaut.Lift2.D_PM_3_37,none
+Principia.NoTaut.Lift2.D_PM_4_1,none
+Principia.NoTaut.Lift2.D_PM_4_21,none
+Principia.NoTaut.Lift2.D_PM_4_3,none
+Principia.NoTaut.Lift2.D_PM_4_87,none
+Principia.NoTaut.M3.needs_taut_2_01,propext
+Principia.NoTaut.M3.needs_taut_2_18,propext
+Principia.NoTaut.M3.needs_taut_2_4,propext
+Principia.NoTaut.M3.needs_taut_2_41,propext
+Principia.NoTaut.M3.needs_taut_2_42,propext
+Principia.NoTaut.M3.needs_taut_2_43,propext
+Principia.NoTaut.M3.needs_taut_2_6,propext
+Principia.NoTaut.M3.needs_taut_2_61,propext
+Principia.NoTaut.M3.needs_taut_2_62,propext
+Principia.NoTaut.M3.needs_taut_2_621,propext
+Principia.NoTaut.M3.needs_taut_2_63,propext
+Principia.NoTaut.M3.needs_taut_2_64,propext
+Principia.NoTaut.M3.needs_taut_2_65,propext
+Principia.NoTaut.M3.needs_taut_2_73,propext
+Principia.NoTaut.M3.needs_taut_2_74,propext
+Principia.NoTaut.M3.needs_taut_2_75,propext
+Principia.NoTaut.M3.needs_taut_2_76,propext
+Principia.NoTaut.M3.needs_taut_2_77,propext
+Principia.NoTaut.M3.needs_taut_2_81,propext
+Principia.NoTaut.M3.needs_taut_2_82,propext
+Principia.NoTaut.M3.needs_taut_2_83,propext
+Principia.NoTaut.M3.needs_taut_3_43,propext
+Principia.NoTaut.M3.needs_taut_3_44,propext
+Principia.NoTaut.M3.needs_taut_4_24,propext
+Principia.NoTaut.M3.needs_taut_4_25,propext
+Principia.NoTaut.M3.needs_taut_4_4,propext
+Principia.NoTaut.M3.needs_taut_4_41,propext
+Principia.NoTaut.M3.needs_taut_4_42,propext
+Principia.NoTaut.M3.needs_taut_4_43,propext
+Principia.NoTaut.M3.needs_taut_4_44,propext
+Principia.NoTaut.M3.needs_taut_4_45,propext
+Principia.NoTaut.M3.needs_taut_4_7,propext
+Principia.NoTaut.M3.needs_taut_4_71,propext
+Principia.NoTaut.M3.needs_taut_4_72,propext
+Principia.NoTaut.M3.needs_taut_4_76,propext
+Principia.NoTaut.M3.needs_taut_4_77,propext
+Principia.NoTaut.M3.needs_taut_4_78,propext
+Principia.NoTaut.M3.needs_taut_4_79,propext
+Principia.NoTaut.M3.needs_taut_4_8,propext
+Principia.NoTaut.M3.needs_taut_4_81,propext
+Principia.NoTaut.M3.needs_taut_4_82,propext
+Principia.NoTaut.M3.needs_taut_4_83,propext
+Principia.NoTaut.M3.needs_taut_5_16,propext
+Principia.NoTaut.M3.needs_taut_5_18,propext
+Principia.NoTaut.M3.needs_taut_5_19,propext
+Principia.NoTaut.M3.needs_taut_5_23,propext
+Principia.NoTaut.M3.needs_taut_5_24,propext
+Principia.NoTaut.M3.needs_taut_5_25,propext
+Principia.NoTaut.M3.needs_taut_5_3,propext
+Principia.NoTaut.M3.needs_taut_5_32,propext
+Principia.NoTaut.M3.needs_taut_5_33,propext
+Principia.NoTaut.M3.needs_taut_5_36,propext
+Principia.NoTaut.M3.needs_taut_5_4,propext
+Principia.NoTaut.M3.needs_taut_5_41,propext
+Principia.NoTaut.M3.needs_taut_5_42,propext
+Principia.NoTaut.M3.needs_taut_5_44,propext
+Principia.NoTaut.M3.needs_taut_5_53,propext
+Principia.NoTaut.M3.needs_taut_5_61,propext
+Principia.NoTaut.M3.needs_taut_5_62,propext
+Principia.NoTaut.M3.needs_taut_5_63,propext
+Principia.NoTaut.M3.needs_taut_5_7,propext
+Principia.NoTaut.M3.needs_taut_5_71,propext
+Principia.NoTaut.M3.needs_taut_5_74,propext
+Principia.NoTaut.M3.sound,propext
+Principia.NoTaut.M3.taut_independent,propext
+Principia.NoTaut.M4a.needs_taut_2_69,propext
+Principia.NoTaut.M4a.sound,propext
+Principia.NoTaut.M4b.needs_taut_5_75,propext
+Principia.NoTaut.M4b.sound,propext
+Principia.NoTaut.Search.free_2_08,none
+Principia.NoTaut.Search.free_2_1,none
+Principia.NoTaut.Search.free_2_11,none
+Principia.NoTaut.Search.free_2_12,none
+Principia.NoTaut.Search.free_2_16,none
+Principia.NoTaut.Search.free_2_25,none
+Principia.NoTaut.Search.free_2_26,none
+Principia.NoTaut.Search.free_2_27,none
+Principia.NoTaut.Search.free_2_47,none
+Principia.NoTaut.Search.free_2_48,none
+Principia.NoTaut.Search.free_2_49,none
+Principia.NoTaut.Search.free_2_5,none
+Principia.NoTaut.Search.free_2_51,none
+Principia.NoTaut.Search.free_2_52,none
+Principia.NoTaut.Search.free_2_521,none
+Principia.NoTaut.Search.free_3_1,none
+Principia.NoTaut.Search.free_3_11,none
+Principia.NoTaut.Search.free_3_12,none
+Principia.NoTaut.Search.free_3_14,none
+Principia.NoTaut.Search.free_3_2,none
+Principia.NoTaut.Search.free_3_21,none
+Principia.NoTaut.Search.free_3_4,none
+Principia.NoTaut.Search.free_5_11,none
+Principia.NoTaut.Search.free_5_12,none
+Principia.NoTaut.Search.free_5_13,none
+Principia.NoTaut.Search.free_5_14,none
+Principia.NoTaut.Search2.free_2_03,none
+Principia.NoTaut.Search2.free_2_15,none
+Principia.NoTaut.Search2.free_2_17,none
+Principia.NoTaut.Search2.free_3_13,none
+Principia.NoTaut.Search2.free_3_22,none
+Principia.NoTaut.Search2.free_3_27,none
+Principia.NoTaut.Search2.free_3_3,none
+Principia.NoTaut.Search2.free_3_42,none
+Principia.NoTaut.Search2.free_4_51,none
+Principia.NoTaut.Search2.free_4_63,none
+Principia.NoTaut.Search2.free_4_67,none
+M2.SectionB.Typed.tev_ren,propext; Quot.sound
+M2.SectionB.Typed.act_eq,propext; Quot.sound
+M2.SectionB.Typed.applyF_iff,propext; Quot.sound
+M2.SectionB.Typed.instantiate_iff,propext; Quot.sound
+M2.SectionB.Typed.generalize_iff,propext; Quot.sound
+M2.SectionB.Typed.expands_iff,propext; Classical.choice; Quot.sound
+M2.SectionB.Typed.atstep_iff,propext; Classical.choice; Quot.sound
+M2.SectionB.Typed.xatstep_iff,propext; Classical.choice; Quot.sound
+M2.SectionB.Typed.tsound,propext; Classical.choice; Quot.sound
+M2.SectionB.Typed.txsound,propext; Classical.choice; Quot.sound
+M2.SectionB.Typed.tgsound,propext; Classical.choice; Quot.sound
+M2.SectionB.Typed.σA_models,propext
+M2.SectionB.Typed.typed_models_exist,propext
+M2.SectionB.Typed.every_type_inhabited,none
+M2.SectionB.Typed.badF_typed_valid,propext; Classical.choice; Quot.sound
+M2.SectionB.Typed.σN_models,propext
+M2.SectionB.Typed.tevalA,propext; Quot.sound
+M2.SectionB.Typed.instance_invalidT,propext; Quot.sound
+M2.SectionB.Typed.contraction_instance_invalidT,propext; Quot.sound
+M2.SectionB.Typed.instance_not_derivable_trace,propext; Classical.choice; Quot.sound
+M2.SectionB.Typed.contraction_instance_not_derivable_trace,propext; Classical.choice; Quot.sound
+M2.SectionB.Typed.instance_not_derivable_G,propext; Classical.choice; Quot.sound
+M2.SectionB.Typed.contraction_instance_not_derivable_G,propext; Classical.choice; Quot.sound
+M2.SectionB.Typed.instance_not_derivable_X,propext; Classical.choice; Quot.sound
+M2.SectionB.Typed.consistent_G,propext; Classical.choice; Quot.sound
+M2.SectionB.Typed.tev_typed,propext
+M2.SectionB.Typed.typed_term_uninterpreted,propext
+M2.SectionB.Sep.chainD,none
+M2.SectionB.Sep.T0_traced,none
+M2.SectionB.Sep.PD_traced,none
+M2.SectionB.Sep.DD_extended,none
+M2.SectionB.Sep.DR_generalized,none
+M2.SectionB.Sep.Wd_not_plain,none
+M2.SectionB.Sep.DR_typed_valid,propext; Classical.choice; Quot.sound
+M2.SectionB.Sep.chainEM,none
+M2.SectionB.Sep.PEM_traced,propext
+M2.SectionB.Sep.EM_extended,propext
+M2.SectionB.Sep.EM_to_DR,none
+M2.SectionB.Sep.chainI,none
+M2.SectionB.Sep.PI_traced,propext
+M2.SectionB.Sep.idDR_extended,propext
+M2.SectionB.Sep.EM_implies_DR,propext
+M2.SectionB.Sep.DR_extended,propext
+M2.SectionB.Sep.CR_generalized,none
+M2.SectionB.Sep.Wr_not_plain,none
+M2.SectionB.Sep.ER_not_generalized,propext; Classical.choice; Quot.sound
+M2.SectionB.Levels.GTraceL.ofX,none
+M2.SectionB.Levels.GTraceL.toG,none
+M2.SectionB.Levels.GTraceL.mono,none
+M2.SectionB.Levels.GTrace.level,propext
+M2.SectionB.Levels.uniform_iff_some_level,propext
+M2.SectionB.Levels.level0_plain,none
+M2.SectionB.Levels.level0_conservative,none
+M2.SectionB.Levels.con_univL,none
+M2.SectionB.Levels.con_existL,none
+M2.SectionB.Levels.con_levelL,propext; Quot.sound
+M2.SectionB.Levels.CR_level1,none
+M2.SectionB.Levels.CR_level0_iff,none
+M2.SectionB.Levels.qdepth_le_qc,propext; Quot.sound
+M2.SectionB.Levels.count_ne_depth,none
+M2.SectionB.Levels.depth_vs_type,none
+M2.SectionB.Levels.count0_not_plain,none
+Principia.NoTaut.M6.N1.sound,propext
+Principia.NoTaut.M6.N1.needs_taut_4_86,propext
+Principia.NoTaut.M6.N1.derivable_4_86,none
+Principia.NoTaut.M6.N2.sound,propext
+Principia.NoTaut.M6.N2.needs_taut_5_15,propext
+Principia.NoTaut.M6.N2.derivable_5_15,none
+Principia.NoTaut.M6.N3.sound,propext
+Principia.NoTaut.M6.N3.needs_taut_5_35,propext
+Principia.NoTaut.M6.N3.derivable_5_35,none
+Principia.NoTaut.M6.N4.sound,propext
+Principia.NoTaut.M6.N4.needs_taut_5_501,propext
+Principia.NoTaut.M6.N4.derivable_5_501,none
+Principia.NoTaut.Affine.perm_imp,propext
+Principia.NoTaut.Affine.app_imp,propext
+Principia.NoTaut.Affine.ASeq.sound,propext
+Principia.NoTaut.Affine.free_2_85,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_2_86,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_3_47,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_3_48,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_11,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_12,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_14,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_15,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_22,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_32,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_36,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_37,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_38,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_39,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_52,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_53,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_54,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_55,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_56,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_57,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_61,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_65,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_73,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_74,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_84,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_4_85,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_5_1,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_5_17,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_5_21,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_5_22,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_5_5,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_5_54,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_5_55,propext; Classical.choice; Quot.sound
+Principia.NoTaut.Affine.free_5_6,propext; Classical.choice; Quot.sound
+M2.SectionB.Star10.tr_ok,none
+M2.SectionB.Star10.liftA,none
+M2.SectionB.Star10.liftC,none
+M2.SectionB.Star10.lift_2_08,none
+M2.SectionB.Star10.lift_5_15,none
+M2.SectionB.Star10.pm101_general,none
+M2.SectionB.Star10.pm1012_general,none
+M2.SectionB.Star10.pm1027_general,none
+M2.SectionB.Star10.good_excludes_function_binders,none

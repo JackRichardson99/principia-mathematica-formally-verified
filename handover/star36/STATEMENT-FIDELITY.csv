@@ -1,0 +1,25 @@
+number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emendation,authority_for_emendation,page_note,lean
+∗36·01,291,definition,P⥏α = α↿P↾α,P⥏α = α↿P↾α,AS PRINTED,,,"printed in the summary and again in the list, both on p. 291",star36_01
+∗36·11,291,proposition,P⥏α = α↿P↾α,P⥏α = α↿P↾α,AS PRINTED,,,,p36_11
+∗36·13,291,proposition,"x(P⥏α)y .≡. x, y ∈ α . xPy","x(P⥏α)y .≡. x, y ∈ α . xPy",AS PRINTED,,,"also in the summary, p. 291",p36_13
+∗36·2,291,proposition,P⥏α ∩̇ Q⥏β = (P ∩̇ Q)⥏(α ∩ β),P⥏α ∩̇ Q⥏β = (P ∩̇ Q)⥏(α ∩ β),AS PRINTED,,,,p36_2
+∗36·201,291,proposition,P⥏α ∩̇ P⥏β = P⥏(α ∩ β),P⥏α ∩̇ P⥏β = P⥏(α ∩ β),AS PRINTED,,,,p36_201
+∗36·202,291,proposition,P⥏α ∩̇ Q⥏α = (P ∩̇ Q)⥏α,P⥏α ∩̇ Q⥏α = (P ∩̇ Q)⥏α,AS PRINTED,,,,p36_202
+∗36·203,291,proposition,P⥏α ∩̇ Q = (P ∩̇ Q)⥏α,P⥏α ∩̇ Q = (P ∩̇ Q)⥏α,AS PRINTED,,,,p36_203
+∗36·21,291,proposition,(P⥏α)⥏β = P⥏(α ∩ β),(P⥏α)⥏β = P⥏(α ∩ β),AS PRINTED,,,,p36_21
+∗36·22,292,proposition,(P⥏α) | (Q⥏α) ⋐ (P | Q)⥏α,(P⥏α) | (Q⥏α) ⋐ (P | Q)⥏α,AS PRINTED,,,"the page has ""⋐""; the transcription has the sign ⥏ there",p36_22
+∗36·23,292,proposition,(P ⊍ Q)⥏α = P⥏α ⊍ Q⥏α,(P ⊍ Q)⥏α = P⥏α ⊍ Q⥏α,AS PRINTED,,,,p36_23
+∗36·24,292,proposition,α ⊂ β .⊃. P⥏α ⋐ P⥏β,α ⊂ β .⊃. P⥏α ⋐ P⥏β,AS PRINTED,,,"the page has ""⋐""; the transcription has the sign ⥏ there",p36_24
+∗36·241,292,proposition,P ⋐ Q .⊃. P⥏α ⋐ Q⥏α,P ⋐ Q .⊃. P⥏α ⋐ Q⥏α,AS PRINTED,,,"the page has ""⋐"" twice; the transcription has the sign ⥏ there",p36_241
+∗36·25,292,proposition,CʻP ⊂ α .≡. P⥏α = P,CʻP ⊂ α .≡. P⥏α = P,AS PRINTED,,,"also in the summary, p. 291",p36_25
+∗36·26,292,proposition,CʻP ∩ α = Λ .⊃. P | (Q⥏α) = Λ̇ . (Q⥏α) | P = Λ̇,CʻP ∩ α = Λ .⊃. P | (Q⥏α) = Λ̇ . (Q⥏α) | P = Λ̇,AS PRINTED,,,,p36_26
+∗36·27,292,proposition,P⥏Λ = Λ̇,P⥏Λ = Λ̇,AS PRINTED,,,"the page has ""⊢ :"" where one dot would do",p36_27
+∗36·28,292,proposition,P⥏V = P,P⥏V = P,AS PRINTED,,,,p36_28
+∗36·29,292,proposition,P⥏α = P ∩̇ α↑α,P⥏α = P ∩̇ α↑α,AS PRINTED,,,"also in the summary, p. 291",p36_29
+∗36·3,292,proposition,P⥏α = P⥏(α ∩ CʻP),P⥏α = P⥏(α ∩ CʻP),AS PRINTED,,,"also in the summary, p. 291",p36_3
+∗36·31,292,proposition,α ∩ CʻP = Λ .⊃. P⥏α = Λ̇,α ∩ CʻP = Λ .⊃. P⥏α = Λ̇,AS PRINTED,,,the transcription has a Latin a for the second α,p36_31
+∗36·32,292,proposition,α ∩ CʻP = β ∩ CʻP .⊃. P⥏α = P⥏β,α ∩ CʻP = β ∩ CʻP .⊃. P⥏α = P⥏β,AS PRINTED,,,,p36_32
+∗36·33,292,proposition,P⥏CʻP = P,P⥏CʻP = P,AS PRINTED,,,"also in the summary, p. 291",p36_33
+∗36·34,292,proposition,CnvʻP⥏α = (P̆)⥏α,Cnvʻ(P⥏α) = (P̆)⥏α,AS PRINTED,,,"""CnvʻP⥏α"" is read as Cnvʻ(P⥏α), as ∗35·53, which is cited, has it; there are no brackets on the page",p36_34
+∗36·35,292,proposition,(P⥏α)² ⋐ (P²)⥏α,(P⥏α)² ⋐ (P²)⥏α,AS PRINTED,,,"the page has ""⋐""; the transcription has the sign ⥏ there",p36_35
+∗36·4,292,proposition,α ∩ DʻR = Λ .∨. α ∩ ᗡʻR = Λ :⊃. (R ⊍ S)⥏α = S⥏α,α ∩ DʻR = Λ .∨. α ∩ ᗡʻR = Λ :⊃. (R ⊍ S)⥏α = S⥏α,AS PRINTED,,,,p36_4

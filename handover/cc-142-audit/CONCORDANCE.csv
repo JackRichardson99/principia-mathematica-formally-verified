@@ -1,0 +1,131 @@
+number,step,printed,printed_citation,lean,lean_field,form,note
+∗22·1,Prop,α ⊂ β. ≡: x ∈ α. ⊃ₓ. x ∈ β,∗4·2 ∗22·01,p22_1,,as printed,a bracket only: no lines to compare
+∗22·2,Prop,α ∩ β = x̂(x ∈ α . x ∈ β),∗20·2 ∗22·02,p22_2,,as printed,a bracket only: no lines to compare
+∗22·3,Prop,α ∪ β = x̂(x ∈ α. ∨. x ∈ β),∗20·2 ∗22·03,p22_3,,as printed,a bracket only: no lines to compare
+∗22·31,Prop,-α = x̂(x ∼∈ α),∗20·2 ∗22·04,p22_31,,as printed,a bracket only: no lines to compare
+∗22·32,Prop,α - β = x̂(x ∈ α . x ∼∈ β),∗20·2 ∗22·05 ∗22·2 ∗20·32,p22_32,,as printed,a bracket only: no lines to compare
+∗22·33,Prop,x ∈ α ∩ β. ≡. x ∈ α . x ∈ β,∗20·3 ∗22·2,p22_33,,as printed,a bracket only: no lines to compare
+∗22·34,Prop,x ∈ α ∪ β. ≡: x ∈ α. ∨. x ∈ β,∗20·3 ∗22·3,p22_34,,as printed,a bracket only: no lines to compare
+∗22·35,Prop,x ∈ -α. ≡. x ∼∈ α,∗20·3 ∗22·31,p22_35,,as printed,a bracket only: no lines to compare
+∗22·351,1,(x) : ∼{x ∈ − α .≡. x ∈ α},∗22·35 . ∗5·19 . ∗10·11,Lines351 p22_351,one,as printed,
+∗22·351,2,∼{(x) : x ∈ − α .≡. x ∈ α},∗10·251,Lines351 p22_351,two,as printed,
+∗22·351,Prop,-α ≠ α,∗20·43 . Transp,Lines351 p22_351,prop,as printed,
+∗22·36,Prop,α ∩ β ∈ Cls,∗20·41,p22_36,,as printed,a bracket only: no lines to compare
+∗22·37,Prop,α ∪ β ∈ Cls,∗20·41,p22_37,,as printed,a bracket only: no lines to compare
+∗22·38,Prop,-α ∈ Cls,∗20·41,p22_38,,as printed,a bracket only: no lines to compare
+∗22·39,1,x ∈ ẑ(φz) ∩ ẑ(ψz) .≡. x ∈ ẑ(φz) . x ∈ ẑ(ψz),∗22·33,Lines39 p22_39,one,as printed,
+∗22·39,2,≡. φx . ψx,∗20·3,Lines39 p22_39,two,as printed,
+∗22·39,Prop,ẑ(φz) ∩ ẑ(ψz) = ẑ(φz . ψz),(1) . ∗20·33,Lines39 p22_39,prop,as printed,
+∗22·391,1,as in the model: x ∈ ẑ(φz) ∩ ẑ(ψz) .≡. x ∈ ẑ(φz) . x ∈ ẑ(ψz),∗22·33,Lines39 p22_391,one,as the model has it,
+∗22·391,2,as in the model: ≡. φx . ψx,∗20·3,Lines39 p22_391,two,as the model has it,
+∗22·391,Prop,ẑ(φz) ∪ ẑ(ψz) = ẑ(φz ∨ ψz),(1) . ∗20·33,Lines39 p22_391,prop,as the model has it,
+∗22·392,1,as in the model: x ∈ ẑ(φz) ∩ ẑ(ψz) .≡. x ∈ ẑ(φz) . x ∈ ẑ(ψz),∗22·33,Lines39 p22_392,one,as the model has it,
+∗22·392,2,as in the model: ≡. φx . ψx,∗20·3,Lines39 p22_392,two,as the model has it,
+∗22·392,Prop,-ẑ(φz) = ẑ(∼φz),(1) . ∗20·33,Lines39 p22_392,prop,as the model has it,
+∗22·4,1,α ⊂ β .≡: x ∈ α .⊃ₓ. x ∈ β :. β ⊂ α .≡: x ∈ β .⊃ₓ. x ∈ α,∗22·1,Lines4 p22_4_lines,one,as printed,
+∗22·4,2,α ⊂ β . β ⊂ α .≡: x ∈ α .⊃ₓ. x ∈ β : x ∈ β .⊃ₓ. x ∈ α,∗4·38,Lines4 p22_4_lines,two,as printed,
+∗22·4,Prop,α ⊂ β . β ⊂ α. ≡: x ∈ α. ≡ₓ. x ∈ β,∗10·22,Lines4 p22_4_lines,prop,as printed,
+∗22·41,Prop,α ⊂ β . β ⊂ α. ≡. α = β,∗22·4 ∗20·43,p22_41,,as printed,a bracket only: no lines to compare
+∗22·42,Prop,α ⊂ α,Id ∗10·11,p22_42,,as printed,a bracket only: no lines to compare
+∗22·43,Prop,α ∩ β ⊂ α,∗3·26 ∗10·11,p22_43,,as printed,a bracket only: no lines to compare
+∗22·44,Prop,α ⊂ β . β ⊂ γ. ⊃. α ⊂ γ,∗10·3,p22_44,,as printed,a bracket only: no lines to compare
+∗22·441,Prop,α ⊂ β . x ∈ α. ⊃. x ∈ β,∗10·1 Imp,p22_441,,as printed,a bracket only: no lines to compare
+∗22·45,1,α ⊂ β . α ⊂ γ .≡: x ∈ α .⊃ₓ. x ∈ β : x ∈ α .⊃ₓ. x ∈ γ,∗22·1,Lines45 p22_45,one,as printed,
+∗22·45,2,… ≡: x ∈ α .⊃ₓ. x ∈ β . x ∈ γ,∗10·29,Lines45 p22_45,two,as printed,
+∗22·45,Prop,α ⊂ β . α ⊂ γ. ≡. α ⊂ β ∩ γ,∗22·33 . ∗10·413,Lines45 p22_45,prop,as printed,
+∗22·46,Prop,x ∈ α . α ⊂ β. ⊃. x ∈ β,∗22·441 Perm,p22_46,,as printed,a bracket only: no lines to compare
+∗22·47,Prop,α ⊂ γ. ⊃. α ∩ β ⊂ γ,∗22·43 ∗22·44,p22_47,,as printed,a bracket only: no lines to compare
+∗22·48,Prop,α ⊂ β. ⊃. α ∩ γ ⊂ β ∩ γ,∗10·31,p22_48,,as printed,a bracket only: no lines to compare
+∗22·481,1,Hp .⊃: α ⊂ β . β ⊂ α,∗22·41,Lines481 p22_481,one,as printed,
+∗22·481,2,⊃: α ∩ γ ⊂ β ∩ γ . β ∩ γ ⊂ α ∩ γ,∗22·48,Lines481 p22_481,two,as printed,
+∗22·481,Prop,α = β. ⊃. α ∩ γ = β ∩ γ,∗22·41,Lines481 p22_481,prop,as printed,
+∗22·49,Prop,α ⊂ β . γ ⊂ δ. ⊃. α ∩ γ ⊂ β ∩ δ,∗10·39,p22_49,,as printed,a bracket only: no lines to compare
+∗22·5,1,x ∈ α ∩ α .≡: x ∈ α . x ∈ α,∗22·33,p22_33,,as printed,
+∗22·5,2,≡: x ∈ α,∗4·24,p22_5a,,as printed,
+∗22·5,Prop,α ∩ α = α,(1) . ∗10·11 . ∗20·43,p22_5,,as printed,
+∗22·51,Prop,α ∩ β = β ∩ α,∗22·33 ∗4·3 ∗10·11 ∗20·43,p22_51,,as printed,a bracket only: no lines to compare
+∗22·52,Prop,(α ∩ β) ∩ γ = α ∩ (β ∩ γ),∗22·33 ∗4·32 ∗10·11 ∗20·43,p22_52,,as printed,a bracket only: no lines to compare
+∗22·54,Prop,α = β. ⊃: α ⊂ γ. ≡. β ⊂ γ,∗20·18,p22_54,,as printed,a bracket only: no lines to compare
+∗22·55,Prop,α = β. ⊃: γ ⊂ α. ≡. γ ⊂ β,∗20·18,p22_55,,as printed,a bracket only: no lines to compare
+∗22·551,Prop,α = β. ⊃. α ∪ γ = β ∪ γ,∗10·411,p22_551,,as printed,a bracket only: no lines to compare
+∗22·56,Prop,α ∪ α = α,∗4·25 ∗10·11,p22_56,,as printed,a bracket only: no lines to compare
+∗22·57,Prop,α ∪ β = β ∪ α,∗4·31 ∗10·11,p22_57,,as printed,a bracket only: no lines to compare
+∗22·58,Prop,α ⊂ α ∪ β . β ⊂ α ∪ β,∗1·3 ∗2·2,p22_58,,as printed,a bracket only: no lines to compare
+∗22·59,1,Hp .≡: x ∈ α .⊃ₓ. x ∈ γ : x ∈ β .⊃ₓ. x ∈ γ,∗22·1,Lines22_59 p22_59,one,as printed,
+∗22·59,2,≡: (x) : x ∈ α .⊃. x ∈ γ : x ∈ β .⊃. x ∈ γ,∗10·22,Lines22_59 p22_59,two,as printed,
+∗22·59,3,≡: (x) : x ∈ α .∨. x ∈ β : ⊃. x ∈ γ,∗4·77 . ∗10·271,Lines22_59 p22_59,three,as printed,
+∗22·59,Prop,α ⊂ γ . β ⊂ γ. ≡. α ∪ β ⊂ γ,∗22·34 . ∗10·413,Lines22_59 p22_59,prop,as printed,
+∗22·6,1,α ⊂ γ . β ⊂ γ .⊃: x ∈ α ∪ β .⊃. x ∈ γ,∗22·59,Lines22_6 p22_6,a,as printed,
+∗22·6,2,x ∈ α ∪ β .⊃: α ⊂ γ . β ⊂ γ .⊃. x ∈ γ,Comm,Lines22_6 p22_6,b,as printed,
+∗22·6,3,x ∈ α ∪ β .⊃: α ⊂ γ . β ⊂ γ .⊃_γ. x ∈ γ,∗10·11·21,Lines22_6 p22_6,one,as printed,
+∗22·6,4,α ⊂ γ . β ⊂ γ .⊃_γ. x ∈ γ :⊃: α ⊂ α ∪ β . β ⊂ α ∪ β .⊃. x ∈ α ∪ β,"∗10·1, that is ∗20·17",Lines22_6 p22_6,c,as printed,
+∗22·6,5,⊃: x ∈ α ∪ β,∗22·58,Lines22_6 p22_6,two,as printed,
+∗22·6,Prop,x ∈ α ∪ β. ≡: α ⊂ γ . β ⊂ γ. ⊃_γ. x ∈ γ,(1) . (2),Lines22_6 p22_6,prop,as printed,
+∗22·61,Prop,α ⊂ β. ⊃. α ⊂ β ∪ γ,∗22·44 ∗22·58,p22_61,,as printed,a bracket only: no lines to compare
+∗22·62,1,x ∈ α .⊃. x ∈ β :≡:. x ∈ α .∨. x ∈ β :≡. x ∈ β,∗4·72,Lines22_62 p22_62,zero,as printed,
+∗22·62,2,≡:. x ∈ α ∪ β .≡. x ∈ β,∗22·34,Lines22_62 p22_62,one,as printed,
+∗22·62,3,α ⊂ β .≡: x ∈ α ∪ β .≡ₓ. x ∈ β,∗10·271,Lines22_62 p22_62,two,as printed,
+∗22·62,Prop,α ⊂ β. ≡. α ∪ β = β,∗20·43,Lines22_62 p22_62,prop,as printed,
+∗22·621,1,as in the model: x ∈ α .⊃. x ∈ β :≡:. x ∈ α .∨. x ∈ β :≡. x ∈ β,∗4·72,Lines22_62 p22_621,zero,as the model has it,
+∗22·621,2,as in the model: ≡:. x ∈ α ∪ β .≡. x ∈ β,∗22·34,Lines22_62 p22_621,one,as the model has it,
+∗22·621,3,as in the model: α ⊂ β .≡: x ∈ α ∪ β .≡ₓ. x ∈ β,∗10·271,Lines22_62 p22_621,two,as the model has it,
+∗22·621,Prop,α ⊂ β. ≡. α ∩ β = α,∗20·43,Lines22_62 p22_621,prop,as the model has it,
+∗22·63,Prop,α ∪ (α ∩ β) = α,∗4·44,p22_63,,as printed,a bracket only: no lines to compare
+∗22·631,Prop,α ∩ (α ∪ β) = α,∗22·58 ∗22·621,p22_631,,as printed,a bracket only: no lines to compare
+∗22·632,Prop,α = β. ⊃. α = α ∩ β,∗22·42 ∗22·621,p22_632,,as printed,a bracket only: no lines to compare
+∗22·633,Prop,α ⊂ β. ⊃. α ∪ γ = (α ∩ β) ∪ γ,∗22·551 ∗22·621,p22_633,,as printed,a bracket only: no lines to compare
+∗22·64,1,α ⊂ γ .⊃. α ∩ β ⊂ γ : β ⊂ γ .⊃. α ∩ β ⊂ γ,∗22·47·51,Lines22_64 p22_64,one,as printed,
+∗22·64,Prop,α ⊂ γ. ∨. β ⊂ γ: ⊃. α ∩ β ⊂ γ,(1) . ∗4·77,Lines22_64 p22_64,prop,as printed,
+∗22·65,Prop,α ⊂ β. ∨. α ⊂ γ: ⊃. α ⊂ β ∪ γ,∗22·61 ∗22·57 ∗4·77,p22_65,,as printed,a bracket only: no lines to compare
+∗22·66,Prop,α ⊂ β. ⊃. α ∪ γ ⊂ β ∪ γ,∗2·38,p22_66,,as printed,a bracket only: no lines to compare
+∗22·68,1,x ∈ {(α ∩ β) ∪ (α ∩ γ)} .≡: x ∈ α ∩ β .∨. x ∈ α ∩ γ,∗22·34,Lines22_68 p22_68,a,as printed,
+∗22·68,2,≡: x ∈ α . x ∈ β .∨. x ∈ α . x ∈ γ,∗22·33,Lines22_68 p22_68,b,as printed,
+∗22·68,3,≡: x ∈ α : x ∈ β .∨. x ∈ γ,∗4·4,Lines22_68 p22_68,c,as printed,
+∗22·68,4,≡: x ∈ α . x ∈ β ∪ γ,∗22·34,Lines22_68 p22_68,d,as printed,
+∗22·68,5,≡: x ∈ α ∩ (β ∪ γ),∗22·33,Lines22_68 p22_68,one,as printed,
+∗22·68,Prop,(α ∩ β) ∪ (α ∩ γ) = α ∩ (β ∪ γ),(1) . ∗10·11 . ∗20·43,Lines22_68 p22_68,prop,as printed,
+∗22·69,1,as in the model: x ∈ {(α ∩ β) ∪ (α ∩ γ)} .≡: x ∈ α ∩ β .∨. x ∈ α ∩ γ,∗22·34,Lines22_68 p22_69,a,as the model has it,
+∗22·69,2,as in the model: ≡: x ∈ α . x ∈ β .∨. x ∈ α . x ∈ γ,∗22·33,Lines22_68 p22_69,b,as the model has it,
+∗22·69,3,as in the model: ≡: x ∈ α : x ∈ β .∨. x ∈ γ,∗4·4,Lines22_68 p22_69,c,as the model has it,
+∗22·69,4,as in the model: ≡: x ∈ α . x ∈ β ∪ γ,∗22·34,Lines22_68 p22_69,d,as the model has it,
+∗22·69,5,as in the model: ≡: x ∈ α ∩ (β ∪ γ),∗22·33,Lines22_68 p22_69,one,as the model has it,
+∗22·69,Prop,(α ∪ β) ∩ (α ∪ γ) = α ∪ (β ∩ γ),(1) . ∗10·11 . ∗20·43,Lines22_68 p22_69,prop,as the model has it,
+∗22·7,Prop,(α ∪ β) ∪ γ = α ∪ (β ∪ γ),∗4·33,p22_7,,as printed,a bracket only: no lines to compare
+∗22·72,Prop,α ⊂ γ . β ⊂ δ. ⊃. α ∪ β ⊂ γ ∪ δ,∗3·48,p22_72,,as printed,a bracket only: no lines to compare
+∗22·73,Prop,α = γ . β = δ. ⊃. α ∪ β = γ ∪ δ,∗10·411,p22_73,,as printed,a bracket only: no lines to compare
+∗22·74,1,α ∩ β ⊂ γ .≡. α ∩ β ⊂ α . α ∩ β ⊂ γ,∗22·43 . ∗4·73,Lines22_74 p22_74,zero,as printed,
+∗22·74,2,≡. α ∩ β ⊂ α ∩ γ,∗22·45,Lines22_74 p22_74,one,as printed,
+∗22·74,3,α ∩ γ ⊂ β .≡. α ∩ γ ⊂ α ∩ β,"(1), γ and β exchanged",Lines22_74 p22_74,two,as printed,
+∗22·74,4,α ∩ β ⊂ γ . α ∩ γ ⊂ β .≡. α ∩ β ⊂ α ∩ γ . α ∩ γ ⊂ α ∩ β,(1) . (2) . ∗4·38,Lines22_74 p22_74,three,as printed,
+∗22·74,Prop,α ∩ β ⊂ γ . α ∩ γ ⊂ β. ≡. α ∩ β = α ∩ γ,∗22·41,Lines22_74 p22_74,prop,as printed,
+∗22·8,Prop,-(-α) = α,∗4·13,p22_8,,as printed,a bracket only: no lines to compare
+∗22·81,Prop,α ⊂ β. ≡. -β ⊂ -α,∗4·1,p22_81,,as printed,a bracket only: no lines to compare
+∗22·811,Prop,α ⊂ -β. ≡. β ⊂ -α,∗4·1 ∗22·8,p22_811,,as printed,a bracket only: no lines to compare
+∗22·82,Prop,α ∩ β ⊂ γ. ≡. α - γ ⊂ -β,∗4·14,p22_82,,as printed,a bracket only: no lines to compare
+∗22·83,Prop,α = β. ≡. -α = -β,∗4·11,p22_83,,as printed,a bracket only: no lines to compare
+∗22·831,Prop,α = -β. ≡. β = -α,∗4·12,p22_831,,as printed,a bracket only: no lines to compare
+∗22·84,Prop,-(α ∩ β) = -α ∨ -β,∗4·51,p22_84,,emended: ∪ for the printed ∨,a bracket only: no lines to compare
+∗22·85,Prop,α ∩ β = -(-α ∨ -β),∗22·84 ∗22·831,p22_85,,emended: ∪ for the printed ∨,a bracket only: no lines to compare
+∗22·86,Prop,-(-α ∩ -β) = α ∪ β,∗4·57,p22_86,,as printed,a bracket only: no lines to compare
+∗22·87,Prop,-α ∩ -β = -(α ∪ β),∗22·86 ∗22·831,p22_87,,as printed,a bracket only: no lines to compare
+∗22·88,Prop,(x) . x ∈ (α ∪ -α),∗2·11,p22_88,,as printed,a bracket only: no lines to compare
+∗22·89,Prop,(x) . x ∼∈ (α - α),∗3·24,p22_89,,as printed,a bracket only: no lines to compare
+∗22·9,Prop,(α ∪ β) - β = α - β,∗5·61,p22_9,,as printed,a bracket only: no lines to compare
+∗22·91,1,x ∈ α .∨. x ∈ β :≡: x ∈ α .∨. x ∈ β . x ∼∈ α,∗5·63,Lines22_91 p22_91,a,as printed,
+∗22·91,2,x ∈ α ∪ β .≡: x ∈ α .∨. x ∈ (β − α),∗22·33·34·35,Lines22_91 p22_91,b,as printed,
+∗22·91,3,≡: x ∈ α ∪ (β − α),∗22·34,Lines22_91 p22_91,one,as printed,
+∗22·91,Prop,α ∪ β = α ∪ (β - α),(1) . ∗10·11 . ∗20·43,Lines22_91 p22_91,prop,as printed,
+∗22·92,Prop,α ⊂ β. ⊃. β = α ∪ (β - α),∗22·91 ∗22·62,p22_92,,as printed,a bracket only: no lines to compare
+∗22·93,1,x ∈ α .⊃: x ∼∈ β .≡. ∼(x ∈ α . x ∈ β),∗4·73 . Transp,Lines22_93 p22_93,a,as printed,
+∗22·93,2,≡. x ∼∈ (α ∩ β),∗22·33,Lines22_93 p22_93,b,as printed,
+∗22·93,3,x ∈ α . x ∼∈ β .≡. x ∈ α . x ∼∈ (α ∩ β),∗5·32,Lines22_93 p22_93,c,as printed,
+∗22·93,4,x ∈ α − β .≡. x ∈ α − (α ∩ β),∗22·35·33,Lines22_93 p22_93,d,as printed,
+∗22·93,Prop,α - β = α - (α ∩ β),∗10·11 . ∗20·43,Lines22_93 p22_93,prop,as printed,
+∗22·94,1,(α) . fα .⊃. f(− α),"∗10·1, that is ∗20·17",Lines22_94 p22_94,a,as printed,
+∗22·94,2,(α) . fα .⊃. (α) . f(− α),∗10·11·21,Lines22_94 p22_94,one,as printed,
+∗22·94,3,(α) . f(− α) .⊃. f{− (− α)},"∗10·1, that is ∗20·17",Lines22_94 p22_94,c,as printed,
+∗22·94,4,⊃. fα,∗22·8 . ∗20·18,Lines22_94 p22_94,d,as printed,
+∗22·94,5,(α) . f(− α) .⊃. (α) . fα,∗10·11·21,Lines22_94 p22_94,two,as printed,
+∗22·94,Prop,(α) . fα. ≡. (α) . f(-α),(1) . (2),Lines22_94 p22_94,prop,as printed,
+∗22·95,1,(α) . ∼fα .≡. (α) . ∼f(− α),∗22·94,Lines22_95 p22_95,one,as printed,
+∗22·95,Prop,(∃α) . fα. ≡. (∃α) . f(-α),(1) . Transp . ∗20·6,Lines22_95 p22_95,prop,as printed,

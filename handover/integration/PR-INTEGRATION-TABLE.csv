@@ -1,0 +1,145 @@
+pr,title,head,base,group,chain_position,segment,dry_run_result
+10,M1: reconstruct ∗3·01–03 (logical-product pilot),issue-4-logical-product-pilot,main,off-chain,,,clean
+14,"M1-R · Restore printed proof steps in ∗3·24, ∗4·32, ∗5·31 and ∗5·75",review/section-a-print-order,main,off-chain,,,clean
+15,M2 · Test capture and type constraints before choosing an encoding,research/m2-substitution-probes,main,research chain,1,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+16,Record the Section A merge and correct the ∗2·15 and ∗2·67 proof summaries,docs/section-a-merged-audit,main,off-chain,,,clean
+17,M2 · Validate named contexts before translating to indices,research/m2-named-context-checks,research/m2-substitution-probes,research chain,2,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+18,M2 · Test weakening and substitution inside quantified replacements,research/m2-weakening-cutoff,research/m2-named-context-checks,research chain,3,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+19,M1-R · Restore Fact and both lines of ∗3·47 on p. 119,review/section-a-page-119,review/section-a-print-order,off-chain,,,clean
+20,M1-R · Restore Exportation and the numbered lines of ∗3·44,review/section-a-exportation,review/section-a-page-119,off-chain,,,clean
+21,M1-R · Restore the five steps of ∗4·72 on p. 126,review/section-a-4-72,review/section-a-exportation,off-chain,,,clean
+22,M1-R · Recover the linked demonstrations of ∗4·78 and ∗4·79,review/section-a-page-127,review/section-a-4-72,off-chain,,,clean
+23,M1-R · Restore the middle exchange in ∗4·38 and ∗4·39,review/section-a-middle-factors,review/section-a-page-127,off-chain,,,clean
+24,M2 · Prove named composition after resolution and exhibit failure without freshness,research/m2-named-composition,research/m2-weakening-cutoff,research chain,4,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+25,M1-R · Resolve the Simp citation in ∗4·73 using pp. 103 and 127,review/section-a-simp-473,review/section-a-middle-factors,off-chain,,,clean
+26,M1-R · Restore ∗5·18 and reconcile three Comp citations on page 130,review/section-a-page-130,review/section-a-simp-473,off-chain,,,clean
+27,M2 · Check typing throughout both substitution orders under shadowing,research/m2-composition-typing,research/m2-named-composition,research chain,5,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+28,M1-R · Recover the two numbered lines of ∗5·17 before ∗5·18,review/section-a-5-17,review/section-a-page-130,off-chain,,,clean
+29,M2 · Characterize exactly when sequential substitution composes,research/m2-composition-criterion,research/m2-composition-typing,research chain,6,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+30,M2 · Transfer the exact composition criterion to names and test both exceptions,research/m2-resolved-criterion,research/m2-composition-criterion,research chain,7,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+31,M2 · Resolve the coincident-target case for sequential substitution,research/m2-repeated-target,research/m2-resolved-criterion,research chain,8,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+32,M1-R · Restore both numbered lines and distribution in ∗5·15,review/section-a-5-15,review/section-a-5-17,off-chain,,,clean
+33,M1-R · Restore the three numbered steps of ∗5·16,review/section-a-5-16,review/section-a-5-15,off-chain,,,clean
+34,M1-R · Reconcile Comp and the projections in ∗5·75,review/section-a-comp-575,review/section-a-5-16,off-chain,,,clean
+35,M1-R · Derive ∗5·36 using Ass and ∗4·38,review/section-a-5-36,review/section-a-comp-575,off-chain,,,clean
+36,M1-R · Recover ∗4·74 in ∗5·7 and both lines of ∗5·71,review/section-a-page-131,review/section-a-5-36,off-chain,,,clean
+37,M2 · Verify unequal repeated-predicate paths in one typing context,research/m2-typed-repeated-target,research/m2-repeated-target,research chain,9,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+38,M1-R · Recover the citation routes for ∗5·44 and ∗5·54,review/section-a-5-44-54,review/section-a-page-131,off-chain,,,clean
+39,M2 · Prove scope bounds and the bound-predicate regression,research/m2-shadowed-scope,research/m2-typed-repeated-target,research chain,10,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+40,M1-R · Use ∗4·73 and ∗4·87 in three p. 130 demonstrations,review/section-a-exportation-citations,review/section-a-5-44-54,off-chain,,,clean
+41,M1-R · Reconcile Transp in ∗5·14 and restore ∗4·36 in ∗5·23,review/section-a-transp-and-replacement,review/section-a-exportation-citations,off-chain,,,clean
+42,M2 · Prove lexical typing agrees with resolution in both directions,research/m2-resolution-typing,research/m2-shadowed-scope,research chain,11,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+43,Compare the two readings of ∗2·52 with a 1925 scan and the step at ∗2·521,codex/e002-source-review,main,off-chain,,,"skipped (external contributor PR, untouched)"
+44,M2 · Reject duplicate free names before resolving binders,research/m2-free-declarations,research/m2-resolution-typing,research chain,12,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+45,∗4·32 · Test the literal ∗4·12 citation against line (1),review/section-a-432-scope,review/section-a-transp-and-replacement,off-chain,,,clean
+46,M2 · Preserve named typing and substitution across free declaration permutations,research/m2-free-permutation,research/m2-free-declarations,research chain,13,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+47,∗4·78–79 · Check grouping and both limits of the class analogy,review/section-a-478-479,review/section-a-432-scope,off-chain,,,clean
+48,Section B · Preserve assertions under free signature extension with fixed hypotheses,research/section-b-signature-transport,research/m2-free-permutation,research chain,14,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+49,M2 · Test ∗9·14 and the converse in the note on ∗10·121,research/m2-914-significance,research/section-b-signature-transport,research chain,15,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+50,∗5·53 and ∗5·75 · Check both grouping conventions and isolate the first premise,review/section-a-553-575,review/section-a-478-479,off-chain,,,clean
+51,M2 · Distinguish one predicate from repeated notation across signatures,research/m2-significance-common-signature,research/m2-914-significance,research chain,16,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+52,M2 · Test ∗9·15 with and without a required occurrence,research/m2-915-instance-body,research/m2-significance-common-signature,research chain,17,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+53,∗5·54–55 · Check the individual alternatives before comparing disjunctions,review/section-a-554-transp,review/section-a-553-575,off-chain,,,clean
+54,M2 · Recover a body from opening at a fresh name and test a collision,research/m2-fresh-opening,research/m2-915-instance-body,research chain,18,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+55,M2 · Test why the ∗9·15 experiment supplies an argument,research/m2-915-witness,research/m2-fresh-opening,research chain,19,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+56,M2 · Trace derived ∗9·2 separately from primitive ∗10·1,research/m2-92-101-methods,research/m2-915-witness,research chain,20,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+57,∗5·62–63 · Use the full printed equivalence and retain both double negations,review/section-a-562-563,review/section-a-554-transp,off-chain,,,clean
+58,M2 · Test the ∗9·05 boundary with a quantified right disjunct,research/m2-92-quantified-control,research/m2-92-101-methods,research chain,21,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+59,∗9·21 · Separate the two ∗9·08 steps at lines (6) and (7),research/m2-921-scope,research/m2-92-quantified-control,research chain,22,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+60,∗9·21 · Distinguish selecting occurrences from closing every z,research/m2-921-selective,research/m2-921-scope,research chain,23,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+61,∗5·71 · Check the scope of Hp and the exact absorption condition,review/section-a-571-condition,review/section-a-562-563,off-chain,,,clean
+62,∗9·21 · Connect all lines and verify typing through the two ∗9·08 folds,research/m2-921-context,research/m2-921-selective,research chain,24,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+63,∗9·22 · Trace existential monotonicity and reject the ∗9·21 index order,research/m2-922-dual,research/m2-921-context,research chain,25,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+64,∗9·23–24 · Specialize both monotonicity traces to one predicate,research/m2-923-924-identity,research/m2-922-dual,research chain,26,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+65,∗5·74 · Follow the printed chain before reversing the result,review/section-a-574-print-order,review/section-a-571-condition,off-chain,,,clean
+66,Audit · Distinguish local let/have names from derived rule dependencies,tests/lean-refs-local-bindings,review/section-a-574-print-order,off-chain,,,clean
+67,∗9·25 · Supply the compound ∗9·23 instance before folding ∗9·04,research/m2-925-context,research/m2-923-924-identity,research chain,27,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+68,∗9·3 · Trace selective Taut through line (4),research/m2-93-selective,research/m2-925-context,research chain,28,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+69,∗5·44 · Recover both factors directly from ∗4·76,review/section-a-544-projection,tests/lean-refs-local-bindings,off-chain,,,clean
+70,∗9·3 · Separate the final universal fold from the ∗9·21 obligation,research/m2-93-universal-fold,research/m2-93-selective,research chain,29,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+71,∗9·31 · Compare the first two lines under ∗9·06 and ∗9·07,research/m2-931-mixed,research/m2-93-universal-fold,research chain,30,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+72,∗9·11 · Require both disjuncts to instantiate the same elementary body,research/m2-911-instance,research/m2-931-mixed,research chain,31,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+73,∗9·31 · Trace through (3) and check the two final existential folds,research/m2-931-folds,research/m2-911-instance,research chain,32,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+74,∗9·31 · Prove the separated matrix equivalence and isolate the outer fold,research/m2-931-separated,research/m2-931-folds,research chain,33,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+75,∗9·32–33 · Trace elementary Add under distinct quantifiers,research/m2-932-933,research/m2-931-separated,research chain,34,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+76,∗9·32 · Supply the ∗9·25 instance for the printed proof,research/m2-932-printed,research/m2-932-933,research chain,35,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+77,∗9·34–35 · Trace Add with different antecedent and consequent matrices,research/m2-934-935,research/m2-932-printed,research chain,36,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+78,∗9·36–371 · Trace both directions of quantified permutation,research/m2-936-371,research/m2-934-935,research chain,37,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+79,∗9·4–421 · Check all six placements of quantified Assoc,research/m2-94-assoc,research/m2-936-371,research chain,38,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+80,∗9·5 · Test the Sum citation against ∗2·38 and the 1910 transcriptions,research/m2-95-sum,research/m2-94-assoc,research chain,39,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+81,Section A · Check six definition equations and reject reassociation of ∗2·33,audit/section-a-definition-body-233,main,off-chain,,,clean
+82,Section A · Detect coordinated changes to the shared calculus,audit/section-a-basis-baseline,main,off-chain,,,clean
+83,"Section A · Correct ∗2·15, ∗3·3 and the two directions of ∗4·71",review/section-a-471-converse,main,off-chain,,,conflict in Solution.lean ; aborted
+84,Section A · Reconcile ledger targets and require four specific Lean failures,audit/section-a-paired-regressions,audit/section-a-definition-body-233,off-chain,,,clean
+85,M2 · Distinguish two well-typed captures of R y under nested binders,research/m2-two-binder-capture,research/m2-95-sum,research chain,40,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+86,∗2·36–43 · Reconstruct both permutation orders and distinguish the two contractions,review/section-a-236-238-orders,review/section-a-471-converse,off-chain,,,conflict in Solution.lean ; aborted
+87,M2 · Prove the two-capture criterion for arbitrary relations,research/m2-capture-criterion,research/m2-two-binder-capture,research chain,41,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+88,∗2·45–521 · Distinguish the readings and refute the short inference,review/section-a-245-252-syntax,review/section-a-236-238-orders,off-chain,,,conflict in Solution.lean ; aborted
+89,M2 · Evaluate the actual two-binder substitution and reject argument reversal,research/m2-evaluate-two-binders,research/m2-capture-criterion,research chain,42,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+90,M2 · Prove substitution commutes with evaluation through arbitrary binder depth,research/m2-semantic-substitution,research/m2-evaluate-two-binders,research chain,43,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+91,∗2·53–65 · Restore the two lines of ∗2·6 and both orders of Perm at ∗2·64,review/section-a-253-265,review/section-a-245-252-syntax,off-chain,,,conflict in Solution.lean ; aborted
+92,M2 · Prove recursive evaluator safety and expose masked predicate quantification,research/m2-evaluator-domain,research/m2-semantic-substitution,research chain,44,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+93,∗2·68–74 · Restore line (1) and compare Assoc with lifted Perm,review/section-a-268-274,review/section-a-253-265,off-chain,,,conflict in Solution.lean ; aborted
+94,∗2·75–83 · Compare two exchanges and isolate the effect of ∗2·33 grouping,review/section-a-275-28,review/section-a-268-274,off-chain,,,conflict in Solution.lean ; aborted
+95,M2 · Characterize named substitution safety under shadowing and empty domains,research/m2-named-reachability,research/m2-evaluator-domain,research chain,45,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+96,∗2·85–86 · Check the missing premise in the application of ∗2·83,review/section-a-285-286,review/section-a-275-28,off-chain,,,conflict in Solution.lean ; aborted
+97,M2 · Classify unsafe replacements by type and lexical visibility,research/m2-replacement-types,research/m2-named-reachability,research chain,46,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+98,∗3·03 · Distinguish the self-citation from a repeated-argument transcription,review/e003-distinct-arguments,review/section-a-285-286,off-chain,,,conflict in Solution.lean ; aborted
+99,M2 · Reject unsupported quantification before evaluating the body,research/m2-quantifier-diagnostic,research/m2-replacement-types,research chain,47,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+100,∗3·22 and ∗3·26 · Put the printed line numbers after the cited inferences,review/section-a-322-327,review/e003-distinct-arguments,off-chain,,,conflict in Solution.lean ; aborted
+101,M2 · Prove completeness and uniqueness of the first quantifier diagnostic,research/m2-diagnostic-completeness,research/m2-quantifier-diagnostic,research chain,48,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+102,∗3·22 · Reconcile the ledger’s ∗2·03 with the printed Transp step,review/section-a-322-transposition,review/section-a-322-327,off-chain,,,conflict in Solution.lean ; aborted
+103,M2 · Determine when an unsupported replacement preempts the first diagnostic,research/m2-substitution-priority,research/m2-diagnostic-completeness,research chain,49,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+104,∗3·33–34 · Check both orders of Syll and the shared ∗2·05 ledger edge,review/syll-333-334,review/section-a-322-transposition,off-chain,,,conflict in Solution.lean ; aborted
+105,M2 · Predict exact diagnostic paths without constructing the substituted term,research/m2-predict-path,research/m2-substitution-priority,research chain,50,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+106,∗3·37–43 · Restore printed lines and check Transp and Syll expansions,review/section-a-337-lines,review/syll-333-334,off-chain,,,conflict in Solution.lean ; aborted
+107,M2 · Verify simultaneous replacement and predict the first unsupported quantifier,research/m2-simultaneous-diagnostics,research/m2-predict-path,research chain,51,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+108,Baseline · Reconcile 95 open pull requests with the Section A review and Principia,docs/baseline-reconciliation,main,off-chain,,,clean
+109,Section A · Check the three calculus copies against a proposed specification,audit/section-a-calculus-specification,main,off-chain,,,comparator.yml union-resolved
+110,∗3·1 and ∗3·11 · Require the unexpanded statement forms in both modules,audit/section-a-unexpanded-3-1,main,off-chain,,,clean
+111,Reconcile · Classify the eight M1-R declarations for #84 and expose the ∗2·33 fixture conflict,integration/m1r-with-coverage-roles,review/section-a-544-projection,off-chain,,,clean
+112,Reconcile · Combine the S2 and M1-R stacks and describe the kept ∗3·3 term,integration/s2-s1-exportation,review/section-a-337-lines,off-chain,,,clean
+113,Section A · Carry over the review branch's substitution controls and metatheory statements,audit/section-a-controls-carryover,main,off-chain,,,comparator.yml union-resolved
+114,CL-005 · Require every fail_if_success negative test to fail by type mismatch,audit/cl-005-negative-tests,main,off-chain,,,comparator.yml union-resolved
+115,CL-010 · Formal and PM-MATS dependency graphs of Section A from the elaborated terms,research/cl-010-dependency-graphs,main,off-chain,,,clean
+116,CL-014 · Embed the Section A calculus into the M2 formula language and prove conservativity,research/m2-section-a-bridge,research/m2-simultaneous-diagnostics,off-chain,,,comparator.yml union-resolved
+117,"CL-016 · Renaming identity, composition and lifting for M2 terms",research/m2-renaming-laws,research/m2-simultaneous-diagnostics,off-chain,,,comparator.yml union-resolved
+118,CL-017 · Interpret SectionB formulas and prove the assertion rules sound,research/m2-quantified-soundness,research/m2-simultaneous-diagnostics,research chain,52,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+119,M2: alpha-equivalence on named syntax (CL-016),research/m2-alpha-equivalence,research/m2-simultaneous-diagnostics,off-chain,,,conflict in .github/workflows/comparator.yml Research/M2/README.md ; aborted
+120,Section B implementation ledger (CL-018),research/cl-018-section-b-ledger,research/m2-simultaneous-diagnostics,off-chain,,,clean
+121,Ramified types: preliminary specification (CL-021),research/cl-021-ramified-types,research/m2-simultaneous-diagnostics,off-chain,,,comparator.yml union-resolved
+122,M2: truth of the definitional expansions (CL-016/017),research/m2-expands-semantics,research/m2-quantified-soundness,research chain,53,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+123,CL-006: move the ∗5·53 grouping example to a test file,integration/cl-006-grouping-resolution,integration/m1r-with-coverage-roles,off-chain,,,clean
+124,CL-025: existential import of the M2 expansions,research/cl-025-existential-import,research/m2-expands-semantics,research chain,54,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+125,Follow the printed routes of ∗2·38 and ∗4·2 (CL-027),research/cl-027-printed-routes,review/section-a-544-projection,off-chain,,,conflict in Solution.lean ; aborted
+126,Uniform existential import of d05–d08 (CL-034),research/cl-034-uniform-existential-import,research/cl-025-existential-import,off-chain,,,comparator.yml union-resolved
+127,Regression controls for the quantified definitions (CL-033),research/cl-033-definition-tests,research/cl-025-existential-import,off-chain,,,comparator.yml union-resolved
+128,Name ∗9·501 on the existential case of ∗9·5 (CL-036),research/cl-036-star9-501,research/m2-simultaneous-diagnostics,off-chain,,,clean
+129,Trace ∗9·3 without its conditional premise (CL-038),research/cl-038-star9-3,research/m2-simultaneous-diagnostics,off-chain,,,comparator.yml union-resolved
+130,"Trace ∗9·51, ∗9·511, ∗9·52 and ∗9·521 (CL-039)",research/cl-039-star9-51-52,research/m2-simultaneous-diagnostics,off-chain,,,comparator.yml union-resolved
+131,Soundness of the ∗9 proof trace (CL-040),research/cl-040-trace-soundness,research/cl-025-existential-import,research chain,55,A: baseline M2,"merged (as part of chain top, no conflict with main)"
+132,Experimental: ∗9·31 relative to one extended ∗9·03 case (CL-052),research/cl-052-star9-31-scope,research/cl-040-trace-soundness,off-chain,,,"merged, then reverted: adds AtStep.univExist to the baseline and breaks Obstruction921, IntegratedSoundness and TypedSemantics"
+133,Checked examples of the printed binding conventions (CL-035),research/cl-035-binding-examples,research/m2-simultaneous-diagnostics,off-chain,,,comparator.yml union-resolved
+134,Embed Section A in the ∗9 calculus (CL-041),research/cl-041-conservativity,research/cl-040-trace-soundness,off-chain,,,comparator.yml union-resolved
+135,Where the ∗9·21 method of #129 breaks down (CL-053),research/cl-053-star921-obstruction,research/cl-040-trace-soundness,research chain,56,B: restricted and extended (experimental),"merged (as part of chain top, no conflict with main)"
+136,Experimental: ∗9·03–∗9·06 for compound operands and ∗9·21 at the #135 bodies (CL-062 to CL-064),research/cl-062-extended-scope,research/cl-053-star921-obstruction,research chain,57,B: restricted and extended (experimental),"merged (as part of chain top, no conflict with main)"
+137,∗9·21 in the unchanged calculus for one universal and one existential body (CL-065),research/cl-065-unchanged-route,research/cl-053-star921-obstruction,off-chain,,,comparator.yml union-resolved
+138,"General quantifier extraction and general ∗9·21, experimental (CL-070, CL-071)",research/cl-070-general-extraction,research/cl-062-extended-scope,research chain,58,B: restricted and extended (experimental),"merged (as part of chain top, no conflict with main)"
+139,"Restricted extension, universal before existential, experimental (CL-072)",research/cl-072-restricted-extension,research/cl-070-general-extraction,off-chain,,,comparator.yml union-resolved
+140,"Generalized contraction, experimental (CL-073)",research/cl-073-generalized-contraction,research/cl-070-general-extraction,research chain,59,B: restricted and extended (experimental),"merged (as part of chain top, no conflict with main)"
+141,"∗1 primitives at quantified formulas by a schema theorem, experimental (CL-074)",research/cl-074-generalized-primitives,research/cl-073-generalized-contraction,research chain,60,B: restricted and extended (experimental),"merged (as part of chain top, no conflict with main)"
+142,"Transport of Section A to quantified formulas, experimental (CL-075)",research/cl-075-section-a-transport,research/cl-074-generalized-primitives,research chain,61,B: restricted and extended (experimental),"merged (as part of chain top, no conflict with main)"
+143,"The soundness defect, its exact generality and a dependency audit (CL-078, CL-081, CL-082)",research/cl-081-soundness-defect,research/cl-075-section-a-transport,research chain,62,B: restricted and extended (experimental),"merged (as part of chain top, no conflict with main)"
+144,"Supported sub-calculi: satisfiable soundness, certificates, recovered #135 results (CL-083 to CL-085)",research/cl-083-supported-soundness,research/cl-081-soundness-defect,research chain,63,B: restricted and extended (experimental),"merged (as part of chain top, no conflict with main)"
+145,Recover the #137 results in the supported sub-calculus (CL-085),research/cl-085-recover-137,research/cl-065-unchanged-route,off-chain,,,comparator.yml union-resolved
+146,"∗9·11 and existential contraction; Section A without ∗1·2 (CL-086, CL-087)",research/cl-086-star9-11,research/cl-083-supported-soundness,research chain,64,B: restricted and extended (experimental),"merged (as part of chain top, no conflict with main)"
+147,Permanent semantic regression guards (CL-088),research/cl-088-regression,research/cl-086-star9-11,research chain,65,B: restricted and extended (experimental),"merged (as part of chain top, no conflict with main)"
+148,"Generalized ∗9·11: calculus, soundness, contraction and transport (CL-090 to CL-093)",research/cl-090-generalized-911,research/cl-088-regression,research chain,66,C: generalized ∗9·11 (experimental; not for main per 23 Dec decision),"merged (as part of chain top, no conflict with main)"
+149,"Route A feasibility and the strength of generalized ∗9·11 (CL-095, CL-096)",research/cl-095-typed-conservativity,research/cl-090-generalized-911,research chain,67,C: generalized ∗9·11 (experimental; not for main per 23 Dec decision),"merged (as part of chain top, no conflict with main)"
+150,"Section A and ∗1·2: 85 free, 65 need it, 38 open (CL-094)",research/cl-094-contraction-classification,research/cl-095-typed-conservativity,research chain,68,C: generalized ∗9·11 (experimental; not for main per 23 Dec decision),"merged (as part of chain top, no conflict with main)"
+151,"Typed semantics and the ∗9·11 architecture decision (CL-101, CL-102)",research/cl-102-typed-semantics,research/cl-094-contraction-classification,research chain,69,C: generalized ∗9·11 (experimental; not for main per 23 Dec decision),"merged (as part of chain top, no conflict with main)"
+152,GTrace versus XTrace: the drinker does not separate them (CL-103),research/cl-103-separation,research/cl-102-typed-semantics,research chain,70,C: generalized ∗9·11 (experimental; not for main per 23 Dec decision),"merged (as part of chain top, no conflict with main)"
+153,Successive extension of ∗9·11 by level (CL-105),research/cl-105-successive-extension,research/cl-103-separation,research chain,71,C: generalized ∗9·11 (experimental; not for main per 23 Dec decision),"merged (as part of chain top, no conflict with main)"
+154,All 38 remaining Section A schemata settled (CL-104),research/cl-104-remaining-schemata,research/cl-105-successive-extension,research chain,72,C: generalized ∗9·11 (experimental; not for main per 23 Dec decision),"merged (as part of chain top, no conflict with main)"
+155,∗9 completion audit of all 49 entries (CL-106),research/cl-106-star9-audit,research/cl-104-remaining-schemata,research chain,73,C: generalized ∗9·11 (experimental; not for main per 23 Dec decision),"merged (as part of chain top, no conflict with main)"
+156,∗10 prerequisites on the experimental calculi (CL-107),research/cl-107-star10-readiness,research/cl-106-star9-audit,research chain,74,C: generalized ∗9·11 (experimental; not for main per 23 Dec decision),"merged (as part of chain top, no conflict with main)"

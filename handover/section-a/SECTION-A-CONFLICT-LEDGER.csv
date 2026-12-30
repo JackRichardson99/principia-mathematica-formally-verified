@@ -1,0 +1,115 @@
+block,kind,stack1_prs,stack2_prs,pr125,revised_by,conflict,kept,alternative,in_reconciled_branch,same_as_dry_run_8fd211c
+Principia.PM_2_15,declaration,,#83,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_36,declaration,,#86,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_37,declaration,,#86,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_38,declaration,,#86,#125,stack 2 and #125,yes,"#125 term (printed: ""exactly analogous to ∗2·36"")",Research/SectionA/Alternatives.lean: PM_2_38_via_2_36 (#86 term); #86 example via ∗2·37 kept in Solution.lean,present,False
+example after Principia.PM_2_38,example,,#86,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_4,declaration,,#86,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_41,declaration,,#86,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_2_41,example,,#86,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_42,declaration,,#86,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_43,declaration,,#86,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_45,declaration,,#88,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_46,declaration,,#88,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_47,declaration,,#88,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_48,declaration,,#88,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_49,declaration,,#88,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_5,declaration,,#88,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_51,declaration,,#88,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_2_51,example,,#88,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_52,declaration,,#88,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_2_52,example,,#88,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_521,declaration,,#88,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_53,declaration,,#91,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_54,declaration,,#91,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_55,declaration,,#91,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_56,declaration,,#91,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_6,declaration,,#91,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_61,declaration,,#91,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_62,declaration,,#91,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_621,declaration,,#91,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_63,declaration,,#91,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_64,declaration,,#91,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_2_64,example,,#91,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_65,declaration,,#91,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_68,declaration,,#93,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_69,declaration,,#93,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_74,declaration,,#93,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_2_74,example,,#93,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_75,declaration,,#94,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_2_75,example,,#94,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_8,declaration,,#94,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_81,declaration,,#94,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_82,declaration,,#94,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_83,declaration,,#94,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_2_83,example,,#94,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_2_85,declaration,,#96,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_2_85,example,,#96,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_3_03,declaration,,#83 #98,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_3_03,example,,#98,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_3_03',example,,#98,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_3_14,declaration,,#98,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_3_14,example,,#98,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_3_2,declaration,,#98,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_3_2,example,,#98,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_3_22,declaration,,#100 #102,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_3_22,example,,#100 #102,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_3_22',example,,#102,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_3_24,declaration,#14,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_3_26,declaration,,#100,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_3_27,declaration,,#100,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_3_27,example,,#100,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_3_3,declaration,#20,#83,,both stacks,yes,stack 1 (#20) term; docstring rewritten for the kept term,Research/SectionA/Alternatives.lean: PM_3_3_main_route (main 18a14c9 term),present,False
+Principia.PM_3_34,declaration,,#104,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_3_34,example,,#104,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_3_34',example,,#104,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_3_37,declaration,,#106,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_3_37,example,,#106,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_3_4,declaration,,#106,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_3_4,example,,#106,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_3_42,declaration,,#106,,stack 2,no,stack 2 revision (only revision),,present,True
+example after Principia.PM_3_42,example,,#106,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_3_43,declaration,,#106,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_3_44,declaration,#20,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_3_45,declaration,#19,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_3_47,declaration,#19,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_4_2,declaration,,,#125,#125 against main only,no,#125 term ([Id.∗3·2]),Research/SectionA/Alternatives.lean: PM_4_2_via_3_03 (main term),present,False
+Principia.PM_4_32,declaration,#14,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_4_37,declaration,#23,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_4_38,declaration,#23,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_4_39,declaration,#23,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_4_71,declaration,,#83,,stack 2,no,stack 2 revision (only revision),,present,True
+Principia.PM_4_72,declaration,#21,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_4_78,declaration,#22 #47,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_4_79,declaration,#22 #47,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_15,declaration,#32,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_16,declaration,#33,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_17,declaration,#28,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_18,declaration,#26,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_23,declaration,#41,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_31,declaration,#14,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_33,declaration,#40,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_36,declaration,#35,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_41,declaration,#40,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_42,declaration,#40,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_44,declaration,#38 #69,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_54,declaration,#38 #53,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_55,declaration,#53,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_6,declaration,#40,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_62,declaration,#57,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_63,declaration,#57,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_7,declaration,#36,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_71,declaration,#36 #61,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_74,declaration,#65,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.PM_5_75,declaration,#14 #50,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.class_limits,declaration,#47 #50,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.condition_571,declaration,#61,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.cross_554,declaration,#53,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.cross_555,declaration,#53,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.scope_575,declaration,#50,,,stack 1,no,stack 1 revision (only revision),,present,True
+Principia.transp_shapes_ne,declaration,#45,,,stack 1,no,stack 1 revision (only revision),,present,True
+example after Principia.class_limits,example,#50,,,stack 1,no,stack 1 revision (only revision),Moved unchanged by #123 to Tests/Lean/GroupingReadings.lean (run by verify.sh),removed,True
+example after Principia.transp_shapes_ne,example,#45,,,stack 1,no,stack 1 revision (only revision),,present,True
+exportEquiv,declaration,#40,,,stack 1,no,stack 1 revision (only revision),,present,True
+middleFactors,declaration,#23,,,stack 1,no,stack 1 revision (only revision),,present,True
+negDisjCongr,declaration,,#83,,stack 2,no,stack 2 revision (only revision),,present,True

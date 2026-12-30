@@ -1,0 +1,150 @@
+declaration,file,axioms,assignment
+M3.ap_congr,Research/M3/Star34Kit.lean,none,∗34
+M3.fix2,Research/M3/Star34Kit.lean,none,∗34
+M3.fix1,Research/M3/Star34Kit.lean,none,∗34
+M3.more2,Research/M3/Star34Kit.lean,none,∗34
+M3.ok2,Research/M3/Star34Kit.lean,none,∗34
+M3.Fa.at2,Research/M3/Star34Kit.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.gen2,Research/M3/Star34Kit.lean,"propext, Quot.sound",∗34
+M3.Fa.at1,Research/M3/Star34Kit.lean,none,∗34
+M3.ty_ex3,Research/M3/Star34Kit.lean,none,∗34
+M3.ty_prodF,Research/M3/Star34Kit.lean,none,∗34
+M3.open_prodL,Research/M3/Star34Kit.lean,none,∗34
+M3.open_prodF,Research/M3/Star34Kit.lean,none,∗34
+M3.at_Th,Research/M3/Star34Kit.lean,none,∗34
+M3.ty_Th,Research/M3/Star34Kit.lean,none,∗34
+M3.ok_Th,Research/M3/Star34Kit.lean,none,∗34
+M3.Th_I,Research/M3/Star34Kit.lean,none,∗34
+M3.Th_E,Research/M3/Star34Kit.lean,"propext, Quot.sound",∗34
+M3.Th_iff,Research/M3/Star34Kit.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.Th_iffC,Research/M3/Star34Kit.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.Th_impC,Research/M3/Star34Kit.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.prod_congr,Research/M3/Star34Kit.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.rd_prK,Research/M3/Star34Kit.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.prK_at,Research/M3/Star34Kit.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.n11_55,Research/M3/Star34Kit.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.n11_54,Research/M3/Star34Kit.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.n11_6,Research/M3/Star34Kit.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.ty_triZ,Research/M3/Star34Kit.lean,none,∗34
+M3.open_triZ,Research/M3/Star34Kit.lean,none,∗34
+M3.n11_24,Research/M3/Star34Kit.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.star34_01,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.star34_02,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.star34_22,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.eqAt,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.eqAtC,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.leAt,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.leAtC,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.atEq,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.atLe,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.cap2,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.cup2,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_1,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.l2,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_2,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.cc_at,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.ccF,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_202,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_203,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_21,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_23,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_24,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_25,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_26,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_27,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_28,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_29,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.yat_exch,Research/M3/Star34.lean,none,∗34
+M3.k20_33,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.nulLe,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.exEq,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_11,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.ty_meet,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.open_meetR,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.p34_12,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.Is.ex561,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.Is.f51,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.Is.c621,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.h24_1,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.h24_2,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_3,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_301,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_31,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_32,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_35,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_351,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_33,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_34,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.lift_one,Research/M3/Star34.lean,none,∗34
+M3.exch_sh,Research/M3/Star34.lean,none,∗34
+M3.l36_1,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.l36_2,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_36,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_361,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_37,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_5,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_51,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_52,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_54,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.open_three55,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.p34_55,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.l55,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_6,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_62,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.cnvF,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_63,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_302,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_38,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_53,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_531,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_56,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_73,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.cnvG,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_7,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_701,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_702,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_703,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.okHs,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.p34_8,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_81,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_82,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_83,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.l84,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_84,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_841,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_85,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.s4_1,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.s4_2,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.s4_3,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.s4_4,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.s4_5,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.s4_6,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.s4_7,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.ty_Ez,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.prod_subs,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_4,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.p34_41,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.open_xPQ2,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.ty_xPQ2,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.allDD2_at,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.ty_allDD2,Research/M3/Star34.lean,"propext, Quot.sound",∗34
+M3.p34_42,Research/M3/Star34.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.prod11_red,Research/M3/Star34Premisses.lean,"propext, Quot.sound",∗34
+M3.s_facL,Research/M3/Star34Premisses.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.s_facR,Research/M3/Star34Premisses.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.prod_carryL,Research/M3/Star34Premisses.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.prod_carryR,Research/M3/Star34Premisses.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.ord_lift1,Research/M3/Star34Premisses.lean,propext,∗34
+M3.ord_exch3,Research/M3/Star34Premisses.lean,propext,∗34
+M3.prod11_order,Research/M3/Star34Premisses.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.star34_red,Research/M3/Star34Premisses.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.star34_redC,Research/M3/Star34Premisses.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.star34_redE,Research/M3/Star34Premisses.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.star34_order,Research/M3/Star34Premisses.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.star34_order_same,Research/M3/Star34Premisses.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.star34_orderC,Research/M3/Star34Premisses.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.star34_orderE,Research/M3/Star34Premisses.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.star34_not_free,Research/M3/Star34Premisses.lean,"propext, Classical.choice, Quot.sound",∗34
+M3.dis34_01,Research/M3/Star34Premisses.lean,"propext, Quot.sound",∗34
+M3.dis34_02,Research/M3/Star34Premisses.lean,"propext, Quot.sound",∗34
+M3.dis34_2,Research/M3/Star34Premisses.lean,"propext, Quot.sound",∗34

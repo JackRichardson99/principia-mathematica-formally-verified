@@ -1,0 +1,322 @@
+line,kind,declaration,pm_references,namespace_number,pages_cited,axioms,comment
+7,inductive,M2.SectionB.Q,,,,not printed,
+10,inductive,M2.SectionB.F,,,,not printed,
+18,structure,M2.SectionB.Action,,,,not printed,A simultaneous action on names and indices. Crossing a binder fixes index zero and weakens the images of every older reference.
+22,def,M2.SectionB.under,,,,not printed,
+28,def,M2.SectionB.act,,,,not printed,
+34,def,M2.SectionB.applyF,,,,not printed,
+40,def,M2.SectionB.closeA,,,,not printed,
+44,def,M2.SectionB.openA,,,,not printed,
+50,abbrev,M2.SectionB.abstractF,,,,not printed,
+51,abbrev,M2.SectionB.instantiateF,,,,not printed,
+53,theorem,M2.SectionB.commute,,,,not printed,
+74,theorem,M2.SectionB.weaken_act,,,,not printed,
+78,structure,M2.SectionB.Inverse,,,,not printed,
+84,theorem,M2.SectionB.inverse_under,,,,not printed,
+91,theorem,M2.SectionB.inverse_term,,,,not printed,
+98,theorem,M2.SectionB.inverse_formula,,,,not printed,
+106,theorem,M2.SectionB.open_close,,,,none,
+117,def,M2.SectionB.Typed,,,,not printed,
+123,def,M2.SectionB.Scope,,,,not printed,
+129,def,M2.SectionB.Occurs,,,,not printed,
+135,structure,M2.SectionB.Maps,,,,not printed,
+139,theorem,M2.SectionB.maps_under,,,,not printed,
+147,theorem,M2.SectionB.act_ty,,,,not printed,
+155,theorem,M2.SectionB.apply_ty,,,,not printed,
+163,theorem,M2.SectionB.close_ty,,,,none,
+174,theorem,M2.SectionB.open_ty,,,,none,
+186,structure,M2.SectionB.Fits,,,,not printed,
+190,theorem,M2.SectionB.weak_scope,,,,not printed,
+193,theorem,M2.SectionB.fits_under,,,,not printed,
+200,theorem,M2.SectionB.act_scope,,,,not printed,
+207,theorem,M2.SectionB.apply_scope,,,,not printed,
+215,theorem,M2.SectionB.close_scope,,,,none,
+225,theorem,M2.SectionB.open_scope,,,,none,
+237,def,M2.SectionB.weak,,,,not printed,
+238,abbrev,M2.SectionB.shift,,,,not printed,
+239,abbrev,M2.SectionB.insertOuter,,,,not printed,
+243,def,M2.SectionB.PlainTerm,,,,not printed,"Restrict the separate p in 03–06 to the elementary case. In particular a mixed pair must use 07 or 08, even if its existential occurs first."
+248,def,M2.SectionB.Plain,,,,not printed,
+256,inductive,M2.SectionB.Expands,,,,not printed,"Left side retains printed grouping. Right side records one definitional step. In 07/08 insert the universal outside the existing existential, preserving #0."
+268,theorem,M2.SectionB.weak_maps,,,,not printed,
+272,theorem,M2.SectionB.weak_fits,,,,not printed,
+276,theorem,M2.SectionB.expand_ty,,,,none,
+286,theorem,M2.SectionB.expand_scope,,,,none,
+297,structure,M2.SectionB.Tracks,,,,not printed,Characterize the names that survive an action.
+303,theorem,M2.SectionB.tracks_under,,,,not printed,
+310,theorem,M2.SectionB.distribute,,,,not printed,
+320,theorem,M2.SectionB.track_term,,,,not printed,
+328,theorem,M2.SectionB.track_formula,,,,not printed,
+336,theorem,M2.SectionB.close_names,,,,none,
+347,theorem,M2.SectionB.weak_tracks,,,,not printed,
+351,theorem,M2.SectionB.kept,,,,not printed,
+354,theorem,M2.SectionB.expand_names,,,,none,
+363,abbrev,M2.SectionB.emptyB,,,,not printed,"Assertion is a judgement, not another proposition in F."
+364,abbrev,M2.SectionB.Hyp,,,,not printed,
+365,def,M2.SectionB.Ready,,,,not printed,
+366,def,M2.SectionB.Independent,,,,not printed,
+367,abbrev,M2.SectionB.generalizeF,,,,not printed,
+372,inductive,M2.SectionB.Assert,,,,not printed,Minimal test calculus. Left addition supplies a uniform example. The expansion relation is kept separate from these inference rules.
+380,theorem,M2.SectionB.assertion_ready,,,,none,
+386,theorem,M2.SectionB.pm913_uniform,∗9·13,,,none,
+391,theorem,M2.SectionB.pm913_blocked,∗9·13,,,none,
+394,theorem,M2.SectionB.typing_insufficient,,,,none,
+402,theorem,M2.SectionB.instance_only,,,,none,Even a typed open assumption cannot license its own universal closure.
+439,theorem,M2.SectionB.expansion_unique,,,,none,
+443,theorem,M2.SectionB.independent_example,,,,none,From an independent assumption q obtain ∀x. x ∨ q for x of simple type prop.
+467,def,M2.SectionB.Extends,,,,not printed,"Preserve all old free assignments. The index stack and the hypothesis predicate are separate parameters, held fixed throughout transport."
+469,theorem,M2.SectionB.extend_term,,,,none,
+476,theorem,M2.SectionB.extend_typed,,,,none,
+483,theorem,M2.SectionB.extend_assert,,,,none,
+491,theorem,M2.SectionB.perm_assert,,,,none,"Reordering the signature preserves assertions, including generalization. Adding hypotheses would require checking independence again."
+505,theorem,M2.SectionB.simple_unique,,,,none,Uniqueness is relative to one fixed simple signature and index stack.
+522,theorem,M2.SectionB.pm914_fixed,∗9·14 ∗10·121,,,none,"Simple-type probe for ∗9·14 and the note on ∗10·121. Significance here means Ready. The function term stays fixed, even if partially applied."
+534,theorem,M2.SectionB.pm914_two,∗9·14,,,none,
+547,theorem,M2.SectionB.pm914_hyp,∗9·14,,,none,A hypothesis asserting P(x) need not assert P(y) in this calculus. Both instances are significant. Keep the hypothesis fixed.
+580,theorem,M2.SectionB.common_signature,,,,none,Two local signatures suffice when they agree inside one larger signature. No equality of context functions is needed.
+588,def,M2.SectionB.probeSig,,,,not printed,"Incompatible readings of the same two symbols. This tests the fixed-signature proviso, not ramified orders or reducibility."
+593,theorem,M2.SectionB.same_symbols,,,,none,
+608,def,M2.SectionB.BodyAt,∗9·15 ∗10·122,,,not printed,"A simple, syntactic probe for ∗9·15 / ∗10·122. The proposed slot is index zero. The free name witnessing an instance is supplied explicitly."
+611,theorem,M2.SectionB.pm915_open,∗9·15,,,none,
+615,theorem,M2.SectionB.pm915_instance,∗9·15,,,none,
+627,def,M2.SectionB.MarkedAt,,,,not printed,Freshness keeps a free occurrence already in the body from passing for an occurrence introduced by opening. Marking is an extra convention.
+630,theorem,M2.SectionB.pm915_marked,∗9·15,,,none,
+639,theorem,M2.SectionB.pm915_constant,∗9·15,,,none,
+648,structure,M2.SectionB.Away,,,,not printed,The action pair only needs to invert names other than the witness.
+652,theorem,M2.SectionB.away_under,,,,not printed,
+659,theorem,M2.SectionB.away_term,,,,not printed,
+667,theorem,M2.SectionB.away_formula,,,,not printed,
+676,theorem,M2.SectionB.close_open_fresh,,,,none,
+696,theorem,M2.SectionB.fresh_body_unique,,,,none,"Uniqueness concerns syntax at a specified fresh name, not extensional uniqueness of a function from one value."
+702,theorem,M2.SectionB.opening_collision,,,,none,"Both bodies are typed and scoped. The second already contains the witness free, so opening loses the difference between slot and name."
+715,theorem,M2.SectionB.empty_term_type,,,,none,In this grammar no constant supplies an individual in the empty signature. A quantified term can still have propositional type.
+733,def,M2.SectionB.testBody,,,,not printed,A genuine slot under a predicate binder. In an empty signature the body exists but no closed individual term can fill it.
+736,theorem,M2.SectionB.body_no_argument,,,,none,
+745,theorem,M2.SectionB.body_with_argument,,,,none,
+757,theorem,M2.SectionB.open_shift,∗9·05,,,none,The right disjunct of ∗9·05 stays outside the witness substitution.
+761,abbrev,M2.SectionB.impliesF,,,,not printed,
+763,inductive,M2.SectionB.Method,,,,not printed,
+767,inductive,M2.SectionB.AtStep,,,,not printed,One definition expanded in a specified formula context.
+783,theorem,M2.SectionB.step_ready,,,,none,
+804,structure,M2.SectionB.Fits911,∗9·11,,136,not printed,∗9·11 (1910 p. 136). Both instances must come from the very body under the existential. Mere equality of types does not suffice.
+812,theorem,M2.SectionB.fits911_ready,,,,none,
+821,inductive,M2.SectionB.Trace,,,136–140,not printed,"A small proof trace for pp. 136–140 and 144. Each method admits only the inputs needed for this comparison. No Lean axiom is introduced. The implication is object syntax, separate from Assert."
+822,Trace constructor,M2.SectionB.Trace.pm911,∗9·11,,,not printed,
+826,Trace constructor,M2.SectionB.Trace.pm16,∗1·3 ∗1·5 ∗1·6,,101,not printed,"∗1·3 (Add), elementary inputs only. First-edition ∗1·5, p. 101. The third operand stays on the right."
+828,Trace constructor,M2.SectionB.Trace.pm15,∗1·5,,,not printed,
+830,Trace constructor,M2.SectionB.Trace.pm14,∗1·4,,,not printed,
+832,Trace constructor,M2.SectionB.Trace.pm13,∗1·3,,,not printed,
+834,Trace constructor,M2.SectionB.Trace.pm12,∗1·2,,,not printed,
+835,Trace constructor,M2.SectionB.Trace.pm21,∗2·1,,,not printed,
+836,Trace constructor,M2.SectionB.Trace.pm91,∗9·1,,,not printed,
+838,Trace constructor,M2.SectionB.Trace.detach,,,,not printed,
+840,Trace constructor,M2.SectionB.Trace.fold,,,,not printed,
+841,Trace constructor,M2.SectionB.Trace.foldLeft,,,,not printed,
+843,Trace constructor,M2.SectionB.Trace.context,,,,not printed,
+846,Trace constructor,M2.SectionB.Trace.unfoldDef,,,,not printed,"Expand a checked definition in an asserted formula. This direction requires readiness of the source, inherited by the target via step_ready."
+849,Trace constructor,M2.SectionB.Trace.generalize,,,,not printed,Trace has no open hypothesis constructor.
+851,Trace constructor,M2.SectionB.Trace.pm101,∗10·1,,,not printed,
+854,theorem,M2.SectionB.pm92_matrix,∗9·2,,,none,
+861,theorem,M2.SectionB.pm92_derived,∗9·2 ∗9·1 ∗9·05 ∗9·01,,138,none,"∗9·2, p. 138. Apply ∗9·1 to the entire disjunction. Only the left disjunct varies. Read ∗9·05 and then ∗9·01 backwards."
+880,theorem,M2.SectionB.pm101_primitive,∗10·1,,,none,
+885,theorem,M2.SectionB.pm92_ready,∗9·2,,,none,
+892,theorem,M2.SectionB.pm92_no_fold,∗9·08 ∗9·05 ∗9·2,,,none,"At a universal right disjunct the ∗9·08 tree starts with ∀, so no one-step expansion to the ∗9·05 tree is possible."
+900,theorem,M2.SectionB.pm92_quantified,∗9·05 ∗9·2,,,none,The formula is still well formed and available via the alternative postulate. Only the particular ∗9·05 step in the trace is excluded.
+918,theorem,M2.SectionB.d08_capture_control,,,,none,Both binders have the same type. Shifting both sides passes typing and scope but wrongly binds both occurrences to the universal.
+940,abbrev,M2.SectionB.Scope921.phi,,∗9·21,,not printed,
+941,abbrev,M2.SectionB.Scope921.psi,,∗9·21,,not printed,
+942,abbrev,M2.SectionB.Scope921.lhs,,∗9·21,,not printed,
+943,abbrev,M2.SectionB.Scope921.ex,,∗9·21,,not printed,
+944,abbrev,M2.SectionB.Scope921.every,,∗9·21,,not printed,
+947,abbrev,M2.SectionB.Scope921.line4,,∗9·21,,not printed,"Innermost first at (4): y, x, z. The antecedent mentions only x."
+948,abbrev,M2.SectionB.Scope921.line5,,∗9·21,,not printed,
+949,abbrev,M2.SectionB.Scope921.right6,,∗9·21,,not printed,
+950,abbrev,M2.SectionB.Scope921.line6,,∗9·21,,not printed,
+951,abbrev,M2.SectionB.Scope921.right7,,∗9·21,,not printed,
+952,abbrev,M2.SectionB.Scope921.line7,,∗9·21,,not printed,
+956,theorem,M2.SectionB.Scope921.fold06,,∗9·21,,none,Expands checks a single redex. For (4)–(5) and (6)–(7) show exactly the enclosing context in which the fold is made.
+961,theorem,M2.SectionB.Scope921.outer08,,∗9·21,,none,
+964,theorem,M2.SectionB.Scope921.inner08,,∗9·21,,none,
+967,theorem,M2.SectionB.Scope921.distinct_lines,,∗9·21,,none,
+971,theorem,M2.SectionB.Scope921.ready4,,∗9·21,,none,
+980,abbrev,M2.SectionB.Scope921.fz,∗9·1,∗9·21,,not printed,Positive predicate names may coincide. Reserve 0 for the individual. Each ∗9·1 application opens a chosen slot at z. Other copies of z remain free.
+981,abbrev,M2.SectionB.Scope921.gz,,∗9·21,,not printed,
+982,abbrev,M2.SectionB.Scope921.atZ,,∗9·21,,not printed,
+983,abbrev,M2.SectionB.Scope921.line1,,∗9·21,,not printed,
+984,abbrev,M2.SectionB.Scope921.slotY,,∗9·21,,not printed,
+985,abbrev,M2.SectionB.Scope921.line2,,∗9·21,,not printed,
+986,abbrev,M2.SectionB.Scope921.slotX,,∗9·21,,not printed,
+987,abbrev,M2.SectionB.Scope921.line3,,∗9·21,,not printed,
+989,theorem,M2.SectionB.Scope921.selective,,∗9·21,,none,
+1001,theorem,M2.SectionB.Scope921.first_four,,∗9·21,,none,
+1017,abbrev,M2.SectionB.Scope921.target,,∗9·21,,not printed,
+1019,abbrev,M2.SectionB.Scope921.interim,,∗9·21,,not printed,
+1021,theorem,M2.SectionB.Scope921.steps,,∗9·21,,none,
+1027,theorem,M2.SectionB.Scope921.traced,,∗9·21,,none,
+1035,theorem,M2.SectionB.Scope921.all_ready,,∗9·21,,none,
+1059,abbrev,M2.SectionB.Scope922.fy,∗9·22,∗9·22,,not printed,"At ∗9·22 the real name 0 plays the role of y. The first witness replaces the final ψ argument, leaving φ(y) in the consequent."
+1060,abbrev,M2.SectionB.Scope922.gy,,∗9·22,,not printed,
+1061,abbrev,M2.SectionB.Scope922.atY,,∗9·22,,not printed,
+1062,abbrev,M2.SectionB.Scope922.bodyZ,,∗9·22,,not printed,
+1063,abbrev,M2.SectionB.Scope922.bodyX,,∗9·22,,not printed,
+1064,abbrev,M2.SectionB.Scope922.s4,,∗9·22,,not printed,
+1065,abbrev,M2.SectionB.Scope922.s5,,∗9·22,,not printed,
+1066,abbrev,M2.SectionB.Scope922.rhs6,,∗9·22,,not printed,
+1067,abbrev,M2.SectionB.Scope922.s6,,∗9·22,,not printed,
+1068,abbrev,M2.SectionB.Scope922.rhs7,,∗9·22,,not printed,
+1069,abbrev,M2.SectionB.Scope922.s7,,∗9·22,,not printed,
+1070,abbrev,M2.SectionB.Scope922.before7,,∗9·22,,not printed,
+1071,abbrev,M2.SectionB.Scope922.result,,∗9·22,,not printed,
+1074,theorem,M2.SectionB.Scope922.order_check,,∗9·22,,none,
+1086,theorem,M2.SectionB.Scope922.route,,∗9·22,,none,
+1097,theorem,M2.SectionB.Scope922.traced_result,,∗9·22,,none,
+1128,theorem,M2.SectionB.Identity.pointwise,∗9·13,,,none,Pointwise identity uses only the elementary schema and ∗9·13. Predicate names start at 1 so witness 0 cannot capture one.
+1137,theorem,M2.SectionB.Identity.pm923,∗9·23,,,none,
+1142,theorem,M2.SectionB.Identity.pm924,∗9·24,,,none,
+1154,theorem,M2.SectionB.Scope925.fold_identity,,∗9·25,,none,"The generic final fold. The identity premise must concern the entire quantified disjunction, not just its right operand."
+1161,abbrev,M2.SectionB.Scope925.fixedP,∗9·23 ∗9·21,∗9·25,,not printed,"Concrete composite instance of ∗9·23: name 1 is p, name 2 is φ. Reuse the ∗9·21 proof pattern without granting a new identity rule."
+1162,abbrev,M2.SectionB.Scope925.c,,∗9·25,,not printed,
+1163,abbrev,M2.SectionB.Scope925.cz,,∗9·25,,not printed,
+1164,abbrev,M2.SectionB.Scope925.selfImp,,∗9·25,,not printed,
+1165,abbrev,M2.SectionB.Scope925.negAntecedent,,∗9·25,,not printed,
+1166,abbrev,M2.SectionB.Scope925.ySlot,,∗9·25,,not printed,
+1167,abbrev,M2.SectionB.Scope925.xSlot,,∗9·25,,not printed,
+1168,abbrev,M2.SectionB.Scope925.fourth,,∗9·25,,not printed,
+1169,abbrev,M2.SectionB.Scope925.fifth,,∗9·25,,not printed,
+1170,abbrev,M2.SectionB.Scope925.sixth,,∗9·25,,not printed,
+1171,abbrev,M2.SectionB.Scope925.seventh,,∗9·25,,not printed,
+1172,abbrev,M2.SectionB.Scope925.before,,∗9·25,,not printed,
+1173,abbrev,M2.SectionB.Scope925.mono,,∗9·25,,not printed,
+1175,theorem,M2.SectionB.Scope925.composite_steps,,∗9·25,,none,
+1192,theorem,M2.SectionB.Scope925.lift_identity,,∗9·25,,none,Share the proof of quantified identity across two different matrices. Each caller supplies the actual substitution equations and five folds.
+1230,theorem,M2.SectionB.Scope925.composite_identity,,∗9·25,,none,
+1241,theorem,M2.SectionB.Scope925.pm925,∗9·25,∗9·25,,none,
+1252,abbrev,M2.SectionB.Scope93.atomX,∗9·3,∗9·3,140,not printed,"∗9·3, p. 140. Under ∃y, x is still free until line (3)."
+1253,abbrev,M2.SectionB.Scope93.predAt,,∗9·3,,not printed,
+1254,abbrev,M2.SectionB.Scope93.universal,,∗9·3,,not printed,
+1255,abbrev,M2.SectionB.Scope93.lineOne,,∗9·3,,not printed,
+1256,abbrev,M2.SectionB.Scope93.matrix,,∗9·3,,not printed,
+1257,abbrev,M2.SectionB.Scope93.lineTwo,,∗9·3,,not printed,
+1258,abbrev,M2.SectionB.Scope93.lineThree,,∗9·3,,not printed,
+1259,abbrev,M2.SectionB.Scope93.moved,,∗9·3,,not printed,
+1260,abbrev,M2.SectionB.Scope93.inside,,∗9·3,,not printed,
+1261,abbrev,M2.SectionB.Scope93.lineFour,,∗9·3,,not printed,
+1263,theorem,M2.SectionB.Scope93.selective93,,∗9·3,,none,
+1271,theorem,M2.SectionB.Scope93.folds,,∗9·3,,none,
+1281,theorem,M2.SectionB.Scope93.firstFour,,∗9·3,,none,
+1301,abbrev,M2.SectionB.Scope93.pair,,∗9·3,,not printed,
+1302,abbrev,M2.SectionB.Scope93.expandedPair,,∗9·3,,not printed,
+1303,abbrev,M2.SectionB.Scope93.lineFive,,∗9·3,,not printed,
+1304,abbrev,M2.SectionB.Scope93.goal93,,∗9·3,,not printed,
+1305,abbrev,M2.SectionB.Scope93.need921,,∗9·3,,not printed,
+1308,theorem,M2.SectionB.Scope93.final_scope,∗9·03,∗9·3,,none,The original plain-operand ∗9·03 cannot justify this fold.
+1319,theorem,M2.SectionB.Scope93.plain_boundary,∗9·21 ∗2·08,∗9·3,,none,∗9·21 must be instantiated at a non-elementary antecedent. The ordinary ∗2·08 input of the earlier template is not plain.
+1322,theorem,M2.SectionB.Scope93.ready_instance,,∗9·3,,none,
+1333,theorem,M2.SectionB.Scope93.finish_given_921,,∗9·3,,none,Conditional only. Do not silently admit the missing instance.
+1343,abbrev,M2.SectionB.Scope931.existsP,∗9·31,∗9·31,140,not printed,"∗9·31, p. 140. Free x = 0, predicate = 1, free y = 2."
+1344,abbrev,M2.SectionB.Scope931.input931,,∗9·31,,not printed,
+1345,abbrev,M2.SectionB.Scope931.u931,,∗9·31,,not printed,
+1346,abbrev,M2.SectionB.Scope931.first,,∗9·31,,not printed,
+1347,abbrev,M2.SectionB.Scope931.middle,,∗9·31,,not printed,
+1348,abbrev,M2.SectionB.Scope931.second,,∗9·31,,not printed,
+1349,abbrev,M2.SectionB.Scope931.shared,,∗9·31,,not printed,
+1352,theorem,M2.SectionB.Scope931.generalize_input,∗9·11,∗9·31,,none,Take the ∗9·11 instance as an explicit obligation.
+1359,theorem,M2.SectionB.Scope931.common_expansion,∗9·03 ∗9·06 ∗9·07,∗9·31,,none,"∗9·03 cannot act directly here. Under ∗9·06 the y index moves to 1, leaving 0 for z, exactly as in ∗9·07."
+1371,theorem,M2.SectionB.Scope931.both_from_shared,,∗9·31,,none,Folding back is available from the shared expansion.
+1376,abbrev,M2.SectionB.Scope931.third,,∗9·31,,not printed,
+1379,theorem,M2.SectionB.Scope931.third_line,,∗9·31,,none,"Generalization must bind x outside y, leaving z local to the consequent."
+1384,theorem,M2.SectionB.Scope931.check_scopes,,∗9·31,,none,
+1401,abbrev,M2.SectionB.Scope931.atomY,,∗9·31,,not printed,
+1403,theorem,M2.SectionB.Scope931.start911,,∗9·31,,none,
+1413,theorem,M2.SectionB.Scope931.wrong_predicate,,∗9·31,,none,"ψy is well typed, yet cannot replace φy in this primitive instance."
+1426,theorem,M2.SectionB.Scope931.wrong_slot,,∗9·31,,none,
+1431,theorem,M2.SectionB.Scope931.wrong_type,,∗9·31,,none,
+1437,theorem,M2.SectionB.Scope931.through_three,,∗9·31,,none,
+1444,abbrev,M2.SectionB.Scope931.nested,,∗9·31,,not printed,
+1445,abbrev,M2.SectionB.Scope931.fourth,,∗9·31,,not printed,
+1446,abbrev,M2.SectionB.Scope931.goal931,,∗9·31,,not printed,
+1448,theorem,M2.SectionB.Scope931.last_folds,,∗9·31,,none,
+1454,theorem,M2.SectionB.Scope931.finish_from_four,,∗9·31,,none,
+1459,abbrev,M2.SectionB.Scope931.negPair,∗9·31 ∗9·02,∗9·31,,not printed,"∗9·31 (3) to (4). Normalizing ∗9·02 before the mixed disjunction exposes two different orders, even with correct lifting."
+1460,abbrev,M2.SectionB.Scope931.fromThree,,∗9·31,,not printed,
+1462,abbrev,M2.SectionB.Scope931.fromFour,,∗9·31,,not printed,
+1464,theorem,M2.SectionB.Scope931.compare_orders,,∗9·31,,none,
+1494,theorem,M2.SectionB.Scope931.typed_orders,,∗9·31,,none,
+1505,theorem,M2.SectionB.Scope931.separated,,∗9·31,,none,External semantics only. A decision about the independent right disjunct suffices. No choice function or global classical instance.
+1524,theorem,M2.SectionB.Scope931.matrix931,,∗9·31,,none,"The outer x itself supplies the fallback, including for empty domains where the outer universal is vacuous."
+1531,theorem,M2.SectionB.Scope931.dependent_control,,∗9·31,,none,
+1540,abbrev,M2.SectionB.Scope931.outer03,∗9·03,∗9·31,,not printed,"Isolate the proposed outer ∗9·03 fold before touching the inner ∃y. This is a local premise, not a constructor of Trace or AtStep."
+1542,theorem,M2.SectionB.Scope931.finish_if_outer03,,∗9·31,,none,
+1553,abbrev,M2.SectionB.Scope932.q,,∗9·32,,not printed,
+1554,abbrev,M2.SectionB.Scope932.rhs,,∗9·32,,not printed,
+1555,abbrev,M2.SectionB.Scope932.body,,∗9·32,,not printed,
+1556,abbrev,M2.SectionB.Scope932.line1,,∗9·32,,not printed,
+1557,abbrev,M2.SectionB.Scope932.goal32,,∗9·32,,not printed,
+1558,abbrev,M2.SectionB.Scope932.goal33,,∗9·32,,not printed,
+1560,theorem,M2.SectionB.Scope932.add_instance,,∗9·32,,none,
+1572,theorem,M2.SectionB.Scope932.universal,∗9·04 ∗9·25,∗9·32,,none,"Direct reconstruction via ∗9·04. The printed ∗9·25 detour is separately stated below, so it cannot be inferred from this trace."
+1582,theorem,M2.SectionB.Scope932.via925,,∗9·32,,none,
+1589,theorem,M2.SectionB.Scope932.existential,∗9·33 ∗9·1 ∗9·06 ∗9·05,∗9·32,,none,"∗9·33 says only ""Proof as above"". Here ∗9·1 acts on the entire implication before ∗9·06 and ∗9·05 move the existential inward."
+1597,theorem,M2.SectionB.Scope932.distinct,,∗9·32,,none,
+1602,abbrev,M2.SectionB.Scope932.Printed.selfImp,,∗9·32,,not printed,
+1603,abbrev,M2.SectionB.Scope932.Printed.c,,∗9·32,,not printed,
+1604,abbrev,M2.SectionB.Scope932.Printed.cz,,∗9·32,,not printed,
+1605,abbrev,M2.SectionB.Scope932.Printed.negAntecedent,,∗9·32,,not printed,
+1606,abbrev,M2.SectionB.Scope932.Printed.ySlot,,∗9·32,,not printed,
+1607,abbrev,M2.SectionB.Scope932.Printed.xSlot,,∗9·32,,not printed,
+1608,abbrev,M2.SectionB.Scope932.Printed.fourth,,∗9·32,,not printed,
+1609,abbrev,M2.SectionB.Scope932.Printed.fifth,,∗9·32,,not printed,
+1610,abbrev,M2.SectionB.Scope932.Printed.sixth,,∗9·32,,not printed,
+1611,abbrev,M2.SectionB.Scope932.Printed.seventh,,∗9·32,,not printed,
+1612,abbrev,M2.SectionB.Scope932.Printed.before,,∗9·32,,not printed,
+1613,abbrev,M2.SectionB.Scope932.Printed.mono,,∗9·32,,not printed,
+1615,theorem,M2.SectionB.Scope932.Printed.composite_steps,,∗9·32,,none,
+1631,theorem,M2.SectionB.Scope932.Printed.printed32,,∗9·32,,none,
+1651,abbrev,M2.SectionB.Scope934.pairU,,∗9·34,,not printed,The two monotonicity proofs have different inner scopes. Keep the matrices explicit so compound arguments need no new Trace rule.
+1652,abbrev,M2.SectionB.Scope934.pairE,,∗9·34,,not printed,
+1653,abbrev,M2.SectionB.Scope934.leftBody,,∗9·34,,not printed,
+1654,abbrev,M2.SectionB.Scope934.matrix,,∗9·34,,not printed,
+1655,abbrev,M2.SectionB.Scope934.openX934,,∗9·34,,not printed,
+1656,abbrev,M2.SectionB.Scope934.openY934,,∗9·34,,not printed,
+1657,abbrev,M2.SectionB.Scope934.mono,,∗9·34,,not printed,
+1662,structure,M2.SectionB.Scope934.Slots,,∗9·34,,not printed,Two selective openings must restore the identity instance after the outer name has been opened. Check reclosure independently.
+1668,theorem,M2.SectionB.Scope934.replay,,∗9·34,,none,
+1708,theorem,M2.SectionB.Scope934.both,,∗9·34,,none,
+1717,abbrev,M2.SectionB.Scope934.fixed,,∗9·34,,not printed,
+1718,abbrev,M2.SectionB.Scope934.base934,,∗9·34,,not printed,
+1719,abbrev,M2.SectionB.Scope934.added,,∗9·34,,not printed,
+1720,abbrev,M2.SectionB.Scope934.instanceAdd,,∗9·34,,not printed,
+1721,abbrev,M2.SectionB.Scope934.goal,,∗9·34,,not printed,
+1723,theorem,M2.SectionB.Scope934.add_routes,,∗9·34,,none,
+1741,theorem,M2.SectionB.Scope934.order_control,,∗9·34,,none,
+1753,abbrev,M2.SectionB.Scope936.swapped,,∗9·36,,not printed,
+1754,abbrev,M2.SectionB.Scope936.onLeft,,∗9·36,,not printed,
+1755,abbrev,M2.SectionB.Scope936.onRight,,∗9·36,,not printed,
+1756,abbrev,M2.SectionB.Scope936.forward,,∗9·36,,not printed,
+1757,abbrev,M2.SectionB.Scope936.reverseF,,∗9·36,,not printed,
+1760,theorem,M2.SectionB.Scope936.fold_both,,∗9·36,,none,Folding the antecedent requires passing through the negation in ⊃.
+1764,theorem,M2.SectionB.Scope936.reversals,,∗9·36,,none,
+1801,theorem,M2.SectionB.Scope936.directions,,∗9·36,,none,
+1810,abbrev,M2.SectionB.Scope94.assocF,∗1·5,∗9·4,,not printed,∗1·5 swaps the first two disjuncts and preserves the right nesting.
+1811,abbrev,M2.SectionB.Scope94.other,,∗9·4,,not printed,
+1812,abbrev,M2.SectionB.Scope94.boundP,,∗9·4,,not printed,
+1815,theorem,M2.SectionB.Scope94.liftPair,∗9·4 ∗9·21,∗9·4,,none,∗9·4 compresses generalization into the call to ∗9·21.
+1829,theorem,M2.SectionB.Scope94.assoc_routes,,∗9·4,,none,
+1898,theorem,M2.SectionB.Scope94.grouping,,∗9·4,,none,
+1908,abbrev,M2.SectionB.Scope95.Elem,,∗9·5,,not printed,
+1910,theorem,M2.SectionB.Scope95.combine,,∗9·5,,none,
+1913,theorem,M2.SectionB.Scope95.syll05,,∗9·5,,none,
+1917,theorem,M2.SectionB.Scope95.syll06,,∗9·5,,none,
+1926,theorem,M2.SectionB.Scope95.chain,,∗9·5,,none,
+1932,theorem,M2.SectionB.Scope95.right_sum,,∗9·5,,none,Mirror Solution.lean PM_2_36 and PM_2_38. Sum alone adds a on the left.
+1947,abbrev,M2.SectionB.Scope95.prem,,∗9·5,,not printed,
+1948,abbrev,M2.SectionB.Scope95.lineOne,,∗9·5,,not printed,
+1950,theorem,M2.SectionB.Scope95.not_direct,,∗9·5,,none,
+1955,abbrev,M2.SectionB.Scope95.rhs,,∗9·5,,not printed,
+1956,abbrev,M2.SectionB.Scope95.openL,,∗9·5,,not printed,
+1957,abbrev,M2.SectionB.Scope95.openR,,∗9·5,,not printed,
+1960,abbrev,M2.SectionB.Scope95.target95,∗9·5 ∗9·501,∗9·5,141,not printed,"∗9·5 (`univ`) and ∗9·501 (`exist`), 1910 p. 141. ∗9·501 is printed as its own heading after ∗9·5 with the proof indication [As above]."
+1962,abbrev,M2.SectionB.Scope95.firstSlot,,∗9·5,,not printed,
+1963,abbrev,M2.SectionB.Scope95.secondSlot,,∗9·5,,not printed,
+1965,theorem,M2.SectionB.Scope95.selective_sum,,∗9·5,,none,
+1973,theorem,M2.SectionB.Scope95.sum_routes,∗9·5 ∗9·501,∗9·5,141,none,"∗9·5 and ∗9·501, 1910 p. 141: the first conjunct is ∗9·5, the second ∗9·501."

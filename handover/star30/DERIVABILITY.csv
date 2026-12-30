@@ -1,0 +1,32 @@
+number,derivable_as_proved,derivable_as_printed,premisses_on_route,premisses_enough,depends_on,reducibility_at_letters_on_the_route,reducibility_needed,lean,lean_with_premisses_put_in,lean_other_proof
+∗30·1,yes,yes,the calculus,the calculus,,,no,p30_1,,
+∗30·11,yes,yes,the calculus,the calculus,,,no,p30_11,,
+∗30·12,yes,yes,∗13·16 at the type of x; ∗13·101 at χ,strict comprehension and ∗13·101 at χ,"∗13·101 at χ, as in ∗14",,not shown either way in general: see depends_on,p30_12,,
+∗30·13,yes,yes,∗13·16 at the type of x; ∗13·101 at χ,strict comprehension and ∗13·101 at χ,"∗13·101 at χ, as in ∗14",,not shown either way in general: see depends_on,p30_13,,
+∗30·14,yes,yes,∗13·16 at the type of x; ∗13·101 at χ,strict comprehension and ∗13·101 at χ,"∗13·101 at χ, as in ∗14",,not shown either way in general: see depends_on,p30_14,,
+∗30·141,yes,yes,∗13·16 at the type of x; ∗13·101 at χ,strict comprehension and ∗13·101 at χ,"∗13·101 at χ, as in ∗14",,not shown either way in general: see depends_on,p30_141,,
+∗30·142,yes,yes,∗13·16 at the type of x; ∗13·101 at χ,strict comprehension and ∗13·101 at χ,"∗13·101 at χ, as in ∗14",,not shown either way in general: see depends_on,p30_142,,
+∗30·15,yes,yes,the calculus,the calculus,,,no,p30_15,,
+∗30·16,yes,yes,the calculus,the calculus,,,no,p30_16,,
+∗30·17,yes,yes,the calculus,the calculus,,,no,p30_17,,
+∗30·18,yes,yes,the calculus,the calculus,,,no,p30_18,,
+∗30·19,yes,yes,∗13·16 at the type of x; ∗13·101 at ψ,strict comprehension and ∗13·101 at ψ,"∗13·101 at ψ, as in ∗14",,not shown either way in general: see depends_on,p30_19,,
+∗30·2,yes,yes,the calculus,the calculus,,,no,p30_2,,
+∗30·21,yes,yes,∗13·16 at the type of x; ∗13·101 at xRy in x,strict comprehension if y is of no higher order than x; ∗12·1 always,orders of x and y,,not shown either way in general: see depends_on,p30_21,p30_21_strict p30_21_red,
+∗30·22,yes,yes,the calculus,the calculus,,,no,p30_22,,
+∗30·3,yes,yes,∗13·16 at the type of x,strict comprehension,,,"no, given strict comprehension",p30_3,,
+∗30·31,yes,yes,∗13·16 at the type of x; ∗13·101 at xRy in x,strict comprehension if y is of no higher order than x; ∗12·1 always,orders of x and y,,not shown either way in general: see depends_on,p30_31,p30_31_strict p30_31_red,
+∗30·32,yes,yes,the calculus,the calculus,,,no,p30_32,,
+∗30·33,yes,yes,∗13·16 at the type of x; ∗13·101 at ψ,strict comprehension and ∗13·101 at ψ,"∗13·101 at ψ, as in ∗14",,not shown either way in general: see depends_on,p30_33,,
+∗30·34,yes,yes,the calculus,the calculus,,,no,p30_34,,
+∗30·341,yes,yes,∗13·16 at the type of x,strict comprehension,,,"no, given strict comprehension",p30_341,,
+∗30·35,yes,yes,"Cal with ∗12·11 at R, S",strict comprehension,,"R, S","no, given strict comprehension",p30_35,,f30_35
+∗30·36,yes,yes,"Cal with ∗12·11 at R, S; ∗13·16 at the type of x",strict comprehension,,"R, S","no, given strict comprehension",p30_36,,f30_36
+∗30·37,yes,yes,∗13·16 at the types of x and y; ∗13·101 at xRy in y,strict comprehension if x is of no higher order than y; ∗12·1 always,orders of x and y,,not shown either way in general: see depends_on,p30_37,p30_37_strict p30_37_red,
+∗30·4,yes,yes,∗13·16 at the type of x; ∗13·101 at xRy in x,the calculus,,,no,p30_4,,f30_4
+∗30·41,yes,yes,"Cal with ∗12·11 at R, S; ∗13·16 at the type of x; ∗13·101 at xRy and xSy in x",strict comprehension,,"R, S","no, given strict comprehension",p30_41,p30_41_strict p30_41_red,f30_41
+∗30·42,yes,yes,"Cal with ∗12·11 at R, S; ∗13·16 at the type of x; ∗13·101 at xRy and xSy in x",strict comprehension,,"R, S","no, given strict comprehension",p30_42,p30_41_strict,f30_42
+∗30·5,yes,yes,the calculus,the calculus,,,no,p30_5,,
+∗30·501,yes,yes,∗13·16 at the types of b and c; ∗13·101 at bPc in b and in c,strict comprehension if b and c are of the same order; ∗12·1 always,orders of b and c,,not shown either way in general: see depends_on,p30_501,p30_501_strict p30_501_red,
+∗30·51,yes,yes,∗13·16 at the types of b and c; ∗13·101 at bPc in b and in c,strict comprehension if b and c are of the same order; ∗12·1 always,orders of b and c,,not shown either way in general: see depends_on,p30_51,p30_51_strict p30_51_red,
+∗30·52,yes,yes,∗13·16 at the types of b and c; ∗13·101 at bPc in b and in c,strict comprehension if b and c are of the same order; ∗12·1 always,orders of b and c,,not shown either way in general: see depends_on,p30_52,p30_52_strict p30_52_red,

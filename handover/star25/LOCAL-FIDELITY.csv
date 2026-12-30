@@ -1,0 +1,71 @@
+number,basis,local_class,standard,model,model_class,model_basis,model_citations,citations_substituted,no_printed_counterpart,uncited,tacit_steps,exchanges,emendations,reason,lean_route
+∗25·1,as in,EXACT-ANALOGUE,2.3,∗24·1,EXACT,references,∗22·351 ∗24·02,∗23·351 ∗25·02,,,T1; T2,,,"step for step as ∗24·1, which is EXACT",p25_1
+∗25·101,as in,PARTIAL,2.3,∗24·101,PARTIAL,references,∗22·831 ∗24·02,∗23·831 ∗25·02,,∗21·2,T1; T2,,,"as ∗24·101, which is PARTIAL: the same reference is wanting",p25_101
+∗25·102,as in,EXACT-ANALOGUE,2.3,∗24·102,EXACT,lines,∗13·15 ∗5·501 ∗10·11 ∗10·271 ∗20·15 ∗24·01,∗13·15 ∗5·501 ∗11·11 ∗11·33 ∗21·15 ∗25·01,,,T1; T2,,,"step for step as ∗24·102, which is EXACT",p25_102
+∗25·103,as in,EXACT-ANALOGUE,2.3,∗24·103,EXACT,lines,∗24·102 ∗22·392 ∗22·831 ∗24·02,∗25·102 ∗23·392 ∗23·831 ∗25·02,,,T1; T2; T4.1,,,"step for step as ∗24·103, which is EXACT",p25_103
+∗25·104,as in,EXACT-ANALOGUE,2.3,∗24·104,EXACT,lines,∗20·3 ∗13·15 ∗10·11 ∗10·271,∗21·3 ∗13·15 ∗11·11 ∗11·33,,,T1,,,"step for step as ∗24·104, which is EXACT",p25_104
+∗25·105,as in,EXACT-ANALOGUE,2.3,∗24·105,EXACT,lines,∗22·35 ∗4·12 ∗10·11 ∗10·271 ∗24·104,∗23·35 ∗4·12 ∗11·11 ∗11·33 ∗25·104,,,T1,,,"step for step as ∗24·105, which is EXACT",p25_105
+∗25·11,as in,EXACT-ANALOGUE,2.3,∗24·11,EXACT,lines,∗10·11 ∗24·104 ∗10·1 ∗22·1,∗10·11 ∗25·104 ∗11·1 ∗23·1,,,T1; T2,,,"step for step as ∗24·11, which is EXACT",p25_11
+∗25·12,as in,EXACT-ANALOGUE,2.3,∗24·12,EXACT,lines,∗24·105 ∗10·1 ∗2·21 ∗10·11 ∗22·1,∗25·105 ∗11·1 ∗2·21 ∗10·11 ∗23·1,,,T1; T2,,,"step for step as ∗24·12, which is EXACT",p25_12
+∗25·13,as in,EXACT-ANALOGUE,2.3,∗24·13,EXACT,lines,∗24·12 ∗4·73 ∗22·41,∗25·12 ∗4·73 ∗23·41,,,T1,,,"step for step as ∗24·13, which is EXACT",p25_13
+∗25·14,as in,EXACT-ANALOGUE,2.3,∗24·14,EXACT,lines,∗24·102 ∗20·32,∗25·102 ∗21·32,,,T1; T4.1,,,"step for step as ∗24·14, which is EXACT",p25_14
+∗25·141,as in,EXACT-ANALOGUE,2.3,∗24·141,EXACT,lines,∗24·11 ∗4·73 ∗22·41,∗25·11 ∗4·73 ∗23·41,,,T1; T4.1,,,"step for step as ∗24·141, which is EXACT",p25_141
+∗25·15,as in,EXACT-ANALOGUE,2.3,∗24·15,EXACT,lines,∗24·103 ∗20·32,∗25·103 ∗21·32,,,T1; T4.1,,,"step for step as ∗24·15, which is EXACT",p25_15
+∗25·17,as in,EXACT-ANALOGUE,2.3,∗24·17,EXACT,references,∗22·83 ∗24·02,∗23·83 ∗25·02,,,T1; T2,,,"step for step as ∗24·17, which is EXACT",p25_17
+∗25·21,as in,EXACT-ANALOGUE,2.3,∗24·21,EXACT,references,∗24·103 ∗22·89,∗25·103 ∗23·89,,,T1; T3-06; T4 ∗22·33,,,"step for step as ∗24·21, which is EXACT",p25_21
+∗25·22,as in,EXACT-ANALOGUE,2.3,∗24·22,EXACT,references,∗22·88 ∗24·102,∗23·88 ∗25·102,,,T1; T3-06; T4 ∗22·34,,,"step for step as ∗24·22, which is EXACT",p25_22
+∗25·23,as in,PARTIAL,2.3,∗24·23,PARTIAL,references,∗24·12 ∗22·621,∗25·12 ∗23·621,,∗23·51,T1; T4.1,,,"as ∗24·23, which is PARTIAL: the same reference is wanting",p25_23
+∗25·24,as in,PARTIAL,2.3,∗24·24,PARTIAL,references,∗24·12 ∗22·62,∗25·12 ∗23·62,,∗23·57,T1; T4.1,,,"as ∗24·24, which is PARTIAL: the same reference is wanting",p25_24
+∗25·26,as in,EXACT-ANALOGUE,2.3,∗24·26,EXACT,references,∗22·621 ∗24·11,∗23·621 ∗25·11,,,T1,,,"step for step as ∗24·26, which is EXACT",p25_26
+∗25·27,as in,EXACT-ANALOGUE,2.3,∗24·27,EXACT,references,∗22·62 ∗24·11,∗23·62 ∗25·11,,,T1,,,"step for step as ∗24·27, which is EXACT",p25_27
+∗25·3,as in,EXACT-ANALOGUE,2.3,∗24·3,EXACT,lines,∗4·53 ∗4·6 ∗22·35 ∗22·33 ∗10·11 ∗10·271 ∗24·15,∗4·53 ∗4·6 ∗23·35 ∗23·33 ∗11·11 ∗11·33 ∗25·15,,,T1; T2,,,"step for step as ∗24·3, which is EXACT",p25_3
+∗25·31,as in,EXACT-ANALOGUE,2.3,∗24·31,EXACT,lines,∗4·6 ∗10·11 ∗10·271 ∗22·35 ∗22·34 ∗24·14,∗4·6 ∗11·11 ∗11·33 ∗23·35 ∗23·34 ∗25·14,,,T1; T2; T3-07,,,"step for step as ∗24·31, which is EXACT",p25_31
+∗25·311,as in,EXACT-ANALOGUE,2.3,∗24·311,EXACT,lines,∗22·35 ∗4·51 ∗4·62 ∗22·33 ∗10·11 ∗10·271 ∗24·15,∗23·35 ∗4·51 ∗4·62 ∗23·33 ∗11·11 ∗11·33 ∗25·15,,,T1; T2,,,"step for step as ∗24·311, which is EXACT",p25_311
+∗25·312,as in,EXACT-ANALOGUE,2.3,∗24·312,EXACT,lines,∗22·35 ∗4·64 ∗22·34 ∗24·14,∗23·35 ∗4·64 ∗23·34 ∗25·14,,,T1; T2; T3-07,,,"step for step as ∗24·312, which is EXACT",p25_312
+∗25·313,as in,EXACT-ANALOGUE,2.3,∗24·313,EXACT,references,∗24·311 ∗22·621,∗25·311 ∗23·621,,,T1,,,"step for step as ∗24·313, which is EXACT. The last line, ∗20·43 to turn the equation round, falls away",p25_313
+∗25·32,as in,EXACT-ANALOGUE,2.3,∗24·32,EXACT,lines,∗24·13 ∗22·59,∗25·13 ∗23·59,,,T1,,,"step for step as ∗24·32, which is EXACT",p25_32
+∗25·33,as in,EXACT-ANALOGUE,2.3,∗24·33,EXACT,lines,∗22·551 ∗24·27 ∗22·57,∗23·551 ∗25·27 ∗23·57,,,T1; T4.1,,,"step for step as ∗24·33, which is EXACT",p25_33
+∗25·34,as in,PARTIAL,2.3,∗24·34,PARTIAL,references,∗22·481 ∗24·23,∗23·481 ∗25·23,,∗23·51,T1; T4.1,,,"as ∗24·34, which is PARTIAL: the same reference is wanting",p25_34
+∗25·35,as in,PARTIAL,2.3,∗24·35,PARTIAL,references,∗22·481 ∗24·26,∗23·481 ∗25·26,,∗23·51,T1; T4.1,,,"as ∗24·35, which is PARTIAL: the same reference is wanting",p25_35
+∗25·36,as in,PARTIAL,2.3,∗24·36,PARTIAL,references,∗22·551 ∗24·24,∗23·551 ∗25·24,,∗23·57,T1; T4.1,,,"as ∗24·36, which is PARTIAL: the same reference is wanting",p25_36
+∗25·37,as in,PARTIAL,2.3,∗24·37,PARTIAL,lines,∗24·15 ∗22·33 ∗13·191,∗25·15 ∗23·33 ∗13·21,,∗13·16,T1; T3-07; T3-07 T3-07,,"author-corrected (Additional errata to Volume I, in Volume II, 1912): zSw for the printed zRw","as ∗24·37, which is PARTIAL: the same reference is wanting (∗13·16). ∗13·21 stands for ∗13·191. The statement is author-corrected, which does not of itself lower the class (STANDARD.md §4.7, provisional)",p25_37
+∗25·38,as in,EXACT-ANALOGUE,2.3,∗24·38,EXACT,lines,∗22·481 ∗22·5 ∗20·23 ∗4·6,∗23·481 ∗23·5 ∗21·23 ∗4·6,,,T1; T4.1,,,"step for step as ∗24·38, which is EXACT",p25_38
+∗25·39,as in,EXACT-ANALOGUE,2.3,∗24·39,EXACT,references,∗24·311 ∗22·35,∗25·311 ∗23·35,,,T1; T2; T3-07,,,"step for step as ∗24·39, which is EXACT",p25_39
+∗25·4,as in,PARTIAL,2.3,∗24·4,PARTIAL,lines,∗24·311 ∗22·621 ∗22·9 ∗22·51 ∗22·57,∗25·311 ∗23·621 ∗23·9 ∗23·51 ∗23·57,,∗23·51 ∗23·57,T1; T4.1,,,"as ∗24·4, which is PARTIAL: the same reference is wanting",p25_4
+∗25·401,as in,PARTIAL,2.3,∗24·401,PARTIAL,lines,∗22·68 ∗24·3 ∗24·24,∗23·68 ∗25·3 ∗25·24,,∗23·51 ∗23·57,T1; T4.1,,,"as ∗24·401, which is PARTIAL: the same reference is wanting",p25_401
+∗25·402,as in,EXACT-ANALOGUE,2.3,∗24·402,EXACT,lines,∗22·49 ∗22·55 ∗24·13,∗23·49 ∗23·55 ∗25·13,,,T1,,,"step for step as ∗24·402, which is EXACT",p25_402
+∗25·41,as in,EXACT-ANALOGUE,2.3,∗24·41,EXACT,lines,∗22·68 ∗24·22 ∗24·26,∗23·68 ∗25·22 ∗25·26,,,T1; T4.1,,,"step for step as ∗24·41, which is EXACT",p25_41
+∗25·411,as in,PARTIAL,2.3,∗24·411,PARTIAL,lines,∗22·633 ∗24·41,∗23·633 ∗25·41,,∗23·51,T1; T4.1,,,"as ∗24·411, which is PARTIAL: the same reference is wanting",p25_411
+∗25·412,as in,PARTIAL,2.3,∗24·412,PARTIAL,lines,∗24·41 ∗24·3 ∗24·23 ∗22·68 ∗24·411,∗25·41 ∗25·3 ∗25·23 ∗23·68 ∗25·411,,∗23·52 ∗23·51 ∗25·24 ∗23·57,T1; T4.1,,"author-corrected (Additional errata to Volume I, in Volume II, 1912): S ⋐ Q for the printed R ⋐ Q","as ∗24·412, which is PARTIAL: the same reference is wanting. The statement is author-corrected, which does not of itself lower the class (STANDARD.md §4.7, provisional)",p25_412
+∗25·42,as in,EXACT-ANALOGUE,2.3,∗24·42,EXACT,lines,∗22·59 ∗24·41,∗23·59 ∗25·41,,,T1; T4.1,,,"step for step as ∗24·42, which is EXACT",p25_42
+∗25·43,as in,EXACT-ANALOGUE,2.3,∗24·43,EXACT,lines,∗5·6 ∗22·35 ∗22·33 ∗22·34 ∗10·11 ∗10·271,∗5·6 ∗23·35 ∗23·33 ∗23·34 ∗11·11 ∗11·33,,,T1; T2,,,"step for step as ∗24·43, which is EXACT",p25_43
+∗25·431,as in,PARTIAL,2.3,∗24·431,PARTIAL,lines,∗22·68 ∗24·21 ∗24·24 ∗22·51 ∗22·57,∗23·68 ∗25·21 ∗25·24 ∗23·51 ∗23·57,,∗23·51 ∗23·7,T1; T4.1,,,"as ∗24·431, which is PARTIAL: the same reference is wanting",p25_431
+∗25·432,as in,PARTIAL,2.3,∗24·432,PARTIAL,lines,∗24·22 ∗24·35 ∗22·68 ∗22·51 ∗22·551 ∗22·63 ∗22·57,∗25·22 ∗25·35 ∗23·68 ∗23·51 ∗23·551 ∗23·63 ∗23·57,,∗23·51 ∗23·52 ∗23·7 ∗23·57,T1; T4.1,,,"as ∗24·432, which is PARTIAL: the same reference is wanting",p25_432
+∗25·44,as in,EXACT-ANALOGUE,2.3,∗24·44,EXACT,references,∗24·431 ∗24·432,∗25·431 ∗25·432,,,T1; T4.1,,,"step for step as ∗24·44, which is EXACT",p25_44
+∗25·45,as in,PARTIAL,2.3,∗24·45,PARTIAL,lines,∗24·32 ∗24·3 ∗24·311,∗25·32 ∗25·3 ∗25·311,,∗23·51,T1; T4.1,,,"as ∗24·45, which is PARTIAL: the same reference is wanting",p25_45
+∗25·46,as in,EXACT-ANALOGUE,2.3,∗24·46,EXACT,lines,∗24·45 ∗22·44 ∗22·811 ∗24·311,∗25·45 ∗23·44 ∗23·811 ∗25·311,,,T1,,,"step for step as ∗24·46, which is EXACT",p25_46
+∗25·47,as in,PARTIAL,2.3,∗24·47,PARTIAL,lines,∗24·311 ∗22·41 ∗22·59 ∗24·43 ∗4·3 ∗22·45,∗25·311 ∗23·41 ∗23·59 ∗25·43 ∗4·3 ∗23·45,,∗23·51 ∗23·45 (⊂),T1; T4.1,,,"as ∗24·47, which is PARTIAL: the same reference is wanting. ∗24·47 also uses ∗22·45 from right to left, and ∗23·45 is printed with ⊃ only (p. 227)",p25_47
+∗25·48,as in,PARTIAL,2.3,∗24·48,PARTIAL,lines,∗22·73 ∗22·481 ∗22·68 ∗22·621 ∗3·47 ∗22·48 ∗22·55 ∗24·13 ∗24·24,∗23·73 ∗23·481 ∗23·68 ∗23·621 ∗3·47 ∗23·48 ∗23·55 ∗25·13 ∗25·24,,∗23·51 ∗23·57,T1; T4.1,,,"as ∗24·48, which is PARTIAL: the same reference is wanting",p25_48
+∗25·481,as in,PARTIAL,2.3,∗24·481,PARTIAL,lines,∗24·48 ∗22·42 ∗24·21 ∗24·311 ∗20·2 ∗4·73,∗25·48 ∗23·42 ∗25·21 ∗25·311 ∗21·2 ∗4·73,,∗23·51,T1; T4.1,,,"as ∗24·481, which is PARTIAL: the same reference is wanting",p25_481
+∗25·482,as in,EXACT-ANALOGUE,2.3,∗24·482,EXACT,references,∗24·48 ∗22·42,∗25·48 ∗23·42,,,T1,,,"step for step as ∗24·482, which is EXACT",p25_482
+∗25·49,as in,PARTIAL,2.3,∗24·49,PARTIAL,lines,∗22·621 ∗22·68 ∗24·24,∗23·621 ∗23·68 ∗25·24,,∗23·57,T1; T4.1,,,"as ∗24·49, which is PARTIAL: the same reference is wanting",p25_49
+∗25·491,as in,PARTIAL,2.3,∗24·491,PARTIAL,lines,∗22·621 ∗22·481 ∗24·4 ∗22·68,∗23·621 ∗23·481 ∗25·4 ∗23·68,,∗23·52 ∗23·57,T1; T4.1,,,"as ∗24·491, which is PARTIAL: the same reference is wanting",p25_491
+∗25·492,as in,PARTIAL,2.3,∗24·492,PARTIAL,lines,∗22·481 ∗22·8 ∗22·86 ∗22·9 ∗22·621,∗23·481 ∗23·8 ∗23·86 ∗23·9 ∗23·621,,∗23·51 ∗23·57,T1; T4.1,,,"as ∗24·492, which is PARTIAL: the same reference is wanting",p25_492
+∗25·493,as in,PARTIAL,2.3,∗24·493,PARTIAL,lines,∗22·84 ∗24·17 ∗24·26 ∗22·68,∗23·84 ∗25·17 ∗25·26 ∗23·68,,∗23·8,T1; T4.1,,,"as ∗24·493, which is PARTIAL: the same reference is wanting",p25_493
+∗25·494,as in,PARTIAL,2.3,∗24·494,PARTIAL,lines,∗24·3 ∗24·311 ∗22·44 ∗22·621 ∗22·68 ∗24·24,∗25·3 ∗25·311 ∗23·44 ∗23·621 ∗23·68 ∗25·24,,∗23·51 ∗23·57,T1; T4.1,,,"as ∗24·494, which is PARTIAL: the same reference is wanting",p25_494
+∗25·495,as in,PARTIAL,2.3,∗24·495,PARTIAL,lines,∗22·87 ∗22·68 ∗24·21 ∗24·311 ∗22·621,∗23·87 ∗23·68 ∗25·21 ∗25·311 ∗23·621,,∗23·51 ∗23·52 ∗25·23 ∗25·24,T1; T4.1,,,"as ∗24·495, which is PARTIAL: the same reference is wanting",p25_495
+∗25·5,as in,EXACT-ANALOGUE,2.3,∗24·5,EXACT,references,∗4·2 ∗24·03,∗4·2 ∗25·03,,,T1; T2,,,"step for step as ∗24·5, which is EXACT",p25_5
+∗25·51,as in,EXACT-ANALOGUE,2.3,∗24·51,EXACT,lines,∗24·5 ∗10·252 ∗24·15,∗25·5 ∗11·25 ∗25·15,,,T1; T2,,,"step for step as ∗24·51, which is EXACT",p25_51
+∗25·52,as in,EXACT-ANALOGUE,2.3,∗24·52,EXACT,references,∗24·51 ∗24·1,∗25·51 ∗25·1,,,T1; T4.1,,,"step for step as ∗24·52, which is EXACT",p25_52
+∗25·53,as in,EXACT-ANALOGUE,2.3,∗24·53,EXACT,references,∗24·51 ∗20·2,∗25·51 ∗21·2,,,T1,,,"step for step as ∗24·53, which is EXACT",p25_53
+∗25·54,as in,EXACT-ANALOGUE,2.3,∗24·54,EXACT,references,∗24·51,∗25·51,,,T1,,,"step for step as ∗24·54, which is EXACT",p25_54
+∗25·55,as in,EXACT-ANALOGUE,2.3,∗24·55,EXACT,references,∗24·3 ∗24·54,∗25·3 ∗25·54,,,T1,,,"step for step as ∗24·55, which is EXACT",p25_55
+∗25·56,as in,EXACT-ANALOGUE,2.3,∗24·56,EXACT,references,∗10·42 ∗22·34,∗11·41 ∗23·34,,,T1; T2; T3-09,,,"step for step as ∗24·56, which is EXACT",p25_56
+∗25·561,as in,EXACT-ANALOGUE,2.3,∗24·561,EXACT,references,∗10·5 ∗22·33,∗11·42 ∗23·33,,,T1; T2; T3-09,,,"step for step as ∗24·561, which is EXACT",p25_561
+∗25·57,as in,EXACT-ANALOGUE,2.3,∗24·57,EXACT,lines,∗22·481 ∗22·5 ∗24·51,∗23·481 ∗23·5 ∗25·51,,,T1; T4.1,,,"step for step as ∗24·57, which is EXACT",p25_57
+∗25·571,as in,EXACT-ANALOGUE,2.3,∗24·571,EXACT,lines,∗24·57 ∗24·54,∗25·57 ∗25·54,,,T1,,,"step for step as ∗24·571, which is EXACT",p25_571
+∗25·58,as in,EXACT-ANALOGUE,2.3,∗24·58,EXACT,references,∗10·28,∗11·34,,,T1; T2,,,"step for step as ∗24·58, which is EXACT",p25_58
+∗25·6,as in,EXACT-ANALOGUE,2.3,∗24·6,EXACT,lines,∗22·41 ∗24·55 ∗24·21 ∗24·54,∗23·41 ∗25·55 ∗25·21 ∗25·54,,,T1; T4.1,,,"step for step as ∗24·6, which is EXACT",p25_6
+∗25·61,as in,EXACT-ANALOGUE,2.3,∗24·61,EXACT,references,∗24·51 ∗24·24,∗25·51 ∗25·24,,,T1; T4.1,,,"step for step as ∗24·61, which is EXACT",p25_61
+∗25·62,as in,EXACT-ANALOGUE,2.3,∗24·62,EXACT,references,∗24·51 ∗24·23,∗25·51 ∗25·23,,,T1; T4.1,,,"step for step as ∗24·62, which is EXACT",p25_62
+∗25·63,as in,EXACT-ANALOGUE,2.3,∗24·63,EXACT-ANALOGUE,lines,∗13·191 ∗24·54,∗13·191 ∗25·54,,,T1; T3-07,,,"step for step as ∗24·63, which is EXACT-ANALOGUE. ∗13·191 is used for relations as there for classes (p. 212)",p25_63
