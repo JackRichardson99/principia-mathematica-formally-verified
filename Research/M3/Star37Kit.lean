@@ -129,3 +129,32 @@ theorem at621' {x : Nat} (hx : G x = some a) : Pr G Ax (allN (A1 a) (∊K ⊃ᶠ
 theorem turn : Pr G Ax (IotaS id (A1 a) u (kIs K) ≡ᶠ IotaS id (A1 a) u (isK K)) := g20_59 (Lid Ax) I.ty K.ty k0.red
 end Is
 end M3
+
+#print axioms M3.imgK
+#print axioms M3.Kls.img
+#print axioms M3.Im
+#print axioms M3.at_Im
+#print axioms M3.ty_Im
+#print axioms M3.ok_Im
+#print axioms M3.Im_I
+#print axioms M3.imgK_at
+#print axioms M3.Im_E
+#print axioms M3.Im_iff
+#print axioms M3.Im_iffC
+#print axioms M3.Im_impC
+#print axioms M3.klAt
+#print axioms M3.klAtC
+#print axioms M3.ofEqF1
+#print axioms M3.subAt
+#print axioms M3.subAtC
+#print axioms M3.inXC
+#print axioms M3.inX
+#print axioms M3.Xin
+#print axioms M3.XinC
+#print axioms M3.at_inX
+#print axioms M3.Is.ofAt
+#print axioms M3.Is.ofAtC
+#print axioms M3.Is.atE
+#print axioms M3.Is.at621
+#print axioms M3.Is.at621'
+#print axioms M3.Is.turn

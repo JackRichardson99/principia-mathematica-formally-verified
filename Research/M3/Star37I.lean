@@ -50,6 +50,8 @@ theorem ty_isRv (K : Kd s) (L : Kd t) {B : RCtx} {p : RF} (h : TY G (pushN (A2 s
 /-! ## 2. "The A that has to R the relation …", A being of any of the kinds -/
 /-- What a definition "Ô = ÂR̂[A = F(R)]" gives: p is the function of A and R, F(R) the function that determines the class or relation. S and T say how A and R are put into a function. -/
 structure Fnc (G : RCtx) (Ax : RF → Prop) (S T : RF → RF) (cs ds : Args) (p : RF) (F : RF → RF) : Prop where
+  lc : lenA cs = 1 ∨ lenA cs = 2 := by first | exact .inl rfl | exact .inr rfl
+  ld : lenA ds = 1 ∨ lenA ds = 2 := by first | exact .inl rfl | exact .inr rfl
   ty : TY G (pushN (A2 (cl cs) (cl ds)) rnil) p
   tyF : ∀ {r}, TY G (pushN ds rnil) r → TY G (pushN cs rnil) (F r)
   /-- A = F(R), at names. -/
@@ -85,7 +87,7 @@ theorem vO_3 (f : Fnc G Ax S T cs ds p F) (hr : TY G (pushN ds rnil) r) {g : Nat
     have tF := f.tyF lh; have tF' := f.tyF hr
     have dg' := red_predicative Pc.pa F0.rich F0.cc hg' (Ax := Ax)
     exact by5 F0.cc [f.at_ g' h hg' hh, eqS_co L lg' tF dg', eqS_co L lg tF' dg, f.ext lh hr, coS_sym L lg' lg, coS_tr L lg lg' tF, coS_tr L lg tF tF']
-  have k2 : Pr G Ax (EqS S cs (lett cs g) (F r) ⊃ᶠ B2T S T cs ds (lett cs g) r p) := some_S LT hr (F0.red Pd.pa hr) ⟨o2, oB⟩ fun h hh => by
+  have k2 : Pr G Ax (EqS S cs (lett cs g) (F r) ⊃ᶠ B2T S T cs ds (lett cs g) r p) := some_S LT hr (F0.red Pd.pa hr f.ld) ⟨o2, oB⟩ fun h hh => by
     have lh := q_lett (G := G) hh
     have tF := f.tyF lh; have tF' := f.tyF hr
     exact by5 F0.cc [B2_IT L LT lg hr f.ty hg hh, f.at_ g h hg hh, eqS_co L lg tF dg, eqS_co L lg tF' dg, f.ext lh hr, coS_sym L tF tF', coS_tr L lg tF' tF, coS_refl L lg]
@@ -97,7 +99,7 @@ theorem vO_all (f : Fnc G Ax S T cs ds p F) (hr : TY G (pushN ds rnil) r) : Pr G
   rw [open_isV L.toLaw]; exact vO_3 L LT f hr hg
 /-- **∗33·11**, **∗31·12**: O‘R = F(R) [∗33·1 . ∗30·3 . ∗20·59]. -/
 theorem vO_11 (f : Fnc G Ax S T cs ds p F) (hr : TY G (pushN ds rnil) r) : Pr G Ax (IotaS S cs (vO S T cs ds p r) (isV S cs (F r))) := by
-  have t := ty_vO L LT f.ty hr; have d := F0.red Pc.pa (f.tyF hr)
+  have t := ty_vO L LT f.ty hr; have d := F0.red Pc.pa (f.tyF hr) f.lc
   exact by_iff F0.cc (iff_mp' F0.cc (vO_all L LT f hr) (g30_3 L t (f.tyF hr) d)) (g20_59 L t (f.tyF hr) d)
 end Fn
 
@@ -225,3 +227,49 @@ theorem II_eq {q : RF} (hq : TY G (rpush t rnil) q) : Pr G Ax (IIis K L r q ≡�
   putS_eq (lawful1 (Ax := Ax) L) (ty_vO (lawful1 (Ax := Ax) L) (lawful2 (Ax := Ax) K L) (fnI_ (Ax := Ax) K L).ty hr) (ty_fI_ K L hr) (F0.red PrA.pa (ty_fI_ K L hr)) (vO_all (lawful1 (Ax := Ax) L) (lawful2 (Ax := Ax) K L) (fnI_ K L) hr) hq
 end Dom
 end M3
+
+#print axioms M3.isRv
+#print axioms M3.isRv_eq
+#print axioms M3.isRv_sub
+#print axioms M3.q_swapB
+#print axioms M3.ty_isRv
+#print axioms M3.Fnc
+#print axioms M3.vO
+#print axioms M3.ty_vO
+#print axioms M3.open_vO
+#print axioms M3.vO_3
+#print axioms M3.vO_all
+#print axioms M3.vO_11
+#print axioms M3.fD_
+#print axioms M3.fI_
+#print axioms M3.fC_
+#print axioms M3.pD
+#print axioms M3.pI
+#print axioms M3.pC
+#print axioms M3.ty_fD_
+#print axioms M3.ty_fI_
+#print axioms M3.ty_fC_
+#print axioms M3.open_Rv
+#print axioms M3.Rv_g
+#print axioms M3.at_pD
+#print axioms M3.at_pI
+#print axioms M3.at_pC
+#print axioms M3.coS2_E
+#print axioms M3.ok_coS2
+#print axioms M3.coS_ofAll
+#print axioms M3.fnD_
+#print axioms M3.fnI_
+#print axioms M3.fnC_
+#print axioms M3.DDo
+#print axioms M3.IIo
+#print axioms M3.CCo
+#print axioms M3.DDis
+#print axioms M3.IIis
+#print axioms M3.kD11
+#print axioms M3.kI11
+#print axioms M3.kC12
+#print axioms M3.putD
+#print axioms M3.putI
+#print axioms M3.putC
+#print axioms M3.DD_eq
+#print axioms M3.II_eq

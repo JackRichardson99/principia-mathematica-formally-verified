@@ -150,3 +150,21 @@ theorem g21_3bT [P2 : PrA (A2 (cl cs) (cl ds))] [E2 : Cal G Ax (A2 (cl cs) (cl d
   exact lin1 Ec.cc (coS2_atT L LT hψ hχ l hp) fun _ => lin1 Ec.cc (coS2_atT L LT hψ hχ hp l) fun _ => lin1 Ec.cc (coS_sym L2 l hp) fun _ => lin0 (by sig) (by prop)
 end Both
 end M3
+
+#print axioms M3.S2T
+#print axioms M3.B2T
+#print axioms M3.MemKT
+#print axioms M3.law_S2T
+#print axioms M3.open_ClS2
+#print axioms M3.clS_E
+#print axioms M3.clS_I
+#print axioms M3.open_S2T
+#print axioms M3.ok_B2T
+#print axioms M3.ok_MemK2T
+#print axioms M3.B2_extT
+#print axioms M3.B2_IT
+#print axioms M3.B2_ET
+#print axioms M3.cong_S2T'
+#print axioms M3.cong_S2T
+#print axioms M3.coS2_atT
+#print axioms M3.g21_3bT

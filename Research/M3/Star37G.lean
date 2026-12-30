@@ -112,3 +112,22 @@ theorem k37_11 (hr : TY G (pushN (A2 a b) rnil) r) (hy : G y = some (cl (A1 b)))
   exact has_name (.tm a) c.ty (ty_isDe R.ty c.ty hy).1 fun g hg => by exact by5 F0.cc [V_re (Ax := Ax) hr hg hy, V_isDe (Ax := Ax) R.ty c.ty hy hg]
 end Re
 end M3
+
+#print axioms M3.reF
+#print axioms M3.rE
+#print axioms M3.nm
+#print axioms M3.ty_reF
+#print axioms M3.reF_at
+#print axioms M3.eqNm
+#print axioms M3.nmC
+#print axioms M3.reR
+#print axioms M3.rER
+#print axioms M3.k37_101
+#print axioms M3.eqR1
+#print axioms M3.V_re
+#print axioms M3.k37_111
+#print axioms M3.isDe
+#print axioms M3.deIs
+#print axioms M3.V_isDe
+#print axioms M3.ty_isDe
+#print axioms M3.k37_11

@@ -61,8 +61,8 @@ end
 class Red12 (G : RCtx) (Ax : RF → Prop) : Prop where
   rich : Rich G
   cc : Closed Predicative G Ax
-  /-- **∗12·1, ∗12·11** -/
-  red : ∀ {as : Args} {p : RF}, PredicativeA as → TY G (pushN as rnil) p → RedAt G Ax as p
+  /-- **∗12·1, ∗12·11**, for functions of one or two arguments, as PM have them -/
+  red : ∀ {as : Args} {p : RF}, PredicativeA as → TY G (pushN as rnil) p → (_k : lenA as = 1 ∨ lenA as = 2 := by first | exact .inl rfl | exact .inr rfl) → RedAt G Ax as p
   cal1 : ∀ {a : RTy} (p : Predicative a), @Cal G Ax (A1 a) (prA1 p)
   cal2 : ∀ {a b : RTy} (p : Predicative a) (q : Predicative b), @Cal G Ax (A2 a b) (prA2 p q)
   /-- ∗13·16 and ∗13·101, which rest on ∗12·1 -/
@@ -82,3 +82,20 @@ instance [Prd a] [Prd b] [Prd c] [Prd d] (W : Mk G Ax a b c d) : D1 W := ⟨fun 
 instance [Prd a] [Prd b] [Prd c] [Prd d] (W : Mk G Ax a b c d) : D11 W := ⟨F0.red PrA.pa (ty_domF W)⟩
 end Inst
 end M3
+
+#print axioms M3.has_congr
+#print axioms M3.q_congr
+#print axioms M3.put1
+#print axioms M3.put2
+#print axioms M3.put1_act
+#print axioms M3.put2_act
+#print axioms M3.act1
+#print axioms M3.act2
+#print axioms M3.put1_id
+#print axioms M3.put2_id
+#print axioms M3.rat1
+#print axioms M3.atx2
+#print axioms M3.rat22
+#print axioms M3.exch_put
+#print axioms M3.ty_put1
+#print axioms M3.ty_put2

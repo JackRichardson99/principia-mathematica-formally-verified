@@ -297,3 +297,44 @@ theorem k37_5 (hr : TY G (pushN (A2 a b) rnil) r) (hf : TY G (pushN (A2 (cl (A1 
   exact by5 F0.cc [k, k37_12 (Ax := Ax) hr hf]
 end Re
 end M3
+
+#print axioms M3.deF
+#print axioms M3.q35
+#print axioms M3.q353
+#print axioms M3.pQ
+#print axioms M3.DVV
+#print axioms M3.ty_nest
+#print axioms M3.at_nest
+#print axioms M3.ty35
+#print axioms M3.at35
+#print axioms M3.k37_35g
+#print axioms M3.ty353
+#print axioms M3.k37_353g
+#print axioms M3.V_cong
+#print axioms M3.DDV_cong
+#print axioms M3.all_at'
+#print axioms M3.k30_42
+#print axioms M3.ty_deF
+#print axioms M3.at_deF
+#print axioms M3.deF_DDV
+#print axioms M3.k37_12
+#print axioms M3.eq1_put
+#print axioms M3.k37_13r
+#print axioms M3.k37_131
+#print axioms M3.k37_14
+#print axioms M3.l37_34
+#print axioms M3.k37_34
+#print axioms M3.reF_cong
+#print axioms M3.ty_pQ
+#print axioms M3.pQ_at
+#print axioms M3.pQ_cmp
+#print axioms M3.all_cong
+#print axioms M3.k37_351
+#print axioms M3.k37_352
+#print axioms M3.k37_354
+#print axioms M3.ty_DVV
+#print axioms M3.at_DVV
+#print axioms M3.k37_355
+#print axioms M3.k37_47
+#print axioms M3.q5
+#print axioms M3.k37_5

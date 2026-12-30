@@ -250,3 +250,57 @@ theorem p37_68 (P : Rl G s t) (Q : Rl G t u) (R : Rl G s u) : Pr G Ax (.all u (i
 end Two
 end J
 end M3
+
+#print axioms M3.inn
+#print axioms M3.rl
+#print axioms M3.p37_101
+#print axioms M3.p37_102
+#print axioms M3.p37_103
+#print axioms M3.p37_11
+#print axioms M3.p37_111
+#print axioms M3.p37_12
+#print axioms M3.p37_131
+#print axioms M3.p37_14
+#print axioms M3.claD
+#print axioms M3.claI
+#print axioms M3.kD13
+#print axioms M3.kI13
+#print axioms M3.eq1_all
+#print axioms M3.claX
+#print axioms M3.ex101
+#print axioms M3.p37_23
+#print axioms M3.inCls
+#print axioms M3.p37_231
+#print axioms M3.p37_24
+#print axioms M3.prod_prd
+#print axioms M3.eq2_cong
+#print axioms M3.prd_cong
+#print axioms M3.p37_34
+#print axioms M3.p37_341
+#print axioms M3.p37_37
+#print axioms M3.p37_35
+#print axioms M3.p37_351
+#print axioms M3.p37_352
+#print axioms M3.p37_353
+#print axioms M3.p37_354
+#print axioms M3.p37_355
+#print axioms M3.p37_47
+#print axioms M3.p37_5
+#print axioms M3.p37_104
+#print axioms M3.p37_6
+#print axioms M3.p37_601
+#print axioms M3.p37_61
+#print axioms M3.p37_62
+#print axioms M3.p37_63
+#print axioms M3.p37_64
+#print axioms M3.cap65
+#print axioms M3.at_flip
+#print axioms M3.Rela.of
+#print axioms M3.cap65_ok
+#print axioms M3.rcv
+#print axioms M3.rcv_at
+#print axioms M3.p37_65
+#print axioms M3.p37_66
+#print axioms M3.p37_69
+#print axioms M3.p37_67
+#print axioms M3.p37_68

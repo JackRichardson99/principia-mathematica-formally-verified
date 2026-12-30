@@ -328,3 +328,32 @@ theorem p37_38 [X : PrA (Xs a a)] [V : PrA (Ys a a a a)] [Fx : Cal G Ax (Xs a a)
   by_iff Ea.cc (by_iff Ea.cc (p37_3 (Ax := Ax) R R hx) (sgY_iff (sgW G Ax a a) (R.prod R) hx _)) (iff_comm' Ea.cc (ref_iff (R.prod R).hat hx _)) -- uncited: ∗32·23
 end Sq
 end M3
+
+#print axioms M3.sgY_to
+#print axioms M3.sgY_iff
+#print axioms M3.ref_iff
+#print axioms M3.arr_at
+#print axioms M3.p37_33
+#print axioms M3.rdRef
+#print axioms M3.p37_3
+#print axioms M3.rdRef'
+#print axioms M3.p37_301
+#print axioms M3.p37_302
+#print axioms M3.imDD
+#print axioms M3.imII
+#print axioms M3.rdDD
+#print axioms M3.l37_32
+#print axioms M3.rdII
+#print axioms M3.l37_32'
+#print axioms M3.p37_32
+#print axioms M3.ddQ
+#print axioms M3.iiQ
+#print axioms M3.p37_321
+#print axioms M3.p37_322
+#print axioms M3.p37_323
+#print axioms M3.p37_8
+#print axioms M3.p37_81
+#print axioms M3.p37_82
+#print axioms M3.p37_39
+#print axioms M3.p37_36
+#print axioms M3.p37_38

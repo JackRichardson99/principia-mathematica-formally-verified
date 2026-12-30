@@ -273,3 +273,31 @@ theorem p37_106 (sa : HSymm G Ax a) {y : Nat} (hy : G y = some b) (sR : HSubs G 
   exact lin1 cc l2 fun _ => lin1 cc l3 fun _ => lin1 cc l4 fun _ => lin0 (by sig) (by prop)
 end Bk
 end M3
+
+#print axioms M3.n10_281i
+#print axioms M3.p37_4
+#print axioms M3.p37_401
+#print axioms M3.l37_402
+#print axioms M3.l37_402'
+#print axioms M3.p37_402
+#print axioms M3.p37_411
+#print axioms M3.l37_411
+#print axioms M3.p37_412
+#print axioms M3.p37_42
+#print axioms M3.p37_421
+#print axioms M3.p37_43
+#print axioms M3.p37_431
+#print axioms M3.p37_44
+#print axioms M3.p37_441
+#print axioms M3.p37_45
+#print axioms M3.p37_451
+#print axioms M3.p37_46
+#print axioms M3.p37_461
+#print axioms M3.p37_462
+#print axioms M3.p37_41
+#print axioms M3.p37_413
+#print axioms M3.p37_501
+#print axioms M3.p37_502
+#print axioms M3.p37_51
+#print axioms M3.p37_52
+#print axioms M3.p37_106

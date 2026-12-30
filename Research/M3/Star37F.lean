@@ -139,3 +139,28 @@ theorem k37_66 (hφ : Cla G Ax L φ) (hr : Rela G Ax K L r) (hp : TY G (rpush s 
   exact by5 F0.cc [l1, l2]
 end Names
 end M3
+
+#print axioms M3.coUp_sub
+#print axioms M3.isM_sub
+#print axioms M3.ty_coUp
+#print axioms M3.ty_isMB
+#print axioms M3.gv
+#print axioms M3.ty_gv
+#print axioms M3.at_gv
+#print axioms M3.imF
+#print axioms M3.at_imF
+#print axioms M3.ty_imF
+#print axioms M3.gvC
+#print axioms M3.has_name
+#print axioms M3.ok_and
+#print axioms M3.Im_iffK
+#print axioms M3.ex66
+#print axioms M3.ty66
+#print axioms M3.at66
+#print axioms M3.ex_at
+#print axioms M3.Rela.flip
+#print axioms M3.Cla.and
+#print axioms M3.cls65
+#print axioms M3.cls65C
+#print axioms M3.cls65_at
+#print axioms M3.k37_66

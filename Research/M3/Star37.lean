@@ -397,3 +397,51 @@ theorem p37_265 : Pr G Ax (R “ α ≐ R “ aC Ax α R ⋏ R.cnv “ α ≐ R.
   exact s_and Ea.cc (l37_265 (Ax := Ax) R α) (tr l1 (.mp l3 (imgKls (Ax := Ax) R.cnv (aC Ax α R.cnv) (aC Ax α R))))
 end Fd
 end M3
+
+#print axioms M3.star37_01
+#print axioms M3.p37_1
+#print axioms M3.f37_1
+#print axioms M3.p37_13
+#print axioms M3.p37_2
+#print axioms M3.p37_201
+#print axioms M3.p37_202
+#print axioms M3.p37_21
+#print axioms M3.p37_15
+#print axioms M3.p37_211
+#print axioms M3.p37_212
+#print axioms M3.p37_22
+#print axioms M3.p37_221
+#print axioms M3.p37_222
+#print axioms M3.p37_17
+#print axioms M3.p37_18
+#print axioms M3.rd_img
+#print axioms M3.imgKls
+#print axioms M3.l37_29
+#print axioms M3.Jm
+#print axioms M3.imI
+#print axioms M3.imD
+#print axioms M3.ty_Jm
+#print axioms M3.Im_cnv
+#print axioms M3.p37_105
+#print axioms M3.Im_mem
+#print axioms M3.f37_105
+#print axioms M3.p37_171
+#print axioms M3.p37_16
+#print axioms M3.p37_181
+#print axioms M3.rdImI
+#print axioms M3.rdImD
+#print axioms M3.imI_at
+#print axioms M3.imD_at
+#print axioms M3.p37_25
+#print axioms M3.p37_26
+#print axioms M3.p37_262
+#print axioms M3.p37_27
+#print axioms M3.p37_264
+#print axioms M3.p37_29
+#print axioms M3.p37_261
+#print axioms M3.p37_263
+#print axioms M3.p37_271
+#print axioms M3.le_uni
+#print axioms M3.p37_28
+#print axioms M3.l37_265
+#print axioms M3.p37_265

@@ -274,3 +274,56 @@ theorem eq2_E (K : Kd s) (L : Kd t) (hp : TY G (pushN (A2 s t) rnil) p) (hq : TY
 end M
 end Laws
 end M3
+
+#print axioms M3.memVW
+#print axioms M3.eqv
+#print axioms M3.op1
+#print axioms M3.op2
+#print axioms M3.isM
+#print axioms M3.isR
+#print axioms M3.eq1
+#print axioms M3.eq2
+#print axioms M3.Eqn
+#print axioms M3.Exl
+#print axioms M3.Exl2
+#print axioms M3.Kd.prd
+#print axioms M3.ty_eqv
+#print axioms M3.law1
+#print axioms M3.law2
+#print axioms M3.open_memVW
+#print axioms M3.ty_isM
+#print axioms M3.ty_isR
+#print axioms M3.lawful1
+#print axioms M3.lawful2
+#print axioms M3.Eqn_cs
+#print axioms M3.ok_Eqn
+#print axioms M3.Eqn_co
+#print axioms M3.Eqn_refl
+#print axioms M3.Eqn_tm
+#print axioms M3.Exl_tm
+#print axioms M3.Eqn_symm
+#print axioms M3.Eqn_trans
+#print axioms M3.r1
+#print axioms M3.r2
+#print axioms M3.iff_rr
+#print axioms M3.cl0_ext
+#print axioms M3.cl0_same
+#print axioms M3.op1_ext
+#print axioms M3.isM_ext
+#print axioms M3.isM_3
+#print axioms M3.B2_at
+#print axioms M3.atS
+#print axioms M3.op2_ext
+#print axioms M3.Exl2_tm1
+#print axioms M3.Exl2_tm2
+#print axioms M3.op2_same
+#print axioms M3.isR_ext
+#print axioms M3.isR_3
+#print axioms M3.ok_eq1
+#print axioms M3.ok_eq2
+#print axioms M3.eq1_43
+#print axioms M3.eq2_43
+#print axioms M3.eq1_I
+#print axioms M3.eq1_E
+#print axioms M3.eq2_I
+#print axioms M3.eq2_E

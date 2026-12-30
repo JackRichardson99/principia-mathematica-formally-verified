@@ -340,3 +340,43 @@ theorem k37_353 {N : Kd v} (hχ : Cla G Ax M χ) (hr : Rela G Ax K N r) (hw : Re
     exact by5 F0.cc [d, k37_35 (Ax := Ax) hχ hP hp hq, eq1_E (Ax := Ax) K (im_cla hχ hP).ty c2.ty hx, k37_33 (Ax := Ax) hχ hr hw hx]
 end Six
 end M3
+
+#print axioms M3.Cla
+#print axioms M3.Rela
+#print axioms M3.im
+#print axioms M3.EE
+#print axioms M3.sb
+#print axioms M3.claM
+#print axioms M3.relR
+#print axioms M3.claT
+#print axioms M3.relT
+#print axioms M3.op1_same
+#print axioms M3.ty_im
+#print axioms M3.at_im
+#print axioms M3.im_cla
+#print axioms M3.k37_1
+#print axioms M3.ty_EE
+#print axioms M3.ok_EE
+#print axioms M3.EE_at
+#print axioms M3.all_at
+#print axioms M3.eqV_cla
+#print axioms M3.imeq_cla
+#print axioms M3.im_iffC
+#print axioms M3.clsEq
+#print axioms M3.k37_6
+#print axioms M3.k37_63a
+#print axioms M3.k37_64
+#print axioms M3.k37_62
+#print axioms M3.k37_601
+#print axioms M3.k37_65
+#print axioms M3.k37_69
+#print axioms M3.k37_45
+#print axioms M3.prdR
+#print axioms M3.mCla
+#print axioms M3.k37_33
+#print axioms M3.k37_67
+#print axioms M3.k37_68
+#print axioms M3.k37_13
+#print axioms M3.k34_42e
+#print axioms M3.k37_35
+#print axioms M3.k37_353
