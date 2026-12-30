@@ -16,7 +16,7 @@ Five layers are kept apart. None is inferred from another.
 The rules are explained in README.md. The program stops, and guesses nothing, when a name in
 a table has no declaration, when a calculus is not classified below, when a declaration is an
 axiom, or when an axiom report differs from the record.
-AI-drafted research tooling, pending review.
+AI-drafted research tooling. What Codex has reviewed: README.md.
 """
 import argparse, csv, glob, io, re, sys
 from collections import Counter, defaultdict, deque
@@ -603,25 +603,26 @@ def readings(root, dirs=None):
                     sys.exit(f"{r['number']}, analogue of {r['analogue_of']}: {bad} not met")
                 yield ("reading", r["number"], r["analogue_of"], d.split("/")[1], "", r["lean_lemma"], UNNUMBERED,
                        f"for ({r['variables']}): not {r['analogue_of']} itself, and not printed in PM | {r['authority']} | {r['statement_for_two']}")
-        if (root / d / "EXCHANGES.csv").exists():
-            rows = table(root, f"{d}/EXCHANGES.csv")
+        rows = table(root, f"{d}/EXCHANGES.csv") if (root / d / "EXCHANGES.csv").exists() else []
+        if any("uncited_other" in r for r in table(root, f"{d}/ROUTE-CLASSES.csv")):              # from ∗35 on: every gap has its occurrence, and no table is no excuse
+            told = {(r["number"], num(r["exchanged_by"])) for r in rows if r["authority"] == "none"}
+            if lost := {(r["number"], k) for r in table(root, f"{d}/ROUTE-CLASSES.csv") for k in uncited_in(r)[0] if k in PERMUTATIONS} - told:
+                sys.exit(f"{d}: an exchange is among the uncited steps and has no row in EXCHANGES.csv: {sorted(lost)}")
+        if rows:
             if len(set(named := [(r["number"], r["occurrence"]) for r in rows if "occurrence" in r])) != len(named):
                 sys.exit(f"{d}/EXCHANGES.csv: an occurrence is given twice")
-            if any("uncited_other" in r for r in table(root, f"{d}/ROUTE-CLASSES.csv")):          # from ∗35 on: every gap has its occurrence
-                told = {(r["number"], num(r["exchanged_by"])) for r in rows if r["authority"] == "none"}
-                if lost := {(r["number"], k) for r in table(root, f"{d}/ROUTE-CLASSES.csv") for k in uncited_in(r)[0] if k in PERMUTATIONS} - told:
-                    sys.exit(f"{d}: an exchange is among the uncited steps and has no row in EXCHANGES.csv: {sorted(lost)}")
             for r in rows:
                 kind, by = exchange(r, gaps, printed, rows, like)
                 if not kind:
                     continue
                 yield ("reading", r["number"], by, d.split("/")[1], "", r["lean"], kind,
-                       f"p. {r['page']}: {r['direction_in_pm']} | {r['order_before']} to {r['order_after']}: {r['why_forced']}")
+                       f"p. {r['page']}: {r['direction_in_pm']} | {r['order_before']} to {r['order_after']}: {r['why_forced']}" + (f" | occurrence {r['occurrence']}" if "occurrence" in r else ""))
     yield from (e for e in older_readings(root) if e[1] not in done)
 
 
 # What PM have for changing the order of quantifiers. A number of these that an audit gives as uncited is an exchange left without its reference.
 PERMUTATIONS = {"11.2", "11.21", "11.22", "11.23", "11.24", "11.6"}
+UNIVERSAL = {"11.2", "11.21"}           # these exchange (x) and (y), the others (∃x) and (∃y)
 # The words of the older tables, ∗20 to ∗34, where PM direct to a model. Anything else stops the build: an empty field had passed as "forced" (Codex, review of ∗35, 6.4).
 DIRECTED = r'"?(Similar proof|Proof as in|The proof proceeds as in)\b.*|the same'
 
@@ -633,7 +634,8 @@ def exchange(r, gaps, printed, rows=(), like=()):
       "cited in the model ∗n"     ∗n is the model of the route, and the number is among the printed citations of ∗n;
       "directed analogy to ∗n"    ∗n is the model of the route. If the number is among the uncited ones too, another occurrence must be the gap;
       "none"                      a gap: the number is among the uncited ones.
-    ∗n is the model if the route is classed "as in" and names ∗n among its printed citations. Before, a route with no model passed as "directed", and any number that cites the exchange as a
+    ∗n is the model if the route is classed "as in" and names ∗n among its printed citations. Where it names more than one, this can't tell which of them gives the direction: that is for the audit.
+    Before, a route with no model passed as "directed", and any number that cites the exchange as a
     model (Codex, review of ∗36, 6.5). `gaps`: (number, permutation) for each that the audit gives as uncited. `printed`: number -> its printed citations.
     `rows`: all rows of the table. `like`: the routes that are classed "as in".
     The older tables have neither column. There the exchange is ∗11·2, unless it is cited; and since a gap is known for the route only, a route with a gap may have one row and no more."""
@@ -643,6 +645,8 @@ def exchange(r, gaps, printed, rows=(), like=()):
         by, what = r["exchanged_by"], r["authority"]
         if num(by) not in PERMUTATIONS or not r["occurrence"].isdigit():
             sys.exit(f"{n}: an exchange by {by!r}, which exchanges nothing, or without its occurrence")
+        if ("∃" in r.get("order_before", "")) != (num(by) not in UNIVERSAL) and "order_before" in r:
+            sys.exit(f"{n}: {by} doesn't exchange the quantifiers of {r['order_before']}")
         m = re.fullmatch(r"(cited in the model|directed analogy to) (∗\d+·\d+)", what)
         model = m and n in like and m[2] in printed.get(n, ())
         listed = (n, num(by)) in gaps
@@ -878,7 +882,9 @@ def reached(L, results):
 
 def whole_proofs(L, names):
     """Of the results listed for one number, those that no other of them uses. A table lists the steps of a proof beside the proof, and that a step does without a reference says nothing of the whole:
-    ∗36·33 would seem to need none of what is behind it, since the lemma that joins its two equations doesn't."""
+    ∗36·33 would seem to need none of what is behind it, since the lemma that joins its two equations doesn't.
+    This goes by use alone. A complete proof that another complete proof uses is left out as well, so that "every Lean proof uses it" may be said too often; and a helper that no listed result uses is
+    kept. The tables would have to name the complete proofs to settle it (Codex, second look at ∗36, 2.3)."""
     if len(names) < 2:
         return names
     used = lambda d: {k[0] for k in reached(L, {i for k in L.info if k[0] == d for i in L.info[k]["val"]})}
@@ -1498,7 +1504,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     sec = lambda n: n[1:].split("·")[0]
     row = lambda xs: "| " + " | ".join(str(x) for x in xs) + " |"
     out = ["# Dependency graph, in figures", "",
-           "Generated by `build_graph.py`; do not edit. Provisional, pending review by Codex. Nothing here has been",
+           "Generated by `build_graph.py`; do not edit. Provisional. Codex has reviewed it section by section (`README.md` says up to where); that is a review, and nothing here has been",
            "independently verified. Read `README.md` first: it says what each layer means and what it cannot show.", "",
            "## Sources", ""]
     out += [f"- {l}" for l in (root / "SOURCES.txt").read_text(encoding="utf8").splitlines()]
@@ -1539,7 +1545,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     behind = [*PRECEDENCE[::-1], "none"]
     out += ["## Classes of CC-126", "",
             f"{len(fidelity)} routes are classed, each by an audit of its own under the approved standard (CC-126, approved with amendments;",
-            f"`handover/fidelity-standard/STANDARD.md`): {'; '.join(f'{k} {v}' for k, v in fid.most_common())}. All are provisional, pending review.",
+            f"`handover/fidelity-standard/STANDARD.md`): {'; '.join(f'{k} {v}' for k, v in fid.most_common())}. All are provisional.",
             f"Of the {fid['EXACT']} called EXACT, {refs} rest on references alone: PM print no lines to compare.",
             f"{sum(1 for r in nodes if r[4] and not r[5])} routes are not audited. They keep the older word, \"partial\" or \"in part\", which is not a class.", "",
             "**A class is about the route's own demonstration.** What it inherits is the weakest class among the numbers that its printed citations go back",

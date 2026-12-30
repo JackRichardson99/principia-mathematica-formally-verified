@@ -547,7 +547,7 @@ class Notices(unittest.TestCase):
                           ("P∩̇α↑α", "P∩̇(ûv̂(u∈α.v∈α))"), ("α↿(β↿(γ↿R))", "ûv̂(u∈α.u(ûv̂(u∈β.u(ûv̂(u∈γ.uRv))v))v)"),
                           # PM's brackets beside "|", ∗35·24 ·25 ·27. Codex, review of ∗36, 6.1 A: the second and the third had come out as S|(R↾β) and (α↿R)|(S↾β), the same relations by a theorem
                           ("α↿R|S", "(ûv̂(u∈α.uRv))|S"), ("S|R↾β", "ûv̂(u(S|R)v.v∈β)"), ("α↿R|S↾β", "ûv̂(u((ŵẑ(w∈α.wRz))|S)v.v∈β)"), ("R↾β|S", "(ûv̂(uRv.v∈β))|S"), ("P|S|R↾β", "ûv̂(u(P|S|R)v.v∈β)"),
-                          ("S|(R↾β)", "S|(ûv̂(uRv.v∈β))"), ("S|R↾β∩̇T", None),
+                          ("S|(R↾β)", "S|(ûv̂(uRv.v∈β))"), ("S|R↾β∩̇T", None), ("∸S|R↾β", None), ("∸S↾β", None), ("(∸S)|R↾β", "ûv̂(u((∸S)|R)v.v∈β)"), ("∸(S|R↾β)", "∸(ûv̂(u(S|R)v.v∈β))"),
                           # a free letter is not caught (6.1 B)
                           ("(ŵ(wRu))↑β", "x̂v̂(x∈ŵ(wRu).v∈β)"), ("α↿(ŵẑ(wRu.uSz))", "x̂ŷ(x∈α.x(ŵẑ(wRu.uSz))y)")):
             if out:
@@ -577,7 +577,7 @@ class Notices(unittest.TestCase):
         right, wrong = "ûv̂(u(S|R)v.v∈β)", "S|(ûv̂(uRv.v∈β))"
         both, apart = "ûv̂(u((ŵẑ(w∈α.wRz))|S)v.v∈β)", "(ûv̂(u∈α.uRv))|(ûv̂(uSv.v∈β))"
         free, caught = "x̂v̂(x∈ŵ(wRu).v∈β)", "ûv̂(u∈ŵ(wRu).v∈β)"
-        for own, side, holds in (("S | R↾β = T", right, True), ("S | R↾β = T", wrong, False), ("S | (R↾β) = T", wrong, True), ("S | (R↾β) = T", right, False),
+        for own, side, holds in (("∸S | R↾β = T", "∸(ûv̂(u(S|R)v.v∈β))", False), ("∸S | R↾β = T", "ûv̂(u((∸S)|R)v.v∈β)", False), ("(∸S) | R↾β = T", "ûv̂(u((∸S)|R)v.v∈β)", True), ("S | R↾β = T", right, True), ("S | R↾β = T", wrong, False), ("S | (R↾β) = T", wrong, True), ("S | (R↾β) = T", right, False),
                                  ("α↿R | S↾β = T", both, True), ("α↿R | S↾β = T", apart, False), ("(ŵ(wRu))↑β = T", free, True), ("(ŵ(wRu))↑β = T", caught, False), ("(ŵ(wRu))↑β = T", free.replace("x", "z"), True),
                                  ("α↿(ŵẑ(wRu.uSz)) = T", "x̂ŷ(x∈α.x{ŵẑ(wRu.uSz)}y)", False), ("α↿(ŵẑ(wRu.uSz)) = T", "ûŷ(u∈α.u{ŵẑ(wRu.uSz)}y)", False)):
             line, prop = two(side, "T")
@@ -590,6 +590,8 @@ class Notices(unittest.TestCase):
         turned = 'proposition: "⊢ : γ ⊂ α .⊃. α↿R = S", with "[Similar proof]". The last line of the model, turned by us to this proposition: "Hp .⊃: x(α↿R)y .≡. xSy"'
         for own, prop, holds in (('Proposition: "⊢ : γ ⊂ α .⊃. α↿R = S"', f"γ ⊂ α .⊃. {wide} = S", True), ('Proposition: "⊢ : γ ⊂ α .⊃. α↿R = S"', f"α ⊂ γ .⊃. {wide} = S", False),
                                  ('Proposition: "⊢ . α↿R = S"', f"γ ⊂ α .⊃. {wide} = S", False), (turned, f"γ ⊂ α .⊃. {wide} = S", True), (turned, f"γ = α .⊃. {wide} = S", False),
+                                 (turned.replace('"Hp .⊃:', '"γ = α .⊃:'), f"γ = α .⊃. {wide} = S", False), (turned.replace('"Hp .⊃: x(α↿R)y', '"x(α↿R)y'), f"{wide} = S", False), (turned.replace("xSy", "ySx"), f"γ ⊂ α .⊃. {wide} = S", False),
+                                 (turned.replace('"Hp .⊃:', '"γ ⊂ α .⊃:'), f"γ ⊂ α .⊃. {wide} = S", True),
                                  (turned.replace("γ ⊂ α .⊃. ", ""), f"γ ⊂ α .⊃. {wide} = S", False), ('Proposition: "⊢ : γ ⊂ α .⊃. α↿R = S"', "γ ⊂ α .⊃. ûv̂(uRv.v∈α) = S", False),
                                  ('Proposition: "⊢ : γ↿R = T .⊃. α↿R = S"', f"ûv̂(u∈γ.uRv) = T .⊃. {wide} = S", False), ('Proposition: "⊢ : DʻR ⊂ α .⊃. α↿R = S"', f"DʻR ⊂ α .⊃. {wide} = S", False)):
             record = self.through(last_line=f"Hp .⊃: x{{{wide}}}y .≡. xSy" if "v̂(u∈α" in prop else "Hp .⊃: x{ûv̂(uRv.v∈α)}y .≡. xSy", proposition=prop, ending_checked="yes", ending_obligations="none",
@@ -841,6 +843,7 @@ class PrintedCitations(unittest.TestCase):
         # Codex, review of ∗36, 6.5 B: a route with no model, a wrong model that happens to cite the exchange, and a proposition that exchanges nothing had passed
         for r in (row("∗37·3", "∗11·2", "directed analogy to ∗35·671"), row("∗37·3", "∗11·23", "cited in the model ∗35·671"), row("∗37·2", "∗11·23", "cited in the model ∗35·671"), row("∗37·2", "∗36·11", "directed analogy to ∗35·66"),
                   row("∗37·2", "∗11·2", "directed analogy"), row("∗37·2", "∗11·2", "directed analogy to ∗35·671"), two[1], row("∗35·672", "∗11·23", "cited"), row("∗35·671", "∗11·2", "cited"),
+                  row("∗35·671", "∗11·23", "cited") | {"order_before": "(y,z)"}, row("∗37·2", "∗11·2", "directed analogy to ∗35·66") | {"order_before": "(∃y,z)"},
                   row("∗37·1", "∗11·2", "none"), row("∗35·671", "∗11·23", ""), row("∗35·671", "∗11·23", "forced"), row("∗35·671", "", "cited"), row("∗35·671", "∗11·23", "cited", "")):
             with self.assertRaises(SystemExit, msg=r):
                 bg.exchange(r, gaps, printed, [r], like)
