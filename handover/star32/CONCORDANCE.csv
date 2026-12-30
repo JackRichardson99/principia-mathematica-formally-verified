@@ -44,8 +44,8 @@ number,step,line,citation_as_printed_or_what_is_added,lean_theorem
 ∗32·23,Prop,sgʻR = R⃗,∗32·21 . ∗21·2·57 (`putS_eq`),p32_23
 ∗32·231,Prop,gsʻR = R⃖,∗32·211 . ∗21·2·57,p32_231
 ∗32·24,l1,sgʻR̆ = α̂ŷ{α = x̂(xR̆y)},∗32·23 . (∗32·01),g23
-∗32·24,l2,α(sgʻR̆)y .≡. α = x̂(xR̆y),"∗21·33; uncited: ∗21·57 (`putK_all`), after turning l1 round (`g23_all`)",g24
-∗32·24,l3,≡. α = x̂(yRx),∗31·11 . ∗20·15; uncited: ∗20·25. In Lean by `sect_ext`,g24
+∗32·24,l2,α(sgʻR̆)y .≡. α = x̂(xR̆y),"∗21·33; uncited: ∗21·57, after turning l1 round (`g23_all`). In Lean the line is put together from ∗21·57 at ""α(sgʻR̆)y"" (`putK_all`) and ∗21·3 at α̂ŷ{α = x̂(xR̆y)} (`f21_3`), and ∗21·33 itself is not called",g24
+∗32·24,l3,≡. α = x̂(yRx),"∗31·11 . ∗20·15; uncited: ∗20·25. In Lean `sect_ext` carries xR̆y .≡ₓ. yRx into ""α = x̂(…)"" at once, without ∗20·15 or ∗20·25",g24
 ∗32·24,l4,≡. αR⃖y,∗32·101 (printed: αR⃖x),g24
 ∗32·24,l5,≡. α(gsʻR)y (1),∗32·211 (printed: α(gsʻR)x); uncited: ∗21·57,g24
 ∗32·24,Prop,sgʻR̆ = gsʻR,(1) . ∗11·11 . ∗21·43; uncited: ∗21·57 (`putK_43`),p32_24
@@ -55,8 +55,8 @@ number,step,line,citation_as_printed_or_what_is_added,lean_theorem
 ∗32·3,l1,{sgʻ(R ∩̇ S)}ʻy = x̂{x(R ∩̇ S)y},"∗32·23·13; uncited: ∗21·57 (`putK`), and the turning of ∗32·23",sgY_13
 ∗32·3,l2,= x̂(xRy . xSy),∗23·33; uncited: ∗20·15,lines_3
 ∗32·3,l3,= x̂(xRy) ∩ x̂(xSy),∗22·39,g3
-∗32·3,l4,= R⃗ʻy ∩ S⃗ʻy,∗32·13; left out by the notice of p. 257: ∗20·57; uncited: ∗20·59,g3
-∗32·3,Prop,{sgʻ(R ∩̇ S)}ʻy = R⃗ʻy ∩ S⃗ʻy,the four lines; the joining of equations is ∗20·43 (p. 221),p32_3
+∗32·3,l4,= R⃗ʻy ∩ S⃗ʻy,"∗32·13, for R and for S; left out by the notice of p. 257: ∗20·57, once for each; uncited: ∗20·59. In Lean by `q18` twice, `sec_3` and ∗20·15",g3
+∗32·3,Prop,{sgʻ(R ∩̇ S)}ʻy = R⃗ʻy ∩ S⃗ʻy,"the four lines. ∗22·39 is turned round once and the equations are joined twice, by ∗20·43 (p. 221); what is had for x̂{x(R ∩̇ S)y} is said of {sgʻ(R ∩̇ S)}ʻy by ∗20·57 (p. 257), and for that l1 is turned round, by ∗20·59 (uncited)",p32_3
 ∗32·31,l1 to Prop,"as ∗32·3, with ∗32·231·131 at l1, ∗32·131 at l4",the note after ∗32·35 (printed: ∗32·2; corrected by PM in 1912),p32_31
 ∗32·32,l1 to Prop,"as ∗32·3, with ∗23·34 at l2, ∗22·391 at l3",the note after ∗32·35 (printed: ∗32·2; corrected by PM in 1912),p32_32
 ∗32·33,l1 to Prop,"as ∗32·3, with the changes of both ·31 and ·32",the note after ∗32·35 (printed: ∗32·2; corrected by PM in 1912),p32_33

@@ -9,14 +9,33 @@ number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
 ∗32·15,"fifth line, as at ∗32·14",ŷ(xRy) = ŷ(xSy) .≡: xRy .≡ᵧ. xSy,(x) : ŷ(xRy) = ŷ(xSy) :≡: (x) : xRy .≡ᵧ. xSy,T3-07,∗10·11·271,all_iff,"PM, in the model"
 ∗32·18,after ∗20·33,x ∈ R⃗ʻy .≡ₓ. xRy,x ∈ R⃗ʻy .≡. xRy,T3-03,∗10·1,QTrace.inst,PM
 ∗32·181,after ∗20·33,y ∈ R⃖ʻx .≡ᵧ. xRy,y ∈ R⃖ʻx .≡. xRy,T3-03,∗10·1,QTrace.inst,PM
-∗32·19,"first line, Hp","xRy .⊃ₓ,ᵧ. xSy",xRy .⊃. xSy,T3-03,∗11·1,at_y,PM
-∗32·19,first line,R ⋐ S .⊃: x ∈ R⃗ʻy .⊃. x ∈ S⃗ʻy,R ⋐ S .⊃: x ∈ R⃗ʻy .⊃ₓ. x ∈ S⃗ʻy,T3-02,∗10·11·21,at_y,PM
-∗32·19,"third line, Hp","xRy .⊃ₓ,ᵧ. xSy",xRy .⊃. xSy,T3-03,∗11·1,at_fst,PM
-∗32·19,third line,R ⋐ S .⊃: y ∈ R⃖ʻx .⊃. y ∈ S⃖ʻx,R ⋐ S .⊃: y ∈ R⃖ʻx .⊃ᵧ. y ∈ S⃖ʻx,T3-02,∗10·11·21,at_fst,PM
+∗32·19,"first line, Hp","xRy .⊃ₓ,ᵧ. xSy",xRy .⊃. xSy,T3-03,∗11·1,at_y,"PM, and in Lean"
+∗32·19,first line,R ⋐ S .⊃: x ∈ R⃗ʻy .⊃. x ∈ S⃗ʻy,R ⋐ S .⊃: x ∈ R⃗ʻy .⊃ₓ. x ∈ S⃗ʻy,T3-02,∗10·11·21,at_y,"PM, while in Lean the generalizing is done on xRy .⊃. xSy, before ∗32·18"
+∗32·19,"first line, after xRy .⊃ₓ. xSy",xRy .⊃. xSy :⊃: x ∈ R⃗ʻy .⊃. x ∈ S⃗ʻy,xRy .⊃ₓ. xSy :⊃: x ∈ R⃗ʻy .⊃ₓ. x ∈ S⃗ʻy,T3-06,∗10·11·27,q19,ours: ∗32·18 is applied under the quantifier
+∗32·19,"third line, Hp","xRy .⊃ₓ,ᵧ. xSy",xRy .⊃. xSy,T3-03,∗11·1,none,"PM, and not so in Lean: see at_fst"
+∗32·19,third line,R ⋐ S .⊃: y ∈ R⃖ʻx .⊃. y ∈ S⃖ʻx,R ⋐ S .⊃: y ∈ R⃖ʻx .⊃ᵧ. y ∈ S⃖ʻx,T3-02,∗10·11·21,none,"PM, and not so in Lean: at_fst keeps the quantifier of y"
+∗32·19,"third line, Hp","xRy .⊃ₓ,ᵧ. xSy",xRy .⊃ᵧ. xSy,T3-03,∗10·1,at_fst,ours: the outer quantifier alone is taken off
+∗32·19,"third line, after xRy .⊃ᵧ. xSy",xRy .⊃. xSy :⊃: y ∈ R⃖ʻx .⊃. y ∈ S⃖ʻx,xRy .⊃ᵧ. xSy :⊃: y ∈ R⃖ʻx .⊃ᵧ. y ∈ S⃖ʻx,T3-06,∗10·11·27,q19,ours: ∗32·181 is applied under the quantifier
 ∗32·2,"Prop, in the elimination of A","(R) . A = R⃗, A being F!(α̂,ŷ), with the whole for the scope of R .≡. A = R⃗, with ""xRy"" for it",the same under (∃F),T3-09,∗10·11·281,ex_iff,ours: ∗21·3 is applied at a predicative F and A is then put in
 ∗32·201,"Prop, in the elimination of A","(R) . A = R⃖, A being F!(α̂,ŷ), with the whole for the scope of R .≡. A = R⃖, with ""xRy"" for it",the same under (∃F),T3-09,∗10·11·281,ex_iff,ours: ∗21·3 is applied at a predicative F and A is then put in
 ∗32·21,before ∗30·3,A sg R .≡. A = R⃗,A sg R .≡_A. A = R⃗,T3-01,∗10·11,g2_all,PM
 ∗32·211,before ∗30·3,A gs R .≡. A = R⃖,A gs R .≡_A. A = R⃖,T3-01,∗10·11,g2_all,PM
+∗32·24,"second line, from ∗21·33","α(sgʻR̆)y .≡_{α,y}. α = x̂(xR̆y)",α(sgʻR̆)y .≡. α = x̂(xR̆y),T3-03,∗11·1,none,"PM, while in Lean the line stays under (α,y), by lnA"
+∗32·24,"third line, ∗31·11 before ∗20·15",xR̆y .≡. yRx,xR̆y .≡ₓ. yRx,T3-01,∗10·11,f31_11,"PM, while in Lean f31_11 has it for both variables, and sect_ext takes the case of y"
+∗32·24,"third line, after the uncited ∗20·25",α = x̂(xR̆y) .≡_α. α = x̂(yRx),α = x̂(xR̆y) .≡. α = x̂(yRx),T3-03,∗10·1,none,"PM, while in Lean sect_ext gives the line for every α and y"
+∗32·241,"second line, from ∗21·33, as at ∗32·24","α(gsʻR̆)y .≡_{α,y}. α = x̂(yR̆x)",α(gsʻR̆)y .≡. α = x̂(yR̆x),T3-03,∗11·1,none,"PM, in the model, while in Lean the line stays under (α,y), by lnA"
+∗32·241,"third line, ∗31·11 before ∗20·15, as at ∗32·24",yR̆x .≡. xRy,yR̆x .≡ₓ. xRy,T3-01,∗10·11,f31_11,"PM, in the model, while in Lean f31_11 has it for both variables, and sect_ext takes the case of y"
+∗32·241,"third line, after the uncited ∗20·25, as at ∗32·24",α = x̂(yR̆x) .≡_α. α = x̂(xRy),α = x̂(yR̆x) .≡. α = x̂(xRy),T3-03,∗10·1,none,"PM, in the model, while in Lean sect_ext gives the line for every α and y"
+∗32·3,"second line, ∗23·33 before ∗20·15",x(R ∩̇ S)y .≡. xRy . xSy,x(R ∩̇ S)y .≡ₓ. xRy . xSy,T3-01,∗10·11,at_yf,"PM, while in Lean the line is had for every x and y first, and at_yf takes the case of the other letter"
+∗32·31,"second line, ∗23·33 before ∗20·15",x(R ∩̇ S)y .≡. xRy . xSy,x(R ∩̇ S)y .≡ᵧ. xRy . xSy,T3-01,∗10·11,at_yf,"PM, in the model, while in Lean the line is had for every x and y first, and at_yf takes the case of the other letter"
+∗32·32,"second line, ∗23·34 before ∗20·15",x(R ⊍ S)y .≡. xRy .∨. xSy,x(R ⊍ S)y .≡ₓ. xRy .∨. xSy,T3-01,∗10·11,at_yf,"PM, in the model, while in Lean the line is had for every x and y first, and at_yf takes the case of the other letter"
+∗32·33,"second line, ∗23·34 before ∗20·15",x(R ⊍ S)y .≡. xRy .∨. xSy,x(R ⊍ S)y .≡ᵧ. xRy .∨. xSy,T3-01,∗10·11,at_yf,"PM, in the model, while in Lean the line is had for every x and y first, and at_yf takes the case of the other letter"
+∗32·34,"second line, ∗23·35 before ∗20·15",x(∸R)y .≡. ∼(xRy),x(∸R)y .≡ₓ. ∼(xRy),T3-01,∗10·11,at_yf,"PM, in the model, while in Lean the line is had for every x and y first, and at_yf takes the case of the other letter"
+∗32·35,"second line, ∗23·35 before ∗20·15",x(∸R)y .≡. ∼(xRy),x(∸R)y .≡ᵧ. ∼(xRy),T3-01,∗10·11,at_yf,"PM, in the model, while in Lean the line is had for every x and y first, and at_yf takes the case of the other letter"
+∗32·41,"(1), after ∗4·86",xSy .≡. x = b :⊃: xRy .≡. xSy :≡: xRy .≡. x = b,xSy .≡ₓ. x = b :⊃: (x) : xRy .≡. xSy :≡: xRy .≡. x = b,T3-06,∗10·11·27,lines_two,"PM, while in Lean the two halves of the equivalence are had apart, from two uses of lines_two"
+∗32·41,"(1), under the hypothesis",(x) : xRy .≡. xSy :≡: xRy .≡. x = b,xRy .≡ₓ. xSy :≡: xRy .≡ₓ. x = b,T3-07,∗10·271,lines_two,"PM, while in Lean as in the row before"
+∗32·41,"third line, after ∗32·18",x ∈ R⃗ʻy .≡. xRy : x ∈ S⃗ʻy .≡. xSy,x ∈ R⃗ʻy .≡ₓ. x ∈ S⃗ʻy :≡: xRy .≡ₓ. xSy,T3-07,∗10·11·271,ref_18,PM
+∗32·41,"fourth line, after ∗30·3 . ∗14·13",xSy .≡ₓ. x = b : xRy .≡ₓ. x = b :≡: xSy .≡ₓ. x = b : Rʻy = b,the same under (∃b),T3-09,∗10·11·281,ex_iff,"PM, who print ∗10·11·281 for the line before only; this second use is counted as tacit"
 ∗32·4,the first half,xRz .≡. x ∈ R⃗ʻz,(∃x) . xRz .≡. (∃x) . x ∈ R⃗ʻz,T3-09,∗10·11·281,ex_iff,PM
 ∗32·4,the second half,"xRz . yRz .⊃. x = y :≡: x, y ∈ R⃗ʻz .⊃. x = y","xRz . yRz .⊃ₓ,ᵧ. x = y :≡: x, y ∈ R⃗ʻz .⊃ₓ,ᵧ. x = y",T3-07,∗11·11·33,uniq_iff,PM
 ∗32·42,after ∗32·18,x ∈ R⃗ʻy .≡. xRy : x ∈ S⃗ʻy .≡. xSy,x ∈ R⃗ʻy .≡ₓ. x ∈ S⃗ʻy :≡: xRy .≡ₓ. xSy,T3-07,∗10·11·271,ref_18,PM

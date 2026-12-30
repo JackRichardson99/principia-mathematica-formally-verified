@@ -8,8 +8,8 @@
 
 | | |
 |---|---|
-| Introduction | pp. 255–256, with ∗32·12 ·121 ·13 ·131 ·18 ·181 ·182 ·16 set out in advance |
-| Definitions | 4: ∗32·01 ·02 ·03 ·04 (p. 257; all are explained before that) |
+| Introduction | pp. 255–256, with ∗32·13 ·131 ·16 set out in advance as numbered lines, and ·12 ·121 ·18 ·181 ·182 ·23 ·231 in the text |
+| Definitions | 4: ∗32·01 ·02 (p. 256), ·03 ·04 (p. 257). All four are given before that too, ·01 ·02 on p. 255 and ·03 ·04 on p. 256 |
 | Propositions | 38: ∗32·1 to ·14 (p. 257), ·15 to ·24 (p. 258), ·241 to ·42 (p. 259) |
 | Printed demonstrations | 5: ∗32·14 ·19 ·24 ·3 ·41 |
 | "Similar proof", or a note that the proof is similar | 7: ∗32·15 (to ·14), ·241 (to ·24), ·31 to ·35 (to ·3) |
@@ -65,7 +65,7 @@ The "Additional errata to Volume I" in Vol. II (1912), read on the image, have o
 | ∗13·101 | at "xRy" as a function of x, in ∗32·4 only |
 
 **What comprehension by order gives** (`Star32Premisses.lean` §1). "α = x̂(xRy)" and "A = R⃗" are of too high an order as they stand, since "=" is ∗13·01 and has an apparent variable for functions. They are equivalent to expressions without "=" that are low enough.
-"xRy" as a function of x still contains y. So comprehension by order gives it only if **y is of no higher order than x**; for R⃖ it is the other way about. Where that fails, ∗12·1 is asked for (`arr11_order`, `sg11_order`, `arr11_red`, `sg11_red`).
+"xRy" as a function of x still contains y. Comprehension by order gives it if **y is of no higher order than x**; for R⃖ it is the other way about. Where that fails, the proofs here take ∗12·1 instead (`arr11_order`, `sg11_order`, `arr11_red`, `sg11_red`). The condition is sufficient. That nothing less will do is not shown.
 
 ## 6. Readings that are ours
 
