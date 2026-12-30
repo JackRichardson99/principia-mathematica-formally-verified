@@ -4,7 +4,7 @@ import Research.M3.Star14PrintedTwo
 import Research.M3.Star23Symbols
 /-
 CC-182 · ∗25, the universal relation, the null relation, and the existence of relations (pp. 241–243), in printed order.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
 PM print no demonstration in ∗25: "Proofs will not be given, as they proceed precisely as in ∗24" (p. 241). `Star24` proves ∗24 for any list of
 arguments, line by line. So the demonstration of ∗25·N here is that of ∗24·N, step for step, with the two arguments x, y in place of x. The lines

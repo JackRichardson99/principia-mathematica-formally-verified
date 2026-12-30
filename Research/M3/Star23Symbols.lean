@@ -2,7 +2,7 @@ import Research.M3.Star23
 /-
 CC-160, CC-161, CC-162 · Relations as incomplete symbols in ∗23: types, order of the arguments, substitution
 and scope.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
 The language and its elimination are those of `Classes`, where `cls as ψ f` has a list `as` of argument types.
 Nothing is added for ∗23. This file proves for two arguments, written out, what is proved there for every list,
