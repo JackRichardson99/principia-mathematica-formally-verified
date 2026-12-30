@@ -1,6 +1,6 @@
 # Volume I Formalization Tracker
 
-**Updated 30 December 2026.** `main` holds Section A only. Work on ∗9–∗25 and ∗30 is in draft pull requests: provisional, not merged and not independently verified.
+**Updated 30 December 2026.** `main` holds Section A only. Work on ∗9–∗25 and ∗30–∗36 is in draft pull requests: provisional, not merged and not independently verified.
 
 ## Where each part stands
 
@@ -14,11 +14,17 @@
 | ∗23, ∗24 | – | 72 and 70 propositions, [#211](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/211), [#218](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/218), with later decisions in [#223](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/223) |
 | ∗25 | – | 70 propositions, [#224](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/224) |
 | ∗30 | – | 31 propositions, [#229](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/229) |
-| ∗31–∗97 | – | No results yet |
+| ∗31 | – | 25 propositions, [#232](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/232) |
+| ∗32 | – | 38 propositions, [#234](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/234) |
+| ∗33 | – | 69 propositions, [#237](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/237) |
+| ∗34 | – | 53 propositions, [#239](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/239) |
+| ∗35 | – | 97 propositions, [#241](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/241) |
+| ∗36 | – | 23 propositions, [#243](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/243) |
+| ∗37–∗97 | – | No results yet |
 
-**Reading the drafts.** About 200 pull requests are open, and most are stacked checkpoints kept for the record. Start with the [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/f59946952189634242d5d3e332ba6be122039442/handover/cc-190/CC-190-REVIEW-PACKAGE.md) in [#227](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/227): it names the current head of each line of work, corrections to earlier drafts, open questions and the commands to reproduce the checks. The package ends at ∗25. [#230](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/230) holds the dependency graph through ∗30 and [#225](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/225) the readings of the printed pages.
+**Reading the drafts.** About 200 pull requests are open, and most are stacked checkpoints kept for the record. Start with the [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/f5d346f53531c7c063fa09ac9b79fe121ff1aaee/handover/cc-190/CC-190-REVIEW-PACKAGE.md) in [#227](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/227): it names the current head of each line of work, corrections to earlier drafts, open questions and the commands to reproduce the checks. The package ends at ∗25. [#244](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/244) holds the dependency graph through ∗36 and [#225](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/225) the readings of the printed pages.
 
-**Provisional fidelity classes** of the 465 routes of ∗14, ∗20–∗25 and ∗30: 218 EXACT, 129 EXACT-ANALOGUE, 20 RECONSTRUCTED, 97 PARTIAL, 1 UNRESOLVED. Of the 218 routes with local class EXACT, 129 inherit PARTIAL through the printed citations, and 152 through the expanded graph, which adds the references PM say they omit. ∗1–∗13 have no classes under this standard. The [README](README.md#work-in-draft--9-to-30) explains the terms.
+**Provisional fidelity classes** of the 770 routes of ∗14, ∗20–∗25 and ∗30–∗36: 287 EXACT, 163 EXACT-ANALOGUE, 30 RECONSTRUCTED, 282 PARTIAL, 8 UNRESOLVED. Of the 287 routes with local class EXACT, 161 inherit PARTIAL through the printed citations, and 187 through the expanded graph, which adds the references PM say they omit. A proof “as in” another is followed to that model, and not to what the adapted proof uses in place of the model's citations. Another 23 routes, in ∗33, ∗35 and ∗36, inherit UNRESOLVED. In ∗35, 16 classes (9 EXACT, 7 EXACT-ANALOGUE) rest on a provisional reading of the authors' notice on p. 272 about omitted final steps; without it those routes would be PARTIAL. ∗1–∗13 have no classes under this standard. The [README](README.md#work-in-draft--9-to-36) explains the terms.
 
 ## Section A
 
