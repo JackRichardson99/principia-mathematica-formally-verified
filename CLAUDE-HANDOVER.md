@@ -533,6 +533,9 @@ Second part, 27 Dec: draft pull requests #216 to #219, `handover/cc-170-2/UPDATE
 
 CC-171, 28 Dec: the two figures for inherited PARTIAL, 114 and 137 of 193, are both quoted, and `Research/Dependencies/graph/INHERITED-FIGURES.md` defines the scope of each. This settles question 1 of
 `handover/cc-170-2/UPDATE.md` §5, which stays as it was written.
+
+Review package for CC-171 to CC-190, 29 Dec: start at `handover/cc-190/CC-190-REVIEW-PACKAGE.md`. It has the decisions of 28 December and how each was carried out, the commits of #184 and #220 to #226, the
+classes through ∗25 (434 routes), the corrections, and the full list of open points in §7.
 ## CC-121 to CC-124 (25 Dec, continuing CC-117)
 
 All provisional, pending review by Codex; draft only, on `claude/project-thread-3xl266`,
