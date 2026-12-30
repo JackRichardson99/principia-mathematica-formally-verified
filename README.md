@@ -15,7 +15,7 @@
 
 > **Status · 30 December 2026** — Two bodies of work, at different stages.
 > - **Merged on `main`:** all 189 theorem entries of Section A (∗1–∗5), [machine-checked](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50578686073). Independent historical review is open.
-> - **In draft pull requests:** ∗9–∗14, ∗20–∗25 and ∗30–∗32. Provisional, AI-drafted, not merged and not independently verified. See [Work in draft](#work-in-draft--9-to-32).
+> - **In draft pull requests:** ∗9–∗14, ∗20–∗25 and ∗30–∗33. Provisional, AI-drafted, not merged and not independently verified. See [Work in draft](#work-in-draft--9-to-33).
 
 **Can we reconstruct the arguments of *Principia Mathematica* using the rules Whitehead and Russell gave their readers?** This project follows the first edition page by page. For every numbered item, the aim is to connect the printed text to a precise statement, a record of its dependencies and a proof that another reader can check.
 
@@ -34,9 +34,9 @@ To inspect a result, compare its statement in [Challenge.lean](Challenge.lean) w
 
 **All 26 theorems of ∗3 now have checked derivations.** The definitions ∗3·01 and ∗3·02 and the derived rule ∗3·03 are reconstructed in the [pilot report](CHAPTER-3-PILOT.md), and the [∗3 chapter report](CHAPTER-3.md) covers ∗3·1–∗3·48, from Simp and Exp to the *praeclarum theorema* ∗3·47. None of them depends on a Lean axiom. The report classifies each of those 25 proofs against its printed citations and lists four to check first. **All 58 theorems of ∗4 now have checked derivations too.** The [∗4 chapter report](CHAPTER-4.md) introduces the derived rules for using equivalences, which Whitehead and Russell apply without numbering, and classifies every proof against its printed citations; seven take a different route and are listed for collation. **All 38 theorems of ∗5 now have checked derivations, so every theorem entry of Section A is machine-checked.** The [∗5 chapter report](CHAPTER-5.md) adds six more derived rules and classifies every proof; 13 take a different route from the printed one and are listed for collation. The [Section A close report](SECTION-A.md) gives the census of all 206 entries, the evidence and the limits of the model. What remains for M1 is historical. An AI-assisted [first comparison with the page images](SECTION-A-COLLATION.md) covers 121 demonstrations and the ∗3·03 pilot; the dispositions of the 17 non-theorem entries and independent review are open. The ledger flags a missing citation to ∗2·38 in the index for ∗2·8, while the [research notes](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/notes) explain steps supplied in reconstruction.
 
-## Work in draft · ∗9 to ∗32
+## Work in draft · ∗9 to ∗33
 
-**Nothing in this section is merged, and none of it has been independently verified.** The theorems are about calculi defined in Lean under a stated reading of the book, not about the book itself. The [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/8296644f5e7fd3c7615af6ca6e58f6e2d58202fd/handover/cc-190/CC-190-REVIEW-PACKAGE.md) ([#227](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/227), 29 December 2026) covers the work through ∗25 and lists the exact commits, corrections, open questions and commands to reproduce the checks. ∗30 to ∗32 came after it.
+**Nothing in this section is merged, and none of it has been independently verified.** The theorems are about calculi defined in Lean under a stated reading of the book, not about the book itself. The [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/51b149cd0354d99f6e3a471353b4b6badb8f0946/handover/cc-190/CC-190-REVIEW-PACKAGE.md) ([#227](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/227), 29 and 30 December 2026) covers the work through ∗25 and lists the exact commits, corrections, open questions and commands to reproduce the checks. ∗30 to ∗33 are not in it.
 
 | Text | State | Start with |
 | --- | --- | --- |
@@ -47,19 +47,20 @@ To inspect a result, compare its statement in [Challenge.lean](Challenge.lean) w
 | ∗30 · Descriptive functions | All 31 propositions proved as printed | [#229](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/229) |
 | ∗31 · Converses of relations | All 25 propositions proved as printed | [#232](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/232) |
 | ∗32 · Referents and relata | All 38 propositions proved as printed | [#234](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/234) |
-| ∗33 onwards | No results yet | |
+| ∗33 · Domains and fields | All 69 propositions proved, 66 as printed. ∗33·28, ∗33·29 and ∗33·32 are proved with a missing dot supplied over V or Λ | [#237](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/237) |
+| ∗34 onwards | No results yet | |
 
-**A proof in Lean and fidelity to the printed argument are recorded separately.** Each of the 528 propositions of ∗14, ∗20–∗25 and ∗30–∗32 has a provisional class for its route, counted in the dependency graph ([#235](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/235)):
+**A proof in Lean and fidelity to the printed argument are recorded separately.** Each of the 597 propositions of ∗14, ∗20–∗25 and ∗30–∗33 has a provisional class for its route, counted in the dependency graph ([#238](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/238)):
 
 | Class | Routes | Meaning |
 | --- | ---: | --- |
-| EXACT | 233 | Follows every printed line in order and uses the cited propositions where they are cited |
-| EXACT-ANALOGUE | 141 | Does the same for a demonstration the authors give by reference to another, such as “Proof as in …” |
-| RECONSTRUCTED | 20 | Follows the printed route, but something printed had to be emended or supplied |
-| PARTIAL | 133 | Follows the printed route only in part, or needs a proposition that is not cited |
-| UNRESOLVED | 1 | ∗14·3, where what is meant is not settled |
+| EXACT | 240 | Follows every printed line in order and uses the cited propositions where they are cited |
+| EXACT-ANALOGUE | 148 | Does the same for a demonstration the authors give by reference to another, such as “Proof as in …” |
+| RECONSTRUCTED | 26 | Follows the printed route, but something printed had to be emended or supplied |
+| PARTIAL | 181 | Follows the printed route only in part, or needs a proposition that is not cited |
+| UNRESOLVED | 2 | ∗14·3, where what is meant is not settled, and ∗33·103, for which no proof is printed and no note says where to look |
 
-The class describes a route's own demonstration, not everything behind it. Of the 233 routes with local class EXACT, 142 inherit PARTIAL through the printed citations, and 165 through the expanded graph, which adds the references PM say they omit. ∗1–∗13 have not been classified in this way.
+The class describes a route's own demonstration, not everything behind it. Of the 240 routes with local class EXACT, 148 inherit PARTIAL through the printed citations, and 171 through the expanded graph, which adds the references PM say they omit. One more, ∗33·51, inherits UNRESOLVED. ∗1–∗13 have not been classified in this way.
 
 ## One page, five lines
 
@@ -107,8 +108,8 @@ The [original source review](ledger/ledger-m1.md) records the page checks and ea
 | Milestone | Text | Research focus |
 | --- | --- | --- |
 | **M1** | I · ∗1–∗5 | Derivations complete; historical review of Section A open |
-| **M2** | I · ∗9–∗14, ∗20–∗25 | Orders, reducibility, descriptions, classes and relations ([in draft](#work-in-draft--9-to-32)) |
-| **M3** | I · ∗30–∗38, ∗40–∗43 | Relational operations, products and sums (∗30–∗32 [in draft](#work-in-draft--9-to-32)) |
+| **M2** | I · ∗9–∗14, ∗20–∗25 | Orders, reducibility, descriptions, classes and relations ([in draft](#work-in-draft--9-to-33)) |
+| **M3** | I · ∗30–∗38, ∗40–∗43 | Relational operations, products and sums (∗30–∗33 [in draft](#work-in-draft--9-to-33)) |
 | **M4** | I · ∗50–∗56, ∗60–∗65, ∗70–∗74 | Couples, relative types and similarity |
 | **M5** | I · ∗80–∗85, ∗88 | Selections and the multiplicative axiom |
 | **M6** | I · ∗90–∗97 | Inductive relations and the Volume I report |
