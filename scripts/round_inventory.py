@@ -56,7 +56,7 @@ ROUNDS = {"cc-145": [
     (185, "932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9", "5f04b2aa", None, None),        # moved on 29 December, texts and comments
     (220, "a07f556c97d086a610937402981327d5e886c699", "02d57f88", None, None),
     (221, "712434ce6881fb9857e06428dd14b47819405980", "5f7c0d7f", "cc-177", None),
-    (222, "6e788d8f09004f6b43d2175b2066bfade28d2bd9", "b9bb758a", "fidelity-standard", "ROUTE-CLASSES.csv"),
+    (222, "b70a543df16944fa10f8b90843200bf8238e0087", "b9bb758a", "fidelity-standard", "ROUTE-CLASSES.csv"),
     (223, "5a57990390dc6cd92a85d88170b1300958117874", "82052fb2", "cc-167", "ROUTE-CLASSES.csv"),
     (224, "ee3bb33cdbb2ac2485d9f9bad0d61bea8fd1ee60", "5a57990", "star25", "ROUTE-CLASSES.csv"),
     (225, "b52f9008c870b6f672f569f06923c4642a8db4ba", "0a7ae8af", None, None),
