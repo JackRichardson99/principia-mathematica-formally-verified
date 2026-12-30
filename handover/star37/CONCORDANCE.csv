@@ -1,0 +1,314 @@
+number,step,line,citation_as_printed_or_what_is_added,lean_theorem,printed_here
+∗37·1,Prop,x ∈ R“β .≡. (∃y) . y ∈ β . xRy,∗20·3 . (∗37·01),p37_1,∗20·3 ∗37·01
+∗37·101,Prop,α R_∈ β .≡. α = R“β,∗21·3 . (∗37·02),p37_101,∗21·3 ∗37·02
+∗37·102,Prop,α(R̆)_∈ β .≡. α = R̆“β,∗37·101,p37_102,∗37·101
+∗37·103,Prop,α ∈ R“ʻκ .≡. (∃β) . β ∈ κ . α = R“β .≡. α ∈ R_∈“κ,∗37·1·101 . (∗37·04); in the whole route besides: ∗10·11·281 (T3-09),p37_103,∗37·1 ∗37·101 ∗37·04
+∗37·104,Prop,E!! R“β .≡: y ∈ β .⊃ᵧ. E! Rʻy,∗4·2 . (∗37·05),p37_104,∗4·2 ∗37·05
+∗37·105,Prop,x ∈ R̆“β .≡. (∃y) . y ∈ β . yRx,∗37·1 . ∗31·11; in the whole route besides: ∗10·11·281 (T3-09),p37_105,∗37·1 ∗31·11
+∗37·106,l1,Hp .⊃: x ∈ R̆“β .≡. (∃y) . y ∈ β . y = Rʻx,∗37·105 . ∗30·4,p37_105,∗37·105 ∗30·4
+∗37·106,Prop,≡. Rʻx ∈ β :⊃⊢. Prop,∗14·205; in the whole route besides: ∗10·11·281 (T3-09); ∗10·11·21 (T3-02),p37_106,∗14·205
+∗37·11,Prop,R_∈ʻβ = R“β,∗37·101 . ∗30·3; in the whole route besides: uncited: ∗12·1; ∗10·11 (T3-01),p37_11,∗37·101 ∗30·3
+∗37·111,Prop,E! R_∈ʻβ,∗37·11 . ∗14·21,p37_111,∗37·11 ∗14·21
+∗37·12,Prop,(β) . R“β = Qʻβ .≡. R_∈ = Q,∗30·42 . ∗37·111·11; in the whole route besides: uncited: ∗20·57 ∗20·59; ∗10·11 (T3-01); ∗10·11·271 (T3-07),p37_12,∗30·42 ∗37·111 ∗37·11
+∗37·13,l1,"Hp .⊃: xPy .≡ₓ,ᵧ. xQy",∗21·43,p37_13,∗21·43
+∗37·13,l2,"⊃: y ∈ β . xPy .≡ₓ,ᵧ. y ∈ β . xQy",Fact,p37_13,Fact
+∗37·13,l3,⊃: (∃y) . y ∈ β . xPy .≡ₓ. (∃y) . y ∈ β . xQy,∗10·281,p37_13,∗10·281
+∗37·13,Prop,⊃: x ∈ P“β .≡ₓ. x ∈ Q“β :⊃⊢. Prop,∗37·1; in the whole route besides: left out under p. 221: ∗20·43; ∗10·11·27 (T3-06); ∗10·11·21 (T3-02),p37_13,∗37·1
+∗37·131,l1,"Hp .⊃: α = P“β .≡_α,β. α = Q“β",∗37·13,k37_13r,∗37·13
+∗37·131,Prop,"⊃: α P_∈ β .≡_α,β. α Q_∈ β :⊃⊢. Prop",∗37·101; in the whole route besides: uncited: ∗20·25 ∗21·43; ∗10·11·21 (T3-02),p37_131,∗37·101
+∗37·14,l1,"P_∈ = Q_∈ .≡: α = P“β .≡_α,β. α = Q“β",∗37·101 . ∗21·15,k37_101,∗37·101 ∗21·15
+∗37·14,l2,≡: (β) . P“β = Q“β,∗13·183,p37_14,∗13·183
+∗37·14,l3,"≡: (β, x) : (∃y) . y ∈ β . xPy .≡. (∃y) . y ∈ β . xQy",∗37·1 . ∗20·15,k37_1,∗37·1 ∗20·15
+∗37·14,l4,⊃: (x) : (∃y) . y ∈ ẑ(z = w) . xPy .≡. (∃y) . y ∈ ẑ(z = w) . xQy,∗10·1,p37_14,∗10·1
+∗37·14,l5,⊃: (x) : (∃y) . y = w . xPy .≡. (∃y) . y = w . xQy,∗20·3,f20_3,∗20·3
+∗37·14,l6,⊃: (x) : xPw .≡. xQw (1),∗13·195,p37_14,∗13·195
+∗37·14,l7,"P_∈ = Q_∈ .⊃: (x, w) : xPw .≡. xQw",(1) . ∗10·11·21 . ∗11·2,p37_14,∗10·11 ∗10·21 ∗11·2
+∗37·14,l8,⊃: P = Q (2),∗21·43,p37_14,∗21·43
+∗37·14,Prop,P = Q .≡. P_∈ = Q_∈,(2) . ∗37·131; in the whole route besides: uncited: ∗12·1; ∗10·1 (T3-03); ∗10·11·271 (T3-07),p37_14,∗37·131
+∗37·15,l1,x ∈ R“α .⊃. (∃y) . y ∈ α . xRy,∗37·1,p37_1,∗37·1
+∗37·15,l2,⊃. (∃y) . xRy,∗10·5,p37_15,∗10·5
+∗37·15,Prop,⊃. x ∈ DʻR :⊃⊢. Prop,∗33·13; in the whole route besides: ∗10·11 (T3-01),p37_15,∗33·13
+∗37·16,Prop,R̆“α ⊂ ᗡʻR,∗37·15 (R̆/R) . ∗33·2; in the whole route besides: uncited: ∗20·57; left out under p. 221: ∗20·43,p37_16,∗37·15 ∗33·2
+∗37·17,l1,R“β ⊂ α .≡: (∃y) . y ∈ β . xRy .⊃ₓ. x ∈ α,∗37·1,f37_1,∗37·1
+∗37·17,Prop,"≡: y ∈ β . xRy .⊃ₓ,ᵧ. x ∈ α :⊃⊢. Prop",∗10·23; in the whole route besides: ∗10·11·271 (T3-07),p37_17,∗10·23
+∗37·171,l1,R̆“α ⊂ β .≡: (∃x) . x ∈ α . xRy .⊃ᵧ. y ∈ β,∗37·105,f37_105,∗37·105
+∗37·171,Prop,"≡: x ∈ α . xRy .⊃ₓ,ᵧ. y ∈ β :⊃⊢. Prop",∗10·23; in the whole route besides: uncited: ∗11·2; ∗10·11·271 (T3-07),p37_171,∗10·23
+∗37·18,l1,Hp .⊃: x ∈ R⃗ʻy .⊃. xRy . y ∈ β,∗32·18,p32_18,∗32·18
+∗37·18,Prop,⊃. x ∈ R“β :⊃⊢. Prop,∗37·1; in the whole route besides: ∗10·24 (T3-05); ∗10·11·21 (T3-02),p37_18,∗37·1
+∗37·181,"l1 to l2, Prop",as ∗37·18,Proof as in ∗37·18; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: ∗10·24 (T3-05); ∗10·11·21 (T3-02),p37_181,none
+∗37·2,l1,Hp .⊃: y ∈ α .⊃ᵧ. y ∈ β,∗22·1,p37_2,∗22·1
+∗37·2,l2,⊃: y ∈ α . xPy .⊃ᵧ. y ∈ β . xPy,∗10·31,p37_2,∗10·31
+∗37·2,l3,⊃: (∃y) . y ∈ α . xPy .⊃. (∃y) . y ∈ β . xPy,∗10·28,p37_2,∗10·28
+∗37·2,Prop,⊃: x ∈ P“α .⊃. x ∈ P“β :⊃⊢. Prop,∗37·1; in the whole route besides: ∗10·11·21 (T3-02),p37_2,∗37·1
+∗37·201,"l1 to l4, Prop",as ∗37·2,Similar proof; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: ∗10·1 (T3-03); ∗10·11·21 (T3-02),p37_201,none
+∗37·202,Prop,α ⊂ β . P ⋐ Q .⊃. P“α ⊂ Q“β,∗37·2·201; in the whole route besides: uncited: ∗22·44,p37_202,∗37·2 ∗37·201
+∗37·21,l1,x ∈ P“(α ∩ β) .≡: (∃y) . y ∈ α ∩ β . xPy,∗37·1,p37_1,∗37·1
+∗37·21,l2,≡: (∃y) . y ∈ α . y ∈ β . xPy,∗22·33,p22_33,∗22·33
+∗37·21,l3,⊃: (∃y) . y ∈ α . xPy : (∃y) . y ∈ β . xPy,∗10·5,p37_21,∗10·5
+∗37·21,l4,⊃: x ∈ P“α . x ∈ P“β,∗37·1,p37_1,∗37·1
+∗37·21,Prop,⊃: x ∈ P“α ∩ P“β :⊃⊢. Prop,∗22·33; in the whole route besides: ∗10·11·281 (T3-09); ∗10·11 (T3-01),p37_21,∗22·33
+∗37·211,"l1 to l5, Prop",as ∗37·21,Similar proof; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: ∗10·11·281 (T3-09); ∗10·11 (T3-01),p37_211,none
+∗37·212,Prop,(P ∩̇ Q)“(α ∩ β) ⊂ P“α ∩ P“β ∩ Q“α ∩ Q“β,∗37·21·211; in the whole route besides: uncited: ∗22·44 ∗22·49 ∗22·52 ∗22·55,p37_212,∗37·21 ∗37·211
+∗37·22,l1,x ∈ P“(α ∪ β) .≡: (∃y) . y ∈ α ∪ β . xPy,∗37·1,p37_1,∗37·1
+∗37·22,l2,≡: (∃y) : y ∈ α .∨. y ∈ β : xPy,∗22·34,p22_34,∗22·34
+∗37·22,l3,≡: (∃y) : y ∈ α . xPy .∨. y ∈ β . xPy,∗4·4,p37_22,∗4·4
+∗37·22,l4,≡: (∃y) . y ∈ α . xPy :∨: (∃y) . y ∈ β . xPy,∗10·42,n10_42,∗10·42
+∗37·22,l5,≡: x ∈ P“α .∨. x ∈ P“β,∗37·1,p37_1,∗37·1
+∗37·22,Prop,≡: x ∈ P“α ∪ P“β :⊃⊢. Prop,∗22·34; in the whole route besides: left out under p. 221: ∗20·43; ∗10·11·281 (T3-09); ∗10·11 (T3-01),p37_22,∗22·34
+∗37·221,"l1 to l6, Prop",as ∗37·22,Similar proof; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: left out under p. 221: ∗20·43; ∗10·11·281 (T3-09); ∗10·11 (T3-01),p37_221,none
+∗37·222,Prop,(P ⊍ Q)“(α ∪ β) = P“α ∪ P“β ∪ Q“α ∪ Q“β,∗37·22·221; in the whole route besides: uncited: ∗22·7 ∗22·73; left out under p. 221: ∗20·43,p37_222,∗37·22 ∗37·221
+∗37·23,Prop,DʻR_∈ = α̂{(∃β) . α = R“β},∗37·101 . ∗33·11; in the whole route besides: uncited: ∗20·15 ∗20·57 ∗20·59; ∗10·11·281 (T3-09); ∗10·11 (T3-01),p37_23,∗37·101 ∗33·11
+∗37·231,l1,α R_∈ ẑ(φ!z) .≡. α = R“ẑ(φ!z),∗37·101,p37_101,∗37·101
+∗37·231,l2,(∃α) . α R_∈ ẑ(φ!z) .≡. (∃α) . α = R“ẑ(φ!z),∗10·11·281,p37_231,∗10·11 ∗10·281
+∗37·231,l3,ẑ(φ!z) ∈ ᗡʻR_∈ .≡. (∃α) . α = R“ẑ(φ!z) (1),∗33·131,p37_231,∗33·131
+∗37·231,l4,x̂{(∃y) . y ∈ ẑ(φ!z) . xRy} = R“ẑ(φ!z),∗20·2 . (∗37·01),p37_231,∗20·2 ∗37·01
+∗37·231,l5,(φ) : (∃α) . α = R“ẑ(φ!z) (2),∗10·11·24,p37_231,∗10·11 ∗10·24
+∗37·231,l6,ẑ(φ!z) ∈ Cls .⊃. ẑ(φ!z) ∈ ᗡʻR_∈ (3),(1) . (2) . ∗2·02,p37_231,∗2·02
+∗37·231,l7,ẑ(φ!z) ∈ ᗡʻR_∈ .⊃. ẑ(φ!z) ∈ Cls (4),∗20·41 . ∗2·02,p20_41,∗20·41 ∗2·02
+∗37·231,Prop,ᗡʻR_∈ = Cls,(3) . (4); in the whole route besides: uncited: ∗20·57; left out under p. 221: ∗20·43; ∗10·11 (T3-01),p37_231,none
+∗37·24,l1,α ∈ DʻR_∈ .≡:. (∃β) . α = R“β,∗33·13 . ∗37·101,kD13,∗33·13 ∗37·101
+∗37·24,l2,≡:. (∃β) : x ∈ α .≡ₓ. (∃y) . y ∈ β . xRy,∗20·33 . ∗37·1,p20_33,∗20·33 ∗37·1
+∗37·24,l3,"⊃:. x ∈ α .⊃ₓ: (∃β, y) . y ∈ β . xRy",∗11·61,p37_24,∗11·61
+∗37·24,l4,"⊃ₓ: (∃y, β) . y ∈ β . xRy",∗11·23,cite11_23,∗11·23
+∗37·24,l5,⊃ₓ: (∃y) : xRy : (∃β) . y ∈ β,∗11·55,p37_24,∗11·55
+∗37·24,l6,⊃ₓ: (∃y) . xRy,∗10·5,p37_24,∗10·5
+∗37·24,Prop,⊃ₓ: x ∈ DʻR :⊃⊢. Prop,∗33·13; in the whole route besides: ∗10·11·281 (T3-09); ∗10·11·27 (T3-06); ∗10·11·28 (T3-08),p37_24,∗33·13
+∗37·25,l1,x ∈ DʻR .≡. (∃y) . xRy,∗33·13,p33_13,∗33·13
+∗37·25,l2,≡. (∃y) . y ∈ ᗡʻR . xRy,∗33·14 . ∗4·71,p33_14,∗33·14 ∗4·71
+∗37·25,l3,≡. x ∈ R“ᗡʻR (1),∗37·1,p37_25,∗37·1
+∗37·25,l4,y ∈ ᗡʻR .≡. (∃x) . xRy,∗33·131,p33_131,∗33·131
+∗37·25,l5,≡. (∃x) . x ∈ DʻR . xRy,∗33·14 . ∗4·71,p33_14,∗33·14 ∗4·71
+∗37·25,l6,≡. y ∈ R̆“DʻR (2),∗37·105,p37_25,∗37·105
+∗37·25,Prop,DʻR = R“ᗡʻR . ᗡʻR = R̆“DʻR,(1) . (2); in the whole route besides: uncited: ∗20·57; left out under p. 221: ∗20·43; ∗10·11·281 (T3-09); ∗10·11 (T3-01),p37_25,none
+∗37·26,l1,x ∈ R“β .≡: (∃y) . y ∈ β . xRy,∗37·1,p37_1,∗37·1
+∗37·26,l2,≡: (∃y) . y ∈ β . y ∈ ᗡʻR . xRy,∗33·14 . ∗4·71,p33_14,∗33·14 ∗4·71
+∗37·26,l3,≡: (∃y) . y ∈ β ∩ ᗡʻR . xRy,∗22·33,p37_26,∗22·33
+∗37·26,Prop,≡: x ∈ R“(β ∩ ᗡʻR) :⊃⊢. Prop,∗37·1; in the whole route besides: left out under p. 221: ∗20·43; ∗10·11·281 (T3-09); ∗10·11 (T3-01),p37_26,∗37·1
+∗37·261,Prop,R̆“β = R̆“(β ∩ DʻR),"∗37·26 . ∗33·21; in the whole route besides: uncited: ∗20·57 ∗22·481; uncited, without a number: equals put within ""R̆“"": α = β .⊃. R̆“α = R̆“β has no number in PM",p37_261,∗37·26 ∗33·21
+∗37·262,Prop,α ∩ ᗡʻR = β ∩ ᗡʻR .⊃. R“α = R“β,"∗37·26; in the whole route besides: uncited, without a number: equals put within ""R“"": α = β .⊃. R“α = R“β has no number in PM; left out under p. 221: ∗20·43",p37_262,∗37·26
+∗37·263,Prop,α ∩ DʻR = β ∩ DʻR .⊃. R̆“α = R̆“β,"∗37·261; in the whole route besides: uncited, without a number: equals put within ""R̆“"": α = β .⊃. R̆“α = R̆“β has no number in PM; left out under p. 221: ∗20·43",p37_263,∗37·261
+∗37·264,l1,∃!α ∩ R“β .≡: (∃x) : x ∈ α : (∃y) . y ∈ β . xRy (1),∗22·33 . ∗37·1,p22_33,∗22·33 ∗37·1
+∗37·264,l2,"≡: (∃x, y) . x ∈ α . y ∈ β . xRy (2)",∗11·55,n11_55,∗11·55
+∗37·264,l3,∃!α ∩ R“β .≡: (∃y) : y ∈ β : (∃x) . x ∈ α . xRy,(1) . ∗11·6,n11_6,∗11·6
+∗37·264,l4,≡: (∃y) . y ∈ β . y ∈ R̆“α,∗37·105,f37_105,∗37·105
+∗37·264,l5,≡: ∃!β ∩ R̆“α (3),∗22·33,p22_33,∗22·33
+∗37·264,Prop,"∃!α ∩ R“β .≡. (∃x, y) . x ∈ α . y ∈ β . xRy .≡. ∃!β ∩ R̆“α",(2) . (3); in the whole route besides: ∗10·11·281 (T3-09),p37_264,none
+∗37·265,l1,ᗡʻR = CʻR ∩ ᗡʻR,∗33·161 . ∗22·621,p33_161,∗33·161 ∗22·621
+∗37·265,l2,α ∩ ᗡʻR = α ∩ CʻR ∩ ᗡʻR,∗22·481,p37_265,∗22·481
+∗37·265,l3,R“α = R“(α ∩ CʻR) (1),∗37·262,p37_262,∗37·262
+∗37·265,Prop,R“α = R“(α ∩ CʻR) . R̆“α = R̆“(α ∩ CʻR),"(1) . ∗33·22; in the whole route besides: uncited: ∗20·57 ∗22·51 ∗22·52; uncited, without a number: equals put within ""R̆“"": α = β .⊃. R̆“α = R̆“β has no number in PM, wanted for (2), where ∗33·22 puts CʻR for CʻR̆",p37_265,∗33·22
+∗37·27,Prop,ᗡʻR ⊂ β .⊃. DʻR = R“β,"∗22·621 . ∗37·25·26; in the whole route besides: uncited: ∗20·22 ∗20·57 ∗22·51; uncited, without a number: equals put within ""R“"": α = β .⊃. R“α = R“β has no number in PM",p37_27,∗22·621 ∗37·25 ∗37·26
+∗37·271,Prop,DʻR ⊂ α .⊃. ᗡʻR = R̆“α,"∗22·621 . ∗37·25·261; in the whole route besides: uncited: ∗20·22 ∗20·57 ∗22·51; uncited, without a number: equals put within ""R̆“"": α = β .⊃. R̆“α = R̆“β has no number in PM",p37_271,∗22·621 ∗37·25 ∗37·261
+∗37·28,Prop,R“V = DʻR . R̆“V = ᗡʻR,∗37·27·271 . ∗24·11; in the whole route besides: uncited: ∗20·57 ∗20·59,p37_28,∗37·27 ∗37·271 ∗24·11
+∗37·29,l1,(∃y) . y ∈ Λ . xRy .⊃. (∃y) . y ∈ Λ (1),∗10·5,n10_5,∗10·5
+∗37·29,l2,∼(∃y) . y ∈ Λ . xRy,(1) . Transp . ∗24·53,p24_53,Transp ∗24·53
+∗37·29,l3,∼∃!R“Λ,∗37·1,f37_1,∗37·1
+∗37·29,l4,R“Λ = Λ (2),∗24·51,p24_51,∗24·51
+∗37·29,l5,R̆“Λ = Λ (3),(2) (R̆/R),p37_29,none
+∗37·29,Prop,R“Λ = Λ . R̆“Λ = Λ,(2) . (3); in the whole route besides: ∗10·11 (T3-01),p37_29,none
+∗37·3,l1,{sgʻ(P | Q)}ʻz = x̂{x(P | Q)z},∗32·23·13,p37_3,∗32·23 ∗32·13
+∗37·3,l2,= x̂{(∃y) . xPy . yQz},∗34·1,p34_1,∗34·1
+∗37·3,l3,= x̂{(∃y) . xPy . y ∈ Q⃗ʻz},∗32·18,p32_18,∗32·18
+∗37·3,Prop,= P“Q⃗ʻz :⊃⊢. Prop,(∗37·01); in the whole route besides: uncited: ∗20·15 ∗20·57 ∗20·59 ∗21·57; ∗10·11·281 (T3-09); ∗10·11 (T3-01),p37_3,∗37·01
+∗37·301,"l1 to l4, Prop",as ∗37·3,Similar proof; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: uncited: ∗20·15 ∗20·57 ∗20·59 ∗21·57 ∗31·11; ∗10·11·281 (T3-09); ∗10·11 (T3-01),p37_301,none
+∗37·302,Prop,R = P | Q .⊃. R⃗ʻz = P“Q⃗ʻz . R⃖ʻx = Q̆“P⃖ʻx,∗37·3·301 . ∗32·23·231·16; in the whole route besides: uncited: ∗20·22 ∗20·57 ∗21·57 ∗30·36,p37_302,∗37·3 ∗37·301 ∗32·23 ∗32·231 ∗32·16
+∗37·31,l1,(z) . {sgʻ(P | Q)}ʻz = P_∈ʻQ⃗ʻz (1),∗37·11·3,p37_3,∗37·11 ∗37·3
+∗37·31,Prop,sgʻ(P | Q) = P_∈ | Q⃗,(1) . ∗34·42; in the whole route besides: uncited: ∗20·57 ∗20·59 ∗21·57; ∗10·11 (T3-01),p37_31,∗34·42
+∗37·311,"l1 to l2, Prop",as ∗37·31,Similar proof; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: uncited: ∗20·57 ∗20·59 ∗21·57; ∗10·11 (T3-01),p37_311,none
+∗37·32,l1,x ∈ Dʻ(P | Q) .≡: (∃z) : (∃y) . xPy . yQz,∗33·13 . ∗34·1,p33_13,∗33·13 ∗34·1
+∗37·32,l2,≡: (∃y) : (∃z) . xPy . yQz,∗11·23,cite11_23,∗11·23
+∗37·32,l3,≡: (∃y) : xPy : (∃z) . yQz,∗11·55,p37_32,∗11·55
+∗37·32,l4,≡: (∃y) . xPy . y ∈ DʻQ,∗33·13,p33_13,∗33·13
+∗37·32,l5,≡: x ∈ P“DʻQ (1),∗37·1,p37_32,∗37·1
+∗37·32,l6,Dʻ(P | Q) = P“DʻQ (2),(1) . ∗10·11 . ∗20·43,k20_43,∗10·11 ∗20·43
+∗37·32,l7,ᗡʻ(P | Q) = DʻCnvʻ(P | Q),∗33·2,p33_2,∗33·2
+∗37·32,l8,= Dʻ(Q̆ | P̆),∗34·2,p34_2,∗34·2
+∗37·32,l9,= Q̆“DʻP̆,(2),p37_32,none
+∗37·32,l10,= Q̆“ᗡʻP (3),∗33·2,p33_2,∗33·2
+∗37·32,Prop,Dʻ(P | Q) = P“DʻQ . ᗡʻ(P | Q) = Q̆“ᗡʻP,"(2) . (3); in the whole route besides: uncited: ∗20·22 ∗20·57 ∗30·37 ∗31·12; uncited, without a number: equals put within ""R̆“"": α = β .⊃. R̆“α = R̆“β has no number in PM, where ∗33·2 puts ᗡʻP for DʻP̆; ∗10·11·281 (T3-09)",p37_32,none
+∗37·321,Prop,ᗡʻP ⊂ DʻQ .⊃. Dʻ(P | Q) = DʻP,∗37·32·27; in the whole route besides: uncited: ∗20·21 ∗20·22 ∗20·57,p37_321,∗37·32 ∗37·27
+∗37·322,Prop,DʻQ ⊂ ᗡʻP .⊃. ᗡʻ(P | Q) = ᗡʻQ,∗37·32·271; in the whole route besides: uncited: ∗20·21 ∗20·22 ∗20·57,p37_322,∗37·32 ∗37·271
+∗37·323,Prop,ᗡʻP = DʻQ .⊃. Dʻ(P | Q) = DʻP . ᗡʻ(P | Q) = ᗡʻQ,∗37·321·322; in the whole route besides: uncited: ∗20·57; left out under p. 221: ∗20·43,p37_323,∗37·321 ∗37·322
+∗37·33,l1,x ∈ (P | Q)“γ .≡: (∃z) . z ∈ γ . x(P | Q)z,∗37·1,p37_1,∗37·1
+∗37·33,l2,"≡: (∃z, y) . z ∈ γ . xPy . yQz",∗34·1 . ∗11·55,p34_1,∗34·1 ∗11·55
+∗37·33,l3,"≡: (∃y, z) . xPy . yQz . z ∈ γ",∗11·23,cite11_23,∗11·23
+∗37·33,l4,≡: (∃y) : xPy : (∃z) . yQz . z ∈ γ,∗11·55,p37_33,∗11·55
+∗37·33,l5,≡: (∃y) . xPy . y ∈ Q“γ,∗37·1,p37_1,∗37·1
+∗37·33,Prop,≡: x ∈ P“Q“γ :⊃⊢. Prop,∗37·1; in the whole route besides: left out under p. 221: ∗20·43; ∗10·11·281 (T3-09); ∗10·11 (T3-01),p37_33,∗37·1
+∗37·34,l1,(P | Q)_∈ʻγ = (P | Q)“γ,∗37·11,p37_34,∗37·11
+∗37·34,l2,= P“Q“γ,∗37·33,k37_33,∗37·33
+∗37·34,l3,= P_∈ʻQ_∈ʻγ (1),∗37·11,p37_34,∗37·11
+∗37·34,Prop,(P | Q)_∈ = P_∈ | Q_∈,(1) . ∗10·11 . ∗34·42; in the whole route besides: uncited: ∗12·1 ∗20·57 ∗20·59,p37_34,∗10·11 ∗34·42
+∗37·341,Prop,{Cnvʻ(P | Q)}_∈ = (Q̆)_∈ | (P̆)_∈,∗34·2 . ∗37·34; in the whole route besides: uncited: ∗21·22 ∗21·57 ∗37·131,p37_341,∗34·2 ∗37·34
+∗37·35,l1,Hp .⊃. R = P | Q,∗34·42,k34_42e,∗34·42
+∗37·35,l2,⊃. R“γ = (P | Q)“γ,∗37·13,k37_13,∗37·13
+∗37·35,Prop,= P“Q“γ :⊃⊢. Prop,∗37·33; in the whole route besides: left out under p. 221: ∗20·43; ∗10·11·21 (T3-02),p37_35,∗37·33
+∗37·351,Prop,(α) . Rʻα = PʻQ“α .⊃. (κ) . R“κ = P“Q“ʻκ,∗37·35 (Q_∈/Q) . ∗37·11 . (∗37·04); in the whole route besides: uncited: ∗20·57 ∗20·59,p37_351,∗37·35 ∗37·11 ∗37·04
+∗37·352,Prop,(α) . R“α = PʻQ“α .⊃. (κ) . R“ʻκ = P“Q“ʻκ,∗37·351 (R_∈/R) . ∗37·11 . (∗37·04); in the whole route besides: uncited: ∗20·57 ∗20·59,p37_352,∗37·351 ∗37·11 ∗37·04
+∗37·353,l1,Hp .⊃. (z) . E! RʻSʻz,∗14·21,k14_21d,∗14·21
+∗37·353,l2,⊃. (z) . RʻSʻz = (R | S)ʻz,∗34·41,k34_41,∗34·41
+∗37·353,l3,⊃. (z) . (R | S)ʻz = PʻQʻz,∗14·131·144,k14_131,∗14·131 ∗14·144
+∗37·353,l4,⊃. (γ) . (R | S)“γ = P“Q“γ,∗37·35,k37_35,∗37·35
+∗37·353,Prop,⊃. (γ) . R“S“γ = P“Q“γ :⊃⊢. Prop,∗37·33; in the whole route besides: left out under p. 221: ∗20·43; ∗10·11·27 (T3-06),p37_353,∗37·33
+∗37·354,Prop,(α) . RʻSʻα = PʻQ“α .⊃. (κ) . R“S“κ = P“Q“ʻκ,∗37·353 (Q_∈/Q); in the whole route besides: uncited: ∗20·57 ∗20·59 ∗37·11,p37_354,∗37·353
+∗37·355,Prop,(z) . RʻSʻz = P“Qʻz .⊃. (γ) . R“S“γ = P“ʻQ“γ,∗37·353 (P_∈/P); in the whole route besides: uncited: ∗20·57 ∗20·59 ∗37·11,p37_355,∗37·353
+∗37·36,Prop,DʻR² = R“DʻR . ᗡʻR² = R̆“ᗡʻR,∗37·32,p37_36,∗37·32
+∗37·37,Prop,(R²)_∈ = (R_∈)²,∗37·34,p37_37,∗37·34
+∗37·38,Prop,(R²)⃗ʻx = R“R⃗ʻx,∗37·3; in the whole route besides: uncited: ∗21·57 ∗32·23,p37_38,∗37·3
+∗37·39,Prop,R²“α = R“R“α,∗37·33,p37_39,∗37·33
+∗37·4,l1,y ∈ ᗡʻ(α↿R) .≡. (∃x) . x ∈ α . xRy,∗33·131 . ∗35·1,p33_131,∗33·131 ∗35·1
+∗37·4,Prop,≡. y ∈ R̆“α :⊃⊢. Prop,∗37·105; in the whole route besides: uncited: ∗20·57; left out under p. 221: ∗20·43; ∗10·11·281 (T3-09); ∗10·11 (T3-01),p37_4,∗37·105
+∗37·401,"l1 to l2, Prop",as ∗37·4,Similar proof; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: uncited: ∗20·57; left out under p. 221: ∗20·43; ∗10·11·281 (T3-09); ∗10·11 (T3-01),p37_401,none
+∗37·402,l1,x ∈ Dʻ(α↿R↾β) .≡: (∃y) . x ∈ α . xRy . y ∈ β,∗33·13 . ∗35·102,p33_13,∗33·13 ∗35·102
+∗37·402,l2,≡: x ∈ α : (∃y) . xRy . y ∈ β,∗10·35,cite10_35,∗10·35
+∗37·402,l3,≡: x ∈ α . x ∈ R“β,∗37·1,p37_1,∗37·1
+∗37·402,l4,≡: x ∈ α ∩ R“β (1),∗22·33,p22_33,∗22·33
+∗37·402,l5,Similarly y ∈ ᗡʻ(α↿R↾β) .≡. y ∈ β ∩ R̆“α (2),nothing is cited,p37_402,none
+∗37·402,Prop,Dʻ(α↿R↾β) = α ∩ R“β . ᗡʻ(α↿R↾β) = β ∩ R̆“α,(1) . (2); in the whole route besides: uncited: ∗20·57; left out under p. 221: ∗20·43; ∗10·11·281 (T3-09); ∗10·11 (T3-01),p37_402,none
+∗37·41,Prop,Dʻ(R⥏α) = α ∩ R“α . ᗡʻ(R⥏α) = α ∩ R̆“α,∗37·402 . ∗36·11,p37_41,∗37·402 ∗36·11
+∗37·411,l1,(α↿R)“β = Dʻ(α↿R)↾β,∗37·401,p37_401,∗37·401
+∗37·411,l2,= Dʻ(α↿R↾β) (1),∗35·21,p35_21,∗35·21
+∗37·411,Prop,(α↿R)“β = Dʻ(α↿R↾β) = α ∩ R“β,(1) . ∗37·402; in the whole route besides: uncited: ∗20·57 ∗20·59 ∗21·21 ∗30·37,p37_411,∗37·402
+∗37·412,l1,(R↾α)“β = Dʻ(R↾α)↾β,∗37·401,p37_401,∗37·401
+∗37·412,l2,= DʻR↾(α ∩ β),∗35·31,p35_31,∗35·31
+∗37·412,Prop,= R“(α ∩ β) :⊃⊢. Prop,∗37·401; in the whole route besides: uncited: ∗20·57 ∗20·59 ∗30·37,p37_412,∗37·401
+∗37·413,l1,(R⥏α)“β = α ∩ (R↾α)“β,∗37·411 . ∗35·21,l37_411,∗37·411 ∗35·21
+∗37·413,Prop,= α ∩ R“(α ∩ β) :⊃⊢. Prop,∗37·412; in the whole route besides: uncited: ∗20·22 ∗20·57 ∗22·481 ∗37·13,p37_413,∗37·412
+∗37·42,Prop,R“β ⊂ α .⊃. (α↿R)“β = R“β,∗37·411 . ∗22·621; in the whole route besides: uncited: ∗20·22 ∗20·57 ∗22·51,p37_42,∗37·411 ∗22·621
+∗37·421,Prop,β ⊂ α .⊃. (R↾α)“β = R“β,"∗37·412 . ∗22·621; in the whole route besides: uncited: ∗22·51; uncited, without a number: equals put within ""R“"": α = β .⊃. R“α = R“β has no number in PM",p37_421,∗37·412 ∗22·621
+∗37·43,l1,Hp .⊃: R“β = Dʻ(R↾β) . β = ᗡʻ(R↾β) (1),∗37·401 . ∗35·65,p37_401,∗37·401 ∗35·65
+∗37·43,Prop,β ⊂ ᗡʻR .⊃: ∃!R“β .≡. ∃!β,(1) . ∗33·24; in the whole route besides: uncited: ∗20·59; left out under p. 257: ∗20·57,p37_43,∗33·24
+∗37·431,"l1 to l2, Prop",as ∗37·43,Proof as in ∗37·43; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: uncited: ∗20·59; left out under p. 257: ∗20·57,p37_431,none
+∗37·44,Prop,ᗡʻR = V .⊃: ∃!R“β .≡. ∃!β,∗37·43 . ∗24·11; in the whole route besides: uncited: ∗20·57; left out under p. 221: ∗20·43,p37_44,∗37·43 ∗24·11
+∗37·441,Prop,as ∗37·44,Proof as in ∗37·44; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: uncited: ∗20·57; left out under p. 221: ∗20·43,p37_441,none
+∗37·45,Prop,(y) . E! Rʻy .⊃: ∃!R“β .≡. ∃!β,∗33·431 . ∗37·43; in the whole route besides: ∗10·1 (T3-03),p37_45,∗33·431 ∗37·43
+∗37·451,Prop,as ∗37·45,Proof as in ∗37·45; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: ∗10·1 (T3-03),p37_451,none
+∗37·46,Prop,x ∈ R“α .≡. ∃!α ∩ R⃖ʻx,∗37·1 . ∗32·181; in the whole route besides: left out under p. 221: ∗22·33; ∗10·11·281 (T3-09),p37_46,∗37·1 ∗32·181
+∗37·461,Prop,x ∼∈ R“α .≡. α ∩ R⃖ʻx = Λ .≡. R⃖ʻx ⊂ −α,∗37·46 . ∗24·311; in the whole route besides: uncited: ∗20·57 ∗22·51 ∗24·51,p37_461,∗37·46 ∗24·311
+∗37·462,Prop,x ∼∈ R̆“α .≡. α ∩ R⃗ʻx = Λ .≡. R⃗ʻx ⊂ −α,"∗37·461 . ∗32·241; in the whole route besides: uncited: ∗21·57 ∗32·23 ∗32·231; uncited, without a number: equals put within ""ʻx"": from (R̆)⃖ = R⃗ to (R̆)⃖ʻx = R⃗ʻx, and that within α ∩ and the like",p37_462,∗37·461 ∗32·241
+∗37·47,l1,∃!α .≡. ∃!R_∈“α,∗37·45·111,k37_45,∗37·45 ∗37·111
+∗37·47,l2,≡. ∃!R“ʻα (1),(∗37·04),p37_47,∗37·04
+∗37·47,l3,∃!α .≡. ∃!R̆“ʻα (2),(1) (R̆/R),p37_47,none
+∗37·47,Prop,∃!α .≡. ∃!R“ʻα .≡. ∃!R̆“ʻα,(1) . (2); in the whole route besides: ∗10·11 (T3-01),p37_47,none
+∗37·5,l1,Hp .⊃. P_∈ = Q,∗37·12,k37_12,∗37·12
+∗37·5,l2,⊃. P_∈“κ = Q“κ,∗37·13,k37_13r,∗37·13
+∗37·5,Prop,⊃. P“ʻκ = Q“κ :⊃⊢. Prop,(∗37·04); in the whole route besides: ∗10·11·21 (T3-02),p37_5,∗37·04
+∗37·501,l1,y ∈ β . xRy .⊃. x ∈ R“β,∗37·1 . ∗10·24,p37_1,∗37·1 ∗10·24
+∗37·501,l2,y ∈ β .⊃: xRy .⊃ₓ. x ∈ R“β,Exp . ∗10·11·21,p37_501,Exp ∗10·11 ∗10·21
+∗37·501,l3,⊃: xRy .⊃ₓ. xRy . x ∈ R“β,∗4·7,p37_501,∗4·7
+∗37·501,l4,⊃: (∃x) . xRy .⊃. (∃x) . xRy . x ∈ R“β,∗10·28,p37_501,∗10·28
+∗37·501,l5,⊃: y ∈ ᗡʻR .⊃. y ∈ R̆“R“β (1),∗33·131 . ∗37·105,p33_131,∗33·131 ∗37·105
+∗37·501,Prop,y ∈ β ∩ ᗡʻR .⊃. y ∈ R̆“R“β :⊃⊢. Prop,(1) . Imp . ∗22·33; in the whole route besides: ∗10·11 (T3-01); ∗10·11·27 (T3-06),p37_501,Imp ∗22·33
+∗37·502,"l1 to l6, Prop",as ∗37·501,Similar proof; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: ∗10·11 (T3-01); ∗10·11·27 (T3-06),p37_502,none
+∗37·51,l1,β ⊂ ᗡʻR .⊃. β ⊂ R̆“R“β (1),∗37·501 . ∗22·621,p37_501,∗37·501 ∗22·621
+∗37·51,l2,β ⊂ R̆“R“β .⊃. β ⊂ ᗡʻR (2),∗37·16,p37_16,∗37·16
+∗37·51,Prop,β ⊂ ᗡʻR .≡. β ⊂ R̆“R“β,(1) . (2); in the whole route besides: uncited: ∗20·57 ∗22·44,p37_51,none
+∗37·52,"l1 to l3, Prop",as ∗37·51,Similar proof; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: uncited: ∗20·57 ∗22·44,p37_52,none
+∗37·6,l1,Hp .⊃:. y ∈ β .⊃ᵧ: E! Rʻy,∗37·104,p37_6,∗37·104
+∗37·6,l2,⊃ᵧ: x = Rʻy .≡. xRy,∗30·4,k30_4,∗30·4
+∗37·6,l3,⊃:. y ∈ β . x = Rʻy .≡ᵧ. y ∈ β . xRy,∗5·32,p37_6,∗5·32
+∗37·6,l4,⊃:. (∃y) . y ∈ β . x = Rʻy .≡. (∃y) . y ∈ β . xRy,∗10·281,p37_6,∗10·281
+∗37·6,l5,≡. x ∈ R“β (1),∗37·1,p37_6,∗37·1
+∗37·6,Prop,E!! R“β .⊃. R“β = x̂{(∃y) . y ∈ β . x = Rʻy},(1) . ∗10·11·21 . ∗20·33; in the whole route besides: ∗10·11·27 (T3-06),p37_6,∗10·11 ∗10·21 ∗20·33
+∗37·601,l1,Hp .⊃: x ∈ V .⊃ₓ. E! Rʻx,∗2·02 . ∗10·11·27,p37_601,∗2·02 ∗10·11 ∗10·27
+∗37·601,l2,⊃: E!! R“V,∗37·104,p37_601,∗37·104
+∗37·601,l3,⊃: R“V = x̂{(∃y) . y ∈ V . x = Rʻy} (1),∗37·6,k37_6,∗37·6
+∗37·601,l4,y ∈ V . x = Rʻy .≡. x = Rʻy,∗24·104 . ∗4·73,p24_104,∗24·104 ∗4·73
+∗37·601,l5,(∃y) . y ∈ V . x = Rʻy .≡. (∃y) . x = Rʻy,∗10·11·281,p37_601,∗10·11 ∗10·281
+∗37·601,l6,x̂{(∃y) . y ∈ V . x = Rʻy} = x̂{(∃y) . x = Rʻy} (2),∗20·15,p37_601,∗20·15
+∗37·601,Prop,(x) . E! Rʻx .⊃. R“V = x̂{(∃y) . x = Rʻy},(1) . (2); in the whole route besides: left out under p. 221: ∗20·43; ∗10·11 (T3-01),p37_601,none
+∗37·61,l1,"R“β ⊂ α .≡:. y ∈ β . xRy .⊃ₓ,ᵧ. x ∈ α",∗37·17,p37_61,∗37·17
+∗37·61,l2,≡:. y ∈ β .⊃ᵧ: xRy .⊃ₓ. x ∈ α (1),∗11·2·62,p37_61,∗11·2 ∗11·62
+∗37·61,l3,Hp .⊃:: y ∈ β .⊃ᵧ:. E! Rʻy,∗37·104,p37_61,∗37·104
+∗37·61,l4,⊃ᵧ:. Rʻy ∈ α .≡: xRy .⊃ₓ. x ∈ α (2),∗30·33,k30_33,∗30·33
+∗37·61,Prop,Hp .⊃:. R“β ⊂ α .≡: y ∈ β .⊃ᵧ. Rʻy ∈ α :⊃⊢. Prop,(1) . (2); in the whole route besides: ∗10·11·27 (T3-06); ∗10·11·271 (T3-07),p37_61,none
+∗37·62,l1,E! Rʻy .⊃:. Rʻy ∈ R“α .≡: xRy .⊃ₓ. x ∈ R“α (1),∗30·33,k30_33,∗30·33
+∗37·62,l2,y ∈ α .⊃: xRy .⊃. y ∈ α . xRy,∗3·2,p37_62,∗3·2
+∗37·62,l3,⊃. x ∈ R“α (2),∗10·24 . ∗37·1,k37_1,∗10·24 ∗37·1
+∗37·62,l4,y ∈ α .⊃: xRy .⊃ₓ. x ∈ R“α (3),(2) . ∗10·11·21,p37_62,∗10·11 ∗10·21
+∗37·62,Prop,E! Rʻy . y ∈ α .⊃. Rʻy ∈ R“α,(1) . (3),p37_62,none
+∗37·63,l1,x ∈ R“α .⊃ₓ. ψx :≡:. (∃y) . y ∈ α . xRy .⊃ₓ. ψx,∗37·1,k37_1,∗37·1
+∗37·63,l2,"≡:. y ∈ α . xRy .⊃ₓ,ᵧ. ψx",∗10·23,p37_63,∗10·23
+∗37·63,l3,≡:. y ∈ α .⊃ᵧ: xRy .⊃ₓ. ψx (1),∗11·2·62,p37_63,∗11·2 ∗11·62
+∗37·63,l4,Hp .⊃:: y ∈ α .⊃ᵧ:. E! Rʻy,∗37·104,p37_63,∗37·104
+∗37·63,l5,⊃ᵧ:. ψ(Rʻy) .≡: xRy .⊃ₓ. ψx (2),∗30·33,k30_33,∗30·33
+∗37·63,Prop,E!! R“α .⊃:. x ∈ R“α .⊃ₓ. ψx :≡: y ∈ α .⊃ᵧ. ψ(Rʻy),(1) . (2); in the whole route besides: ∗10·11·27 (T3-06); ∗10·11·271 (T3-07),p37_63,none
+∗37·64,l1,Hp .⊃:. y ∈ α .⊃: ψ(Rʻy) .≡. (∃x) . xRy . ψx,∗30·33,k30_33',∗30·33
+∗37·64,l2,⊃:. y ∈ α . ψ(Rʻy) .≡: y ∈ α : (∃x) . xRy . ψx (1),∗5·32,p37_64,∗5·32
+∗37·64,l3,Hp .⊃:. (∃y) . y ∈ α . ψ(Rʻy) .≡: (∃y) : y ∈ α : (∃x) . xRy . ψx,(1) . ∗10·11·21·281,p37_64,∗10·11 ∗10·21 ∗10·281
+∗37·64,l4,≡: (∃x) : (∃y) . y ∈ α . xRy : ψx,∗11·6,p37_64,∗11·6
+∗37·64,Prop,≡: (∃x) . x ∈ R“α . ψx :⊃⊢. Prop,∗37·1; in the whole route besides: ∗10·1 (T3-03); ∗10·11·281 (T3-09),p37_64,∗37·1
+∗37·65,l1,Hp .⊃:. y ∈ β .⊃ᵧ: zRy . xRy .⊃. z = x (1),∗30·21 . ∗3·27,k30_21,∗30·21 ∗3·27
+∗37·65,l2,Hp .⊃: x ∈ R“(R̆“α ∩ β) .≡. (∃y) . y ∈ R̆“α ∩ β . xRy,∗37·1,k37_1,∗37·1
+∗37·65,l3,"≡. (∃y, z) . z ∈ α . zRy . y ∈ β . xRy",∗37·105 . ∗11·55,p37_65,∗37·105 ∗11·55
+∗37·65,l4,"≡. (∃y, z) . z ∈ α . zRy . y ∈ β . xRy . z = x",(1) . ∗4·71,p37_65,∗4·71
+∗37·65,l5,"≡. (∃y, z) . z ∈ α . y ∈ β . xRy . z = x",∗13·194,p37_65,∗13·194
+∗37·65,l6,≡. (∃y) . x ∈ α . y ∈ β . xRy,∗13·195,p37_65,∗13·195
+∗37·65,l7,≡. x ∈ α . x ∈ R“β,∗10·35 . ∗37·1,k37_1,∗10·35 ∗37·1
+∗37·65,Prop,≡. x ∈ α :⊃⊢. Prop,∗4·71 . Hp; in the whole route besides: left out under p. 221: ∗22·33 ∗20·43; ∗10·1 (T3-03); ∗10·11·281 (T3-09); ∗10·11·21 (T3-02); ∗10·11·27 (T3-06),p37_65,∗4·71
+∗37·66,l1,Hp .⊃: α ⊂ R“β .⊃. (∃γ) . γ ⊂ β . α = R“γ (1),∗37·65 . Exp . ∗13·195 . ∗22·43,k37_65,∗37·65 Exp ∗13·195 ∗22·43
+∗37·66,l2,γ ⊂ β . α = R“γ .⊃. α ⊂ R“β,∗37·2 . ∗13·13,p37_66,∗37·2 ∗13·13
+∗37·66,l3,(∃γ) . γ ⊂ β . α = R“γ .⊃. α ⊂ R“β (2),∗10·11·23,p37_66,∗10·11 ∗10·23
+∗37·66,Prop,E!! R“β .⊃: α ⊂ R“β .≡. (∃γ) . γ ⊂ β . α = R“γ,(1) . (2); in the whole route besides: uncited: ∗12·1 ∗22·51,p37_66,none
+∗37·67,l1,Hp . z ∈ γ .⊃_z. RʻSʻz = (R | S)ʻz (1),∗34·41,k34_41,∗34·41
+∗37·67,l2,Hp . z ∈ γ .⊃_z. E! (R | S)ʻz (2),(1) . ∗14·21,k14_21d,∗14·21
+∗37·67,l3,Hp .⊃. (R | S)“γ = x̂{(∃z) . z ∈ γ . x = (R | S)ʻγ},(2) . ∗37·6,k37_6,∗37·6
+∗37·67,l4,= x̂{(∃z) . z ∈ γ . x = RʻSʻγ} (3),(1),p37_67,none
+∗37·67,l5,R“S“γ = (R | S)“γ (4),∗37·33,k37_33,∗37·33
+∗37·67,Prop,z ∈ γ .⊃_z. E! RʻSʻz :⊃. R“S“γ = x̂{(∃z) . z ∈ γ . x = RʻSʻz},(3) . (4); in the whole route besides: uncited: ∗14·131 ∗14·142 ∗20·15,p37_67,none
+∗37·68,l1,Hp . z ∈ γ .⊃. E! PʻQʻz . E! Rʻz,∗14·21,k14_21d,∗14·21
+∗37·68,l2,⊃. PʻQʻz = (P | Q)ʻz . E! Rʻz (1),∗34·41,k34_41,∗34·41
+∗37·68,l3,⊃. E! (P | Q)ʻz . (P | Q)ʻz = Rʻz (2),∗14·21·131·144 . Hp,k14_21d,∗14·21 ∗14·131 ∗14·144
+∗37·68,l4,P“Q“γ = (P | Q)“γ (3),∗37·33,k37_33,∗37·33
+∗37·68,l5,Hp .⊃. P“Q“γ = x̂{(∃z) . z ∈ γ . x = (P | Q)ʻz},(2) . (3) . ∗37·6,k37_6,∗37·6
+∗37·68,l6,= x̂{(∃z) . z ∈ γ . x = Rʻz},(2),p37_68,none
+∗37·68,Prop,= R“z :⊃⊢. Prop,∗37·6 . (1); in the whole route besides: uncited: ∗14·142 ∗20·15,p37_68,∗37·6
+∗37·69,l1,Hp .⊃:. y ∈ β .⊃. E! Rʻy . E! Sʻy (1),∗14·21,k14_21d,∗14·21
+∗37·69,l2,⊃:. y ∈ β .⊃: xRy .≡. x = Rʻy,∗30·4,k30_4,∗30·4
+∗37·69,l3,≡. x = Sʻy,∗14·142,k14_142,∗14·142
+∗37·69,l4,≡. xSy,∗30·4 . (1),k30_4,∗30·4
+∗37·69,l5,⊃:. y ∈ β . xRy .≡. y ∈ β . xSy (2),∗5·32,p37_69,∗5·32
+∗37·69,l6,Hp .⊃: (∃y) . y ∈ β . xRy .≡. (∃y) . y ∈ β . xSy,(2) . ∗10·11·21·281,p37_69,∗10·11 ∗10·21 ∗10·281
+∗37·69,Prop,⊃: x ∈ R“β .≡. x ∈ S“β :⊃⊢. Prop,∗37·1; in the whole route besides: uncited: ∗14·131; left out under p. 221: ∗20·43; ∗10·11·21 (T3-02),p37_69,∗37·1
+∗37·7,Prop,R⃗“β = α̂{(∃y) . y ∈ β . α = R⃗ʻy},∗37·6 . ∗32·12; in the whole route besides: ∗10·11 (T3-01),p37_7,∗37·6 ∗32·12
+∗37·701,Prop,R⃖“α = β̂{(∃x) . x ∈ α . β = R⃖ʻx},∗37·6 . ∗32·121; in the whole route besides: ∗10·11 (T3-01),p37_701,∗37·6 ∗32·121
+∗37·702,Prop,R⃗“β ⊂ κ .≡: y ∈ β .⊃ᵧ. R⃗ʻy ∈ κ,"∗37·61; in the whole route besides: ∗10·11 (T3-01); cited in the text of p. 308, and not here: ∗32·12",p37_702,∗37·61
+∗37·703,Prop,R⃖“β ⊂ κ .≡: x ∈ β .⊃ₓ. R⃖ʻx ∈ κ,"∗37·61; in the whole route besides: ∗10·11 (T3-01); cited in the text of p. 308, and not here: ∗32·121",p37_703,∗37·61
+∗37·704,Prop,y ∈ α .⊃. R⃗ʻy ∈ R⃗“α,∗37·62 . ∗32·12,p37_704,∗37·62 ∗32·12
+∗37·705,Prop,x ∈ α .⊃. R⃖ʻx ∈ R⃖“α,∗37·62 . ∗32·121,p37_705,∗37·62 ∗32·121
+∗37·706,Prop,α ∈ R⃗“β .⊃_α. ψα :≡: y ∈ β .⊃ᵧ. ψ(R⃗ʻy),"∗37·63; in the whole route besides: ∗10·11 (T3-01); cited in the text of p. 308, and not here: ∗32·12",p37_706,∗37·63
+∗37·707,Prop,β ∈ R⃖“α .⊃_β. ψβ :≡: x ∈ α .⊃ₓ. ψ(R⃖ʻx),"∗37·63; in the whole route besides: ∗10·11 (T3-01); cited in the text of p. 308, and not here: ∗32·121",p37_707,∗37·63
+∗37·708,Prop,(∃α) . α ∈ R⃗“β . ψα .≡. (∃y) . y ∈ β . ψ(R⃗ʻy),"∗37·64; in the whole route besides: ∗10·11 (T3-01); cited in the text of p. 308, and not here: ∗32·12",p37_708,∗37·64
+∗37·709,Prop,(∃α) . α ∈ R⃖“β . ψα .≡. (∃x) . x ∈ β . ψ(R⃖ʻx),"∗37·64; in the whole route besides: ∗10·11 (T3-01); cited in the text of p. 308, and not here: ∗32·121",p37_709,∗37·64
+∗37·71,Prop,κ ⊂ R⃗“β .⊃. κ = R⃗“{(CnvʻR⃗)“κ ∩ β},"∗37·65; in the whole route besides: uncited: ∗21·57 ∗31·12; ∗10·11 (T3-01); cited in the text of p. 308, and not here: ∗32·12",p37_71,∗37·65
+∗37·711,Prop,κ ⊂ R⃖“β .⊃. κ = R⃖“{(CnvʻR⃖)“κ ∩ β},"∗37·65; in the whole route besides: uncited: ∗21·57 ∗31·12; ∗10·11 (T3-01); cited in the text of p. 308, and not here: ∗32·121",p37_711,∗37·65
+∗37·712,Prop,κ ⊂ R⃗“β .≡. (∃γ) . γ ⊂ β . κ = R⃗“γ,"∗37·66; in the whole route besides: ∗10·11 (T3-01); cited in the text of p. 308, and not here: ∗32·12",p37_712,∗37·66
+∗37·713,Prop,κ ⊂ R⃖“β .≡. (∃γ) . γ ⊂ β . κ = R⃖“γ,"∗37·66; in the whole route besides: ∗10·11 (T3-01); cited in the text of p. 308, and not here: ∗32·121",p37_713,∗37·66
+∗37·72,l1,Hp .⊃. (z) . P_∈ʻQ⃗ʻz = R⃗ʻz,∗37·11·302,p37_302,∗37·11 ∗37·302
+∗37·72,l2,⊃. P_∈“Q⃗“γ = R⃗“γ,∗37·68,k37_68,∗37·68
+∗37·72,Prop,⊃. P“ʻQ⃗“γ = R⃗“γ :⊃⊢. Prop,(∗37·04); in the whole route besides: uncited: ∗20·22 ∗20·57 ∗20·59; ∗10·11 (T3-01),p37_72,∗37·04
+∗37·721,"l1 to l3, Prop",as ∗37·72,Proof as in ∗37·72; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: uncited: ∗20·22 ∗20·57 ∗20·59; ∗10·11 (T3-01),p37_721,none
+∗37·73,Prop,∃!β .≡. ∃!R⃗“β .≡. ∃!R⃖“β,∗37·45 . ∗32·12·121; in the whole route besides: ∗10·11 (T3-01),p37_73,∗37·45 ∗32·12 ∗32·121
+∗37·731,Prop,β = Λ .≡. R⃗“β = Λ .≡. R⃖“β = Λ,∗37·73 . Transp; in the whole route besides: uncited: ∗24·51,p37_731,∗37·73 Transp
+∗37·74,l1,α ∈ R⃗“β .⊃_α. ∃!α :≡: y ∈ β .⊃ᵧ. ∃!R⃗ʻy,∗37·706,p37_74,∗37·706
+∗37·74,Prop,≡: β ⊂ ᗡʻR :⊃⊢. Prop,"∗33·31; in the whole route besides: uncited, without a number: a change of scope: ∗37·706 is used with ∃! for ψ, and there gives ""∃! R⃗ʻy"" with the scope of the description round the whole, where ∗33·31 has R⃗ʻy as a class",p37_74,∗33·31
+∗37·75,"l1 to l2, Prop",as ∗37·74,"Proof as in ∗37·74; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: uncited, without a number: a change of scope, as at ∗37·74, for ∃! R⃖ʻx",p37_75,none
+∗37·76,l1,α ∈ R⃗“β .⊃: (∃y) . y ∈ β . α = R⃗ʻy,∗37·7,p37_7,∗37·7
+∗37·76,l2,⊃: (∃y) . α = R⃗ʻy,∗10·5,p37_76,∗10·5
+∗37·76,l3,⊃: (∃y) . α = x̂(xRy),∗32·13,p37_76,∗32·13
+∗37·76,l4,⊃: (∃φ) . α = x̂(φ!x),∗20·16,p20_16,∗20·16
+∗37·76,Prop,⊃: α ∈ Cls :⊃⊢. Prop,∗20·4; in the whole route besides: uncited: ∗20·33 ∗20·57 ∗20·59,p37_76,∗20·4
+∗37·761,"l1 to l5, Prop",as ∗37·76,Proof as in ∗37·76; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: uncited: ∗20·33 ∗20·57 ∗20·59,p37_761,none
+∗37·77,Prop,α ∈ R⃗“ᗡʻR .⊃_α. ∃!α,∗37·74 . ∗22·42; in the whole route besides: uncited: ∗20·57,p37_77,∗37·74 ∗22·42
+∗37·771,Prop,as ∗37·77,Proof as in ∗37·77; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: uncited: ∗20·57,p37_771,none
+∗37·772,Prop,Λ ∼∈ R⃗“ᗡʻR,∗37·77 . ∗24·63,p37_772,∗37·77 ∗24·63
+∗37·773,Prop,Λ ∼∈ R⃖“DʻR,∗37·771 . ∗24·63,p37_773,∗37·771 ∗24·63
+∗37·78,Prop,DʻR⃗ = R⃗“V,∗37·28; in the whole route besides: uncited: ∗20·59,p37_78,∗37·28
+∗37·781,Prop,DʻR⃖ = R⃖“V,∗37·28; in the whole route besides: uncited: ∗20·59,p37_781,∗37·28
+∗37·79,Prop,R⃗“V = α̂{(∃y) . α = R⃗ʻy},∗37·601 . ∗32·12; in the whole route besides: ∗10·11 (T3-01),p37_79,∗37·601 ∗32·12
+∗37·791,Prop,R⃖“V = β̂{(∃x) . β = R⃖ʻx},∗37·601 . ∗32·121; in the whole route besides: ∗10·11 (T3-01),p37_791,∗37·601 ∗32·121
+∗37·8,l1,x{(α↑β) | S}z .≡. (∃y) . x ∈ α . y ∈ β . ySz,∗35·103 . ∗34·1,p35_103,∗35·103 ∗34·1
+∗37·8,l2,≡. x ∈ α . z ∈ S̆“β,∗10·35 . ∗37·105,cite10_35,∗10·35 ∗37·105
+∗37·8,Prop,≡. x(α↑S̆“β)z :⊃⊢. Prop,∗35·103; in the whole route besides: left out under p. 272: ∗11·11 ∗21·43; ∗10·11·281 (T3-09),p37_8,∗35·103
+∗37·81,"l1 to l3, Prop",as ∗37·8,Proof as in ∗37·8; what takes the place of its references is in `LOCAL-FIDELITY.csv`; in the whole route besides: left out under p. 272: ∗11·11 ∗21·43; ∗10·11·281 (T3-09),p37_81,none
+∗37·82,Prop,R | (α↑β) | S = (R“α)↑(S̆“β),∗37·8·81; in the whole route besides: uncited: ∗21·22 ∗34·27,p37_82,∗37·8 ∗37·81
