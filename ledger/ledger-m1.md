@@ -76,11 +76,14 @@ deps_pm, status, errata`
   uses ∗2·14 and Syll to remove the double negation. Accordingly
   [the Lean proof](../Solution.lean) applies ∗2·17 directly. Its
   companion test checks the intermediate formula and rejects it as
-  a final answer. Retain ∗2·03 as imported metadata. The printed
-  abbreviation alone does not specify that number.
+  a final answer. PM-MATS supplied ∗2·03. The approved correction uses
+  ∗2·17 for the final Transp step, on the evidence of printed line (1).
+  The original ∗2·03 annotation is retained in the correction history
+  (`corrections/CORRECTIONS.csv`, 23 December 2026).
 
   **Order matters at [∗3·33 and ∗3·34, p. 118](https://www.gutenberg.org/files/78050/78050-src/78050-src.htm#Page_118).**
-  Both rows import ∗2·05 and ∗3·31 from PM-MATS. Both demonstrations
+  PM-MATS gives ∗2·05 and ∗3·31 for both rows. ∗3·33 was corrected to
+  ∗2·06 on 23 December 2026, with the old value in the same file. Both demonstrations
   cite Syll and Imp. With A = p ⊃ q, B = q ⊃ r and C = p ⊃ r, ∗2·05
   gives B ⊃ (A ⊃ C). Imp yields ∗3·34 directly. For ∗3·33, Comm
   exchanges the premises before Imp, as in ∗2·06. The comparison in

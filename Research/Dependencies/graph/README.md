@@ -1,7 +1,7 @@
 # Cross-section dependency graph (CC-143)
 
 Begun 27 December 2026 · Claude (AI-assisted) · provisional.
-**State on 30 December 2026:** Codex has reviewed the graph and the audits section by section through ∗36, and supports them for provisional integration. **Of ∗37 it has reviewed the audit, and has accepted the ten classes that rest on pp. 272 and 308. It has not seen the graph with ∗37, or the changes made here for it.** Its corrections are in; where it found a check too weak in general and no record affected, the limit is stated below. A review is no independent verification, and **nothing here has been independently verified.**
+**State on 30 December 2026:** Codex has reviewed the graph and the audits section by section through ∗36, and supports them for provisional integration. **Of ∗37 it has reviewed the audit, and has accepted the ten classes that rest on pp. 272 and 308. In a last look it confirmed the corrections to ∗37 and examined the changed graph programs and tables with ∗37 at commit 1bb2f87b, without rebuilding the graph or running Lean, and it supports merging them as provisional work. It found weaknesses in the checks that are not mended yet; they are listed in §5.** Its corrections are in; where it found a check too weak in general and no record affected, the limit is stated below. A review is no independent verification, and **nothing here has been independently verified.**
  Covers the formalized material through ∗37, plural descriptive functions:
 all propositions of ∗22 (72, PR #198), ∗23 (72, PR #211), ∗24 (70, PR #218), ∗25 (70, PR #224), ∗30 (31, PR #229), ∗31 (25, PR #232), ∗32 (38, PR #234), ∗33 (69, PR #237), ∗34 (53, PR #239), ∗35 (97, PR #241), ∗36 (23, PR #243) and ∗37 (132, PR #245) have Lean results. PM have no ∗26 to ∗29.
 
@@ -92,7 +92,7 @@ At ∗31·16 the page of 1910 has ∗21·35 in the 2nd and the 4th line, and PM'
 The graph follows ∗23·35 and keeps ∗21·35 under its own name (`CORRECTED`, `SUPERSEDED`). With ∗31 there are 227 EXACT routes; 136 inherit PARTIAL by the printed citations and 159 by the expanded graph, of which ∗31 has 7 of its 9 in both.
 
 **∗32 is the first section that uses the notice of p. 257.** Eight routes leave out ∗20·57 under it (∗32·18 ·181 ·3 to ·35), each with its identity, property and lemma in `T4-STEPS.csv`. All eight are PARTIAL on other grounds, so no local class rests on the notice.
-∗20·57 is itself PARTIAL and stands behind them in the readings with omissions. How the notice applies is a provisional choice of the project's coordinator, which Jack has not adopted in his own words.
+∗20·57 is itself PARTIAL and stands behind them in the readings with omissions. How the notice applies is a provisional choice of the project's coordinator, which Jack has not adopted in Jack's own words.
 At ∗32·31 to ·35 PM print no reference. The note after ∗32·35 (p. 259) says that the proofs are similar to that of "∗32·2", and PM's errata of 1912 have ∗32·3. The transcription has ∗32·3 without a mark; the page was read on its image. The graph follows ∗32·3 (`IN_A_NOTE`).
 With ∗32 there are 233 EXACT routes; 142 inherit PARTIAL by the printed citations and 165 by the expanded graph, of which ∗32 has all of its 6 in both. At ∗32·24 and ·241 the audit says "∗20·59 for a relation", which has no number in ∗21; `edges.csv` and `IMPACT.md` count it under ∗20·59.
 
@@ -239,6 +239,18 @@ names the number all the same, the status says that too.
   `citation-crosscheck.csv` is the older comparison, with the hand-made tables of ∗10 to ∗22.
 - Every audit must have the inherited fields that its kind of proof calls for (`check_columns`). Until 29 December 2026 a field was compared only if it was there; Codex found it, and that the notice of p. 223 was entered as p. 222. No figure changed.
 - `Tests/test_dependency_graph.py` has the negative controls.
+
+### Known limits, found by Codex on 30 December 2026 and not mended
+
+Codex checked the evidence now in the tables and found none that relies on these faults. They limit what the checks can vouch for in later chapters, so they should be mended before the checks are used for new endings. Details are in [its last look](../../../reviews/codex/16-star37-last-look.md).
+
+- **`canonical` (`inherited.py`) can take two different expressions for one.** It changes the letters inside the fixed relation names `sg` and `gs` as if they were bound letters. It can also refuse a correct renaming that keeps `sg`. This is the most important one.
+- **`written_out` does not compare the two sides of the quoted proposition** where a turned line is given as well. An inconsistent record can pass.
+- **The check of the p. 308 table (`text_citations`)** lets through a contradictory duplicate row, an empty or a better class "without the sentence", and a second, wrong reference after a right one. The list of reviewed numbers is made from the table, so a later entry would count as reviewed without having been.
+- **`exchange` does not check `order_after`,** neither its kind of quantifier nor that it is the exchange that was needed.
+- **`operand` is strict about redundant brackets** and can refuse a correct record. That authorizes nothing false.
+- **`whole_proofs` is a rule of thumb** for telling which demonstrations are complete.
+- **PR #192 is read from GitHub** at a fixed commit. Its contents cannot change unnoticed, but if GitHub stopped serving it, the graph could not be rebuilt. A lasting copy would be better.
 
 ## 6. Reproduction
 

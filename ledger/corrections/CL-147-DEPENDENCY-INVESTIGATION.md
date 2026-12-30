@@ -4,7 +4,8 @@ Status: provisional, pending independent review by Codex. 23 December 2026.
 Updated for CL-161: Codex and Jack approved the seven confirmed corrections
 (Decision 2) and supplied the printed reading of ∗3·22 (Decision 3); ∗5·54 keeps
 ∗2·03 provisionally (Decision 4).
-**The ledger is not changed on this branch.** The approved corrections are
+**Since 31 December 2026 the approved corrections are in the ledger here** (through #180).
+When this was written, the ledger was not changed on this branch and they were
 applied on the separate branch `research/cl-147-proposed-ledger-corrections`
 (draft PR #174; on this generalized branch, its counterpart), with the PM-MATS values kept.
 

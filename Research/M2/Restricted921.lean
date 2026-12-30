@@ -9,6 +9,13 @@ existential lies inside the universal it is matched with, so #129's method
 works. With φ and ψ both existential (#135), both universal, or φ existential
 and ψ universal, the forced order puts one existential outside its partner
 (pen and paper for the last two). No rule is added. AI-drafted, pending review.
+
+CORRECTED 30 December 2026. `uu_instance_not_derivable` and `eu_instance_not_derivable`
+are VACUOUS: they assume `StepsHold ctxO Nat`, which is false
+(`ISound.stepsHold_ctxO_false`). The countermodels (`uu_instance_invalid`,
+`eu_instance_invalid`) stand. `Recover137.lean` proves non-derivability in the supported
+calculus `SupS.TraceS`, which is weaker than `Trace`. The failure of one prenex order
+does not show that ∗9·21 is underivable at these bodies.
 -/
 namespace M2.SectionB.Restricted
 open T F Q Scope921 Obs
@@ -135,6 +142,8 @@ theorem uu_instance_invalid {s₁ s₂ s₃ s₄ : Nat} (h₁ : 3 ≤ s₁) (h�
     · exact h ((evalA h₃ h₄ _).mpr ⟨rfl, rfl⟩)
     · exact hy ((evalB (by omega) (by omega) _).mp h).2.symm
 
+/-- **Vacuous**: the provision `StepsHold ctxO Nat` is false. For the supported calculus see
+    `Recover137.uu_instance_not_derivableS`. -/
 theorem uu_instance_not_derivable {s₁ s₂ s₃ s₄ : Nat} {m : Method}
     (h₁ : 3 ≤ s₁) (h₂ : 3 ≤ s₂) (h₃ : 3 ≤ s₃) (h₄ : 3 ≤ s₄) (hy : s₂ ≠ 12)
     (hs : StepsHold ctxO Nat) : ¬ Trace ctxO m (MUI s₁ s₂ s₃ s₄) := fun d =>
@@ -192,6 +201,8 @@ theorem eu_instance_invalid {s₁ s₂ s₃ s₄ : Nat} (h₁ : 3 ≤ s₁) (h�
     · exact h ((evalA h₄ (by omega) _).mpr rfl)
     · exact (evalB (by omega) (by omega) _).mp h
 
+/-- **Vacuous**: the provision `StepsHold ctxO Nat` is false. For the supported calculus see
+    `Recover137.eu_instance_not_derivableS`. -/
 theorem eu_instance_not_derivable {s₁ s₂ s₃ s₄ : Nat} {m : Method}
     (h₁ : 3 ≤ s₁) (h₂ : 3 ≤ s₂) (h₄ : 3 ≤ s₄) (hy : s₂ ≠ 11)
     (hs : StepsHold ctxO Nat) : ¬ Trace ctxO m (MEI s₁ s₂ s₃ s₄) := fun d =>

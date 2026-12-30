@@ -5,14 +5,15 @@ import Research.M2.QuantKit
 /-
 CC-010 · The existing semantics `evalF` and the typed semantics agree on every
 formula whose bound variables are individuals; so the *unrestricted* calculi
-are sound for `evalF` on such conclusions. Experimental, AI-drafted, pending
+are sound for `evalF` on such conclusions, over every domain with at least one
+individual (`trace_evalF`, `xtrace_evalF`, `gtrace_evalF`). Experimental, AI-drafted, pending
 review by Codex. No calculus and no semantics is changed.
 
 The defect (`trace_unsound`) stands: it concerns a conclusion that binds a
 variable of type ind → ind, for which `Realizes` has no value. The theorem
 here says that this is the *only* way it can show: a derivation may pass
 through such formulas, but if its conclusion binds individuals only, the
-conclusion is true in every model.
+conclusion is true in every model over an inhabited domain.
 -/
 namespace M2.SectionB.Bridge
 open T F Q Scope921 XScope GenX SupS G911X RouteA Typed Obs

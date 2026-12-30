@@ -1,5 +1,7 @@
 # Volume I · A comparison of 84 demonstrations in ∗3–∗5
 
+> **Dated comparison.** The Lean proofs described here are earlier ones, of December 2026, at the commits that the tables link. 67 proofs of Section A were rewritten afterwards, so a description here may not fit the proof that `Solution.lean` has now. For that see the chapter reports. (Note of 30 December 2026.)
+
 **First-edition route review · selected second-edition image checks · independent review open**
 
 The question here is whether the candidate follows the authors’ stated route. The book often supplies only a bracket of citations. Agreement with that bracket does not establish a unique sequence of inferences.
@@ -16,7 +18,7 @@ This AI-assisted reading covers the 64 entries labelled *cited* and 20 labelled 
 
 1. **∗3·24, law of contradiction.** The [1910 demonstration, p. 117](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/139) cites ∗2·11 at ¬p, then ∗3·14 with ¬p for q. The index supplies only the first citation. [The earlier term](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d08019c3e9dc78db61451a17751dbabed97df8bb/Solution.lean#L668) applied ∗2·12 to introduce a double negation after unfolding product. The [revision](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/14) uses the printed intermediate formula ¬p ∨ ¬¬p as the premise of ∗3·14. [CI](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50444772478) accepted the revision and reported no Lean axioms for the theorem.
 2. **∗3·48 and ∗4·4.** Both conclusions agree with the formalization. The order of the intermediate disjunction in ∗3·48 differs. In ∗4·4, the book first draws two consequences from the same disjunction and then conjoins them. Lean constructs the product separately in each case before eliminating the disjunction. The same named rules can mask a change of route.
-3. **∗4·2 and ∗4·24.** Distinguish ∗3·2, a nested implication, from ∗3·03, a rule joining two assertions. Instantiating ∗3·2 and detaching twice explains how the former can implement pairing. The Lean helper directly uses the latter. Preserve the printed labels.
+3. **∗4·2 and ∗4·24.** Distinguish ∗3·2, a nested implication, from ∗3·03, a rule joining two assertions. Instantiating ∗3·2 and detaching twice explains how the former can implement pairing. The Lean helper directly used the latter in the proof compared here; the present proof of ∗4·2 uses ∗3·2. Preserve the printed labels.
 4. **∗4·42.** The printed proof first passes through an equivalence with the product of p and excluded middle. Lean uses distribution forward and cases backward. The index's ∗4·22 is best recorded as inferred transitivity, pending independent review.
 
 ## Reading the tables

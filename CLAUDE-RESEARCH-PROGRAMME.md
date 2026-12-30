@@ -1,5 +1,7 @@
 # Claude research programme
 
+> **Dated record.** Kept as it was written. Since 31 December 2026 the work is on `main`, provisional and not independently verified. For the current state see the [README](README.md) and the [index of handovers](handover/README.md).
+
 The assignment register for Claude's work on *Principia Mathematica, Formally Verified*, as set by Jack Richardson on 22 December 2026 from Codex's research-coordination register. The machine-readable status is in [CLAUDE-TASK-REGISTER.csv](CLAUDE-TASK-REGISTER.csv); the cumulative record of work is [CLAUDE-HANDOVER.md](CLAUDE-HANDOVER.md). Every result is provisional pending Codex's independent audit.
 
 ## Standing rules

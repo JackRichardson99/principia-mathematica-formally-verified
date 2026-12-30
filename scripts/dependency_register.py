@@ -36,7 +36,14 @@ SYLL = {"∗2·05", "∗2·06"}
 CL012 = ["3.24", "2.38", "3.3", "3.45", "3.48", "4.2", "4.32", "4.37", "4.38", "4.39", "4.72",
          "4.78", "4.79", "5.6", "5.7", "5.16", "5.18", "5.23", "5.31", "5.33", "5.36", "5.42",
          "5.44", "5.54", "5.71", "5.75"]
+# Decided cases in which the family name alone does not settle the proposition.
+RETAINED = {
+    "5.54": ("none: ∗2·03 is kept provisionally (CL-161, Decision 4). Both ∗2·03 and ∗2·16 give a complete route, "
+             "and the bracket prints no intermediate lines. The earlier proposal was to replace ∗2·03 by ∗2·16",
+             "retained provisionally 2026-12-23 (CL-161, Decision 4); both routes checked in Lean"),
+}
 LEAN = {
+    "5.54": "DependencyProposals.prem554_by_2_03; prem554_by_2_16; route554_by_2_03",
     "3.37": "CitationFamilies.line337_is_2_16; line337_not_2_03; line337_not_2_15; line337_not_2_17",
     "3.3": "Star33Dependencies.line2_by_2_15; line5_by_2_17; line2_not_2_03; line5_not_2_03",
     "3.33": "CitationFamilies.syll_333_distinct",
@@ -108,7 +115,9 @@ def build():
         else:
             cls = ""
             prop = ""
-        if r["pm_id"] in corr:
+        if pm in RETAINED:
+            prop, status = RETAINED[pm]
+        elif r["pm_id"] in corr:
             status = "corrected " + corr[r["pm_id"]]["date"] + " (" + corr[r["pm_id"]]["cl"] + ")"
         elif pm in LEAN:
             status = "proposed; step checked in Lean"

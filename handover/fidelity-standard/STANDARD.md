@@ -6,7 +6,7 @@ PR #193. This page takes in the amendments. The wording and structure of version
 on 26 December 2026, subject to T3.1, which is version 2.2 (§4.3). Version 2.3 adds T5 (§4.6). Every route classified under it is provisional until its audit
 has been independently reviewed.
 
-**Status, 30 December 2026.** Codex has reviewed this standard as it was up to commit 5e9483e, in its reviews of 29 and 30 December and its second look at ∗36. §4.9 it has not reviewed. Its reviews are a reviewer's opinion: §§4.7, 4.8, 4.9 and 5.2 are provisional, as each of them says, and Jack has not adopted them in his own words. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
+**Status, 30 December 2026.** Codex has reviewed this standard as it was up to commit 5e9483e, in its reviews of 29 and 30 December and its second look at ∗36. It reviewed §4.9 at commit bc89047c, with ∗37, and accepts it in substance. Its reviews are a reviewer's opinion: §§4.7, 4.8, 4.9 and 5.2 are provisional, as each of them says, and Jack has not adopted them in Jack's own words. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
 
 Version 1 is `../cc-126/CLASSIFICATION.md`. It is unchanged, and so are the classes given under it.
 A table says in its column "standard" which version it uses: `2.3`, `2.2`, `2.1` or `2.0`.
@@ -135,7 +135,7 @@ Under it the 27 routes that turned on the question keep their classes, provision
 
 ### 4.4 Decisions of 26 December 2026 on ∗13·16 and ∗11·55
 
-Jack decided the question that `STAR20-13-14.md` had left open, after Codex had looked at pages 139, 186, 187 and 201 of the first edition. In his words:
+Jack decided the question that `STAR20-13-14.md` had left open, after Codex had looked at pages 139, 186, 187 and 201 of the first edition. In Jack's words:
 
 > 1. Uncited ∗13·16 remains substantive unless an explicit historical convention authorizes its omission.
 > 2. Uncited ∗11·55 remains substantive.
@@ -177,7 +177,7 @@ The laws of ∗4 for ∨ and for the product of propositions are T1, as before.
 
 ### 4.6 T5: analogues that PM authorize and do not number (version 2.3)
 
-29 December 2026. Jack was asked "Accept page 161 as authority for two-variable forms PM never state?" and chose "Yes, page 161 is enough"; we had recommended the opposite. The same day he relayed that Codex approves it "with qualifications", and asked to "amend the fidelity standard to recognize expressly authorized but unenumerated multivariable analogues":
+29 December 2026. Jack was asked "Accept page 161 as authority for two-variable forms PM never state?" and chose "Yes, page 161 is enough"; we had recommended the opposite. The same day Jack relayed that Codex approves it "with qualifications", and asked to "amend the fidelity standard to recognize expressly authorized but unenumerated multivariable analogues":
 
 > 1. The corresponding ∗10 proposition is identifiable.
 > 2. The multivariable transformation is structurally faithful.
@@ -204,7 +204,7 @@ Status, three things kept apart:
 
 - **Decided** on 29 December 2026 by the project's coordinator, another Claude, under the authority that Jack delegated that day for the open decisions.
 - **Codex concurs**, in its reviews of the same day. That is a reviewer's opinion and does not adopt the rule.
-- **Not adopted by Jack in his own words.** Until he does, the rule is provisional.
+- **Not adopted by Jack in Jack's own words.** Until that happens, the rule is provisional.
 
 The rule:
 
@@ -222,7 +222,7 @@ Status, three things kept apart, for pp. 257 and 272; that of p. 291 is under (3
 
 - **Decided** on 30 December 2026 by the project's coordinator, another Claude, under the authority that Jack delegated on 29 December for the open decisions.
 - **Codex advised both**, in its reviews of ∗30 (§3), ∗31 (§§4 and 7), ∗32 (§§3, 4 and 8), ∗33 (§§3 and 7), ∗34 (§§1 and 4) and ∗35 (§§3, 4 and 8). It read the notices in a transcription; we read them on the page images (Michigan copy, one reader). Its advice does not adopt the rule.
-- **Not adopted by Jack in his own words.** Until he does, the rule is provisional.
+- **Not adopted by Jack in Jack's own words.** Until that happens, the rule is provisional.
 
 **(1) P. 257 (N22) is in force from ∗32·14 on, for ∗20·57 and nothing else.** After ∗32·133 PM say: "The use of ∗20·57 will in general be tacit. It happens constantly that we have propositions such as ∗32·13, in which a descriptive expression is shown to be identical with a class. In such cases, whenever the properties of the class are asserted of the descriptive expression, ∗20·57 is relevant."
 
@@ -305,7 +305,7 @@ PM name the numbers for relations only. Those for classes are ours, as the like 
 
 **(3) P. 291 (N25) is in force from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else.** After ∗36·13 PM say: "The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again." (Read on the page image, Michigan copy.)
 
-- **Status:** decided on 30 December 2026 by the coordinator, under the same authority. **Codex has reviewed it** (review of ∗36, §3): the three limits are right, the notice ends with ∗36, and the nine EXACT uses are accepted by number. That is a reviewer's judgment, on the transcription. Jack has not adopted the notice in his own words, so it is provisional.
+- **Status:** decided on 30 December 2026 by the coordinator, under the same authority. **Codex has reviewed it** (review of ∗36, §3): the three limits are right, the notice ends with ∗36, and the nine EXACT uses are accepted by number. That is a reviewer's judgment, on the transcription. Jack has not adopted the notice in Jack's own words, so it is provisional.
 - **What may be left out:** the reference to ∗36·11, P⥏α = α↿P↾α, where a proposition of ∗35 is put into the notation of ∗36. The step then falls under T4.
 - **Not before ∗36·2, and not after ∗36.** PM say "the following propositions", and they print the reference again in later numbers. ∗36·13 cites it.
 - **It lets go a reference and nothing else.** The propositions of ∗35 have to be cited. Any further need, as ∗21·43, ∗21·57, an exchange or a change of scope, is judged without it.
@@ -323,7 +323,7 @@ PM name the numbers for relations only. Those for classes are ours, as the like 
 
 ### 4.9 The remark of p. 308 on ∗32·12 and ∗32·121 (provisional)
 
-Decided on 30 December 2026 by the project's coordinator, under the authority that Jack delegated on 29 December. **Codex has not reviewed it,** and Jack has not adopted it in his own words.
+Decided on 30 December 2026 by the project's coordinator, under the authority that Jack delegated on 29 December. Codex reviewed it later that day, with ∗37, and accepts it in substance. It stays provisional, and Jack has not adopted it in Jack's own words.
 
 Just before ∗37·7 PM say (read on the page image, Michigan copy): "It will be observed that the hypothesis E!! R⃗“β or E!! R⃖“β is always verified, in virtue of ∗32·12·121. Hence the following applications of ∗37·6 ff.:"
 
@@ -354,7 +354,7 @@ It is not a "discharged" citation: that needs one formula on both sides. `DEFINI
 
 ### 5.2 Conversion by a definition, and the assertion of the equality (provisional)
 
-Decided on 30 December 2026 by the project's coordinator, under the authority that Jack delegated on 29 December, on Codex's advice (review of ∗36, §§4 and 5). Not adopted by Jack in his own words. It says how far T2 goes, and changes no class.
+Decided on 30 December 2026 by the project's coordinator, under the authority that Jack delegated on 29 December, on Codex's advice (review of ∗36, §§4 and 5). Not adopted by Jack in Jack's own words. It says how far T2 goes, and changes no class.
 
 PM say on p. 102 (read on the page image, Michigan copy): "when two different sets of symbols express the same proposition in virtue of a definition, say ∗1·01, and one of these, which we will call (1), has been asserted, the assertion of the other is made by writing "[(1).(∗1·01)]" before it, meaning that, in virtue of ∗1·01, the new set of symbols asserts the same proposition as was asserted in (1)."
 
@@ -407,9 +407,9 @@ From ∗33 on there are two columns more, for the dependency graph: "uncited_num
 | 2.2 | 26 December 2026 | T3.1 (§4.3), by Jack, relaying Codex. It answers the question that 2.1 had left open. The list T3-1.0 is as it was, and a class given under 2.1 stands under 2.2 |
 | 2.3 | 29 December 2026 | T5 (§4.6), by Jack, relaying Codex, on five conditions. It amends §4.5 (3) and nothing else, so a class given under 2.2 stands under 2.3 unless it turned on a missing counterpart in ∗11 |
 
-**Under 2.3, without a new version:** 29 December 2026, a correction by the authors themselves (§4.7), provisional: decided by the coordinator, Codex concurs, not adopted by Jack in his own words; and the clarification of T5 (3), that the instantiation is checked at each use (§4.6).
+**Under 2.3, without a new version:** 29 December 2026, a correction by the authors themselves (§4.7), provisional: decided by the coordinator, Codex concurs, not adopted by Jack in Jack's own words; and the clarification of T5 (3), that the instantiation is checked at each use (§4.6).
 
-30 December 2026, how the notices of pp. 257 and 272 apply (§4.8), provisional in the same way: p. 257 from ∗32·14, p. 272 from ∗34·3 and not in force yet. Later that day, after Codex's review of ∗34, p. 272 was put in force from ∗34·3, under five limits. After its review of ∗35: similar proofs, descriptions in a hypothesis, and the sixteen uses at ∗35 (§4.8 (2)); and the general warning in the errata of Volume I (§4.7). And the notice of p. 291, from ∗36·2 and inside ∗36 (§4.8 (3)). After Codex's review of ∗36: that notice is reviewed, and §5.2 says how far T2 goes, so that no class rests on it. Last, the remark of p. 308 (§4.9), which Codex has not reviewed.
+30 December 2026, how the notices of pp. 257 and 272 apply (§4.8), provisional in the same way: p. 257 from ∗32·14, p. 272 from ∗34·3 and not in force yet. Later that day, after Codex's review of ∗34, p. 272 was put in force from ∗34·3, under five limits. After its review of ∗35: similar proofs, descriptions in a hypothesis, and the sixteen uses at ∗35 (§4.8 (2)); and the general warning in the errata of Volume I (§4.7). And the notice of p. 291, from ∗36·2 and inside ∗36 (§4.8 (3)). After Codex's review of ∗36: that notice is reviewed, and §5.2 says how far T2 goes, so that no class rests on it. Last, the remark of p. 308 (§4.9), which Codex reviewed later that day with ∗37.
 
 **Decisions under 2.2, without a new version:** 26 December 2026, ∗13·16 and ∗11·55 stay substantive (§4.4).
 28 December 2026, by Jack, relaying Codex: the reach of p. 221, commutative and associative laws, transfer by analogy, ∗14·3, the readings of ∗20·53 ·54 and ∗21·53 ·54 (§4.5), and definitions by proved equivalence (§5.1).

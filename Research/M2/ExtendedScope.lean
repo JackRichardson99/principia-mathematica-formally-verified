@@ -1,5 +1,13 @@
 import Research.M2.Obstruction921
 
+/-
+Note of 30 December 2026. `xsound` below is VACUOUS: `XStepsHold G α` holds exactly when `G`
+has no model over `α` (`Defect.xstepsHold_iff`). The calculus, its derivations and the
+equivalences of single steps (`ext03_iff` to `ext06_iff`, `xatstep_iff`) stand. Sound: `XTraceS`
+(`SupS.xsoundS`, for one individual) and, in the typed interpretation, `XTrace` itself
+(`Typed.txsound`).
+-/
+
 namespace M2.SectionB.XScope
 open T F Q Scope921 M2.TwoBinder M2.Soundness M2.ExpandsSemantics M2.ExistentialImport M2.TraceSoundness
 
@@ -32,7 +40,8 @@ variable {α : Type}
 def XStepsHold (G : Ctx) (α : Type) : Prop :=
   ∀ {u w : F}, XAtStep u w → ∀ σ : Nat → Val α, Models G σ → ∀ ρ, (evalF σ u ρ ↔ evalF σ w ρ)
 
-/-- The extended derivations are sound whenever the extended steps are equivalences. -/
+/-- **Vacuous.** The extended derivations are sound whenever the extended steps are
+    equivalences. They all are only where `G` has no model (`Defect.xstepsHold_iff`). -/
 theorem xsound {G : Ctx} {u : F} (d : XTrace G u) (hs : XStepsHold G α) :
     ∀ σ : Nat → Val α, Models G σ → ∀ ρ, evalF σ u ρ := by
   induction d with

@@ -12,7 +12,10 @@ elementary. Proved here:
 * the candidate itself is derivable in `GTrace`;
 * the typed interpretation cannot separate the two calculi, because the
   candidate holds in every typed model.
-NOT proved: that `XTrace` fails to derive the candidate. That is open.
+
+CORRECTED 30 December 2026. This header used to call it open whether `XTrace` derives the
+candidate. It does: `DR_extended`, further down in this file. So the drinker proposition
+does not separate the calculi. Whether another proposition does is open.
 -/
 namespace M2.SectionB.Sep
 open T F Q Scope921 XScope GenX GenC GenP SupS G911X Obs

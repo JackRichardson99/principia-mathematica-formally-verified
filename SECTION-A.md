@@ -40,11 +40,13 @@ A comparator pass shows that each derivation proves its challenge statement. It 
 | --- | --- | ---: | ---: | ---: | ---: |
 | ∗2 | [CHAPTER-2.md](CHAPTER-2.md) | 60 | 7 | — | 0 |
 | ∗3·03 | [CHAPTER-3-PILOT.md](CHAPTER-3-PILOT.md) | — | — | — | — |
-| ∗3·1–∗3·48 | [CHAPTER-3.md](CHAPTER-3.md) | 11 | 3 | 7 | 4 |
-| ∗4 | [CHAPTER-4.md](CHAPTER-4.md) | 42 | 8 | 1 | 7 |
-| ∗5 | [CHAPTER-5.md](CHAPTER-5.md) | 11 | 9 | 5 | 13 |
+| ∗3·1–∗3·48 | [CHAPTER-3.md](CHAPTER-3.md) | 11 | 5 | 9 | 0 |
+| ∗4 | [CHAPTER-4.md](CHAPTER-4.md) | 44 | 12 | 1 | 1 |
+| ∗5 | [CHAPTER-5.md](CHAPTER-5.md) | 13 | 25 | 0 | 0 |
 
-The ∗2 report judges each local demonstration; see it for the sources it used. The pilot reconstructs the derived rule ∗3·03 and is not classified on this scale. **The ∗3–∗5 classifications compare the Lean references with the printed citation lists only. The page images were not consulted for them.** A later AI-assisted [comparison with the 1910 images](SECTION-A-COLLATION.md) covers these 121 routes and leaves the counts above as they were. Independent review is open, starting with the 24 different routes.
+The ∗2 report judges each local demonstration; see it for the sources it used. The pilot reconstructs the derived rule ∗3·03 and is not classified on this scale. **These counts are of 31 December 2026.** At the close of the proof work, on 18 December, 24 routes differed from the print (4, 7 and 13) and 13 used an equivalent form (7, 1 and 5). An AI-assisted [comparison with the 1910 images](SECTION-A-COLLATION.md) of 121 routes followed, and 67 proofs of Section A were then revised. The revisions preserve all 189 numbered statements. Of the 67, 30 change their sets of numbered dependencies. 27 of those gain citations from the corrected ledger, and none loses one that it used before. Several others make the printed line divisions or the order of the demonstration clearer, and the rest only set out the same argument more fully. Codex, another AI, read all 67 in their old and new form, from the files and without running Lean. It found none circular or weaker than before.
+
+The chapter reports, also AI-drafted, now class one route as different, ∗4·32, where an argument about implications stands in place of the cited ∗4·12. That is a count of classifications. ∗4·73, ∗5·3 and ∗5·35 are unchanged proofs that were classed anew, and more than one demonstration stays historically uncertain. At ∗5·54, for example, the proof uses ∗2·16 while the ledger keeps ∗2·03. Independent review is open for all of it.
 
 ## Source questions
 
@@ -75,7 +77,7 @@ Still open:
 
 ## What remains for M1
 
-- [ ] Independent historical review of ∗3–∗5 against the 1910 scans, starting with the 24 different routes.
+- [ ] Independent historical review of ∗2–∗5 against the 1910 scans, starting with ∗4·32 and the 67 rewritten proofs.
 - [ ] Review the ∗1 dispositions ([issue #2](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/2)).
 - [ ] Resolve the ∗2·8 citation and confirm the scope-dot readings listed above.
 - [ ] Fold the printed Errata into the errata ledger.

@@ -4,6 +4,11 @@ import Research.M2.General921X
 CL-070 · General quantifier extraction on the experimental branch, and the
 general ∗9·21 (CL-071). Experimental: relative to `XAtStep.ext03`–`ext06`.
 AI-drafted, pending review.
+
+Note of 30 December 2026. `pm921_general` is a syntactic result, under `Supply`, `Ready`
+and `Good`, and stands. `pm921_general_valid` is VACUOUS, because `XStepsHold` is
+false wherever `G` has a model. Its conclusion is proved directly, without any
+provision, as `ISound.pm921_valid`.
 -/
 namespace M2.SectionB.GenX
 open T F Q Scope921 XScope
@@ -839,7 +844,8 @@ theorem t_contraction_body : XTrace ctxO (mono921 Φc Φc) :=
 end Tests
 
 open M2.TwoBinder M2.Soundness M2.ExpandsSemantics M2.ExistentialImport M2.TraceSoundness in
-/-- Semantic validity follows from the derivation by extended soundness,
+/-- **Vacuous**; use `ISound.pm921_valid`. Semantic validity follows from the derivation by
+    extended soundness,
     given that the extended steps are equivalences (`XStepsHold`). The two are
     separate claims: derivation in `XTrace`, and truth in every model. -/
 theorem pm921_general_valid (sup : Supply G) {u v : F} (hr : Ready G (mono921 u v))

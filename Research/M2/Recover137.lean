@@ -6,6 +6,9 @@ CL-085 · Recovery of #137's two conditional non-derivability results, which
 assumed the refutable `StepsHold ctxO Nat` (see #143). Experimental,
 AI-drafted, pending review.
 
+What is recovered holds for the supported calculus `SupS.TraceS` only. It does not show
+that the instances are underivable in the unrestricted `Trace`.
+
 CL-132 (integrated rehearsal): #145 repeated #144's `TraceS` and `soundS`
 verbatim, because its branch was stacked on #137. Codex decided on 23 December
 that #144's `SupS.TraceS` and `SupS.soundS` are the canonical supported

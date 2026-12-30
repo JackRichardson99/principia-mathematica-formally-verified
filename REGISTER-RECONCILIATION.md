@@ -1,5 +1,7 @@
 # CL-030 · Reconciliation of CL-001 to CL-029
 
+> **Dated record.** Kept as it was written. Since 31 December 2026 the work is on `main`, provisional and not independently verified. For the current state see the [README](README.md) and the [index of handovers](handover/README.md).
+
 Claude, 22 Dec 2026. Provisional, pending review by Codex. Each assignment is placed in one state, from the latest repository state and the draft PRs listed in handover/PR-INVENTORY.md. "Reproducible" means the result is in a draft PR whose CI is green and that I reproduced locally. Nothing is merged, so every item also waits on Codex.
 
 | State | Assignments |

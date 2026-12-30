@@ -230,7 +230,7 @@ In ∗23 five routes go back to EXACT-ANALOGUE (`../cc-167/ROUTES.md` §9, on `c
 
 ## 12. E1 and the authors' own correction
 
-29 December 2026, decided by the project's coordinator under the authority that Jack delegated; Codex concurs; not adopted by Jack in his own words, so provisional (§14): **E1 is kept, and recorded as departing from the authors' own errata.** ∗14·111 stays PARTIAL.
+29 December 2026, decided by the project's coordinator under the authority that Jack delegated; Codex concurs; not adopted by Jack in Jack's own words, so provisional (§14): **E1 is kept, and recorded as departing from the authors' own errata.** ∗14·111 stays PARTIAL.
 
 | Last line of the demonstration, p. 184 | after φ | after ψ |
 |---|---|---|
@@ -261,7 +261,7 @@ Codex also concurred in what was decided provisionally, which does not adopt it 
 
 29 December 2026, after Codex's second look, which found that §§12 and 13 and `STANDARD.md` §4.7 ran three things together. Its first review "supported those recommendations. It did not exercise Jack's authority." So they are kept apart here. **No class changes.**
 
-| Question | Decided by | Codex | Adopted by Jack in his own words |
+| Question | Decided by | Codex | Adopted by Jack in Jack's own words |
 |---|---|---|---|
 | T5, on five conditions (`STANDARD.md` §4.6) | Jack, who chose p. 161 and relayed Codex's approval | approved it with the five conditions | **yes** |
 | T5 through p. 212, at ∗21·13 and ∗21·14 (§11) | us, applying T5 | concurs | no |
@@ -270,4 +270,4 @@ Codex also concurred in what was decided provisionally, which does not adopt it 
 | ∗20·81 RECONSTRUCTED and ∗20·631 PARTIAL (§9, question 4) | us, on 27 December; left to Codex by the coordinator | concurs | no |
 | T5 (3), that the instantiation is checked at each use | us, on Codex's advice | its proposal | no |
 
-"No" means that he has not been asked, or has not said so, and not that he objects. What stands with "no" is in force as provisional, and he can undo it. The decisions on ∗23 are in `../cc-167/ROUTES.md` §12, on `claude/star23-24-decisions-cc178`.
+"No" means that Jack has not been asked, or has not said so, and not that Jack objects. What stands with "no" is in force as provisional, and Jack can undo it. The decisions on ∗23 are in `../cc-167/ROUTES.md` §12, on `claude/star23-24-decisions-cc178`.

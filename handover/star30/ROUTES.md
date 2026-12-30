@@ -6,7 +6,7 @@
 **Status, 30 December 2026.** Codex read the records and the Lean text, and did not open the page images or run Lean. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
 
 Written as PR #229 on `claude/project-thread-sygs6p` (PR #224, commit 87b637d), which has ∗25; it is unchanged.
-The project's coordinator started ∗30 on 29 December under the authority that Jack delegated, on Codex's six conditions. Jack has not approved ∗30 in his own words.
+The project's coordinator started ∗30 on 29 December under the authority that Jack delegated, on Codex's six conditions. Jack has not approved ∗30 in Jack's own words.
 
 ## 1. Results
 

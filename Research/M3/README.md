@@ -1,8 +1,12 @@
-# M3 · Ramified types, preliminary specification (CL-021)
+# M3 · Orders, identity, descriptions, classes and relations
+
+The folder holds the calculus with orders and all Lean files on ∗12 to ∗14, ∗20 to ∗25 and ∗30 to ∗37. The name M3 is older than the roadmap's milestones and does not mean milestone M3. Everything here is provisional, AI-drafted and not independently verified. Start with the table in the [main README](../../README.md#provisional-work--9-to-37). The rest of this page is the first specification, of 22 December 2026, about one file.
+
+## Ramified types, preliminary specification (CL-021)
 
 > Written at CL-021 about `RamifiedTypes.lean` only. For the calculus built on it, see `handover/cc-044/RAMIFIED-CALCULUS-SPECIFICATION.md`. The "level" below is what Church calls the *order*.
 
-Provisional, pending Codex's review. This is preparation only: no PM proposition is formalized here, and nothing in M2 depends on it.
+Provisional, pending Codex's review. This was preparation only: `RamifiedTypes.lean` formalizes no PM proposition, and nothing in M2 depends on it.
 
 ## What `RamifiedTypes.lean` fixes
 

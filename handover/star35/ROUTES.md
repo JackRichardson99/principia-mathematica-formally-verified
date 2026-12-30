@@ -5,13 +5,13 @@
 **Status, 30 December 2026.** Codex reviewed commit c3a4752 on the records and the Lean text, and did not open the page images or run Lean. What that changed is in §9. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
 
 Written as PR #241 on `claude/project-thread-hbp7ca` (PR #239, commit f9d19cc), which has ∗34; it is unchanged.
-The project's coordinator started ∗35 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗34 (§7). Jack has not approved ∗35 in his own words.
+The project's coordinator started ∗35 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗34 (§7). Jack has not approved ∗35 in Jack's own words.
 
 ## 1. Results
 
 - **∗35 is complete: 8 definitions and 97 propositions, all proved.** 96 are proved as printed. ∗35·89 is proved as PM corrected it in 1912.
 - **Provisional local classes: 20 EXACT, 13 EXACT-ANALOGUE, 58 PARTIAL, 6 UNRESOLVED, none RECONSTRUCTED.** PM print lines at 38 propositions and references only at 24, send the reader to another proof at 29, and print nothing at 6.
-- **16 of those classes, 9 EXACT and 7 EXACT-ANALOGUE, rest on the notice of p. 272,** for the first time. Codex accepted each of them, and the coordinator adopted that provisionally; Jack has not, in his own words (§3). Without the notice there would be 11 EXACT, 6 EXACT-ANALOGUE and 74 PARTIAL.
+- **16 of those classes, 9 EXACT and 7 EXACT-ANALOGUE, rest on the notice of p. 272,** for the first time. Codex accepted each of them, and the coordinator adopted that provisionally; Jack has not, in Jack's own words (§3). Without the notice there would be 11 EXACT, 6 EXACT-ANALOGUE and 74 PARTIAL.
 - **Of the 20 EXACT, 12 inherit UNRESOLVED.** PM print nothing at ∗35·101 ·102 ·103, which say what R↾β, α↿R↾β and α↑β are, and cite them everywhere. Quote the classes only with that (§4).
 - **All 97 follow from ∗12·1 and ∗12·11, and all from comprehension by order under conditions. For 58 there is no condition on orders** (§5).
 - **No new primitive** was needed.

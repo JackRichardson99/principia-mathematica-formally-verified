@@ -1320,8 +1320,8 @@ theorem Principia.PM_4_3 (p q : Formula) :
 theorem Principia.PM_4_31 (p q : Formula) : Derives (PM_4_01 (disj p q) (disj q p)) :=
   eqv (Derives.perm p q) (Derives.perm q p)
 
-/-- Vol. I, ∗4·32, p. 123. Follow ∗4·15 and the tacit ∗4·22. Expand the printed
-    ∗4·12 step at implication level by applying ∗2·03 in both directions. -/
+/-- Vol. I, ∗4·32, p. 123. Follow ∗4·15 and the tacit ∗4·22. In place of the cited
+    ∗4·12, which is about equivalences, an implication-level argument: ∗2·03 both ways. -/
 theorem Principia.PM_4_32 (p q r : Formula) :
     Derives (PM_4_01 (PM_3_01 (PM_3_01 p q) r) (PM_3_01 p (PM_3_01 q r))) := by
   let a := imp (PM_3_01 p q) (neg r)
@@ -1983,7 +1983,8 @@ theorem Principia.PM_5_53 (p q r s : Formula) :
   etrans (esymm (PM_4_77 s (disj p q) r)) (conjCongr (esymm (PM_4_77 s p q)) (PM_4_2 _))
 
 /-- Vol. I, ∗5·54, p. 130. Transpose ∗4·73 after reversing the
-    equivalence. Absorption (∗4·44) supplies the other negated factor. -/
+    equivalence. Absorption (∗4·44) supplies the other negated factor. Transp is ∗2·16 here;
+    the ledger keeps ∗2·03, see `route554_by_2_03` in `Research/SectionA`. -/
 theorem Principia.PM_5_54 (p q : Formula) :
     Derives (disj (PM_4_01 (PM_3_01 p q) p) (PM_4_01 (PM_3_01 p q) q)) := by
   let m := PM_3_01 p q

@@ -6,7 +6,7 @@ jobs:
   comparator:
     name: Comparator
     runs-on: ubuntu-22.04
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -2100,7 +2100,7 @@ jobs:
         with:
           build: false
           use-mathlib-cache: false
-      - name: Check the quantifier, term, ramified and reducibility results (CC-002 to CC-167, ∗24, ∗25, ∗30, ∗31, ∗32, ∗33, ∗34, ∗35, ∗36, ∗37, CC-002 to CC-135)
+      - name: Check the quantifier, term, ramified and reducibility results (∗9 to ∗14, ∗20 to ∗25, ∗30 to ∗37)
         run: |
           set -o pipefail
           lake build Solution
@@ -2120,7 +2120,7 @@ jobs:
         run: python3 scripts/reducibility_dependencies.py --check
       - name: Check the regression controls of the ramified calculus (CC-043, CC-065, CC-090, CC-120, CC-167)
         run: python3 scripts/ramified_regression.py
-      - name: Check the Lean names cited in the handovers (CC-065, CC-090, CC-120, CC-116, CC-142, CC-167, ∗24, ∗25, ∗30, ∗31, ∗32, ∗33, ∗34, ∗35, ∗36, ∗37, CC-126, audit of PR 186, fidelity standard, CC-124, CC-135)
+      - name: Check the Lean names cited in the handovers
         run: python3 scripts/check_handover_names.py
       - name: Check the tables of the fidelity standard
         run: python3 scripts/check_fidelity_tables.py

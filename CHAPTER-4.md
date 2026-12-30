@@ -8,7 +8,7 @@ All 58 theorem entries of ∗4 (pp. 120–127) now have Lean derivations in the 
 
 - **Machine verification.** `bash verify.sh` passed locally on `leanprover/lean4:v4.35.0`. Lean, Nanoda and Con-Ron accepted all 153 theorem targets and six definitions, every ∗4 result reports no axioms, and both changed-conclusion controls were rejected. Consult the GitHub Actions run for this revision as the evidence of record.
 - **Statements.** Each statement is the ledger's `statement_pm` with scope dots replaced by grouping. `PM_4_01 p q` stands for p ≡ q and `PM_3_01 p q` for p.q, so the comparator checks the defined forms. The ledger's `lean_statement` column matches `Challenge.lean` for all 58.
-- **Proofs.** The initial reconstruction used the ledger and PM-MATS index. The [subsequent facsimile review](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d9d47e5f597d5d269e31acf090415df140668f0c/VOLUME-I-TRACKER.md#chapters-4-and-5-facsimile-review) compared eight priority routes on pp. 123–124 and 126–127. The revised ∗4·32 follows the transitivity note on p. 123. Its use of ∗2·03 in both directions expands the printed ∗4·12 reference at the level of implications. The table retains the original index categories for comparison. Numerical disagreement with the index alone does not establish a departure from the printed proof.
+- **Proofs.** The initial reconstruction used the ledger and PM-MATS index. The [subsequent facsimile review](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d9d47e5f597d5d269e31acf090415df140668f0c/VOLUME-I-TRACKER.md#chapters-4-and-5-facsimile-review) compared eight priority routes on pp. 123–124 and 126–127. The revised ∗4·32 follows the transitivity note on p. 123. It does not use the printed ∗4·12. It substitutes an argument about implications, ∗2·03 in both directions, for that proposition about equivalences. The table retains the original index categories for comparison. Numerical disagreement with the index alone does not establish a departure from the printed proof.
 
 ## Derived rules
 
@@ -51,7 +51,7 @@ Pages are 1910. *Lean references* include the numbered propositions behind each 
 | ∗4·25 | 123 |  | `⊢: p .≡. p∨p` | ∗1·2, ∗1·3, ∗3·03 | ∗1·2, ∗1·3 | Cited |
 | ∗4·3 | 123 |  | `⊢: p.q .≡. q.p` | ∗3·03, ∗3·22 | ∗3·22 | Cited |
 | ∗4·31 | 123 |  | `⊢: p∨q .≡. q∨p` | ∗1·4, ∗3·03 | ∗1·4 | Cited |
-| ∗4·32 | 123 |  | `⊢: (p.q).r .≡. p.(q.r)` | ∗2·03, ∗3·03, ∗3·26, ∗4·11, ∗4·15, ∗4·22 | ∗4·11, ∗4·12, ∗4·15, ∗4·22 | Reconstruction (∗4·15, tacit ∗4·22 and ∗4·11 in print order, with ∗4·12 expanded at implication level by ∗2·03 twice) |
+| ∗4·32 | 123 |  | `⊢: (p.q).r .≡. p.(q.r)` | ∗2·03, ∗3·03, ∗3·26, ∗4·11, ∗4·15, ∗4·22 | ∗4·11, ∗4·12, ∗4·15, ∗4·22 | Reconstruction (∗4·15, tacit ∗4·22 and ∗4·11 in print order, with ∗2·03 twice, an implication-level argument, in place of the cited ∗4·12) |
 | ∗4·33 | 123 |  | `⊢: (p∨q)∨r .≡. p∨(q∨r)` | ∗2·31, ∗2·32, ∗3·03 | ∗2·31, ∗2·32 | Cited |
 | ∗4·36 | 124 |  | `⊢:. p≡q .⊃: p.r .≡. q.r` | ∗3·03, ∗3·45, ∗3·47 | ∗3·45, ∗3·47 | Cited |
 | ∗4·37 | 124 |  | `⊢:. p≡q .⊃: p∨r .≡. q∨r` | ∗2·38, ∗3·03, ∗3·47 | ∗1·6, ∗3·47 | Variant (Sum in the form ∗2·38) |

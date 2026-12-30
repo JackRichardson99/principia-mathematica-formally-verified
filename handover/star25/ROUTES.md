@@ -115,7 +115,7 @@ functions f of the lowest order, or about systems outside this family.
 
 ## 6. Open questions, for Jack and Codex
 
-The class of a statement that PM correct, and the note on ∗23·45, were settled on 29 December by the project's coordinator, to whom Jack had delegated it. Codex concurs. Jack has not adopted them in his own words, so they are provisional (`handover/cc-167/ROUTES.md` §12).
+The class of a statement that PM correct, and the note on ∗23·45, were settled on 29 December by the project's coordinator, to whom Jack had delegated it. Codex concurs. Jack has not adopted them in Jack's own words, so they are provisional (`handover/cc-167/ROUTES.md` §12).
 
 1. **A second reader for pp. 241–243.** I read them once, on one copy.
 2. *Closed.* On 29 December this page asked whether the work may go on to ∗30. It was taken up afterwards, in PR #229.

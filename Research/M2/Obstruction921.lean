@@ -3,6 +3,16 @@ import Research.M2.TraceSoundness
 /-
 CL-053 · Where the ∗9·21 method of #129 breaks down.
 
+CORRECTED 30 December 2026. Two things have changed since this was written.
+* `instance_not_derivable` and `contraction_instance_not_derivable` are VACUOUS: they
+  assume `StepsHold ctxO Nat`, which is false (`ISound.stepsHold_ctxO_false`). The
+  countermodels stand. Non-derivability of the same instances is proved without that
+  assumption in `TypedModels.lean` (`Typed.instance_not_derivable_trace`,
+  `Typed.contraction_instance_not_derivable_trace`).
+* Whether `mono` is derivable in `Trace` is no longer open. It is: `TRules.mono_traced`
+  in `TraceQuantified.lean`, by a route that does not move the quantifiers of φ and ψ.
+  Only the prenex method of #129 fails here.
+
 Bodies: φx = (∃y).A(x,y), ψx = (∃y).B(x,y); target ∗9·21 (universal case),
 `mono` = (x).φx ⊃ ψx .⊃: (x).φx .⊃. (x).ψx. A and B are the names 1 and 2.
 
@@ -16,14 +26,14 @@ Four claims, kept apart:
   reachable from `mono` is NOT proved here.
 * Instantiation: y is existential and lies outside the universal y₁, so y cannot
   be instantiated by y₁ (∗9·13 would close that occurrence too). Every instance
-  with s₂ ≠ y₁ has a countermodel (`instance_invalid`), and, given #131's step
-  provision, is not derivable (`instance_not_derivable`). With y := y₁ the
+  with s₂ ≠ y₁ has a countermodel (`instance_invalid`), so it is not derivable
+  (`Typed.instance_not_derivable_trace`). With y := y₁ the
   instance is valid (`matched_instance_valid`).
 * Definitional: `P` differs from the order that one instantiation needs
   (`prenex_differs`).
 * Semantics: there is no semantic obstruction. `P` and `mono` are valid in every
-  model (`prenex_valid`, `mono_valid`). Whether `mono` is derivable in Trace is
-  open; nothing here says it is not.
+  model (`prenex_valid`, `mono_valid`). `mono` is also derivable in
+  `Trace` (`TRules.mono_traced`); nothing here says it is not.
 
 AI-drafted, pending review.
 -/namespace M2.SectionB.Obs
@@ -189,7 +199,9 @@ theorem instance_invalid {s₁ s₂ s₃ s₄ : Nat} (h₁ : 3 ≤ s₁) (h₂ :
     · apply h; exact (evalA h₃ (by omega) _).mpr (fun ⟨_, e⟩ => hy e.symm)
     · exact (evalB (by omega) h₄ _).mp h
 
-/-- Relative to the step provision of #131, no such instance is derivable. -/
+/-- **Vacuous.** Relative to the step provision of #131, no such instance is derivable. The
+    provision is false for `ctxO` (`ISound.stepsHold_ctxO_false`). The same conclusion without
+    it: `Typed.instance_not_derivable_trace`. -/
 theorem instance_not_derivable {s₁ s₂ s₃ s₄ : Nat} {m : Method}
     (h₁ : 3 ≤ s₁) (h₂ : 3 ≤ s₂) (h₃ : 3 ≤ s₃) (h₄ : 3 ≤ s₄) (hy : s₂ ≠ 12)
     (hs : StepsHold ctxO Nat) : ¬ Trace ctxO m (MI s₁ s₂ s₃ s₄) := fun d =>
@@ -312,6 +324,8 @@ theorem contraction_instance_invalid {s₁ s₂ s₃ : Nat} (h₂ : 3 ≤ s₂) 
   · exact h (.inr ((evalA h₂ (by omega) _).mpr rfl))
   · exact hw ((evalA (by omega) h₃ _).mp h)
 
+/-- **Vacuous**, for the same reason. The same conclusion without the provision:
+    `Typed.contraction_instance_not_derivable_trace`. -/
 theorem contraction_instance_not_derivable {s₁ s₂ s₃ : Nat} {m : Method}
     (h₂ : 3 ≤ s₂) (h₃ : 3 ≤ s₃) (hw : s₃ ≠ 12)
     (hs : StepsHold ctxO Nat) : ¬ Trace ctxO m (MCI s₁ s₂ s₃) := fun d =>

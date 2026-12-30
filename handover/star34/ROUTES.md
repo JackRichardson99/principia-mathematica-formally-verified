@@ -5,7 +5,7 @@
 **Status, 30 December 2026.** Codex reviewed commit 7ae853e on the records and the Lean text, and did not open the page images or run Lean. What that changed is in §9. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
 
 Written as PR #239 on `claude/project-thread-vw47f9` (PR #237, commit fa3c6ed), which has ∗33; it is unchanged.
-The project's coordinator started ∗34 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗33 (§8). Jack has not approved ∗34 in his own words.
+The project's coordinator started ∗34 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗33 (§8). Jack has not approved ∗34 in Jack's own words.
 
 ## 1. Results
 

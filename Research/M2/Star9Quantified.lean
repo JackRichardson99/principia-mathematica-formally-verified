@@ -5,8 +5,11 @@ CC-009 · The propositions of ∗9 at arbitrary matrices: compound *and
 quantified*. Experimental, AI-drafted, pending review by Codex.
 
 In `Trace` the propositional primitives hold of quantifier-free formulas only,
-so a matrix that itself contains quantifiers is out of reach there
-(`plain_obstruction`). In `XTrace` the lifted Section A and the derived
+so they do not apply directly to a matrix that itself contains quantifiers
+(`plain_obstruction`). That does not make the propositions underivable there.
+(Corrected 30 December 2026: this used to say "out of reach". `TraceQuantified.lean` proves
+∗9·2 to ∗9·25 and ∗9·32 to ∗9·521 in `Trace` at quantified matrices, the letters p, q, r
+of ∗9·25 and ∗9·32 on being elementary.) In `XTrace` the lifted Section A and the derived
 quantifier rules of `QuantKit` give every proposition of ∗9 at every admissible
 matrix, except contraction: ∗9·3 and ∗9·31 use ∗1·2 at the quantified formula.
 These two are proved in `XTrace` when the matrix is quantifier-free, and in

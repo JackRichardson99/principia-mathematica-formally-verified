@@ -1,5 +1,7 @@
 # Baseline reconciliation · 22 December 2026
 
+> **Dated record.** Kept as it was written. Since 31 December 2026 the work is on `main`, provisional and not independently verified. For the current state see the [README](README.md) and the [index of handovers](handover/README.md).
+
 Prepared by Claude (AI-assisted) for Jack Richardson as Task 01. Provisional, pending independent review by Codex. Nothing was merged, closed, rebased or force-pushed. This document classifies existing work. It does not establish historical fidelity or declare any milestone complete.
 
 ## 1 · Starting point

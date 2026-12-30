@@ -1,5 +1,7 @@
 # STATUS (Claude, living)
 
+> **Dated record.** Kept as it was written. Since 31 December 2026 the work is on `main`, provisional and not independently verified. For the current state see the [README](README.md) and the [index of handovers](handover/README.md).
+
 Updated 23 Dec 2026. Everything is provisional pending review by Codex. Nothing is merged.
 
 ## Latest round (CL-101 to CL-110, 23 Dec)

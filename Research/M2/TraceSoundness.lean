@@ -1,6 +1,13 @@
 import Research.M2.ExistentialImport
 
 /-
+CORRECTED 30 December 2026. `sound_given_steps` below is VACUOUS. Its provision `StepsHold G α`
+holds exactly when `G` has no model over `α` (`QDefect.stepsHold_iff`), so it says
+nothing about any model. This header used to say that the provision "is not vacuous".
+The local results (`atstep_iff` and what it uses) stand. Sound calculi: `TraceS`
+(`SupS.soundS`, for one individual) and, in the typed interpretation, `Trace` itself
+(`Typed.tsound`).
+
 CL-040 · Soundness of the ∗9 proof trace `SectionB.Trace` under `Soundness.evalF`.
 
 Supported fragment: every `Trace` rule (both methods), every `Expands` step, and
@@ -8,12 +15,13 @@ Supported fragment: every `Trace` rule (both methods), every `Expands` step, and
 context `G` (`Models G σ`: each declared name realizes its type).
 
 * `instantiate_iff`: opening a binder at a free name reads that name's value.
-* `sound_given_steps`: every `Trace` conclusion holds in every model of `G`,
+* `sound_given_steps` (vacuous, see above): every `Trace` conclusion holds in every model of `G`,
   provided the `AtStep` steps the derivation uses are equivalences in those
   models. ∗9·1, ∗9·11, ∗9·12 (detach), ∗9·13 (generalize), the elementary ∗1·2–∗1·6,
   ∗2·1, `fold` and `foldLeft` need no such provision. `fold` uses #124's
   `definiens_implies`, which holds with no witness.
-* `steps_can_fail`: the provision is not vacuous. Over the empty domain a root
+* `steps_can_fail`: one case in which the provision fails. It fails in every
+  context that has a model. Over the empty domain a root
   ∗9·05 step is not an equivalence in a model of `G0` (#124's `d05_empty`).
 
 * `atstep_iff`: every `AtStep` (all eight definitions, `bothUniv`, `bothExist`,
@@ -24,8 +32,8 @@ context `G` (`Models G σ`: each declared name realizes its type).
 
 What is not proved: a single theorem that tracks `ExW` through a whole
 derivation. Lean cannot define a derivation-indexed predicate on `Trace` by
-recursion, because `Trace` is a `Prop`. So the provision of `sound_given_steps`
-is discharged step by step with `atstep_iff`. AI-drafted, pending review.
+recursion, because `Trace` is a `Prop`. `atstep_iff` treats single steps only. It
+cannot discharge the provision of `sound_given_steps`, which speaks of all steps. AI-drafted, pending review.
 -/
 namespace M2.TraceSoundness
 open M2 M2.SectionB M2.TwoBinder M2.Soundness M2.ExpandsSemantics M2.ExistentialImport T F Q
@@ -58,10 +66,13 @@ theorem update_models {G : Ctx} {σ : Nat → Val α} {y : Nat} {k : Ty} {v : Va
     rw [ite_eq_right hi]
     exact m i a e
 
-/-- The provision: in every model of `G`, each `AtStep` is an equivalence. -/
+/-- The provision: in every model of `G`, each `AtStep` is an equivalence. It holds exactly
+    when `G` has no model over `α` (`QDefect.stepsHold_iff`). -/
 def StepsHold (G : Ctx) (α : Type) : Prop :=
   ∀ {u w : F}, AtStep u w → ∀ σ : Nat → Val α, Models G σ → ∀ ρ, (evalF σ u ρ ↔ evalF σ w ρ)
 
+/-- **Vacuous.** `StepsHold G α` holds exactly when `G` has no model over `α` (`QDefect.stepsHold_iff`,
+    `StepsHoldDefect.lean`). Use `SupS.soundS` or `Typed.tsound`. -/
 theorem sound_given_steps {G : Ctx} {m : Method} {u : F} (d : Trace G m u) (hs : StepsHold G α) :
     ∀ σ : Nat → Val α, Models G σ → ∀ ρ, evalF σ u ρ := by
   induction d with

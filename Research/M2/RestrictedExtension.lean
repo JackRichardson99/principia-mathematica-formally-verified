@@ -3,6 +3,11 @@ import Research.M2.GeneralExtraction
 /-
 CL-072 · A restricted extension: universal before existential.
 Experimental, AI-drafted, pending review.
+
+Note of 30 December 2026. `RTrace.toX` puts these derivations into `XTrace`. The older
+inference from there to semantic soundness by `xsound` does not hold, because `xsound`
+is vacuous (`Defect.xstepsHold_iff`). What is known of `XTrace` is `Typed.txsound`, in
+the typed interpretation over an inhabited domain.
 -/
 namespace M2.SectionB.RX
 open T F Q Scope921 XScope GenX

@@ -5,12 +5,13 @@ CL-096 · How much strength generalized ∗9·11 adds. Experimental, AI-drafted,
 pending review by Codex.
 
 Proved:
-* the inclusions among the five calculi (`TraceS ⊆ Trace ⊆ XTrace ⊆ GTrace`,
+* the inclusions among the six calculi (`TraceS ⊆ Trace ⊆ XTrace ⊆ GTrace`,
   `TraceS ⊆ XTraceS ⊆ GTraceS ⊆ GTrace`, `XTraceS ⊆ XTrace`);
 * `GTrace` is *exactly* `XTrace` plus contraction at admissible existentials:
-  the two calculi derive the same formulas (`gtrace_iff_xc`);
-* `GTrace` restricted to elementary ∗9·11 bodies is conservative over `XTrace`
-  (`plain_conservative`).
+  the two calculi derive the same formulas, given a supply of names (`gtrace_iff_xc`,
+  hypothesis `Supply`);
+* `GTrace` restricted to elementary ∗9·11 bodies, the calculus `GTraceP`, is conservative
+  over `XTrace` (`plain_conservative`). That is no statement about `GTrace` itself.
 Not proved: whether `GTrace` derives anything `XTrace` does not. By the
 equivalence, that is the question whether `XTrace` derives contraction at
 every admissible existential. Semantic soundness of either calculus would not

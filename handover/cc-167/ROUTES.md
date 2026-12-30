@@ -127,7 +127,7 @@ So the emendation of ∗22·84 ·85 is supported and still editorial, and RECONS
 
 ## 9. Decision of 29 December 2026: T5, and the five routes again
 
-The question left open in §8 was put to Jack: "Accept page 161 as authority for two-variable forms PM never state?" The answer was "Yes, page 161 is enough"; we had recommended the opposite. He then relayed Codex's approval: "The combined authority of pp. 161 and 226 permits restoration of the five affected ∗23 routes to EXACT-ANALOGUE", on five conditions.
+The question left open in §8 was put to Jack: "Accept page 161 as authority for two-variable forms PM never state?" The answer was "Yes, page 161 is enough"; we had recommended the opposite. Jack then relayed Codex's approval: "The combined authority of pp. 161 and 226 permits restoration of the five affected ∗23 routes to EXACT-ANALOGUE", on five conditions.
 They are T5, version 2.3 of the standard (`STANDARD.md` §4.6, on `claude/standard-decisions-cc172`). Each route was checked against them, and `UNNUMBERED-ANALOGUES.csv` has the finding for each.
 
 | Route | 1. Identifiable | Unnumbered analogue, in Lean | 5. Anything more drawn from it? | #211 | 28 December | Now |
@@ -150,7 +150,7 @@ They are T5, version 2.3 of the standard (`STANDARD.md` §4.6, on `claude/standa
 
 ## 10. Choices of 29 December 2026, provisional
 
-Jack asked the project's coordinator, another Claude, to settle the open decisions. These are its choices and not Jack's or Codex's own words. Codex concurs in them, and Jack has not adopted them in his own words: they stay provisional (§12). Each can be undone: "class_before" has the class that it replaces. The last item is a finding of ours.
+Jack asked the project's coordinator, another Claude, to settle the open decisions. These are its choices and not Jack's or Codex's own words. Codex concurs in them, and Jack has not adopted them in Jack's own words: they stay provisional (§12). Each can be undone: "class_before" has the class that it replaces. The last item is a finding of ours.
 
 - **∗23·81: RECONSTRUCTED → EXACT-ANALOGUE, author-corrected.** The page has "∸R ⋐ ∸S", which is false. The "Additional errata to Volume I" in Volume II (1912) say: 'p. 228, in ∗23·81, for "∸R ⋐ ∸S" read "∸S ⋐ ∸R"'. A correction by the authors does not of itself lower the class (`STANDARD.md` §4.7).
   On its other grounds the route is as ∗22·81, which is EXACT on references alone. The printed form and its refutation stay on record.
@@ -179,7 +179,7 @@ Of the 61, **33** inherit PARTIAL by the printed citations and 28 do not; with t
 
 29 December 2026, after Codex's second look. **No class or count changes.**
 
-| Question | Decided by | Codex | Adopted by Jack in his own words |
+| Question | Decided by | Codex | Adopted by Jack in Jack's own words |
 |---|---|---|---|
 | T5, and with it the five routes of §9 | Jack, who relayed Codex's approval | approved | **yes** |
 | ∗23·84 and ∗23·85 stay RECONSTRUCTED | Jack, relaying Codex, on 28 December, "pending resolution" of the print of ∗22; that they stay so now that the ∨ is confirmed, the coordinator on the 29th | its direction; concurs in the second | the first **yes**, the second no |
@@ -187,6 +187,6 @@ Of the 61, **33** inherit PARTIAL by the printed citations and 28 do not; with t
 | ∗23·45 keeps its class, though printed with ⊃ only | the same | concurs | no |
 | ∗23·74 PARTIAL | us: a finding made under the rules already in force | concurs | no |
 
-"No" means that he has not been asked, or has not said so. What stands with "no" is provisional.
+"No" means that Jack has not been asked, or has not said so. What stands with "no" is provisional.
 
 **The columns of inheritance in `ROUTE-CLASSES.csv`.** "inherits_with_omitted" follows the printed reference to the model in ∗22, and what the model cites and leaves out. "inherits_substituted_with_omitted" follows instead what takes their place in ∗23. A reading that joins the two, as the dependency graph does, has more sources: for ∗23 the class comes out the same, but ∗21·13 and ∗21·14 are added to the first column's list in 22 routes.

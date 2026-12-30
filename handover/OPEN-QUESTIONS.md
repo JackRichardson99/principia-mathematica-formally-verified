@@ -14,4 +14,4 @@
 12. Should the SectionB comments above `Trace.pm16` move to `pm13` and `pm15` (#120)?
 13. #122 shows ∗9·05–∗9·08 (as read in SectionB.lean) need an inhabited type. Should M2's semantics assume a nonempty domain, as PM's definitions seem to, or keep the explicit condition?
 14. CL-025: did Whitehead and Russell presuppose that individuals exist for ∗9·05–∗9·08? Open; needs primary sources.
-15. Jack reports three private archives on his Mac (SparkResearch, Programmes II and III). None has reached this task. They are to stay out of GitHub and Principia.
+15. Jack reports three private archives on a Mac (SparkResearch, Programmes II and III). None has reached this task. They are to stay out of GitHub and Principia.
