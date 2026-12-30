@@ -99,6 +99,10 @@
     {
       "commit": "28a7c3d4adec40dff8246cd7c647f4f56e185703",
       "what": "PR #239 on #237, ∗34, the relative product of two relations"
+    },
+    {
+      "commit": "c3a4752ea17daa6610680a21400d7e28dbe55fcf",
+      "what": "PR #241 on #239, ∗35, relations with limited domains and converse domains"
     }
   ]
 }

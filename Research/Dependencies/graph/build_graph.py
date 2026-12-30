@@ -27,7 +27,7 @@ from inherited import EVIDENCE, REVIEWED_ENDINGS, evidence, not_carried, page as
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32, 33, 34]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32, 33, 34, 35]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -459,13 +459,13 @@ class Entries:
                     self.add(n, "M3." + t, "definition", "Research.M3")
 
     def own_proofs(self, root):
-        """∗30 (PR #229), ∗31 (PR #232), ∗32 (PR #234), ∗33 (PR #237) and ∗34 (PR #239). PM print a demonstration or references for each proposition, so there is no model. The proofs come with the audits."""
+        """∗30 (PR #229), ∗31 (PR #232), ∗32 (PR #234), ∗33 (PR #237), ∗34 (PR #239) and ∗35 (PR #241). PM print a demonstration or references for each proposition, so there is no model. The proofs come with the audits."""
         for d in OWN_PROOFS:
             for r in table(root, d + "/STATEMENT-FIDELITY.csv"):
                 n = num(r["number"])
                 self.entry(n, r["kind"], r["page"])
                 if r["kind"] == "definition":
-                    for t in r["lean"].split():
+                    for t in r["lean"].split() if r["lean"].split(":")[0] != "none" else ():       # "none": a definition that only settles brackets, as ∗35·05
                         self.add(n, "M3." + t, "definition", "Research.M3")
 
     def star24(self, root):
@@ -643,11 +643,11 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35"]
 STAR23 = "handover/cc-167"
 STAR24 = "handover/star24"
 STAR25 = "handover/star25"
-OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34"]
+OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35"]
 # Where PM print no reference at all: the page that sends the reader to another number, and its words.
 ANALOGY = {"23": ("226", "precisely analogous", "22"), "25": ("241", "precisely as in", "24")}
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
@@ -1202,7 +1202,7 @@ def build(root, raw):
     for e in edges:
         if e[0] == "reading" and e[2].startswith("∗") and not e[6].startswith(("left out", "in Lean only", "conjectured")):
             read[num(e[1])].add(num(e[2]))
-    figures = inherited_page(judged, follow, omitted, read, order, star, rows, inherits)
+    figures = inherited_page(judged, follow, omitted, read, order, star, rows, inherits, {num(r[1]) for r in notice_routes(edges, judged) if r[5] == "not reviewed yet"})
     owned, uses = defaultdict(list), defaultdict(set)      # the Lean proofs of each number, and what each uses
     for x in decls:
         if x[4] == "theorem":
@@ -1287,6 +1287,7 @@ KNOWN_DIFFERENCES = {
     **{f"33.{a}": (f"33.{b}", "") for a, b in (("111", "11"), ("112", "11"), ("121", "12"), ("122", "12"), ("131", "13"), ("132", "13"), ("151", "15"), ("152", "15"),
                                              ("61", "6"), ("62", "6"), ("182", "181"), ("21", "2"), ("251", "25"), ("252", "25"), ("261", "26"), ("264", "263"), ("271", "27"), ("41", "4"))},
     **{f"34.{a}": (f"34.{b}", "") for a, b in (("203", "202"), ("24", "23"), ("26", "25"), ("28", "27"), ("703", "702"))},      # "similar proof" and "proof as in"
+    **{f"35.{a}": (f"35.{b}", "") for a, b in (("452", "451"), ("453", "451"), ("454", "451"), ("461", "46"), ("462", "46"), ("481", "48"), ("672", "671"), ("86", "85"), ("882", "881"))},
     **{f"32.3{i}": ("32.3", "") for i in range(1, 6)}}  # the note below them, as PM corrected it: see IN_A_NOTE
 
 # Names that PM print and the list by lines of ∗24 (#218) leaves out. They are propositional and stand there under T1. No class turns on them.
@@ -1436,7 +1437,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
     out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
-            "One count for each citation of an entry through ∗34, by place in the text. \"Demonstration\" takes in second",
+            "One count for each citation of an entry through ∗35, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
             row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
     c = Counter((r[3], r[2] == "prose") for r in status)

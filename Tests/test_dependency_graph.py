@@ -677,7 +677,13 @@ class PrintedCitations(unittest.TestCase):
                 self.assertEqual(len(bg.audited_citations(Path(t), index, ["h/star32"])), wrong, (follows, full))
 
     def test_the_later_sections_are_covered(self):
-        self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34"}, set(bg.AUDITED))
+        self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35"}, set(bg.AUDITED))
+
+    def test_the_figures_without_the_uses_that_wait_for_review(self):
+        j = lambda **k: {n: {"local": c} for n, c in k.items()}
+        judged, follow = j(a="EXACT", b="EXACT", c="EXACT", d="PARTIAL", e="EXACT"), {"b": {"a"}, "c": {"d"}}
+        self.assertEqual(ih.without(judged, follow, {}, set()), (4, 1, 1))
+        self.assertEqual(ih.without(judged, follow, {"e": {"d"}}, {"a"}), (3, 2, 3))
 
     def test_an_exchange_is_forced_cited_or_a_gap(self):
         row = lambda n, d: dict(number=n, direction_in_pm=d)
@@ -792,7 +798,7 @@ class Committed(unittest.TestCase):
             if r["with_omitted_partial"] != r["combined_partial"]:
                 more.add(f["number"])
         # Outside ∗23 and ∗25 only what goes back to them can differ, and only in the sources.
-        self.assertEqual({n for n in more if n[:3] not in ("∗23", "∗25")}, {"∗31·23", "∗31·24", "∗31·5", "∗33·32", "∗33·33", "∗33·34", "∗34·73"})     # they go back to ∗23 or ∗25
+        self.assertEqual({n for n in more if n[:3] not in ("∗23", "∗25")}, {"∗31·23", "∗31·24", "∗31·5", "∗33·32", "∗33·33", "∗33·34", "∗34·73", "∗35·471"})     # they go back to ∗23 or ∗25
         for n in more:
             self.assertEqual(mine[n]["with_omitted_class"], mine[n]["combined_class"], n)
 

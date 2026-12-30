@@ -649,3 +649,100 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗34·84,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·27 ∗34·28 ∗34·8 ∗34·82,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·27 ∗34·28 ∗34·8 ∗34·82,,PARTIAL behind it
 ∗34·841,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·27 ∗34·28 ∗34·8 ∗34·82 ∗34·84,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·27 ∗34·28 ∗34·8 ∗34·82 ∗34·84,,PARTIAL behind it
 ∗34·85,EXACT,references,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·27 ∗34·28 ∗34·55 ∗34·8 ∗34·82 ∗34·83 ∗34·84 ∗34·841,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·27 ∗34·28 ∗34·55 ∗34·8 ∗34·82 ∗34·83 ∗34·84 ∗34·841,,PARTIAL behind it
+∗35·1,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·101,UNRESOLVED,nothing printed,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·102,UNRESOLVED,nothing printed,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·103,UNRESOLVED,nothing printed,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·11,EXACT,lines,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL and UNRESOLVED behind it
+∗35·12,EXACT,lines,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL and UNRESOLVED behind it
+∗35·13,EXACT,lines,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗35·14,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗35·15,PARTIAL,lines,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL and UNRESOLVED behind it
+∗35·16,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗35·17,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗35·18,PARTIAL,as in,∗20·13 ∗20·14 ∗35·15,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗35·15,,PARTIAL and UNRESOLVED behind it
+∗35·21,PARTIAL,lines,,,"UNRESOLVED behind it, and nothing PARTIAL",,,"UNRESOLVED behind it, and nothing PARTIAL"
+∗35·22,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗35·23,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗35·26,PARTIAL,lines,∗35·21,,PARTIAL and UNRESOLVED behind it,∗20·14 ∗21·13 ∗21·14 ∗35·21,,PARTIAL and UNRESOLVED behind it
+∗35·31,EXACT,lines,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL and UNRESOLVED behind it
+∗35·32,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL and UNRESOLVED behind it
+∗35·33,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL and UNRESOLVED behind it
+∗35·34,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL and UNRESOLVED behind it
+∗35·35,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,,PARTIAL behind it
+∗35·351,PARTIAL,as in,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·35,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·35,,PARTIAL behind it
+∗35·352,PARTIAL,as in,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·35,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·35,,PARTIAL behind it
+∗35·354,EXACT,lines,,,"UNRESOLVED behind it, and nothing PARTIAL",∗20·14 ∗21·13 ∗21·14,,PARTIAL and UNRESOLVED behind it
+∗35·41,PARTIAL,references,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗35·412,PARTIAL,references,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it
+∗35·413,PARTIAL,references,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it
+∗35·42,PARTIAL,references,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗35·421,PARTIAL,references,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it
+∗35·422,PARTIAL,references,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it
+∗35·43,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·431,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·432,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·44,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·441,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·442,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·451,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,,PARTIAL behind it
+∗35·452,PARTIAL,as in,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451,,PARTIAL behind it
+∗35·453,PARTIAL,as in,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451,,PARTIAL behind it
+∗35·454,PARTIAL,as in,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451,,PARTIAL behind it
+∗35·46,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·461,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·462,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·471,EXACT,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131,,PARTIAL behind it
+∗35·472,UNRESOLVED,nothing printed,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·473,UNRESOLVED,nothing printed,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·474,UNRESOLVED,nothing printed,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·48,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,,PARTIAL behind it
+∗35·481,PARTIAL,as in,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·48,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·48,,PARTIAL behind it
+∗35·51,PARTIAL,lines,∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131,,PARTIAL and UNRESOLVED behind it
+∗35·52,PARTIAL,as in,∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗35·51,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗35·51,,PARTIAL and UNRESOLVED behind it
+∗35·53,PARTIAL,as in,∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗35·51,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗35·51,,PARTIAL and UNRESOLVED behind it
+∗35·61,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13,,PARTIAL behind it
+∗35·62,PARTIAL,references,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·61,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·61,,PARTIAL behind it
+∗35·63,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451 ∗35·61,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451 ∗35·61,,PARTIAL behind it
+∗35·64,PARTIAL,as in,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·61,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·61,,PARTIAL behind it
+∗35·641,PARTIAL,references,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·61,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·61,,PARTIAL behind it
+∗35·642,PARTIAL,references,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·61 ∗35·64,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·61 ∗35·64,,PARTIAL behind it
+∗35·643,PARTIAL,references,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·42 ∗35·61 ∗35·641,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·42 ∗35·61 ∗35·641,,PARTIAL behind it
+∗35·644,PARTIAL,references,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·421 ∗35·61 ∗35·64 ∗35·642,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·421 ∗35·61 ∗35·64 ∗35·642,,PARTIAL and UNRESOLVED behind it
+∗35·65,PARTIAL,references,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·61 ∗35·64,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·61 ∗35·64,,PARTIAL behind it
+∗35·66,PARTIAL,as in,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451 ∗35·61 ∗35·63,,PARTIAL behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451 ∗35·61 ∗35·63,,PARTIAL behind it
+∗35·671,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13,,PARTIAL and UNRESOLVED behind it
+∗35·672,PARTIAL,as in,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·671,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·671,,PARTIAL and UNRESOLVED behind it
+∗35·68,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗22·49 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·53 ∗34·531 ∗35·21 ∗35·61 ∗35·64,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗22·49 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·53 ∗34·531 ∗35·21 ∗35·61 ∗35·64,,PARTIAL and UNRESOLVED behind it
+∗35·7,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·43 ∗35·61 ∗35·64,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·43 ∗35·61 ∗35·64,,PARTIAL and UNRESOLVED behind it
+∗35·71,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·43 ∗33·45 ∗35·61 ∗35·64 ∗35·7,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·43 ∗33·45 ∗35·61 ∗35·64 ∗35·7,,PARTIAL and UNRESOLVED behind it
+∗35·75,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·21 ∗35·61 ∗35·64,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·21 ∗35·61 ∗35·64,,PARTIAL and UNRESOLVED behind it
+∗35·76,PARTIAL,lines,,,"UNRESOLVED behind it, and nothing PARTIAL",,,"UNRESOLVED behind it, and nothing PARTIAL"
+∗35·81,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗35·812,EXACT,references,,,"UNRESOLVED behind it, and nothing PARTIAL",,,"UNRESOLVED behind it, and nothing PARTIAL"
+∗35·82,EXACT,lines,,,"UNRESOLVED behind it, and nothing PARTIAL",∗20·14 ∗21·13 ∗21·14,,PARTIAL and UNRESOLVED behind it
+∗35·822,EXACT,lines,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL and UNRESOLVED behind it
+∗35·83,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,,PARTIAL and UNRESOLVED behind it
+∗35·831,EXACT,lines,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL and UNRESOLVED behind it
+∗35·832,PARTIAL,references,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL and UNRESOLVED behind it
+∗35·834,PARTIAL,lines,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL and UNRESOLVED behind it
+∗35·84,PARTIAL,references,∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131,,PARTIAL and UNRESOLVED behind it
+∗35·85,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13,,PARTIAL and UNRESOLVED behind it
+∗35·86,PARTIAL,as in,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·85,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·85,,PARTIAL and UNRESOLVED behind it
+∗35·87,EXACT,lines,,,"UNRESOLVED behind it, and nothing PARTIAL",,,"UNRESOLVED behind it, and nothing PARTIAL"
+∗35·88,EXACT,references,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it,∗20·13 ∗20·14,,PARTIAL and UNRESOLVED behind it
+∗35·881,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,,PARTIAL and UNRESOLVED behind it
+∗35·882,PARTIAL,as in,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·881,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·881,,PARTIAL and UNRESOLVED behind it
+∗35·89,PARTIAL,lines,,,"UNRESOLVED behind it, and nothing PARTIAL",,,"UNRESOLVED behind it, and nothing PARTIAL"
+∗35·891,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗34·31 ∗35·89,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗34·31 ∗35·89,,PARTIAL and UNRESOLVED behind it
+∗35·892,EXACT,references,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗34·31 ∗35·89 ∗35·891,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗34·31 ∗35·89 ∗35·891,,PARTIAL and UNRESOLVED behind it
+∗35·895,PARTIAL,references,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗22·49 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·53 ∗34·531 ∗35·21 ∗35·61 ∗35·64 ∗35·68,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗22·49 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·53 ∗34·531 ∗35·21 ∗35·61 ∗35·64 ∗35·68,,PARTIAL and UNRESOLVED behind it
+∗35·9,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86,,PARTIAL and UNRESOLVED behind it
+∗35·91,EXACT,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·352,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·352,,PARTIAL and UNRESOLVED behind it
+∗35·92,PARTIAL,references,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·241 ∗33·29 ∗33·352 ∗35·85 ∗35·86 ∗35·9,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·241 ∗33·29 ∗33·352 ∗35·85 ∗35·86 ∗35·9,,PARTIAL and UNRESOLVED behind it
+∗35·93,PARTIAL,lines,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9,,PARTIAL and UNRESOLVED behind it
+∗35·931,PARTIAL,as in,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93,,PARTIAL and UNRESOLVED behind it
+∗35·932,PARTIAL,as in,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93,,PARTIAL and UNRESOLVED behind it
+∗35·94,PARTIAL,references,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93,,PARTIAL and UNRESOLVED behind it
+∗35·941,PARTIAL,references,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93 ∗35·931,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93 ∗35·931,,PARTIAL and UNRESOLVED behind it
+∗35·942,PARTIAL,references,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93 ∗35·932,,PARTIAL and UNRESOLVED behind it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93 ∗35·932,,PARTIAL and UNRESOLVED behind it

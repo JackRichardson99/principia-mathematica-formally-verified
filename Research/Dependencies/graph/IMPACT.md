@@ -8,159 +8,187 @@ RECONSTRUCTED or UNRESOLVED, and an unaudited number behind it stays unaudited.
 
 Two readings are kept apart. *Printed*: the citations that PM print. *Combined*: also the references that PM say they leave out, from ∗22·52 on. For a route of ∗23 or ∗25 that follows the printed model and the relation proof at once, and so names more sources than the audits do; it is not the inherited class of the route. `INHERITED-FIGURES.md` defines the readings. For EXACT routes, which are all that the tables below count unless they say otherwise, it is the same as `with_omitted`.
 
-## The 213 PARTIAL routes, ranked
+## The 271 PARTIAL routes, ranked
 
 "Behind" counts the routes that go back to it; these counts overlap. "Freed alone": by this one repair. "Share": each EXACT route that goes back to PARTIAL is one point, divided equally among the
 PARTIAL routes behind it. So the shares do not overlap, and add up to the number of these routes. The ranking goes by the share.
 
 |  | Route | Why it is PARTIAL | Behind EXACT | … on lines | … on references | Behind any route | Freed alone, EXACT | … any | Share | Combined: behind EXACT | freed alone | share |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | ∗20·14 | not cited: ∗11·55 ∗13·16 | 132 | 60 | 72 | 402 | 0 | 1 | 51.71 | 155 | 0 | 62.65 |
-| 2 | ∗20·13 | not cited: ∗11·55 ∗13·16 | 108 | 56 | 52 | 347 | 0 | 0 | 44.65 | 131 | 0 | 55.58 |
-| 3 | ∗14·202 | not cited: ∗13·16 | 41 | 19 | 22 | 176 | 18 | 27 | 22.04 | 41 | 18 | 21.97 |
-| 4 | ∗21·13 | not cited: ∗11·55 ∗13·16 | 26 | 4 | 22 | 83 | 0 | 0 | 7.31 | 28 | 0 | 7.81 |
-| 5 | ∗21·14 | not cited: ∗11·55 ∗13·16 | 26 | 4 | 22 | 83 | 0 | 0 | 7.31 | 28 | 0 | 7.81 |
+| 1 | ∗20·14 | not cited: ∗11·55 ∗13·16 | 142 | 68 | 74 | 472 | 0 | 1 | 55.47 | 168 | 0 | 65.89 |
+| 2 | ∗20·13 | not cited: ∗11·55 ∗13·16 | 118 | 64 | 54 | 413 | 0 | 0 | 48.41 | 141 | 0 | 57.82 |
+| 3 | ∗14·202 | not cited: ∗13·16 | 44 | 21 | 23 | 223 | 18 | 27 | 22.30 | 44 | 18 | 22.21 |
+| 4 | ∗21·13 | not cited: ∗11·55 ∗13·16 | 27 | 4 | 23 | 98 | 0 | 0 | 7.38 | 39 | 0 | 10.47 |
+| 5 | ∗21·14 | not cited: ∗11·55 ∗13·16 | 27 | 4 | 23 | 98 | 0 | 0 | 7.38 | 39 | 0 | 10.47 |
 | 6 | ∗14·111 | not cited: ∗11·23; E1 | 4 | 1 | 3 | 8 | 3 | 6 | 3.17 | 4 | 3 | 3.17 |
-| 7 | ∗20·59 | not cited: ∗11·23, twice | 16 | 9 | 7 | 106 | 0 | 0 | 2.22 | 16 | 0 | 2.16 |
+| 7 | ∗20·59 | not cited: ∗11·23, twice | 19 | 11 | 8 | 149 | 0 | 0 | 2.48 | 19 | 0 | 2.40 |
 | 8 | ∗22·43 | not cited: ∗22·33 | 3 | 2 | 1 | 7 | 1 | 3 | 1.67 | 3 | 1 | 1.67 |
 | 9 | ∗22·48 | not cited: ∗22·33; ∗10·413 | 6 | 4 | 2 | 27 | 0 | 1 | 1.64 | 6 | 0 | 1.64 |
-| 10 | ∗31·1 | not cited: a change of scope by ∗12·11 | 4 | 2 | 2 | 22 | 1 | 1 | 1.50 | 4 | 1 | 1.50 |
+| 10 | ∗31·1 | not cited: a change of scope by ∗12·11 | 4 | 2 | 2 | 26 | 1 | 1 | 1.50 | 4 | 1 | 1.50 |
 | 11 | ∗20·4 | not cited: ∗11·23 | 4 | 0 | 4 | 7 | 0 | 0 | 1.33 | 4 | 0 | 1.33 |
-| 12 | ∗20·57 | not cited: ∗20·21; ∗20·25 for ∗13·183; a change of scope by ∗12·1 | 10 | 7 | 3 | 78 | 0 | 0 | 1.01 | 14 | 0 | 1.49 |
-| 13 | ∗33·1 | not cited: a change of scope by ∗12·11 | 10 | 7 | 3 | 90 | 0 | 2 | 1.01 | 10 | 0 | 1.01 |
-| 14 | ∗33·11 | not cited: a change of scope by ∗12·1 | 10 | 7 | 3 | 86 | 0 | 0 | 1.01 | 10 | 0 | 1.01 |
-| 15 | ∗33·13 | not cited: ∗20·59, to turn the cited identity round | 10 | 7 | 3 | 75 | 0 | 0 | 1.01 | 10 | 0 | 1.01 |
+| 12 | ∗20·57 | not cited: ∗20·21; ∗20·25 for ∗13·183; a change of scope by ∗12·1 | 13 | 9 | 4 | 121 | 0 | 0 | 1.28 | 17 | 0 | 1.73 |
+| 13 | ∗33·1 | not cited: a change of scope by ∗12·11 | 13 | 9 | 4 | 133 | 0 | 2 | 1.28 | 13 | 0 | 1.26 |
+| 14 | ∗33·11 | not cited: a change of scope by ∗12·1 | 13 | 9 | 4 | 129 | 0 | 0 | 1.28 | 13 | 0 | 1.26 |
+| 15 | ∗33·13 | not cited: ∗20·59, to turn the cited identity round | 13 | 9 | 4 | 118 | 0 | 0 | 1.28 | 13 | 0 | 1.26 |
 | 16 | ∗32·11 | not cited: a change of scope by ∗12·1 | 6 | 3 | 3 | 20 | 0 | 0 | 0.97 | 6 | 0 | 0.91 |
 | 17 | ∗32·111 | not cited: a change of scope by ∗12·1 | 6 | 3 | 3 | 23 | 0 | 0 | 0.86 | 6 | 0 | 0.81 |
-| 18 | ∗20·19 | not cited: ∗11·54 | 2 | 0 | 2 | 3 | 0 | 0 | 0.67 | 2 | 0 | 0.67 |
-| 19 | ∗24·24 | not cited: ∗22·57 | 3 | 0 | 3 | 22 | 0 | 0 | 0.64 | 3 | 0 | 0.64 |
-| 20 | ∗14·241 | not cited: ∗13·16 | 2 | 0 | 2 | 15 | 0 | 0 | 0.64 | 2 | 0 | 0.64 |
-| 21 | ∗32·18 | not cited: ∗20·59, to turn the cited identity round | 5 | 3 | 2 | 10 | 0 | 0 | 0.64 | 5 | 0 | 0.58 |
-| 22 | ∗32·181 | not cited: ∗20·59, to turn the cited identity round | 5 | 3 | 2 | 18 | 0 | 0 | 0.52 | 5 | 0 | 0.48 |
-| 23 | ∗14·32 | not cited: ∗14·21 (twice) | 1 | 0 | 1 | 1 | 0 | 0 | 0.50 | 1 | 0 | 0.50 |
-| 24 | ∗33·131 | as in ∗33·13: ∗20·59 | 5 | 3 | 2 | 52 | 0 | 0 | 0.45 | 5 | 0 | 0.45 |
-| 25 | ∗22·55 | not cited: change of scope, by ∗12·1 | 2 | 1 | 1 | 9 | 0 | 0 | 0.42 | 2 | 0 | 0.42 |
-| 26 | ∗24·23 | not cited: ∗22·51 | 1 | 0 | 1 | 7 | 0 | 0 | 0.33 | 1 | 0 | 0.33 |
-| 27 | ∗22·94 | not cited: ∗20·17, for the printed ∗10·1; change of scope, by ∗12·1 | 1 | 1 | 0 | 3 | 0 | 0 | 0.33 | 1 | 0 | 0.33 |
-| 28 | ∗24·45 | not cited: ∗22·51 | 1 | 1 | 0 | 3 | 0 | 0 | 0.33 | 1 | 0 | 0.33 |
-| 29 | ∗33·132 | as in ∗33·13: ∗20·59 | 3 | 1 | 2 | 32 | 0 | 0 | 0.29 | 3 | 0 | 0.29 |
-| 30 | ∗31·12 | not cited: a change of scope by ∗12·11 | 2 | 1 | 1 | 19 | 0 | 0 | 0.25 | 2 | 0 | 0.25 |
-| 31 | ∗31·131 | not cited: ∗21·57, for a description put where the cited proposition has a relation | 2 | 1 | 1 | 16 | 0 | 0 | 0.25 | 2 | 0 | 0.25 |
-| 32 | ∗22·49 | not cited: ∗22·33; ∗10·413 | 1 | 1 | 0 | 4 | 0 | 1 | 0.25 | 1 | 0 | 0.25 |
+| 18 | ∗33·131 | as in ∗33·13: ∗20·59 | 8 | 5 | 3 | 87 | 0 | 0 | 0.71 | 8 | 0 | 0.69 |
+| 19 | ∗20·19 | not cited: ∗11·54 | 2 | 0 | 2 | 3 | 0 | 0 | 0.67 | 2 | 0 | 0.67 |
+| 20 | ∗24·24 | not cited: ∗22·57 | 3 | 0 | 3 | 22 | 0 | 0 | 0.64 | 3 | 0 | 0.64 |
+| 21 | ∗14·241 | not cited: ∗13·16 | 2 | 0 | 2 | 15 | 0 | 0 | 0.64 | 2 | 0 | 0.64 |
+| 22 | ∗32·18 | not cited: ∗20·59, to turn the cited identity round | 5 | 3 | 2 | 10 | 0 | 0 | 0.64 | 5 | 0 | 0.58 |
+| 23 | ∗32·181 | not cited: ∗20·59, to turn the cited identity round | 5 | 3 | 2 | 18 | 0 | 0 | 0.52 | 5 | 0 | 0.48 |
+| 24 | ∗14·32 | not cited: ∗14·21 (twice) | 1 | 0 | 1 | 1 | 0 | 0 | 0.50 | 1 | 0 | 0.50 |
+| 25 | ∗33·132 | as in ∗33·13: ∗20·59 | 5 | 2 | 3 | 48 | 0 | 0 | 0.44 | 5 | 0 | 0.44 |
+| 26 | ∗22·55 | not cited: change of scope, by ∗12·1 | 2 | 1 | 1 | 9 | 0 | 0 | 0.42 | 2 | 0 | 0.42 |
+| 27 | ∗24·23 | not cited: ∗22·51 | 1 | 0 | 1 | 7 | 0 | 0 | 0.33 | 1 | 0 | 0.33 |
+| 28 | ∗22·94 | not cited: ∗20·17, for the printed ∗10·1; change of scope, by ∗12·1 | 1 | 1 | 0 | 3 | 0 | 0 | 0.33 | 1 | 0 | 0.33 |
+| 29 | ∗24·45 | not cited: ∗22·51 | 1 | 1 | 0 | 3 | 0 | 0 | 0.33 | 1 | 0 | 0.33 |
+| 30 | ∗31·12 | not cited: a change of scope by ∗12·11 | 2 | 1 | 1 | 23 | 0 | 0 | 0.25 | 2 | 0 | 0.25 |
+| 31 | ∗31·131 | not cited: ∗21·57, for a description put where the cited proposition has a relation | 2 | 1 | 1 | 20 | 0 | 0 | 0.25 | 2 | 0 | 0.25 |
+| 32 | ∗22·49 | not cited: ∗22·33; ∗10·413 | 1 | 1 | 0 | 6 | 0 | 1 | 0.25 | 1 | 0 | 0.25 |
 | 33 | ∗21·19 | not cited: ∗12·11; ∗11·54 | 1 | 0 | 1 | 1 | 0 | 0 | 0.25 | 1 | 0 | 0.25 |
 | 34 | ∗21·4 | not cited: ∗11·23 | 1 | 0 | 1 | 1 | 0 | 0 | 0.25 | 1 | 0 | 0.25 |
 | 35 | ∗20·25 | not cited: a change of scope by ∗12·1 | 1 | 0 | 1 | 5 | 0 | 0 | 0.20 | 1 | 0 | 0.20 |
-| 36 | ∗24·48 | not cited: ∗22·51 ∗22·57 | 1 | 0 | 1 | 5 | 0 | 0 | 0.17 | 1 | 0 | 0.17 |
-| 37 | ∗30·501 | not cited: a change of the scope of Qʻz, by ∗14·242 | 1 | 1 | 0 | 4 | 0 | 0 | 0.17 | 1 | 0 | 0.17 |
-| 38 | ∗30·51 | not cited: ∗13·16 ∗10·35 | 1 | 1 | 0 | 3 | 0 | 0 | 0.17 | 1 | 0 | 0.17 |
-| 39 | ∗14·145 | not cited: ∗13·16 | 1 | 1 | 0 | 2 | 0 | 0 | 0.17 | 1 | 0 | 0.17 |
-| 40 | ∗30·52 | not cited: ∗14·13 | 1 | 1 | 0 | 2 | 0 | 0 | 0.17 | 1 | 0 | 0.17 |
-| 41 | ∗14·142 | not cited: ∗13·16 | 1 | 0 | 1 | 5 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
-| 42 | ∗24·35 | not cited: ∗22·51 | 1 | 0 | 1 | 5 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
-| 43 | ∗30·41 | not cited: ∗14·131 | 1 | 0 | 1 | 4 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
-| 44 | ∗24·431 | not cited: ∗22·51 ∗22·7 | 1 | 0 | 1 | 3 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
-| 45 | ∗24·432 | not cited: ∗22·51 ∗22·52 ∗22·7 ∗22·57 | 1 | 0 | 1 | 3 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
-| 46 | ∗31·33 | not cited: ∗21·57, for a description put where the cited proposition has a relation | 1 | 0 | 1 | 4 | 0 | 0 | 0.11 | 1 | 0 | 0.11 |
-| 47 | ∗31·51 | not cited: ∗21·57, for a description put where the cited proposition has a relation; ∗21·18; ∗21·17, by ∗12·11, at P̆ | 1 | 0 | 1 | 1 | 0 | 0 | 0.11 | 1 | 0 | 0.11 |
-| 48 | ∗33·16 | not cited: ∗20·57, for CʻR, no identity with a class being cited; author-corrected (1912, p. 263): ∗22·34 for the printed ∗20·34 | 1 | 0 | 1 | 22 | 0 | 0 | 0.08 | 1 | 0 | 0.08 |
+| 36 | ∗33·16 | not cited: ∗20·57, for CʻR, no identity with a class being cited; author-corrected (1912, p. 263): ∗22·34 for the printed ∗20·34 | 2 | 1 | 1 | 24 | 0 | 0 | 0.17 | 2 | 0 | 0.17 |
+| 37 | ∗24·48 | not cited: ∗22·51 ∗22·57 | 1 | 0 | 1 | 5 | 0 | 0 | 0.17 | 1 | 0 | 0.17 |
+| 38 | ∗30·501 | not cited: a change of the scope of Qʻz, by ∗14·242 | 1 | 1 | 0 | 4 | 0 | 0 | 0.17 | 1 | 0 | 0.17 |
+| 39 | ∗30·51 | not cited: ∗13·16 ∗10·35 | 1 | 1 | 0 | 3 | 0 | 0 | 0.17 | 1 | 0 | 0.17 |
+| 40 | ∗14·145 | not cited: ∗13·16 | 1 | 1 | 0 | 2 | 0 | 0 | 0.17 | 1 | 0 | 0.17 |
+| 41 | ∗30·52 | not cited: ∗14·13 | 1 | 1 | 0 | 2 | 0 | 0 | 0.17 | 1 | 0 | 0.17 |
+| 42 | ∗14·142 | not cited: ∗13·16 | 1 | 0 | 1 | 5 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
+| 43 | ∗24·35 | not cited: ∗22·51 | 1 | 0 | 1 | 5 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
+| 44 | ∗30·41 | not cited: ∗14·131 | 1 | 0 | 1 | 4 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
+| 45 | ∗24·431 | not cited: ∗22·51 ∗22·7 | 1 | 0 | 1 | 3 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
+| 46 | ∗24·432 | not cited: ∗22·51 ∗22·52 ∗22·7 ∗22·57 | 1 | 0 | 1 | 3 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
+| 47 | ∗31·33 | not cited: ∗21·57, for a description put where the cited proposition has a relation | 1 | 0 | 1 | 4 | 0 | 0 | 0.11 | 1 | 0 | 0.11 |
+| 48 | ∗31·51 | not cited: ∗21·57, for a description put where the cited proposition has a relation; ∗21·18; ∗21·17, by ∗12·11, at P̆ | 1 | 0 | 1 | 1 | 0 | 0 | 0.11 | 1 | 0 | 0.11 |
 | 49 | ∗33·161 | not cited: ∗20·57, for DʻR and ᗡʻR, no identity with a class being cited | 1 | 0 | 1 | 7 | 0 | 0 | 0.08 | 1 | 0 | 0.08 |
-| 50 | ∗34·27 | not cited: ∗11·2, an exchange of (y) and (z); exchange: ∗11·2 at (y) and (z), uncited | 1 | 0 | 1 | 8 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
-| 51 | ∗34·28 | as in ∗34·27: ∗11·2, an exchange of quantifiers; exchange: ∗11·2, as at ∗34·27, uncited | 1 | 0 | 1 | 7 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
-| 52 | ∗34·8 | not cited: ∗21·43, in line (3) | 1 | 0 | 1 | 5 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
-| 53 | ∗34·82 | not cited: ∗21·43, in line (2) | 1 | 0 | 1 | 3 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
-| 54 | ∗34·55 | not cited: ∗11·2, an exchange of (y) and (z); exchange: ∗11·2 at (y) and (z), uncited | 1 | 0 | 1 | 2 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
-| 55 | ∗34·84 | not cited: ∗20·57, for R⃖ʻx and R⃖ʻy at ∗20·31, no identity with a class being cited | 1 | 0 | 1 | 2 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
-| 56 | ∗34·83 | not cited: ∗21·43, in the first line | 1 | 0 | 1 | 1 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
-| 57 | ∗34·841 | not cited: ∗20·57, for R⃖ʻx and R⃖ʻy where their equation is turned round, no identity with a class being cited; ∗21·43, in the last line | 1 | 0 | 1 | 1 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
-| 58 | ∗32·2 | not cited: a change of scope by ∗12·11 | 0 | 0 | 0 | 12 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 59 | ∗32·21 | not cited: a change of scope by ∗12·11 | 0 | 0 | 0 | 11 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 60 | ∗21·57 | not cited: ∗21·21; ∗21·25 for ∗13·183; a change of scope by ∗12·11 | 0 | 0 | 0 | 10 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 61 | ∗33·2 | not cited: ∗20·57, for ᗡʻR and DʻR̆, no identity with a class being cited | 0 | 0 | 0 | 8 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 62 | ∗32·201 | not cited: a change of scope by ∗12·11 | 0 | 0 | 0 | 6 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 63 | ∗32·211 | not cited: a change of scope by ∗12·11 | 0 | 0 | 0 | 5 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 64 | ∗32·3 | not cited: ∗21·57, for sgʻ(R ∩̇ S) put where the cited proposition has a relation; ∗20·15, to pass to the second line; ∗20·59, to turn round the cited identities and that of the first line | 0 | 0 | 0 | 5 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 65 | ∗33·26 | not cited: ∗20·57, for Dʻ(R ⊍ S), no identity with a class being cited; author-corrected (1912, p. 265): ∗23·34 for the printed ∗21·34 | 0 | 0 | 0 | 5 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 66 | ∗33·21 | as in ∗33·2: ∗20·57 | 0 | 0 | 0 | 4 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 67 | ∗33·4 | not cited: ∗20·57, for DʻR, no identity with a class being cited | 0 | 0 | 0 | 4 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 68 | ∗34·37 | not cited: ∗20·57, for Dʻ(P / Q), ᗡʻ(P / Q), DʻP, ᗡʻQ and Cʻ(P / Q), no identity with a class being cited; our own: ∗33·16 for ∗33·161. PM do not correct it | 0 | 0 | 0 | 4 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 69 | ∗24·4 | not cited: ∗22·51 ∗22·57 | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 70 | ∗24·411 | not cited: ∗22·51 | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 71 | ∗33·123 | not cited: a change of scope by ∗12·1, if α is any class | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 72 | ∗33·41 | as in ∗33·4: ∗20·57 | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 73 | ∗33·43 | not cited: ∗30·18, to put Rʻy for x | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 74 | ∗34·25 | not cited: ∗21·43, at the end | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 75 | ∗33·27 | not cited: ∗20·57, for ᗡʻR, DʻR̆ and Dʻ(R ⊍ R̆), no identity with a class being cited | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 76 | ∗33·32 | not cited: ∗24·51; our own, in the statement: R ∩̇ S = Λ̇ for R ∩̇ S = Λ | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 77 | ∗33·6 | not cited: changes of scope by ∗12·1 at α and ∗12·11 at R, if they are any class and relation | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 78 | ∗34·2 | not cited: ∗21·57, for Cnvʻ(R / S), no identity with a relation being cited | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 79 | ∗34·26 | as in ∗34·25: ∗21·43 | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 80 | ∗34·301 | not cited: ∗24·51; ∗25·51; our own, in the statement: Λ̇ for the second Λ | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 81 | ∗34·35 | not cited: ∗20·57, for ᗡʻR and DʻP, no identity with a class being cited | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 82 | ∗20·55 | not cited: ∗20·21; a change of scope by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 83 | ∗20·631 | citations not used: ∗20·151 ∗20·01 ∗10·121 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 84 | ∗20·632 | citation not used: ∗10·122 | 0 | 0 | 0 | 1 | 0 | 1 | 0.00 | 0 | 0 | 0.00 |
-| 85 | ∗21·55 | not cited: ∗21·21; a change of scope by ∗12·11 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 86 | ∗22·32 | not cited: ∗20·3; ∗20·15 (∗20·13) | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 87 | ∗22·54 | not cited: change of scope, by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 88 | ∗22·6 | not cited: ∗20·17, for the printed ∗10·1; change of scope, by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 89 | ∗24·101 | not cited: ∗20·2 | 0 | 0 | 0 | 1 | 0 | 1 | 0.00 | 0 | 0 | 0.00 |
-| 90 | ∗24·34 | not cited: ∗22·51 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 91 | ∗24·36 | not cited: ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 92 | ∗24·37 | not cited: ∗13·16 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 93 | ∗24·401 | not cited: ∗22·51 ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 94 | ∗24·412 | not cited: ∗22·52 ∗22·51 ∗24·24 ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 95 | ∗24·47 | not cited: ∗22·51 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 96 | ∗24·481 | not cited: ∗22·51 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 97 | ∗24·49 | not cited: ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 98 | ∗24·491 | not cited: ∗22·52 ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 99 | ∗24·492 | not cited: ∗22·51 ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 100 | ∗24·493 | not cited: ∗22·8 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 101 | ∗24·494 | not cited: ∗22·51 ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 102 | ∗24·495 | not cited: ∗22·51 ∗22·52 ∗24·23 ∗24·24 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 103 | ∗25·24 | not cited: ∗23·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 104 | ∗31·14 | not cited: ∗21·57, for a description put where the cited proposition has a relation; ∗21·2 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 105 | ∗31·21 | not cited: ∗21·57, for a description put where the cited proposition has a relation | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 106 | ∗31·4 | not cited: ∗11·2 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 107 | ∗32·24 | not cited: ∗21·57, for a description put where the cited propositions have a relation; ∗20·59 for a relation (∗21 has no number for it), to turn the first identity round; ∗20·25, to pass from equal classes to equations with α; our own: y for the x of the 4th and 5th lines, which PM's errata do not mention | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 108 | ∗33·102 | as in ∗33·1: a change of scope by ∗12·11 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 109 | ∗33·181 | not cited: ∗22·57; ∗20·57, for DʻR and ᗡʻR, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 110 | ∗33·241 | not cited: ∗20·57, for DʻR, ᗡʻR and CʻR, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 111 | ∗33·261 | as in ∗33·26: ∗20·57; author-corrected, as ∗33·26 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 112 | ∗33·271 | not cited: ∗22·57; and, as in ∗33·27, ∗20·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 113 | ∗33·45 | not cited: ∗13·16, before ∗13·195 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 114 | ∗33·47 | not cited: ∗24·51; ∗20·59 and ∗20·3, to have the membership from the cited identity ∗33·41; ∗20·57, for R⃗ʻy and S⃗ʻy, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 115 | ∗34·302 | not cited: ∗22·58, ∗22·49, ∗22·51, ∗24·13 and ∗22·44, from Cʻ to ᗡʻ and Dʻ; ∗20·57, for the domains and fields there, no identity with a class being cited; our own, in the demonstration: Λ̇ for the first Λ of the second line | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 116 | ∗34·31 | not cited: ∗20·57, for ᗡʻP and DʻQ, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 117 | ∗34·351 | as in ∗34·35: ∗20·57. And ∗22·51, which the model has no need of | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 118 | ∗34·38 | not cited: ∗22·44; ∗20·57, for the domains and fields at ∗22·72 and ∗22·44, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 119 | ∗34·53 | not cited: ∗22·51; ∗20·57, for DʻR and ᗡʻR there, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 120 | ∗34·62 | not cited: ∗23·73, to put the two sums of ∗34·25 into that of ∗34·26; ∗23·7; ∗21·21 and ∗21·22, to turn an equation of relations round and to join two | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 121 | ∗34·702 | not cited: ∗22·56; ∗20·57, for DʻS, ᗡʻS̆ and Cʻ(S / S̆), no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-|  | **all** |  | 160 | 69 | 91 | 469 |  |  | 160.00 | 183 |  | 183.00 |
+| 50 | ∗33·352 | not cited: ∗20·57, for DʻR and ᗡʻR at ∗22·59, no identity with a class being cited | 1 | 1 | 0 | 2 | 0 | 0 | 0.08 | 1 | 0 | 0.08 |
+| 51 | ∗34·31 | not cited: ∗20·57, for ᗡʻP and DʻQ, no identity with a class being cited | 1 | 0 | 1 | 3 | 0 | 0 | 0.07 | 1 | 0 | 0.07 |
+| 52 | ∗35·89 | not cited: ∗25·15, for the second half; ∗21·43, for the first. The notice of p. 272 does not cover it: the last line is two implications together, and the second is no equivalence; PM's own, 1912: "α↑γ" for "β↑γ" in the statement | 1 | 0 | 1 | 2 | 0 | 0 | 0.07 | 1 | 0 | 0.07 |
+| 53 | ∗35·891 | not cited: ∗24·51, from ∼∃!α to α = Λ, before ∗35·88; ∗21·21, to turn (1) round | 1 | 0 | 1 | 1 | 0 | 0 | 0.07 | 1 | 0 | 0.07 |
+| 54 | ∗34·27 | not cited: ∗11·2, an exchange of (y) and (z); exchange: ∗11·2 at (y) and (z), uncited | 1 | 0 | 1 | 8 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
+| 55 | ∗34·28 | as in ∗34·27: ∗11·2, an exchange of quantifiers; exchange: ∗11·2, as at ∗34·27, uncited | 1 | 0 | 1 | 7 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
+| 56 | ∗34·8 | not cited: ∗21·43, in line (3) | 1 | 0 | 1 | 5 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
+| 57 | ∗34·82 | not cited: ∗21·43, in line (2) | 1 | 0 | 1 | 3 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
+| 58 | ∗34·55 | not cited: ∗11·2, an exchange of (y) and (z); exchange: ∗11·2 at (y) and (z), uncited | 1 | 0 | 1 | 2 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
+| 59 | ∗34·84 | not cited: ∗20·57, for R⃖ʻx and R⃖ʻy at ∗20·31, no identity with a class being cited | 1 | 0 | 1 | 2 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
+| 60 | ∗34·83 | not cited: ∗21·43, in the first line | 1 | 0 | 1 | 1 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
+| 61 | ∗34·841 | not cited: ∗20·57, for R⃖ʻx and R⃖ʻy where their equation is turned round, no identity with a class being cited; ∗21·43, in the last line | 1 | 0 | 1 | 1 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
+| 62 | ∗33·241 | not cited: ∗20·57, for DʻR, ᗡʻR and CʻR, no identity with a class being cited | 0 | 0 | 0 | 14 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 63 | ∗35·61 | not cited: ∗20·57, for Dʻ(α↿R), no identity with a class being cited | 0 | 0 | 0 | 14 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 64 | ∗32·2 | not cited: a change of scope by ∗12·11 | 0 | 0 | 0 | 12 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 65 | ∗32·21 | not cited: a change of scope by ∗12·11 | 0 | 0 | 0 | 11 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 66 | ∗21·57 | not cited: ∗21·21; ∗21·25 for ∗13·183; a change of scope by ∗12·11 | 0 | 0 | 0 | 10 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 67 | ∗35·85 | not cited: ∗20·57, for Dʻ(α↑β), no identity with a class being cited | 0 | 0 | 0 | 9 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 68 | ∗33·2 | not cited: ∗20·57, for ᗡʻR and DʻR̆, no identity with a class being cited | 0 | 0 | 0 | 8 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 69 | ∗33·29 | not cited: ∗20·57, for DʻΛ̇, ᗡʻΛ̇ and CʻΛ̇, no identity with a class being cited; our own, in the statement: Λ̇ for the Λ of DʻΛ and ᗡʻΛ | 0 | 0 | 0 | 8 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 70 | ∗35·64 | as in ∗35·61: ∗20·57 | 0 | 0 | 0 | 8 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 71 | ∗35·86 | as in ∗35·85: ∗20·57 | 0 | 0 | 0 | 8 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 72 | ∗35·9 | not cited: ∗33·16 and ∗22·56, for Cʻ, of which the proof says nothing; ∗25·51, from ∼∃̇!(α↑α) to α↑α = Λ̇; ∗20·22, to make the chain; ∗20·57, for Dʻ, ᗡʻ and Cʻ, no identity with a class being cited; our own, in the demonstration: ᗡʻ for the second Dʻ in line (1) | 0 | 0 | 0 | 7 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 73 | ∗32·201 | not cited: a change of scope by ∗12·11 | 0 | 0 | 0 | 6 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 74 | ∗32·211 | not cited: a change of scope by ∗12·11 | 0 | 0 | 0 | 5 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 75 | ∗32·3 | not cited: ∗21·57, for sgʻ(R ∩̇ S) put where the cited proposition has a relation; ∗20·15, to pass to the second line; ∗20·59, to turn round the cited identities and that of the first line | 0 | 0 | 0 | 5 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 76 | ∗33·26 | not cited: ∗20·57, for Dʻ(R ⊍ S), no identity with a class being cited; author-corrected (1912, p. 265): ∗23·34 for the printed ∗21·34 | 0 | 0 | 0 | 5 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 77 | ∗33·43 | not cited: ∗30·18, to put Rʻy for x | 0 | 0 | 0 | 5 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 78 | ∗35·451 | not cited: ∗21·43 at the end. The notice of p. 272 does not cover it: the last line has the sides in the other order, xRy .≡. x(α↿R)y for α↿R = R, and the hypothesis has a description | 0 | 0 | 0 | 5 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 79 | ∗35·93 | not cited: ∗20·57 and ∗20·59, to put α for Dʻ(α↑α): ∗35·9, which is cited, has the description first, and the notice of p. 257 does not cover the turning round; ∗20·22, since ∗35·9 has Dʻ(α↑α) = ᗡʻ(α↑α) = Cʻ(α↑α) = α, and what is wanted is Dʻ(α↑α) = α | 0 | 0 | 0 | 5 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 80 | ∗33·21 | as in ∗33·2: ∗20·57 | 0 | 0 | 0 | 4 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 81 | ∗33·4 | not cited: ∗20·57, for DʻR, no identity with a class being cited | 0 | 0 | 0 | 4 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 82 | ∗34·37 | not cited: ∗20·57, for Dʻ(P / Q), ᗡʻ(P / Q), DʻP, ᗡʻQ and Cʻ(P / Q), no identity with a class being cited; our own: ∗33·16 for ∗33·161. PM do not correct it | 0 | 0 | 0 | 4 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 83 | ∗35·21 | not cited: ∗21·43, from (1) and (2) to the equations. The notice of p. 272 does not cover it: the last line is "(1) . (2)" and no equivalence between the sides of an equation | 0 | 0 | 0 | 4 | 0 | 1 | 0.00 | 0 | 0 | 0.00 |
+| 84 | ∗24·4 | not cited: ∗22·51 ∗22·57 | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 85 | ∗24·411 | not cited: ∗22·51 | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 86 | ∗33·123 | not cited: a change of scope by ∗12·1, if α is any class | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 87 | ∗33·41 | as in ∗33·4: ∗20·57 | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 88 | ∗34·25 | not cited: ∗21·43, at the end | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 89 | ∗34·53 | not cited: ∗22·51; ∗20·57, for DʻR and ᗡʻR there, no identity with a class being cited | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 90 | ∗33·27 | not cited: ∗20·57, for ᗡʻR, DʻR̆ and Dʻ(R ⊍ R̆), no identity with a class being cited | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 91 | ∗33·32 | not cited: ∗24·51; our own, in the statement: R ∩̇ S = Λ̇ for R ∩̇ S = Λ | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 92 | ∗33·45 | not cited: ∗13·16, before ∗13·195 | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 93 | ∗33·6 | not cited: changes of scope by ∗12·1 at α and ∗12·11 at R, if they are any class and relation | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 94 | ∗34·2 | not cited: ∗21·57, for Cnvʻ(R / S), no identity with a relation being cited | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 95 | ∗34·26 | as in ∗34·25: ∗21·43 | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 96 | ∗34·301 | not cited: ∗24·51; ∗25·51; our own, in the statement: Λ̇ for the second Λ | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 97 | ∗34·35 | not cited: ∗20·57, for ᗡʻR and DʻP, no identity with a class being cited | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 98 | ∗34·531 | not cited: ∗24·51; ∗25·51 | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 99 | ∗35·35 | not cited: ∗21·43 at the end. The notice of p. 272 does not cover it: α ∩ DʻR has a description in it, and descriptions are refused (standard §4.8 (2)) | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 100 | ∗35·51 | not cited: ∗21·43 at the end, and ∗21·57, for the description Cnvʻ(α↿R). The notice of p. 272 covers no description | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 101 | ∗20·55 | not cited: ∗20·21; a change of scope by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 102 | ∗20·631 | citations not used: ∗20·151 ∗20·01 ∗10·121 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 103 | ∗20·632 | citation not used: ∗10·122 | 0 | 0 | 0 | 1 | 0 | 1 | 0.00 | 0 | 0 | 0.00 |
+| 104 | ∗21·55 | not cited: ∗21·21; a change of scope by ∗12·11 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 105 | ∗22·32 | not cited: ∗20·3; ∗20·15 (∗20·13) | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 106 | ∗22·54 | not cited: change of scope, by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 107 | ∗22·6 | not cited: ∗20·17, for the printed ∗10·1; change of scope, by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 108 | ∗24·101 | not cited: ∗20·2 | 0 | 0 | 0 | 1 | 0 | 1 | 0.00 | 0 | 0 | 0.00 |
+| 109 | ∗24·34 | not cited: ∗22·51 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 110 | ∗24·36 | not cited: ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 111 | ∗24·37 | not cited: ∗13·16 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 112 | ∗24·401 | not cited: ∗22·51 ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 113 | ∗24·412 | not cited: ∗22·52 ∗22·51 ∗24·24 ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 114 | ∗24·47 | not cited: ∗22·51 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 115 | ∗24·481 | not cited: ∗22·51 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 116 | ∗24·49 | not cited: ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 117 | ∗24·491 | not cited: ∗22·52 ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 118 | ∗24·492 | not cited: ∗22·51 ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 119 | ∗24·493 | not cited: ∗22·8 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 120 | ∗24·494 | not cited: ∗22·51 ∗22·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 121 | ∗24·495 | not cited: ∗22·51 ∗22·52 ∗24·23 ∗24·24 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 122 | ∗25·24 | not cited: ∗23·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 123 | ∗31·14 | not cited: ∗21·57, for a description put where the cited proposition has a relation; ∗21·2 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 124 | ∗31·21 | not cited: ∗21·57, for a description put where the cited proposition has a relation | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 125 | ∗31·4 | not cited: ∗11·2 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 126 | ∗32·24 | not cited: ∗21·57, for a description put where the cited propositions have a relation; ∗20·59 for a relation (∗21 has no number for it), to turn the first identity round; ∗20·25, to pass from equal classes to equations with α; our own: y for the x of the 4th and 5th lines, which PM's errata do not mention | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 127 | ∗33·102 | as in ∗33·1: a change of scope by ∗12·11 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 128 | ∗33·181 | not cited: ∗22·57; ∗20·57, for DʻR and ᗡʻR, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 129 | ∗33·261 | as in ∗33·26: ∗20·57; author-corrected, as ∗33·26 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 130 | ∗33·271 | not cited: ∗22·57; and, as in ∗33·27, ∗20·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 131 | ∗33·47 | not cited: ∗24·51; ∗20·59 and ∗20·3, to have the membership from the cited identity ∗33·41; ∗20·57, for R⃗ʻy and S⃗ʻy, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 132 | ∗34·302 | not cited: ∗22·58, ∗22·49, ∗22·51, ∗24·13 and ∗22·44, from Cʻ to ᗡʻ and Dʻ; ∗20·57, for the domains and fields there, no identity with a class being cited; our own, in the demonstration: Λ̇ for the first Λ of the second line | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 133 | ∗34·351 | as in ∗34·35: ∗20·57. And ∗22·51, which the model has no need of | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 134 | ∗34·38 | not cited: ∗22·44; ∗20·57, for the domains and fields at ∗22·72 and ∗22·44, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 135 | ∗34·62 | not cited: ∗23·73, to put the two sums of ∗34·25 into that of ∗34·26; ∗23·7; ∗21·21 and ∗21·22, to turn an equation of relations round and to join two | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 136 | ∗34·702 | not cited: ∗22·56; ∗20·57, for DʻS, ᗡʻS̆ and Cʻ(S / S̆), no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 137 | ∗35·15 | not cited: ∗23·51 ·52, to change the order in (α↿R) ∩̇ (R↾β) ∩̇ (α′↿S) ∩̇ (S↾β′); ∗21·22, to join the equations | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 138 | ∗35·42 | not cited: ∗21·43 at the end | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 139 | ∗35·421 | not cited: ∗21·43 at the end | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 140 | ∗35·48 | not cited: ∗21·43 at the end. The notice of p. 272 does not cover it: the hypothesis, ᗡʻP ⊂ α, has a description. The two sides have none, and the order is right; if the notice reached a description in the hypothesis alone, the route would be EXACT | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 141 | ∗35·63 | not cited: ∗30·37 or the like, that α↿R = R gives Dʻ(α↿R) = DʻR; ∗20·22, to join that to ∗35·61; ∗22·51, since ∗22·621 has DʻR ∩ α; ∗20·57, for DʻR, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 142 | ∗35·641 | not cited: ∗20·22, to join ∗35·61 to the hypothesis; ∗20·57, for Dʻ(α↿R), no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 143 | ∗35·642 | not cited: ∗20·22, to join ∗35·64 to the hypothesis; ∗20·57, for ᗡʻ(R↾α), no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 144 | ∗35·671 | not cited: ∗20·57, for Dʻ(R / S) and Dʻ(R↾DʻS), no identity with a class being cited; exchange: ∗11·23, cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 145 | ∗35·68 | not cited: ∗22·43, α ∩ β ⊂ α, for the first line, and ∗30·37 or the like, to use ∗35·21 within "Dʻ"; ∗20·57, for the domains and converse domains, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 146 | ∗35·7 | not cited: ∗20·57 and ∗20·59, to go from y ∈ ᗡʻ(R↾β) to y ∈ β ∩ ᗡʻR. PM cite the identity there, ∗35·64, but it has the description first and ∗20·57 the class: the turning round is not covered by the notice of p. 257 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 147 | ∗35·881 | not cited: ∗21·43 at the end. The notice of p. 272 does not cover it: DʻR↑β has a description in it | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 148 | ∗35·931 | as in ∗35·93: ∗20·57, ∗20·59 and ∗20·22 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 149 | ∗35·932 | as in ∗35·93: ∗20·57 and ∗20·59. ∗20·22 is not wanted, since ∗35·9 has Cʻ(α↑α) = α as its last equation | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+|  | **all** |  | 170 | 77 | 93 | 540 |  |  | 170.00 | 196 |  | 196.00 |
 
-Nothing that has a class goes back to the other 92: ∗14·14, ∗14·144, ∗20·58, ∗21·58, ∗21·631, ∗21·632, ∗23·32, ∗23·43, ∗23·48, ∗23·49, ∗23·54, ∗23·55, ∗23·6, ∗23·74, ∗23·94, ∗25·101, ∗25·23, ∗25·34, ∗25·35, ∗25·36, ∗25·37, ∗25·4, ∗25·401, ∗25·411, ∗25·412, ∗25·431, ∗25·432, ∗25·45, ∗25·47, ∗25·48, ∗25·481, ∗25·49, ∗25·491, ∗25·492, ∗25·493, ∗25·494, ∗25·495, ∗30·22, ∗30·37, ∗31·132, ∗31·15, ∗31·16, ∗31·22, ∗31·34, ∗31·41, ∗32·132, ∗32·133, ∗32·241, ∗32·25, ∗32·251, ∗32·31, ∗32·32, ∗32·33, ∗32·34, ∗32·35, ∗32·41, ∗32·42, ∗33·101, ∗33·111, ∗33·112, ∗33·124, ∗33·125, ∗33·18, ∗33·182, ∗33·22, ∗33·262, ∗33·265, ∗33·272, ∗33·28, ∗33·29, ∗33·33, ∗33·34, ∗33·352, ∗33·42, ∗33·432, ∗33·44, ∗33·46, ∗33·48, ∗33·5, ∗33·61, ∗33·62, ∗34·29, ∗34·361, ∗34·42, ∗34·531, ∗34·56, ∗34·63, ∗34·7, ∗34·701, ∗34·703, ∗34·73, ∗34·81. Repairing one of them changes that route alone.
+Nothing that has a class goes back to the other 122: ∗14·14, ∗14·144, ∗20·58, ∗21·58, ∗21·631, ∗21·632, ∗23·32, ∗23·43, ∗23·48, ∗23·49, ∗23·54, ∗23·55, ∗23·6, ∗23·74, ∗23·94, ∗25·101, ∗25·23, ∗25·34, ∗25·35, ∗25·36, ∗25·37, ∗25·4, ∗25·401, ∗25·411, ∗25·412, ∗25·431, ∗25·432, ∗25·45, ∗25·47, ∗25·48, ∗25·481, ∗25·49, ∗25·491, ∗25·492, ∗25·493, ∗25·494, ∗25·495, ∗30·22, ∗30·37, ∗31·132, ∗31·15, ∗31·16, ∗31·22, ∗31·34, ∗31·41, ∗32·132, ∗32·133, ∗32·241, ∗32·25, ∗32·251, ∗32·31, ∗32·32, ∗32·33, ∗32·34, ∗32·35, ∗32·41, ∗32·42, ∗33·101, ∗33·111, ∗33·112, ∗33·124, ∗33·125, ∗33·18, ∗33·182, ∗33·22, ∗33·262, ∗33·265, ∗33·272, ∗33·28, ∗33·33, ∗33·34, ∗33·42, ∗33·432, ∗33·44, ∗33·46, ∗33·48, ∗33·5, ∗33·61, ∗33·62, ∗34·29, ∗34·361, ∗34·42, ∗34·56, ∗34·63, ∗34·7, ∗34·701, ∗34·703, ∗34·73, ∗34·81, ∗35·18, ∗35·26, ∗35·351, ∗35·352, ∗35·41, ∗35·412, ∗35·413, ∗35·422, ∗35·452, ∗35·453, ∗35·454, ∗35·481, ∗35·52, ∗35·53, ∗35·62, ∗35·643, ∗35·644, ∗35·65, ∗35·66, ∗35·672, ∗35·71, ∗35·75, ∗35·76, ∗35·83, ∗35·832, ∗35·834, ∗35·84, ∗35·882, ∗35·895, ∗35·92, ∗35·94, ∗35·941, ∗35·942. Repairing one of them changes that route alone.
 
 ## The best repairs together
 
 For each number of repairs, the most EXACT routes that can be freed, found by an exact search. The last column but one leaves out those with an unaudited number of ∗14 or later behind them.
 
-| Printed | Repair | EXACT routes freed | … on lines | … on references | … with nothing unaudited behind | Freed among all 469 that go back to PARTIAL |
+| Printed | Repair | EXACT routes freed | … on lines | … on references | … with nothing unaudited behind | Freed among all 540 that go back to PARTIAL |
 |---|---|---|---|---|---|---|
 | 1 | ∗14·202 | 18 | 8 | 10 | 18 | 27 |
-| 2 | ∗20·13, ∗20·14 | 74 | 38 | 36 | 74 | 163 |
-| 3 | ∗14·202, ∗20·13, ∗20·14 | 92 | 46 | 46 | 92 | 190 |
-| 4 | ∗14·202, ∗20·13, ∗20·14, ∗20·4 (or one of 1 other sets) | 96 | 46 | 50 | 96 | 197 |
-| 5 | ∗14·202, ∗20·13, ∗20·14, ∗21·13, ∗21·14 | 110 | 48 | 62 | 110 | 215 |
-| 6 | ∗14·202, ∗20·13, ∗20·14, ∗20·4, ∗21·13, ∗21·14 (or one of 1 other sets) | 114 | 48 | 66 | 114 | 222 |
+| 2 | ∗20·13, ∗20·14 | 81 | 44 | 37 | 81 | 185 |
+| 3 | ∗14·202, ∗20·13, ∗20·14 | 99 | 52 | 47 | 99 | 212 |
+| 4 | ∗14·202, ∗20·13, ∗20·14, ∗20·4 (or one of 1 other sets) | 103 | 52 | 51 | 103 | 219 |
+| 5 | ∗14·202, ∗20·13, ∗20·14, ∗21·13, ∗21·14 | 117 | 54 | 63 | 117 | 237 |
+| 6 | ∗14·202, ∗20·13, ∗20·14, ∗20·4, ∗21·13, ∗21·14 (or one of 1 other sets) | 121 | 54 | 67 | 121 | 244 |
 
-| Combined | Repair | EXACT routes freed | … on lines | … on references | … with nothing unaudited behind | Freed among all 520 that go back to PARTIAL |
+| Combined | Repair | EXACT routes freed | … on lines | … on references | … with nothing unaudited behind | Freed among all 595 that go back to PARTIAL |
 |---|---|---|---|---|---|---|
 | 1 | ∗14·202 | 18 | 8 | 10 | 18 | 27 |
-| 2 | ∗20·13, ∗20·14 | 95 | 37 | 58 | 95 | 181 |
-| 3 | ∗14·202, ∗20·13, ∗20·14 | 113 | 45 | 68 | 113 | 208 |
-| 4 | ∗14·202, ∗20·13, ∗20·14, ∗20·4 (or one of 1 other sets) | 117 | 45 | 72 | 117 | 215 |
-| 5 | ∗14·202, ∗20·13, ∗20·14, ∗21·13, ∗21·14 | 133 | 48 | 85 | 133 | 266 |
-| 6 | ∗14·202, ∗20·13, ∗20·14, ∗20·4, ∗21·13, ∗21·14 (or one of 1 other sets) | 137 | 48 | 89 | 137 | 273 |
+| 2 | ∗20·13, ∗20·14 | 96 | 37 | 59 | 96 | 188 |
+| 3 | ∗14·202, ∗20·13, ∗20·14 | 114 | 45 | 69 | 114 | 215 |
+| 4 | ∗20·13, ∗20·14, ∗21·13, ∗21·14 | 124 | 49 | 75 | 124 | 264 |
+| 5 | ∗14·202, ∗20·13, ∗20·14, ∗21·13, ∗21·14 | 143 | 57 | 86 | 143 | 292 |
+| 6 | ∗14·202, ∗20·13, ∗20·14, ∗20·4, ∗21·13, ∗21·14 (or one of 1 other sets) | 147 | 57 | 90 | 147 | 299 |
 
 ## The omissions behind it
 
@@ -169,51 +197,57 @@ not a proposal: the approved standard allows none of these. The share is reckone
 
 | Not cited | PARTIAL routes that want it | … and nothing else | Behind EXACT | If it alone were allowed: EXACT freed | Share | Combined: behind EXACT | freed | share |
 |---|---|---|---|---|---|---|---|---|
-| ∗13·16 | 15 | ∗14·14 ∗14·142 ∗14·144 ∗14·145 ∗14·202 ∗14·241 ∗24·37 ∗25·37 ∗33·45 | 155 | 19 | 75.90 | 178 | 19 | 87.17 |
-| ∗11·55 | 4 | none | 132 | 0 | 55.53 | 155 | 0 | 66.80 |
-| ∗11·23 | 4 | ∗14·111 ∗20·4 ∗20·59 ∗21·4 | 25 | 3 | 7.70 | 25 | 3 | 7.47 |
-| a change of scope | 43 | ∗20·25 ∗22·54 ∗22·55 ∗23·54 ∗23·55 ∗30·22 ∗30·37 ∗30·501 ∗31·1 ∗31·12 ∗32·11 ∗32·111 ∗32·2 ∗32·201 ∗32·21 ∗32·211 ∗32·25 ∗32·251 ∗33·1 ∗33·101 ∗33·102 ∗33·11 ∗33·111 ∗33·112 ∗33·123 ∗33·124 ∗33·125 ∗33·6 ∗33·61 ∗33·62 | 25 | 1 | 5.69 | 25 | 1 | 5.46 |
+| ∗13·16 | 15 | ∗14·14 ∗14·142 ∗14·144 ∗14·145 ∗14·202 ∗14·241 ∗24·37 ∗25·37 ∗33·45 | 165 | 19 | 79.75 | 191 | 19 | 92.52 |
+| ∗11·55 | 4 | none | 142 | 0 | 59.38 | 168 | 0 | 72.15 |
+| ∗11·23 | 4 | ∗14·111 ∗20·4 ∗20·59 ∗21·4 | 28 | 3 | 8.05 | 28 | 3 | 7.82 |
+| a change of scope | 46 | ∗20·25 ∗22·54 ∗22·55 ∗23·54 ∗23·55 ∗30·22 ∗30·37 ∗30·501 ∗31·1 ∗31·12 ∗32·11 ∗32·111 ∗32·2 ∗32·201 ∗32·21 ∗32·211 ∗32·25 ∗32·251 ∗33·1 ∗33·101 ∗33·102 ∗33·11 ∗33·111 ∗33·112 ∗33·123 ∗33·124 ∗33·125 ∗33·6 ∗33·61 ∗33·62 ∗35·941 ∗35·942 | 28 | 1 | 6.04 | 28 | 1 | 5.81 |
 | ∗22·33 | 3 | ∗22·43 | 10 | 1 | 3.13 | 10 | 1 | 3.13 |
-| ∗20·59 | 19 | ∗32·18 ∗32·181 ∗33·13 ∗33·131 ∗33·132 | 14 | 0 | 2.17 | 14 | 0 | 1.94 |
+| ∗20·59 | 24 | ∗32·18 ∗32·181 ∗33·13 ∗33·131 ∗33·132 | 17 | 0 | 2.52 | 17 | 0 | 2.29 |
+| ∗20·25 | 4 | none | 13 | 0 | 1.72 | 17 | 0 | 2.29 |
+| ∗20·21 | 3 | none | 13 | 0 | 1.72 | 17 | 0 | 2.29 |
 | ∗10·413 | 4 | none | 7 | 0 | 1.47 | 7 | 0 | 1.47 |
-| ∗20·25 | 4 | none | 10 | 0 | 1.37 | 14 | 0 | 1.94 |
-| ∗20·21 | 3 | none | 10 | 0 | 1.37 | 14 | 0 | 1.94 |
-| ∗22·51 | 19 | ∗24·23 ∗24·34 ∗24·35 ∗24·411 ∗24·45 ∗24·47 ∗24·481 | 4 | 0 | 0.93 | 4 | 0 | 0.93 |
+| ∗22·51 | 22 | ∗24·23 ∗24·34 ∗24·35 ∗24·411 ∗24·45 ∗24·47 ∗24·481 | 4 | 0 | 0.93 | 4 | 0 | 0.93 |
 | ∗11·54 | 2 | ∗20·19 | 3 | 0 | 0.92 | 3 | 0 | 0.92 |
 | ∗22·57 | 16 | ∗24·24 ∗24·36 ∗24·49 | 3 | 0 | 0.60 | 3 | 0 | 0.60 |
 | ∗14·21 | 1 | ∗14·32 | 1 | 0 | 0.50 | 1 | 0 | 0.50 |
-| ∗21·57 | 23 | ∗31·131 ∗31·16 ∗31·21 ∗31·22 ∗31·33 ∗34·2 | 2 | 0 | 0.39 | 2 | 0 | 0.39 |
+| ∗20·57 | 64 | ∗32·42 ∗33·16 ∗33·161 ∗33·18 ∗33·182 ∗33·2 ∗33·21 ∗33·241 ∗33·26 ∗33·261 ∗33·265 ∗33·27 ∗33·29 ∗33·352 ∗33·4 ∗33·41 ∗33·432 ∗34·31 ∗34·35 ∗34·37 ∗34·84 ∗35·61 ∗35·64 ∗35·671 ∗35·672 ∗35·83 ∗35·85 ∗35·86 | 4 | 0 | 0.43 | 4 | 0 | 0.43 |
+| ∗21·57 | 27 | ∗31·131 ∗31·16 ∗31·21 ∗31·22 ∗31·33 ∗34·2 | 2 | 0 | 0.39 | 2 | 0 | 0.39 |
 | ∗12·11 | 2 | none | 2 | 0 | 0.39 | 2 | 0 | 0.39 |
 | ∗14·131 | 2 | ∗30·41 | 1 | 0 | 0.33 | 1 | 0 | 0.33 |
 | ∗20·17 | 2 | none | 1 | 0 | 0.25 | 1 | 0 | 0.25 |
-| ∗20·57 | 42 | ∗32·42 ∗33·16 ∗33·161 ∗33·18 ∗33·182 ∗33·2 ∗33·21 ∗33·241 ∗33·26 ∗33·261 ∗33·265 ∗33·27 ∗33·29 ∗33·352 ∗33·4 ∗33·41 ∗33·432 ∗34·31 ∗34·35 ∗34·37 ∗34·84 | 2 | 0 | 0.23 | 2 | 0 | 0.23 |
 | ∗10·35 | 2 | none | 1 | 0 | 0.20 | 1 | 0 | 0.20 |
 | ∗14·13 | 1 | ∗30·52 | 1 | 0 | 0.20 | 1 | 0 | 0.20 |
+| ∗21·43 | 33 | ∗34·25 ∗34·26 ∗34·8 ∗34·82 ∗34·83 ∗35·21 ∗35·35 ∗35·351 ∗35·352 ∗35·42 ∗35·421 ∗35·422 ∗35·451 ∗35·452 ∗35·453 ∗35·454 ∗35·48 ∗35·481 ∗35·881 ∗35·882 | 2 | 0 | 0.18 | 2 | 0 | 0.18 |
 | ∗21·17 | 3 | none | 1 | 0 | 0.14 | 1 | 0 | 0.14 |
 | ∗21·18 | 2 | none | 1 | 0 | 0.14 | 1 | 0 | 0.14 |
 | ∗22·52 | 4 | none | 1 | 0 | 0.12 | 1 | 0 | 0.12 |
 | ∗22·7 | 3 | none | 1 | 0 | 0.12 | 1 | 0 | 0.12 |
-| ∗21·43 | 8 | ∗34·25 ∗34·26 ∗34·8 ∗34·82 ∗34·83 | 1 | 0 | 0.10 | 1 | 0 | 0.10 |
 | ∗11·2 | 5 | ∗31·4 ∗34·27 ∗34·28 ∗34·55 | 1 | 0 | 0.10 | 1 | 0 | 0.10 |
-| ∗23·51 | 16 | ∗25·23 ∗25·34 ∗25·35 ∗25·411 ∗25·45 ∗25·481 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| ∗23·57 | 11 | ∗25·24 ∗25·36 ∗25·49 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| ∗21·21 | 10 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗21·21 | 13 | none | 1 | 0 | 0.08 | 1 | 0 | 0.08 |
+| ∗24·51 | 7 | ∗33·32 ∗33·33 | 1 | 0 | 0.08 | 1 | 0 | 0.08 |
+| ∗25·15 | 1 | none | 1 | 0 | 0.08 | 1 | 0 | 0.08 |
+| ∗23·51 | 18 | ∗25·23 ∗25·34 ∗25·35 ∗25·411 ∗25·45 ∗25·481 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗21·22 | 15 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗23·57 | 12 | ∗25·24 ∗25·36 ∗25·49 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗20·22 | 10 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗20·15 | 8 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| ∗21·22 | 6 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| ∗24·51 | 6 | ∗33·32 ∗33·33 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗23·52 | 6 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗22·56 | 5 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | other | 4 | ∗20·631 ∗20·632 ∗21·631 ∗21·632 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗22·44 | 4 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| ∗22·56 | 4 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| ∗23·52 | 4 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗23·33 | 4 | ∗23·43 ∗35·834 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗30·37 | 4 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗20·3 | 3 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗21·2 | 3 | ∗25·101 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| ∗23·33 | 3 | ∗23·43 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗23·34 | 3 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·7 | 3 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗25·51 | 3 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | the converse of ∗23·45, which PM print with ⊃ only | 2 | ∗23·74 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·73 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗24·23 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗24·24 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗25·24 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| ∗25·51 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗25·36 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗30·18 | 2 | ∗33·43 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗31·11 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗31·12 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
@@ -224,22 +258,29 @@ not a proposal: the approved standard allows none of these. The share is reckone
 | ∗21·15 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗21·25 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗21·3 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗22·43 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗22·49 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗22·58 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗22·8 | 1 | ∗24·493 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·41 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗23·5 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗23·551 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·8 | 1 | ∗25·493 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗23·83 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗24·13 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| ∗24·23 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗25·23 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗33·12 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗33·16 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗34·27 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗34·28 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 
 | Allowed together | EXACT routes freed, printed | … and combined |
 |---|---|---|
-| ∗11·55, ∗13·16 | 111 | 134 |
-| ∗11·23, ∗11·55, ∗13·16 | 119 | 142 |
-| a change of scope, ∗11·23, ∗11·55, ∗13·16 | 124 | 147 |
+| ∗11·55, ∗13·16 | 118 | 144 |
+| ∗11·23, ∗11·55, ∗13·16 | 126 | 152 |
+| a change of scope, ∗11·23, ∗11·55, ∗13·16 | 131 | 157 |
 
-"other": a citation that the reconstruction does not use, or another ground that is no reference. "A change of scope" is a step from one formula to another, where a class or a description has another scope, or is eliminated twice and not once. PM do not mention it at the place. It is kept apart from the reference that proves it: to allow that reference uncited would not allow the change. By ∗10·24 at ∗30·22 ∗30·37; by ∗12·1 at ∗20·25 ∗20·55 ∗20·57 ∗20·58 ∗22·54 ∗22·55 ∗22·6 ∗22·94 ∗32·11 ∗32·111 ∗32·132 ∗32·133 ∗33·11 ∗33·111 ∗33·112 ∗33·123 ∗33·124 ∗33·125; by ∗12·1 and ∗12·11 at ∗33·6 ∗33·61 ∗33·62; by ∗12·11 at ∗21·55 ∗21·57 ∗21·58 ∗23·54 ∗23·55 ∗23·6 ∗23·94 ∗31·1 ∗31·12 ∗31·132 ∗32·2 ∗32·201 ∗32·21 ∗32·211 ∗32·25 ∗32·251 ∗33·1 ∗33·101 ∗33·102; by ∗14·242 at ∗30·501.
+"other": a citation that the reconstruction does not use, or another ground that is no reference. "A change of scope" is a step from one formula to another, where a class or a description has another scope, or is eliminated twice and not once. PM do not mention it at the place. It is kept apart from the reference that proves it: to allow that reference uncited would not allow the change. By ∗10·24 at ∗30·22 ∗30·37; by ∗12·1 at ∗20·25 ∗20·55 ∗20·57 ∗20·58 ∗22·54 ∗22·55 ∗22·6 ∗22·94 ∗32·11 ∗32·111 ∗32·132 ∗32·133 ∗33·11 ∗33·111 ∗33·112 ∗33·123 ∗33·124 ∗33·125; by ∗12·1 and ∗12·11 at ∗33·6 ∗33·61 ∗33·62; by ∗12·11 at ∗21·55 ∗21·57 ∗21·58 ∗23·54 ∗23·55 ∗23·6 ∗23·94 ∗31·1 ∗31·12 ∗31·132 ∗32·2 ∗32·201 ∗32·21 ∗32·211 ∗32·25 ∗32·251 ∗33·1 ∗33·101 ∗33·102; by ∗14·242 at ∗30·501; by ∗14·32 and ∗35·93 at ∗35·94; by ∗35·94 and ∗14·32 and ∗33·121 at ∗35·941; by ∗35·94 and ∗14·32 and ∗33·122 at ∗35·942.
 
 ## EXACT routes, on lines and on references
 
@@ -249,27 +290,27 @@ An unaudited number is never taken as cleared. ∗1 to ∗13 have no classes at 
 
 | Printed | On lines | On references | All |
 |---|---|---|---|
-| PARTIAL behind it | 69 | 90 | 159 |
-| PARTIAL and UNRESOLVED behind it | 0 | 1 | 1 |
-| UNRESOLVED behind it, and nothing PARTIAL | 0 | 0 | 0 |
+| PARTIAL behind it | 71 | 90 | 161 |
+| PARTIAL and UNRESOLVED behind it | 6 | 3 | 9 |
+| UNRESOLVED behind it, and nothing PARTIAL | 3 | 1 | 4 |
 | PARTIAL and unaudited behind it | 0 | 0 | 0 |
 | nothing PARTIAL known, unaudited behind it | 0 | 0 | 0 |
-| nothing PARTIAL and nothing unaudited from ∗14 on | 37 | 58 | 95 |
-| **all** | 106 | 149 | 255 |
+| nothing PARTIAL and nothing unaudited from ∗14 on | 41 | 60 | 101 |
+| **all** | 121 | 154 | 275 |
 
 | Combined | On lines | On references | All |
 |---|---|---|---|
-| PARTIAL behind it | 69 | 113 | 182 |
-| PARTIAL and UNRESOLVED behind it | 0 | 1 | 1 |
-| UNRESOLVED behind it, and nothing PARTIAL | 0 | 0 | 0 |
+| PARTIAL behind it | 72 | 113 | 185 |
+| PARTIAL and UNRESOLVED behind it | 8 | 3 | 11 |
+| UNRESOLVED behind it, and nothing PARTIAL | 1 | 1 | 2 |
 | PARTIAL and unaudited behind it | 0 | 0 | 0 |
 | nothing PARTIAL known, unaudited behind it | 0 | 0 | 0 |
-| nothing PARTIAL and nothing unaudited from ∗14 on | 37 | 35 | 72 |
-| **all** | 106 | 149 | 255 |
+| nothing PARTIAL and nothing unaudited from ∗14 on | 40 | 37 | 77 |
+| **all** | 121 | 154 | 275 |
 
 ## Unaudited and unresolved numbers
 
-Every proposition of ∗14, ∗20 to ∗25 and ∗30 to ∗34 that has a Lean route, or stands behind one, has been audited. ∗1 to ∗13 have not been, and nothing here clears them.
+Every proposition of ∗14, ∗20 to ∗25 and ∗30 to ∗35 that has a Lean route, or stands behind one, has been audited. ∗1 to ∗13 have not been, and nothing here clears them.
 
-UNRESOLVED: ∗14·3, ∗33·103. The text does not settle the class, so it counts neither as PARTIAL nor as cleared.
-Routes that go back to one: ∗33·5 (PARTIAL) to ∗33·103; ∗33·51 (EXACT) to ∗33·103. Such a route inherits UNRESOLVED, even if a PARTIAL one stands behind it too.
+UNRESOLVED: ∗14·3, ∗33·103, ∗35·101, ∗35·102, ∗35·103, ∗35·472, ∗35·473, ∗35·474. The text does not settle the class, so it counts neither as PARTIAL nor as cleared.
+Routes that go back to one: ∗33·5 (PARTIAL) to ∗33·103; ∗33·51 (EXACT) to ∗33·103; ∗35·11 (EXACT) to ∗35·101 ∗35·102; ∗35·12 (EXACT) to ∗35·101 ∗35·102; ∗35·15 (PARTIAL) to ∗35·101 ∗35·102; ∗35·18 (PARTIAL) to ∗35·101 ∗35·102; ∗35·21 (PARTIAL) to ∗35·101 ∗35·102; ∗35·26 (PARTIAL) to ∗35·101 ∗35·102; ∗35·31 (EXACT) to ∗35·101; ∗35·32 (EXACT-ANALOGUE) to ∗35·101; ∗35·33 (EXACT-ANALOGUE) to ∗35·101; ∗35·34 (EXACT-ANALOGUE) to ∗35·101; ∗35·354 (EXACT) to ∗35·101; ∗35·412 (PARTIAL) to ∗35·101; ∗35·413 (PARTIAL) to ∗35·102; ∗35·421 (PARTIAL) to ∗35·101; ∗35·422 (PARTIAL) to ∗35·102; ∗35·51 (PARTIAL) to ∗35·101; ∗35·52 (PARTIAL) to ∗35·101; ∗35·53 (PARTIAL) to ∗35·101; ∗35·644 (PARTIAL) to ∗35·101; ∗35·671 (PARTIAL) to ∗35·101; ∗35·672 (PARTIAL) to ∗35·101; ∗35·68 (PARTIAL) to ∗35·101 ∗35·102; ∗35·7 (PARTIAL) to ∗35·101; ∗35·71 (PARTIAL) to ∗35·101; ∗35·75 (PARTIAL) to ∗35·101 ∗35·102; ∗35·76 (PARTIAL) to ∗35·101 ∗35·102; ∗35·812 (EXACT) to ∗35·101; ∗35·82 (EXACT) to ∗35·102 ∗35·103; ∗35·822 (EXACT) to ∗35·102 ∗35·103; ∗35·83 (PARTIAL) to ∗35·103; ∗35·831 (EXACT) to ∗35·103; ∗35·832 (PARTIAL) to ∗35·102 ∗35·103; ∗35·834 (PARTIAL) to ∗35·103; ∗35·84 (PARTIAL) to ∗35·103; ∗35·85 (PARTIAL) to ∗35·103; ∗35·86 (PARTIAL) to ∗35·103; ∗35·87 (EXACT) to ∗35·103; ∗35·88 (EXACT) to ∗35·103; ∗35·881 (PARTIAL) to ∗35·103; ∗35·882 (PARTIAL) to ∗35·103; ∗35·89 (PARTIAL) to ∗35·103; ∗35·891 (PARTIAL) to ∗35·103; ∗35·892 (EXACT) to ∗35·103; ∗35·895 (PARTIAL) to ∗35·101 ∗35·102 ∗35·103; ∗35·9 (PARTIAL) to ∗35·103; ∗35·91 (EXACT) to ∗35·103; ∗35·92 (PARTIAL) to ∗35·103; ∗35·93 (PARTIAL) to ∗35·103; ∗35·931 (PARTIAL) to ∗35·103; ∗35·932 (PARTIAL) to ∗35·103; ∗35·94 (PARTIAL) to ∗35·103; ∗35·941 (PARTIAL) to ∗35·103; ∗35·942 (PARTIAL) to ∗35·103. Such a route inherits UNRESOLVED, even if a PARTIAL one stands behind it too.

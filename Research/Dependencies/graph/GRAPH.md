@@ -30,8 +30,9 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `47b0ca8`: PR #234 on #232, ∗32, referents and relata of a given term
 - `24b063e`: PR #237 on #234, ∗33, domains, converse domains and fields of relations
 - `28a7c3d`: PR #239 on #237, ∗34, the relative product of two relations
+- `c3a4752`: PR #241 on #239, ∗35, relations with limited domains and converse domains
 
-5708 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
+5906 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
 ## By section
 
@@ -59,27 +60,28 @@ independently verified. Read `README.md` first: it says what each layer means an
 | ∗32 | 4 | 0 | 38 | 38 | recon: 38 |
 | ∗33 | 4 | 0 | 69 | 69 | recon: 69 |
 | ∗34 | 4 | 0 | 53 | 53 | recon: 53 |
+| ∗35 | 8 | 0 | 97 | 97 | recon: 97 |
 
 Propositions without a Lean proof of their own: ∗9·6, ∗9·61, ∗9·62, ∗9·63, ∗10·221.
 
 ## What becomes of the printed citations
 
-One count for each citation of an entry through ∗34, by place in the text. "Demonstration" takes in second
+One count for each citation of an entry through ∗35, by place in the text. "Demonstration" takes in second
 demonstrations and definitions cited in a proof; "comment" is the running text, which is often no proof.
 
 | Status | Demonstration | Comment |
 |---|---|---|
-| used on the printed route | 775 | 30 |
+| used on the printed route | 925 | 30 |
 | used in a proof | 732 | 25 |
-| not used under its number | 340 | 85 |
-| propositional step, not under its number | 286 | 31 |
-| cited entry formalized only in the other calculus | 221 | 13 |
-| discharged by definition (T2) | 86 | 3 |
+| not used under its number | 384 | 88 |
+| propositional step, not under its number | 314 | 31 |
+| cited entry formalized only in the other calculus | 237 | 13 |
+| discharged by definition (T2) | 89 | 3 |
 | cited entry has no Lean result | 7 | 40 |
 | definition: written out | 27 | 13 |
+| one Lean theorem serves both | 26 | 3 |
 | stated in the theorem, as a premiss | 19 | 7 |
 | nothing to prove: definition or primitive | 4 | 21 |
-| one Lean theorem serves both | 21 | 3 |
 | discharged by definition (T2); a Lean proof names it all the same | 16 | 1 |
 | no Lean proof | 1 | 7 |
 
@@ -88,57 +90,59 @@ demonstrations and definitions cited in a proof; "comment" is the running text, 
 Printed: pairs of numbers, demonstrations only, families such as *Syll* left out. Lean: pairs of numbers, definitions
 and rules of the calculus left out. Rows depend on columns; an empty cell is 0.
 
-| Printed | ∗1 | ∗2 | ∗3 | ∗4 | ∗5 | ∗9 | ∗10 | ∗11 | ∗12 | ∗13 | ∗14 | ∗20 | ∗21 | ∗22 | ∗23 | ∗24 | ∗25 | ∗30 | ∗31 | ∗32 | ∗33 | ∗34 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **∗2** | 18 | 82 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗3** | 9 | 16 | 25 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗4** | 4 | 32 | 40 | 60 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗5** | 3 | 12 | 8 | 43 | 24 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗9** | 12 | 3 |  |  |  | 61 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗10** | 6 | 5 | 12 | 23 | 5 | 10 | 110 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗11** |  | 1 | 4 | 11 |  |  | 77 | 60 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗13** | 1 | 1 | 2 | 8 | 2 |  | 26 | 2 | 1 | 34 |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗14** |  |  | 4 | 23 | 4 |  | 68 | 19 | 2 | 26 | 76 |  |  |  |  |  |  |  |  |  |  |  |
-| **∗20** |  |  | 1 | 10 |  |  | 51 | 3 | 9 | 6 | 8 | 75 |  |  |  |  |  |  |  |  |  |  |
-| **∗21** |  |  |  | 5 |  |  | 18 | 2 | 5 | 3 | 4 | 17 | 50 |  |  |  |  |  |  |  |  |  |
-| **∗22** | 1 | 3 | 3 | 27 | 4 |  | 31 |  |  |  |  | 26 |  | 59 |  |  |  |  |  |  |  |  |
-| **∗23** |  |  |  |  |  |  |  |  |  |  |  |  |  | 79 |  |  |  |  |  |  |  |  |
-| **∗24** |  | 1 | 1 | 13 | 2 |  | 22 |  |  | 4 |  | 7 |  | 93 |  | 91 |  |  |  |  |  |  |
-| **∗25** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 73 |  |  |  |  |  |  |
-| **∗30** |  |  |  | 2 |  |  | 4 |  |  | 3 | 33 |  | 3 |  |  |  |  | 13 |  |  |  |  |
-| **∗31** |  |  |  | 2 |  |  | 4 | 9 |  |  | 1 |  | 9 |  | 1 |  | 4 | 4 | 31 |  |  |  |
-| **∗32** |  |  |  | 1 | 1 |  | 2 | 2 |  |  | 6 | 9 | 11 | 2 | 1 |  |  | 10 | 1 | 41 |  |  |
-| **∗33** |  |  |  | 2 | 1 |  | 23 | 9 |  | 2 | 1 | 8 | 5 | 11 | 3 | 6 | 4 | 7 | 1 | 7 | 75 |  |
-| **∗34** |  |  | 3 | 6 |  |  | 25 | 20 |  | 1 | 2 | 2 | 7 | 5 | 6 | 3 | 3 | 4 | 9 | 4 | 14 | 63 |
+| Printed | ∗1 | ∗2 | ∗3 | ∗4 | ∗5 | ∗9 | ∗10 | ∗11 | ∗12 | ∗13 | ∗14 | ∗20 | ∗21 | ∗22 | ∗23 | ∗24 | ∗25 | ∗30 | ∗31 | ∗32 | ∗33 | ∗34 | ∗35 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **∗2** | 18 | 82 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗3** | 9 | 16 | 25 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗4** | 4 | 32 | 40 | 60 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗5** | 3 | 12 | 8 | 43 | 24 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗9** | 12 | 3 |  |  |  | 61 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗10** | 6 | 5 | 12 | 23 | 5 | 10 | 110 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗11** |  | 1 | 4 | 11 |  |  | 77 | 60 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗13** | 1 | 1 | 2 | 8 | 2 |  | 26 | 2 | 1 | 34 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗14** |  |  | 4 | 23 | 4 |  | 68 | 19 | 2 | 26 | 76 |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗20** |  |  | 1 | 10 |  |  | 51 | 3 | 9 | 6 | 8 | 75 |  |  |  |  |  |  |  |  |  |  |  |
+| **∗21** |  |  |  | 5 |  |  | 18 | 2 | 5 | 3 | 4 | 17 | 50 |  |  |  |  |  |  |  |  |  |  |
+| **∗22** | 1 | 3 | 3 | 27 | 4 |  | 31 |  |  |  |  | 26 |  | 59 |  |  |  |  |  |  |  |  |  |
+| **∗23** |  |  |  |  |  |  |  |  |  |  |  |  |  | 79 |  |  |  |  |  |  |  |  |  |
+| **∗24** |  | 1 | 1 | 13 | 2 |  | 22 |  |  | 4 |  | 7 |  | 93 |  | 91 |  |  |  |  |  |  |  |
+| **∗25** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 73 |  |  |  |  |  |  |  |
+| **∗30** |  |  |  | 2 |  |  | 4 |  |  | 3 | 33 |  | 3 |  |  |  |  | 13 |  |  |  |  |  |
+| **∗31** |  |  |  | 2 |  |  | 4 | 9 |  |  | 1 |  | 9 |  | 1 |  | 4 | 4 | 31 |  |  |  |  |
+| **∗32** |  |  |  | 1 | 1 |  | 2 | 2 |  |  | 6 | 9 | 11 | 2 | 1 |  |  | 10 | 1 | 41 |  |  |  |
+| **∗33** |  |  |  | 2 | 1 |  | 23 | 9 |  | 2 | 1 | 8 | 5 | 11 | 3 | 6 | 4 | 7 | 1 | 7 | 75 |  |  |
+| **∗34** |  |  | 3 | 6 |  |  | 25 | 20 |  | 1 | 2 | 2 | 7 | 5 | 6 | 3 | 3 | 4 | 9 | 4 | 14 | 63 |  |
+| **∗35** |  |  | 1 | 18 | 1 |  | 14 | 4 |  |  | 3 |  | 2 | 17 | 11 | 8 | 6 |  | 3 |  | 20 | 10 | 120 |
 
-| Lean | ∗1 | ∗2 | ∗3 | ∗4 | ∗5 | ∗9 | ∗10 | ∗11 | ∗12 | ∗13 | ∗14 | ∗20 | ∗21 | ∗22 | ∗23 | ∗24 | ∗25 | ∗30 | ∗31 | ∗32 | ∗33 | ∗34 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **∗2** |  | 135 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗3** |  | 50 | 28 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗4** |  | 77 | 138 | 87 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗5** |  | 56 | 102 | 95 | 24 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗9** |  |  |  |  |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗10** |  |  | 7 | 4 | 4 |  | 49 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗11** |  |  |  | 1 |  |  | 44 | 13 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗13** |  |  |  |  |  |  |  |  | 38 | 56 |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗14** |  |  |  |  |  |  |  |  | 4 | 6 | 44 |  |  |  |  |  |  |  |  |  |  |  |
-| **∗20** |  |  |  |  |  |  |  |  |  |  | 2 | 180 |  |  |  |  |  |  |  |  |  |  |
-| **∗21** |  |  |  |  |  |  |  |  |  |  |  | 11 | 94 |  |  |  |  |  |  |  |  |  |
-| **∗22** |  |  |  |  |  |  |  |  |  |  |  | 93 | 80 | 94 |  |  |  |  |  |  |  |  |
-| **∗23** |  |  |  |  |  |  |  |  | 104 |  |  | 104 | 236 | 529 | 2506 |  |  |  |  |  |  |  |
-| **∗24** |  |  |  |  |  |  |  |  |  |  |  | 93 | 85 | 144 |  | 119 |  |  |  |  |  |  |
-| **∗25** |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 2 |  | 70 |  |  |  |  |  |  |
-| **∗30** |  |  |  |  |  |  |  |  |  |  | 74 | 6 | 6 |  |  | 6 |  | 9 |  |  |  |  |
-| **∗31** |  |  |  |  |  |  |  |  |  |  |  | 109 | 106 | 1 |  | 2 | 7 | 2 | 37 |  |  |  |
-| **∗32** |  |  |  |  |  |  |  |  |  |  | 2 | 199 | 143 | 12 |  |  |  | 3 |  | 4 |  |  |
-| **∗33** |  |  |  |  |  |  |  |  |  |  |  | 314 | 297 | 27 |  | 9 | 6 | 1 |  | 2 | 255 |  |
-| **∗34** |  |  |  |  |  |  |  |  |  |  | 4 | 155 | 151 | 25 |  | 7 | 8 | 4 | 16 | 1 | 58 | 67 |
+| Lean | ∗1 | ∗2 | ∗3 | ∗4 | ∗5 | ∗9 | ∗10 | ∗11 | ∗12 | ∗13 | ∗14 | ∗20 | ∗21 | ∗22 | ∗23 | ∗24 | ∗25 | ∗30 | ∗31 | ∗32 | ∗33 | ∗34 | ∗35 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **∗2** |  | 135 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗3** |  | 50 | 28 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗4** |  | 77 | 138 | 87 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗5** |  | 56 | 102 | 95 | 24 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗9** |  |  |  |  |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗10** |  |  | 7 | 4 | 4 |  | 49 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗11** |  |  |  | 1 |  |  | 44 | 13 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗13** |  |  |  |  |  |  |  |  | 38 | 56 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗14** |  |  |  |  |  |  |  |  | 4 | 6 | 44 |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗20** |  |  |  |  |  |  |  |  |  |  | 2 | 180 |  |  |  |  |  |  |  |  |  |  |  |
+| **∗21** |  |  |  |  |  |  |  |  |  |  |  | 11 | 94 |  |  |  |  |  |  |  |  |  |  |
+| **∗22** |  |  |  |  |  |  |  |  |  |  |  | 93 | 80 | 94 |  |  |  |  |  |  |  |  |  |
+| **∗23** |  |  |  |  |  |  |  |  | 104 |  |  | 104 | 236 | 529 | 2506 |  |  |  |  |  |  |  |  |
+| **∗24** |  |  |  |  |  |  |  |  |  |  |  | 93 | 85 | 144 |  | 119 |  |  |  |  |  |  |  |
+| **∗25** |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 2 |  | 70 |  |  |  |  |  |  |  |
+| **∗30** |  |  |  |  |  |  |  |  |  |  | 74 | 6 | 6 |  |  | 6 |  | 9 |  |  |  |  |  |
+| **∗31** |  |  |  |  |  |  |  |  |  |  |  | 109 | 106 | 1 |  | 2 | 7 | 2 | 37 |  |  |  |  |
+| **∗32** |  |  |  |  |  |  |  |  |  |  | 2 | 199 | 143 | 12 |  |  |  | 3 |  | 4 |  |  |  |
+| **∗33** |  |  |  |  |  |  |  |  |  |  |  | 314 | 297 | 27 |  | 9 | 6 | 1 |  | 2 | 255 |  |  |
+| **∗34** |  |  |  |  |  |  |  |  |  |  | 4 | 155 | 151 | 25 |  | 7 | 8 | 4 | 16 | 1 | 58 | 67 |  |
+| **∗35** |  |  |  |  |  |  |  |  |  |  | 2 | 307 | 283 | 37 |  | 20 | 12 |  | 11 |  | 149 | 23 | 150 |
 
 ## Classes of CC-126
 
-650 routes are classed, each by an audit of its own under the approved standard (CC-126, approved with amendments;
-`handover/fidelity-standard/STANDARD.md`): EXACT 255; PARTIAL 213; EXACT-ANALOGUE 150; RECONSTRUCTED 30; UNRESOLVED 2. All are provisional, pending review.
-Of the 255 called EXACT, 149 rest on references alone: PM print no lines to compare.
+747 routes are classed, each by an audit of its own under the approved standard (CC-126, approved with amendments;
+`handover/fidelity-standard/STANDARD.md`): EXACT 275; PARTIAL 271; EXACT-ANALOGUE 163; RECONSTRUCTED 30; UNRESOLVED 8. All are provisional, pending review.
+Of the 275 called EXACT, 154 rest on references alone: PM print no lines to compare.
 0 routes are not audited. They keep the older word, "partial" or "in part", which is not a class.
 
 **A class is about the route's own demonstration.** What it inherits is the weakest class among the numbers that its printed citations go back
@@ -147,21 +151,21 @@ The two tables give two figures. `INHERITED-FIGURES.md` defines the scope of eac
 
 | Local class; inherits, by the printed citations | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | ALTERNATIVE | UNRESOLVED | none |
 |---|---|---|---|---|---|---|---|
-| EXACT | 51 | 6 | 2 | 159 |  | 1 | 36 |
-| EXACT-ANALOGUE | 39 | 4 |  | 107 |  |  |  |
+| EXACT | 51 | 12 | 2 | 161 |  | 13 | 36 |
+| EXACT-ANALOGUE | 39 | 11 |  | 110 |  | 3 |  |
 | RECONSTRUCTED | 4 | 2 | 9 | 11 |  |  | 4 |
-| PARTIAL | 12 | 6 |  | 189 |  | 1 | 5 |
-| UNRESOLVED |  |  |  | 1 |  |  | 1 |
+| PARTIAL | 12 | 6 |  | 209 |  | 39 | 5 |
+| UNRESOLVED |  |  |  | 1 |  |  | 7 |
 
 | Local class; inherits, with the references that PM say they leave out | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | ALTERNATIVE | UNRESOLVED | none |
 |---|---|---|---|---|---|---|---|
-| EXACT | 46 | 6 | 2 | 182 |  | 1 | 18 |
-| EXACT-ANALOGUE | 16 | 4 |  | 130 |  |  |  |
+| EXACT | 46 | 11 | 2 | 185 |  | 13 | 18 |
+| EXACT-ANALOGUE | 16 | 10 |  | 134 |  | 3 |  |
 | RECONSTRUCTED | 4 | 2 | 6 | 15 |  |  | 3 |
-| PARTIAL | 11 | 6 |  | 190 |  | 1 | 5 |
-| UNRESOLVED |  |  |  | 1 |  |  | 1 |
+| PARTIAL | 11 | 6 |  | 210 |  | 39 | 5 |
+| UNRESOLVED |  |  |  | 1 |  |  | 7 |
 
-The inherited classes of the audits were computed again from the index of the transcription. They differ at ∗20·631 (audit PARTIAL, index none); ∗22·391 (audit PARTIAL, index none); ∗22·392 (audit PARTIAL, index none); ∗23·391 (audit PARTIAL, index EXACT-ANALOGUE); ∗23·392 (audit PARTIAL, index EXACT-ANALOGUE); ∗31·15 (audit PARTIAL, index none); ∗31·22 (audit PARTIAL, index none); ∗31·24 (audit PARTIAL, index none); ∗32·15 (audit PARTIAL, index none); ∗32·241 (audit PARTIAL, index none); ∗32·31 (audit PARTIAL, index none); ∗32·32 (audit PARTIAL, index none); ∗32·33 (audit PARTIAL, index none); ∗32·34 (audit PARTIAL, index none); ∗33·101 (audit PARTIAL, index none); ∗33·102 (audit PARTIAL, index none); ∗33·111 (audit PARTIAL, index none); ∗33·112 (audit PARTIAL, index none); ∗33·121 (audit PARTIAL, index none); ∗33·122 (audit PARTIAL, index none); ∗33·131 (audit PARTIAL, index none); ∗33·132 (audit PARTIAL, index none); ∗33·151 (audit PARTIAL, index none); ∗33·152 (audit PARTIAL, index none); ∗33·182 (audit PARTIAL, index none); ∗33·21 (audit PARTIAL, index none); ∗33·251 (audit PARTIAL, index none); ∗33·252 (audit PARTIAL, index none); ∗33·261 (audit PARTIAL, index none); ∗33·264 (audit PARTIAL, index none); ∗33·271 (audit PARTIAL, index none); ∗33·41 (audit PARTIAL, index none); ∗33·61 (audit PARTIAL, index none); ∗33·62 (audit PARTIAL, index none); ∗34·203 (audit PARTIAL, index none); ∗34·24 (audit PARTIAL, index none); ∗34·26 (audit PARTIAL, index none); ∗34·28 (audit PARTIAL, index none); ∗34·703 (audit PARTIAL, index none). `README.md` §1 says why.
+The inherited classes of the audits were computed again from the index of the transcription. They differ at ∗20·631 (audit PARTIAL, index none); ∗22·391 (audit PARTIAL, index none); ∗22·392 (audit PARTIAL, index none); ∗23·391 (audit PARTIAL, index EXACT-ANALOGUE); ∗23·392 (audit PARTIAL, index EXACT-ANALOGUE); ∗31·15 (audit PARTIAL, index none); ∗31·22 (audit PARTIAL, index none); ∗31·24 (audit PARTIAL, index none); ∗32·15 (audit PARTIAL, index none); ∗32·241 (audit PARTIAL, index none); ∗32·31 (audit PARTIAL, index none); ∗32·32 (audit PARTIAL, index none); ∗32·33 (audit PARTIAL, index none); ∗32·34 (audit PARTIAL, index none); ∗33·101 (audit PARTIAL, index none); ∗33·102 (audit PARTIAL, index none); ∗33·111 (audit PARTIAL, index none); ∗33·112 (audit PARTIAL, index none); ∗33·121 (audit PARTIAL, index none); ∗33·122 (audit PARTIAL, index none); ∗33·131 (audit PARTIAL, index none); ∗33·132 (audit PARTIAL, index none); ∗33·151 (audit PARTIAL, index none); ∗33·152 (audit PARTIAL, index none); ∗33·182 (audit PARTIAL, index none); ∗33·21 (audit PARTIAL, index none); ∗33·251 (audit PARTIAL, index none); ∗33·252 (audit PARTIAL, index none); ∗33·261 (audit PARTIAL, index none); ∗33·264 (audit PARTIAL, index none); ∗33·271 (audit PARTIAL, index none); ∗33·41 (audit PARTIAL, index none); ∗33·61 (audit PARTIAL, index none); ∗33·62 (audit PARTIAL, index none); ∗34·203 (audit PARTIAL, index none); ∗34·24 (audit PARTIAL, index none); ∗34·26 (audit PARTIAL, index none); ∗34·28 (audit PARTIAL, index none); ∗34·703 (audit PARTIAL, index none); ∗35·452 (audit PARTIAL, index none); ∗35·453 (audit PARTIAL, index none); ∗35·454 (audit PARTIAL, index none); ∗35·461 (audit EXACT-ANALOGUE, index none); ∗35·462 (audit EXACT-ANALOGUE, index none); ∗35·481 (audit PARTIAL, index none); ∗35·672 (audit UNRESOLVED, index none); ∗35·86 (audit UNRESOLVED, index none); ∗35·882 (audit UNRESOLVED, index none). `README.md` §1 says why.
 
 ## Steps that are not cited
 
@@ -169,19 +173,19 @@ One count for each number used in a step, by the reading of the audits. Authorit
 
 | How it stands | Numbers | Routes |
 |---|---|---|
-| tacit (T3) | 597 | 211 |
+| tacit (T3) | 759 | 264 |
+| used, not cited | 464 | 266 |
 | left out, as PM announce (T4.1) | 372 | 123 |
-| used, not cited | 350 | 208 |
-| left out, as PM announce (T4) | 176 | 61 |
-| in Lean only, not a step of PM | 105 | 49 |
+| left out, as PM announce (T4) | 223 | 86 |
+| in Lean only, not a step of PM | 127 | 60 |
+| conjectured model, ours: PM do not direct to it, and it is not followed | 22 | 7 |
 | exchange, forced by the analogy that PM direct to | 8 | 6 |
 | textually authorized, unnumbered analogue | 7 | 7 |
-| conjectured model, ours: PM do not direct to it, and it is not followed | 4 | 1 |
 | exchange, used and not cited: a gap | 3 | 3 |
 
 ## Classified routes with a citation that the Lean proofs do not use under its number
 
-150 of the 650. For these the Lean proof takes the step from an unnumbered lemma instead of
+191 of the 747. For these the Lean proof takes the step from an unnumbered lemma instead of
 the Lean result for the number cited. This does not show that the route is wrong: it lists steps to look at.
 
 - ∗14·112 (RECONSTRUCTED): ∗14·111
@@ -334,20 +338,61 @@ the Lean result for the number cited. This does not show that the route is wrong
 - ∗34·6 (EXACT): ∗23·33
 - ∗34·8 (PARTIAL): ∗23·1, ∗23·41
 - ∗34·83 (PARTIAL): ∗32·111
+- ∗35·1 (EXACT): ∗21·3
+- ∗35·11 (EXACT): ∗23·33
+- ∗35·12 (EXACT): ∗23·33
+- ∗35·13 (EXACT): ∗23·33
+- ∗35·14 (EXACT-ANALOGUE): ∗35·13
+- ∗35·16 (EXACT-ANALOGUE): ∗35·13
+- ∗35·17 (EXACT-ANALOGUE): ∗35·13
+- ∗35·18 (PARTIAL): ∗35·15
+- ∗35·23 (EXACT-ANALOGUE): ∗35·22
+- ∗35·32 (EXACT-ANALOGUE): ∗35·31
+- ∗35·33 (EXACT-ANALOGUE): ∗35·31
+- ∗35·34 (EXACT-ANALOGUE): ∗35·31
+- ∗35·35 (PARTIAL): ∗22·33
+- ∗35·351 (PARTIAL): ∗35·35
+- ∗35·352 (PARTIAL): ∗35·35
+- ∗35·42 (PARTIAL): ∗23·34
+- ∗35·421 (PARTIAL): ∗23·34
+- ∗35·422 (PARTIAL): ∗23·34
+- ∗35·43 (EXACT): ∗22·1
+- ∗35·431 (EXACT-ANALOGUE): ∗35·43
+- ∗35·432 (EXACT-ANALOGUE): ∗35·43
+- ∗35·441 (EXACT-ANALOGUE): ∗35·44
+- ∗35·442 (EXACT-ANALOGUE): ∗35·44
+- ∗35·46 (EXACT): ∗23·1
+- ∗35·471 (EXACT): ∗22·33
+- ∗35·48 (PARTIAL): ∗22·1
+- ∗35·61 (PARTIAL): ∗22·33
+- ∗35·64 (PARTIAL): ∗35·61
+- ∗35·641 (PARTIAL): ∗33·241
+- ∗35·642 (PARTIAL): ∗33·241
+- ∗35·671 (PARTIAL): ∗35·101
+- ∗35·68 (PARTIAL): ∗22·49
+- ∗35·75 (PARTIAL): ∗33·241, ∗25·13
+- ∗35·822 (EXACT): ∗23·33
+- ∗35·83 (PARTIAL): ∗22·46
+- ∗35·831 (EXACT): ∗23·35, ∗23·34
+- ∗35·832 (PARTIAL): ∗23·84
+- ∗35·87 (EXACT): ∗35·103
+- ∗35·891 (PARTIAL): ∗35·88, ∗21·24
+- ∗35·91 (EXACT): ∗35·103
+- ∗35·93 (PARTIAL): ∗14·18
 
 ## Premisses stated in the theorems
 
 | Premiss | Numbers with a result that states it |
 |---|---|
+| ∗12·1 at x = x and at the functions of ∗22·02 to ∗22·04, with ∗13·101, ∗13·15 and ∗20·3 for classes | 430 |
 | names enough of every type | 333 |
-| ∗12·1 at x = x and at the functions of ∗22·02 to ∗22·04, with ∗13·101, ∗13·15 and ∗20·3 for classes | 333 |
 | the axioms are closed under change of names | 325 |
-| ∗12·1 at one class | 250 |
+| ∗12·1 at one class | 306 |
 | ∗12·1 (∗12·11) at one expression | 206 |
 | a name of an individual not in a given formula | 133 |
 | ∗13·101 for classes | 121 |
-| ∗13·101 at one expression | 104 |
-| ∗13·16 | 87 |
+| ∗13·101 at one expression | 105 |
+| ∗13·16 | 88 |
 | the context is well formed | 82 |
 | names enough of one type | 26 |
 | ∗12·1 at the functions of ∗22·02 to ∗22·04 | 17 |
@@ -361,7 +406,7 @@ no other Lean result avoids it.
 
 |  | What it is | Class | Numbers | … with no result that avoids it |
 |---|---|---|---|---|
-| `A28` | hereditary predicativity | ext | 690 | 658 |
+| `A28` | hereditary predicativity | ext | 794 | 762 |
 | `M2.SectionB.XScope.XTrace` | Trace with the scope definitions at every formula | ext | 132 | 77 |
 | `M2.SectionB.Trace` | ∗9; allows ∗9·1 at a matrix with quantifiers (CC-129) | broad | 37 | 2 |
 | `M2.SectionB.IndRecord.TraceI` | Trace with individual witnesses recorded | broad | 26 | 0 |
@@ -382,7 +427,7 @@ and not about PM itself. It concerns ∗10 and ∗11 as derived from ∗9, not t
 | ∗11 | 0 | 4 | 48 |
 | all | 32 | 25 | 73 |
 
-Printed proofs that go back to one of ∗9·21, ∗9·22, ∗9·3, ∗9·31, none of which is in `Hist`: ∗9 9, ∗10 37, ∗11 48, ∗13 22, ∗14 42, ∗20 47, ∗21 40, ∗22 41, ∗24 67, ∗30 28, ∗31 21, ∗32 31, ∗33 47, ∗34 48.
+Printed proofs that go back to one of ∗9·21, ∗9·22, ∗9·3, ∗9·31, none of which is in `Hist`: ∗9 9, ∗10 37, ∗11 48, ∗13 22, ∗14 42, ∗20 47, ∗21 40, ∗22 41, ∗24 67, ∗30 28, ∗31 21, ∗32 31, ∗33 47, ∗34 48, ∗35 77.
 Numbers cited in first demonstrations and definitions are followed; second demonstrations and names such as *Syll* are not.
 From ∗12 on the counts say what the print goes back to. The Lean proofs there are in another object language and do not
 depend on these results. By CC-134, 25 propositions are in `Hist` although their printed proof goes this way.
@@ -422,13 +467,13 @@ The class of a route rests on the notice if it is better than PARTIAL and nothin
 | Page | Routes that use it | Class rests on it | Of these, not reviewed one by one |
 |---|---|---|---|
 | 257 | ∗32·18 ∗32·181 ∗32·3 ∗32·31 ∗32·32 ∗32·33 ∗32·34 ∗32·35 ∗33·28 ∗33·42 ∗33·47 ∗33·48 ∗34·83 | none | – |
-| 272 | none | none | none |
+| 272 | ∗35·11 ∗35·12 ∗35·13 ∗35·14 ∗35·16 ∗35·17 ∗35·22 ∗35·23 ∗35·31 ∗35·32 ∗35·33 ∗35·34 ∗35·354 ∗35·82 ∗35·822 ∗35·831 ∗35·834 | ∗35·11 ∗35·12 ∗35·13 ∗35·14 ∗35·16 ∗35·17 ∗35·22 ∗35·23 ∗35·31 ∗35·32 ∗35·33 ∗35·34 ∗35·354 ∗35·82 ∗35·822 ∗35·831 | ∗35·11 ∗35·12 ∗35·13 ∗35·14 ∗35·16 ∗35·17 ∗35·22 ∗35·23 ∗35·31 ∗35·32 ∗35·33 ∗35·34 ∗35·354 ∗35·82 ∗35·822 ∗35·831 |
 
 ## Numbers in running text at audited routes
 
 What each is taken for (`prose-references.csv`). Where the text could name the model of a proof, a number that is not classified stops the build.
 
-- text beside printed references: 120
+- text beside printed references: 123
 - named by the audit: 34
 - a remark: 2
 
