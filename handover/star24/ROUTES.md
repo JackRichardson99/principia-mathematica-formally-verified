@@ -1,7 +1,9 @@
 # ∗24, the universal class, the null-class and the existence of classes: results and routes
 
-27 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
+27 December 2026 · Claude (AI-assisted) · provisional.
 **Nothing here has been independently verified.** **Questions 1 and 2 of §5 were decided on 28 December 2026, as assumed here:** see §8. Base: `claude/project-thread-vzofuc` (PR #211), which is unchanged.
+
+**Status, 30 December 2026.** Codex reviewed parts of these records on 29 December, twice: it read records and Lean text, and did not open the printed pages or run Lean. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
 
 ## 1. Results
 

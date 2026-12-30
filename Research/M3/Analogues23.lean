@@ -1,7 +1,7 @@
 import Research.M3.Star23
 /-
 CC-179 · The propositions of ∗10 that the routes of ∗23·351 ·45 ·551 ·59 ·73 use for two variables, and that ∗11 does not state.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
 "All the propositions of ∗10 have analogues which hold for two or more variables. The more important of these are proved in what
 follows" (p. 161). Those of ∗10·251, ∗10·411 and ∗10·413 are not among them. PM print neither them nor a number for them, and

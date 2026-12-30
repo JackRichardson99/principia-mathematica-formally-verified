@@ -553,8 +553,8 @@ reducibility; the other 23 need ∗12·1 at a letter. Two questions about the cl
 ## Decisions of 28 December on ∗23 and ∗24 (CC-172, 173, 178, 179)
 
 Jack relayed Codex's directions. ∗24 keeps all its classes (`handover/star24/ROUTES.md` §8). In ∗23 five routes that use a proposition of ∗10 with no counterpart in ∗11 (·351 ·45 ·551 ·59 ·73) go from EXACT-ANALOGUE to PARTIAL, so locally 56 EXACT-ANALOGUE,
-3 RECONSTRUCTED, 13 PARTIAL (`handover/cc-167/ROUTES.md` §8). Whether p. 161 authorizes them is a question for Jack or Codex. ∗23·84 and ·85 stay RECONSTRUCTED. The standard itself is amended on `claude/standard-decisions-cc172`.
-Provisional; draft only, on `claude/star23-24-decisions-cc178`, stacked on PR #218. No Lean file changes.
+3 RECONSTRUCTED, 13 PARTIAL (`handover/cc-167/ROUTES.md` §8). Whether p. 161 authorizes them is a question for Jack or Codex. ∗23·84 and ·85 stay RECONSTRUCTED. The standard itself is amended in PR #222.
+Provisional. Written on `claude/star23-24-decisions-cc178` (PR #223), on top of PR #218. No Lean file changed that day.
 
 **29 December 2026.** Jack, relaying Codex: pp. 161 and 226 together authorize the two-variable forms that ∗11 does not state, on five conditions (T5, version 2.3 of the standard). The five routes (∗23·351 ·45 ·551 ·59 ·73) meet them and go back to EXACT-ANALOGUE, so ∗23 has 61, 3 and 8 again (`handover/cc-167/ROUTES.md` §9, `UNNUMBERED-ANALOGUES.csv`, `Research/M3/Analogues23.lean`).
 The check showed a step that we had not recorded, ∗10·271 after ∗10·413 in ∗22·45 ·59 and ∗23·45 ·59. It is allowed by T3-07 and changes no class. The paragraph above is superseded on the five routes.
