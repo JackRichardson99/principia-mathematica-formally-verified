@@ -53869,9 +53869,9 @@ reading,∗30·37,∗10·24,star30,,,"used, not cited","the second elimination o
 reading,∗30·4,∗10·1,star30,Prop,p30_4,tacit (T3),T3-03: (x) : x = Rʻy .≡. xRy | a = Rʻy .≡. aRy
 reading,∗30·41,∗10·1,star30,"(2), first line",p30_41,tacit (T3),T3-03: (y) . Rʻy = Sʻy | Rʻy = Sʻy
 reading,∗30·41,∗10·1,star30,"(2), second line",p30_41,tacit (T3),T3-03: (y) . E! Rʻy | E! Rʻy
-reading,∗30·41,∗10·1,star30,"(3), as in Lean; the print has ∗10·11·27·35",p30_41,tacit (T3),T3-03: (y) . E! Rʻy | E! Rʻy
-reading,∗30·41,∗10·11,star30,"(3), as in Lean; the print has ∗10·11·27·35",genC,tacit (T3),T3-02: (y) . E! Rʻy : R = S :⊃. Rʻy = Sʻy | (y) . E! Rʻy : R = S :⊃. (y) . Rʻy = Sʻy
-reading,∗30·41,∗10·21,star30,"(3), as in Lean; the print has ∗10·11·27·35",genC,tacit (T3),T3-02: (y) . E! Rʻy : R = S :⊃. Rʻy = Sʻy | (y) . E! Rʻy : R = S :⊃. (y) . Rʻy = Sʻy
+reading,∗30·41,∗10·1,star30,(3),p30_41,"in Lean only, not a step of PM",T3-03: (y) . E! Rʻy | E! Rʻy
+reading,∗30·41,∗10·11,star30,(3),genC,"in Lean only, not a step of PM",T3-02: (y) . E! Rʻy : R = S :⊃. Rʻy = Sʻy | (y) . E! Rʻy : R = S :⊃. (y) . Rʻy = Sʻy
+reading,∗30·41,∗10·21,star30,(3),genC,"in Lean only, not a step of PM",T3-02: (y) . E! Rʻy : R = S :⊃. Rʻy = Sʻy | (y) . E! Rʻy : R = S :⊃. (y) . Rʻy = Sʻy
 reading,∗30·41,∗11·11,star30,"(2), first and second line",genC2,tacit (T3),"T3-02: (y) . Rʻy = Sʻy .⊃: xRy .≡. xSy | (y) . Rʻy = Sʻy .⊃: (x,y) : xRy .≡. xSy"
 reading,∗30·41,∗11·3,star30,"(2), first and second line",genC2,tacit (T3),"T3-02: (y) . Rʻy = Sʻy .⊃: xRy .≡. xSy | (y) . Rʻy = Sʻy .⊃: (x,y) : xRy .≡. xSy"
 reading,∗30·41,∗14·131,star30,,,"used, not cited",∗14·131

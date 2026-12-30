@@ -25,7 +25,7 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `a9a6f42`: PR #211 on #201, ∗23, the calculus of relations (CC-159 to CC-167)
 - `5a57990`: PR #223 on #218 on #211: ∗24, the universal class, the null-class and the existence of classes; ∗23 and ∗24 after the decisions of 28 and 29 December 2026 (CC-178, CC-179)
 - `ee3bb33`: PR #224 on #223, ∗25, the universal relation, the null relation and the existence of relations (CC-181 to CC-184)
-- `1d09ece`: PR #229 on #224, ∗30, descriptive functions
+- `429f64f`: PR #229 on #224, ∗30, descriptive functions
 
 4910 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
@@ -153,11 +153,11 @@ One count for each number used in a step, by the reading of the audits. Authorit
 
 | How it stands | Numbers | Routes |
 |---|---|---|
-| tacit (T3) | 347 | 121 |
+| tacit (T3) | 344 | 121 |
 | left out, as PM announce (T4.1) | 305 | 87 |
 | used, not cited | 154 | 93 |
 | left out, as PM announce (T4) | 148 | 48 |
-| in Lean only, not a step of PM | 42 | 22 |
+| in Lean only, not a step of PM | 45 | 23 |
 | textually authorized, unnumbered analogue | 7 | 7 |
 | exchange, forced by the analogy that PM direct to | 6 | 4 |
 

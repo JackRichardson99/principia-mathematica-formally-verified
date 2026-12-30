@@ -23,7 +23,7 @@ from collections import Counter, defaultdict, deque
 from pathlib import Path
 
 from impact import assessment
-from inherited import not_carried, page as inherited_page, permits
+from inherited import EVIDENCE, not_carried, page as inherited_page, permits
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
@@ -529,8 +529,10 @@ def readings(root, dirs=None):
                     sec = num(r["number"]).split(".")[0]
                     r["page"] = re.search(r"\(.*?p{1,2}\. (\d[\d–; ]*)", r["authority"])[1].strip() + ", " + ANALOGY[sec][0]
                     r["scope"] = f"∗{sec}, by the general analogy of p. {ANALOGY[sec][0]}"
+                shown = "".join(f" | {c}: {r[c]}" for c in EVIDENCE if r.get(c))
+                shown += f" | lemma: {r['lean_lemma']}" if shown else ""
                 for k in derived_from(r):
-                    yield ("reading", r["number"], k, d.split("/")[1], "", r["lean_lemma"], how, f"p. {r['page']}: {r['authority']} | scope: {r['scope']}")
+                    yield ("reading", r["number"], k, d.split("/")[1], "", r["lean_lemma"], how, f"p. {r['page']}: {r['authority']} | scope: {r['scope']}" + shown)
         if (root / d / "UNNUMBERED-ANALOGUES.csv").exists():
             for r in table(root, f"{d}/UNNUMBERED-ANALOGUES.csv"):
                 bad = [c for c in r if c.startswith("condition_") and not r[c].startswith("met")]
@@ -733,17 +735,21 @@ def check_inherited(rows, out):
 def check_columns(root, dirs=None):
     """The inherited fields that an audit must have, whether or not it has them. (directory, table, column) for each that is missing.
     All need the first pair; an audit with a table of left-out steps the pair with omitted references; ∗23 and ∗25, whose proofs
-    PM leave to a model, all four pairs and the substituted citations. A separate table must repeat every field that the other has."""
+    PM leave to a model, all four pairs and the substituted citations. An audit that gives a substituted field in either table, and every
+    audit from ∗30 on, has undertaken all four pairs. A separate table must repeat every field that the other has."""
     bad = []
     for d in AUDITED if dirs is None else dirs:
         rows = table(root, d + "/ROUTE-CLASSES.csv")
         model = any(num(r["number"]).split(".")[0] in ANALOGY for r in rows) or "citations_substituted" in rows[0]
-        pairs = ["printed"] + ["with_omitted"] * (model or (root / d / "T4-STEPS.csv").exists()) + ["substituted", "substituted_with_omitted"] * model
+        own = (root / d / "INHERITED-FIDELITY.csv").exists() and table(root, d + "/INHERITED-FIDELITY.csv")
+        full = model or any(int(num(r["number"]).split(".")[0]) >= 30 for r in rows) or any("substituted" in c and "inherit" in c for c in {**rows[0], **(own[0] if own else {})})
+        pairs = ["printed"] + ["with_omitted"] * (full or (root / d / "T4-STEPS.csv").exists()) + ["substituted", "substituted_with_omitted"] * full
         need = [c for p in pairs for c in READINGS[p]] + ["citations_substituted"] * model
         bad += [(d, "ROUTE-CLASSES.csv", c) for c in need if c not in rows[0]]
-        if (root / d / "INHERITED-FIDELITY.csv").exists():
-            copy = table(root, d + "/INHERITED-FIDELITY.csv")
-            bad += [(d, "INHERITED-FIDELITY.csv", c) for c in {**dict.fromkeys(need), **dict.fromkeys(rows[0])} if "inherit" in c and c not in copy[0]]
+        if any(int(num(r["number"]).split(".")[0]) >= 30 for r in rows) and "citations_as_printed" not in rows[0]:
+            bad.append((d, "ROUTE-CLASSES.csv", "citations_as_printed"))
+        if own:
+            bad += [(d, "INHERITED-FIDELITY.csv", c) for c in {**dict.fromkeys(need), **dict.fromkeys(rows[0])} if "inherit" in c and c not in own[0]]
     return bad
 
 
@@ -1178,6 +1184,12 @@ def audited_citations(root, rows, dirs=None):
             known = tuple(set(x.split()) for x in KNOWN_DIFFERENCES.get(n, ("", "")))
             if (hand - seen, seen - hand) != known:
                 out.append((n, d, hand - seen, seen - hand))
+            if "citations_as_printed" in r:            # the audit's own full list: what the other two columns have between them
+                full = r["citations_as_printed"]
+                whole = {num(k) for k in cited_numbers(full)} - {n}
+                other = {w for w in names if re.search(rf"\b{w}\b", full)} ^ {w for w in names if re.search(rf"\b{w}\b", r["printed_citations"] + " " + r["discharged_by_definition"])}
+                if whole != hand or other:
+                    out.append((n, d + ", citations_as_printed", whole - hand, hand - whole | other))
             if lines[n].strip():
                 text = lines[n] + " " + r["printed_citations"]
                 said = {w for w in names if re.search(rf"\b{w}\b", text)}

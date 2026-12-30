@@ -86,6 +86,17 @@ def grounds(text):
     return frozenset(out)
 
 
+def scopes(uncited, partial, names):
+    """The sentence on changes of scope: which routes have one, and by which reference, as their audits say."""
+    by = defaultdict(set)
+    for n in partial:
+        for part in uncited.get(n, "").split(";"):
+            if "scope" in part:
+                by[" and ".join(re.findall(r"∗\d+·\d+", part.split("by ")[-1])) or "no reference"].add(n)
+    return ('"A change of scope" is a step from one formula to another, where a class or a description has another scope, or is eliminated twice and not once. PM do not mention it at the place. '
+            "It is kept apart from the reference that proves it: to allow that reference uncited would not allow the change. By " + "; by ".join(f"{k} at {names(v)}" for k, v in sorted(by.items())) + ".")
+
+
 def unresolved(g, local):
     """The routes whose class is UNRESOLVED. One that stood behind a classed route would be neither PARTIAL nor
     cleared, and no table here has a place for that: then stop, and do not count it as cleared."""
@@ -165,7 +176,7 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
     for k, top, sets in best_sets(wants, exact, 4)[1:]:
         for x in sets[:3]:
             out.append(row([", ".join(sorted(x)), top, sum(n in freed(wants2, set(x)) for n in exact)]))
-    out += ["", "\"other\": a citation that the reconstruction does not use. \"a change of scope\": by ∗12·1 or ∗12·11, which PM do not mention at the place.", "",
+    out += ["", "\"other\": a citation that the reconstruction does not use. " + scopes(uncited, partial, names), "",
             "## EXACT routes, on lines and on references", "",
             "On lines: PM print a demonstration, and it was compared line by line. On references: PM print only a bracket of references, so there were no lines to compare.", "",
             "An unaudited number is never taken as cleared. ∗1 to ∗13 have no classes at all, and nearly every route goes back to them, so even the last row does not say that everything behind a route is sound.", ""]

@@ -12,19 +12,20 @@ P221 = {"20.43", "22.33", "22.34", "22.35"}
 P221_REL = {"21.43", "23.33", "23.34", "23.35"}
 
 # Where PM announce that a reference will be left out, how far each notice reaches, and on whose authority (`omissions/NOTICES.csv`, ids as there).
-# (id, pages that the record must name, section of the route or None for every later one but ∗23 and ∗25, the place after which it holds, what it lets go, applied)
+# (id, pages that the record must name, section of the route or None for every later one but ∗23 and ∗25, the first number for which it holds, what it lets go, applied)
 # A notice holds from its place on and never before it. ∗23 and ∗25 have those of their models by pp. 226 and 241; no other section has that.
 # N19: the paragraph after ∗22·63 begins on p. 222, but the words that restrict the references are on p. 223.
-# N22 and N24 are registered with their range. Nobody has decided yet how they are applied, so for now they permit nothing.
-# N24 has a condition besides: see `equality_ending`. Its targets for classes are the like of those that p. 272 names for relations.
+# N22 (after ∗32·133) and N24 (before ∗34·3) were read on the page images too. How they apply is the provisional choice of the project's coordinator,
+# after Codex's reading, 30 December 2026. Both ask for evidence in the record: see `class_transfer` and `equality_ending`. N24 stays switched off for now.
+# Its targets for classes are the like of those that p. 272 names for relations.
 NOTICES = [
-    ("N18", ("221",), None, "22.52", P221.__contains__, True),
-    ("N19", ("223",), "22", "22.621", lambda k: k.startswith("10.") or k in P221 - {"20.43"}, True),
-    ("N18 by p. 226", ("221", "226"), "23", "23.52", P221_REL.__contains__, True),
-    ("N19 by p. 226", ("223", "226"), "23", "23.621", lambda k: k.startswith(("10.", "11.")) or k in P221_REL - {"21.43"}, True),
-    ("N18 by p. 241", ("221", "241"), "25", "25", P221_REL.__contains__, True),
-    ("N22", ("257",), None, "32.133", {"20.57"}.__contains__, False),
-    ("N24", ("272",), None, "34.29999", {"11.11", "11.3", "21.43", "10.11", "10.21", "20.43"}.__contains__, False)]
+    ("N18", ("221",), None, "22.53", P221.__contains__, True),
+    ("N19", ("223",), "22", "22.63", lambda k: k.startswith("10.") or k in P221 - {"20.43"}, True),
+    ("N18 by p. 226", ("221", "226"), "23", "23.53", P221_REL.__contains__, True),
+    ("N19 by p. 226", ("223", "226"), "23", "23.63", lambda k: k.startswith(("10.", "11.")) or k in P221_REL - {"21.43"}, True),
+    ("N18 by p. 241", ("221", "241"), "25", "25.1", P221_REL.__contains__, True),
+    ("N22", ("257",), None, "32.14", {"20.57"}.__contains__, True),
+    ("N24", ("272",), None, "34.3", {"11.11", "11.3", "21.43", "10.11", "10.21", "20.43"}.__contains__, False)]
 
 
 def place(n):
@@ -44,39 +45,89 @@ def pages_named(record):
     return out
 
 
+CONNECTIVES = "⊃≡∨"
+
+
+def main_connective(text):
+    """(left, sign, right) at the connective of widest scope, by PM's dots (p. 9 ff.): the dots beside it must be more than those that any other connective
+    turns towards it, and at least as many as those of a conjunction or after a quantifier. "" for the sign if there is none; nothing at all if the dots do not settle it.
+    What stands in brackets is not looked into. `text` has no spaces."""
+    flat, depth = "", 0
+    for c in text:
+        depth -= c in ")}]"
+        flat += "_" if depth or c in "()[]{}" else c
+        depth += c in "([{"
+    if depth:
+        return None
+    size = lambda t: t.count(".") + 2 * t.count(":")
+    runs = [(m.start(), m.end(), size(m[0])) for m in re.finditer(r"[.:]+", flat)]
+    signs = [i for i, c in enumerate(flat) if c in CONNECTIVES]
+    before = lambda i: next((n for a, b, n in runs if b == i), 0)
+    after = lambda i: next((n for a, b, n in runs if a == i + 1), 0)
+    free = [(a, n) for a, b, n in runs if a - 1 not in signs and b not in signs]
+    widest = [i for i in signs if all(after(j) < before(i) for j in signs if j < i) and all(before(j) < after(i) for j in signs if j > i)
+              and all(n <= (before(i) if a < i else after(i)) for a, n in free)]
+    if not signs:
+        return text, "", ""
+    if len(widest) != 1:
+        return None
+    i = widest[0]
+    return re.sub(r"[.:]+$", "", text[:i]), text[i], re.sub(r"^[.:]+", "", text[i + 1:])
+
+
+def under_hypothesis(text):
+    """"H .⊃: A" gives (H, A), and "A" gives ("", A). Nothing if the scope is not plain."""
+    text = re.sub(r"^⊢[.:]*", "", re.sub(r"\s", "", text))
+    cut = main_connective(text)
+    return None if cut is None else (cut[0], cut[2]) if cut[1] == "⊃" else ("", text)
+
+
 def equality_ending(line, proposition):
     """What p. 272 lets go at the end of a proof that two relations, or two classes, are equal. Else nothing.
-    `line`: the last line that PM print, "xRy ≡ xSy" or "Hp ⊃: xRy ≡ xSy" (with x∈α ≡ x∈β for classes), without a quantifier.
-    `proposition`: what is proved, "R = S" or "Hp ⊃ R = S", of the same two and in the same order. ∗11·3 (∗10·21) is for the second form only."""
-    def parts(text, sign):
-        text = re.sub(r"[\s.:]|⊢", "", text)
-        hyp, _, rest = text.rpartition("⊃")
-        two = rest.split(sign)
-        return hyp, two if len(two) == 2 and all(two) else None
+    `line`: the last line that PM print, "xRy .≡. xSy" or "Hp .⊃: xRy .≡. xSy" (with x∈α .≡. x∈β for classes), with its dots and without a quantifier.
+    `proposition`: what is proved, "R = S" or "H .⊃. R = S", of the same two and in the same order. H is written out there, so that it can be seen
+    that the argument letters are not in it; the line may have "Hp" for it. ∗11·3 (∗10·21) is for the second form only."""
     bare = lambda t: t[1:-1] if re.fullmatch(r"\([^()]*\)|\{[^{}]*\}", t) else t
-    (hyp, ab), (hyp2, sides) = parts(line, "≡"), parts(proposition, "=")
-    if not ab or not sides or hyp != hyp2:
+    one, two = under_hypothesis(line), under_hypothesis(proposition)
+    if not one or not two or bool(one[0]) != bool(two[0]) or one[0] not in ("Hp", two[0]) or "Hp" in two[0]:
         return set()
-    for form, plain, under in ((r"([a-z])∈(.+)", {"10.11", "20.43"}, "10.21"), (r"([a-z])(.+)([a-z])", {"11.11", "21.43"}, "11.3")):
-        m = [re.fullmatch(form, t) for t in ab]
+    cut, sides = main_connective(one[1]), two[1].split("=")
+    if not cut or cut[1] != "≡" or len(sides) != 2 or not all(sides) or any(c in CONNECTIVES + ".:" for t in (cut[0], cut[2], *sides) for c in re.sub(r"\([^()]*\)|\{[^{}]*\}", "", t)):
+        return set()
+    for form, plain, under in ((r"([a-z])∈(.+)()", {"10.11", "20.43"}, "10.21"), (r"([a-z])(.+)([a-z])", {"11.11", "21.43"}, "11.3")):
+        m = [re.fullmatch(form, t) for t in (cut[0], cut[2])]
         if all(m):
-            x = [k.groups() if len(k.groups()) == 3 else (k[1], k[2], "") for k in m]
-            free = {v for v in (x[0][0], x[0][2]) if v}
-            if (x[0][0], x[0][2]) == (x[1][0], x[1][2]) and x[0][0] != x[0][2] and [bare(k[1]) for k in x] == [bare(t) for t in sides] \
-                    and not free & set(hyp.replace("Hp", "") + "".join(sides)):
-                return plain | ({under} if hyp else set())
+            (x, a, y), (x2, b, y2) = m[0].groups(), m[1].groups()
+            if (x, y) == (x2, y2) and x != y and [bare(a), bare(b)] == [bare(t) for t in sides] and not {x, y} - {""} & set(two[0] + two[1]):
+                return plain | ({under} if two[0] else set())
             return set()
     return set()
 
 
-def permits(source, target, record=None, applied=True, ending=None):
-    """The notices under which `source` may leave out `target`. `record`: the text of the authority, which must name the pages.
-    `ending`: (last printed line, proposition), without which N24 never holds."""
-    sec = source.split(".")[0]
-    return [i for i, pages, only, after, what, now in NOTICES
-            if (sec == only if only else sec not in ("23", "25")) and place(source) > place(after) and what(target)
-            and (now or not applied) and (record is None or set(pages) <= pages_named(record))
-            and (i != "N24" or ending is not None and target in equality_ending(*ending))]
+def class_transfer(identity, prop, lemma):
+    """What p. 257 asks for: "a descriptive expression is shown to be identical with a class", and properties of the class are asserted of the expression.
+    The record must say which identity, which property and by which lemma. That the identity is established, and is one of classes, is for the audit to see."""
+    sides = re.sub(r"\s|⊢[.:]*", "", identity).split("=")
+    return len(sides) == 2 and all(sides) and any(c in identity for c in "ʻ℩") and bool(prop.strip()) and bool(lemma.strip())
+
+
+# The evidence for N22 and N24 stands at the end of the record, as " | name: value". In T4-STEPS.csv each has a column of that name.
+EVIDENCE = ("identity", "property_transferred", "last_line", "proposition")
+
+
+def evidence(record):
+    return {m[1]: m[2] for part in (record or "").split(" | ") if (m := re.fullmatch(rf"({'|'.join(EVIDENCE)}|lemma): (.*)", part, re.S))}
+
+
+def permits(source, target, record=None, applied=True):
+    """The notices under which `source` may leave out `target`. `record`: the text of the authority, which must name the pages, with the evidence.
+    Without a record N22 and N24 permit nothing, since they need theirs."""
+    sec, has = source.split(".")[0], evidence(record)
+    shown = {"N22": lambda: class_transfer(has.get("identity", ""), has.get("property_transferred", ""), has.get("lemma", "")),
+             "N24": lambda: target in equality_ending(has.get("last_line", ""), has.get("proposition", ""))}
+    return [i for i, pages, only, first, what, now in NOTICES
+            if (sec == only if only else sec not in ("23", "25")) and place(source) >= place(first) and what(target)
+            and (now or not applied) and (record is None or set(pages) <= pages_named(record)) and (i not in shown or shown[i]())]
 
 
 # ∗23 and ∗25 have what their models leave out, and nothing else. The number of the model for each that is carried over.

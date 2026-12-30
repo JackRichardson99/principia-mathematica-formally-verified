@@ -147,7 +147,7 @@ not a proposal: the approved standard allows none of these. The share is reckone
 | ∗11·23, ∗11·55, ∗13·16 | 110 | 133 |
 | ∗11·23, ∗11·55, ∗13·16, ∗22·33 | 113 | 136 |
 
-"other": a citation that the reconstruction does not use. "a change of scope": by ∗12·1 or ∗12·11, which PM do not mention at the place.
+"other": a citation that the reconstruction does not use. "A change of scope" is a step from one formula to another, where a class or a description has another scope, or is eliminated twice and not once. PM do not mention it at the place. It is kept apart from the reference that proves it: to allow that reference uncited would not allow the change. By ∗10·24 at ∗30·22 ∗30·37; by ∗12·1 at ∗20·25 ∗20·55 ∗20·57 ∗20·58 ∗22·54 ∗22·55 ∗22·6 ∗22·94; by ∗12·11 at ∗21·55 ∗21·57 ∗21·58 ∗23·54 ∗23·55 ∗23·6 ∗23·94; by ∗14·242 at ∗30·501.
 
 ## EXACT routes, on lines and on references
 
