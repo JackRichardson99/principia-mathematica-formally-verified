@@ -86,7 +86,7 @@ PARTIAL routes behind it. So the shares do not overlap, and add up to the number
 | 69 | ∗33·29 | not cited: ∗20·57, for DʻΛ̇, ᗡʻΛ̇ and CʻΛ̇, no identity with a class being cited; our own, in the statement: Λ̇ for the Λ of DʻΛ and ᗡʻΛ | 0 | 0 | 0 | 8 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 70 | ∗35·64 | as in ∗35·61: ∗20·57 | 0 | 0 | 0 | 8 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 71 | ∗35·86 | as in ∗35·85: ∗20·57 | 0 | 0 | 0 | 8 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 72 | ∗35·9 | not cited: ∗33·16 and ∗22·56, for Cʻ, of which the proof says nothing; ∗25·51, from ∼∃̇!(α↑α) to α↑α = Λ̇; ∗20·22, to make the chain; ∗20·57, for Dʻ, ᗡʻ and Cʻ, no identity with a class being cited; our own, in the demonstration: ᗡʻ for the second Dʻ in line (1) | 0 | 0 | 0 | 7 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 72 | ∗35·9 | not cited: ∗30·37 or the like, that α↑α = Λ̇ gives Dʻ(α↑α) = DʻΛ̇, before ∗33·29; ∗33·16 and ∗22·56, for Cʻ, of which the proof says nothing; ∗25·51, from ∼∃̇!(α↑α) to α↑α = Λ̇; ∗20·22, to make the chain; ∗20·57, for Dʻ, ᗡʻ and Cʻ, no identity with a class being cited; our own, in the demonstration: ᗡʻ for the second Dʻ in line (1) | 0 | 0 | 0 | 7 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 73 | ∗32·201 | not cited: a change of scope by ∗12·11 | 0 | 0 | 0 | 6 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 74 | ∗32·211 | not cited: a change of scope by ∗12·11 | 0 | 0 | 0 | 5 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 75 | ∗32·3 | not cited: ∗21·57, for sgʻ(R ∩̇ S) put where the cited proposition has a relation; ∗20·15, to pass to the second line; ∗20·59, to turn round the cited identities and that of the first line | 0 | 0 | 0 | 5 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
@@ -151,7 +151,7 @@ PARTIAL routes behind it. So the shares do not overlap, and add up to the number
 | 134 | ∗34·38 | not cited: ∗22·44; ∗20·57, for the domains and fields at ∗22·72 and ∗22·44, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 135 | ∗34·62 | not cited: ∗23·73, to put the two sums of ∗34·25 into that of ∗34·26; ∗23·7; ∗21·21 and ∗21·22, to turn an equation of relations round and to join two | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 136 | ∗34·702 | not cited: ∗22·56; ∗20·57, for DʻS, ᗡʻS̆ and Cʻ(S / S̆), no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 137 | ∗35·15 | not cited: ∗23·51 ·52, to change the order in (α↿R) ∩̇ (R↾β) ∩̇ (α′↿S) ∩̇ (S↾β′); ∗21·22, to join the equations | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 137 | ∗35·15 | not cited: ∗23·481, R = S .⊃. R ∩̇ T = S ∩̇ T, to put the equals of ∗35·11, and then of ∗35·13·14, in for the factors; ∗23·51 ·52, to change the order in (α↿R) ∩̇ (R↾β) ∩̇ (α′↿S) ∩̇ (S↾β′); ∗21·22, to join the equations | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 138 | ∗35·42 | not cited: ∗21·43 at the end | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 139 | ∗35·421 | not cited: ∗21·43 at the end | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 140 | ∗35·48 | not cited: ∗21·43 at the end. The notice of p. 272 does not cover it: the hypothesis, ᗡʻP ⊂ α, has a description. The two sides have none, and the order is right; if the notice reached a description in the hypothesis alone, the route would be EXACT | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
@@ -233,16 +233,17 @@ not a proposal: the approved standard allows none of these. The share is reckone
 | ∗20·15 | 8 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·52 | 6 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗22·56 | 5 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗30·37 | 5 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | other | 4 | ∗20·631 ∗20·632 ∗21·631 ∗21·632 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗22·44 | 4 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·33 | 4 | ∗23·43 ∗35·834 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| ∗30·37 | 4 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗20·3 | 3 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗21·2 | 3 | ∗25·101 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·34 | 3 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·7 | 3 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗25·51 | 3 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | the converse of ∗23·45, which PM print with ⊃ only | 2 | ∗23·74 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗23·481 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·73 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗24·23 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗24·24 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
@@ -252,7 +253,7 @@ not a proposal: the approved standard allows none of these. The share is reckone
 | ∗31·11 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗31·12 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗34·21 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| that P = Q gives P↾β = Q↾β and α↿P = α↿Q | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| that P = Q gives P↾β = Q↾β, and that P = Q gives α↿P = α↿Q: equals put within ↾ and ↿, for which PM have no proposition | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗14·113 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗14·144 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗20·2 | 1 | ∗24·101 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
@@ -265,6 +266,8 @@ not a proposal: the approved standard allows none of these. The share is reckone
 | ∗22·8 | 1 | ∗24·493 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·41 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·5 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗23·54 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗23·55 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·551 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·8 | 1 | ∗25·493 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·83 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |

@@ -13,7 +13,7 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `798a3e9`: PR #202 on #200, the approved standard of CC-126, version 2.1, and the routes of ∗14, ∗20 and ∗21 under it
 - `99a9534`: PR #206 on #202, version 2.2 of the standard (T3.1) and the reconstruction of ∗20·13 and ∗20·14
 - `21f1a18`: PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)
-- `b70a543`: PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)
+- `86e61b6`: PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)
 - `a74fe86`: PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)
 - `da0372d`: PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)
 - `0bbd9a5`: PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)
@@ -30,7 +30,7 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `47b0ca8`: PR #234 on #232, ∗32, referents and relata of a given term
 - `24b063e`: PR #237 on #234, ∗33, domains, converse domains and fields of relations
 - `28a7c3d`: PR #239 on #237, ∗34, the relative product of two relations
-- `c3a4752`: PR #241 on #239, ∗35, relations with limited domains and converse domains
+- `b6dc437`: PR #241 on #239, ∗35, relations with limited domains and converse domains
 
 5906 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
@@ -173,8 +173,8 @@ One count for each number used in a step, by the reading of the audits. Authorit
 
 | How it stands | Numbers | Routes |
 |---|---|---|
-| tacit (T3) | 759 | 264 |
-| used, not cited | 464 | 266 |
+| tacit (T3) | 761 | 264 |
+| used, not cited | 469 | 266 |
 | left out, as PM announce (T4.1) | 372 | 123 |
 | left out, as PM announce (T4) | 223 | 86 |
 | in Lean only, not a step of PM | 127 | 60 |
