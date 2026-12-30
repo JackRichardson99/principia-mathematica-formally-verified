@@ -1,0 +1,352 @@
+rank,number,page,basis,why_partial,partial_behind_it,cited_directly_by,behind_exact,behind_exact_on_lines,behind_exact_on_references,behind_any,exact_freed_alone,any_freed_alone,share,behind_exact_combined,exact_freed_alone_combined,share_combined
+1,∗20·14,201,lines,not cited: ∗11·55 ∗13·16,,2,168,81,87,580,0,1,61.16,198,0,72.59
+2,∗20·13,201,lines,not cited: ∗11·55 ∗13·16,,1,139,74,65,507,0,0,53.44,169,0,64.10
+3,∗14·202,189,lines,not cited: ∗13·16,,7,66,34,32,334,22,32,28.74,66,22,28.57
+4,∗21·13,214,references,not cited: ∗11·55 ∗13·16,,1,33,7,26,127,0,0,8.10,49,0,11.92
+5,∗21·14,214,as in,not cited: ∗11·55 ∗13·16,∗20·14,1,33,7,26,127,0,0,8.10,49,0,11.92
+6,∗20·59,206,lines,"not cited: ∗11·23, twice",,3,30,15,15,220,0,0,3.60,30,0,3.46
+7,∗14·111,184,lines,not cited: ∗11·23; E1,,4,7,3,4,23,3,6,3.38,7,3,3.37
+8,∗36·11,291,references,"not cited: ∗21·2: a definition gives leave to write one side for the other, and to assert that they are equal is ∗21·2 at that relation",,2,4,1,3,9,3,3,3.10,13,5,6.52
+9,∗20·57,205,lines,not cited: ∗20·21; ∗20·25 for ∗13·183; a change of scope by ∗12·1,∗20·13 ∗20·14,3,22,12,10,176,0,0,2.06,28,0,2.79
+10,∗33·1,262,references,not cited: a change of scope by ∗12·11,,3,22,12,10,189,0,2,2.06,22,0,2.03
+11,∗33·11,262,references,not cited: a change of scope by ∗12·1,∗14·202 ∗20·59 ∗33·1,5,22,12,10,185,0,0,2.06,22,0,2.03
+12,∗33·13,263,references,"not cited: ∗20·59, to turn the cited identity round",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11,27,22,12,10,173,0,0,2.06,22,0,2.03
+13,∗14·241,191,lines,not cited: ∗13·16,∗14·202,1,8,5,3,42,0,0,1.86,8,0,1.84
+14,∗31·1,252,references,not cited: a change of scope by ∗12·11,,2,6,2,4,33,1,1,1.67,6,1,1.66
+15,∗22·43,221,references,not cited: ∗22·33,,4,3,2,1,10,1,4,1.67,3,1,1.67
+16,∗22·48,221,references,not cited: ∗22·33; ∗10·413,,3,6,4,2,28,0,1,1.64,6,0,1.64
+17,∗20·4,204,references,not cited: ∗11·23,,2,4,0,4,10,0,0,1.33,4,0,1.33
+18,∗32·11,257,references,not cited: a change of scope by ∗12·1,∗14·202,2,9,4,5,48,0,0,1.29,9,0,1.20
+19,∗32·111,257,references,not cited: a change of scope by ∗12·1,∗14·202,3,9,3,6,42,0,0,1.17,9,0,1.11
+20,∗33·131,263,as in,as in ∗33·13: ∗20·59,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13,10,13,7,6,132,0,0,1.12,13,0,1.10
+21,∗35·76,286,lines,"not cited: ∗21·43, from each line to an equation, and ∗21·21·22, to make the chain. The notice of p. 272 does not cover it: the last line is ""(1) . (2) . (3)""",,1,1,0,1,1,1,1,1.00,1,0,0.50
+22,∗32·181,258,references,"not cited: ∗20·59, to turn the cited identity round",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗32·111,9,8,3,5,27,0,0,0.84,8,0,0.77
+23,∗32·18,258,references,"not cited: ∗20·59, to turn the cited identity round",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗32·11,9,6,4,2,20,0,0,0.81,6,0,0.72
+24,∗20·19,202,lines,not cited: ∗11·54,∗20·13 ∗20·14,2,2,0,2,3,0,0,0.67,2,0,0.67
+25,∗24·24,232,references,not cited: ∗22·57,∗20·13 ∗20·14,8,3,0,3,22,0,0,0.64,3,0,0.64
+26,∗35·15,281,lines,"not cited: ∗23·481, R = S .⊃. R ∩̇ T = S ∩̇ T, to put the equals of ∗35·11, and then of ∗35·13·14, in for the factors; ∗23·51 ·52, to change the order in (α↿R) ∩̇ (R↾β) ∩̇ (α′↿S) ∩̇ (S↾β′); ∗21·22, to join the equations",∗20·13 ∗20·14,2,2,0,2,5,0,0,0.58,2,0,0.31
+27,∗33·132,263,as in,as in ∗33·13: ∗20·59,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13,3,7,2,5,65,0,0,0.57,7,0,0.57
+28,∗14·32,194,references,not cited: ∗14·21 (twice),∗14·202,1,1,0,1,1,0,0,0.50,1,0,0.50
+29,∗31·12,252,lines,not cited: a change of scope by ∗12·11,∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1,6,4,1,3,30,0,0,0.42,4,0,0.41
+30,∗31·131,252,references,"not cited: ∗21·57, for a description put where the cited proposition has a relation",∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12,9,4,1,3,27,0,0,0.42,4,0,0.41
+31,∗22·55,221,references,"not cited: change of scope, by ∗12·1",∗20·13 ∗20·14,3,2,1,1,9,0,0,0.42,2,0,0.42
+32,∗30·501,250,lines,"not cited: a change of the scope of Qʻz, by ∗14·242",∗14·202,1,4,3,1,19,0,0,0.38,4,0,0.37
+33,∗30·51,250,references,not cited: ∗13·16 ∗10·35,∗14·202 ∗30·501,2,4,3,1,18,0,0,0.38,4,0,0.37
+34,∗14·145,187,lines,not cited: ∗13·16,∗14·111,1,4,3,1,17,0,0,0.38,4,0,0.37
+35,∗30·52,250,references,not cited: ∗14·13,∗14·202 ∗30·501 ∗30·51,1,4,3,1,17,0,0,0.38,4,0,0.37
+36,∗14·142,187,lines,not cited: ∗13·16,,2,4,2,2,19,0,0,0.36,4,0,0.34
+37,∗30·41,250,lines,not cited: ∗14·131,∗14·142 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14,2,4,2,2,17,0,0,0.36,4,0,0.34
+38,∗24·23,232,references,not cited: ∗22·51,∗20·13 ∗20·14,4,1,0,1,7,0,0,0.33,1,0,0.33
+39,∗22·94,225,lines,"not cited: ∗20·17, for the printed ∗10·1; change of scope, by ∗12·1",∗20·13 ∗20·14,2,1,1,0,3,0,0,0.33,1,0,0.33
+40,∗24·45,236,lines,not cited: ∗22·51,∗20·13 ∗20·14,2,1,1,0,3,0,0,0.33,1,0,0.33
+41,∗35·422,283,references,not cited: ∗21·43 at the end,∗20·13 ∗20·14,1,1,0,1,1,0,0,0.33,1,0,0.25
+42,∗22·49,221,references,not cited: ∗22·33; ∗10·413,,4,1,1,0,6,0,1,0.25,1,0,0.25
+43,∗21·19,214,references,not cited: ∗12·11; ∗11·54,∗20·14 ∗21·13 ∗21·14,1,1,0,1,1,0,0,0.25,1,0,0.25
+44,∗21·4,215,references,not cited: ∗11·23,,1,1,0,1,1,0,0,0.25,1,0,0.25
+45,∗35·18,281,as in,"as in ∗35·15: ∗23·481, ∗23·51 ·52 and ∗21·22. And ∗23·5, S = S ∩̇ S, which the model has no need of",∗20·13 ∗20·14 ∗35·15,1,1,0,1,1,0,0,0.25,1,0,0.14
+46,∗34·42,274,lines,"not cited: ∗14·131, to turn Rʻz = PʻQʻz round; ∗14·144, to join it with ∗34·41",∗14·111 ∗14·142 ∗14·145 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗30·41 ∗30·501 ∗30·51 ∗30·52,3,3,2,1,11,0,0,0.22,3,0,0.20
+47,∗20·25,203,lines,not cited: a change of scope by ∗12·1,∗20·13 ∗20·14,1,1,0,1,8,0,0,0.20,1,0,0.20
+48,∗33·16,263,lines,"not cited: ∗20·57, for CʻR, no identity with a class being cited; author-corrected (1912, p. 263): ∗22·34 for the printed ∗20·34",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132,12,2,1,1,30,0,0,0.17,2,0,0.17
+49,∗24·48,236,lines,not cited: ∗22·51 ∗22·57,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24,3,1,0,1,5,0,0,0.17,1,0,0.17
+50,∗37·74,310,lines,"not cited: a change of scope: ∗37·706 is used with ∃! for ψ, and there gives ""∃! R⃗ʻy"" with the scope of the description round the whole, where ∗33·31 has R⃗ʻy as a class",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗32·11 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13,2,2,0,2,5,0,0,0.15,2,0,0.15
+51,∗37·77,310,references,"not cited: ∗20·57, ᗡʻR, at ∗22·42 and for β in ∗37·74 standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗32·11 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗37·74,2,2,0,2,3,0,0,0.15,2,0,0.15
+52,∗24·35,233,references,not cited: ∗22·51,∗20·13 ∗20·14 ∗22·48,2,1,0,1,5,0,0,0.14,1,0,0.14
+53,∗24·431,235,lines,not cited: ∗22·51 ∗22·7,∗20·13 ∗20·14 ∗24·24,2,1,0,1,3,0,0,0.14,1,0,0.14
+54,∗24·432,236,lines,not cited: ∗22·51 ∗22·52 ∗22·7 ∗22·57,∗20·13 ∗20·14 ∗22·48 ∗24·35,2,1,0,1,3,0,0,0.14,1,0,0.14
+55,∗35·61,285,lines,"not cited: ∗20·57, for Dʻ(α↿R), no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13,6,2,0,2,26,0,0,0.13,2,0,0.12
+56,∗35·64,285,as in,as in ∗35·61: ∗20·57,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·61,6,2,0,2,19,0,0,0.13,2,0,0.12
+57,∗31·33,253,lines,"not cited: ∗21·57, for a description put where the cited proposition has a relation",∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131,3,1,0,1,4,0,0,0.11,1,0,0.11
+58,∗31·51,254,lines,"not cited: ∗21·57, for a description put where the cited proposition has a relation; ∗21·18; ∗21·17, by ∗12·11, at P̆",∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗31·33,1,1,0,1,1,0,0,0.11,1,0,0.11
+59,∗35·51,284,lines,"not cited: ∗21·43 at the end, and ∗21·57, for the description Cnvʻ(α↿R). The notice of p. 272 covers no description",∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131,2,1,0,1,3,0,0,0.11,1,0,0.10
+60,∗35·53,284,as in,as in ∗35·51: ∗21·43 and ∗21·57,∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗35·51,1,1,0,1,1,0,0,0.11,1,0,0.10
+61,∗37·402,303,lines,"not cited: ∗20·57, Dʻ(α↿R↾β) and ᗡʻ(α↿R↾β), at the end standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13,2,1,0,1,4,0,0,0.10,1,0,0.10
+62,∗33·161,263,references,"not cited: ∗20·57, for DʻR and ᗡʻR, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16,5,1,0,1,11,0,0,0.08,1,0,0.08
+63,∗33·352,266,lines,"not cited: ∗20·57, for DʻR and ᗡʻR at ∗22·59, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16,2,1,1,0,4,0,0,0.08,1,0,0.08
+64,∗37·771,310,as in,"not cited: ∗20·57, DʻR, at ∗22·42 and for α in ∗37·75 standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗32·11 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗37·74 ∗37·77,1,1,0,1,1,0,0,0.07,1,0,0.07
+65,∗14·144,187,lines,not cited: ∗13·16 (twice); E11,∗14·111,2,1,1,0,6,0,0,0.07,1,0,0.07
+66,∗34·31,272,lines,"not cited: ∗20·57, for ᗡʻP and DʻQ, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132,1,1,0,1,3,0,0,0.07,1,0,0.07
+67,∗35·89,289,lines,"not cited: ∗25·15, for the second half; ∗21·43, for the first. The notice of p. 272 does not cover it: the last line is two implications together, and the second is no equivalence; PM's own, 1912: ""α↑γ"" for ""β↑γ"" in the statement",,1,1,0,1,2,0,0,0.07,1,0,0.07
+68,∗35·891,289,lines,"not cited: ∗24·51, from ∼∃!α to α = Λ, before ∗35·88; ∗21·21, to turn (1) round",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗34·31 ∗35·89,1,1,0,1,1,0,0,0.07,1,0,0.07
+69,∗33·241,264,references,"not cited: ∗20·57, for DʻR, ᗡʻR and CʻR, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132,4,1,0,1,17,0,0,0.07,1,0,0.06
+70,∗37·11,296,references,"not cited: a change of scope, by ∗12·1: ∗30·3 has a letter for a term, and R“β, an abstract, stands for it",∗14·202,7,1,0,1,13,0,0,0.07,1,0,0.06
+71,∗35·21,281,lines,"not cited: ∗21·43, from (1) and (2) to the equations. The notice of p. 272 does not cover it: the last line is ""(1) . (2)"" and no equivalence between the sides of an equation",,6,1,0,1,10,0,1,0.07,1,0,0.06
+72,∗35·75,286,lines,"not cited: ∗23·54, R = S .⊃: R ⋐ T .≡. S ⋐ T, to put ∗35·21 into ∗35·441 and ·44 in (3) and (4); ∗24·23 and ∗22·51, for Λ ∩ DʻR = Λ; ∗20·22, to join that to ∗35·61; ∗20·57, for DʻR and Dʻ(Λ↿R), no identity with a class being cited; ∗21·21·22, to go from (1) to (4) to the chain",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·21 ∗35·61 ∗35·64,1,1,0,1,2,0,0,0.07,1,0,0.06
+73,∗37·34,302,lines,"not cited: a change of scope, by ∗12·1: ∗37·11 is used at Q“γ, an abstract, where it has a letter for a class; ∗20·59 and ∗20·57: ∗37·11 has the description first, and has to be turned round before the class can be put for it",∗14·111 ∗14·142 ∗14·145 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗30·41 ∗30·501 ∗30·51 ∗30·52 ∗34·42 ∗37·11,2,1,0,1,2,0,0,0.07,1,0,0.06
+74,∗33·2,264,lines,"not cited: ∗20·57, for ᗡʻR and DʻR̆, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,6,1,0,1,23,0,0,0.06,1,0,0.06
+75,∗37·4,303,lines,"not cited: ∗20·57, ᗡʻ(α↿R), at the end standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,1,1,0,1,15,0,0,0.06,1,0,0.06
+76,∗37·401,303,as in,"not cited: ∗20·57, Dʻ(R↾β), at the end standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗37·4,3,1,0,1,14,0,0,0.06,1,0,0.06
+77,∗33·43,267,lines,"not cited: ∗30·18, to put Rʻy for x",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,4,1,0,1,10,0,0,0.06,1,0,0.06
+78,∗35·65,285,references,"not cited: ∗20·57, for ᗡʻR at ∗22·621, no identity with a class being cited; ∗20·22, to join the equations",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·61 ∗35·64,1,1,0,1,9,0,0,0.06,1,0,0.06
+79,∗34·2,270,lines,"not cited: ∗21·57, for Cnvʻ(R | S), no identity with a relation being cited",∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131,4,1,0,1,8,0,0,0.06,1,0,0.06
+80,∗37·43,304,lines,"not cited: ∗20·59: ∗37·401 and ∗35·65 have the description first, and line (1) has it second",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗35·61 ∗35·64 ∗35·65 ∗37·4 ∗37·401,3,1,0,1,8,0,0,0.06,1,0,0.06
+81,∗37·32,301,lines,"not cited: ∗20·57, Dʻ(P | Q), at (2), and the descriptions of the second half standing for the letter of a class, with no identity of a description with a class cited; ∗20·22, to join its equations; ∗30·37, to put Q̆ | P̆ for Cnvʻ(P | Q) within ""Dʻ""; ∗31·12, to have P̆ and Q̆ for CnvʻP and CnvʻQ; equals put within ""R̆“"": α = β .⊃. R̆“α = R̆“β has no number in PM, where ∗33·2 puts ᗡʻP for DʻP̆; exchange: ∗11·23, cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2 ∗34·2,3,1,0,1,4,0,0,0.06,1,0,0.06
+82,∗34·27,271,lines,"not cited: ∗11·2, an exchange of (y) and (z); exchange: ∗11·2 at (y) and (z), uncited",∗20·14 ∗21·13 ∗21·14,2,1,0,1,8,0,0,0.05,1,0,0.05
+83,∗34·28,271,as in,"as in ∗34·27: ∗11·2, an exchange of quantifiers; exchange: ∗11·2, as at ∗34·27, uncited",∗20·14 ∗21·13 ∗21·14 ∗34·27,2,1,0,1,7,0,0,0.05,1,0,0.05
+84,∗34·8,276,lines,"not cited: ∗21·43, in line (3)",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·27 ∗34·28,2,1,0,1,5,0,0,0.05,1,0,0.05
+85,∗34·82,277,lines,"not cited: ∗21·43, in line (2)",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·27 ∗34·28 ∗34·8,1,1,0,1,3,0,0,0.05,1,0,0.05
+86,∗34·55,275,references,"not cited: ∗11·2, an exchange of (y) and (z); exchange: ∗11·2 at (y) and (z), uncited",,1,1,0,1,2,0,0,0.05,1,0,0.05
+87,∗34·84,277,lines,"not cited: ∗20·57, for R⃖ʻx and R⃖ʻy at ∗20·31, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·27 ∗34·28 ∗34·8 ∗34·82,1,1,0,1,2,0,0,0.05,1,0,0.05
+88,∗34·83,277,lines,"not cited: ∗21·43, in the first line",∗14·202 ∗20·13 ∗20·14 ∗32·111 ∗34·55,1,1,0,1,1,0,0,0.05,1,0,0.05
+89,∗34·841,277,lines,"not cited: ∗20·57, for R⃖ʻx and R⃖ʻy where their equation is turned round, no identity with a class being cited; ∗21·43, in the last line",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·27 ∗34·28 ∗34·8 ∗34·82 ∗34·84,1,1,0,1,1,0,0,0.05,1,0,0.05
+90,∗32·2,258,references,not cited: a change of scope by ∗12·11,,1,0,0,0,21,0,0,0.00,0,0,0.00
+91,∗32·21,258,references,not cited: a change of scope by ∗12·11,∗14·202 ∗32·2,2,0,0,0,20,0,0,0.00,0,0,0.00
+92,∗21·57,215,references,not cited: ∗21·21; ∗21·25 for ∗13·183; a change of scope by ∗12·11,∗20·14 ∗21·13 ∗21·14,2,0,0,0,19,0,0,0.00,0,0,0.00
+93,∗33·21,264,as in,as in ∗33·2: ∗20·57,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2,4,0,0,0,13,0,0,0.00,0,0,0.00
+94,∗32·201,258,references,not cited: a change of scope by ∗12·11,,1,0,0,0,10,0,0,0.00,0,0,0.00
+95,∗32·211,258,references,not cited: a change of scope by ∗12·11,∗14·202 ∗32·201,3,0,0,0,9,0,0,0.00,0,0,0.00
+96,∗35·85,288,lines,"not cited: ∗20·57, for Dʻ(α↑β), no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13,2,0,0,0,9,0,0,0.00,0,0,0.00
+97,∗33·29,266,references,"not cited: ∗20·57, for DʻΛ̇, ᗡʻΛ̇ and CʻΛ̇, no identity with a class being cited; our own, in the statement: Λ̇ for the Λ of DʻΛ and ᗡʻΛ",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241,1,0,0,0,8,0,0,0.00,0,0,0.00
+98,∗35·86,288,as in,as in ∗35·85: ∗20·57,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·85,1,0,0,0,8,0,0,0.00,0,0,0.00
+99,∗37·25,300,lines,"not cited: ∗20·57, DʻR and ᗡʻR, at the end standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,2,0,0,0,8,0,0,0.00,0,0,0.00
+100,∗35·9,289,lines,"not cited: ∗30·37 or the like, that α↑α = Λ̇ gives Dʻ(α↑α) = DʻΛ̇, before ∗33·29; ∗33·16 and ∗22·56, for Cʻ, of which the proof says nothing; ∗25·51, from ∼∃̇!(α↑α) to α↑α = Λ̇; ∗20·22, to make the chain; ∗20·57, for Dʻ, ᗡʻ and Cʻ, no identity with a class being cited; our own, in the demonstration: ᗡʻ for the second Dʻ in line (1)",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86,2,0,0,0,7,0,0,0.00,0,0,0.00
+101,∗37·261,300,references,"not cited: ∗20·57, DʻR and ᗡʻR̆ standing for the letter of a class, with no identity of a description with a class cited; ∗22·481, to put equals within ∩; equals put within ""R̆“"": α = β .⊃. R̆“α = R̆“β has no number in PM",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2 ∗33·21,2,0,0,0,7,0,0,0.00,0,0,0.00
+102,∗37·3,301,lines,"not cited: ∗21·57, to put for sgʻ(P | Q) the relation that ∗32·23 says it is; ∗20·15, from an equivalence to an equation of classes, at the second and third lines; ∗20·59 and ∗20·57: ∗32·13 has the description first, and has to be turned round before the class can be put for it",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗32·11 ∗32·18 ∗32·2 ∗32·21,4,0,0,0,7,0,0,0.00,0,0,0.00
+103,∗32·3,259,lines,"not cited: ∗21·57, for sgʻ(R ∩̇ S) put where the cited proposition has a relation; ∗20·15, to pass to the second line; ∗20·59, to turn round the cited identities and that of the first line",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗32·11 ∗32·2 ∗32·21,5,0,0,0,5,0,0,0.00,0,0,0.00
+104,∗33·26,265,lines,"not cited: ∗20·57, for Dʻ(R ⊍ S), no identity with a class being cited; author-corrected (1912, p. 265): ∗23·34 for the printed ∗21·34",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13,3,0,0,0,5,0,0,0.00,0,0,0.00
+105,∗35·451,283,lines,"not cited: ∗21·43 at the end. The notice of p. 272 does not cover it: the last line has the sides in the other order, xRy .≡. x(α↿R)y for α↿R = R, and the hypothesis has a description",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,4,0,0,0,5,0,0,0.00,0,0,0.00
+106,∗35·93,290,lines,"not cited: ∗20·57 and ∗20·59, to put α for Dʻ(α↑α): ∗35·9, which is cited, has the description first, and the notice of p. 257 does not cover the turning round; ∗20·22, since ∗35·9 has Dʻ(α↑α) = ᗡʻ(α↑α) = Cʻ(α↑α) = α, and what is wanted is Dʻ(α↑α) = α",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9,3,0,0,0,5,0,0,0.00,0,0,0.00
+107,∗37·27,301,references,"not cited: ∗20·22, to join the equations, and ∗20·57, DʻR and ᗡʻR standing for the letter of a class, with no identity of a description with a class cited; ∗22·51, for the order of β ∩ ᗡʻR; equals put within ""R“"": α = β .⊃. R“α = R“β has no number in PM",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗37·25,2,0,0,0,5,0,0,0.00,0,0,0.00
+108,∗37·271,301,references,"not cited: ∗20·22, to join the equations, and ∗20·57, DʻR and ᗡʻR standing for the letter of a class, with no identity of a description with a class cited; ∗22·51, for the order of α ∩ DʻR; equals put within ""R̆“"": α = β .⊃. R̆“α = R̆“β has no number in PM",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2 ∗33·21 ∗37·25 ∗37·261,2,0,0,0,5,0,0,0.00,0,0,0.00
+109,∗33·4,267,lines,"not cited: ∗20·57, for DʻR, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13,2,0,0,0,4,0,0,0.00,0,0,0.00
+110,∗34·37,274,references,"not cited: ∗20·57, for Dʻ(P | Q), ᗡʻ(P | Q), DʻP, ᗡʻQ and Cʻ(P | Q), no identity with a class being cited; our own: ∗33·16 for ∗33·161. PM do not correct it",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·161,2,0,0,0,4,0,0,0.00,0,0,0.00
+111,∗24·4,234,lines,not cited: ∗22·51 ∗22·57,∗20·13 ∗20·14,2,0,0,0,3,0,0,0.00,0,0,0.00
+112,∗24·411,235,lines,not cited: ∗22·51,∗20·13 ∗20·14,2,0,0,0,3,0,0,0.00,0,0,0.00
+113,∗33·123,262,references,"not cited: a change of scope by ∗12·1, if α is any class",∗14·202 ∗14·241 ∗20·59 ∗33·1 ∗33·11,1,0,0,0,3,0,0,0.00,0,0,0.00
+114,∗33·41,267,as in,as in ∗33·4: ∗20·57,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗33·4,2,0,0,0,3,0,0,0.00,0,0,0.00
+115,∗34·25,271,lines,"not cited: ∗21·43, at the end",∗20·13 ∗20·14,2,0,0,0,3,0,0,0.00,0,0,0.00
+116,∗34·53,275,references,"not cited: ∗22·51; ∗20·57, for DʻR and ᗡʻR there, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,1,0,0,0,3,0,0,0.00,0,0,0.00
+117,∗37·301,301,as in,"not cited: ∗21·57, for gsʻ(P | Q); ∗20·15, as at ∗37·3; ∗20·59 and ∗20·57: ∗32·131 has the description first, and has to be turned round before the class can be put for it; ∗31·11, to have y Q̆ z where the model has yQz, which the model does not want",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗32·11 ∗32·18 ∗32·2 ∗32·21 ∗37·3,1,0,0,0,3,0,0,0.00,0,0,0.00
+118,∗32·24,258,lines,"not cited: ∗21·57, for a description put where the cited propositions have a relation; ∗20·59 for a relation (∗21 has no number for it), to turn the first identity round; ∗20·25, to pass from equal classes to equations with α; our own: y for the x of the 4th and 5th lines, which PM's errata do not mention",∗14·202 ∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗21·57 ∗32·2 ∗32·201 ∗32·21 ∗32·211,1,0,0,0,2,0,0,0.00,0,0,0.00
+119,∗33·27,265,lines,"not cited: ∗20·57, for ᗡʻR, DʻR̆ and Dʻ(R ⊍ R̆), no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·2 ∗33·26,2,0,0,0,2,0,0,0.00,0,0,0.00
+120,∗33·32,266,lines,"not cited: ∗24·51; our own, in the statement: R ∩̇ S = Λ̇ for R ∩̇ S = Λ",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,2,0,0,0,2,0,0,0.00,0,0,0.00
+121,∗33·45,267,lines,"not cited: ∗13·16, before ∗13·195",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131,2,0,0,0,2,0,0,0.00,0,0,0.00
+122,∗33·6,268,lines,"not cited: changes of scope by ∗12·1 at α and ∗12·11 at R, if they are any class and relation",∗14·202 ∗14·241 ∗20·13 ∗20·14 ∗20·59 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·123,2,0,0,0,2,0,0,0.00,0,0,0.00
+123,∗34·26,271,as in,as in ∗34·25: ∗21·43,∗20·13 ∗20·14 ∗34·25,1,0,0,0,2,0,0,0.00,0,0,0.00
+124,∗34·301,272,references,"not cited: ∗24·51; ∗25·51; our own, in the statement: Λ̇ for the second Λ",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,1,0,0,0,2,0,0,0.00,0,0,0.00
+125,∗34·35,273,lines,"not cited: ∗20·57, for ᗡʻR and DʻP, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132,2,0,0,0,2,0,0,0.00,0,0,0.00
+126,∗34·531,275,references,not cited: ∗24·51; ∗25·51,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·53,1,0,0,0,2,0,0,0.00,0,0,0.00
+127,∗35·35,282,lines,"not cited: ∗21·43 at the end. The notice of p. 272 does not cover it: α ∩ DʻR has a description in it, and descriptions are refused (standard §4.8 (2))",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,2,0,0,0,2,0,0,0.00,0,0,0.00
+128,∗35·42,283,references,not cited: ∗21·43 at the end,∗20·13 ∗20·14,1,0,0,0,2,0,0,0.00,0,0,0.00
+129,∗35·641,285,references,"not cited: ∗20·22, to join ∗35·61 to the hypothesis; ∗20·57, for Dʻ(α↿R), no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·61,1,0,0,0,2,0,0,0.00,0,0,0.00
+130,∗36·3,292,lines,"not cited: ∗21·43 at the end. The notice of p. 272 does not cover it: α ∩ CʻP has a description in it, and the last line is ""(1) . ∗36·13"" and no equivalence between the two sides",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·161 ∗36·11,2,0,0,0,2,0,0,0.00,0,0,0.00
+131,∗37·16,297,references,"not cited: ∗20·57, ᗡʻR and DʻR̆ standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2,1,0,0,0,2,0,0,0.00,0,0,0.00
+132,∗37·28,301,references,"not cited: ∗20·57, ᗡʻR and DʻR, at ∗24·11 standing for the letter of a class, with no identity of a description with a class cited; ∗20·59, to turn the equations of ∗37·27 ·271 round",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2 ∗33·21 ∗37·25 ∗37·261 ∗37·27 ∗37·271,2,0,0,0,2,0,0,0.00,0,0,0.00
+133,∗37·302,301,references,"not cited: ∗30·36, to pass from R⃗ = (P | Q)⃗ to R⃗ʻz = (P | Q)⃗ʻz; ∗21·57, for the descriptions of relations in ∗32·23 ·231; ∗20·22 with ∗20·57, to join the equations of ∗37·3 ·301",∗14·202 ∗20·13 ∗20·14 ∗20·25 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗32·11 ∗32·18 ∗32·2 ∗32·201 ∗32·21 ∗32·211 ∗37·3 ∗37·301,1,0,0,0,2,0,0,0.00,0,0,0.00
+134,∗37·411,304,lines,"not cited: ∗30·37, to put equals within ""Dʻ""; ∗21·21, to turn ∗35·21 round; ∗20·59 and ∗20·57: ∗37·401 has the description first, and has to be turned round before the class can be put for it",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·21 ∗37·4 ∗37·401 ∗37·402,2,0,0,0,2,0,0,0.00,0,0,0.00
+135,∗37·412,304,lines,"not cited: ∗30·37, to put equals within ""Dʻ""; ∗20·59 and ∗20·57: ∗37·401 has the description first, and has to be turned round before the class can be put for it",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗37·4 ∗37·401,2,0,0,0,2,0,0,0.00,0,0,0.00
+136,∗37·66,307,lines,"not cited: a change of scope, by ∗12·1: ∗13·195 has a letter γ for a term, and the class R̆“α ∩ β stands for it; ∗22·51, since ∗22·43 is α ∩ β ⊂ α, and R̆“α ∩ β ⊂ β is wanted",∗22·43,2,0,0,0,2,0,0,0.00,0,0,0.00
+137,∗37·68,308,lines,"not cited: ∗14·142, to pass from the equation of the two descriptions to the equivalence of the equations with x; ∗20·15, from an equivalence to an equation of classes; our own, in the demonstration: R“γ for the ""R“z"" of the last line",∗14·111 ∗14·144 ∗14·145 ∗14·202 ∗14·241 ∗20·13 ∗20·14 ∗30·501 ∗30·51 ∗30·52,1,0,0,0,2,0,0,0.00,0,0,0.00
+138,∗20·55,205,lines,not cited: ∗20·21; a change of scope by ∗12·1,∗20·13 ∗20·14,1,0,0,0,1,0,0,0.00,0,0,0.00
+139,∗20·631,207,lines,citations not used: ∗20·151 ∗20·01 ∗10·121,∗20·13 ∗20·14,1,0,0,0,1,0,0,0.00,0,0,0.00
+140,∗20·632,207,lines,citation not used: ∗10·122,,1,0,0,0,1,0,1,0.00,0,0,0.00
+141,∗21·55,215,references,not cited: ∗21·21; a change of scope by ∗12·11,∗20·14 ∗21·13 ∗21·14,1,0,0,0,1,0,0,0.00,0,0,0.00
+142,∗22·32,220,references,not cited: ∗20·3; ∗20·15 (∗20·13),∗20·13 ∗20·14,1,0,0,0,1,0,0,0.00,0,0,0.00
+143,∗22·54,221,references,"not cited: change of scope, by ∗12·1",∗20·13 ∗20·14,1,0,0,0,1,0,0,0.00,0,0,0.00
+144,∗22·6,222,lines,"not cited: ∗20·17, for the printed ∗10·1; change of scope, by ∗12·1",∗20·13 ∗20·14,1,0,0,0,1,0,0,0.00,0,0,0.00
+145,∗24·101,231,references,not cited: ∗20·2,,1,0,0,0,1,0,1,0.00,0,0,0.00
+146,∗24·34,233,references,not cited: ∗22·51,∗20·13 ∗20·14 ∗22·48 ∗24·23,1,0,0,0,1,0,0,0.00,0,0,0.00
+147,∗24·36,233,references,not cited: ∗22·57,∗20·13 ∗20·14 ∗24·24,1,0,0,0,1,0,0,0.00,0,0,0.00
+148,∗24·37,234,lines,not cited: ∗13·16,∗20·13 ∗20·14,1,0,0,0,1,0,0,0.00,0,0,0.00
+149,∗24·401,234,lines,not cited: ∗22·51 ∗22·57,∗20·13 ∗20·14 ∗24·24,1,0,0,0,1,0,0,0.00,0,0,0.00
+150,∗24·412,235,lines,not cited: ∗22·52 ∗22·51 ∗24·24 ∗22·57,∗20·13 ∗20·14 ∗24·23 ∗24·411,1,0,0,0,1,0,0,0.00,0,0,0.00
+151,∗24·47,236,lines,not cited: ∗22·51,∗20·13 ∗20·14,1,0,0,0,1,0,0,0.00,0,0,0.00
+152,∗24·481,237,lines,not cited: ∗22·51,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48,1,0,0,0,1,0,0,0.00,0,0,0.00
+153,∗24·49,238,lines,not cited: ∗22·57,∗20·13 ∗20·14 ∗24·24,1,0,0,0,1,0,0,0.00,0,0,0.00
+154,∗24·491,238,lines,not cited: ∗22·52 ∗22·57,∗20·13 ∗20·14 ∗22·48 ∗24·4,1,0,0,0,1,0,0,0.00,0,0,0.00
+155,∗24·492,238,lines,not cited: ∗22·51 ∗22·57,∗20·13 ∗20·14 ∗22·48,1,0,0,0,1,0,0,0.00,0,0,0.00
+156,∗24·493,238,lines,not cited: ∗22·8,∗20·13 ∗20·14,1,0,0,0,1,0,0,0.00,0,0,0.00
+157,∗24·494,238,lines,not cited: ∗22·51 ∗22·57,∗20·13 ∗20·14 ∗24·24,1,0,0,0,1,0,0,0.00,0,0,0.00
+158,∗24·495,239,lines,not cited: ∗22·51 ∗22·52 ∗24·23 ∗24·24,∗20·13 ∗20·14,1,0,0,0,1,0,0,0.00,0,0,0.00
+159,∗25·24,242,as in,not cited: ∗23·57,∗20·13 ∗20·14 ∗24·24,1,0,0,0,1,0,0,0.00,0,0,0.00
+160,∗31·14,252,lines,"not cited: ∗21·57, for a description put where the cited proposition has a relation; ∗21·2",∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131,1,0,0,0,1,0,0,0.00,0,0,0.00
+161,∗31·21,253,lines,"not cited: ∗21·57, for a description put where the cited proposition has a relation",∗14·202 ∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131,1,0,0,0,1,0,0,0.00,0,0,0.00
+162,∗31·4,254,references,not cited: ∗11·2,,1,0,0,0,1,0,0,0.00,0,0,0.00
+163,∗32·241,259,as in,"as in ∗32·24: ∗21·57, ∗20·59 for a relation, and ∗20·25",∗14·202 ∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗21·57 ∗32·2 ∗32·201 ∗32·21 ∗32·211 ∗32·24,1,0,0,0,1,0,0,0.00,0,0,0.00
+164,∗33·102,262,as in,as in ∗33·1: a change of scope by ∗12·11,∗33·1,1,0,0,0,1,0,0,0.00,0,0,0.00
+165,∗33·181,263,lines,"not cited: ∗22·57; ∗20·57, for DʻR and ᗡʻR, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16,1,0,0,0,1,0,0,0.00,0,0,0.00
+166,∗33·22,264,lines,"not cited: ∗22·57; ∗20·57, for DʻR, ᗡʻR and CʻR̆, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·2 ∗33·21,1,0,0,0,1,0,0,0.00,0,0,0.00
+167,∗33·261,265,as in,"as in ∗33·26: ∗20·57; author-corrected, as ∗33·26",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·26,1,0,0,0,1,0,0,0.00,0,0,0.00
+168,∗33·271,265,as in,"not cited: ∗22·57; and, as in ∗33·27, ∗20·57",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·2 ∗33·26 ∗33·27,1,0,0,0,1,0,0,0.00,0,0,0.00
+169,∗33·47,268,lines,"not cited: ∗24·51; ∗20·59 and ∗20·3, to have the membership from the cited identity ∗33·41; ∗20·57, for R⃗ʻy and S⃗ʻy, no identity with a class being cited",∗14·142 ∗14·202 ∗14·241 ∗20·13 ∗20·14 ∗20·25 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗30·41 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗33·4 ∗33·41,1,0,0,0,1,0,0,0.00,0,0,0.00
+170,∗34·302,272,lines,"not cited: ∗22·58, ∗22·49, ∗22·51, ∗24·13 and ∗22·44, from Cʻ to ᗡʻ and Dʻ; ∗20·57, for the domains and fields there, no identity with a class being cited; our own, in the demonstration: Λ̇ for the first Λ of the second line",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗34·301,1,0,0,0,1,0,0,0.00,0,0,0.00
+171,∗34·351,273,as in,"as in ∗34·35: ∗20·57. And ∗22·51, which the model has no need of",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗34·35,1,0,0,0,1,0,0,0.00,0,0,0.00
+172,∗34·38,274,references,"not cited: ∗22·44; ∗20·57, for the domains and fields at ∗22·72 and ∗22·44, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·161 ∗34·37,1,0,0,0,1,0,0,0.00,0,0,0.00
+173,∗34·62,275,lines,"not cited: ∗23·73, to put the two sums of ∗34·25 into that of ∗34·26; ∗23·7; ∗21·21 and ∗21·22, to turn an equation of relations round and to join two",∗20·13 ∗20·14 ∗34·25 ∗34·26,1,0,0,0,1,0,0,0.00,0,0,0.00
+174,∗34·702,276,lines,"not cited: ∗22·56; ∗20·57, for DʻS, ᗡʻS̆ and Cʻ(S | S̆), no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·161 ∗33·2 ∗33·21 ∗34·37,1,0,0,0,1,0,0,0.00,0,0,0.00
+175,∗35·421,283,references,not cited: ∗21·43 at the end,∗20·13 ∗20·14,1,0,0,0,1,0,0,0.00,0,0,0.00
+176,∗35·48,284,lines,"not cited: ∗21·43 at the end. The notice of p. 272 does not cover it: the hypothesis, ᗡʻP ⊂ α, has a description. The two sides have none, and the order is right; if the notice reached a description in the hypothesis alone, the route would be EXACT",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,1,0,0,0,1,0,0,0.00,0,0,0.00
+177,∗35·63,285,lines,"not cited: ∗30·37 or the like, that α↿R = R gives Dʻ(α↿R) = DʻR; ∗20·22, to join that to ∗35·61; ∗22·51, since ∗22·621 has DʻR ∩ α; ∗20·57, for DʻR, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451 ∗35·61,1,0,0,0,1,0,0,0.00,0,0,0.00
+178,∗35·642,285,references,"not cited: ∗20·22, to join ∗35·64 to the hypothesis; ∗20·57, for ᗡʻ(R↾α), no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·61 ∗35·64,1,0,0,0,1,0,0,0.00,0,0,0.00
+179,∗35·643,285,references,"not cited: ∗25·36, R = Λ̇ .⊃. R ⊍ S = S; ∗21·22, to join the equations",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·42 ∗35·61 ∗35·641,1,0,0,0,1,0,0,0.00,0,0,0.00
+180,∗35·671,285,lines,"not cited: ∗20·57, for Dʻ(R | S) and Dʻ(R↾DʻS), no identity with a class being cited; exchange: ∗11·23, cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13,1,0,0,0,1,0,0,0.00,0,0,0.00
+181,∗35·68,285,lines,"not cited: ∗22·43, α ∩ β ⊂ α, for the first line, and ∗30·37 or the like, to use ∗35·21 within ""Dʻ""; ∗20·57, for the domains and converse domains, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗22·49 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·53 ∗34·531 ∗35·21 ∗35·61 ∗35·64,1,0,0,0,1,0,0,0.00,0,0,0.00
+182,∗35·7,286,lines,"not cited: ∗20·57 and ∗20·59, to go from y ∈ ᗡʻ(R↾β) to y ∈ β ∩ ᗡʻR. PM cite the identity there, ∗35·64, but it has the description first and ∗20·57 the class: the turning round is not covered by the notice of p. 257",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·43 ∗35·61 ∗35·64,1,0,0,0,1,0,0,0.00,0,0,0.00
+183,∗35·881,288,lines,not cited: ∗21·43 at the end. The notice of p. 272 does not cover it: DʻR↑β has a description in it,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,1,0,0,0,1,0,0,0.00,0,0,0.00
+184,∗35·931,290,as in,"as in ∗35·93: ∗20·57, ∗20·59 and ∗20·22",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93,1,0,0,0,1,0,0,0.00,0,0,0.00
+185,∗35·932,290,as in,"as in ∗35·93: ∗20·57 and ∗20·59. ∗20·22 is not wanted, since ∗35·9 has Cʻ(α↑α) = α as its last equation",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93,1,0,0,0,1,0,0,0.00,0,0,0.00
+186,∗36·25,292,lines,"not cited: ∗21·43, from P⥏α = P to x(P⥏α)y .≡. xPy, in the first line",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·352 ∗36·11,1,0,0,0,1,0,0,0.00,0,0,0.00
+187,∗37·12,296,references,"not cited: ∗20·59 and ∗20·57: ∗37·11 has the description first, and has to be turned round before R“β can be put for R_∈ʻβ",∗14·142 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗30·41 ∗37·11,1,0,0,0,1,0,0,0.00,0,0,0.00
+188,∗37·131,297,lines,"not cited: ∗20·25, in the first line: from P“β = Q“β to α = P“β .≡. α = Q“β; ∗21·43, at the end",∗20·14 ∗21·13 ∗21·14,1,0,0,0,1,0,0,0.00,0,0,0.00
+189,∗37·262,300,references,"not cited: equals put within ""R“"": α = β .⊃. R“α = R“β has no number in PM",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,1,0,0,0,1,0,0,0.00,0,0,0.00
+190,∗37·31,301,lines,"not cited: ∗21·57, sgʻ(P | Q) standing for the letter R of ∗34·42; ∗20·59 and ∗20·57: ∗37·11 has the description first, and has to be turned round before the class can be put for it",∗14·111 ∗14·142 ∗14·145 ∗14·202 ∗14·241 ∗20·13 ∗20·14 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗30·41 ∗30·501 ∗30·51 ∗30·52 ∗32·11 ∗32·18 ∗32·2 ∗32·21 ∗34·42 ∗37·11 ∗37·3,1,0,0,0,1,0,0,0.00,0,0,0.00
+191,∗37·321,302,references,"not cited: ∗20·22 and ∗20·21, to join the equations and turn one round, and ∗20·57, Dʻ(P | Q), DʻP and DʻQ standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2 ∗34·2 ∗37·25 ∗37·27 ∗37·32,1,0,0,0,1,0,0,0.00,0,0,0.00
+192,∗37·322,302,references,"not cited: ∗20·22 and ∗20·21, to join the equations and turn one round, and ∗20·57, ᗡʻ(P | Q), ᗡʻQ and ᗡʻP standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2 ∗33·21 ∗34·2 ∗37·25 ∗37·261 ∗37·271 ∗37·32,1,0,0,0,1,0,0,0.00,0,0,0.00
+193,∗37·351,302,references,"not cited: ∗20·59 and ∗20·57: ∗37·11 has the description first, and has to be turned round before the class can be put for it",∗14·111 ∗14·142 ∗14·145 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗30·41 ∗30·501 ∗30·51 ∗30·52 ∗34·42 ∗37·11,1,0,0,0,1,0,0,0.00,0,0,0.00
+194,∗37·44,304,references,"not cited: ∗20·57, ᗡʻR standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗35·61 ∗35·64 ∗35·65 ∗37·4 ∗37·401 ∗37·43,1,0,0,0,1,0,0,0.00,0,0,0.00
+195,∗37·461,304,references,"not cited: ∗24·51, for the first equivalence, from ∼∃! to ""= Λ""; ∗22·51, for the order of α ∩ R⃖ʻx, since ∗24·311 has the class that is excluded first; ∗20·57, R⃖ʻx, at ∗24·311 standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗32·111 ∗32·181,1,0,0,0,1,0,0,0.00,0,0,0.00
+196,∗37·51,305,lines,"not cited: ∗20·57, ᗡʻR, at ∗22·621 standing for the letter of a class, with no identity of a description with a class cited; ∗22·44, to pass from β ⊂ R̆“R“β and R̆“R“β ⊂ ᗡʻR to β ⊂ ᗡʻR at (2)",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2 ∗37·16,1,0,0,0,1,0,0,0.00,0,0,0.00
+197,∗37·72,309,lines,"not cited: ∗20·22, with ∗20·57 and ∗20·59, to join P_∈ʻQ⃗ʻz = P“Q⃗ʻz and R⃗ʻz = P“Q⃗ʻz into the first line",∗14·111 ∗14·144 ∗14·145 ∗14·202 ∗14·241 ∗20·13 ∗20·14 ∗20·25 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗30·501 ∗30·51 ∗30·52 ∗32·11 ∗32·18 ∗32·2 ∗32·201 ∗32·21 ∗32·211 ∗37·11 ∗37·3 ∗37·301 ∗37·302 ∗37·68,1,0,0,0,1,0,0,0.00,0,0,0.00
+198,∗37·76,310,lines,"not cited: ∗20·33, to pass from the equation of ∗37·7 to membership; ∗20·59 and ∗20·57: ∗32·13 has the description first, and has to be turned round before the class can be put for it",∗14·202 ∗14·241 ∗20·13 ∗20·14 ∗20·4 ∗20·59 ∗32·11,1,0,0,0,1,0,0,0.00,0,0,0.00
+199,∗14·14,187,references,not cited: ∗13·16,,0,0,0,0,0,0,0,0.00,0,0,0.00
+200,∗20·58,205,lines,not cited: ∗20·21; a change of scope by ∗12·1,∗20·13 ∗20·14,0,0,0,0,0,0,0,0.00,0,0,0.00
+201,∗21·58,215,references,not cited: ∗21·21; a change of scope by ∗12·11,∗20·14 ∗21·13 ∗21·14,0,0,0,0,0,0,0,0.00,0,0,0.00
+202,∗21·631,215,as in,as in ∗20·631,∗20·13 ∗20·14 ∗20·631,0,0,0,0,0,0,0,0.00,0,0,0.00
+203,∗21·632,216,as in,as in ∗20·632,∗20·632,0,0,0,0,0,0,0,0.00,0,0,0.00
+204,∗23·32,226,as in,not cited: ∗21·3; ∗21·15 (∗21·13),∗20·13 ∗20·14 ∗22·32,0,0,0,0,0,0,0,0.00,0,0,0.00
+205,∗23·43,227,as in,not cited: ∗23·33,∗22·43,0,0,0,0,0,0,0,0.00,0,0,0.00
+206,∗23·48,227,as in,not cited: ∗23·33; ∗10·413,∗22·48,0,0,0,0,0,0,0,0.00,0,0,0.00
+207,∗23·49,227,as in,not cited: ∗23·33; ∗10·413,∗22·49,0,0,0,0,0,0,0,0.00,0,0,0.00
+208,∗23·54,227,as in,"not cited: change of scope, by ∗12·11",∗20·13 ∗20·14 ∗22·54,0,0,0,0,0,0,0,0.00,0,0,0.00
+209,∗23·55,227,as in,"not cited: change of scope, by ∗12·11",∗20·13 ∗20·14 ∗22·55,0,0,0,0,0,0,0,0.00,0,0,0.00
+210,∗23·6,227,as in,"not cited: ∗21·17, for the printed ∗10·1; change of scope, by ∗12·11",∗20·13 ∗20·14 ∗22·6,0,0,0,0,0,0,0,0.00,0,0,0.00
+211,∗23·74,228,as in,not cited: the converse of ∗23·45,∗20·13 ∗20·14 ∗22·43,0,0,0,0,0,0,0,0.00,0,0,0.00
+212,∗23·94,228,as in,"not cited: ∗21·17, for the printed ∗10·1; change of scope, by ∗12·11",∗20·13 ∗20·14 ∗22·94,0,0,0,0,0,0,0,0.00,0,0,0.00
+213,∗25·101,241,as in,not cited: ∗21·2,∗24·101,0,0,0,0,0,0,0,0.00,0,0,0.00
+214,∗25·23,242,as in,not cited: ∗23·51,∗20·13 ∗20·14 ∗24·23,0,0,0,0,0,0,0,0.00,0,0,0.00
+215,∗25·34,242,as in,not cited: ∗23·51,∗20·13 ∗20·14 ∗22·48 ∗24·23 ∗24·34,0,0,0,0,0,0,0,0.00,0,0,0.00
+216,∗25·35,242,as in,not cited: ∗23·51,∗20·13 ∗20·14 ∗22·48 ∗24·35,0,0,0,0,0,0,0,0.00,0,0,0.00
+217,∗25·36,242,as in,not cited: ∗23·57,∗20·13 ∗20·14 ∗24·24 ∗24·36,0,0,0,0,0,0,0,0.00,0,0,0.00
+218,∗25·37,242,as in,"not cited: ∗13·16; author-corrected (Additional errata to Volume I, in Volume II, 1912): zSw for the printed zRw",∗20·13 ∗20·14 ∗24·37,0,0,0,0,0,0,0,0.00,0,0,0.00
+219,∗25·4,242,as in,not cited: ∗23·51 ∗23·57,∗20·13 ∗20·14 ∗24·4,0,0,0,0,0,0,0,0.00,0,0,0.00
+220,∗25·401,242,as in,not cited: ∗23·51 ∗23·57,∗20·13 ∗20·14 ∗24·24 ∗24·401,0,0,0,0,0,0,0,0.00,0,0,0.00
+221,∗25·411,242,as in,not cited: ∗23·51,∗20·13 ∗20·14 ∗24·411,0,0,0,0,0,0,0,0.00,0,0,0.00
+222,∗25·412,242,as in,"not cited: ∗23·52 ∗23·51 ∗25·24 ∗23·57; author-corrected (Additional errata to Volume I, in Volume II, 1912): S ⋐ Q for the printed R ⋐ Q",∗20·13 ∗20·14 ∗24·23 ∗24·411 ∗24·412,0,0,0,0,0,0,0,0.00,0,0,0.00
+223,∗25·431,242,as in,not cited: ∗23·51 ∗23·7,∗20·13 ∗20·14 ∗24·24 ∗24·431,0,0,0,0,0,0,0,0.00,0,0,0.00
+224,∗25·432,242,as in,not cited: ∗23·51 ∗23·52 ∗23·7 ∗23·57,∗20·13 ∗20·14 ∗22·48 ∗24·35 ∗24·432,0,0,0,0,0,0,0,0.00,0,0,0.00
+225,∗25·45,243,as in,not cited: ∗23·51,∗20·13 ∗20·14 ∗24·45,0,0,0,0,0,0,0,0.00,0,0,0.00
+226,∗25·47,243,as in,not cited: ∗23·51 ∗23·45 (⊂),∗20·13 ∗20·14 ∗24·47,0,0,0,0,0,0,0,0.00,0,0,0.00
+227,∗25·48,243,as in,not cited: ∗23·51 ∗23·57,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48,0,0,0,0,0,0,0,0.00,0,0,0.00
+228,∗25·481,243,as in,not cited: ∗23·51,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48 ∗24·481,0,0,0,0,0,0,0,0.00,0,0,0.00
+229,∗25·49,243,as in,not cited: ∗23·57,∗20·13 ∗20·14 ∗24·24 ∗24·49,0,0,0,0,0,0,0,0.00,0,0,0.00
+230,∗25·491,243,as in,not cited: ∗23·52 ∗23·57,∗20·13 ∗20·14 ∗22·48 ∗24·4 ∗24·491,0,0,0,0,0,0,0,0.00,0,0,0.00
+231,∗25·492,243,as in,not cited: ∗23·51 ∗23·57,∗20·13 ∗20·14 ∗22·48 ∗24·492,0,0,0,0,0,0,0,0.00,0,0,0.00
+232,∗25·493,243,as in,not cited: ∗23·8,∗20·13 ∗20·14 ∗24·493,0,0,0,0,0,0,0,0.00,0,0,0.00
+233,∗25·494,243,as in,not cited: ∗23·51 ∗23·57,∗20·13 ∗20·14 ∗24·24 ∗24·494,0,0,0,0,0,0,0,0.00,0,0,0.00
+234,∗25·495,243,as in,not cited: ∗23·51 ∗23·52 ∗25·23 ∗25·24,∗20·13 ∗20·14 ∗24·495,0,0,0,0,0,0,0,0.00,0,0,0.00
+235,∗30·22,249,references,"not cited: the second elimination of the repeated description with a scope of its own, by ∗10·24",,0,0,0,0,0,0,0,0.00,0,0,0.00
+236,∗30·37,249,lines,"not cited: the second elimination of the repeated description with a scope of its own, by ∗10·24",,0,0,0,0,0,0,0,0.00,0,0,0.00
+237,∗31·132,252,references,"not cited: ∗21·57, for a description put where the cited proposition has a relation; a change of scope by ∗12·11",∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12,0,0,0,0,0,0,0,0.00,0,0,0.00
+238,∗31·15,252,as in,as in ∗31·14: ∗21·57 and ∗21·2,∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗31·14,0,0,0,0,0,0,0,0.00,0,0,0.00
+239,∗31·16,253,lines,"not cited: ∗21·57, for a description put where the cited proposition has a relation; author-corrected (1912, p. 253): ∗23·35 for the ∗21·35 of the 2nd and 4th lines",∗14·202 ∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131,0,0,0,0,0,0,0,0.00,0,0,0.00
+240,∗31·22,253,as in,as in ∗31·21: ∗21·57,∗14·202 ∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗31·21,0,0,0,0,0,0,0,0.00,0,0,0.00
+241,∗31·34,254,lines,"not cited: ∗21·57, for a description put where the cited proposition has a relation; ∗21·21, ∗21·22 (or ∗21·18)",∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗31·33,0,0,0,0,0,0,0,0.00,0,0,0.00
+242,∗31·41,254,references,"not cited: ∗21·57, for a description put where the cited proposition has a relation; ∗21·18",∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗31·33 ∗31·4,0,0,0,0,0,0,0,0.00,0,0,0.00
+243,∗32·132,257,references,"not cited: ∗20·59, to turn the cited identity round; a change of scope by ∗12·1, if α is any class",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗32·11,0,0,0,0,0,0,0,0.00,0,0,0.00
+244,∗32·133,257,references,"not cited: ∗20·59, to turn the cited identity round; a change of scope by ∗12·1, if β is any class",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗32·111,0,0,0,0,0,0,0,0.00,0,0,0.00
+245,∗32·25,259,references,not cited: a change of scope by ∗12·11,∗14·202 ∗14·241 ∗32·2 ∗32·21,0,0,0,0,0,0,0,0.00,0,0,0.00
+246,∗32·251,259,references,not cited: a change of scope by ∗12·11,∗14·202 ∗14·241 ∗32·201 ∗32·211,0,0,0,0,0,0,0,0.00,0,0,0.00
+247,∗32·31,259,as in,"as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59; author-corrected (1912, p. 259): the note after ∗32·35 refers to ∗32·3, where ∗32·2 is printed",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗32·11 ∗32·2 ∗32·21 ∗32·3,0,0,0,0,0,0,0,0.00,0,0,0.00
+248,∗32·32,259,as in,"as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59; author-corrected (1912, p. 259): the note after ∗32·35 refers to ∗32·3, where ∗32·2 is printed",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗32·11 ∗32·2 ∗32·21 ∗32·3,0,0,0,0,0,0,0,0.00,0,0,0.00
+249,∗32·33,259,as in,"as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59; author-corrected (1912, p. 259): the note after ∗32·35 refers to ∗32·3, where ∗32·2 is printed",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗32·11 ∗32·2 ∗32·21 ∗32·3,0,0,0,0,0,0,0,0.00,0,0,0.00
+250,∗32·34,259,as in,"as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59; author-corrected (1912, p. 259): the note after ∗32·35 refers to ∗32·3, where ∗32·2 is printed",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗32·11 ∗32·2 ∗32·21 ∗32·3,0,0,0,0,0,0,0,0.00,0,0,0.00
+251,∗32·35,259,as in,"as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59; author-corrected (1912, p. 259): the note after ∗32·35 refers to ∗32·3, where ∗32·2 is printed",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗32·11 ∗32·2 ∗32·21 ∗32·3,0,0,0,0,0,0,0,0.00,0,0,0.00
+252,∗32·41,259,lines,"not cited: ∗20·57, for R⃗ʻy and S⃗ʻy, no identity being cited; ∗10·35; ∗14·113",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗32·11 ∗32·111 ∗32·18 ∗32·181,0,0,0,0,0,0,0,0.00,0,0,0.00
+253,∗32·42,259,references,"not cited: ∗20·57, for R⃗ʻy and S⃗ʻy, no identity being cited",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗32·11 ∗32·18,0,0,0,0,0,0,0,0.00,0,0,0.00
+254,∗33·101,262,as in,as in ∗33·1: a change of scope by ∗12·11,∗33·1,0,0,0,0,0,0,0,0.00,0,0,0.00
+255,∗33·111,262,as in,as in ∗33·11: a change of scope by ∗12·1,∗14·202 ∗20·59 ∗33·1 ∗33·11,0,0,0,0,0,0,0,0.00,0,0,0.00
+256,∗33·112,262,as in,as in ∗33·11: a change of scope by ∗12·1,∗14·202 ∗20·59 ∗33·1 ∗33·11,0,0,0,0,0,0,0,0.00,0,0,0.00
+257,∗33·124,262,references,"not cited: a change of scope by ∗12·1, if β is any class",∗14·202 ∗14·241 ∗20·59 ∗33·1 ∗33·11,0,0,0,0,0,0,0,0.00,0,0,0.00
+258,∗33·125,263,references,"not cited: a change of scope by ∗12·1, if γ is any class; our own: ∗33·122 for the printed ∗32·123, which PM's errata do not mention",∗14·202 ∗14·241,0,0,0,0,0,0,0,0.00,0,0,0.00
+259,∗33·18,263,lines,"not cited: ∗20·57, for DʻR and ᗡʻR, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16,0,0,0,0,0,0,0,0.00,0,0,0.00
+260,∗33·182,263,as in,"as in ∗33·181, but for ∗22·57: ∗20·57",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·181,0,0,0,0,0,0,0,0.00,0,0,0.00
+261,∗33·262,265,references,"not cited: ∗22·57 and ∗22·7; ∗20·57, for the domains, converse domains and fields, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·26 ∗33·261,0,0,0,0,0,0,0,0.00,0,0,0.00
+262,∗33·265,265,references,"not cited: ∗20·57, for DʻR, DʻS, ᗡʻR and ᗡʻS, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16,0,0,0,0,0,0,0,0.00,0,0,0.00
+263,∗33·272,265,references,"not cited: ∗22·56; ∗20·57, for the four descriptions, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·2 ∗33·26 ∗33·27 ∗33·271,0,0,0,0,0,0,0,0.00,0,0,0.00
+264,∗33·28,265,lines,"not cited: ∗20·57, for DʻV̇ and ᗡʻV̇ at ∗24·14, no identity with a class being cited; ∗20·59, to turn the identities of line (1) round; ∗11·2, in the first line; our own, in the statement: V̇ for the V of DʻV and CʻV",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16,0,0,0,0,0,0,0,0.00,0,0,0.00
+265,∗33·33,266,as in,as in ∗33·32: ∗24·51,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·32,0,0,0,0,0,0,0,0.00,0,0,0.00
+266,∗33·34,266,lines,"not cited: ∗22·44; ∗20·57, for the domains and fields at ∗22·49, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗22·49 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·161 ∗33·32,0,0,0,0,0,0,0,0.00,0,0,0.00
+267,∗33·42,267,lines,"not cited: ∗22·57; ∗20·59, to turn the cited identities round; ∗20·57, for R⃗ʻx and R⃖ʻx at ∗24·56, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·4 ∗33·41,0,0,0,0,0,0,0,0.00,0,0,0.00
+268,∗33·432,267,lines,"not cited: ∗20·57, for ᗡʻR, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·43,0,0,0,0,0,0,0,0.00,0,0,0.00
+269,∗33·44,267,lines,"not cited: ∗30·18, at R̆ʻx; ∗20·57, for DʻR, ᗡʻR, DʻR̆ and ᗡʻR̆, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2 ∗33·21 ∗33·43,0,0,0,0,0,0,0,0.00,0,0,0.00
+270,∗33·46,268,as in,"not cited: ∗31·11; and, as in ∗33·45, ∗13·16",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·45,0,0,0,0,0,0,0,0.00,0,0,0.00
+271,∗33·48,268,as in,"as in ∗33·47: ∗24·51; ∗20·59 and ∗20·3, for the identity ∗33·4; ∗20·57, for R⃖ʻx and S⃖ʻx",∗14·142 ∗14·202 ∗14·241 ∗20·13 ∗20·14 ∗20·25 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗30·41 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗33·4 ∗33·41 ∗33·47,0,0,0,0,0,0,0,0.00,0,0,0.00
+272,∗33·5,268,lines,not cited: ∗20·15 and ∗20·25,∗20·14 ∗21·13 ∗21·14 ∗33·1 ∗33·102,0,0,0,0,0,0,0,0.00,0,0,0.00
+273,∗33·61,268,as in,as in ∗33·6: changes of scope by ∗12·1 and ∗12·11,∗14·202 ∗14·241 ∗20·13 ∗20·14 ∗20·59 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·123 ∗33·6,0,0,0,0,0,0,0,0.00,0,0,0.00
+274,∗33·62,268,as in,as in ∗33·6: changes of scope by ∗12·1 and ∗12·11,∗14·202 ∗14·241 ∗20·13 ∗20·14 ∗20·59 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·123 ∗33·6,0,0,0,0,0,0,0,0.00,0,0,0.00
+275,∗34·29,271,lines,"not cited: ∗34·21, twice; ∗21·21 and ∗21·22, to turn an equation of relations round and to join two",∗20·14 ∗21·13 ∗21·14 ∗34·27 ∗34·28,0,0,0,0,0,0,0,0.00,0,0,0.00
+276,∗34·361,273,lines,"not cited: ∗22·44, and ∗20·57 for the domains there, no identity with a class being cited; ∗34·21, with ∗21·43 to carry it into ∃̇!",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗34·35 ∗34·351,0,0,0,0,0,0,0,0.00,0,0,0.00
+277,∗34·56,275,references,"not cited: ∗22·56; ∗20·57, for CʻR there, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·161 ∗34·37 ∗34·38,0,0,0,0,0,0,0,0.00,0,0,0.00
+278,∗34·63,275,lines,"not cited: ∗31·11, for the R̆ of the third line; ∗21·43, at the end; ∗21·57, for Cnvʻ(R²), no identity with a relation being cited",∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131,0,0,0,0,0,0,0,0.00,0,0,0.00
+279,∗34·7,276,lines,"not cited: ∗31·12, for the S̆ of ∗34·2 with a converse over it; ∗21·57, for Cnvʻ(S | S̆) and CnvʻS̆, no identity with a relation being cited; ∗21·21 and ∗21·22, to turn an equation of relations round and to join two",∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗34·2,0,0,0,0,0,0,0,0.00,0,0,0.00
+280,∗34·701,276,references,"not cited: ∗31·12; ∗21·57, for Cnvʻ(S̆ | S) and CnvʻS̆, no identity with a relation being cited; ∗21·21 and ∗21·22",∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗34·2,0,0,0,0,0,0,0,0.00,0,0,0.00
+281,∗34·703,276,as in,"as in ∗34·702: ∗22·56, ∗20·57",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·161 ∗33·2 ∗33·21 ∗34·37 ∗34·702,0,0,0,0,0,0,0,0.00,0,0,0.00
+282,∗34·73,276,lines,"not cited: ∗23·73, to put Λ̇ for P | Q and for Q | P in the sum; ∗21·21 and ∗21·22",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗24·24 ∗25·24 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗34·25 ∗34·26 ∗34·301 ∗34·302 ∗34·62,0,0,0,0,0,0,0,0.00,0,0,0.00
+283,∗34·81,277,references,"not cited: ∗21·21, to turn R = R² round; ∗23·41, for R² ⋐ R from R² = R",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·27 ∗34·28 ∗34·8,0,0,0,0,0,0,0,0.00,0,0,0.00
+284,∗35·26,282,lines,"not cited: ∗21·43, from line (1) to the first equation, within the proof; ∗21·22, to join; and that P = Q gives P↾β = Q↾β and α↿P = α↿Q",∗35·21,0,0,0,0,0,0,0,0.00,0,0,0.00
+285,∗35·351,282,as in,as in ∗35·35: ∗21·43 at the end,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·35,0,0,0,0,0,0,0,0.00,0,0,0.00
+286,∗35·352,282,as in,as in ∗35·35: ∗21·43 at the end,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·35,0,0,0,0,0,0,0,0.00,0,0,0.00
+287,∗35·41,282,references,"not cited: ∗23·34, for ""⊍"" on the right; ∗21·43 at the end",∗20·13 ∗20·14,0,0,0,0,0,0,0,0.00,0,0,0.00
+288,∗35·412,282,references,"not cited: ∗23·34, for ""⊍"" on the right; ∗21·43 at the end",∗20·13 ∗20·14,0,0,0,0,0,0,0,0.00,0,0,0.00
+289,∗35·413,283,references,"not cited: ∗23·34, for ""⊍"" on the right; ∗21·43 at the end",∗20·13 ∗20·14,0,0,0,0,0,0,0,0.00,0,0,0.00
+290,∗35·452,283,as in,as in ∗35·451: ∗21·43 at the end,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451,0,0,0,0,0,0,0,0.00,0,0,0.00
+291,∗35·453,283,as in,as in ∗35·451: ∗21·43 at the end,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451,0,0,0,0,0,0,0,0.00,0,0,0.00
+292,∗35·454,283,as in,as in ∗35·451: ∗21·43 at the end,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451,0,0,0,0,0,0,0,0.00,0,0,0.00
+293,∗35·481,284,as in,as in ∗35·48: ∗21·43 at the end,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·48,0,0,0,0,0,0,0,0.00,0,0,0.00
+294,∗35·52,284,as in,as in ∗35·51: ∗21·43 and ∗21·57,∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗35·51,0,0,0,0,0,0,0,0.00,0,0,0.00
+295,∗35·62,285,references,"not cited: ∗20·57, for DʻR at ∗22·621, no identity with a class being cited; ∗20·22, to join Dʻ(α↿R) = α ∩ DʻR and α ∩ DʻR = α",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·61,0,0,0,0,0,0,0,0.00,0,0,0.00
+296,∗35·644,285,references,"not cited: ∗25·36 and ∗21·22, as at ∗35·643",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·421 ∗35·61 ∗35·64 ∗35·642,0,0,0,0,0,0,0,0.00,0,0,0.00
+297,∗35·66,285,as in,"as in ∗35·63: ∗30·37, ∗20·22, ∗22·51, ∗20·57",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·451 ∗35·61 ∗35·63,0,0,0,0,0,0,0,0.00,0,0,0.00
+298,∗35·672,285,as in,"as in ∗35·671: ∗20·57; exchange: ∗11·23, cited in the model",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗35·671,0,0,0,0,0,0,0,0.00,0,0,0.00
+299,∗35·71,286,lines,"not cited: ∗20·57 and ∗20·59, as at ∗35·7: ∗35·64, which is cited, has the description first",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·43 ∗33·45 ∗35·61 ∗35·64 ∗35·7,0,0,0,0,0,0,0,0.00,0,0,0.00
+300,∗35·83,287,lines,"not cited: ∗20·57, for DʻR and ᗡʻR at ∗22·46, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,0,0,0,0,0,0,0,0.00,0,0,0.00
+301,∗35·832,288,references,"not cited: ∗23·83, for ""Transp"" with an equation; ∗23·551, to put equals in a sum; ∗23·57, since ∗23·84 has ∸R first; ∗21·22, to join",∗20·13 ∗20·14,0,0,0,0,0,0,0,0.00,0,0,0.00
+302,∗35·834,288,lines,"not cited: ∗23·33, in the first line, for ""∩̇""",∗20·13 ∗20·14,0,0,0,0,0,0,0,0.00,0,0,0.00
+303,∗35·84,288,references,"not cited: ∗21·43 at the end, and ∗21·57, for the description Cnvʻ(α↑β)",∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131,0,0,0,0,0,0,0,0.00,0,0,0.00
+304,∗35·882,288,as in,as in ∗35·881: ∗21·43 at the end,∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·881,0,0,0,0,0,0,0,0.00,0,0,0.00
+305,∗35·895,289,references,"not cited: ∗34·27 ·28, to put α↿V̇↾β for α↑β on both sides of the square; ∗21·22, to join",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗22·49 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗34·53 ∗34·531 ∗35·21 ∗35·61 ∗35·64 ∗35·68,0,0,0,0,0,0,0,0.00,0,0,0.00
+306,∗35·92,289,references,"not cited: ∗30·37 or the like, that P = α↑α gives CʻP = Cʻ(α↑α); ∗23·55, that P = α↑α gives R ⋐ P .≡. R ⋐ α↑α; ∗20·57, for CʻP, no identity with a class being cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·241 ∗33·29 ∗33·352 ∗35·85 ∗35·86 ∗35·9,0,0,0,0,0,0,0,0.00,0,0,0.00
+307,∗35·94,290,references,"not cited: ∗14·32, a change of scope: ∗35·93 for ∼φα has [DʻR] . ∼φ(DʻR), and what is denied in (∃R) . φ(DʻR) is [DʻR] . φ(DʻR); ∗33·12, that DʻR exists, for it",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93,0,0,0,0,0,0,0,0.00,0,0,0.00
+308,∗35·941,290,references,"not cited: as at ∗35·94: ∗14·32, a change of scope, and ∗33·121",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93 ∗35·931,0,0,0,0,0,0,0,0.00,0,0,0.00
+309,∗35·942,290,references,"not cited: as at ∗35·94: ∗14·32, a change of scope, and ∗33·122",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗33·29 ∗35·85 ∗35·86 ∗35·9 ∗35·93 ∗35·932,0,0,0,0,0,0,0,0.00,0,0,0.00
+310,∗36·201,291,references,"not cited: ∗23·5, P ∩̇ P = P; ∗21·22, to join; and that P = Q gives P⥏α = Q⥏α",∗20·13 ∗20·14 ∗35·15,0,0,0,0,0,0,0,0.00,0,0,0.00
+311,∗36·202,291,references,"not cited: ∗22·5, α ∩ α = α; ∗21·22, to join; and that α = β gives P⥏α = P⥏β",∗20·13 ∗20·14 ∗35·15,0,0,0,0,0,0,0,0.00,0,0,0.00
+312,∗36·21,291,references,"not cited: ∗35·21, to have (P⥏α)⥏β as β↿{(P⥏α)↾β}; ∗22·51, since ∗35·34 gives β ∩ α in one place; ∗21·22, to join; and that equals may be put within ↿ and ↾",∗20·13 ∗20·14,0,0,0,0,0,0,0,0.00,0,0,0.00
+313,∗36·26,292,references,"not cited: ∗33·161 and ∗22·48 with ∗20·57, from CʻP to ᗡʻP and DʻP within ""∩ α""; ∗22·55 and ∗24·13, that what is contained in Λ is Λ",,0,0,0,0,0,0,0,0.00,0,0,0.00
+314,∗36·31,292,references,"not cited: ∗21·22, to join; and that α = β gives P⥏α = P⥏β, with α ∩ CʻP and Λ for α and β",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·161 ∗33·241 ∗35·21 ∗35·61 ∗35·64 ∗35·75 ∗36·11 ∗36·3,0,0,0,0,0,0,0,0.00,0,0,0.00
+315,∗36·32,292,references,"not cited: ∗21·21 and ∗21·22, to turn ∗36·3 round for β and to join; and that α = β gives P⥏α = P⥏β",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·161 ∗36·11 ∗36·3,0,0,0,0,0,0,0,0.00,0,0,0.00
+316,∗36·33,292,references,"not cited: ∗22·42, CʻP ⊂ CʻP; ∗20·57, to put CʻP, a description, for α in ∗36·25",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·352 ∗36·11 ∗36·25,0,0,0,0,0,0,0,0.00,0,0,0.00
+317,∗36·4,292,lines,"not cited: ∗21·21 and ∗21·22, to turn ∗35·21 round for S and to join; and that P = Q gives P↾β = Q↾β, and α↿P = α↿Q",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·241 ∗35·21 ∗35·42 ∗35·61 ∗35·641 ∗35·643,0,0,0,0,0,0,0,0.00,0,0,0.00
+318,∗37·14,297,lines,"not cited: a change of scope, by ∗12·1: ∗13·183 has letters for terms, and the classes P“β, Q“β stand for them; exchange: ∗11·2, cited",∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗37·131,0,0,0,0,0,0,0,0.00,0,0,0.00
+319,∗37·171,298,lines,"not cited: ∗11·2, in the last line: ∗10·23 gives (y, x), and the line has the subscripts x, y; exchange: ∗11·2 at (y) and (x), uncited",,0,0,0,0,0,0,0,0.00,0,0,0.00
+320,∗37·202,298,references,"not cited: ∗22·44, to pass from P“α ⊂ P“β and P“β ⊂ Q“β to P“α ⊂ Q“β",,0,0,0,0,0,0,0,0.00,0,0,0.00
+321,∗37·212,298,references,"not cited: ∗22·44, to join the inclusions; ∗22·49, to have the common part of two of them; ∗22·52 with ∗22·55, for the brackets of the four classes",∗20·13 ∗20·14,0,0,0,0,0,0,0,0.00,0,0,0.00
+322,∗37·222,299,references,"not cited: ∗22·73, to put equals within ∪; ∗22·7, for the brackets of the four classes",∗20·13 ∗20·14,0,0,0,0,0,0,0,0.00,0,0,0.00
+323,∗37·23,299,references,"not cited: ∗20·15, from the equivalence to the equation of the two classes; ∗20·59 and ∗20·57: ∗33·11 has the description first, and has to be turned round before the class can be put for it",∗14·202 ∗20·59 ∗33·1 ∗33·11,0,0,0,0,0,0,0,0.00,0,0,0.00
+324,∗37·231,299,lines,"not cited: ∗20·57, ᗡʻR_∈, at the end standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·4 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131,0,0,0,0,0,0,0,0.00,0,0,0.00
+325,∗37·263,300,references,"not cited: equals put within ""R̆“"": α = β .⊃. R̆“α = R̆“β has no number in PM",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2 ∗33·21 ∗37·261,0,0,0,0,0,0,0,0.00,0,0,0.00
+326,∗37·265,300,lines,"not cited: ∗20·57, ᗡʻR, CʻR and CʻR̆ standing for the letter of a class, with no identity of a description with a class cited; ∗22·51 and ∗22·52, for the order and the brackets of α ∩ CʻR ∩ ᗡʻR; equals put within ""R̆“"": α = β .⊃. R̆“α = R̆“β has no number in PM, wanted for (2), where ∗33·22 puts CʻR for CʻR̆",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗22·48 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·16 ∗33·161 ∗33·2 ∗33·21 ∗33·22 ∗37·262,0,0,0,0,0,0,0,0.00,0,0,0.00
+327,∗37·311,301,as in,"not cited: ∗21·57, gsʻ(P | Q) standing for the letter R of ∗34·42; ∗20·59 and ∗20·57: ∗37·11 has the description first, and has to be turned round before the class can be put for it",∗14·111 ∗14·142 ∗14·145 ∗14·202 ∗14·241 ∗20·13 ∗20·14 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗30·41 ∗30·501 ∗30·51 ∗30·52 ∗32·11 ∗32·18 ∗32·2 ∗32·21 ∗34·42 ∗37·11 ∗37·3 ∗37·31,0,0,0,0,0,0,0,0.00,0,0,0.00
+328,∗37·323,302,references,"not cited: ∗20·57, ᗡʻP and DʻQ standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2 ∗33·21 ∗34·2 ∗37·25 ∗37·261 ∗37·27 ∗37·271 ∗37·32 ∗37·321 ∗37·322,0,0,0,0,0,0,0,0.00,0,0,0.00
+329,∗37·341,302,references,"not cited: ∗37·131, to pass from Cnvʻ(P | Q) = Q̆ | P̆ to the relations with the suffix; ∗21·57, Cnvʻ(P | Q) being a description; ∗21·22, to join the equations",∗14·111 ∗14·142 ∗14·145 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗30·41 ∗30·501 ∗30·51 ∗30·52 ∗31·1 ∗31·12 ∗31·131 ∗34·2 ∗34·42 ∗37·11 ∗37·34,0,0,0,0,0,0,0,0.00,0,0,0.00
+330,∗37·352,302,references,"not cited: ∗20·59 and ∗20·57: ∗37·11 has the description first, and has to be turned round before the class can be put for it",∗14·111 ∗14·142 ∗14·145 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗30·41 ∗30·501 ∗30·51 ∗30·52 ∗34·42 ∗37·11 ∗37·351,0,0,0,0,0,0,0,0.00,0,0,0.00
+331,∗37·354,303,references,"not cited: ∗37·11, to have Q_∈ʻα for Q“α, and with it ∗20·59 and ∗20·57: it has the description first, and has to be turned round before the class can be put for it",∗14·111 ∗14·142 ∗14·144 ∗14·145 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗30·41 ∗30·501 ∗30·51 ∗30·52 ∗34·42,0,0,0,0,0,0,0,0.00,0,0,0.00
+332,∗37·355,303,references,"not cited: ∗37·11, to have P_∈ʻQʻz for P“Qʻz, and with it ∗20·59 and ∗20·57: it has the description first, and has to be turned round before the class can be put for it",∗14·111 ∗14·142 ∗14·144 ∗14·145 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗30·41 ∗30·501 ∗30·51 ∗30·52 ∗34·42,0,0,0,0,0,0,0,0.00,0,0,0.00
+333,∗37·38,303,references,"not cited: ∗32·23, to have the arrow for ""sg"", and ∗21·57, sgʻ(R²) being a description",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗32·11 ∗32·18 ∗32·2 ∗32·21 ∗37·3,0,0,0,0,0,0,0,0.00,0,0,0.00
+334,∗37·413,304,lines,"not cited: ∗37·13, to pass from R⥏α = α↿(R↾α) to the classes with β; ∗20·22 with ∗20·57, the last side of ∗37·411 being joined to what goes before by way of a description; ∗22·481, to put equals within ∩",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·21 ∗37·4 ∗37·401 ∗37·402 ∗37·411 ∗37·412,0,0,0,0,0,0,0,0.00,0,0,0.00
+335,∗37·42,304,references,"not cited: ∗22·51, for the order of α ∩ R“β; ∗20·22 with ∗20·57, the first and last sides of ∗37·411 being joined by way of a description",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗35·21 ∗37·4 ∗37·401 ∗37·402 ∗37·411,0,0,0,0,0,0,0,0.00,0,0,0.00
+336,∗37·421,304,references,"not cited: ∗22·51, for the order of α ∩ β; equals put within ""R“"": α = β .⊃. R“α = R“β has no number in PM",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗37·4 ∗37·401 ∗37·412,0,0,0,0,0,0,0,0.00,0,0,0.00
+337,∗37·431,304,as in,"not cited: ∗20·59, as at ∗37·43: ∗37·4 and ∗35·62 have the description first",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗35·61 ∗35·64 ∗35·65 ∗37·4 ∗37·401 ∗37·43,0,0,0,0,0,0,0,0.00,0,0,0.00
+338,∗37·441,304,as in,"not cited: ∗20·57, DʻR standing for the letter of a class, with no identity of a description with a class cited",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗35·61 ∗35·64 ∗35·65 ∗37·4 ∗37·401 ∗37·43 ∗37·44,0,0,0,0,0,0,0,0.00,0,0,0.00
+339,∗37·462,304,references,"not cited: ∗32·23 and ∗32·231, to pass from ∗32·241, which is about sg and gs, to the arrows; ∗21·57, gsʻR̆ and sgʻR being descriptions of relations; equals put within ""ʻx"": from (R̆)⃖ = R⃗ to (R̆)⃖ʻx = R⃗ʻx, and that within α ∩ and the like",∗14·202 ∗20·13 ∗20·14 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗32·111 ∗32·181 ∗32·2 ∗32·201 ∗32·21 ∗32·211 ∗32·24 ∗32·241 ∗37·461,0,0,0,0,0,0,0,0.00,0,0,0.00
+340,∗37·52,305,as in,"not cited: ∗20·57, DʻR, at ∗22·621 standing for the letter of a class, with no identity of a description with a class cited; ∗22·44, for (2), as at ∗37·51",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2 ∗37·16 ∗37·51,0,0,0,0,0,0,0,0.00,0,0,0.00
+341,∗37·67,308,lines,"not cited: ∗14·131, to turn (1) round; ∗14·142, to pass from the equation of the two descriptions to the equivalence of the equations with x; ∗20·15, from an equivalence to an equation of classes; our own, in the demonstration: z for the γ of ""(R | S)ʻγ"" and ""RʻSʻγ"" in the lines that end in (3)",∗14·111 ∗14·145 ∗14·202 ∗14·241 ∗20·13 ∗20·14 ∗30·501 ∗30·51 ∗30·52,0,0,0,0,0,0,0,0.00,0,0,0.00
+342,∗37·69,308,lines,"not cited: ∗14·131: ∗14·21 gives E! for the first description of Rʻy = Sʻy, and E! Sʻy wants the equation turned round",∗14·142 ∗14·202 ∗14·241,0,0,0,0,0,0,0,0.00,0,0,0.00
+343,∗37·71,309,references,"not cited: ∗21·57 and ∗31·12: ∗37·65 has the converse as a relation with the breve, and here it is CnvʻR⃗, a description",∗14·202 ∗32·11,0,0,0,0,0,0,0,0.00,0,0,0.00
+344,∗37·711,309,references,"not cited: ∗21·57 and ∗31·12: ∗37·65 has the converse as a relation with the breve, and here it is CnvʻR⃖, a description",∗14·202 ∗32·111,0,0,0,0,0,0,0,0.00,0,0,0.00
+345,∗37·721,309,as in,"not cited: ∗20·22, with ∗20·57 and ∗20·59, as at ∗37·72",∗14·111 ∗14·144 ∗14·145 ∗14·202 ∗14·241 ∗20·13 ∗20·14 ∗20·25 ∗20·59 ∗21·13 ∗21·14 ∗21·57 ∗30·501 ∗30·51 ∗30·52 ∗32·11 ∗32·18 ∗32·2 ∗32·201 ∗32·21 ∗32·211 ∗37·11 ∗37·3 ∗37·301 ∗37·302 ∗37·68 ∗37·72,0,0,0,0,0,0,0,0.00,0,0,0.00
+346,∗37·731,309,references,"not cited: ∗24·51, from ∼∃! to ""= Λ"", three times",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗32·11 ∗32·111 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·132 ∗33·43 ∗35·61 ∗35·64 ∗35·65 ∗37·4 ∗37·401 ∗37·43,0,0,0,0,0,0,0,0.00,0,0,0.00
+347,∗37·75,310,as in,"not cited: a change of scope, as at ∗37·74, for ∃! R⃖ʻx",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗32·11 ∗32·111 ∗32·181 ∗33·1 ∗33·11 ∗33·13 ∗37·74,0,0,0,0,0,0,0,0.00,0,0,0.00
+348,∗37·761,310,as in,"not cited: ∗20·33, as at ∗37·76; ∗20·59 and ∗20·57: ∗32·131 has the description first, and has to be turned round before the class can be put for it",∗14·202 ∗14·241 ∗20·13 ∗20·14 ∗20·4 ∗20·59 ∗32·11 ∗37·76,0,0,0,0,0,0,0,0.00,0,0,0.00
+349,∗37·78,310,references,"not cited: ∗20·59, to turn R⃗“V = DʻR⃗ round",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2 ∗33·21 ∗37·25 ∗37·261 ∗37·27 ∗37·271 ∗37·28,0,0,0,0,0,0,0,0.00,0,0,0.00
+350,∗37·781,310,references,"not cited: ∗20·59, to turn R⃖“V = DʻR⃖ round",∗14·202 ∗20·13 ∗20·14 ∗20·57 ∗20·59 ∗33·1 ∗33·11 ∗33·13 ∗33·131 ∗33·2 ∗33·21 ∗37·25 ∗37·261 ∗37·27 ∗37·271 ∗37·28,0,0,0,0,0,0,0,0.00,0,0,0.00
+351,∗37·82,310,references,"not cited: ∗34·27, to put (R“α)↑β for R | (α↑β) before ""| S""; ∗21·22, to join the equations",,0,0,0,0,0,0,0,0.00,0,0,0.00

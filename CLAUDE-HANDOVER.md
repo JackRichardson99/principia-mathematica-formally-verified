@@ -502,6 +502,37 @@ them in part. ∗20 and ∗21 are proved with classes and relations as incomplet
 new primitive; 25 of their printed routes are not reconstructed. `XTrace` against `GTrace`
 is still open, but narrower. `scripts/check_cc012.py` now covers 2398 declarations.
 
+## CC-125 to CC-145 (25 Dec, consolidated)
+
+All provisional, pending review by Codex; draft pull requests #191 to #196 only. Start with
+`handover/cc-145/CC-145-HANDOVER.md`: state of each assignment, exact commits, theorems, historical classes, open
+questions, reproduction. The dependency graph of ∗1 to ∗22 is in `Research/Dependencies/graph/`. Not settled: the second
+facsimile for ∗14·111, approval of the classes of CC-126, `XTrace` against `GTrace`, and part of the literature.
+
+## CC-126, CC-136, CC-137, CC-142, CC-143 continued (26 Dec)
+
+All provisional, pending review by Codex; draft pull requests #197 to #200. Start with `handover/cc-145-2/UPDATE.md`, which says what
+it replaces in `handover/cc-145/CC-145-HANDOVER.md`. All of ∗22 is proved; the 102 older routes are audited; the graph has both.
+
+## CC-126, CC-129 to CC-135, CC-142, CC-143, CC-145 continued (26 Dec, third round)
+
+All provisional; draft pull requests #201 to #204. Start with `handover/cc-145-3/UPDATE.md`. CC-126 is approved with amendments, by Jack after Codex's review; every class
+of a route is still provisional. All 199 classed routes were audited again under it, with the local and the inherited class kept apart.
+
+Fourth round, the same day: draft pull requests #205 and #206, `handover/cc-145-4/UPDATE.md`. Standard 2.2 (T3.1); ∗20·13 and ∗20·14 stay PARTIAL, on two grounds; ranked impact of
+the PARTIAL routes in `Research/Dependencies/graph/IMPACT.md`.
+
+## CC-146 to CC-170 (26 Dec, consolidated)
+
+All provisional, pending review by Codex; draft pull requests #207 to #214, and the one that holds this line. Start with `handover/cc-170/CC-170-HANDOVER.md`, which can be read by itself: state of each
+assignment, exact commits, theorems, classes, evidence (`EVIDENCE.csv`), corrections, open decisions, verification. The graph goes through ∗23. `Hist` is the elementary-restriction reconstruction and `Prac` a
+reconstruction of the demonstrated practice; neither is called the historical calculus.
+
+Second part, 27 Dec: draft pull requests #216 to #219, `handover/cc-170-2/UPDATE.md`. ∗24 is proved, the last 21 routes of ∗14, ∗20 and ∗21 are classed, and no least calculus gives the four propositions of
+∗9. The graph goes through ∗24. All open points are together in §5 there.
+
+CC-171, 28 Dec: the two figures for inherited PARTIAL, 114 and 137 of 193, are both quoted, and `Research/Dependencies/graph/INHERITED-FIGURES.md` defines the scope of each. This settles question 1 of
+`handover/cc-170-2/UPDATE.md` §5, which stays as it was written.
 ## CC-121 to CC-124 (25 Dec, continuing CC-117)
 
 All provisional, pending review by Codex; draft only, on `claude/project-thread-3xl266`,
