@@ -67302,7 +67302,6 @@ reading,∗34·2,∗10·281,star34,third line,ex_iff,tacit (T3),T3-09: zRy .≡.
 reading,∗34·2,∗21·57,star34,,,"used, not cited","∗21·57, for Cnvʻ(R | S), no identity with a relation being cited"
 reading,∗34·21,∗10·11,star34,"first line, before ∗10·281",ex_iff,tacit (T3),"T3-01: x(P | Q)z .≡. (∃y) . xPy . yQz | the same, with zRw on both sides, with (z)"
 reading,∗34·21,∗10·11,star34,"third line, before ∗10·281",ex_iff,tacit (T3),"T3-01: y(Q | R)w .≡. (∃z) . yQz . zRw | the same, with xPy on both sides, with (y)"
-reading,∗34·21,∗11·2,star34,,n11_6,"exchange, forced by the analogy that PM direct to",p. 270: a cited proposition | (∃z) : (∃y) to (∃y) : (∃z): cited: ∗11·6. Not forced and not a gap
 reading,∗34·23,∗10·11,star34,second line,ex_iff,tacit (T3),T3-09: z(Q ∩̇ R)y .≡. zQy . zRy | (∃z) . xPz . z(Q ∩̇ R)y .≡: (∃z) . xPz . zQy . zRy
 reading,∗34·23,∗10·281,star34,second line,ex_iff,tacit (T3),T3-09: z(Q ∩̇ R)y .≡. zQy . zRy | (∃z) . xPz . z(Q ∩̇ R)y .≡: (∃z) . xPz . zQy . zRy
 reading,∗34·24,∗10·11,star34,"second line, as at ∗34·23",ex_iff,tacit (T3),T3-09: x(P ∩̇ Q)z .≡. xPz . xQz | (∃z) . x(P ∩̇ Q)z . zRy .≡: (∃z) . xPz . xQz . zRy
@@ -67316,13 +67315,13 @@ reading,∗34·27,∗10·11,star34,second line,genC2,tacit (T3),"T3-02: xRy . yP
 reading,∗34·27,∗10·21,star34,second line,genC2,tacit (T3),"T3-02: xRy . yPz .≡. xR′y . yPz, in the hypothesis | the same with (z)"
 reading,∗34·27,∗11·11,star34,third line,genC2,tacit (T3),T3-06: (y) : xRy . yPz .≡. xR′y . yPz :⊃: (∃y) . xRy . yPz .≡. (∃y) . xR′y . yPz | the same with (x) and (z) on both sides of ⊃
 reading,∗34·27,∗11·2,star34,,,"used, not cited","∗11·2, an exchange of (y) and (z)"
-reading,∗34·27,∗11·2,star34,,Th_iffC,"exchange, forced by the analogy that PM direct to","p. 271: none | (x,y) : (z) to (x) : (z) : (y): NOT FORCED and not cited: a gap (∗11·2). The second line has z below ≡ under (x,y), and ∗10·281 wants (y) innermost. Lean takes (x,y) at names and generalizes in the other order, which is the same"
+reading,∗34·27,∗11·2,star34,,Th_iffC,"exchange, used and not cited: a gap","p. 271: none | (x,y) : (z) to (x) : (z) : (y): NOT FORCED and not cited: a gap (∗11·2). The second line has z below ≡ under (x,y), and ∗10·281 wants (y) innermost. Lean takes (x,y) at names and generalizes in the other order, which is the same"
 reading,∗34·27,∗11·32,star34,third line,genC2,tacit (T3),T3-06: (y) : xRy . yPz .≡. xR′y . yPz :⊃: (∃y) . xRy . yPz .≡. (∃y) . xR′y . yPz | the same with (x) and (z) on both sides of ⊃
 reading,∗34·28,∗10·11,star34,"second line, as at ∗34·27",genC2,tacit (T3),"T3-02: xPy . yRz .≡. xPy . yR′z, in the hypothesis | the same with (x)"
 reading,∗34·28,∗10·21,star34,"second line, as at ∗34·27",genC2,tacit (T3),"T3-02: xPy . yRz .≡. xPy . yR′z, in the hypothesis | the same with (x)"
 reading,∗34·28,∗11·11,star34,"third line, as at ∗34·27",genC2,tacit (T3),T3-06: (y) : xPy . yRz .≡. xPy . yR′z :⊃: (∃y) . xPy . yRz .≡. (∃y) . xPy . yR′z | the same with (x) and (z) on both sides of ⊃
 reading,∗34·28,∗11·2,star34,,,"used, not cited","as in ∗34·27: ∗11·2, an exchange of quantifiers"
-reading,∗34·28,∗11·2,star34,,Th_iffC,"exchange, forced by the analogy that PM direct to","p. 271: ""Similar proof"", to ∗34·27 | (y,z) : (x) to (x) : (z) : (y): NOT FORCED by the analogy: the model leaves the same exchange uncited. A gap (∗11·2)"
+reading,∗34·28,∗11·2,star34,,Th_iffC,"exchange, used and not cited: a gap","p. 271: ""Similar proof"", to ∗34·27 | (y,z) : (x) to (x) : (z) : (y): NOT FORCED by the analogy: the model leaves the same exchange uncited. A gap (∗11·2). By neighbours it is three exchanges, y, z, x to y, x, z to x, y, z to x, z, y; if (x) is put in front, by ∗10·11·21, only the last is left. Lean takes the three at names and generalizes in the new order, which hides the steps and is no way round them"
 reading,∗34·28,∗11·32,star34,"third line, as at ∗34·27",genC2,tacit (T3),T3-06: (y) : xPy . yRz .≡. xPy . yR′z :⊃: (∃y) . xPy . yRz .≡. (∃y) . xPy . yR′z | the same with (x) and (z) on both sides of ⊃
 reading,∗34·29,∗21·21,star34,,,"used, not cited","∗34·21, twice; ∗21·21 and ∗21·22, to turn an equation of relations round and to join two"
 reading,∗34·29,∗21·22,star34,,,"used, not cited","∗34·21, twice; ∗21·21 and ∗21·22, to turn an equation of relations round and to join two"
@@ -67334,7 +67333,6 @@ reading,∗34·3,∗10·281,star34,eighth line,ex_iff,tacit (T3),T3-09: z ∈ �
 reading,∗34·3,∗10·281,star34,seventh line,ex_iff,tacit (T3),T3-09: (∃x) . xPz .≡. z ∈ ᗡʻP : (∃y) . zQy .≡. z ∈ DʻQ | (∃z) : (∃x) . xPz : (∃y) . zQy .≡: (∃z) . z ∈ ᗡʻP . z ∈ DʻQ
 reading,∗34·3,∗10·281,star34,sixth line,ex_iff,tacit (T3),"T3-09: (∃x,y) . xPz . zQy .≡: (∃x) . xPz : (∃y) . zQy | the same under (∃z) on both sides"
 reading,∗34·3,∗11·11,star34,second line,n10_281,tacit (T3),"T3-09: x(P | Q)y .≡. (∃z) . xPz . zQy | (∃x,y) . x(P | Q)y .≡: (∃x,y) : (∃z) . xPz . zQy"
-reading,∗34·3,∗11·2,star34,,n11_24,"exchange, forced by the analogy that PM direct to","p. 272: a cited proposition | (∃x,y,z) to (∃z,x,y): cited: ∗11·24. Not forced and not a gap"
 reading,∗34·3,∗11·341,star34,second line,n10_281,tacit (T3),"T3-09: x(P | Q)y .≡. (∃z) . xPz . zQy | (∃x,y) . x(P | Q)y .≡: (∃x,y) : (∃z) . xPz . zQy"
 reading,∗34·301,∗24·51,star34,,,"used, not cited",∗24·51; ∗25·51
 reading,∗34·301,∗25·51,star34,,,"used, not cited",∗24·51; ∗25·51
@@ -67351,7 +67349,6 @@ reading,∗34·33,∗10·11,star34,second line,ex_iff,tacit (T3),T3-09: xRy .≡
 reading,∗34·33,∗10·11,star34,third line,ex_iff,tacit (T3),T3-09: xRy .≡. yR̆x | (∃y) . xRy . xRy .≡. (∃y) . xRy . yR̆x
 reading,∗34·33,∗10·281,star34,second line,ex_iff,tacit (T3),T3-09: xRy .≡. xRy . xRy | (∃y) . xRy .≡. (∃y) . xRy . xRy
 reading,∗34·33,∗10·281,star34,third line,ex_iff,tacit (T3),T3-09: xRy .≡. yR̆x | (∃y) . xRy . xRy .≡. (∃y) . xRy . yR̆x
-reading,∗34·34,∗11·2,star34,,atLe,"exchange, forced by the analogy that PM direct to","p. 273: a cited proposition | (y,z) to (z,y): cited: ∗11·2, so that ∗10·1 can take z and leave y. Not a gap. Lean takes both at names (`atLe`)"
 reading,∗34·35,∗10·11,star34,third line,lnI,tacit (T3),T3-06: x ∈ ᗡʻR .≡ₓ. x ∈ ᗡʻR ∩ DʻP | x ∈ ᗡʻR .⊃ₓ. x ∈ ᗡʻR ∩ DʻP
 reading,∗34·35,∗10·11,star34,third line,n10_28,tacit (T3),T3-08: x ∈ ᗡʻR .⊃ₓ. x ∈ ᗡʻR ∩ DʻP | ∃! ᗡʻR .⊃. ∃! (ᗡʻR ∩ DʻP)
 reading,∗34·35,∗10·27,star34,third line,lnI,tacit (T3),T3-06: x ∈ ᗡʻR .≡ₓ. x ∈ ᗡʻR ∩ DʻP | x ∈ ᗡʻR .⊃ₓ. x ∈ ᗡʻR ∩ DʻP
@@ -67370,7 +67367,6 @@ reading,∗34·36,∗10·11,star34,second line,ex_iff,tacit (T3),T3-09: x(P | Q)
 reading,∗34·36,∗10·281,star34,"line (2), as the second line",ex_iff,tacit (T3),T3-09: x(P | Q)z .≡. (∃y) . xPy . yQz | (∃x) . x(P | Q)z .≡: (∃x) : (∃y) . xPy . yQz
 reading,∗34·36,∗10·281,star34,second line,ex_iff,tacit (T3),T3-09: x(P | Q)z .≡. (∃y) . xPy . yQz | (∃z) . x(P | Q)z .≡: (∃z) : (∃y) . xPy . yQz
 reading,∗34·36,∗11·11,star34,"line (2), before ∗11·55",ex_iff,tacit (T3),"T3-09: xPy . yQz .≡. yQz . xPy | the same under (∃y,x) on both sides"
-reading,∗34·36,∗11·2,star34,,ex11_2,"exchange, forced by the analogy that PM direct to","p. 273: a cited proposition | (∃z,y) to (∃y,z): cited: ∗11·23. Not a gap. In the second half, ""Similarly"", the like for (∃x,y) and (∃y,x)"
 reading,∗34·36,∗11·341,star34,"line (2), before ∗11·55",ex_iff,tacit (T3),"T3-09: xPy . yQz .≡. yQz . xPy | the same under (∃y,x) on both sides"
 reading,∗34·361,∗10·11,star34,"in Lean, for ∗22·44",lnI,"in Lean only, not a step of PM",T3-06: x ∈ Dʻ(R | Q) .⊃ₓ. x ∈ DʻR | DʻR ⊂ ᗡʻP .⊃. Dʻ(R | Q) ⊂ ᗡʻP
 reading,∗34·361,∗10·27,star34,"in Lean, for ∗22·44",lnI,"in Lean only, not a step of PM",T3-06: x ∈ Dʻ(R | Q) .⊃ₓ. x ∈ DʻR | DʻR ⊂ ᗡʻP .⊃. Dʻ(R | Q) ⊂ ᗡʻP
@@ -67390,6 +67386,7 @@ reading,∗34·4,∗10·1,star34,fourth line,s4_2; genC,tacit (T3),"T3-03; T3-02
 reading,∗34·4,∗10·1,star34,seventh line,s4_2; genC,tacit (T3),"T3-03; T3-02: xPy . yQz .⊃ₓ,ᵧ. xPc : xPc .⊃ₓ. x = b | xPy . yQz .⊃ₓ,ᵧ. x = b"
 reading,∗34·4,∗10·11,star34,eighth line,genC,tacit (T3),T3-06: xPy . yQz .⊃ᵧ. x = b :⊃: (∃y) . xPy . yQz .⊃. x = b | the same with (x) on both sides of ⊃
 reading,∗34·4,∗10·11,star34,ninth line,genC,tacit (T3),T3-06: (∃y) . xPy . yQz .⊃. x = b :⊃: x(P | Q)z .⊃. x = b | the same with (x) on both sides of ⊃
+reading,∗34·4,∗10·24,star34,"second line, before ∗34·1",Th_I,tacit (T3),T3-05: bPc . cQz | (∃y) . bPy . yQz
 reading,∗34·4,∗10·27,star34,eighth line,genC,tacit (T3),T3-06: xPy . yQz .⊃ᵧ. x = b :⊃: (∃y) . xPy . yQz .⊃. x = b | the same with (x) on both sides of ⊃
 reading,∗34·4,∗10·27,star34,ninth line,genC,tacit (T3),T3-06: (∃y) . xPy . yQz .⊃. x = b :⊃: x(P | Q)z .⊃. x = b | the same with (x) on both sides of ⊃
 reading,∗34·4,∗11·1,star34,seventh line,s4_2; genC,tacit (T3),"T3-03; T3-02: xPy . yQz .⊃ₓ,ᵧ. xPc : xPc .⊃ₓ. x = b | xPy . yQz .⊃ₓ,ᵧ. x = b"
@@ -67411,12 +67408,13 @@ reading,∗34·42,∗10·27,star34,first line,genC,tacit (T3),T3-06: Rʻz = PʻQ
 reading,∗34·42,∗10·27,star34,second line,genC,tacit (T3),T3-06: E! PʻQʻz .⊃. PʻQʻz = (P | Q)ʻz | (z) . E! PʻQʻz .⊃. (z) . PʻQʻz = (P | Q)ʻz
 reading,∗34·42,∗14·131,star34,,,"used, not cited","∗14·131, to turn Rʻz = PʻQʻz round; ∗14·144, to join it with ∗34·41"
 reading,∗34·42,∗14·144,star34,,,"used, not cited","∗14·131, to turn Rʻz = PʻQʻz round; ∗14·144, to join it with ∗34·41"
+reading,∗34·51,∗10·11,star34,"last line, about ∗11·2",ex11_2,tacit (T3),"T3-07: ∼∼(z) . ∼φ .≡. (z) . ∼φ, φ being xRz . zRw . wRy | the same with (w), so that (∃w,z) . φ is ∼(w,z) . ∼φ; and the like for (∃z,w), afterwards"
 reading,∗34·51,∗10·11,star34,second line,ex_iff,tacit (T3),T3-09: xR²w .≡. (∃z) . xRz . zRw | (∃w) . xR²w . wRy .≡: (∃w) : (∃z) . xRz . zRw : wRy
 reading,∗34·51,∗10·11,star34,"third line, about ∗11·55",ex_iff; n10_281,tacit (T3),"T3-09: (∃z) . xRz . zRw : wRy .≡: wRy : (∃z) . xRz . zRw | the same under (∃w), as ∗11·55 has the factor without z first; and back again under (∃w,z)"
+reading,∗34·51,∗10·271,star34,"last line, about ∗11·2",ex11_2,tacit (T3),"T3-07: ∼∼(z) . ∼φ .≡. (z) . ∼φ, φ being xRz . zRw . wRy | the same with (w), so that (∃w,z) . φ is ∼(w,z) . ∼φ; and the like for (∃z,w), afterwards"
 reading,∗34·51,∗10·281,star34,second line,ex_iff,tacit (T3),T3-09: xR²w .≡. (∃z) . xRz . zRw | (∃w) . xR²w . wRy .≡: (∃w) : (∃z) . xRz . zRw : wRy
 reading,∗34·51,∗10·281,star34,"third line, about ∗11·55",ex_iff; n10_281,tacit (T3),"T3-09: (∃z) . xRz . zRw : wRy .≡: wRy : (∃z) . xRz . zRw | the same under (∃w), as ∗11·55 has the factor without z first; and back again under (∃w,z)"
 reading,∗34·51,∗11·11,star34,"third line, about ∗11·55",ex_iff; n10_281,tacit (T3),"T3-09: (∃z) . xRz . zRw : wRy .≡: wRy : (∃z) . xRz . zRw | the same under (∃w), as ∗11·55 has the factor without z first; and back again under (∃w,z)"
-reading,∗34·51,∗11·2,star34,,ex11_2,"exchange, forced by the analogy that PM direct to","p. 275: a cited proposition | (∃w,z) to (∃z,w): cited: ∗11·2, for ∗11·23. Not a gap"
 reading,∗34·51,∗11·341,star34,"third line, about ∗11·55",ex_iff; n10_281,tacit (T3),"T3-09: (∃z) . xRz . zRw : wRy .≡: wRy : (∃z) . xRz . zRw | the same under (∃w), as ∗11·55 has the factor without z first; and back again under (∃w,z)"
 reading,∗34·53,∗10·11,star34,after ∗34·3,n10_281,tacit (T3),T3-09: x ∈ ᗡʻR ∩ DʻR .≡ₓ. x ∈ DʻR ∩ ᗡʻR | ∃! (ᗡʻR ∩ DʻR) .≡. ∃! (DʻR ∩ ᗡʻR)
 reading,∗34·53,∗10·281,star34,after ∗34·3,n10_281,tacit (T3),T3-09: x ∈ ᗡʻR ∩ DʻR .≡ₓ. x ∈ DʻR ∩ ᗡʻR | ∃! (ᗡʻR ∩ DʻR) .≡. ∃! (DʻR ∩ ᗡʻR)
@@ -67428,7 +67426,7 @@ reading,∗34·531,∗25·51,star34,,,"used, not cited",∗24·51; ∗25·51
 reading,∗34·55,∗11·11,star34,after ∗10·23,all_iff,tacit (T3),T3-07: (∃y) . xRy . yRz .⊃. xSz :≡: xRy . yRz .⊃ᵧ. xSz | the same with (x) and (z) on both sides of ≡
 reading,∗34·55,∗11·11,star34,before ∗10·23,lnE,tacit (T3),"T3-07: xR²z .≡. (∃y) . xRy . yRz | xR²z .⊃ₓ,₂. xSz :≡: (∃y) . xRy . yRz .⊃ₓ,₂. xSz"
 reading,∗34·55,∗11·2,star34,,,"used, not cited","∗11·2, an exchange of (y) and (z)"
-reading,∗34·55,∗11·2,star34,,c11_2,"exchange, forced by the analogy that PM direct to","p. 275: none | (x) : (z) : (y) to (x) : (y) : (z): NOT FORCED and not cited: a gap (∗11·2). ∗23·01 gives (x,z) and ∗10·23 puts (y) within; the proposition has ⊃ with x, y, z below it"
+reading,∗34·55,∗11·2,star34,,c11_2,"exchange, used and not cited: a gap","p. 275: none | (x) : (z) : (y) to (x) : (y) : (z): NOT FORCED and not cited: a gap (∗11·2). ∗23·01 gives (x,z) and ∗10·23 puts (y) within; the proposition has ⊃ with x, y, z below it"
 reading,∗34·55,∗11·33,star34,after ∗10·23,all_iff,tacit (T3),T3-07: (∃y) . xRy . yRz .⊃. xSz :≡: xRy . yRz .⊃ᵧ. xSz | the same with (x) and (z) on both sides of ≡
 reading,∗34·55,∗11·33,star34,before ∗10·23,lnE,tacit (T3),"T3-07: xR²z .≡. (∃y) . xRy . yRz | xR²z .⊃ₓ,₂. xSz :≡: (∃y) . xRy . yRz .⊃ₓ,₂. xSz"
 reading,∗34·56,∗10·11,star34,in Lean,lnI,"in Lean only, not a step of PM",T3-06: CʻR² ⊂ CʻR ∪ CʻR | CʻR² ⊂ CʻR
@@ -67442,10 +67440,13 @@ reading,∗34·62,∗21·21,star34,,,"used, not cited","∗23·73, to put the tw
 reading,∗34·62,∗21·22,star34,,,"used, not cited","∗23·73, to put the two sums of ∗34·25 into that of ∗34·26; ∗23·7; ∗21·21 and ∗21·22, to turn an equation of relations round and to join two"
 reading,∗34·62,∗23·7,star34,,,"used, not cited","∗23·73, to put the two sums of ∗34·25 into that of ∗34·26; ∗23·7; ∗21·21 and ∗21·22, to turn an equation of relations round and to join two"
 reading,∗34·62,∗23·73,star34,,,"used, not cited","∗23·73, to put the two sums of ∗34·25 into that of ∗34·26; ∗23·7; ∗21·21 and ∗21·22, to turn an equation of relations round and to join two"
-reading,∗34·63,∗10·11,star34,"third line, before ∗10·281",ex_iff,tacit (T3),"T3-01: yRz .≡. z(CnvʻR)y : zRx .≡. x(CnvʻR)z | the two joined and changed about, with (z)"
+reading,∗34·63,∗10·11,star34,"fourth line, before ∗34·5",Th_iff,tacit (T3),T3-09: xR̆z .≡. x(CnvʻR)z : zR̆y .≡. z(CnvʻR)y | (∃z) . xR̆z . zR̆y .≡. (∃z) . x(CnvʻR)z . z(CnvʻR)y
+reading,∗34·63,∗10·11,star34,"third line, before ∗10·281",ex_iff,tacit (T3),"T3-01: yRz .≡. zR̆y : zRx .≡. xR̆z | the two joined and changed about, with (z)"
+reading,∗34·63,∗10·281,star34,"fourth line, before ∗34·5",Th_iff,tacit (T3),T3-09: xR̆z .≡. x(CnvʻR)z : zR̆y .≡. z(CnvʻR)y | (∃z) . xR̆z . zR̆y .≡. (∃z) . x(CnvʻR)z . z(CnvʻR)y
 reading,∗34·63,∗11·11,star34,at the end,gen2,tacit (T3),"T3-01: x{Cnvʻ(R²)}y .≡. x(CnvʻR)²y | the same with (x,y)"
-reading,∗34·63,∗21·43,star34,,,"used, not cited","∗21·43, at the end; ∗21·57, for Cnvʻ(R²), no identity with a relation being cited"
-reading,∗34·63,∗21·57,star34,,,"used, not cited","∗21·43, at the end; ∗21·57, for Cnvʻ(R²), no identity with a relation being cited"
+reading,∗34·63,∗21·43,star34,,,"used, not cited","∗31·11, for the R̆ of the third line; ∗21·43, at the end; ∗21·57, for Cnvʻ(R²), no identity with a relation being cited"
+reading,∗34·63,∗21·57,star34,,,"used, not cited","∗31·11, for the R̆ of the third line; ∗21·43, at the end; ∗21·57, for Cnvʻ(R²), no identity with a relation being cited"
+reading,∗34·63,∗31·11,star34,,,"used, not cited","∗31·11, for the R̆ of the third line; ∗21·43, at the end; ∗21·57, for Cnvʻ(R²), no identity with a relation being cited"
 reading,∗34·7,∗11·11,star34,in Lean,mkF,"in Lean only, not a step of PM","T3-07: the equations of ∗34·2 and ∗34·202 as ""≡"" with (x,y) | x{Cnvʻ(S | S̆)}y .≡ₓ,ᵧ. x(S | S̆)y"
 reading,∗34·7,∗11·33,star34,in Lean,mkF,"in Lean only, not a step of PM","T3-07: the equations of ∗34·2 and ∗34·202 as ""≡"" with (x,y) | x{Cnvʻ(S | S̆)}y .≡ₓ,ᵧ. x(S | S̆)y"
 reading,∗34·7,∗21·21,star34,,,"used, not cited","∗31·12, for the S̆ of ∗34·2 with a converse over it; ∗21·57, for Cnvʻ(S | S̆) and CnvʻS̆, no identity with a relation being cited; ∗21·21 and ∗21·22, to turn an equation of relations round and to join two"
@@ -67484,13 +67485,14 @@ reading,∗34·82,∗11·1,star34,"second line, after ∗21·43",atEq,tacit (T3)
 reading,∗34·82,∗21·43,star34,,,"used, not cited","∗21·43, in line (2)"
 reading,∗34·83,∗10·1,star34,fifth line,l55,tacit (T3),T3-03: the same | xRy . yRz .⊃. xRz
 reading,∗34·83,∗10·1,star34,third line,l55,tacit (T3),"T3-03: xRy . yRz .⊃. xSz with (x,y,z), and R for S | yRx . xRz .⊃. yRz"
+reading,∗34·83,∗10·11,star34,"in Lean, last line",lnE,"in Lean only, not a step of PM","T3-07: z ∈ ẑ(xRz) .≡. z ∈ R⃖ʻx, and the like for y | ẑ(xRz) and ẑ(yRz) hold of the same z .≡. R⃖ʻx and R⃖ʻy do"
+reading,∗34·83,∗10·271,star34,"in Lean, last line",lnE,"in Lean only, not a step of PM","T3-07: z ∈ ẑ(xRz) .≡. z ∈ R⃖ʻx, and the like for y | ẑ(xRz) and ẑ(yRz) hold of the same z .≡. R⃖ʻx and R⃖ʻy do"
 reading,∗34·83,∗11·1,star34,fifth line,l55,tacit (T3),T3-03: the same | xRy . yRz .⊃. xRz
 reading,∗34·83,∗11·1,star34,"first line, after ∗21·43",atEq,tacit (T3),"T3-03: xRy .≡ₓ,ᵧ. xR̆y | the same at the letters of the line"
 reading,∗34·83,∗11·1,star34,third line,l55,tacit (T3),"T3-03: xRy . yRz .⊃. xSz with (x,y,z), and R for S | yRx . xRz .⊃. yRz"
-reading,∗34·83,∗20·57,star34,"R⃖ʻx is put for the class. The identity is ∗32·111 turned round (∗20·59, uncited), and PM cite ∗32·111. In Lean `Is.eq43` works at an `Is`, which already holds what the description is by ∗32·111 (`rIs`), so that finding the lemma in the proof does not alone show the historical step",Is.eq43,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ẑ(xRz) = R⃖ʻx"", ""identity_between"": ""classes"", ""property_transferred"": ""α = ẑ(yRz)"", ""lemma"": ""Is.eq43""}"
-reading,∗34·83,∗20·57,star34,"R⃖ʻy is put for the class. The identity is ∗32·111 turned round (∗20·59, uncited), and PM cite ∗32·111. In Lean `Is.eq43` works at an `Is`, which already holds what the description is by ∗32·111 (`rIs`), so that finding the lemma in the proof does not alone show the historical step",Is.eq43,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ẑ(yRz) = R⃖ʻy"", ""identity_between"": ""classes"", ""property_transferred"": ""R⃖ʻx = α"", ""lemma"": ""Is.eq43""}"
-reading,∗34·83,∗20·59,star34,,,"used, not cited","∗21·43, in the first line; ∗20·59, to have ∗32·111 with the class first"
-reading,∗34·83,∗21·43,star34,,,"used, not cited","∗21·43, in the first line; ∗20·59, to have ∗32·111 with the class first"
+reading,∗34·83,∗20·57,star34,"R⃖ʻx is put for the class. The identity is ∗32·111, which PM cite, and it has the class first, as ∗20·57 wants it. In Lean one use of `Is.eq43` serves for both descriptions, after `Is.mem` and `lnE`; it works at an `Is`, which already holds what the description is (`rIs`), so that finding the lemma in the proof does not alone show the historical step",Is.eq43,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ẑ(xRz) = R⃖ʻx"", ""identity_between"": ""classes"", ""property_transferred"": ""α = ẑ(yRz)"", ""lemma"": ""Is.eq43""}"
+reading,∗34·83,∗20·57,star34,"R⃖ʻy is put for the class. The identity is ∗32·111, which PM cite, and it has the class first, as ∗20·57 wants it. In Lean one use of `Is.eq43` serves for both descriptions, after `Is.mem` and `lnE`; it works at an `Is`, which already holds what the description is (`rIs`), so that finding the lemma in the proof does not alone show the historical step",Is.eq43,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ẑ(yRz) = R⃖ʻy"", ""identity_between"": ""classes"", ""property_transferred"": ""R⃖ʻx = α"", ""lemma"": ""Is.eq43""}"
+reading,∗34·83,∗21·43,star34,,,"used, not cited","∗21·43, in the first line"
 reading,∗34·84,∗20·57,star34,,,"used, not cited","∗20·57, for R⃖ʻx and R⃖ʻy at ∗20·31, no identity with a class being cited"
 reading,∗34·841,∗10·11,star34,"first line, after ∗20·43",lnE,tacit (T3),T3-07: z ∈ R⃖ʻx .≡₂. z ∈ R⃖ʻy (the mark ₂ stands for z) | z ∈ R⃖ʻy .≡₂. z ∈ R⃖ʻx
 reading,∗34·841,∗10·271,star34,"first line, after ∗20·43",lnE,tacit (T3),T3-07: z ∈ R⃖ʻx .≡₂. z ∈ R⃖ʻy (the mark ₂ stands for z) | z ∈ R⃖ʻy .≡₂. z ∈ R⃖ʻx

@@ -70,7 +70,7 @@ PARTIAL routes behind it. So the shares do not overlap, and add up to the number
 | 53 | ∗34·82 | not cited: ∗21·43, in line (2) | 1 | 0 | 1 | 3 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
 | 54 | ∗34·55 | not cited: ∗11·2, an exchange of (y) and (z); exchange: ∗11·2 at (y) and (z), uncited | 1 | 0 | 1 | 2 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
 | 55 | ∗34·84 | not cited: ∗20·57, for R⃖ʻx and R⃖ʻy at ∗20·31, no identity with a class being cited | 1 | 0 | 1 | 2 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
-| 56 | ∗34·83 | not cited: ∗21·43, in the first line; ∗20·59, to have ∗32·111 with the class first | 1 | 0 | 1 | 1 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
+| 56 | ∗34·83 | not cited: ∗21·43, in the first line | 1 | 0 | 1 | 1 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
 | 57 | ∗34·841 | not cited: ∗20·57, for R⃖ʻx and R⃖ʻy where their equation is turned round, no identity with a class being cited; ∗21·43, in the last line | 1 | 0 | 1 | 1 | 0 | 0 | 0.05 | 1 | 0 | 0.05 |
 | 58 | ∗32·2 | not cited: a change of scope by ∗12·11 | 0 | 0 | 0 | 12 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 59 | ∗32·21 | not cited: a change of scope by ∗12·11 | 0 | 0 | 0 | 11 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
@@ -129,7 +129,7 @@ PARTIAL routes behind it. So the shares do not overlap, and add up to the number
 | 112 | ∗33·271 | not cited: ∗22·57; and, as in ∗33·27, ∗20·57 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 113 | ∗33·45 | not cited: ∗13·16, before ∗13·195 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 114 | ∗33·47 | not cited: ∗24·51; ∗20·59 and ∗20·3, to have the membership from the cited identity ∗33·41; ∗20·57, for R⃗ʻy and S⃗ʻy, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 115 | ∗34·302 | not cited: ∗22·58, ∗22·49, ∗22·51, ∗24·13 and ∗22·44, from Cʻ to ᗡʻ and Dʻ; ∗20·57, for the domains and fields there, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 115 | ∗34·302 | not cited: ∗22·58, ∗22·49, ∗22·51, ∗24·13 and ∗22·44, from Cʻ to ᗡʻ and Dʻ; ∗20·57, for the domains and fields there, no identity with a class being cited; our own, in the demonstration: Λ̇ for the first Λ of the second line | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 116 | ∗34·31 | not cited: ∗20·57, for ᗡʻP and DʻQ, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 117 | ∗34·351 | as in ∗34·35: ∗20·57. And ∗22·51, which the model has no need of | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 118 | ∗34·38 | not cited: ∗22·44; ∗20·57, for the domains and fields at ∗22·72 and ∗22·44, no identity with a class being cited | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
@@ -174,7 +174,7 @@ not a proposal: the approved standard allows none of these. The share is reckone
 | ∗11·23 | 4 | ∗14·111 ∗20·4 ∗20·59 ∗21·4 | 25 | 3 | 7.70 | 25 | 3 | 7.47 |
 | a change of scope | 43 | ∗20·25 ∗22·54 ∗22·55 ∗23·54 ∗23·55 ∗30·22 ∗30·37 ∗30·501 ∗31·1 ∗31·12 ∗32·11 ∗32·111 ∗32·2 ∗32·201 ∗32·21 ∗32·211 ∗32·25 ∗32·251 ∗33·1 ∗33·101 ∗33·102 ∗33·11 ∗33·111 ∗33·112 ∗33·123 ∗33·124 ∗33·125 ∗33·6 ∗33·61 ∗33·62 | 25 | 1 | 5.69 | 25 | 1 | 5.46 |
 | ∗22·33 | 3 | ∗22·43 | 10 | 1 | 3.13 | 10 | 1 | 3.13 |
-| ∗20·59 | 20 | ∗32·18 ∗32·181 ∗33·13 ∗33·131 ∗33·132 | 14 | 0 | 2.17 | 14 | 0 | 1.94 |
+| ∗20·59 | 19 | ∗32·18 ∗32·181 ∗33·13 ∗33·131 ∗33·132 | 14 | 0 | 2.17 | 14 | 0 | 1.94 |
 | ∗10·413 | 4 | none | 7 | 0 | 1.47 | 7 | 0 | 1.47 |
 | ∗20·25 | 4 | none | 10 | 0 | 1.37 | 14 | 0 | 1.94 |
 | ∗20·21 | 3 | none | 10 | 0 | 1.37 | 14 | 0 | 1.94 |
@@ -193,7 +193,7 @@ not a proposal: the approved standard allows none of these. The share is reckone
 | ∗21·18 | 2 | none | 1 | 0 | 0.14 | 1 | 0 | 0.14 |
 | ∗22·52 | 4 | none | 1 | 0 | 0.12 | 1 | 0 | 0.12 |
 | ∗22·7 | 3 | none | 1 | 0 | 0.12 | 1 | 0 | 0.12 |
-| ∗21·43 | 8 | ∗34·25 ∗34·26 ∗34·8 ∗34·82 | 1 | 0 | 0.10 | 1 | 0 | 0.10 |
+| ∗21·43 | 8 | ∗34·25 ∗34·26 ∗34·8 ∗34·82 ∗34·83 | 1 | 0 | 0.10 | 1 | 0 | 0.10 |
 | ∗11·2 | 5 | ∗31·4 ∗34·27 ∗34·28 ∗34·55 | 1 | 0 | 0.10 | 1 | 0 | 0.10 |
 | ∗23·51 | 16 | ∗25·23 ∗25·34 ∗25·35 ∗25·411 ∗25·45 ∗25·481 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗23·57 | 11 | ∗25·24 ∗25·36 ∗25·49 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
@@ -215,6 +215,7 @@ not a proposal: the approved standard allows none of these. The share is reckone
 | ∗25·24 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗25·51 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗30·18 | 2 | ∗33·43 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| ∗31·11 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗31·12 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗34·21 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗14·113 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
@@ -231,7 +232,6 @@ not a proposal: the approved standard allows none of these. The share is reckone
 | ∗24·13 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗24·23 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗25·23 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| ∗31·11 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 
 | Allowed together | EXACT routes freed, printed | … and combined |
 |---|---|---|

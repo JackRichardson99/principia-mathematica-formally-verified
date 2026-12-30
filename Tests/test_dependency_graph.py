@@ -679,6 +679,14 @@ class PrintedCitations(unittest.TestCase):
     def test_the_later_sections_are_covered(self):
         self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34"}, set(bg.AUDITED))
 
+    def test_an_exchange_is_forced_cited_or_a_gap(self):
+        row = lambda n, d: dict(number=n, direction_in_pm=d)
+        self.assertIsNone(bg.exchange(row("∗34·3", "a cited proposition"), set()))
+        self.assertIn("a gap", bg.exchange(row("∗34·28", '"Similar proof", to ∗34·27'), {"∗34·28"}))
+        self.assertIn("forced", bg.exchange(row("∗33·264", '"Similar proof"'), {"∗34·28"}))
+        with self.assertRaises(SystemExit):
+            bg.exchange(row("∗34·55", "none"), set())
+
     def test_a_model_that_the_audit_does_not_name_is_reported(self):
         """Codex, review of ∗34, 5: a reference put into the text at ∗34·26 was reported by nothing."""
         row = lambda n, k, place="prose": dict(entry=n, page="271", citation=k, place=place)

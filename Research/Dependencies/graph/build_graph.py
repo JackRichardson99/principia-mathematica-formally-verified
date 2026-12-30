@@ -560,10 +560,12 @@ def readings(root, dirs=None):
     """What the hand-made tables say a printed proof uses without citing it: our reading.
     A number audited under the approved standard is read from its audit alone. For the others from
     ∗22·54 on, PR #198 has tested the forecasts of the inventory in Lean, and takes their place."""
-    done, dirs = set(), AUDITED if dirs is None else dirs
+    done, dirs, gaps = set(), AUDITED if dirs is None else dirs, set()
     for d in dirs:
         for r in table(root, f"{d}/ROUTE-CLASSES.csv"):
             done.add(r["number"])
+            if "11.2" in uncited_in(r)[0]:
+                gaps.add(r["number"])
             for k in uncited_in(r)[0]:
                 yield ("reading", r["number"], star(k), d.split("/")[1], "", "", "used, not cited", r["uncited"])
             for k in cited_numbers(r.get("conjectured_model") or ""):
@@ -592,9 +594,24 @@ def readings(root, dirs=None):
                        f"for ({r['variables']}): not {r['analogue_of']} itself, and not printed in PM | {r['authority']} | {r['statement_for_two']}")
         if (root / d / "EXCHANGES.csv").exists():
             for r in table(root, f"{d}/EXCHANGES.csv"):
-                yield ("reading", r["number"], "∗11·2", d.split("/")[1], "", r["lean"], "exchange, forced by the analogy that PM direct to",
+                kind = exchange(r, gaps)
+                if not kind:
+                    continue
+                yield ("reading", r["number"], "∗11·2", d.split("/")[1], "", r["lean"], kind,
                        f"p. {r['page']}: {r['direction_in_pm']} | {r['order_before']} to {r['order_after']}: {r['why_forced']}")
     yield from (e for e in older_readings(root) if e[1] not in done)
+
+
+def exchange(r, gaps):
+    """What a row of EXCHANGES.csv is. Until ∗34 a table had only exchanges that an analogy forces; that of ∗34 lists every one. One that PM cite a proposition for has no edge here,
+    since the citation is in the layer `printed`; and one for which the audit has ∗11·2 as uncited is a gap."""
+    if r["direction_in_pm"] == "a cited proposition":
+        return None
+    if r["number"] in gaps:
+        return "exchange, used and not cited: a gap"
+    if r["direction_in_pm"] == "none":
+        sys.exit(f"{r['number']}: an exchange that is neither cited, nor directed by PM, nor among the uncited steps")
+    return "exchange, forced by the analogy that PM direct to"
 
 
 def older_readings(root):
