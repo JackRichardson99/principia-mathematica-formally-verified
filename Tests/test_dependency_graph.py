@@ -490,6 +490,36 @@ class Notices(unittest.TestCase):
         for text in ("", "12", "z", "ab", "R", "α", "z=R", "z⊂α", "α=R", "zRw=p", "(z)", "(∃y)", "z.w", "p⊃", "R|S", "z∈(℩α)(fα)", "(z)=w", "p.⊃.q.⊃.r", "zRwz"):
             self.assertFalse(ih.formula(text), text)
 
+    def test_page_291_is_for_one_reference_at_twelve_routes(self):
+        """P. 291, after ∗36·13: "by means of ∗36·11, which, as it is used in each case, is not referred to again". Codex, review of ∗36, 6.4: page 272, no lemma and ∗36·201 had passed."""
+        good = ih.with_evidence("p. 291: words", {"lemma": "dis36_01"})
+        for source, target, record, holds in (("36.2", "36.11", good, True), ("36.4", "36.11", good, True), ("36.203", "36.11", good, True), ("36.201", "36.11", good, False),
+                                              ("36.13", "36.11", good, False), ("36.11", "36.11", good, False), ("37.2", "36.11", good, False), ("35.9", "36.11", good, False),
+                                              ("36.2", "36.13", good, False), ("36.2", "36.01", good, False), ("36.3", "21.43", good, False), ("36.2", "36.11", "p. 291: words", False), ("36.2", "36.11", None, False),
+                                              ("36.2", "36.11", ih.with_evidence("p. 272: p. 291, after ∗36·13", {"lemma": "dis36_01"}), False), ("36.2", "36.11", ih.with_evidence("p. 291: words", {"lemma": "p36_2"}), False)):
+            self.assertEqual("N25" in ih.permits(source, target, record), holds, (source, target, record))
+        self.assertEqual(len(ih.REVIEWED_291), 12)
+
+    def test_the_verdict_on_a_notice_and_what_the_class_rests_on_are_two_things(self):
+        """Codex, review of ∗36, 4 and 6.7: T2 carries the nine classes whether PM announce the omission or not."""
+        edges = [("reading", n, "∗36·11", "", "", "", "left out, as PM announce (T4)", ih.with_evidence("p. 291: words", {"lemma": "dis36_01"})) for n in ("∗36·2", "∗36·21")]
+        judged, was, other = {"36.2": {"local": "EXACT"}, "36.21": {"local": "PARTIAL"}}, dict(bg.REVIEWED_291), dict(bg.OTHER_GROUND)
+        try:
+            for r in bg.notice_routes(edges, judged):
+                self.assertEqual((r[4], r[5].split(":")[0], r[6].split(":")[0]), ("no", "accepted", "T2"))
+            bg.OTHER_GROUND.clear()
+            self.assertEqual([r[4] for r in bg.notice_routes(edges, judged)], ["yes", "no"])
+            bg.REVIEWED_291["36.2"] = ("refused", "words")
+            with self.assertRaises(SystemExit):
+                bg.notice_routes(edges, judged)
+            bg.OTHER_GROUND.update(other)
+            self.assertEqual(bg.notice_routes(edges, judged)[0][4:6], ["no", "refused: words"])          # refused, and the class stands on its other ground
+        finally:
+            bg.REVIEWED_291.clear()
+            bg.REVIEWED_291.update(was)
+            bg.OTHER_GROUND.clear()
+            bg.OTHER_GROUND.update(other)
+
     def test_a_description_in_the_hypothesis_alone(self):
         """Codex, review of ∗35, 6.1 A: the first two had passed, the second being ∗35·48 itself. The third is ∗35·481. Without the description all three are good."""
         wide, left = "ûv̂(u∈α.uRv)", "ûv̂(uPv.v∈β)"
@@ -513,9 +543,23 @@ class Notices(unittest.TestCase):
     def test_the_limitations_are_written_out_by_their_definitions(self):
         """Codex, review of ∗35, 4: an expansion that is wrong in the same way on both sides agrees with itself."""
         for text, out in (("α↿R", "ûv̂(u∈α.uRv)"), ("R↾β", "ûv̂(uRv.v∈β)"), ("α↿R↾β", "ûv̂(u∈α.uRv.v∈β)"), ("α↑β", "ûv̂(u∈α.v∈β)"), ("(α↿R)↾β", "ûv̂(u(ŵẑ(w∈α.wRz))v.v∈β)"), ("R|α↿S", "R|(ûv̂(u∈α.uSv))"),
-                          ("−α↑β", "ûv̂(u∈−α.v∈β)"), ("∸(α↑β)", "∸(ûv̂(u∈α.v∈β))"), ("α↿V̇↾β", "ûv̂(u∈α.uV̇v.v∈β)"), ("{(α ∩ β)↿(R ∩̇ S)}", "ûv̂(u∈α∩β.u(R∩̇S)v)"), ("α∩β", "α∩β")):
-            self.assertEqual(ih.operand(text)[0], unicodedata.normalize("NFD", out), text)
-        for bad in ("R↿S", "α↾β", "α↿β", "R↑S", "α↿R↿S", "α↿", "α↿(β↿(γ↿R))", "α∩R"):
+                          ("−α↑β", "ûv̂(u∈−α.v∈β)"), ("∸(α↑β)", "∸(ûv̂(u∈α.v∈β))"), ("α↿V̇↾β", "ûv̂(u∈α.uV̇v.v∈β)"), ("{(α ∩ β)↿(R ∩̇ S)}", "ûv̂(u∈α∩β.u(R∩̇S)v)"), ("α∩β", "α∩β"), ("P⥏α", "ûv̂(u∈α.uPv.v∈α)"),
+                          ("P∩̇α↑α", "P∩̇(ûv̂(u∈α.v∈α))"), ("α↿(β↿(γ↿R))", "ûv̂(u∈α.u(ûv̂(u∈β.u(ûv̂(u∈γ.uRv))v))v)"),
+                          # PM's brackets beside "|", ∗35·24 ·25 ·27. Codex, review of ∗36, 6.1 A: the second and the third had come out as S|(R↾β) and (α↿R)|(S↾β), the same relations by a theorem
+                          ("α↿R|S", "(ûv̂(u∈α.uRv))|S"), ("S|R↾β", "ûv̂(u(S|R)v.v∈β)"), ("α↿R|S↾β", "ûv̂(u((ŵẑ(w∈α.wRz))|S)v.v∈β)"), ("R↾β|S", "(ûv̂(uRv.v∈β))|S"), ("P|S|R↾β", "ûv̂(u(P|S|R)v.v∈β)"),
+                          ("S|(R↾β)", "S|(ûv̂(uRv.v∈β))"), ("S|R↾β∩̇T", None),
+                          # a free letter is not caught (6.1 B)
+                          ("(ŵ(wRu))↑β", "x̂v̂(x∈ŵ(wRu).v∈β)"), ("α↿(ŵẑ(wRu.uSz))", "x̂ŷ(x∈α.x(ŵẑ(wRu.uSz))y)")):
+            if out:
+                self.assertEqual(ih.canonical(ih.operand(text)[0]), ih.canonical(out), text)
+            else:
+                with self.assertRaises(ValueError):
+                    ih.operand(text)
+        for one, two, same in (("ûv̂(uRv)", "x̂ŷ(xRy)", True), ("ûv̂(uRv)", "x̂ŷ(yRx)", False), ("ûv̂(u∈ŵ(wRu).v∈β)", "x̂v̂(x∈ŵ(wRu).v∈β)", False), ("ẑ(zRu)", "ẑ(zRv)", False), ("ẑ(z∈ẑ(zRa))", "x̂(x∈ŷ(yRa))", True)):
+            self.assertEqual(ih.canonical(one) == ih.canonical(two), same, (one, two))
+        with self.assertRaises(ValueError):
+            ih.canonical("ẑ((∃z).zRa)")
+        for bad in ("R↿S", "α↾β", "α↿β", "R↑S", "α↿R↿S", "α↿", "α∩R", "R|S↾β|T", "R|α↿S↾β", "R|α↑β", "P⥏α|Q", "P⥏α⥏β", "DʻR↑β", "α↿CnvʻR"):
             with self.assertRaises(ValueError, msg=bad):
                 ih.operand(bad)
         said = 'Last line: "≡. x{R | (α↿S)}z :⊃⊢. Prop" Proposition: "⊢ . (R↾α) | S = R | α↿S"'
@@ -526,6 +570,38 @@ class Notices(unittest.TestCase):
         wrong = {"last_line": "x{(ûv̂(u∈α.uRv))|S}z .≡. x{R|(ûv̂(uSv.v∈α))}z", "proposition": "(ûv̂(u∈α.uRv))|S = R|(ûv̂(uSv.v∈α))", "ending_form": "normalized", "ending_checked": "yes", "ending_obligations": "none"}
         self.assertEqual(ih.permits("35.354", "21.43", ih.with_evidence("p. 272: words", {**wrong, "ending_as_printed": "words without the signs"})), ["N24"])      # what passed before
         self.assertEqual(ih.permits("35.354", "21.43", ih.with_evidence("p. 272: words", {**wrong, "ending_as_printed": said})), [])
+
+    def test_the_writing_out_goes_all_the_way_from_the_table(self):
+        """Codex, review of ∗36, 6.1 A to C, each through T4-STEPS.csv, the record and `permits`."""
+        two = lambda a, b: (f"x{{{a}}}y .≡. x{{{b}}}y", f"{a} = {b}")
+        right, wrong = "ûv̂(u(S|R)v.v∈β)", "S|(ûv̂(uRv.v∈β))"
+        both, apart = "ûv̂(u((ŵẑ(w∈α.wRz))|S)v.v∈β)", "(ûv̂(u∈α.uRv))|(ûv̂(uSv.v∈β))"
+        free, caught = "x̂v̂(x∈ŵ(wRu).v∈β)", "ûv̂(u∈ŵ(wRu).v∈β)"
+        for own, side, holds in (("S | R↾β = T", right, True), ("S | R↾β = T", wrong, False), ("S | (R↾β) = T", wrong, True), ("S | (R↾β) = T", right, False),
+                                 ("α↿R | S↾β = T", both, True), ("α↿R | S↾β = T", apart, False), ("(ŵ(wRu))↑β = T", free, True), ("(ŵ(wRu))↑β = T", caught, False), ("(ŵ(wRu))↑β = T", free.replace("x", "z"), True),
+                                 ("α↿(ŵẑ(wRu.uSz)) = T", "x̂ŷ(x∈α.x{ŵẑ(wRu.uSz)}y)", False), ("α↿(ŵẑ(wRu.uSz)) = T", "ûŷ(u∈α.u{ŵẑ(wRu.uSz)}y)", False)):
+            line, prop = two(side, "T")
+            line = line.replace("x{T}y", "xTy").replace("x{", "a{").replace("}y .", "}c .").replace("xTy", "aTc")
+            record = self.through(last_line=line, proposition=prop, ending_checked="yes", ending_obligations="none", ending_form="normalized", ending_as_printed=f'Proposition: "⊢ . {own}"')
+            for k in ("11.11", "21.43"):
+                self.assertEqual("N24" in ih.permits("35.9", k, record), holds, (own, side, k))
+        # a conditional ending, which had been refused: the hypothesis is taken off, must be the same, and may have none of the signs
+        wide = "ûv̂(u∈α.uRv)"
+        turned = 'proposition: "⊢ : γ ⊂ α .⊃. α↿R = S", with "[Similar proof]". The last line of the model, turned by us to this proposition: "Hp .⊃: x(α↿R)y .≡. xSy"'
+        for own, prop, holds in (('Proposition: "⊢ : γ ⊂ α .⊃. α↿R = S"', f"γ ⊂ α .⊃. {wide} = S", True), ('Proposition: "⊢ : γ ⊂ α .⊃. α↿R = S"', f"α ⊂ γ .⊃. {wide} = S", False),
+                                 ('Proposition: "⊢ . α↿R = S"', f"γ ⊂ α .⊃. {wide} = S", False), (turned, f"γ ⊂ α .⊃. {wide} = S", True), (turned, f"γ = α .⊃. {wide} = S", False),
+                                 (turned.replace("γ ⊂ α .⊃. ", ""), f"γ ⊂ α .⊃. {wide} = S", False), ('Proposition: "⊢ : γ ⊂ α .⊃. α↿R = S"', "γ ⊂ α .⊃. ûv̂(uRv.v∈α) = S", False),
+                                 ('Proposition: "⊢ : γ↿R = T .⊃. α↿R = S"', f"ûv̂(u∈γ.uRv) = T .⊃. {wide} = S", False), ('Proposition: "⊢ : DʻR ⊂ α .⊃. α↿R = S"', f"DʻR ⊂ α .⊃. {wide} = S", False)):
+            record = self.through(last_line=f"Hp .⊃: x{{{wide}}}y .≡. xSy" if "v̂(u∈α" in prop else "Hp .⊃: x{ûv̂(uRv.v∈α)}y .≡. xSy", proposition=prop, ending_checked="yes", ending_obligations="none",
+                                  ending_form="normalized", ending_as_printed=own)
+            self.assertEqual("N24" in ih.permits("35.9", "11.3", record), holds, (own, prop))
+
+    def test_a_step_is_no_proof_of_its_own(self):
+        """∗36·33 names `join22`, which joins its two equations and needs nothing of what is behind the route."""
+        info = {(n, "x"): {"kind": "theorem", "val": [(v, "x") for v in vs]} for n, vs in {"route": ["mid"], "mid": ["step"], "step": [], "other": ["else"], "else": []}.items()}
+        L = type("L", (), {"info": info})
+        self.assertEqual(bg.whole_proofs(L, ["route", "step", "other"]), ["route", "other"])
+        self.assertEqual(bg.whole_proofs(L, ["step"]), ["step"])
 
     def test_a_use_that_was_refused_carries_no_class(self):
         """Codex, review of ∗35, 6.2: "reviewed" alone must not keep a class."""
@@ -540,7 +616,7 @@ class Notices(unittest.TestCase):
                     with self.assertRaises(SystemExit):
                         bg.notice_routes(edges, {"34.3": {"local": local}})
                 else:
-                    self.assertEqual(bg.notice_routes(edges, {"34.3": {"local": local}})[0][4:], ["no", ""])
+                    self.assertEqual(bg.notice_routes(edges, {"34.3": {"local": local}})[0][4:], ["no", "refused: words", ""])
         finally:
             bg.REVIEWED_ENDINGS.clear()
             bg.REVIEWED_ENDINGS.update(was)
@@ -550,8 +626,8 @@ class Notices(unittest.TestCase):
         e = lambda n, k, note: ("reading", n, k, "", "", "", "left out, as PM announce (T4)", note)
         edges = [e("∗34·3", "∗21·43", self.END), e("∗34·3", "∗11·11", self.END), e("∗34·31", "∗21·43", self.END), e("∗34·3", "∗20·43", "p. 221: words"), e("∗32·14", "∗20·57", self.MOVE)]
         judged = {"34.3": {"local": "EXACT"}, "34.31": {"local": "PARTIAL"}, "32.14": {"local": "RECONSTRUCTED"}}
-        self.assertEqual(bg.notice_routes(edges, judged), [["257", "∗32·14", "∗20·57", "RECONSTRUCTED", "yes", ""], ["272", "∗34·3", "∗11·11 ∗21·43", "EXACT", "yes", "not reviewed yet"],
-                                                           ["272", "∗34·31", "∗21·43", "PARTIAL", "no", ""]])
+        self.assertEqual(bg.notice_routes(edges, judged), [["257", "∗32·14", "∗20·57", "RECONSTRUCTED", "yes", "", ""], ["272", "∗34·3", "∗11·11 ∗21·43", "EXACT", "yes", "not reviewed yet", ""],
+                                                           ["272", "∗34·31", "∗21·43", "PARTIAL", "no", "", ""]])
 
     def test_the_evidence_goes_from_the_table_to_the_graph(self):
         with tempfile.TemporaryDirectory() as t:
@@ -733,7 +809,7 @@ class PrintedCitations(unittest.TestCase):
                 self.assertEqual(len(bg.audited_citations(Path(t), index, ["h/star32"])), wrong, (follows, full))
 
     def test_the_later_sections_are_covered(self):
-        self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35"}, set(bg.AUDITED))
+        self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36"}, set(bg.AUDITED))
 
     def test_the_figures_without_the_uses_that_wait_for_review(self):
         j = lambda **k: {n: {"local": c} for n, c in k.items()}
@@ -750,20 +826,24 @@ class PrintedCitations(unittest.TestCase):
         # Codex, review of ∗35, 6.4: the second and the third had passed as forced. A gap is known for the route only, so it may have one row, and only ∗11·2
         for bad in (("∗34·55", "none"), ("∗34·55", ""), ("∗34·55", "rubbish"), ("∗34·55", "Similar"), ("∗34·28", "none", 2), ("∗34·9", "none")):
             with self.assertRaises(SystemExit, msg=bad):
-                bg.exchange(row(*bad[:2]), gap | {("∗34·9", "11.23")}, {}, *bad[2:])
+                bg.exchange(row(*bad[:2]), gap | {("∗34·9", "11.23")}, {}, [row(*bad[:2])] * (bad[2] if len(bad) > 2 else 1))
 
     def test_an_exchange_with_its_own_number_and_authority(self):
         row = lambda n, by, authority, i="1": dict(number=n, direction_in_pm="", occurrence=i, exchanged_by=by, authority=authority)
-        gaps, printed = {("∗36·1", "11.23")}, {"∗35·671": {"∗11·23"}, "∗35·672": {"∗35·671"}}
-        for r, what, by in ((row("∗35·671", "∗11·23", "cited"), None, "∗11·23"), (row("∗35·672", "∗11·23", "cited in the model ∗35·671"), None, "∗11·23"),
-                            (row("∗36·1", "∗11·23", "none"), "a gap", "∗11·23"), (row("∗36·1", "∗11·2", "directed analogy", "2"), "forced", "∗11·2")):          # two in one route, each by itself
-            got = bg.exchange(r, gaps, printed, 2)
+        gaps, like = {("∗37·1", "11.23")}, {"∗35·672", "∗37·1", "∗37·2"}
+        printed = {"∗35·671": {"∗11·23"}, "∗35·672": {"∗35·671"}, "∗37·1": {"∗35·671"}, "∗37·2": {"∗35·66"}, "∗37·3": {"∗35·671"}}
+        two = [row("∗37·1", "∗11·23", "none"), row("∗37·1", "∗11·23", "directed analogy to ∗35·671", "2")]          # one theorem, uncited at one place and directed at the other
+        for r, what, by, rows in ((row("∗35·671", "∗11·23", "cited"), None, "∗11·23", ()), (row("∗35·672", "∗11·23", "cited in the model ∗35·671"), None, "∗11·23", ()),
+                                  (two[0], "a gap", "∗11·23", two), (two[1], "forced", "∗11·23", two), (row("∗37·2", "∗11·2", "directed analogy to ∗35·66"), "forced", "∗11·2", ())):
+            got = bg.exchange(r, gaps, printed, rows, like)
             self.assertEqual((got[0] is None, got[1]), (what is None, by))
             self.assertIn(what or "", got[0] or "")
-        for r in (row("∗35·672", "∗11·23", "cited"), row("∗35·671", "∗11·2", "cited"), row("∗35·672", "∗11·23", "cited in the model ∗35·67"), row("∗36·1", "∗11·2", "none"), row("∗36·1", "∗11·23", "directed analogy"),
-                  row("∗35·671", "∗11·23", ""), row("∗35·671", "∗11·23", "forced"), row("∗35·671", "", "cited"), row("∗35·671", "∗11·23", "cited", "")):
+        # Codex, review of ∗36, 6.5 B: a route with no model, a wrong model that happens to cite the exchange, and a proposition that exchanges nothing had passed
+        for r in (row("∗37·3", "∗11·2", "directed analogy to ∗35·671"), row("∗37·3", "∗11·23", "cited in the model ∗35·671"), row("∗37·2", "∗11·23", "cited in the model ∗35·671"), row("∗37·2", "∗36·11", "directed analogy to ∗35·66"),
+                  row("∗37·2", "∗11·2", "directed analogy"), row("∗37·2", "∗11·2", "directed analogy to ∗35·671"), two[1], row("∗35·672", "∗11·23", "cited"), row("∗35·671", "∗11·2", "cited"),
+                  row("∗37·1", "∗11·2", "none"), row("∗35·671", "∗11·23", ""), row("∗35·671", "∗11·23", "forced"), row("∗35·671", "", "cited"), row("∗35·671", "∗11·23", "cited", "")):
             with self.assertRaises(SystemExit, msg=r):
-                bg.exchange(r, gaps, printed)
+                bg.exchange(r, gaps, printed, [r], like)
 
     def test_an_omission_without_a_number_stays_beside_those_with_one(self):
         """Codex, review of ∗35, 6.5: at ∗35·26 the replacement of equals under a limitation was lost, since ∗21·22 and ∗21·43 are wanting too."""

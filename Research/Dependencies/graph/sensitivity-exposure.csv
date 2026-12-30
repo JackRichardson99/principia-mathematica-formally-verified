@@ -1,15 +1,15 @@
 number,class_now,exact_that_would_inherit_partial,exact_that_would_combined
 ∗14·1,EXACT,23,23
-∗21·1,EXACT,18,16
+∗21·1,EXACT,20,16
 ∗20·1,EXACT,17,16
+∗21·3,EXACT-ANALOGUE,15,11
 ∗14·11,EXACT,14,14
-∗21·3,EXACT-ANALOGUE,13,11
 ∗20·3,EXACT,9,8
-∗35·1,EXACT,6,4
+∗35·1,EXACT,8,4
+∗22·1,EXACT,6,4
 ∗14·101,EXACT,5,5
 ∗34·1,EXACT,5,3
 ∗14·15,EXACT,4,4
-∗22·1,EXACT,4,4
 ∗24·104,EXACT,4,3
 ∗14·122,EXACT,3,3
 ∗20·11,EXACT,3,3
@@ -23,6 +23,7 @@ number,class_now,exact_that_would_inherit_partial,exact_that_would_combined
 ∗21·12,EXACT,2,2
 ∗30·2,EXACT,2,2
 ∗34·5,EXACT,2,2
+∗23·1,EXACT-ANALOGUE,2,1
 ∗35·101,UNRESOLVED,2,1
 ∗35·103,UNRESOLVED,2,1
 ∗22·44,EXACT,2,0
@@ -41,7 +42,6 @@ number,class_now,exact_that_would_inherit_partial,exact_that_would_combined
 ∗21·111,RECONSTRUCTED,1,1
 ∗21·16,EXACT,1,1
 ∗22·441,EXACT,1,1
-∗23·1,EXACT-ANALOGUE,1,1
 ∗24·5,EXACT,1,1
 ∗30·1,EXACT,1,1
 ∗31·11,EXACT,1,1
@@ -52,3 +52,7 @@ number,class_now,exact_that_would_inherit_partial,exact_that_would_combined
 ∗22·831,EXACT,1,0
 ∗22·86,EXACT,1,0
 ∗35·102,UNRESOLVED,1,0
+∗35·43,EXACT,1,0
+∗35·432,EXACT-ANALOGUE,1,0
+∗35·46,EXACT,1,0
+∗35·462,EXACT-ANALOGUE,1,0
