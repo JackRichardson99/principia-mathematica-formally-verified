@@ -2617,9 +2617,199 @@ number,citation,place,status
 ∗33·51,∗33·5,prose,not used under its number
 ∗33·6,∗32·181,demonstration,not used under its number
 ∗33·6,∗33·123,demonstration,used on the printed route
+∗34·1,∗34·01,definition,discharged by definition (T2)
+∗34·1,∗21·3,demonstration,not used under its number
+∗34·11,∗34·1,demonstration,used on the printed route
+∗34·11,∗32·18,demonstration,not used under its number
+∗34·11,∗32·181,demonstration,not used under its number
+∗34·11,∗22·33,demonstration,not used under its number
+∗34·11,∗24·5,demonstration,used on the printed route
+∗34·12,∗21·33,demonstration,used on the printed route
+∗34·12,∗34·11,demonstration,used on the printed route
+∗34·2,∗31·131,demonstration,used on the printed route
+∗34·2,∗34·1,demonstration,used on the printed route
+∗34·2,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗34·2,∗21·43,demonstration,used on the printed route
+∗34·202,∗31·131,demonstration,used on the printed route
+∗34·202,∗31·11,demonstration,used on the printed route
+∗34·202,∗10·11,demonstration,used on the printed route
+∗34·202,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗34·202,∗34·1,demonstration,used on the printed route
+∗34·202,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗34·202,∗21·43,demonstration,used on the printed route
+∗34·21,∗34·1,demonstration,used on the printed route
+∗34·21,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗34·21,∗11·6,demonstration,cited entry formalized only in the other calculus
+∗34·21,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗34·21,∗21·43,demonstration,used on the printed route
+∗34·23,∗34·1,demonstration,used on the printed route
+∗34·23,∗23·33,demonstration,not used under its number
+∗34·23,∗10·5,demonstration,cited entry formalized only in the other calculus
+∗34·23,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗34·25,∗23·34,demonstration,not used under its number
+∗34·25,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗34·25,∗4·4,demonstration,"propositional step, not under its number"
+∗34·25,∗10·42,demonstration,cited entry formalized only in the other calculus
+∗34·25,∗34·1,demonstration,used on the printed route
+∗34·25,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗34·26,∗34·21,prose,not used under its number
+∗34·27,∗21·43,demonstration,used on the printed route
+∗34·27,∗11·401,demonstration,cited entry formalized only in the other calculus
+∗34·27,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗34·27,∗21·15,demonstration,used on the printed route
+∗34·29,∗34·27,demonstration,used on the printed route
+∗34·29,∗34·28,demonstration,used on the printed route
+∗34·29,∗11·11,prose,cited entry formalized only in the other calculus
+∗34·29,∗11·3,prose,cited entry formalized only in the other calculus
+∗34·29,∗21·43,prose,used on the printed route
+∗34·3,∗25·5,demonstration,used on the printed route
+∗34·3,∗34·1,demonstration,not used under its number
+∗34·3,∗11·27,demonstration,cited entry formalized only in the other calculus
+∗34·3,∗11·24,demonstration,cited entry formalized only in the other calculus
+∗34·3,∗11·54,demonstration,cited entry formalized only in the other calculus
+∗34·3,∗33·13,demonstration,used on the printed route
+∗34·3,∗33·131,demonstration,used on the printed route
+∗34·3,∗22·33,demonstration,not used under its number
+∗34·3,∗24·5,demonstration,used on the printed route
+∗34·301,Transp,demonstration,"propositional step, not under its number"
+∗34·301,∗34·3,demonstration,used on the printed route
+∗34·302,∗33·16,demonstration,used on the printed route
+∗34·302,∗34·301,demonstration,used on the printed route
+∗34·31,∗34·3,demonstration,used on the printed route
+∗34·31,∗24·561,demonstration,used on the printed route
+∗34·31,∗33·24,demonstration,not used under its number
+∗34·32,Transp,demonstration,"propositional step, not under its number"
+∗34·32,∗34·31,demonstration,used on the printed route
+∗34·32,∗25·51,demonstration,used on the printed route
+∗34·33,∗33·13,demonstration,used on the printed route
+∗34·33,∗4·24,demonstration,"propositional step, not under its number"
+∗34·33,∗31·11,demonstration,used on the printed route
+∗34·33,∗34·1,demonstration,used on the printed route
+∗34·34,∗23·1,demonstration,not used under its number
+∗34·34,∗11·2,demonstration,cited entry formalized only in the other calculus
+∗34·34,∗10·1,demonstration,used on the printed route
+∗34·34,∗10·41,demonstration,cited entry formalized only in the other calculus
+∗34·34,∗3·47,demonstration,"propositional step, not under its number"
+∗34·34,∗10·11,demonstration,used on the printed route
+∗34·34,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗34·34,∗10·28,demonstration,cited entry formalized only in the other calculus
+∗34·34,∗34·1,demonstration,used on the printed route
+∗34·34,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗34·34,∗11·3,demonstration,cited entry formalized only in the other calculus
+∗34·35,∗33·24,demonstration,not used under its number
+∗34·35,∗22·621,demonstration,used on the printed route
+∗34·35,∗34·3,demonstration,used on the printed route
+∗34·351,∗34·35,demonstration,not used under its number
+∗34·36,∗33·13,demonstration,used on the printed route
+∗34·36,∗34·1,demonstration,used on the printed route
+∗34·36,∗11·23,demonstration,cited entry formalized only in the other calculus
+∗34·36,∗11·55,demonstration,cited entry formalized only in the other calculus
+∗34·36,∗10·5,demonstration,cited entry formalized only in the other calculus
+∗34·36,∗10·11,demonstration,used on the printed route
+∗34·36,∗95·31,prose,cited entry has no Lean result
+∗34·361,∗34·35,demonstration,used on the printed route
+∗34·361,∗34·36,demonstration,used on the printed route
+∗34·361,∗34·351,demonstration,used on the printed route
+∗34·37,∗34·36,demonstration,used on the printed route
+∗34·37,∗33·161,demonstration,not used under its number
+∗34·37,∗22·72,demonstration,used on the printed route
+∗34·38,∗34·37,demonstration,used on the printed route
+∗34·38,∗33·161,demonstration,used on the printed route
+∗34·38,∗22·72,demonstration,used on the printed route
+∗34·4,Fact,demonstration,"propositional step, not under its number"
+∗34·4,∗30·31,demonstration,used on the printed route
+∗34·4,∗34·1,demonstration,used on the printed route
+∗34·4,∗13·13,demonstration,not used under its number
+∗34·4,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗34·41,∗30·52,demonstration,used on the printed route
+∗34·41,∗30·51,demonstration,used on the printed route
+∗34·41,∗34·4,demonstration,used on the printed route
+∗34·41,∗14·145,demonstration,used on the printed route
+∗34·42,∗14·21,demonstration,used on the printed route
+∗34·42,∗34·41,demonstration,used on the printed route
+∗34·42,∗30·42,demonstration,used on the printed route
+∗34·5,∗34·02,definition,discharged by definition (T2)
+∗34·5,∗34·1,demonstration,used on the printed route
+∗34·51,∗34·03,definition,discharged by definition (T2)
+∗34·51,∗34·1,demonstration,used on the printed route
+∗34·51,∗34·5,demonstration,used on the printed route
+∗34·51,∗11·55,demonstration,cited entry formalized only in the other calculus
+∗34·51,∗11·2,demonstration,cited entry formalized only in the other calculus
+∗34·52,∗34·21,demonstration,used on the printed route
+∗34·53,∗34·3,demonstration,used on the printed route
+∗34·531,Transp,demonstration,"propositional step, not under its number"
+∗34·531,∗34·53,demonstration,used on the printed route
+∗34·54,∗4·24,demonstration,"propositional step, not under its number"
+∗34·54,∗10·24,demonstration,used on the printed route
+∗34·54,∗34·5,demonstration,used on the printed route
+∗34·55,∗34·5,demonstration,not used under its number
+∗34·55,∗10·23,demonstration,cited entry formalized only in the other calculus
+∗34·56,∗34·36,demonstration,used on the printed route
+∗34·56,∗34·38,demonstration,used on the printed route
+∗34·6,∗34·5,demonstration,used on the printed route
+∗34·6,∗23·33,demonstration,not used under its number
+∗34·6,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗34·6,∗4·3,demonstration,"propositional step, not under its number"
+∗34·6,∗10·5,demonstration,cited entry formalized only in the other calculus
+∗34·6,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗34·62,∗34·26,demonstration,used on the printed route
+∗34·62,∗34·25,demonstration,used on the printed route
+∗34·62,∗160·51,prose,cited entry has no Lean result
+∗34·62,∗34·73,prose,not used under its number
+∗34·63,∗31·131,demonstration,used on the printed route
+∗34·63,∗34·5,demonstration,used on the printed route
+∗34·63,∗10·281,demonstration,cited entry formalized only in the other calculus
+∗34·7,∗34·2,demonstration,used on the printed route
+∗34·7,∗34·202,demonstration,used on the printed route
+∗34·701,∗34·2,demonstration,used on the printed route
+∗34·701,∗34·203,demonstration,used on the printed route
+∗34·702,∗34·37,demonstration,used on the printed route
+∗34·702,∗33·21,demonstration,used on the printed route
+∗34·702,∗33·13,demonstration,used on the printed route
+∗34·702,∗31·11,demonstration,used on the printed route
+∗34·702,∗34·1,demonstration,used on the printed route
+∗34·702,∗33·17,demonstration,used on the printed route
+∗34·702,∗10·11,demonstration,used on the printed route
+∗34·73,∗34·302,demonstration,used on the printed route
+∗34·73,∗25·24,demonstration,used on the printed route
+∗34·73,∗34·62,demonstration,used on the printed route
+∗34·8,∗34·28,demonstration,used on the printed route
+∗34·8,∗34·33,demonstration,used on the printed route
+∗34·8,∗33·14,demonstration,used on the printed route
+∗34·8,∗23·1,demonstration,not used under its number
+∗34·8,∗4·7,demonstration,"propositional step, not under its number"
+∗34·8,∗10·24,demonstration,used on the printed route
+∗34·8,∗34·5,demonstration,used on the printed route
+∗34·8,∗11·11,demonstration,cited entry formalized only in the other calculus
+∗34·8,∗11·3,demonstration,cited entry formalized only in the other calculus
+∗34·8,∗3·27,demonstration,"propositional step, not under its number"
+∗34·8,∗23·41,demonstration,not used under its number
+∗34·81,∗34·8,demonstration,used on the printed route
+∗34·81,∗4·71,demonstration,"propositional step, not under its number"
+∗34·81,∗34·85,prose,not used under its number
+∗34·81,∗72·64,prose,cited entry has no Lean result
+∗34·82,∗34·33,demonstration,used on the printed route
+∗34·82,∗34·8,demonstration,used on the printed route
+∗34·83,∗31·11,demonstration,used on the printed route
+∗34·83,∗3·2,demonstration,"propositional step, not under its number"
+∗34·83,∗34·55,demonstration,used on the printed route
+∗34·83,∗10·11,demonstration,used on the printed route
+∗34·83,∗10·21,demonstration,cited entry formalized only in the other calculus
+∗34·83,∗20·15,demonstration,used on the printed route
+∗34·83,∗32·111,demonstration,not used under its number
+∗34·84,∗34·82,demonstration,used on the printed route
+∗34·84,∗32·181,demonstration,used on the printed route
+∗34·84,∗20·31,demonstration,used on the printed route
+∗34·84,∗10·1,demonstration,used on the printed route
+∗34·841,∗34·84,demonstration,used on the printed route
+∗34·841,∗31·11,demonstration,used on the printed route
+∗34·85,∗34·83,demonstration,used on the printed route
+∗34·85,∗34·841,demonstration,used on the printed route
+∗34·85,∗33·14,demonstration,used on the printed route
 ∗22·59,∗10·22,demonstration,cited entry formalized only in the other calculus
 ∗22·61,∗22·44,demonstration,used on the printed route
 ∗22·61,∗22·58,demonstration,used on the printed route
 ∗24·42,∗24·41,demonstration,used on the printed route
 ∗33·263,∗10·28,demonstration,cited entry formalized only in the other calculus
 ∗33·263,∗10·27,demonstration,cited entry formalized only in the other calculus
+∗34·2,∗31·11,demonstration,used on the printed route
