@@ -1,5 +1,9 @@
 # Research programme roadmap
 
+**30 December 2026 · Draft checkpoint.** Section A remains the merged baseline. [∗37](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/245) at `b7be7dd` reports six definitions and 132 proved propositions. The [graph](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/246) at `1bb2f87` covers 902 routes across ∗14, ∗20–∗25 and ∗30–∗37. Of these, 322 are EXACT, 191 EXACT-ANALOGUE, 30 RECONSTRUCTED, 351 PARTIAL and 8 UNRESOLVED. These provisional classifications concern local historical fidelity. Neither draft has independent verification.
+
+The ten readings that depend on pp. 272 and 308 await independent comparison with the first edition. Without those readings the ∗37 count of PARTIAL routes rises from 69 to 79.
+
 [Project overview](README.md) · [Method](METHOD.md) · [Research index](Research/README.md) · [Live issues](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues)
 
 This roadmap is a planning document, not a verification certificate. It preserves the definitions of M1–M9 in the existing overview. Effort ranges are provisional person-hours of remaining research (not booked work or measured agent time); review and hard proof problems may exceed them. Actual hours are not known for past sessions.
