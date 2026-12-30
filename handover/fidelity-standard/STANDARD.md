@@ -319,6 +319,18 @@ PM name the numbers for relations only. Those for classes are ours, as the like 
 
 **No class of ∗14 to ∗31 changes.** No route there uses any of these notices. The first uses of p. 257 are in ∗32.
 
+### 4.9 The remark of p. 308 on ∗32·12 and ∗32·121 (provisional)
+
+Decided on 30 December 2026 by the project's coordinator, under the authority that Jack delegated on 29 December. **Codex has not reviewed it,** and Jack has not adopted it in his own words.
+
+Just before ∗37·7 PM say (read on the page image, Michigan copy): "It will be observed that the hypothesis E!! R⃗“β or E!! R⃖“β is always verified, in virtue of ∗32·12·121. Hence the following applications of ∗37·6 ff.:"
+
+- **It counts as PM's own citation of ∗32·12 and ∗32·121,** at propositions that do not print them again. It is no notice of an omission, since PM do not say that they will leave anything out; so it is not under T4 and not in `../omissions/NOTICES.csv`.
+- **Limits.** It serves only to discharge that hypothesis, and only from ∗37·7 to ∗37·791, at propositions that are applications of ∗37·6 and those after it. It gives nothing else.
+- **The step from "(y) . E! R⃗ʻy" to "E!! R⃗“β" is accounted for by itself** at each place.
+- **Where it matters.** By the report of the work on ∗37, ∗37·702 ·703 ·706 ·707 ·708 ·709 ·71 ·711 ·712 ·713 cite only ∗37·61, ·63, ·64, ·65 or ·66. The records of ∗37 give the class with the remark as the main one, and list every route whose class rests on it, with the figure without it. ∗37 was not finished when this was written, so no figure stands here.
+- **Against this reading:** PM print the two references in brackets at ∗37·7 ·701 ·704 ·705 ·79 ·791, after the same remark. One can take that as a sign that they thought them needed where used.
+
 ## 5. Discharged by definition
 
 A citation may have nothing left to do once a definition is unfolded, both sides being then one formula. It counts as
@@ -395,7 +407,7 @@ From ∗33 on there are two columns more, for the dependency graph: "uncited_num
 
 **Under 2.3, without a new version:** 29 December 2026, a correction by the authors themselves (§4.7), provisional: decided by the coordinator, Codex concurs, not adopted by Jack in his own words; and the clarification of T5 (3), that the instantiation is checked at each use (§4.6).
 
-30 December 2026, how the notices of pp. 257 and 272 apply (§4.8), provisional in the same way: p. 257 from ∗32·14, p. 272 from ∗34·3 and not in force yet. Later that day, after Codex's review of ∗34, p. 272 was put in force from ∗34·3, under five limits. After its review of ∗35: similar proofs, descriptions in a hypothesis, and the sixteen uses at ∗35 (§4.8 (2)); and the general warning in the errata of Volume I (§4.7). And the notice of p. 291, from ∗36·2 and inside ∗36 (§4.8 (3)). After Codex's review of ∗36: that notice is reviewed, and §5.2 says how far T2 goes, so that no class rests on it.
+30 December 2026, how the notices of pp. 257 and 272 apply (§4.8), provisional in the same way: p. 257 from ∗32·14, p. 272 from ∗34·3 and not in force yet. Later that day, after Codex's review of ∗34, p. 272 was put in force from ∗34·3, under five limits. After its review of ∗35: similar proofs, descriptions in a hypothesis, and the sixteen uses at ∗35 (§4.8 (2)); and the general warning in the errata of Volume I (§4.7). And the notice of p. 291, from ∗36·2 and inside ∗36 (§4.8 (3)). After Codex's review of ∗36: that notice is reviewed, and §5.2 says how far T2 goes, so that no class rests on it. Last, the remark of p. 308 (§4.9), which Codex has not reviewed.
 
 **Decisions under 2.2, without a new version:** 26 December 2026, ∗13·16 and ∗11·55 stay substantive (§4.4).
 28 December 2026, by Jack, relaying Codex: the reach of p. 221, commutative and associative laws, transfer by analogy, ∗14·3, the readings of ∗20·53 ·54 and ∗21·53 ·54 (§4.5), and definitions by proved equivalence (§5.1).
