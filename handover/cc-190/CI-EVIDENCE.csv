@@ -1,0 +1,38 @@
+pull_request,commit,workflow,job,event,run,result,completed_at
+#184,838ead7e07cd17f0f067fa31135f29cc88d5083e,Comparator,Comparator,pull_request,52337599650,success,2026-12-28T16:42:55Z
+#184,838ead7e07cd17f0f067fa31135f29cc88d5083e,Comparator,Quantifier and ramified calculi,pull_request,52337599650,success,2026-12-28T16:34:09Z
+#184,838ead7e07cd17f0f067fa31135f29cc88d5083e,Comparator,Quantifier and ramified calculi,push,52337593491,success,2026-12-28T16:34:13Z
+#184,838ead7e07cd17f0f067fa31135f29cc88d5083e,Comparator,Comparator,push,52337593491,success,2026-12-28T16:48:16Z
+#185,932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9,Comparator,Quantifier and ramified calculi,pull_request,52599627495,success,2026-12-29T19:50:41Z
+#185,932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9,Comparator,Comparator,pull_request,52599627495,success,2026-12-29T19:56:45Z
+#185,932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9,Comparator,Comparator,push,52599620519,success,2026-12-29T20:03:56Z
+#185,932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9,Comparator,Quantifier and ramified calculi,push,52599620519,success,2026-12-29T19:49:21Z
+#220,d0ee22c7c989e936c864d0deb8848ace08afa495,Comparator,Comparator,pull_request,52801786958,success,2026-12-30T17:44:29Z
+#220,d0ee22c7c989e936c864d0deb8848ace08afa495,Comparator,Quantifier and ramified calculi,pull_request,52801786958,success,2026-12-30T17:28:28Z
+#220,d0ee22c7c989e936c864d0deb8848ace08afa495,Comparator,Quantifier and ramified calculi,push,52801776608,success,2026-12-30T17:28:47Z
+#220,d0ee22c7c989e936c864d0deb8848ace08afa495,Comparator,Comparator,push,52801776608,success,2026-12-30T17:40:43Z
+#220,d0ee22c7c989e936c864d0deb8848ace08afa495,Dependency graph,Rebuild and compare,push,52801776641,success,2026-12-30T17:31:47Z
+#221,712434ce6881fb9857e06428dd14b47819405980,Comparator,Comparator,pull_request,52598906336,success,2026-12-29T19:57:35Z
+#221,712434ce6881fb9857e06428dd14b47819405980,Comparator,Quantifier and ramified calculi,pull_request,52598906336,success,2026-12-29T19:46:54Z
+#221,712434ce6881fb9857e06428dd14b47819405980,Comparator,Quantifier and ramified calculi,push,52598897197,success,2026-12-29T19:45:34Z
+#221,712434ce6881fb9857e06428dd14b47819405980,Comparator,Comparator,push,52598897197,success,2026-12-29T19:59:06Z
+#222,bc89047cfb3bbabd31f75a9b584c3accac340641,Comparator,Comparator,pull_request,52801460828,success,2026-12-30T17:42:05Z
+#222,bc89047cfb3bbabd31f75a9b584c3accac340641,Comparator,Quantifier and ramified calculi,pull_request,52801460828,success,2026-12-30T17:27:26Z
+#222,bc89047cfb3bbabd31f75a9b584c3accac340641,Comparator,Comparator,push,52801454525,success,2026-12-30T17:37:52Z
+#222,bc89047cfb3bbabd31f75a9b584c3accac340641,Comparator,Quantifier and ramified calculi,push,52801454525,success,2026-12-30T17:28:47Z
+#223,a7d79f2f1eb90d60b2a2c6e6023c538df05f8dfb,Comparator,Comparator,pull_request,52801469084,success,2026-12-30T17:33:21Z
+#223,a7d79f2f1eb90d60b2a2c6e6023c538df05f8dfb,Comparator,Quantifier and ramified calculi,pull_request,52801469084,success,2026-12-30T17:27:55Z
+#223,a7d79f2f1eb90d60b2a2c6e6023c538df05f8dfb,Comparator,Comparator,push,52801461402,success,2026-12-30T17:40:34Z
+#223,a7d79f2f1eb90d60b2a2c6e6023c538df05f8dfb,Comparator,Quantifier and ramified calculi,push,52801461402,success,2026-12-30T17:27:50Z
+#224,87b637daa46f5f59d34ab3ab91163b394a35734c,Comparator,Quantifier and ramified calculi,pull_request,52802561970,success,2026-12-30T17:32:00Z
+#224,87b637daa46f5f59d34ab3ab91163b394a35734c,Comparator,Comparator,pull_request,52802561970,success,2026-12-30T17:40:41Z
+#224,87b637daa46f5f59d34ab3ab91163b394a35734c,Comparator,Quantifier and ramified calculi,push,52802555358,success,2026-12-30T17:34:23Z
+#224,87b637daa46f5f59d34ab3ab91163b394a35734c,Comparator,Comparator,push,52802555358,success,2026-12-30T17:48:32Z
+#225,b52f9008c870b6f672f569f06923c4642a8db4ba,Comparator,Comparator,pull_request,52598684755,success,2026-12-29T19:51:38Z
+#225,b52f9008c870b6f672f569f06923c4642a8db4ba,Comparator,Quantifier and ramified calculi,pull_request,52598684755,success,2026-12-29T19:43:58Z
+#225,b52f9008c870b6f672f569f06923c4642a8db4ba,Comparator,Quantifier and ramified calculi,push,52598673717,success,2026-12-29T19:45:08Z
+#225,b52f9008c870b6f672f569f06923c4642a8db4ba,Comparator,Comparator,push,52598673717,success,2026-12-29T19:51:15Z
+#226,c28a21d7998eee73a4b74bcdf0be04e2cd97ce92,Comparator,Quantifier and ramified calculi,pull_request,52600300283,success,2026-12-29T19:54:54Z
+#226,c28a21d7998eee73a4b74bcdf0be04e2cd97ce92,Comparator,Comparator,pull_request,52600300283,success,2026-12-29T20:15:08Z
+#226,c28a21d7998eee73a4b74bcdf0be04e2cd97ce92,Comparator,Comparator,push,52600288547,success,2026-12-29T20:08:16Z
+#226,c28a21d7998eee73a4b74bcdf0be04e2cd97ce92,Comparator,Quantifier and ramified calculi,push,52600288547,success,2026-12-29T19:55:51Z

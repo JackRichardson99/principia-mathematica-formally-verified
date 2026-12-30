@@ -2,13 +2,14 @@
 """CC-145: inventories of the draft pull requests of CC-125 to CC-143, read from their commits.
 
 Writes, in handover/cc-145 (#191 to #196), handover/cc-145-2 (#197 to #200),
-handover/cc-145-3 (#201 to #204), handover/cc-145-4 (#205 and #206), handover/cc-170 (#207 to #214)
-and handover/cc-170-2 (#216 to #219):
+handover/cc-145-3 (#201 to #204), handover/cc-145-4 (#205 and #206), handover/cc-170 (#207 to #214),
+handover/cc-170-2 (#216 to #219)
+and handover/cc-190 (#184, #185 and #220 on):
   CHANGED-FILES.csv       every file that each pull request changes against the one below it
   THEOREMS.csv            every theorem that is new in these pull requests, with its axioms as recorded
   HISTORICAL-CLASSES.csv  every route that has a class of CC-126; from cc-145-3 on with its local and its inherited class
 Nothing is judged here: the records of each pull request are copied, with the commit they come from.
-`EVIDENCE.csv` in the last two is written by hand; only its references are checked.
+`EVIDENCE.csv` in the last three is written by hand; only its references are checked.
 `--check` writes nothing and fails if a file differs. The commits must have been fetched.
 """
 import csv, io, re, subprocess, sys
@@ -49,7 +50,19 @@ ROUNDS = {"cc-145": [
     (216, "b9bb758ad915089ed637a001f8998570425a8bf4", "bdb10a11", "fidelity-standard", "ROUTE-CLASSES.csv"),
     (217, "5f7c0d7fd99e0e4de2b454d637bec4073458fe12", "97022f7f", "cc-152-2", None),
     (218, "82052fb269d724a470529acdd0958349de5ba3de", "a9a6f42d", "star24", "ROUTE-CLASSES.csv"),
-    (219, "a276db9c4368be762678f9daf9acf24bc07f68b2", "c45241aa", None, None)]}       # the graph; the handover is a later commit
+    (219, "a276db9c4368be762678f9daf9acf24bc07f68b2", "c45241aa", None, None)],       # the graph; the handover is a later commit
+    "cc-190": [
+    (184, "838ead7e07cd17f0f067fa31135f29cc88d5083e", "a863a248", None, None),
+    (185, "932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9", "5f04b2aa", None, None),        # moved on 29 December, texts and comments
+    (220, "d0ee22c7c989e936c864d0deb8848ace08afa495", "02d57f88", None, None),
+    (221, "712434ce6881fb9857e06428dd14b47819405980", "5f7c0d7f", "cc-177", None),
+    (222, "bc89047cfb3bbabd31f75a9b584c3accac340641", "b9bb758a", "fidelity-standard", "ROUTE-CLASSES.csv"),
+    (223, "a7d79f2f1eb90d60b2a2c6e6023c538df05f8dfb", "82052fb2", "cc-167", "ROUTE-CLASSES.csv"),
+    (224, "87b637daa46f5f59d34ab3ab91163b394a35734c", "a7d79f2", "star25", "ROUTE-CLASSES.csv"),
+    (225, "b52f9008c870b6f672f569f06923c4642a8db4ba", "0a7ae8af", None, None),
+    (226, "c28a21d7998eee73a4b74bcdf0be04e2cd97ce92", "8242a2ad", "cc-189", None)]}       # below it: #209 and #221 joined
+# Pull requests that a checkpoint cites and that are not in its round or an earlier one: where they stood then.
+STOOD_AT = {"cc-170": [(185, "5f04b2aaac34a12d5c60a25c6f19969a03bf2f36")]}
 # The columns of the approved standard, version 2.1. The last two are only in the table of ∗22; elsewhere the figures would be the same.
 APPROVED = ["number", "page", "basis", "local_class", "inherited_class", "inherits", "class_before", "standard", "tacit_steps", "exchanges",
             "discharged_by_definition", "emendations", "uncited", "lean_route", "lean_other_proof", "reason", "inherited_class_with_omitted", "inherits_with_omitted"]
@@ -105,10 +118,21 @@ def inventory(out, prs):
     return bad
 
 
+def heads_at(checkpoint):
+    """#pull request -> its head as that checkpoint has it: the head of its own round, or of the last round before it.
+    A later round may move a pull request. The evidence of the earlier one keeps the commit that it was written for."""
+    out = {}
+    for d, prs in ROUNDS.items():
+        out |= {f"#{pr}": head for pr, head in STOOD_AT.get(d, ())} | {f"#{pr}": head for pr, head, *_ in prs}
+        if d == checkpoint:
+            return out
+    raise KeyError(checkpoint)
+
+
 def evidence(path):
     """The register of evidence is written by hand. Its commits, its files and the theorems that it names must exist."""
     bad, seen = [], {}
-    heads = {f"#{pr}": head for prs in ROUNDS.values() for pr, head, *_ in prs} | {"#185": "5f04b2aaac34a12d5c60a25c6f19969a03bf2f36"}
+    heads = heads_at(path.parent.name)
     rows = list(csv.DictReader(io.StringIO(path.read_text(encoding="utf8"))))
     for r in rows:
         head = heads[r["pull_request"]]
@@ -127,7 +151,7 @@ def evidence(path):
 
 def main():
     bad = [b for d, prs in ROUNDS.items() for b in inventory(ROOT / "handover" / d, prs)]
-    for d in ("cc-170", "cc-170-2"):
+    for d in ("cc-170", "cc-170-2", "cc-190"):
         bad += evidence(ROOT / "handover" / d / "EVIDENCE.csv")
     if bad:
         sys.exit(f"differs from the commits: {'; '.join(bad)}")
