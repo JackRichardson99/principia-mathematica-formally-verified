@@ -30,7 +30,7 @@ provisionally on Jack's instruction. No theorem below is a theorem about PM itse
 
 | Earlier | Now |
 |---|---|
-| CC-065, result 7: with reducibility the strict and the order reading prove the same | only with reducibility at *every* arity; false with ∗12·1 and ∗12·11 alone |
+| CC-065, result 7: with reducibility the strict and the order reading prove the same | proved with reducibility at *every* arity, in a well-formed context with enough names; false with ∗12·1 and ∗12·11 alone. All arities suffice; that they are necessary is not shown |
 | CC-044: C = D | depends on the reading of ∗12·11 and on comprehension (table in `THEORY-HIERARCHY.md` §1) |
 | CC-053, question 5: functions of functions open | closed, and holds in the historical calculus |
 | CC-054: arity k+1 gives arity k | for letters it fails under PM's restriction |

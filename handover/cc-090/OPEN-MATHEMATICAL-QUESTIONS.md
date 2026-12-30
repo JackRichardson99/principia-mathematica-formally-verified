@@ -58,7 +58,7 @@ entry infers non-derivability from a failed attempt.
 15. ∗12·11 for letters or expressions: evidence in `REDUCIBILITY-EVIDENCE.md`. Provisional
     preference: expressions.
 16. Strict or literal matrices: provisional choice strict. The literal reading contains
-    reducibility.
+    reducibility at every number of arguments (`red_is_literal`, well-formed context).
 17. "Same type" in ∗10·121: with or without order? Open.
 
 ## Closed since CC-065
