@@ -1,7 +1,7 @@
 import Research.M3.Star35
 /-
 ∗36, relations with limited fields (pp. 291–292), in printed order but for the sections.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional, not independently verified. Codex's review: `handover/star36/ROUTES.md` §9. No earlier Lean file was changed for it.
 
 `CONCORDANCE.csv` in `handover/star36` has the printed lines one by one. What the print leaves out is marked "uncited".
 

@@ -1,8 +1,8 @@
 # ∗36, relations with limited fields: results and routes
 
-30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.** Codex reviewed commit 18ed741, and its corrections are made (§9): records only, with no proposition, proof or class changed.
-Base: `claude/project-thread-he0ylu` (PR #241, commit b6dc437), which has ∗35 as corrected after Codex's review; it is unchanged.
-The project's coordinator started ∗36 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗35 (§8). Jack has not approved ∗36 in their own words. ∗37 is no part of this.
+30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.** Codex reviewed commits 18ed741 and 09f0b5c, and its corrections are made (§9): records and comments only, with no proposition, proof or class changed.
+Written on 30 December 2026 as PR #243, on `claude/project-thread-he0ylu` (PR #241, commit b6dc437), which has ∗35 as corrected after Codex's review. The commits and PRs named below are those that the work was done with, and say nothing of where it has been merged since.
+The project's coordinator started ∗36 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗35 (§8). Jack has not approved ∗36 in their own words. ∗37 has records of its own.
 
 ## 1. Results
 
@@ -174,7 +174,7 @@ Codex reviewed commit 18ed741 on 30 December 2026, with the transcription and no
 | Point | What was done |
 |---|---|
 | ∗36·33: `join22` was not named among what the Lean proof uses, so that the graph drew an edge to the later ∗36·4 | named, and it is said that this and the extensionality are of the Lean proof only. No other route of ∗36 has an edge to a later number |
-| ∗36·21 and ·4: the records of the conversion had other steps mixed in | what is converted now stands alone, before and after; ∗35·34, ∗21·21, ∗21·22, ∗22·51 and equals put for equals are left to the uncited steps |
+| ∗36·21 and ·4: the records of the conversion had other steps mixed in | what is converted now stands alone, before and after; the steps that are wanting are left to the uncited ones: at ·21 ∗35·21, ∗22·51 and ∗21·22, at ·4 ∗21·21 and ∗21·22, and at both equals put within ↿ and ↾. ∗35·34 is cited at ·21, and has its own place in the route |
 | ∗36·25: the refused ending named ∗11·11 with ∗21·43 | ∗21·43 is named as the gap, and the transport as T3-07 |
 | Nine classes were said to rest on the notice of p. 291 | corrected: T2 is enough (§3). The 14 records stay |
 | ∗36·11 | stays PARTIAL, and ∗24·101 with it |
@@ -195,5 +195,7 @@ Codex reviewed commit 18ed741 on 30 December 2026, with the transcription and no
 | ·21 | ∗35·33 ·34 | PARTIAL | accepted for the conversion alone |
 | ·26 | ∗35·473 ·474 | PARTIAL | accepted for the conversion alone |
 | ·4 | ∗35·21, in both lines | PARTIAL | accepted for the conversion alone |
+
+**Second look.** Codex then reviewed the corrections at commit 09f0b5c, on the same day, and found every point resolved but for one slip, now put right: the second row of the first table had ∗35·34 among the uncited steps of ·21, where ∗35·21 is what is wanting. `ROUTE-CLASSES.csv` had it right throughout.
 
 The faults that Codex found in the graph's programs are for that thread. None of them touches a class of ∗36.
