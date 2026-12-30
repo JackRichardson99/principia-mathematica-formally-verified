@@ -6,19 +6,19 @@ Give both figures, each with its scope. (Decision of Jack and Codex, 28 December
 
 |  | Printed citations | Expanded graph |
 |---|---|---|
-| **EXACT routes that inherit PARTIAL** | **129 of 218** | **152 of 218** |
+| **EXACT routes that inherit PARTIAL** | **136 of 227** | **159 of 227** |
 | What is followed | the numbers that PM cite in the first demonstration or the definition, all the way back; also "proof as in", and for ∗23 the proposition of ∗22 with the same number (p. 226), for ∗25 that of ∗24 (p. 241) | the same, and the references that PM announce they will leave out, where an audit found one left out |
 | What it says | a chain of references that PM print leads from the route to one that is PARTIAL | a chain of references that PM print, or that they announce they will omit, does so |
 | Column of `fidelity.csv` | `inherited_class` | `inherited_class_with_omitted` |
 
-**To quote:** "Of the 218 routes with local class EXACT, 129 inherit PARTIAL through the printed citations, and 152 through the expanded graph, which adds the references PM say they omit."
+**To quote:** "Of the 227 routes with local class EXACT, 136 inherit PARTIAL through the printed citations, and 159 through the expanded graph, which adds the references PM say they omit."
 
 ## What both have in common
 
 - They count routes whose *local* class is EXACT. Inheriting PARTIAL does not change that class.
 - They are about fidelity to the printed text, and not about derivability. Every proposition counted has a Lean proof, under the premisses that its statement gives.
 - The expanded graph is **not** the graph of what the Lean proofs use. That is the layer `lean`, and neither figure follows it.
-- ∗1 to ∗13 have no classes and count for nothing. So the other 89 and 66 routes are not cleared: only nothing PARTIAL from ∗14 on is known behind them.
+- ∗1 to ∗13 have no classes and count for nothing. So the other 91 and 68 routes are not cleared: only nothing PARTIAL from ∗14 on is known behind them.
 - UNRESOLVED does not count as PARTIAL. No classed route goes back to an UNRESOLVED one.
 
 ## By section
@@ -33,21 +33,22 @@ Give both figures, each with its scope. (Decision of Jack and Codex, 28 December
 | ∗24 | 46 | 41 | 42 | 1 |
 | ∗25 | 0 | 0 | 0 |  |
 | ∗30 | 25 | 15 | 15 |  |
-| **all** | 218 | 129 | 152 | 23 |
+| ∗31 | 9 | 7 | 7 |  |
+| **all** | 227 | 136 | 159 | 23 |
 
 | Compared on | EXACT | Printed citations | Expanded graph |
 |---|---|---|---|
-| printed lines | 86 | 51 | 51 |
-| references alone | 132 | 78 | 101 |
+| printed lines | 89 | 54 | 54 |
+| references alone | 138 | 82 | 105 |
 
-The figures quoted before ∗30 was taken in are those through ∗25: 114 and 137 of 193. Say which range is meant.
+Figures quoted earlier have a shorter range: through ∗25, 114 and 137 of 193; through ∗30, 129 and 152 of 218. Say which range is meant.
 
 ## The 23 routes that make the difference
 
 ∗22·551 ∗22·56 ∗22·57 ∗22·58 ∗22·61 ∗22·63 ∗22·65 ∗22·66 ∗22·7 ∗22·72 ∗22·73 ∗22·8 ∗22·81 ∗22·811 ∗22·82 ∗22·83 ∗22·831 ∗22·86 ∗22·87 ∗22·88 ∗22·89 ∗22·9 ∗24·17
 
 The references that PM announce they will omit are of two kinds: the four that p. 221 names (∗22·33 ·34 ·35 and ∗20·43; for ∗23 and ∗25 their counterparts), and propositions of ∗10 under the notices of ∗22.
-The four alone give 152 of 218. The rest change nothing, since ∗10 has no classes.
+The four alone give 159 of 227. The rest change nothing, since ∗10 has no classes.
 
 ## What neither figure counts
 
@@ -56,7 +57,8 @@ If they were followed as well, the figure would be the same as for the expanded 
 
 ## Five readings, kept apart by name
 
-The two figures above are about EXACT routes, and none of those is in ∗23 or ∗25 or goes back to them. For the routes of ∗23 and ∗25, and for later ones that cite them, "what stands behind it" can be read in more than one way.
+The two figures above are about EXACT routes, and none of those is in ∗23 or ∗25. For the routes of ∗23 and ∗25, and for later ones that cite them, "what stands behind it" can be read in more than one way.
+EXACT routes that go back to ∗23 or ∗25, so that the readings name different PARTIAL routes behind them: ∗31·23 ∗31·5. Each inherits the same class whichever way ∗23 and ∗25 are entered, so neither figure turns on it.
 `inheritance-readings.csv` has for each route and each reading the inherited class, the routes that decide it and the PARTIAL routes behind it. All are made from the tables of the audits (`followed` in `build_graph.py`).
 
 | Reading | What is followed | Field of the audits |
@@ -82,6 +84,7 @@ Routes that inherit PARTIAL, of any local class:
 | ∗24 | 70 | 64 | 66 | 64 | 66 | 66 |  |
 | ∗25 | 70 | 65 | 66 | 64 | 66 | 66 | 35 |
 | ∗30 | 31 | 19 | 19 | 19 | 19 | 19 |  |
-| **all** | 465 | 300 | 351 | 296 | 348 | 351 | 57 |
+| ∗31 | 25 | 21 | 21 | 21 | 21 | 21 | 3 |
+| **all** | 490 | 321 | 372 | 317 | 369 | 372 | 60 |
 
 `with_omitted` and `combined` give the same class at every route, but not the same sources. Until 29 December 2026 the graph gave out the second under the name of the first; Codex found it.

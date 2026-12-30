@@ -913,3 +913,30 @@ number,section,kind,page,route_older_wording,class_cc126,lean_results,printed_ro
 ∗30·501,30,proposition,250,,PARTIAL,1,1,M3.HTrace M3.QTrace,recon
 ∗30·51,30,proposition,250,,PARTIAL,1,1,M3.HTrace M3.QTrace,recon
 ∗30·52,30,proposition,250,,PARTIAL,1,1,M3.HTrace M3.QTrace,recon
+∗31·01,31,definition,252,,,1,0,,
+∗31·02,31,definition,252,,,1,0,,
+∗31·1,31,proposition,252,,PARTIAL,1,1,M3.QTrace,recon
+∗31·101,31,proposition,252,,EXACT,1,1,M3.QTrace,recon
+∗31·11,31,proposition,252,,EXACT,1,1,M3.QTrace,recon
+∗31·111,31,proposition,252,,EXACT,1,1,M3.QTrace,recon
+∗31·12,31,proposition,252,,PARTIAL,1,1,M3.QTrace,recon
+∗31·13,31,proposition,252,,EXACT-ANALOGUE,1,1,M3.QTrace,recon
+∗31·131,31,proposition,252,,PARTIAL,2,2,M3.QTrace,recon
+∗31·132,31,proposition,252,,PARTIAL,1,1,M3.QTrace,recon
+∗31·14,31,proposition,252,,PARTIAL,1,1,M3.QTrace,recon
+∗31·15,31,proposition,252,,PARTIAL,1,1,M3.QTrace,recon
+∗31·16,31,proposition,253,,PARTIAL,1,1,M3.QTrace,recon
+∗31·17,31,proposition,253,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗31·18,31,proposition,253,,EXACT,1,1,M3.QTrace,recon
+∗31·21,31,proposition,253,,PARTIAL,1,1,M3.QTrace,recon
+∗31·22,31,proposition,253,,PARTIAL,1,1,M3.QTrace,recon
+∗31·23,31,proposition,253,,EXACT,2,1,M3.QTrace,recon
+∗31·24,31,proposition,253,,EXACT-ANALOGUE,1,1,M3.QTrace,recon
+∗31·32,31,proposition,253,,EXACT,1,1,M3.QTrace,recon
+∗31·33,31,proposition,253,,PARTIAL,1,1,M3.QTrace,recon
+∗31·34,31,proposition,254,,PARTIAL,1,1,M3.QTrace,recon
+∗31·4,31,proposition,254,,PARTIAL,1,1,M3.QTrace,recon
+∗31·41,31,proposition,254,,PARTIAL,2,1,M3.QTrace,recon
+∗31·5,31,proposition,254,,EXACT,2,1,M3.QTrace,recon
+∗31·51,31,proposition,254,,PARTIAL,2,1,M3.QTrace,recon
+∗31·52,31,proposition,254,,EXACT,2,1,M3.QTrace,recon

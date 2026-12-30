@@ -167,7 +167,7 @@ def inherits(judged, follow, more=None):
     return out
 
 
-def apart_table(rows, inherits, row):
+def apart_table(rows, inherits, row, star):
     """The section of the page on the readings that the graph keeps apart. `inherits`: see `apart` in build_graph.py."""
     names = ("printed", "with_omitted", "substituted", "substituted_with_omitted", "combined")
     what = {"printed": "what PM cite. A route of ∗23 or ∗25, where PM cite nothing, goes to its model in ∗22 or ∗24 and to nothing else",
@@ -177,8 +177,17 @@ def apart_table(rows, inherits, row):
             "combined": "`with_omitted`, and for ∗23 and ∗25 also the omissions carried over to them. So a route there follows its model and its own relation proof at once"}
     field = {"printed": "`inherited_class`", "with_omitted": "`inherited_class_with_omitted`", "substituted": "`inherited_class_substituted`",
              "substituted_with_omitted": "`inherited_class_substituted_with_omitted`", "combined": "none: it is for impact analysis only"}
+    # With the omissions or without, which is the difference between the two figures; and in each, by what route ∗23 and ∗25 are entered.
+    alike = lambda n, i: all(len({x if isinstance(x := inherits[n][k][i], str) else tuple(sorted(x)) for k in ks}) == 1
+                             for ks in (("printed", "substituted"), ("with_omitted", "substituted_with_omitted", "combined")))
+    far = [n for n in rows if n.split(".")[0] not in ("23", "25") and not alike(n, 2)]
+    later = [f"EXACT routes that go back to ∗23 or ∗25, so that the readings name different PARTIAL routes behind them: {' '.join(star(n) for n in far if rows[n]['local_class'] == 'EXACT')}. "
+             "Each inherits the same class whichever way ∗23 and ∗25 are entered, so neither figure turns on it."] if far else []
+    if any(not alike(n, 0) for n in rows if rows[n]["local_class"] == "EXACT"):
+        raise SystemExit("an EXACT route inherits a different class by another reading: say so on the page")
     out = ["## Five readings, kept apart by name", "",
-           "The two figures above are about EXACT routes, and none of those is in ∗23 or ∗25 or goes back to them. For the routes of ∗23 and ∗25, and for later ones that cite them, \"what stands behind it\" can be read in more than one way.",
+           "The two figures above are about EXACT routes, and none of those is in ∗23 or ∗25. For the routes of ∗23 and ∗25, and for later ones that cite them, \"what stands behind it\" can be read in more than one way.",
+           *later,
            "`inheritance-readings.csv` has for each route and each reading the inherited class, the routes that decide it and the PARTIAL routes behind it. All are made from the tables of the audits (`followed` in `build_graph.py`).", "",
            row(["Reading", "What is followed", "Field of the audits"]), "|---|---|---|"]
     out += [row([f"`{k}`", what[k], field[k]]) for k in names]
@@ -235,14 +244,16 @@ def page(judged, follow, omitted, read, order, star, rows, apart):
     out += [row([w, *(sum(judged[n]["basis"] == k for n in s) for s in (exact, a, b))]) for w, k in (("printed lines", "lines"), ("references alone", "references"))]
     old = {n for n in exact if order(n)[0] <= 25}
     if old != exact:
-        out += ["", f"The figures quoted before ∗30 was taken in are those through ∗25: {len(a & old)} and {len(b & old)} of {len(old)}. Say which range is meant."]
-    if any(apart[n]["with_omitted"] != apart[n]["combined"] for n in exact):
-        raise SystemExit("for an EXACT route the readings `with_omitted` and `combined` differ")
+        ends = [e for e in (25, 30) if e < max(order(n)[0] for n in exact)]
+        upto = [(e, {n for n in exact if order(n)[0] <= e}) for e in ends]
+        out += ["", "Figures quoted earlier have a shorter range: " + "; ".join(f"through ∗{e}, {len(a & o)} and {len(b & o)} of {len(o)}" for e, o in upto) + ". Say which range is meant."]
+    if b != {n for n in exact if apart[n]["with_omitted"][0] == "PARTIAL"}:
+        raise SystemExit("the second figure is not that of the reading `with_omitted`")
     out += ["", f"## The {len(b - a)} routes that make the difference", "", " ".join(star(n) for n in sorted(b - a, key=order)), "",
             "The references that PM announce they will omit are of two kinds: the four that p. 221 names (∗22·33 ·34 ·35 and ∗20·43; for ∗23 and ∗25 their counterparts), and propositions of ∗10 under the notices of ∗22.",
             f"The four alone give {say(named)}." + (" The rest change nothing, since ∗10 has no classes." if named == b else ""), "",
             "## What neither figure counts", "",
             "Steps that PM neither cite nor announce as omitted: the tacit steps of the approved standard (T3), and references that an audit found missing. They are in the layer `reading`.",
             f"If they were followed as well, " + (f"the figure would be the same as for the expanded graph." if wide == b else f"{say(wide)} would inherit PARTIAL. This is a check on the scope and not a third figure to quote."), ""]
-    out += apart_table(rows, apart, row)
+    out += apart_table(rows, apart, row, star)
     return "\n".join(out)

@@ -200,6 +200,7 @@ class Impact(unittest.TestCase):
         self.assertEqual(im.grounds("∗20·21; ∗20·25 for ∗13·183; a change of scope by ∗12·1"), {"∗20·21", "∗20·25", "a change of scope"})
         self.assertEqual(im.grounds("∗11·23, twice"), {"∗11·23"})
         self.assertEqual(im.grounds("∗20·3; ∗20·15 (∗20·13)"), {"∗20·3", "∗20·15"})
+        self.assertEqual(im.grounds("as in ∗31·14: ∗21·57 and ∗21·2"), {"∗21·57", "∗21·2"})
         for x in ("citation not used: ∗10·122", "as in ∗20·631", ""):
             self.assertEqual(im.grounds(x), {"other"})
 
@@ -445,15 +446,30 @@ class PrintedCitations(unittest.TestCase):
 
     def test_the_full_list_of_an_audit_is_compared(self):
         """Codex's second review of ∗30, 1.5: a citation lost from `citations_as_printed` alone had passed."""
-        for full, gives in (("∗14·1 ∗30·01", []), ("∗14·1", [(set(), {"30.01"})]), ("", [(set(), {"14.1", "30.01"})]), ("∗14·1·5 ∗30·01", [({"14.5"}, set())])):
+        for full, gives in (("∗14·1 Comm ∗30·01", []), ("∗14·1 Comm", [(set(), {"30.01"})]), ("", [(set(), {"14.1", "30.01", "Comm"})]),
+                            ("∗14·1 ∗30·01", [(set(), {"Comm"})]), ("∗14·1·5 Comm ∗30·01", [({"14.5"}, set())])):
             with tempfile.TemporaryDirectory() as t:
                 d = Path(t) / "h/star30"
                 d.mkdir(parents=True)
-                (d / "ROUTE-CLASSES.csv").write_text(f"number,printed_citations,discharged_by_definition,citations_as_printed\n∗30·1,∗14·1,∗30·01: dis,{full}\n", encoding="utf8")
+                (d / "ROUTE-CLASSES.csv").write_text(f"number,printed_citations,discharged_by_definition,citations_as_printed\n∗30·1,∗14·1 Comm,∗30·01: dis,{full}\n", encoding="utf8")
                 self.assertEqual([(b, c) for _, _, b, c in bg.audited_citations(Path(t), self.INDEX, ["h/star30"])], gives, full)
 
-    def test_star_30_is_covered(self):
-        self.assertIn("handover/star30", bg.AUDITED)
+    def test_a_number_that_pm_corrected_themselves(self):
+        """∗31·16: the page has ∗21·35 twice, PM's errata of 1912 have ∗23·35 for both, and the transcription has one of each. The audit
+        must follow the corrected number and list the printed one."""
+        row = dict(entry="31.16", page="253", family="", place="demonstration")
+        index = [dict(row, citation=c) for c in ("31.131", "23.35", "21.35", "11.11", "21.43")]
+        self.assertNotIn("21.35", bg.cites_in_proof(index)["31.16"])
+        right, printed = "∗31·131 ∗23·35 ∗11·11 ∗21·43", "∗31·131 ∗21·35 ∗11·11 ∗21·43"
+        for follows, full, wrong in ((right, printed, 0), (printed, printed, 1), (right, right, 1)):
+            with tempfile.TemporaryDirectory() as t:
+                d = Path(t) / "h/star31"
+                d.mkdir(parents=True)
+                (d / "ROUTE-CLASSES.csv").write_text(f"number,printed_citations,discharged_by_definition,citations_as_printed\n∗31·16,{follows},(∗23·04): dis,{full}\n", encoding="utf8")
+                self.assertEqual(len(bg.audited_citations(Path(t), index, ["h/star31"])), wrong, (follows, full))
+
+    def test_the_later_sections_are_covered(self):
+        self.assertLessEqual({"handover/star30", "handover/star31"}, set(bg.AUDITED))
 
 
 class Committed(unittest.TestCase):
@@ -515,11 +531,16 @@ class Committed(unittest.TestCase):
         for f in self.t["fidelity"]:
             r = mine[f["number"]]
             self.assertEqual((f["inherited_class"], f["inherited_class_with_omitted"]), (r["printed_class"], r["with_omitted_class"]), f["number"])
+        more = set()
         for f in self.t["impact-routes"]:
             r = mine[f["number"]]
             self.assertEqual((f["partial_behind_it"], f["partial_behind_it_combined"]), (r["printed_partial"], r["combined_partial"]), f["number"])
-            if f["number"][:3] not in ("∗23", "∗25"):
-                self.assertEqual(r["with_omitted_partial"], r["combined_partial"], f["number"])
+            if r["with_omitted_partial"] != r["combined_partial"]:
+                more.add(f["number"])
+        # Outside ∗23 and ∗25 only what goes back to them can differ, and only in the sources.
+        self.assertEqual({n for n in more if n[:3] not in ("∗23", "∗25")}, {"∗31·23", "∗31·24", "∗31·5"})
+        for n in more:
+            self.assertEqual(mine[n]["with_omitted_class"], mine[n]["combined_class"], n)
 
     def test_nothing_is_reckoned_from_a_slip_of_the_transcription(self):
         """Codex's review of CC-190, F2: ∗24·411 stood behind ∗24·42, where the page has ∗24·41."""
@@ -530,6 +551,9 @@ class Committed(unittest.TestCase):
             if wrong:
                 self.assertEqual(printed[st(n), st(wrong)], bg.SLIP)
                 self.assertNotIn(wrong, bg.cited_by(bg.as_printed(self.t["printed-citations"]))[n])
+        for n, wrong in bg.SUPERSEDED:
+            self.assertEqual(printed[st(n), st(wrong)], bg.PUT_RIGHT)
+            self.assertNotIn(wrong, bg.cited_by(bg.as_printed(self.t["printed-citations"]))[n])
         self.assertNotIn("∗24·411", {r["number"]: r for r in self.t["impact-routes"]}["∗24·42"]["partial_behind_it_combined"].split())
 
     def edge_rows(self):
