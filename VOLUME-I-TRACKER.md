@@ -1,6 +1,8 @@
 # Volume I Formalization Tracker
 
-**Updated 30 December 2026.** `main` holds Section A only. Work on ∗9–∗25 and ∗30 is in draft pull requests: provisional, not merged and not independently verified.
+**Updated 30 December 2026.** `main` holds Section A only. Work on ∗9–∗25 and ∗30–∗37 is in draft pull requests: provisional, not merged and not independently verified.
+
+**30 December 2026 · Draft checkpoint.** Section A remains the merged baseline. [∗37](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/245) at `b7be7dd` reports six definitions and 132 proved propositions. The [graph](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/246) at `1bb2f87` covers 902 routes across ∗14, ∗20–∗25 and ∗30–∗37. Of these, 322 are EXACT, 191 EXACT-ANALOGUE, 30 RECONSTRUCTED, 351 PARTIAL and 8 UNRESOLVED. These provisional classifications concern local historical fidelity. Neither draft has independent verification.
 
 ## Where each part stands
 
@@ -14,6 +16,8 @@
 | ∗23, ∗24 | – | 72 and 70 propositions, [#211](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/211), [#218](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/218), with later decisions in [#223](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/223) |
 | ∗25 | – | 70 propositions, [#224](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/224) |
 | ∗30 | – | 31 propositions, [#229](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/229) |
+| ∗31–∗36 | – | 305 propositions in the stack through #243 |
+| ∗37 | – | #245 reports 35 EXACT, 28 EXACT-ANALOGUE and 69 PARTIAL. Of the 35 EXACT, 24 inherit PARTIAL and two inherit UNRESOLVED. |
 | ∗31–∗97 | – | No results yet |
 
 **Reading the drafts.** About 200 pull requests are open, and most are stacked checkpoints kept for the record. Start with the [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/f59946952189634242d5d3e332ba6be122039442/handover/cc-190/CC-190-REVIEW-PACKAGE.md) in [#227](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/227): it names the current head of each line of work, corrections to earlier drafts, open questions and the commands to reproduce the checks. The package ends at ∗25. [#230](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/230) holds the dependency graph through ∗30 and [#225](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/225) the readings of the printed pages.
