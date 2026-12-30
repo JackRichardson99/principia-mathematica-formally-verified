@@ -83,6 +83,57 @@ jobs:
           grep -Fx "'Principia.SectionAStar337.star337_unchanged' does not depend on any axioms" "$RUNNER_TEMP/Star337.log"
           ! grep -E "error|sorry|warning" "$RUNNER_TEMP/Star337.log"
           python3 -m unittest Tests.test_star337_correction
+      - name: Check the nine dependency proposals (CL-147)
+        run: |
+          set -o pipefail
+          lake build Solution
+          lake env lean Research/SectionA/DependencyProposals.lean | tee "$RUNNER_TEMP/DependencyProposals.log"
+          test "$(grep -c '^#print axioms' Research/SectionA/DependencyProposals.lean)" -eq 43
+          grep -Fx "'Principia.SectionAProposals.t03_ne_t15' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.t03_ne_t16' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.t03_ne_t17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.t15_ne_t16' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.t15_ne_t17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.t16_ne_t17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.syll_overlap' depends on axioms: [propext]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step313_is_2_15' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step313_not_2_03' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step313_not_2_16' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step313_not_2_17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step34_is_2_15' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step34_not_2_03' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step34_not_2_16' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step34_not_2_17' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step322_is_2_17' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step322_not_2_03' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step322_not_2_15' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step322_not_2_16' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.prem345_only_2_16' depends on axioms: [propext]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.prem345_by_2_16' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.prem514_only_2_16' depends on axioms: [propext]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.prem514_not_2_15' depends on axioms: [propext]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.prem514_by_2_16' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.prem554_by_2_03' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.prem554_by_2_16' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.syll333' depends on axioms: [propext]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step341_is_2_06' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step341_not_2_05' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step342_is_2_06' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step342_not_2_05' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.line322_derived' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step322_from_line1' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step322_17_args' depends on axioms: [propext]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.pm322_printed_route' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.A554_eq' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.pm554_is_imp' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step554a_by_2_03' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step554a_by_2_16' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step554a_conclusions_differ' depends on axioms: [propext, Quot.sound]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step554b_by_2_16' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.step554b_not_2_03' depends on axioms: [propext]" "$RUNNER_TEMP/DependencyProposals.log"
+          grep -Fx "'Principia.SectionAProposals.route554_by_2_03' does not depend on any axioms" "$RUNNER_TEMP/DependencyProposals.log"
+          ! grep -E "error|sorry|warning" "$RUNNER_TEMP/DependencyProposals.log"
+          python3 -m unittest Tests.test_dependency_investigation
       - name: Check the calculus against its proposed specification
         run: bash scripts/check_calculus_spec.sh
       - name: Check the unexpanded statements of ∗3·1 and ∗3·11
