@@ -1,0 +1,58 @@
+number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emendation,authority_for_emendation,page_note,lean
+∗34·01,270,definition,R | S = x̂ẑ{(∃y) . xRy . ySz},R | S = x̂ẑ{(∃y) . xRy . ySz},AS PRINTED,,,"also p. 269, in the summary: ""only significant when ᗡʻR and DʻS belong to the same type""",star34_01
+∗34·02,270,definition,R² = R | R,R² = R | R,AS PRINTED,,,also p. 269,star34_02
+∗34·03,270,definition,R³ = R² | R,R³ = R² | R,AS PRINTED,,,also p. 269,star34_02
+∗34·1,270,proposition,x(R | S)z .≡. (∃y) . xRy . ySz,x(R | S)z .≡. (∃y) . xRy . ySz,AS PRINTED,,,,p34_1
+∗34·11,270,proposition,x(R | S)z .≡. ∃! (R⃖ʻx ∩ S⃗ʻz),x(R | S)z .≡. ∃! (R⃖ʻx ∩ S⃗ʻz),AS PRINTED,,,,p34_11
+∗34·12,270,proposition,R | S = x̂ẑ{∃! (R⃖ʻx ∩ S⃗ʻx)},R | S = x̂ẑ{∃! (R⃖ʻx ∩ S⃗ʻz)},EMENDED (a letter),"our own, in the statement: S⃗ʻz for S⃗ʻx","∗34·11, which is cited, has S⃗ʻz; with S⃗ʻx the variable z of x̂ẑ would not occur, and x would have to be of the types of both the referents of R and the relata of S",the page and the transcription both have S⃗ʻx,p34_12
+∗34·2,270,proposition,Cnvʻ(R | S) = S̆ | R̆,Cnvʻ(R | S) = S̆ | R̆,AS PRINTED,,,"also p. 269, in the summary. In the third line the page has [∗31·11] and the transcription ∗34·11",p34_2
+∗34·202,270,proposition,R | S = (CnvʻR̆) | S,R | S = (CnvʻR̆) | S,AS PRINTED,,,,p34_202
+∗34·203,270,proposition,R | S = R | (CnvʻS̆),R | S = R | (CnvʻS̆),AS PRINTED,,,,p34_203
+∗34·21,270,proposition,(P | Q) | R = P | (Q | R),(P | Q) | R = P | (Q | R),AS PRINTED,,,"also p. 269, in the summary",p34_21
+∗34·22,270,definition,P | Q | R = (P | Q) | R,P | Q | R = (P | Q) | R,AS PRINTED,,,"""serves merely for the avoidance of brackets""",star34_22
+∗34·23,271,proposition,P | (Q ∩̇ R) ⋐ (P | Q) ∩̇ (P | R),P | (Q ∩̇ R) ⋐ (P | Q) ∩̇ (P | R),AS PRINTED,,,the transcription leaves out the asterisk of ∗34·1 in the first line,p34_23
+∗34·24,271,proposition,(P ∩̇ Q) | R ⋐ (P | R) ∩̇ (Q | R),(P ∩̇ Q) | R ⋐ (P | R) ∩̇ (Q | R),AS PRINTED,,,,p34_24
+∗34·25,271,proposition,P | (Q ⊍ R) = (P | Q) ⊍ (P | R),P | (Q ⊍ R) = (P | Q) ⊍ (P | R),AS PRINTED,,,"also p. 269, in the summary",p34_25
+∗34·26,271,proposition,(P ⊍ Q) | R = (P | R) ⊍ (Q | R),(P ⊍ Q) | R = (P | R) ⊍ (Q | R),AS PRINTED,,,"also p. 269, in the summary",p34_26
+∗34·27,271,proposition,R = R′ .⊃. R | P = R′ | P,R = R′ .⊃. R | P = R′ | P,AS PRINTED,,,,p34_27
+∗34·28,271,proposition,R = R′ .⊃. P | R = P | R′,R = R′ .⊃. P | R = P | R′,AS PRINTED,,,,p34_28
+∗34·29,271,proposition,R = R′ .⊃. P | R | Q = P | R′ | Q,R = R′ .⊃. P | R | Q = P | R′ | Q,AS PRINTED,,,,p34_29
+∗34·3,272,proposition,∃̇! (P | Q) .≡. ∃! (ᗡʻP ∩ DʻQ),∃̇! (P | Q) .≡. ∃! (ᗡʻP ∩ DʻQ),AS PRINTED,,,,p34_3
+∗34·301,272,proposition,ᗡʻP ∩ DʻQ = Λ .≡. P | Q = Λ,ᗡʻP ∩ DʻQ = Λ .≡. P | Q = Λ̇,EMENDED (dots),"our own, in the statement: Λ̇ for the Λ of P | Q = Λ","P | Q is a relation; ∗34·302, which rests on it, has Λ̇ in the same place, for Q | P. The errata in Volume I itself correct Λ to Λ̇ on p. 218 and add: ""owing to brittleness of the type, the same error is liable to occur elsewhere""; they name no place in ∗34",,p34_301
+∗34·302,272,proposition,CʻP ∩ CʻQ = Λ .⊃. P | Q = Λ̇ . Q | P = Λ̇,CʻP ∩ CʻQ = Λ .⊃. P | Q = Λ̇ . Q | P = Λ̇,AS PRINTED,,,"in the second line of the demonstration the page has ""P | Q = Λ"" without the dot over Λ. The errata in Volume I itself correct Λ to Λ̇ on p. 218 and add: ""owing to brittleness of the type, the same error is liable to occur elsewhere""; they name no place in ∗34",p34_302
+∗34·31,272,proposition,∃̇! (P | Q) .⊃. ∃̇! P . ∃̇! Q,∃̇! (P | Q) .⊃. ∃̇! P . ∃̇! Q,AS PRINTED,,,,p34_31
+∗34·32,272,proposition,P = Λ .∨. Q = Λ̇ :⊃. P | Q = Λ,P = Λ̇ .∨. Q = Λ̇ :⊃. P | Q = Λ̇,EMENDED (dots),"our own, in the statement: Λ̇ for the first Λ and the last","P and P | Q are relations; the middle one is printed with its dot; ∗25·51, which is cited, is about Λ̇. The errata in Volume I itself correct Λ to Λ̇ on p. 218 and add: ""owing to brittleness of the type, the same error is liable to occur elsewhere""; they name no place in ∗34",,p34_32
+∗34·33,273,proposition,x ∈ DʻR .≡. x(R | R̆)x,x ∈ DʻR .≡. x(R | R̆)x,AS PRINTED,,,,p34_33
+∗34·34,273,proposition,R ⋐ P . S ⋐ Q .⊃. R | S ⋐ P | Q,R ⋐ P . S ⋐ Q .⊃. R | S ⋐ P | Q,AS PRINTED,,,"also p. 269, in the summary. The transcription has P Q for P | Q here, and R S, P Q for R | S, P | Q in line (2); the page has the bars",p34_34
+∗34·35,273,proposition,∃̇! R . ᗡʻR ⊂ DʻP .⊃. ∃̇! R | P,∃̇! R . ᗡʻR ⊂ DʻP .⊃. ∃̇! R | P,AS PRINTED,,,,p34_35
+∗34·351,273,proposition,∃̇! R . DʻR ⊂ ᗡʻP .⊃. ∃̇! P | R,∃̇! R . DʻR ⊂ ᗡʻP .⊃. ∃̇! P | R,AS PRINTED,,,,p34_351
+∗34·36,273,proposition,Dʻ(P | Q) ⊂ DʻP . ᗡʻ(P | Q) ⊂ ᗡʻQ,Dʻ(P | Q) ⊂ DʻP . ᗡʻ(P | Q) ⊂ ᗡʻQ,AS PRINTED,,,"also p. 269, in the summary. The page has ᗡʻP in line (2), and so has the transcription",p34_36
+∗34·361,273,proposition,∃̇! R . DʻR ⊂ ᗡʻP . ᗡʻR ⊂ DʻQ .⊃. ∃̇! P | R | Q,∃̇! R . DʻR ⊂ ᗡʻP . ᗡʻR ⊂ DʻQ .⊃. ∃̇! P | R | Q,AS PRINTED,,,"""a lemma for ∗95·31""",p34_361
+∗34·37,274,proposition,Cʻ(P | Q) ⊂ DʻP ∪ ᗡʻQ,Cʻ(P | Q) ⊂ DʻP ∪ ᗡʻQ,AS PRINTED,,,,p34_37
+∗34·38,274,proposition,Cʻ(P | Q) ⊂ CʻP ∪ CʻQ,Cʻ(P | Q) ⊂ CʻP ∪ CʻQ,AS PRINTED,,,,p34_38
+∗34·4,274,proposition,b = Pʻc . c = Qʻz .⊃. b = (P | Q)ʻz,b = Pʻc . c = Qʻz .⊃. b = (P | Q)ʻz,AS PRINTED,,,"in the seventh line the page has ""(2) . (3)⊃"", without the stop before ⊃",p34_4
+∗34·41,274,proposition,E! PʻQʻz .⊃. PʻQʻz = (P | Q)ʻz,E! PʻQʻz .⊃. PʻQʻz = (P | Q)ʻz,AS PRINTED,,,"also p. 269, in the summary",p34_41
+∗34·42,274,proposition,(z) . Rʻz = PʻQʻz .⊃. R = P | Q,(z) . Rʻz = PʻQʻz .⊃. R = P | Q,AS PRINTED,,,,p34_42
+∗34·5,274,proposition,xR²y .≡. (∃z) . xRz . zRy,xR²y .≡. (∃z) . xRz . zRy,AS PRINTED,,,,p34_5
+∗34·51,275,proposition,"xR³y .≡. (∃z,w) . xRz . zRw . wRy","xR³y .≡. (∃z,w) . xRz . zRw . wRy",AS PRINTED,,,,p34_51
+∗34·52,275,proposition,R³ = R | R²,R³ = R | R²,AS PRINTED,,,,p34_52
+∗34·53,275,proposition,∃̇! R² .≡. ∃! DʻR ∩ ᗡʻR,∃̇! R² .≡. ∃! DʻR ∩ ᗡʻR,AS PRINTED,,,,p34_53
+∗34·531,275,proposition,DʻR ∩ ᗡʻR = Λ .≡. R² = Λ̇,DʻR ∩ ᗡʻR = Λ .≡. R² = Λ̇,AS PRINTED,,,,p34_531
+∗34·54,275,proposition,xRx .⊃. xR²x,xRx .⊃. xR²x,AS PRINTED,,,,p34_54
+∗34·55,275,proposition,"R² ⋐ S .≡: xRy . yRz .⊃ₓ,ᵧ,₂. xSz","R² ⋐ S .≡: xRy . yRz .⊃ₓ,ᵧ,₂. xSz",AS PRINTED,,,,p34_55
+∗34·56,275,proposition,DʻR² ⊂ DʻR . ᗡʻR² ⊂ ᗡʻR . CʻR² ⊂ CʻR,DʻR² ⊂ DʻR . ᗡʻR² ⊂ ᗡʻR . CʻR² ⊂ CʻR,AS PRINTED,,,,p34_56
+∗34·6,275,proposition,(R ∩̇ S)² ⋐ R² ∩̇ S²,(R ∩̇ S)² ⋐ R² ∩̇ S²,AS PRINTED,,,"the fourth line of the demonstration has ""(∃z) . xRz . zSy : (∃z) . xSz . zSy"" on the page. PM, 1912: ""for first S read R"". The transcription has it corrected, without a mark",p34_6
+∗34·62,275,proposition,(R ⊍ S)² = R² ⊍ R | S ⊍ S | R ⊍ S²,(R ⊍ S)² = R² ⊍ R | S ⊍ S | R ⊍ S²,AS PRINTED,,,"""a lemma for ∗160·51, as is also ∗34·73""",p34_62
+∗34·63,275,proposition,Cnvʻ(R²) = (CnvʻR)²,Cnvʻ(R²) = (CnvʻR)²,AS PRINTED,,,"the last line ends "":⊃⊢"", where "":.⊃⊢"" would be regular",p34_63
+∗34·7,276,proposition,Cnvʻ(S | S̆) = S | S̆,Cnvʻ(S | S̆) = S | S̆,AS PRINTED,,,the page has Cnvʻ with its ʻ; the transcription leaves it out,p34_7
+∗34·701,276,proposition,Cnvʻ(S̆ | S) = S̆ | S,Cnvʻ(S̆ | S) = S̆ | S,AS PRINTED,,,the page has Cnvʻ with its ʻ; the transcription leaves it out,p34_701
+∗34·702,276,proposition,Cʻ(S | S̆) = DʻS,Cʻ(S | S̆) = DʻS,AS PRINTED,,,,p34_702
+∗34·703,276,proposition,Cʻ(S̆ | S) = ᗡʻS,Cʻ(S̆ | S) = ᗡʻS,AS PRINTED,,,,p34_703
+∗34·73,276,proposition,CʻP ∩ CʻQ = Λ .⊃. (P ⊍ Q)² = P² ⊍ Q²,CʻP ∩ CʻQ = Λ .⊃. (P ⊍ Q)² = P² ⊍ Q²,AS PRINTED,,,,p34_73
+∗34·8,276,proposition,R = R̆ . R² ⋐ R .⊃. R = R² = R | R̆,R = R̆ . R² ⋐ R .⊃. R = R² = R | R̆,AS PRINTED,,,,p34_8
+∗34·81,277,proposition,R = R̆ . R² ⋐ R .≡. R = R̆ . R² = R,R = R̆ . R² ⋐ R .≡. R = R̆ . R² = R,AS PRINTED,,,,p34_81
+∗34·82,277,proposition,R = R̆ . R² ⋐ R .⊃: x ∈ DʻR .≡. xRx,R = R̆ . R² ⋐ R .⊃: x ∈ DʻR .≡. xRx,AS PRINTED,,,,p34_82
+∗34·83,277,proposition,R = R̆ . R² ⋐ R . xRy .⊃. R⃖ʻx = R⃖ʻy,R = R̆ . R² ⋐ R . xRy .⊃. R⃖ʻx = R⃖ʻy,AS PRINTED,,,,p34_83
+∗34·84,277,proposition,R = R̆ . R² ⋐ R . y ∈ DʻR . R⃖ʻx = R⃖ʻy .⊃. xRy,R = R̆ . R² ⋐ R . y ∈ DʻR . R⃖ʻx = R⃖ʻy .⊃. xRy,AS PRINTED,,,,p34_84
+∗34·841,277,proposition,R = R̆ . R² ⋐ R . x ∈ DʻR . R⃖ʻx = R⃖ʻy .⊃. xRy,R = R̆ . R² ⋐ R . x ∈ DʻR . R⃖ʻx = R⃖ʻy .⊃. xRy,AS PRINTED,,,,p34_841
+∗34·85,277,proposition,R = R̆ . R² ⋐ R .⊃: xRy .≡. x ∈ DʻR . R⃖ʻx = R⃖ʻy,R = R̆ . R² ⋐ R .⊃: xRy .≡. x ∈ DʻR . R⃖ʻx = R⃖ʻy,AS PRINTED,,,"""used in ∗72·64""",p34_85
