@@ -3110,10 +3110,10 @@ number,citation,place,status
 ∗37·106,∗14·205,demonstration,used on the printed route
 ∗37·11,∗37·101,demonstration,one Lean theorem serves both
 ∗37·11,∗30·3,demonstration,not used under its number
-∗37·111,∗37·11,demonstration,one Lean theorem serves both
+∗37·111,∗37·11,demonstration,used on the printed route
 ∗37·111,∗14·21,demonstration,not used under its number
 ∗37·12,∗30·42,demonstration,not used under its number
-∗37·12,∗37·111,demonstration,one Lean theorem serves both
+∗37·12,∗37·111,demonstration,used on the printed route
 ∗37·12,∗37·11,demonstration,one Lean theorem serves both
 ∗37·13,Fact,demonstration,"propositional step, not under its number"
 ∗37·13,∗21·43,demonstration,used on the printed route
@@ -3323,9 +3323,9 @@ number,citation,place,status
 ∗37·462,∗32·241,demonstration,used on the printed route
 ∗37·47,∗37·04,definition,discharged by definition (T2)
 ∗37·47,∗37·45,demonstration,not used under its number
-∗37·47,∗37·111,demonstration,one Lean theorem serves both
+∗37·47,∗37·111,demonstration,used on the printed route
 ∗37·5,∗37·04,definition,discharged by definition (T2)
-∗37·5,∗37·12,demonstration,one Lean theorem serves both
+∗37·5,∗37·12,demonstration,used on the printed route
 ∗37·5,∗37·13,demonstration,not used under its number
 ∗37·501,Exp,demonstration,"propositional step, not under its number"
 ∗37·501,Imp,demonstration,"propositional step, not under its number"

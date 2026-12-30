@@ -13,8 +13,6 @@ Give both figures, each with its scope. (Decision of Jack and Codex, 28 December
 
 **To quote:** "Of the 322 routes with local class EXACT, 185 inherit PARTIAL through the printed citations, and 214 through the expanded graph, which adds the references PM say they omit. A proof "as in" another is followed to that model, and not to what the adapted proof uses in place of the model's citations."
 
-**1 of the 322 is not settled.** Their class rests on a notice of PM about references they leave out, or on a reference in PM's running text, and Codex has not reviewed that yet: ∗37·8. The same holds of 9 routes of another class. See `notice-routes.csv` and `text-citations.csv`. If none of this is accepted, the routes are PARTIAL, and the figures are 185 and 214 of 321.
-
 ## What both have in common
 
 - They count routes whose *local* class is EXACT. Inheriting PARTIAL does not change that class.

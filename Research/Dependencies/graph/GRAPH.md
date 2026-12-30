@@ -32,7 +32,7 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `f9d19cc`: PR #239 on #237, ∗34, the relative product of two relations
 - `838675f`: PR #241 on #239, ∗35, relations with limited domains and converse domains
 - `3a49ed6`: PR #243 on #241, ∗36, relations with limited fields
-- `4304d72`: PR #245 on #243, ∗37, plural descriptive functions
+- `b7be7dd`: PR #245 on #243, ∗37, plural descriptive functions
 
 6460 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
@@ -75,13 +75,13 @@ demonstrations and definitions cited in a proof; "comment" is the running text, 
 
 | Status | Demonstration | Comment |
 |---|---|---|
-| used on the printed route | 1134 | 30 |
+| used on the printed route | 1138 | 30 |
 | used in a proof | 732 | 25 |
 | not used under its number | 482 | 94 |
 | propositional step, not under its number | 337 | 31 |
 | cited entry formalized only in the other calculus | 284 | 15 |
 | discharged by definition (T2) | 102 | 4 |
-| one Lean theorem serves both | 58 | 3 |
+| one Lean theorem serves both | 54 | 3 |
 | cited entry has no Lean result | 7 | 39 |
 | definition: written out | 27 | 14 |
 | stated in the theorem, as a premiss | 20 | 7 |
@@ -144,7 +144,7 @@ and rules of the calculus left out. Rows depend on columns; an empty cell is 0.
 | **∗34** |  |  |  |  |  |  |  |  |  |  | 4 | 155 | 151 | 25 |  | 7 | 8 | 4 | 16 | 1 | 58 | 67 |  |  |  |
 | **∗35** |  |  |  |  |  |  |  |  |  |  | 2 | 307 | 283 | 37 |  | 20 | 12 |  | 11 |  | 149 | 23 | 150 |  |  |
 | **∗36** |  |  |  |  |  |  |  |  |  |  |  | 36 | 36 | 5 |  | 1 |  |  |  |  | 18 | 1 | 22 | 14 |  |
-| **∗37** |  |  |  |  |  |  |  |  |  |  | 1 | 601 | 394 | 27 |  | 13 |  | 1 | 7 | 27 | 119 | 19 | 18 |  | 115 |
+| **∗37** |  |  |  |  |  |  |  |  |  |  | 1 | 601 | 394 | 27 |  | 13 |  | 1 | 7 | 27 | 119 | 19 | 18 |  | 119 |
 
 ## Classes of CC-126
 
@@ -181,11 +181,11 @@ One count for each number used in a step, by the reading of the audits. Authorit
 
 | How it stands | Numbers | Routes |
 |---|---|---|
-| tacit (T3) | 926 | 337 |
+| tacit (T3) | 933 | 337 |
 | used, not cited | 635 | 342 |
 | left out, as PM announce (T4.1) | 381 | 132 |
 | left out, as PM announce (T4) | 260 | 116 |
-| in Lean only, not a step of PM | 142 | 68 |
+| in Lean only, not a step of PM | 151 | 71 |
 | conjectured model, ours: PM do not direct to it, and it is not followed | 22 | 7 |
 | exchange, forced by the analogy that PM direct to | 8 | 6 |
 | textually authorized, unnumbered analogue | 7 | 7 |
@@ -529,25 +529,25 @@ The class of a route rests on the notice if it is better than PARTIAL and nothin
 | Page | Routes that use it | Class rests on it | Of these, not reviewed one by one |
 |---|---|---|---|
 | 257 | ∗32·18 ∗32·181 ∗32·3 ∗32·31 ∗32·32 ∗32·33 ∗32·34 ∗32·35 ∗33·28 ∗33·42 ∗33·47 ∗33·48 ∗34·83 ∗37·43 ∗37·431 | none | – |
-| 272 | ∗35·11 ∗35·12 ∗35·13 ∗35·14 ∗35·16 ∗35·17 ∗35·22 ∗35·23 ∗35·31 ∗35·32 ∗35·33 ∗35·34 ∗35·354 ∗35·82 ∗35·822 ∗35·831 ∗35·834 ∗37·8 ∗37·81 | ∗35·11 ∗35·12 ∗35·13 ∗35·14 ∗35·16 ∗35·17 ∗35·22 ∗35·23 ∗35·31 ∗35·32 ∗35·33 ∗35·34 ∗35·354 ∗35·82 ∗35·822 ∗35·831 ∗37·8 ∗37·81 | ∗37·8 ∗37·81 |
+| 272 | ∗35·11 ∗35·12 ∗35·13 ∗35·14 ∗35·16 ∗35·17 ∗35·22 ∗35·23 ∗35·31 ∗35·32 ∗35·33 ∗35·34 ∗35·354 ∗35·82 ∗35·822 ∗35·831 ∗35·834 ∗37·8 ∗37·81 | ∗35·11 ∗35·12 ∗35·13 ∗35·14 ∗35·16 ∗35·17 ∗35·22 ∗35·23 ∗35·31 ∗35·32 ∗35·33 ∗35·34 ∗35·354 ∗35·82 ∗35·822 ∗35·831 ∗37·8 ∗37·81 | none |
 | 291 | ∗36·2 ∗36·203 ∗36·21 ∗36·23 ∗36·24 ∗36·241 ∗36·26 ∗36·27 ∗36·28 ∗36·29 ∗36·34 ∗36·4 | none | none |
 
 ## Citations in PM's running text, before the entry
 
-P. 308, before ∗37·7, cites ∗32·12 and ∗32·121 for the propositions that follow. They are followed as printed citations at the routes that need one and print neither. This is the coordinator's provisional reading (standard §4.9); `text-citations.csv`.
+P. 308, before ∗37·7, cites ∗32·12 and ∗32·121 for the propositions that follow. They are followed as printed citations at the routes that need one and print neither. This is the coordinator's provisional reading (standard §4.9), and Codex supports it at each of the ten; `text-citations.csv`.
 
 | Route | Reference | Class | Without the text | Class rests on it | Codex |
 |---|---|---|---|---|---|
-| ∗37·702 | ∗32·12 | EXACT-ANALOGUE | PARTIAL | yes | not reviewed yet |
-| ∗37·703 | ∗32·121 | EXACT-ANALOGUE | PARTIAL | yes | not reviewed yet |
-| ∗37·706 | ∗32·12 | EXACT-ANALOGUE | PARTIAL | yes | not reviewed yet |
-| ∗37·707 | ∗32·121 | EXACT-ANALOGUE | PARTIAL | yes | not reviewed yet |
-| ∗37·708 | ∗32·12 | EXACT-ANALOGUE | PARTIAL | yes | not reviewed yet |
-| ∗37·709 | ∗32·121 | EXACT-ANALOGUE | PARTIAL | yes | not reviewed yet |
-| ∗37·71 | ∗32·12 | PARTIAL | PARTIAL | no | not reviewed yet |
-| ∗37·711 | ∗32·121 | PARTIAL | PARTIAL | no | not reviewed yet |
-| ∗37·712 | ∗32·12 | EXACT-ANALOGUE | PARTIAL | yes | not reviewed yet |
-| ∗37·713 | ∗32·121 | EXACT-ANALOGUE | PARTIAL | yes | not reviewed yet |
+| ∗37·702 | ∗32·12 | EXACT-ANALOGUE | PARTIAL | yes | accepted: Codex, review of ∗37, 3 |
+| ∗37·703 | ∗32·121 | EXACT-ANALOGUE | PARTIAL | yes | accepted: Codex, review of ∗37, 3 |
+| ∗37·706 | ∗32·12 | EXACT-ANALOGUE | PARTIAL | yes | accepted: Codex, review of ∗37, 3 |
+| ∗37·707 | ∗32·121 | EXACT-ANALOGUE | PARTIAL | yes | accepted: Codex, review of ∗37, 3 |
+| ∗37·708 | ∗32·12 | EXACT-ANALOGUE | PARTIAL | yes | accepted: Codex, review of ∗37, 3 |
+| ∗37·709 | ∗32·121 | EXACT-ANALOGUE | PARTIAL | yes | accepted: Codex, review of ∗37, 3 |
+| ∗37·71 | ∗32·12 | PARTIAL | PARTIAL | no | accepted: Codex, review of ∗37, 3 |
+| ∗37·711 | ∗32·121 | PARTIAL | PARTIAL | no | accepted: Codex, review of ∗37, 3 |
+| ∗37·712 | ∗32·12 | EXACT-ANALOGUE | PARTIAL | yes | accepted: Codex, review of ∗37, 3 |
+| ∗37·713 | ∗32·121 | EXACT-ANALOGUE | PARTIAL | yes | accepted: Codex, review of ∗37, 3 |
 
 ## Numbers in running text at audited routes
 

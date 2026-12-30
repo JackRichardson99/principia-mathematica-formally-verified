@@ -792,11 +792,11 @@ def inheritance(rows, local, more=()):
 
 
 # PM's citation of ∗32·12 and ∗32·121 in running text, for the hypothesis E!! of ∗37·6 ff. at the propositions that follow and print neither: "It will be observed that the hypothesis
-# E!! R⃗“β or E!! R⃖“β is always verified, in virtue of ∗32·12·121. Hence the following applications of ∗37·6 ff.:" (p. 308, before ∗37·7). The coordinator's provisional reading (standard §4.9).
+# E!! R⃗“β or E!! R⃖“β is always verified, in virtue of ∗32·12·121. Hence the following applications of ∗37·6 ff.:" (p. 308, before ∗37·7). The coordinator's provisional reading (standard §4.9), which Codex supports.
 # The index has the sentence as the end of ∗37·69. Which of the two each needs is the audit's (`P308-CITATIONS.csv`), and is compared with it. ·7 ·701 ·704 ·705 ·79 ·791 print theirs.
 IN_THE_TEXT = ({"32.12": ["37.702", "37.706", "37.708", "37.71", "37.712"], "32.121": ["37.703", "37.707", "37.709", "37.711", "37.713"]}, "308")
 BY_TEXT = "running text, before the entry"
-REVIEWED_TEXT = {}                # number -> ("accepted" or "refused", where), when Codex has reviewed the reading
+REVIEWED_TEXT = {n: ("accepted", "Codex, review of ∗37, 3") for ns in IN_THE_TEXT[0].values() for n in ns}            # or "refused"; a number that is not here waits
 
 
 def text_citations(root, judged, d="handover/star37"):
@@ -1673,7 +1673,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
         rest = [r[1] for r in use if r[4] == "yes"]
         out.append(row([p, " ".join(r[1] for r in use) or "none", " ".join(rest) or "none", " ".join(r[1] for r in use if r[5] == "not reviewed yet") or "none" if i in REVIEWED else "–"]))
     out += ["", "## Citations in PM's running text, before the entry", "",
-            f"P. {IN_THE_TEXT[1]}, before ∗37·7, cites ∗32·12 and ∗32·121 for the propositions that follow. They are followed as printed citations at the routes that need one and print neither. This is the coordinator's provisional reading (standard §4.9); `text-citations.csv`.", "",
+            f"P. {IN_THE_TEXT[1]}, before ∗37·7, cites ∗32·12 and ∗32·121 for the propositions that follow. They are followed as printed citations at the routes that need one and print neither. This is the coordinator's provisional reading (standard §4.9), and Codex supports it at each of the ten; `text-citations.csv`.", "",
             row(["Route", "Reference", "Class", "Without the text", "Class rests on it", "Codex"]), "|---" * 6 + "|"]
     out += [row([r[0], *r[2:]]) for r in in_text]
     kinds = Counter(r[4].split(",")[0] for r in text_refs)

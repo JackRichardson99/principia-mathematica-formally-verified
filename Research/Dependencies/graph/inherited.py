@@ -39,6 +39,7 @@ NOTICES = [
 # A route that is not here is listed as "not reviewed yet" in `notice-routes.csv` and GRAPH.md. All of this is provisional.
 REVIEWED_ENDINGS = {n: ("accepted", "Codex, review of ∗35, 3; provisional decision of the project's coordinator") for n in
                     "35.11 35.12 35.13 35.14 35.16 35.17 35.22 35.23 35.31 35.32 35.33 35.34 35.354 35.82 35.822 35.831".split()}
+REVIEWED_ENDINGS.update({n: ("accepted", "Codex, review of ∗37, 4") for n in ("37.8", "37.81")})
 
 # The twelve routes that use the notice of p. 291, the only ones that may. Codex accepts the nine EXACT ones by number and the other three within PARTIAL routes.
 REVIEWED_291 = {n: ("accepted", "Codex, review of ∗36, 3; provisional decision of the project's coordinator") for n in "36.2 36.203 36.21 36.23 36.24 36.241 36.26 36.27 36.28 36.29 36.34 36.4".split()}

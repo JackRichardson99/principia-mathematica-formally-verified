@@ -3181,7 +3181,7 @@ number,local_class,basis,partial_route,relation,relation_combined,partial_routes
 ∗37·106,EXACT,lines,∗14·241,transitive,transitive,2,∗30·4,every Lean proof uses it,
 ∗37·11,PARTIAL,references,∗14·202,transitive,transitive,1,∗30·3,a Lean proof does without it,M3.p37_11
 ∗37·111,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,2,∗30·3 ∗37·11,a Lean proof does without it,M3.p37_111
-∗37·111,EXACT-ANALOGUE,references,∗37·11,direct,direct,2,,a Lean proof does without it,M3.p37_111
+∗37·111,EXACT-ANALOGUE,references,∗37·11,direct,direct,2,,every Lean proof uses it,
 ∗37·12,PARTIAL,references,∗14·142,transitive,transitive,8,∗30·41 ∗30·42,a Lean proof does without it,M3.p37_12
 ∗37·12,PARTIAL,references,∗14·202,transitive,transitive,8,,a Lean proof does without it,M3.p37_12
 ∗37·12,PARTIAL,references,∗14·241,transitive,transitive,8,∗30·4 ∗30·41 ∗30·42,a Lean proof does without it,M3.p37_12
@@ -3189,7 +3189,7 @@ number,local_class,basis,partial_route,relation,relation_combined,partial_routes
 ∗37·12,PARTIAL,references,∗21·13,transitive,transitive,8,∗21·15 ∗21·43 ∗30·41 ∗30·42,a Lean proof does without it,M3.p37_12
 ∗37·12,PARTIAL,references,∗21·14,transitive,transitive,8,∗21·15 ∗21·43 ∗30·41 ∗30·42,a Lean proof does without it,M3.p37_12
 ∗37·12,PARTIAL,references,∗30·41,transitive,transitive,8,∗30·42,a Lean proof does without it,M3.p37_12
-∗37·12,PARTIAL,references,∗37·11,direct and transitive,direct and transitive,8,,a Lean proof does without it,M3.p37_12
+∗37·12,PARTIAL,references,∗37·11,direct and transitive,direct and transitive,8,,every Lean proof uses it,
 ∗37·13,EXACT,lines,∗20·13,only with the omitted references,transitive,3,,every Lean proof uses it,
 ∗37·13,EXACT,lines,∗20·14,transitive,transitive,3,∗21·14 ∗21·15 ∗21·43,every Lean proof uses it,
 ∗37·13,EXACT,lines,∗21·13,transitive,transitive,3,∗21·15 ∗21·43,every Lean proof uses it,
@@ -3973,7 +3973,7 @@ number,local_class,basis,partial_route,relation,relation_combined,partial_routes
 ∗37·47,EXACT-ANALOGUE,lines,∗35·61,transitive,transitive,18,∗35·64 ∗35·65 ∗37·43 ∗37·45,a Lean proof does without it,M3.p37_47
 ∗37·47,EXACT-ANALOGUE,lines,∗35·64,transitive,transitive,18,∗35·65 ∗37·43 ∗37·45,a Lean proof does without it,M3.p37_47
 ∗37·47,EXACT-ANALOGUE,lines,∗35·65,transitive,transitive,18,∗37·43 ∗37·45,a Lean proof does without it,M3.p37_47
-∗37·47,EXACT-ANALOGUE,lines,∗37·11,transitive,transitive,18,∗37·111,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗37·11,transitive,transitive,18,∗37·111,every Lean proof uses it,
 ∗37·47,EXACT-ANALOGUE,lines,∗37·4,transitive,transitive,18,∗37·401 ∗37·43 ∗37·45,a Lean proof does without it,M3.p37_47
 ∗37·47,EXACT-ANALOGUE,lines,∗37·401,transitive,transitive,18,∗37·43 ∗37·45,a Lean proof does without it,M3.p37_47
 ∗37·47,EXACT-ANALOGUE,lines,∗37·43,transitive,transitive,18,∗37·45,a Lean proof does without it,M3.p37_47
@@ -3985,8 +3985,8 @@ number,local_class,basis,partial_route,relation,relation_combined,partial_routes
 ∗37·5,EXACT-ANALOGUE,lines,∗21·13,transitive,transitive,9,∗21·15 ∗21·43,a Lean proof does without it,M3.p37_5
 ∗37·5,EXACT-ANALOGUE,lines,∗21·14,transitive,transitive,9,∗21·15 ∗21·43,a Lean proof does without it,M3.p37_5
 ∗37·5,EXACT-ANALOGUE,lines,∗30·41,transitive,transitive,9,∗30·42 ∗37·12,a Lean proof does without it,M3.p37_5
-∗37·5,EXACT-ANALOGUE,lines,∗37·11,transitive,transitive,9,∗37·12,a Lean proof does without it,M3.p37_5
-∗37·5,EXACT-ANALOGUE,lines,∗37·12,direct,direct,9,,a Lean proof does without it,M3.p37_5
+∗37·5,EXACT-ANALOGUE,lines,∗37·11,transitive,transitive,9,∗37·12,every Lean proof uses it,
+∗37·5,EXACT-ANALOGUE,lines,∗37·12,direct,direct,9,,every Lean proof uses it,
 ∗37·501,EXACT,lines,∗14·202,transitive,transitive,9,∗30·3 ∗33·11 ∗33·13 ∗33·131,a Lean proof does without it,M3.p37_501
 ∗37·501,EXACT,lines,∗20·13,transitive,transitive,9,∗20·15,every Lean proof uses it,
 ∗37·501,EXACT,lines,∗20·14,transitive,transitive,9,∗20·15,every Lean proof uses it,

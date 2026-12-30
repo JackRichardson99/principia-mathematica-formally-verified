@@ -1385,8 +1385,10 @@ number,rests_on,rule,whose_step,lean_lemma,times
 ∗37·12,∗10·11,T3-01,PM,gen0,1
 ∗37·12,∗10·11,T3-07,PM,all_iff,1
 ∗37·12,∗10·271,T3-07,PM,all_iff,1
-∗37·13,∗10·11,T3-06,PM,genC,1
-∗37·13,∗10·27,T3-06,PM,genC,1
+∗37·13,∗10·11,T3-02,PM,genC,1
+∗37·13,∗10·11,T3-06,PM,Im_iffC,1
+∗37·13,∗10·21,T3-02,PM,genC,1
+∗37·13,∗10·27,T3-06,PM,Im_iffC,1
 ∗37·13,∗20·43,T4,PM,klAtC,1
 ∗37·131,∗10·11,T3-02,PM,genC,1
 ∗37·131,∗10·21,T3-02,PM,genC,1
@@ -1500,29 +1502,37 @@ number,rests_on,rule,whose_step,lean_lemma,times
 ∗37·502,∗10·11,T3-01,PM,subAt,1
 ∗37·502,∗10·11,T3-06,PM,genC,1
 ∗37·502,∗10·27,T3-06,PM,genC,1
-∗37·6,∗10·11,T3-06,PM,genC,1
-∗37·6,∗10·11,T3-07,PM,all_iff,1
-∗37·6,∗10·27,T3-06,PM,genC,1
-∗37·6,∗10·271,T3-07,PM,all_iff,1
+∗37·6,∗10·1,T3-03,Lean only,EE_at,1
+∗37·6,∗10·11,T3-02,Lean only,im_iffC,1
+∗37·6,∗10·11,T3-06,PM,im_iffC,2
+∗37·6,∗10·21,T3-02,Lean only,im_iffC,1
+∗37·6,∗10·27,T3-06,PM,im_iffC,2
 ∗37·601,∗10·11,T3-01,PM,gen0,1
 ∗37·601,∗20·43,T4.1,PM,eq1_43,1
-∗37·61,∗10·11,T3-06,PM,genC,1
+∗37·61,∗10·1,T3-03,Lean only,EE_at all_at,1
+∗37·61,∗10·11,T3-02,Lean only,genC all_iffC,1
+∗37·61,∗10·11,T3-06,PM,all_iffC,2
 ∗37·61,∗10·11,T3-07,PM,all_iffC,1
-∗37·61,∗10·27,T3-06,PM,genC,1
+∗37·61,∗10·21,T3-02,Lean only,genC all_iffC,1
+∗37·61,∗10·27,T3-06,PM,all_iffC,2
 ∗37·61,∗10·271,T3-07,PM,all_iffC,1
-∗37·63,∗10·11,T3-06,PM,genC,1
+∗37·63,∗10·1,T3-03,Lean only,EE_at all_at,1
+∗37·63,∗10·11,T3-02,Lean only,genC all_iffC,1
+∗37·63,∗10·11,T3-06,PM,all_iffC,2
 ∗37·63,∗10·11,T3-07,PM,all_iffC,1
-∗37·63,∗10·27,T3-06,PM,genC,1
+∗37·63,∗10·21,T3-02,Lean only,genC all_iffC,1
+∗37·63,∗10·27,T3-06,PM,all_iffC,2
 ∗37·63,∗10·271,T3-07,PM,all_iffC,1
 ∗37·64,∗10·1,T3-03,PM,QTrace.inst,1
 ∗37·64,∗10·11,T3-09,PM,ex_iffC,1
 ∗37·64,∗10·281,T3-09,PM,ex_iffC,1
 ∗37·65,∗10·1,T3-03,PM,QTrace.inst,1
+∗37·65,∗10·1,T3-03,PM,all_at,1
 ∗37·65,∗10·11,T3-02,PM,genC,1
-∗37·65,∗10·11,T3-06,PM,genC,1
+∗37·65,∗10·11,T3-06,PM,EE_at,1
 ∗37·65,∗10·11,T3-09,PM,ex_iff,1
 ∗37·65,∗10·21,T3-02,PM,genC,1
-∗37·65,∗10·27,T3-06,PM,genC,1
+∗37·65,∗10·27,T3-06,PM,EE_at,1
 ∗37·65,∗10·281,T3-09,PM,ex_iff,1
 ∗37·65,∗20·43,T4,PM,eq1_43,1
 ∗37·65,∗22·33,T4,PM,cap65_ok,1

@@ -593,7 +593,11 @@ class Notices(unittest.TestCase):
                 self.assertEqual("N24" in ih.permits("37.8", k, record), holds, (own, right, k))
 
     def test_a_citation_in_the_running_text_before_the_entry(self):
-        """P. 308 cites ∗32·12 ·121 for the propositions after it. The graph follows them, and the audit's table must agree; Codex has not reviewed the reading."""
+        """P. 308 cites ∗32·12 ·121 for the propositions after it. The graph follows them, and the audit's table must agree; Codex accepts each use (review of ∗37, 3)."""
+        self.assertEqual({v[0] for v in bg.REVIEWED_TEXT.values()}, {"accepted"})
+        was = dict(bg.REVIEWED_TEXT)
+        bg.REVIEWED_TEXT.clear()
+        self.addCleanup(bg.REVIEWED_TEXT.update, was)
         rows = bg.as_printed([dict(entry=n, page="309", citation="37.61", family="", place="demonstration") for n in ("37.702", "37.703", "37.704")])
         follows = bg.cited_by(rows)
         self.assertEqual([follows[n] for n in ("37.702", "37.703", "37.704")], [{"37.61", "32.12"}, {"37.61", "32.121"}, {"37.61"}])

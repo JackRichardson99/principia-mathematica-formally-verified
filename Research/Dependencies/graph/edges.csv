@@ -30126,87 +30126,70 @@ assumption,∗37·111,A36,printed route,M3.k37_111,classical logic and choice in
 assumption,∗37·111,A36,printed route,M3.p37_111,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·12,A01,printed route,M3.k37_1,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·12,A01,printed route,M3.k37_101,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
-assumption,∗37·12,A01,printed route,M3.k37_111,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·12,A01,printed route,M3.k37_12,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·12,A01,printed route,M3.p37_12,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·12,A03,printed route,M3.k37_1,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·12,A03,printed route,M3.k37_101,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
-assumption,∗37·12,A03,printed route,M3.k37_111,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·12,A03,printed route,M3.k37_12,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·12,A03,printed route,M3.p37_12,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·12,A07,printed route,M3.k37_1,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·12,A07,printed route,M3.k37_101,matrix or predicative function,in the statement,Explicitly printed primitive
-assumption,∗37·12,A07,printed route,M3.k37_111,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·12,A07,printed route,M3.k37_12,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·12,A07,printed route,M3.p37_12,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·12,A08,printed route,M3.k37_1,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·12,A08,printed route,M3.k37_101,identity ∗13·01,in the statement,Explicitly printed definition
-assumption,∗37·12,A08,printed route,M3.k37_111,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·12,A08,printed route,M3.k37_12,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·12,A08,printed route,M3.p37_12,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·12,A09,printed route,M3.k37_1,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·12,A09,printed route,M3.k37_101,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
-assumption,∗37·12,A09,printed route,M3.k37_111,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·12,A09,printed route,M3.k37_12,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·12,A09,printed route,M3.p37_12,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·12,A10,printed route,M3.k37_1,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·12,A10,printed route,M3.k37_101,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
-assumption,∗37·12,A10,printed route,M3.k37_111,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·12,A10,printed route,M3.k37_12,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·12,A10,printed route,M3.p37_12,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·12,A11,printed route,M3.k37_1,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·12,A11,printed route,M3.k37_101,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
-assumption,∗37·12,A11,printed route,M3.k37_111,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·12,A11,printed route,M3.k37_12,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·12,A11,printed route,M3.p37_12,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·12,A12,printed route,M3.k37_1,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·12,A12,printed route,M3.k37_101,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
-assumption,∗37·12,A12,printed route,M3.k37_111,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·12,A12,printed route,M3.k37_12,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·12,A12,printed route,M3.p37_12,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·12,A16,printed route,M3.k37_1,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·12,A16,printed route,M3.k37_101,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
-assumption,∗37·12,A16,printed route,M3.k37_111,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·12,A16,printed route,M3.k37_12,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·12,A16,printed route,M3.p37_12,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·12,A17,printed route,M3.k37_1,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·12,A17,printed route,M3.k37_101,scope of class symbols likewise,in the statement,Explicitly stated convention
-assumption,∗37·12,A17,printed route,M3.k37_111,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·12,A17,printed route,M3.k37_12,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·12,A17,printed route,M3.p37_12,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·12,A18,printed route,M3.k37_1,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·12,A18,printed route,M3.k37_101,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
-assumption,∗37·12,A18,printed route,M3.k37_111,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·12,A18,printed route,M3.k37_12,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·12,A18,printed route,M3.p37_12,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·12,A23,printed route,M3.k37_1,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A23,printed route,M3.k37_101,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
-assumption,∗37·12,A23,printed route,M3.k37_111,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A23,printed route,M3.k37_12,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A23,printed route,M3.p37_12,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A24,printed route,M3.k37_1,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A24,printed route,M3.k37_101,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
-assumption,∗37·12,A24,printed route,M3.k37_111,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A24,printed route,M3.k37_12,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A24,printed route,M3.p37_12,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A25,printed route,M3.k37_1,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A25,printed route,M3.k37_101,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
-assumption,∗37·12,A25,printed route,M3.k37_111,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A25,printed route,M3.k37_12,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A25,printed route,M3.p37_12,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A26,printed route,M3.k37_1,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A26,printed route,M3.k37_101,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
-assumption,∗37·12,A26,printed route,M3.k37_111,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A26,printed route,M3.k37_12,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A26,printed route,M3.p37_12,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·12,A28,printed route,M3.k37_1,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·12,A28,printed route,M3.k37_101,hereditary predicativity,in the statement,Experimental extension
-assumption,∗37·12,A28,printed route,M3.k37_111,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·12,A28,printed route,M3.k37_12,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·12,A28,printed route,M3.p37_12,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·12,A36,printed route,M3.k37_1,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·12,A36,printed route,M3.k37_101,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
-assumption,∗37·12,A36,printed route,M3.k37_111,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·12,A36,printed route,M3.k37_12,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·12,A36,printed route,M3.p37_12,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·13,A01,printed route,M3.p37_13,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
@@ -33051,222 +33034,171 @@ assumption,∗37·462,premiss: ∗12·1 at one class,printed route,M3.p37_462,M3
 assumption,∗37·462,"premiss: ∗12·1 at x = x and at the functions of ∗22·02 to ∗22·04, with ∗13·101, ∗13·15 and ∗20·3 for classes",printed route,M3.p37_462,M3.Cal,in the statement,
 assumption,∗37·47,A01,printed route,M3.k37_1,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·47,A01,printed route,M3.k37_101,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
-assumption,∗37·47,A01,printed route,M3.k37_111,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·47,A01,printed route,M3.k37_45,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·47,A01,printed route,M3.k37_47,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·47,A01,printed route,M3.p37_47,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·47,A03,printed route,M3.k37_1,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·47,A03,printed route,M3.k37_101,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
-assumption,∗37·47,A03,printed route,M3.k37_111,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·47,A03,printed route,M3.k37_45,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·47,A03,printed route,M3.k37_47,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·47,A03,printed route,M3.p37_47,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·47,A07,printed route,M3.k37_1,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·47,A07,printed route,M3.k37_101,matrix or predicative function,in the statement,Explicitly printed primitive
-assumption,∗37·47,A07,printed route,M3.k37_111,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·47,A07,printed route,M3.k37_45,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·47,A07,printed route,M3.k37_47,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·47,A07,printed route,M3.p37_47,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·47,A08,printed route,M3.k37_1,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·47,A08,printed route,M3.k37_101,identity ∗13·01,in the statement,Explicitly printed definition
-assumption,∗37·47,A08,printed route,M3.k37_111,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·47,A08,printed route,M3.k37_45,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·47,A08,printed route,M3.k37_47,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·47,A08,printed route,M3.p37_47,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·47,A09,printed route,M3.k37_1,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·47,A09,printed route,M3.k37_101,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
-assumption,∗37·47,A09,printed route,M3.k37_111,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·47,A09,printed route,M3.k37_45,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·47,A09,printed route,M3.k37_47,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·47,A09,printed route,M3.p37_47,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·47,A10,printed route,M3.k37_1,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·47,A10,printed route,M3.k37_101,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
-assumption,∗37·47,A10,printed route,M3.k37_111,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·47,A10,printed route,M3.k37_45,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·47,A10,printed route,M3.k37_47,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·47,A10,printed route,M3.p37_47,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·47,A11,printed route,M3.k37_1,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·47,A11,printed route,M3.k37_101,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
-assumption,∗37·47,A11,printed route,M3.k37_111,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·47,A11,printed route,M3.k37_45,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·47,A11,printed route,M3.k37_47,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·47,A11,printed route,M3.p37_47,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·47,A12,printed route,M3.k37_1,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·47,A12,printed route,M3.k37_101,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
-assumption,∗37·47,A12,printed route,M3.k37_111,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·47,A12,printed route,M3.k37_45,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·47,A12,printed route,M3.k37_47,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·47,A12,printed route,M3.p37_47,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·47,A16,printed route,M3.k37_1,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·47,A16,printed route,M3.k37_101,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
-assumption,∗37·47,A16,printed route,M3.k37_111,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·47,A16,printed route,M3.k37_45,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·47,A16,printed route,M3.k37_47,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·47,A16,printed route,M3.p37_47,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·47,A17,printed route,M3.k37_1,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·47,A17,printed route,M3.k37_101,scope of class symbols likewise,in the statement,Explicitly stated convention
-assumption,∗37·47,A17,printed route,M3.k37_111,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·47,A17,printed route,M3.k37_45,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·47,A17,printed route,M3.k37_47,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·47,A17,printed route,M3.p37_47,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·47,A18,printed route,M3.k37_1,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·47,A18,printed route,M3.k37_101,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
-assumption,∗37·47,A18,printed route,M3.k37_111,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·47,A18,printed route,M3.k37_45,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·47,A18,printed route,M3.k37_47,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·47,A18,printed route,M3.p37_47,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·47,A23,printed route,M3.k37_1,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A23,printed route,M3.k37_101,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
-assumption,∗37·47,A23,printed route,M3.k37_111,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A23,printed route,M3.k37_45,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A23,printed route,M3.k37_47,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A23,printed route,M3.p37_47,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A24,printed route,M3.k37_1,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A24,printed route,M3.k37_101,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
-assumption,∗37·47,A24,printed route,M3.k37_111,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A24,printed route,M3.k37_45,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A24,printed route,M3.k37_47,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A24,printed route,M3.p37_47,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A25,printed route,M3.k37_1,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A25,printed route,M3.k37_101,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
-assumption,∗37·47,A25,printed route,M3.k37_111,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A25,printed route,M3.k37_45,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A25,printed route,M3.k37_47,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A25,printed route,M3.p37_47,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A26,printed route,M3.k37_1,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A26,printed route,M3.k37_101,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
-assumption,∗37·47,A26,printed route,M3.k37_111,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A26,printed route,M3.k37_45,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A26,printed route,M3.k37_47,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A26,printed route,M3.p37_47,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·47,A28,printed route,M3.k37_1,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·47,A28,printed route,M3.k37_101,hereditary predicativity,in the statement,Experimental extension
-assumption,∗37·47,A28,printed route,M3.k37_111,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·47,A28,printed route,M3.k37_45,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·47,A28,printed route,M3.k37_47,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·47,A28,printed route,M3.p37_47,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·47,A36,printed route,M3.k37_1,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·47,A36,printed route,M3.k37_101,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
-assumption,∗37·47,A36,printed route,M3.k37_111,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·47,A36,printed route,M3.k37_45,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·47,A36,printed route,M3.k37_47,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·47,A36,printed route,M3.p37_47,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·5,A01,printed route,M3.k37_1,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·5,A01,printed route,M3.k37_101,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
-assumption,∗37·5,A01,printed route,M3.k37_111,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
-assumption,∗37·5,A01,printed route,M3.k37_12,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·5,A01,printed route,M3.k37_13r,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·5,A01,printed route,M3.k37_5,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·5,A01,printed route,M3.p37_5,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗37·5,A03,printed route,M3.k37_1,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·5,A03,printed route,M3.k37_101,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
-assumption,∗37·5,A03,printed route,M3.k37_111,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
-assumption,∗37·5,A03,printed route,M3.k37_12,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·5,A03,printed route,M3.k37_13r,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·5,A03,printed route,M3.k37_5,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·5,A03,printed route,M3.p37_5,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗37·5,A07,printed route,M3.k37_1,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·5,A07,printed route,M3.k37_101,matrix or predicative function,in the statement,Explicitly printed primitive
-assumption,∗37·5,A07,printed route,M3.k37_111,matrix or predicative function,in the statement,Explicitly printed primitive
-assumption,∗37·5,A07,printed route,M3.k37_12,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·5,A07,printed route,M3.k37_13r,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·5,A07,printed route,M3.k37_5,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·5,A07,printed route,M3.p37_5,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗37·5,A08,printed route,M3.k37_1,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·5,A08,printed route,M3.k37_101,identity ∗13·01,in the statement,Explicitly printed definition
-assumption,∗37·5,A08,printed route,M3.k37_111,identity ∗13·01,in the statement,Explicitly printed definition
-assumption,∗37·5,A08,printed route,M3.k37_12,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·5,A08,printed route,M3.k37_13r,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·5,A08,printed route,M3.k37_5,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·5,A08,printed route,M3.p37_5,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗37·5,A09,printed route,M3.k37_1,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·5,A09,printed route,M3.k37_101,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
-assumption,∗37·5,A09,printed route,M3.k37_111,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
-assumption,∗37·5,A09,printed route,M3.k37_12,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·5,A09,printed route,M3.k37_13r,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·5,A09,printed route,M3.k37_5,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·5,A09,printed route,M3.p37_5,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
 assumption,∗37·5,A10,printed route,M3.k37_1,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·5,A10,printed route,M3.k37_101,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
-assumption,∗37·5,A10,printed route,M3.k37_111,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
-assumption,∗37·5,A10,printed route,M3.k37_12,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·5,A10,printed route,M3.k37_13r,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·5,A10,printed route,M3.k37_5,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·5,A10,printed route,M3.p37_5,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗37·5,A11,printed route,M3.k37_1,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·5,A11,printed route,M3.k37_101,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
-assumption,∗37·5,A11,printed route,M3.k37_111,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
-assumption,∗37·5,A11,printed route,M3.k37_12,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·5,A11,printed route,M3.k37_13r,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·5,A11,printed route,M3.k37_5,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·5,A11,printed route,M3.p37_5,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗37·5,A12,printed route,M3.k37_1,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·5,A12,printed route,M3.k37_101,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
-assumption,∗37·5,A12,printed route,M3.k37_111,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
-assumption,∗37·5,A12,printed route,M3.k37_12,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·5,A12,printed route,M3.k37_13r,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·5,A12,printed route,M3.k37_5,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·5,A12,printed route,M3.p37_5,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗37·5,A16,printed route,M3.k37_1,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·5,A16,printed route,M3.k37_101,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
-assumption,∗37·5,A16,printed route,M3.k37_111,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
-assumption,∗37·5,A16,printed route,M3.k37_12,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·5,A16,printed route,M3.k37_13r,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·5,A16,printed route,M3.k37_5,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·5,A16,printed route,M3.p37_5,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗37·5,A17,printed route,M3.k37_1,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·5,A17,printed route,M3.k37_101,scope of class symbols likewise,in the statement,Explicitly stated convention
-assumption,∗37·5,A17,printed route,M3.k37_111,scope of class symbols likewise,in the statement,Explicitly stated convention
-assumption,∗37·5,A17,printed route,M3.k37_12,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·5,A17,printed route,M3.k37_13r,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·5,A17,printed route,M3.k37_5,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·5,A17,printed route,M3.p37_5,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗37·5,A18,printed route,M3.k37_1,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·5,A18,printed route,M3.k37_101,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
-assumption,∗37·5,A18,printed route,M3.k37_111,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
-assumption,∗37·5,A18,printed route,M3.k37_12,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·5,A18,printed route,M3.k37_13r,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·5,A18,printed route,M3.k37_5,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·5,A18,printed route,M3.p37_5,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗37·5,A23,printed route,M3.k37_1,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A23,printed route,M3.k37_101,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
-assumption,∗37·5,A23,printed route,M3.k37_111,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
-assumption,∗37·5,A23,printed route,M3.k37_12,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A23,printed route,M3.k37_13r,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A23,printed route,M3.k37_5,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A23,printed route,M3.p37_5,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A24,printed route,M3.k37_1,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A24,printed route,M3.k37_101,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
-assumption,∗37·5,A24,printed route,M3.k37_111,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
-assumption,∗37·5,A24,printed route,M3.k37_12,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A24,printed route,M3.k37_13r,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A24,printed route,M3.k37_5,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A24,printed route,M3.p37_5,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A25,printed route,M3.k37_1,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A25,printed route,M3.k37_101,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
-assumption,∗37·5,A25,printed route,M3.k37_111,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
-assumption,∗37·5,A25,printed route,M3.k37_12,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A25,printed route,M3.k37_13r,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A25,printed route,M3.k37_5,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A25,printed route,M3.p37_5,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A26,printed route,M3.k37_1,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A26,printed route,M3.k37_101,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
-assumption,∗37·5,A26,printed route,M3.k37_111,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
-assumption,∗37·5,A26,printed route,M3.k37_12,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A26,printed route,M3.k37_13r,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A26,printed route,M3.k37_5,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A26,printed route,M3.p37_5,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗37·5,A28,printed route,M3.k37_1,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·5,A28,printed route,M3.k37_101,hereditary predicativity,in the statement,Experimental extension
-assumption,∗37·5,A28,printed route,M3.k37_111,hereditary predicativity,in the statement,Experimental extension
-assumption,∗37·5,A28,printed route,M3.k37_12,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·5,A28,printed route,M3.k37_13r,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·5,A28,printed route,M3.k37_5,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·5,A28,printed route,M3.p37_5,hereditary predicativity,in the statement,Experimental extension
 assumption,∗37·5,A36,printed route,M3.k37_1,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·5,A36,printed route,M3.k37_101,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
-assumption,∗37·5,A36,printed route,M3.k37_111,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
-assumption,∗37·5,A36,printed route,M3.k37_12,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·5,A36,printed route,M3.k37_13r,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·5,A36,printed route,M3.k37_5,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗37·5,A36,printed route,M3.p37_5,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
@@ -37087,7 +37019,6 @@ extension,∗37·111,A28,printed route,M3.k37_111,hereditary predicativity,in th
 extension,∗37·111,A28,printed route,M3.p37_111,hereditary predicativity,in the statement,ext
 extension,∗37·12,A28,printed route,M3.k37_1,hereditary predicativity,in the statement,ext
 extension,∗37·12,A28,printed route,M3.k37_101,hereditary predicativity,in the statement,ext
-extension,∗37·12,A28,printed route,M3.k37_111,hereditary predicativity,in the statement,ext
 extension,∗37·12,A28,printed route,M3.k37_12,hereditary predicativity,in the statement,ext
 extension,∗37·12,A28,printed route,M3.p37_12,hereditary predicativity,in the statement,ext
 extension,∗37·13,A28,printed route,M3.p37_13,hereditary predicativity,in the statement,ext
@@ -37252,14 +37183,11 @@ extension,∗37·461,A28,printed route,M3.p37_461,hereditary predicativity,in th
 extension,∗37·462,A28,printed route,M3.p37_462,hereditary predicativity,in the statement,ext
 extension,∗37·47,A28,printed route,M3.k37_1,hereditary predicativity,in the statement,ext
 extension,∗37·47,A28,printed route,M3.k37_101,hereditary predicativity,in the statement,ext
-extension,∗37·47,A28,printed route,M3.k37_111,hereditary predicativity,in the statement,ext
 extension,∗37·47,A28,printed route,M3.k37_45,hereditary predicativity,in the statement,ext
 extension,∗37·47,A28,printed route,M3.k37_47,hereditary predicativity,in the statement,ext
 extension,∗37·47,A28,printed route,M3.p37_47,hereditary predicativity,in the statement,ext
 extension,∗37·5,A28,printed route,M3.k37_1,hereditary predicativity,in the statement,ext
 extension,∗37·5,A28,printed route,M3.k37_101,hereditary predicativity,in the statement,ext
-extension,∗37·5,A28,printed route,M3.k37_111,hereditary predicativity,in the statement,ext
-extension,∗37·5,A28,printed route,M3.k37_12,hereditary predicativity,in the statement,ext
 extension,∗37·5,A28,printed route,M3.k37_13r,hereditary predicativity,in the statement,ext
 extension,∗37·5,A28,printed route,M3.k37_5,hereditary predicativity,in the statement,ext
 extension,∗37·5,A28,printed route,M3.p37_5,hereditary predicativity,in the statement,ext
@@ -75737,11 +75665,11 @@ lean,∗37·111,∗14·04,printed route,M3.k37_111,M3.elim,through unnumbered le
 lean,∗37·111,∗14·04,printed route,M3.p37_111,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·111,∗1·1,printed route,M3.k37_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·111,∗1·1,printed route,M3.k37_101,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·111,∗1·1,printed route,M3.k37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗37·111,∗1·1,printed route,M3.k37_111,M3.QTrace.mp,direct,one of 3 numbers for this result; rule of the calculus
 lean,∗37·111,∗1·1,printed route,M3.p37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·111,∗1·11,printed route,M3.k37_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·111,∗1·11,printed route,M3.k37_101,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·111,∗1·11,printed route,M3.k37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗37·111,∗1·11,printed route,M3.k37_111,M3.QTrace.mp,direct,one of 3 numbers for this result; rule of the calculus
 lean,∗37·111,∗1·11,printed route,M3.p37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·111,∗1·2,printed route,M3.k37_1,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·111,∗1·2,printed route,M3.k37_101,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
@@ -75833,15 +75761,15 @@ lean,∗37·111,∗21·4,printed route,M3.k37_101,M3.up3,through unnumbered lemm
 lean,∗37·111,∗21·4,printed route,M3.k37_111,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·111,∗21·4,printed route,M3.p37_111,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·111,∗37·02,printed route,M3.k37_101,M3.reF_at,direct,definition
-lean,∗37·111,∗37·02,printed route,M3.k37_111,M3.reF_at,through unnumbered lemmas,definition
-lean,∗37·111,∗37·02,printed route,M3.p37_111,M3.reF_at,through unnumbered lemmas,definition
+lean,∗37·111,∗37·11,printed route,M3.k37_111,M3.k37_11,direct,
+lean,∗37·111,∗37·11,printed route,M3.p37_111,M3.k37_11,through unnumbered lemmas,
 lean,∗37·111,∗9·1,printed route,M3.k37_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·111,∗9·1,printed route,M3.k37_101,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·111,∗9·1,printed route,M3.k37_111,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·111,∗9·1,printed route,M3.p37_111,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·111,∗9·12,printed route,M3.k37_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·111,∗9·12,printed route,M3.k37_101,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·111,∗9·12,printed route,M3.k37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗37·111,∗9·12,printed route,M3.k37_111,M3.QTrace.mp,direct,one of 3 numbers for this result; rule of the calculus
 lean,∗37·111,∗9·12,printed route,M3.p37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·111,∗9·13,printed route,M3.k37_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·111,∗9·13,printed route,M3.k37_101,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
@@ -75849,193 +75777,156 @@ lean,∗37·111,∗9·13,printed route,M3.k37_111,M3.QTrace.gen,through unnumber
 lean,∗37·111,∗9·13,printed route,M3.p37_111,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗10·01,printed route,M3.k37_1,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·12,∗10·01,printed route,M3.k37_101,M3.QTrace.exDef,through unnumbered lemmas,definition
-lean,∗37·12,∗10·01,printed route,M3.k37_111,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·12,∗10·01,printed route,M3.k37_12,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·12,∗10·01,printed route,M3.p37_12,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·12,∗10·1,printed route,M3.k37_1,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗10·1,printed route,M3.k37_101,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
-lean,∗37·12,∗10·1,printed route,M3.k37_111,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗10·1,printed route,M3.k37_12,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗10·1,printed route,M3.p37_12,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗10·11,printed route,M3.k37_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗10·11,printed route,M3.k37_101,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·12,∗10·11,printed route,M3.k37_111,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗10·11,printed route,M3.k37_12,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗10·11,printed route,M3.p37_12,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗10·12,printed route,M3.k37_1,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗10·12,printed route,M3.k37_101,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
-lean,∗37·12,∗10·12,printed route,M3.k37_111,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗10·12,printed route,M3.k37_12,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗10·12,printed route,M3.p37_12,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗10·24,printed route,M3.k37_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗10·24,printed route,M3.k37_101,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·12,∗10·24,printed route,M3.k37_111,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗10·24,printed route,M3.k37_12,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗10·24,printed route,M3.p37_12,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗13·01,printed route,M3.k37_1,M3.identT,through unnumbered lemmas,definition
 lean,∗37·12,∗13·01,printed route,M3.k37_101,M3.identT,through unnumbered lemmas,definition
-lean,∗37·12,∗13·01,printed route,M3.k37_111,M3.identT,through unnumbered lemmas,definition
 lean,∗37·12,∗13·01,printed route,M3.k37_12,M3.identT,through unnumbered lemmas,definition
 lean,∗37·12,∗13·01,printed route,M3.p37_12,M3.identT,through unnumbered lemmas,definition
 lean,∗37·12,∗14·01,printed route,M3.k37_1,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·01,printed route,M3.k37_101,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·12,∗14·01,printed route,M3.k37_111,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·01,printed route,M3.k37_12,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·01,printed route,M3.p37_12,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·02,printed route,M3.k37_1,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·02,printed route,M3.k37_101,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·12,∗14·02,printed route,M3.k37_111,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·02,printed route,M3.k37_12,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·02,printed route,M3.p37_12,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·03,printed route,M3.k37_1,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·03,printed route,M3.k37_101,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·12,∗14·03,printed route,M3.k37_111,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·03,printed route,M3.k37_12,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·03,printed route,M3.p37_12,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·04,printed route,M3.k37_1,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·04,printed route,M3.k37_101,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·12,∗14·04,printed route,M3.k37_111,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·04,printed route,M3.k37_12,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗14·04,printed route,M3.p37_12,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗1·1,printed route,M3.k37_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·12,∗1·1,printed route,M3.k37_101,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·12,∗1·1,printed route,M3.k37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·12,∗1·1,printed route,M3.k37_12,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·12,∗1·1,printed route,M3.p37_12,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·12,∗1·11,printed route,M3.k37_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·12,∗1·11,printed route,M3.k37_101,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·12,∗1·11,printed route,M3.k37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·12,∗1·11,printed route,M3.k37_12,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·12,∗1·11,printed route,M3.p37_12,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·12,∗1·2,printed route,M3.k37_1,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·2,printed route,M3.k37_101,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
-lean,∗37·12,∗1·2,printed route,M3.k37_111,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·2,printed route,M3.k37_12,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·2,printed route,M3.p37_12,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·3,printed route,M3.k37_1,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·3,printed route,M3.k37_101,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
-lean,∗37·12,∗1·3,printed route,M3.k37_111,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·3,printed route,M3.k37_12,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·3,printed route,M3.p37_12,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·4,printed route,M3.k37_1,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·4,printed route,M3.k37_101,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
-lean,∗37·12,∗1·4,printed route,M3.k37_111,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·4,printed route,M3.k37_12,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·4,printed route,M3.p37_12,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·5,printed route,M3.k37_1,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·5,printed route,M3.k37_101,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
-lean,∗37·12,∗1·5,printed route,M3.k37_111,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·5,printed route,M3.k37_12,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·5,printed route,M3.p37_12,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·6,printed route,M3.k37_1,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·6,printed route,M3.k37_101,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
-lean,∗37·12,∗1·6,printed route,M3.k37_111,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·6,printed route,M3.k37_12,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗1·6,printed route,M3.p37_12,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·12,∗20·01,printed route,M3.k37_1,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗20·01,printed route,M3.k37_101,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·12,∗20·01,printed route,M3.k37_111,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗20·01,printed route,M3.k37_12,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗20·01,printed route,M3.p37_12,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗20·08,printed route,M3.k37_1,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗20·08,printed route,M3.k37_101,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·12,∗20·08,printed route,M3.k37_111,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗20·08,printed route,M3.k37_12,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗20·08,printed route,M3.p37_12,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗20·081,printed route,M3.k37_1,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗20·081,printed route,M3.k37_101,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·12,∗20·081,printed route,M3.k37_111,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗20·081,printed route,M3.k37_12,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗20·081,printed route,M3.p37_12,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗20·1,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·1,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·12,∗20·1,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·1,printed route,M3.k37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·1,printed route,M3.p37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·11,printed route,M3.k37_101,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
-lean,∗37·12,∗20·11,printed route,M3.k37_111,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·12,∗20·11,printed route,M3.k37_12,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·12,∗20·11,printed route,M3.p37_12,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·12,∗20·12,printed route,M3.k37_101,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
-lean,∗37·12,∗20·12,printed route,M3.k37_111,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·12,∗20·12,printed route,M3.k37_12,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·12,∗20·12,printed route,M3.p37_12,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·12,∗20·13,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·13,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·12,∗20·13,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·13,printed route,M3.k37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·13,printed route,M3.p37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·14,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·14,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·12,∗20·14,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·14,printed route,M3.k37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·14,printed route,M3.p37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·3,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·3,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·12,∗20·3,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·3,printed route,M3.k37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·3,printed route,M3.p37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗20·4,printed route,M3.k37_1,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·12,∗20·4,printed route,M3.k37_101,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
-lean,∗37·12,∗20·4,printed route,M3.k37_111,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·12,∗20·4,printed route,M3.k37_12,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·12,∗20·4,printed route,M3.p37_12,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·12,∗21·01,printed route,M3.k37_1,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗21·01,printed route,M3.k37_101,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·12,∗21·01,printed route,M3.k37_111,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗21·01,printed route,M3.k37_12,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗21·01,printed route,M3.p37_12,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗21·08,printed route,M3.k37_1,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗21·08,printed route,M3.k37_101,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·12,∗21·08,printed route,M3.k37_111,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗21·08,printed route,M3.k37_12,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗21·08,printed route,M3.p37_12,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗21·081,printed route,M3.k37_1,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗21·081,printed route,M3.k37_101,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·12,∗21·081,printed route,M3.k37_111,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗21·081,printed route,M3.k37_12,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗21·081,printed route,M3.p37_12,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·12,∗21·082,printed route,M3.k37_1,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗21·082,printed route,M3.k37_101,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·12,∗21·082,printed route,M3.k37_111,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗21·082,printed route,M3.k37_12,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗21·082,printed route,M3.p37_12,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗21·083,printed route,M3.k37_1,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗21·083,printed route,M3.k37_101,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·12,∗21·083,printed route,M3.k37_111,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗21·083,printed route,M3.k37_12,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗21·083,printed route,M3.p37_12,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·12,∗21·1,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗21·1,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·12,∗21·1,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗21·1,printed route,M3.k37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗21·1,printed route,M3.p37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·12,∗21·11,printed route,M3.k37_101,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
-lean,∗37·12,∗21·11,printed route,M3.k37_111,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·12,∗21·11,printed route,M3.k37_12,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·12,∗21·11,printed route,M3.p37_12,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·12,∗21·4,printed route,M3.k37_1,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·12,∗21·4,printed route,M3.k37_101,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
-lean,∗37·12,∗21·4,printed route,M3.k37_111,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·12,∗21·4,printed route,M3.k37_12,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·12,∗21·4,printed route,M3.p37_12,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·12,∗37·02,printed route,M3.k37_101,M3.reF_at,direct,definition
-lean,∗37·12,∗37·02,printed route,M3.k37_111,M3.reF_at,through unnumbered lemmas,definition
 lean,∗37·12,∗37·02,printed route,M3.k37_12,M3.reF_at,through unnumbered lemmas,definition
 lean,∗37·12,∗37·02,printed route,M3.p37_12,M3.reF_at,through unnumbered lemmas,definition
+lean,∗37·12,∗37·111,printed route,M3.k37_12,M3.k37_111,direct,
+lean,∗37·12,∗37·111,printed route,M3.p37_12,M3.k37_111,through unnumbered lemmas,
 lean,∗37·12,∗9·1,printed route,M3.k37_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗9·1,printed route,M3.k37_101,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·12,∗9·1,printed route,M3.k37_111,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗9·1,printed route,M3.k37_12,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗9·1,printed route,M3.p37_12,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗9·12,printed route,M3.k37_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·12,∗9·12,printed route,M3.k37_101,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·12,∗9·12,printed route,M3.k37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·12,∗9·12,printed route,M3.k37_12,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·12,∗9·12,printed route,M3.p37_12,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·12,∗9·13,printed route,M3.k37_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗9·13,printed route,M3.k37_101,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·12,∗9·13,printed route,M3.k37_111,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗9·13,printed route,M3.k37_12,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·12,∗9·13,printed route,M3.p37_12,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·13,∗10·01,printed route,M3.p37_13,M3.QTrace.exDef,through unnumbered lemmas,definition
@@ -81743,495 +81634,378 @@ lean,∗37·462,∗9·12,printed route,M3.p37_462,M3.QTrace.mp,direct,one of 3 n
 lean,∗37·462,∗9·13,printed route,M3.p37_462,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗10·01,printed route,M3.k37_1,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·47,∗10·01,printed route,M3.k37_101,M3.QTrace.exDef,through unnumbered lemmas,definition
-lean,∗37·47,∗10·01,printed route,M3.k37_111,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·47,∗10·01,printed route,M3.k37_45,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·47,∗10·01,printed route,M3.k37_47,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·47,∗10·01,printed route,M3.p37_47,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·47,∗10·1,printed route,M3.k37_1,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗10·1,printed route,M3.k37_101,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
-lean,∗37·47,∗10·1,printed route,M3.k37_111,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗10·1,printed route,M3.k37_45,M3.QTrace.inst,direct,rule of the calculus
 lean,∗37·47,∗10·1,printed route,M3.k37_47,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗10·1,printed route,M3.p37_47,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗10·11,printed route,M3.k37_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗10·11,printed route,M3.k37_101,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·47,∗10·11,printed route,M3.k37_111,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗10·11,printed route,M3.k37_45,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗10·11,printed route,M3.k37_47,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗10·11,printed route,M3.p37_47,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗10·12,printed route,M3.k37_1,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗10·12,printed route,M3.k37_101,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
-lean,∗37·47,∗10·12,printed route,M3.k37_111,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗10·12,printed route,M3.k37_45,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗10·12,printed route,M3.k37_47,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗10·12,printed route,M3.p37_47,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗10·24,printed route,M3.k37_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗10·24,printed route,M3.k37_101,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·47,∗10·24,printed route,M3.k37_111,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗10·24,printed route,M3.k37_45,M3.QTrace.exI,direct,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗10·24,printed route,M3.k37_47,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗10·24,printed route,M3.p37_47,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗13·01,printed route,M3.k37_1,M3.identT,through unnumbered lemmas,definition
 lean,∗37·47,∗13·01,printed route,M3.k37_101,M3.identT,through unnumbered lemmas,definition
-lean,∗37·47,∗13·01,printed route,M3.k37_111,M3.identT,through unnumbered lemmas,definition
 lean,∗37·47,∗13·01,printed route,M3.k37_45,M3.identT,through unnumbered lemmas,definition
 lean,∗37·47,∗13·01,printed route,M3.k37_47,M3.identT,through unnumbered lemmas,definition
 lean,∗37·47,∗13·01,printed route,M3.p37_47,M3.identT,through unnumbered lemmas,definition
 lean,∗37·47,∗14·01,printed route,M3.k37_1,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·01,printed route,M3.k37_101,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·47,∗14·01,printed route,M3.k37_111,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·01,printed route,M3.k37_45,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·01,printed route,M3.k37_47,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·01,printed route,M3.p37_47,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·02,printed route,M3.k37_1,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·02,printed route,M3.k37_101,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·47,∗14·02,printed route,M3.k37_111,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·02,printed route,M3.k37_45,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·02,printed route,M3.k37_47,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·02,printed route,M3.p37_47,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·03,printed route,M3.k37_1,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·03,printed route,M3.k37_101,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·47,∗14·03,printed route,M3.k37_111,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·03,printed route,M3.k37_45,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·03,printed route,M3.k37_47,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·03,printed route,M3.p37_47,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·04,printed route,M3.k37_1,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·04,printed route,M3.k37_101,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·47,∗14·04,printed route,M3.k37_111,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·04,printed route,M3.k37_45,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·04,printed route,M3.k37_47,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗14·04,printed route,M3.p37_47,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗1·1,printed route,M3.k37_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗1·1,printed route,M3.k37_101,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·47,∗1·1,printed route,M3.k37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗1·1,printed route,M3.k37_45,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗1·1,printed route,M3.k37_47,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗1·1,printed route,M3.p37_47,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗1·11,printed route,M3.k37_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗1·11,printed route,M3.k37_101,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·47,∗1·11,printed route,M3.k37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗1·11,printed route,M3.k37_45,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗1·11,printed route,M3.k37_47,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗1·11,printed route,M3.p37_47,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗1·2,printed route,M3.k37_1,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·2,printed route,M3.k37_101,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
-lean,∗37·47,∗1·2,printed route,M3.k37_111,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·2,printed route,M3.k37_45,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·2,printed route,M3.k37_47,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·2,printed route,M3.p37_47,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·3,printed route,M3.k37_1,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·3,printed route,M3.k37_101,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
-lean,∗37·47,∗1·3,printed route,M3.k37_111,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·3,printed route,M3.k37_45,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·3,printed route,M3.k37_47,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·3,printed route,M3.p37_47,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·4,printed route,M3.k37_1,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·4,printed route,M3.k37_101,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
-lean,∗37·47,∗1·4,printed route,M3.k37_111,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·4,printed route,M3.k37_45,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·4,printed route,M3.k37_47,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·4,printed route,M3.p37_47,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·5,printed route,M3.k37_1,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·5,printed route,M3.k37_101,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
-lean,∗37·47,∗1·5,printed route,M3.k37_111,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·5,printed route,M3.k37_45,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·5,printed route,M3.k37_47,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·5,printed route,M3.p37_47,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·6,printed route,M3.k37_1,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·6,printed route,M3.k37_101,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
-lean,∗37·47,∗1·6,printed route,M3.k37_111,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·6,printed route,M3.k37_45,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·6,printed route,M3.k37_47,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗1·6,printed route,M3.p37_47,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·47,∗20·01,printed route,M3.k37_1,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗20·01,printed route,M3.k37_101,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·47,∗20·01,printed route,M3.k37_111,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗20·01,printed route,M3.k37_45,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗20·01,printed route,M3.k37_47,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗20·01,printed route,M3.p37_47,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗20·08,printed route,M3.k37_1,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗20·08,printed route,M3.k37_101,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·47,∗20·08,printed route,M3.k37_111,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗20·08,printed route,M3.k37_45,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗20·08,printed route,M3.k37_47,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗20·08,printed route,M3.p37_47,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗20·081,printed route,M3.k37_1,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗20·081,printed route,M3.k37_101,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·47,∗20·081,printed route,M3.k37_111,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗20·081,printed route,M3.k37_45,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗20·081,printed route,M3.k37_47,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗20·081,printed route,M3.p37_47,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗20·1,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·1,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·47,∗20·1,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·1,printed route,M3.k37_45,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·1,printed route,M3.k37_47,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·1,printed route,M3.p37_47,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·11,printed route,M3.k37_101,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
-lean,∗37·47,∗20·11,printed route,M3.k37_111,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·47,∗20·11,printed route,M3.k37_47,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·47,∗20·11,printed route,M3.p37_47,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·47,∗20·12,printed route,M3.k37_101,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
-lean,∗37·47,∗20·12,printed route,M3.k37_111,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·47,∗20·12,printed route,M3.k37_47,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·47,∗20·12,printed route,M3.p37_47,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·47,∗20·13,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·13,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·47,∗20·13,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·13,printed route,M3.k37_45,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·13,printed route,M3.k37_47,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·13,printed route,M3.p37_47,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·14,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·14,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·47,∗20·14,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·14,printed route,M3.k37_45,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·14,printed route,M3.k37_47,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·14,printed route,M3.p37_47,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·3,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·3,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·47,∗20·3,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·3,printed route,M3.k37_45,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·3,printed route,M3.k37_47,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·3,printed route,M3.p37_47,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗20·4,printed route,M3.k37_1,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·47,∗20·4,printed route,M3.k37_101,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
-lean,∗37·47,∗20·4,printed route,M3.k37_111,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·47,∗20·4,printed route,M3.k37_45,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·47,∗20·4,printed route,M3.k37_47,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·47,∗20·4,printed route,M3.p37_47,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·47,∗21·01,printed route,M3.k37_1,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·01,printed route,M3.k37_101,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·47,∗21·01,printed route,M3.k37_111,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·01,printed route,M3.k37_45,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·01,printed route,M3.k37_47,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·01,printed route,M3.p37_47,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·08,printed route,M3.k37_1,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·08,printed route,M3.k37_101,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·47,∗21·08,printed route,M3.k37_111,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·08,printed route,M3.k37_45,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·08,printed route,M3.k37_47,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·08,printed route,M3.p37_47,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·081,printed route,M3.k37_1,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·081,printed route,M3.k37_101,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·47,∗21·081,printed route,M3.k37_111,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·081,printed route,M3.k37_45,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·081,printed route,M3.k37_47,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·081,printed route,M3.p37_47,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·47,∗21·082,printed route,M3.k37_1,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗21·082,printed route,M3.k37_101,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·47,∗21·082,printed route,M3.k37_111,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗21·082,printed route,M3.k37_45,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗21·082,printed route,M3.k37_47,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗21·082,printed route,M3.p37_47,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗21·083,printed route,M3.k37_1,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗21·083,printed route,M3.k37_101,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·47,∗21·083,printed route,M3.k37_111,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗21·083,printed route,M3.k37_45,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗21·083,printed route,M3.k37_47,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗21·083,printed route,M3.p37_47,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·47,∗21·1,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗21·1,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·47,∗21·1,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗21·1,printed route,M3.k37_45,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗21·1,printed route,M3.k37_47,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗21·1,printed route,M3.p37_47,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·47,∗21·11,printed route,M3.k37_101,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
-lean,∗37·47,∗21·11,printed route,M3.k37_111,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·47,∗21·11,printed route,M3.k37_47,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·47,∗21·11,printed route,M3.p37_47,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·47,∗21·4,printed route,M3.k37_1,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·47,∗21·4,printed route,M3.k37_101,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
-lean,∗37·47,∗21·4,printed route,M3.k37_111,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·47,∗21·4,printed route,M3.k37_45,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·47,∗21·4,printed route,M3.k37_47,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·47,∗21·4,printed route,M3.p37_47,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·47,∗37·02,printed route,M3.k37_101,M3.reF_at,direct,definition
-lean,∗37·47,∗37·02,printed route,M3.k37_111,M3.reF_at,through unnumbered lemmas,definition
-lean,∗37·47,∗37·02,printed route,M3.k37_47,M3.reF_at,through unnumbered lemmas,definition
-lean,∗37·47,∗37·02,printed route,M3.p37_47,M3.reF_at,through unnumbered lemmas,definition
+lean,∗37·47,∗37·111,printed route,M3.k37_47,M3.k37_111,direct,
+lean,∗37·47,∗37·111,printed route,M3.p37_47,M3.k37_111,through unnumbered lemmas,
 lean,∗37·47,∗9·1,printed route,M3.k37_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·1,printed route,M3.k37_101,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·47,∗9·1,printed route,M3.k37_111,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·1,printed route,M3.k37_45,M3.QTrace.exI,direct,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·1,printed route,M3.k37_47,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·1,printed route,M3.p37_47,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·12,printed route,M3.k37_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·12,printed route,M3.k37_101,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·47,∗9·12,printed route,M3.k37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·12,printed route,M3.k37_45,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·12,printed route,M3.k37_47,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·12,printed route,M3.p37_47,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·13,printed route,M3.k37_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·13,printed route,M3.k37_101,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·47,∗9·13,printed route,M3.k37_111,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·13,printed route,M3.k37_45,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·13,printed route,M3.k37_47,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·47,∗9·13,printed route,M3.p37_47,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗10·01,printed route,M3.k37_1,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·5,∗10·01,printed route,M3.k37_101,M3.QTrace.exDef,through unnumbered lemmas,definition
-lean,∗37·5,∗10·01,printed route,M3.k37_111,M3.QTrace.exDef,through unnumbered lemmas,definition
-lean,∗37·5,∗10·01,printed route,M3.k37_12,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·5,∗10·01,printed route,M3.k37_13r,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·5,∗10·01,printed route,M3.k37_5,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·5,∗10·01,printed route,M3.p37_5,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗37·5,∗10·1,printed route,M3.k37_1,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗10·1,printed route,M3.k37_101,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗10·1,printed route,M3.k37_111,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗10·1,printed route,M3.k37_12,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗10·1,printed route,M3.k37_13r,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗10·1,printed route,M3.k37_5,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗10·1,printed route,M3.p37_5,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗10·11,printed route,M3.k37_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗10·11,printed route,M3.k37_101,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·5,∗10·11,printed route,M3.k37_111,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·5,∗10·11,printed route,M3.k37_12,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗10·11,printed route,M3.k37_13r,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗10·11,printed route,M3.k37_5,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗10·11,printed route,M3.p37_5,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗10·12,printed route,M3.k37_1,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗10·12,printed route,M3.k37_101,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗10·12,printed route,M3.k37_111,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗10·12,printed route,M3.k37_12,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗10·12,printed route,M3.k37_13r,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗10·12,printed route,M3.k37_5,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗10·12,printed route,M3.p37_5,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗10·24,printed route,M3.k37_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗10·24,printed route,M3.k37_101,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·5,∗10·24,printed route,M3.k37_111,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·5,∗10·24,printed route,M3.k37_12,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗10·24,printed route,M3.k37_13r,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗10·24,printed route,M3.k37_5,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗10·24,printed route,M3.p37_5,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗13·01,printed route,M3.k37_1,M3.identT,through unnumbered lemmas,definition
 lean,∗37·5,∗13·01,printed route,M3.k37_101,M3.identT,through unnumbered lemmas,definition
-lean,∗37·5,∗13·01,printed route,M3.k37_111,M3.identT,through unnumbered lemmas,definition
-lean,∗37·5,∗13·01,printed route,M3.k37_12,M3.identT,through unnumbered lemmas,definition
 lean,∗37·5,∗13·01,printed route,M3.k37_13r,M3.identT,through unnumbered lemmas,definition
 lean,∗37·5,∗13·01,printed route,M3.k37_5,M3.identT,through unnumbered lemmas,definition
 lean,∗37·5,∗13·01,printed route,M3.p37_5,M3.identT,through unnumbered lemmas,definition
 lean,∗37·5,∗14·01,printed route,M3.k37_1,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·01,printed route,M3.k37_101,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗14·01,printed route,M3.k37_111,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗14·01,printed route,M3.k37_12,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·01,printed route,M3.k37_13r,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·01,printed route,M3.k37_5,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·01,printed route,M3.p37_5,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·02,printed route,M3.k37_1,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·02,printed route,M3.k37_101,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗14·02,printed route,M3.k37_111,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗14·02,printed route,M3.k37_12,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·02,printed route,M3.k37_13r,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·02,printed route,M3.k37_5,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·02,printed route,M3.p37_5,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·03,printed route,M3.k37_1,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·03,printed route,M3.k37_101,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗14·03,printed route,M3.k37_111,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗14·03,printed route,M3.k37_12,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·03,printed route,M3.k37_13r,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·03,printed route,M3.k37_5,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·03,printed route,M3.p37_5,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·04,printed route,M3.k37_1,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·04,printed route,M3.k37_101,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗14·04,printed route,M3.k37_111,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗14·04,printed route,M3.k37_12,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·04,printed route,M3.k37_13r,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·04,printed route,M3.k37_5,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗14·04,printed route,M3.p37_5,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗1·1,printed route,M3.k37_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗1·1,printed route,M3.k37_101,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·5,∗1·1,printed route,M3.k37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·5,∗1·1,printed route,M3.k37_12,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗1·1,printed route,M3.k37_13r,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗1·1,printed route,M3.k37_5,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗1·1,printed route,M3.p37_5,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗1·11,printed route,M3.k37_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗1·11,printed route,M3.k37_101,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·5,∗1·11,printed route,M3.k37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·5,∗1·11,printed route,M3.k37_12,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗1·11,printed route,M3.k37_13r,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗1·11,printed route,M3.k37_5,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗1·11,printed route,M3.p37_5,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗1·2,printed route,M3.k37_1,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·2,printed route,M3.k37_101,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗1·2,printed route,M3.k37_111,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗1·2,printed route,M3.k37_12,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·2,printed route,M3.k37_13r,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·2,printed route,M3.k37_5,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·2,printed route,M3.p37_5,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·3,printed route,M3.k37_1,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·3,printed route,M3.k37_101,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗1·3,printed route,M3.k37_111,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗1·3,printed route,M3.k37_12,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·3,printed route,M3.k37_13r,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·3,printed route,M3.k37_5,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·3,printed route,M3.p37_5,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·4,printed route,M3.k37_1,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·4,printed route,M3.k37_101,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗1·4,printed route,M3.k37_111,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗1·4,printed route,M3.k37_12,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·4,printed route,M3.k37_13r,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·4,printed route,M3.k37_5,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·4,printed route,M3.p37_5,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·5,printed route,M3.k37_1,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·5,printed route,M3.k37_101,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗1·5,printed route,M3.k37_111,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗1·5,printed route,M3.k37_12,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·5,printed route,M3.k37_13r,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·5,printed route,M3.k37_5,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·5,printed route,M3.p37_5,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·6,printed route,M3.k37_1,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·6,printed route,M3.k37_101,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗1·6,printed route,M3.k37_111,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
-lean,∗37·5,∗1·6,printed route,M3.k37_12,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·6,printed route,M3.k37_13r,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·6,printed route,M3.k37_5,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗1·6,printed route,M3.p37_5,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗37·5,∗20·01,printed route,M3.k37_1,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗20·01,printed route,M3.k37_101,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·5,∗20·01,printed route,M3.k37_111,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·5,∗20·01,printed route,M3.k37_12,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗20·01,printed route,M3.k37_13r,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗20·01,printed route,M3.k37_5,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗20·01,printed route,M3.p37_5,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗20·08,printed route,M3.k37_1,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗20·08,printed route,M3.k37_101,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗20·08,printed route,M3.k37_111,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗20·08,printed route,M3.k37_12,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗20·08,printed route,M3.k37_13r,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗20·08,printed route,M3.k37_5,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗20·08,printed route,M3.p37_5,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗20·081,printed route,M3.k37_1,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗20·081,printed route,M3.k37_101,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗20·081,printed route,M3.k37_111,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗20·081,printed route,M3.k37_12,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗20·081,printed route,M3.k37_13r,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗20·081,printed route,M3.k37_5,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗20·081,printed route,M3.p37_5,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗20·1,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·1,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·5,∗20·1,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·5,∗20·1,printed route,M3.k37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·1,printed route,M3.k37_13r,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·1,printed route,M3.k37_5,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·1,printed route,M3.p37_5,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·11,printed route,M3.k37_101,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
-lean,∗37·5,∗20·11,printed route,M3.k37_111,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
-lean,∗37·5,∗20·11,printed route,M3.k37_12,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·5,∗20·11,printed route,M3.k37_13r,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·5,∗20·11,printed route,M3.k37_5,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·5,∗20·11,printed route,M3.p37_5,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·5,∗20·12,printed route,M3.k37_101,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
-lean,∗37·5,∗20·12,printed route,M3.k37_111,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
-lean,∗37·5,∗20·12,printed route,M3.k37_12,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·5,∗20·12,printed route,M3.k37_13r,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·5,∗20·12,printed route,M3.k37_5,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·5,∗20·12,printed route,M3.p37_5,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·5,∗20·13,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·13,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·5,∗20·13,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·5,∗20·13,printed route,M3.k37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·13,printed route,M3.k37_13r,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·13,printed route,M3.k37_5,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·13,printed route,M3.p37_5,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·14,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·14,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·5,∗20·14,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·5,∗20·14,printed route,M3.k37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·14,printed route,M3.k37_13r,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·14,printed route,M3.k37_5,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·14,printed route,M3.p37_5,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·3,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·3,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·5,∗20·3,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·5,∗20·3,printed route,M3.k37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·3,printed route,M3.k37_13r,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·3,printed route,M3.k37_5,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·3,printed route,M3.p37_5,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗20·4,printed route,M3.k37_1,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·5,∗20·4,printed route,M3.k37_101,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
-lean,∗37·5,∗20·4,printed route,M3.k37_111,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
-lean,∗37·5,∗20·4,printed route,M3.k37_12,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·5,∗20·4,printed route,M3.k37_13r,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·5,∗20·4,printed route,M3.k37_5,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·5,∗20·4,printed route,M3.p37_5,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·5,∗21·01,printed route,M3.k37_1,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·01,printed route,M3.k37_101,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·5,∗21·01,printed route,M3.k37_111,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·5,∗21·01,printed route,M3.k37_12,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·01,printed route,M3.k37_13r,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·01,printed route,M3.k37_5,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·01,printed route,M3.p37_5,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·08,printed route,M3.k37_1,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·08,printed route,M3.k37_101,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·5,∗21·08,printed route,M3.k37_111,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·5,∗21·08,printed route,M3.k37_12,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·08,printed route,M3.k37_13r,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·08,printed route,M3.k37_5,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·08,printed route,M3.p37_5,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·081,printed route,M3.k37_1,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·081,printed route,M3.k37_101,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·5,∗21·081,printed route,M3.k37_111,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
-lean,∗37·5,∗21·081,printed route,M3.k37_12,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·081,printed route,M3.k37_13r,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·081,printed route,M3.k37_5,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·081,printed route,M3.p37_5,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗37·5,∗21·082,printed route,M3.k37_1,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗21·082,printed route,M3.k37_101,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗21·082,printed route,M3.k37_111,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗21·082,printed route,M3.k37_12,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗21·082,printed route,M3.k37_13r,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗21·082,printed route,M3.k37_5,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗21·082,printed route,M3.p37_5,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗21·083,printed route,M3.k37_1,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗21·083,printed route,M3.k37_101,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗21·083,printed route,M3.k37_111,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
-lean,∗37·5,∗21·083,printed route,M3.k37_12,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗21·083,printed route,M3.k37_13r,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗21·083,printed route,M3.k37_5,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗21·083,printed route,M3.p37_5,M3.cls2,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗37·5,∗21·1,printed route,M3.k37_1,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗21·1,printed route,M3.k37_101,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·5,∗21·1,printed route,M3.k37_111,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
-lean,∗37·5,∗21·1,printed route,M3.k37_12,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗21·1,printed route,M3.k37_13r,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗21·1,printed route,M3.k37_5,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗21·1,printed route,M3.p37_5,M3.p20_1,through unnumbered lemmas,one of 5 numbers for this result
 lean,∗37·5,∗21·11,printed route,M3.k37_101,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
-lean,∗37·5,∗21·11,printed route,M3.k37_111,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
-lean,∗37·5,∗21·11,printed route,M3.k37_12,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·5,∗21·11,printed route,M3.k37_13r,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·5,∗21·11,printed route,M3.k37_5,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·5,∗21·11,printed route,M3.p37_5,M3.p20_11,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗37·5,∗21·4,printed route,M3.k37_1,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·5,∗21·4,printed route,M3.k37_101,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
-lean,∗37·5,∗21·4,printed route,M3.k37_111,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
-lean,∗37·5,∗21·4,printed route,M3.k37_12,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·5,∗21·4,printed route,M3.k37_13r,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·5,∗21·4,printed route,M3.k37_5,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·5,∗21·4,printed route,M3.p37_5,M3.up3,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗37·5,∗37·02,printed route,M3.k37_101,M3.reF_at,direct,definition
-lean,∗37·5,∗37·02,printed route,M3.k37_111,M3.reF_at,through unnumbered lemmas,definition
-lean,∗37·5,∗37·02,printed route,M3.k37_12,M3.reF_at,through unnumbered lemmas,definition
-lean,∗37·5,∗37·02,printed route,M3.k37_5,M3.reF_at,through unnumbered lemmas,definition
-lean,∗37·5,∗37·02,printed route,M3.p37_5,M3.reF_at,through unnumbered lemmas,definition
+lean,∗37·5,∗37·12,printed route,M3.k37_5,M3.k37_12,direct,
+lean,∗37·5,∗37·12,printed route,M3.p37_5,M3.k37_12,through unnumbered lemmas,
 lean,∗37·5,∗9·1,printed route,M3.k37_1,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·1,printed route,M3.k37_101,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·5,∗9·1,printed route,M3.k37_111,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·5,∗9·1,printed route,M3.k37_12,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·1,printed route,M3.k37_13r,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·1,printed route,M3.k37_5,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·1,printed route,M3.p37_5,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·12,printed route,M3.k37_1,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·12,printed route,M3.k37_101,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·5,∗9·12,printed route,M3.k37_111,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
-lean,∗37·5,∗9·12,printed route,M3.k37_12,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·12,printed route,M3.k37_13r,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·12,printed route,M3.k37_5,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·12,printed route,M3.p37_5,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·13,printed route,M3.k37_1,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·13,printed route,M3.k37_101,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·5,∗9·13,printed route,M3.k37_111,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
-lean,∗37·5,∗9·13,printed route,M3.k37_12,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·13,printed route,M3.k37_13r,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·13,printed route,M3.k37_5,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗37·5,∗9·13,printed route,M3.p37_5,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
@@ -94247,10 +94021,10 @@ reading,∗37·103,∗10·11,star37,first half,ex_iff,tacit (T3),T3-09: α R_∈
 reading,∗37·103,∗10·281,star37,first half,ex_iff,tacit (T3),T3-09: α R_∈ β .≡. α = R“β | (∃β) . β ∈ κ . α R_∈ β .≡. (∃β) . β ∈ κ . α = R“β
 reading,∗37·105,∗10·11,star37,∗31·11 within ∗37·1,ex_iff,tacit (T3),T3-09: x R̆ y .≡. yRx | (∃y) . y ∈ β . x R̆ y .≡. (∃y) . y ∈ β . yRx
 reading,∗37·105,∗10·281,star37,∗31·11 within ∗37·1,ex_iff,tacit (T3),T3-09: x R̆ y .≡. yRx | (∃y) . y ∈ β . x R̆ y .≡. (∃y) . y ∈ β . yRx
-reading,∗37·106,∗10·11,star37,first line,ex_iff,tacit (T3),"T3-09: E! Rʻx .⊃: y = Rʻx .≡. xRy, in the form that the letters ask for | the same under (∃y)"
+reading,∗37·106,∗10·11,star37,first line,ex_iff,tacit (T3),"T3-09: E! Rʻx .⊃: y = Rʻx .≡. yRx, for y | the same under (∃y)"
 reading,∗37·106,∗10·11,star37,first line,genC,tacit (T3),"T3-02: the equivalence for y, below the hypothesis | the same with (y), below the hypothesis"
 reading,∗37·106,∗10·21,star37,first line,genC,tacit (T3),"T3-02: the equivalence for y, below the hypothesis | the same with (y), below the hypothesis"
-reading,∗37·106,∗10·281,star37,first line,ex_iff,tacit (T3),"T3-09: E! Rʻx .⊃: y = Rʻx .≡. xRy, in the form that the letters ask for | the same under (∃y)"
+reading,∗37·106,∗10·281,star37,first line,ex_iff,tacit (T3),"T3-09: E! Rʻx .⊃: y = Rʻx .≡. yRx, for y | the same under (∃y)"
 reading,∗37·11,∗10·11,star37,to ∗30·3,gen0,tacit (T3),T3-01: α R_∈ β .≡. α = R“β | the same with (α)
 reading,∗37·11,∗12·1,star37,,,"used, not cited","a change of scope, by ∗12·1: ∗30·3 has a letter for a term, and R“β, an abstract, stands for it"
 reading,∗37·12,∗10·11,star37,to ∗30·42,gen0,tacit (T3),T3-01: E! R_∈ʻβ | (β) . E! R_∈ʻβ
@@ -94258,8 +94032,10 @@ reading,∗37·12,∗10·11,star37,∗37·11 within ∗30·42,all_iff,tacit (T3)
 reading,∗37·12,∗10·271,star37,∗37·11 within ∗30·42,all_iff,tacit (T3),T3-07: R_∈ʻβ = Qʻβ .≡. R“β = Qʻβ | (β) . R_∈ʻβ = Qʻβ .≡. (β) . R“β = Qʻβ
 reading,∗37·12,∗20·57,star37,,,"used, not cited","∗20·59 and ∗20·57: ∗37·11 has the description first, and has to be turned round before R“β can be put for R_∈ʻβ"
 reading,∗37·12,∗20·59,star37,,,"used, not cited","∗20·59 and ∗20·57: ∗37·11 has the description first, and has to be turned round before R“β can be put for R_∈ʻβ"
-reading,∗37·13,∗10·11,star37,last line,genC,tacit (T3),"T3-06: for each x, x ∈ P“β .≡. x ∈ Q“β, from the line before | the same with (x), below the hypothesis"
-reading,∗37·13,∗10·27,star37,last line,genC,tacit (T3),"T3-06: for each x, x ∈ P“β .≡. x ∈ Q“β, from the line before | the same with (x), below the hypothesis"
+reading,∗37·13,∗10·11,star37,last line,genC,tacit (T3),"T3-02: P = Q .⊃: x ∈ P“β .≡. x ∈ Q“β, for x | P = Q .⊃: x ∈ P“β .≡ₓ. x ∈ Q“β, the hypothesis being without x"
+reading,∗37·13,∗10·11,star37,second and third lines,Im_iffC,tacit (T3),"T3-06: xPy .≡. xQy :⊃: y ∈ β . xPy .≡. y ∈ β . xQy, for x and y; and what ∗10·281 gives for x | the same with (x, y), and with (x), on both sides of the ⊃, as the two lines are printed"
+reading,∗37·13,∗10·21,star37,last line,genC,tacit (T3),"T3-02: P = Q .⊃: x ∈ P“β .≡. x ∈ Q“β, for x | P = Q .⊃: x ∈ P“β .≡ₓ. x ∈ Q“β, the hypothesis being without x"
+reading,∗37·13,∗10·27,star37,second and third lines,Im_iffC,tacit (T3),"T3-06: xPy .≡. xQy :⊃: y ∈ β . xPy .≡. y ∈ β . xQy, for x and y; and what ∗10·281 gives for x | the same with (x, y), and with (x), on both sides of the ⊃, as the two lines are printed"
 reading,∗37·13,∗20·43,star37,from the last line to the equation,klAtC,"left out, as PM announce (T4)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗37·131,∗10·11,star37,last line,genC,tacit (T3),"T3-02: α P_∈ β .≡. α Q_∈ β, below the hypothesis | the same with (α, β), below the hypothesis"
 reading,∗37·131,∗10·21,star37,last line,genC,tacit (T3),"T3-02: α P_∈ β .≡. α Q_∈ β, below the hypothesis | the same with (α, β), below the hypothesis"
@@ -94419,8 +94195,8 @@ reading,∗37·351,∗20·57,star37,,,"used, not cited","∗20·59 and ∗20·57
 reading,∗37·351,∗20·59,star37,,,"used, not cited","∗20·59 and ∗20·57: ∗37·11 has the description first, and has to be turned round before the class can be put for it"
 reading,∗37·352,∗20·57,star37,,,"used, not cited","∗20·59 and ∗20·57: ∗37·11 has the description first, and has to be turned round before the class can be put for it"
 reading,∗37·352,∗20·59,star37,,,"used, not cited","∗20·59 and ∗20·57: ∗37·11 has the description first, and has to be turned round before the class can be put for it"
-reading,∗37·353,∗10·11,star37,the first three lines,genC,tacit (T3),"T3-06: what is had for z | the same with (z), below the hypothesis"
-reading,∗37·353,∗10·27,star37,the first three lines,genC,tacit (T3),"T3-06: what is had for z | the same with (z), below the hypothesis"
+reading,∗37·353,∗10·11,star37,the first three lines,genC,tacit (T3),"T3-06: for z, what one line has .⊃. what the next has: E! RʻSʻz .⊃. RʻSʻz = (R | S)ʻz, and so on | the same with (z) on both sides, below the hypothesis"
+reading,∗37·353,∗10·27,star37,the first three lines,genC,tacit (T3),"T3-06: for z, what one line has .⊃. what the next has: E! RʻSʻz .⊃. RʻSʻz = (R | S)ʻz, and so on | the same with (z) on both sides, below the hypothesis"
 reading,∗37·353,∗20·43,star37,∗37·33 is joined to the line before,eq1_43,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗37·354,∗20·57,star37,,,"used, not cited","∗37·11, to have Q_∈ʻα for Q“α, and with it ∗20·59 and ∗20·57: it has the description first, and has to be turned round before the class can be put for it"
 reading,∗37·354,∗20·59,star37,,,"used, not cited","∗37·11, to have Q_∈ʻα for Q“α, and with it ∗20·59 and ∗20·57: it has the description first, and has to be turned round before the class can be put for it"
@@ -94485,38 +94261,52 @@ reading,∗37·47,∗10·11,star37,first line,gen0,tacit (T3),T3-01: E! R_∈ʻ�
 reading,∗37·5,∗10·11,star37,at the end,genC,tacit (T3),"T3-02: P“ʻκ = Q“κ, below the hypothesis | the same with (κ), below the hypothesis"
 reading,∗37·5,∗10·21,star37,at the end,genC,tacit (T3),"T3-02: P“ʻκ = Q“κ, below the hypothesis | the same with (κ), below the hypothesis"
 reading,∗37·501,∗10·11,star37,at the end,subAt,tacit (T3),T3-01: y ∈ β ∩ ᗡʻR .⊃. y ∈ R̆“R“β | the same with (y)
-reading,∗37·501,∗10·11,star37,fourth line,genC,tacit (T3),"T3-06: xRy .⊃ₓ. xRy . x ∈ R“β, from the line before for each x | the same with (x), below the hypothesis"
-reading,∗37·501,∗10·27,star37,fourth line,genC,tacit (T3),"T3-06: xRy .⊃ₓ. xRy . x ∈ R“β, from the line before for each x | the same with (x), below the hypothesis"
+reading,∗37·501,∗10·11,star37,third line,genC,tacit (T3),"T3-06: xRy .⊃. x ∈ R“β :⊃: xRy .⊃. xRy . x ∈ R“β, for x | the same with (x) on both sides, below the hypothesis"
+reading,∗37·501,∗10·27,star37,third line,genC,tacit (T3),"T3-06: xRy .⊃. x ∈ R“β :⊃: xRy .⊃. xRy . x ∈ R“β, for x | the same with (x) on both sides, below the hypothesis"
 reading,∗37·502,∗10·11,star37,"at the end, as at ∗37·501",subAt,tacit (T3),T3-01: x ∈ α ∩ DʻR .⊃. x ∈ R“R̆“α | the same with (x)
-reading,∗37·502,∗10·11,star37,"fourth line, as at ∗37·501",genC,tacit (T3),"T3-06: xRy .⊃ᵧ. xRy . y ∈ R̆“α, from the line before for each y | the same with (y), below the hypothesis"
-reading,∗37·502,∗10·27,star37,"fourth line, as at ∗37·501",genC,tacit (T3),"T3-06: xRy .⊃ᵧ. xRy . y ∈ R̆“α, from the line before for each y | the same with (y), below the hypothesis"
+reading,∗37·502,∗10·11,star37,"third line, as at ∗37·501",genC,tacit (T3),"T3-06: xRy .⊃. y ∈ R̆“α :⊃: xRy .⊃. xRy . y ∈ R̆“α, for y | the same with (y) on both sides, below the hypothesis"
+reading,∗37·502,∗10·27,star37,"third line, as at ∗37·501",genC,tacit (T3),"T3-06: xRy .⊃. y ∈ R̆“α :⊃: xRy .⊃. xRy . y ∈ R̆“α, for y | the same with (y) on both sides, below the hypothesis"
 reading,∗37·51,∗20·57,star37,,,"used, not cited","∗20·57, ᗡʻR, at ∗22·621 standing for the letter of a class, with no identity of a description with a class cited; ∗22·44, to pass from β ⊂ R̆“R“β and R̆“R“β ⊂ ᗡʻR to β ⊂ ᗡʻR at (2)"
 reading,∗37·51,∗22·44,star37,,,"used, not cited","∗20·57, ᗡʻR, at ∗22·621 standing for the letter of a class, with no identity of a description with a class cited; ∗22·44, to pass from β ⊂ R̆“R“β and R̆“R“β ⊂ ᗡʻR to β ⊂ ᗡʻR at (2)"
 reading,∗37·52,∗20·57,star37,,,"used, not cited","∗20·57, DʻR, at ∗22·621 standing for the letter of a class, with no identity of a description with a class cited; ∗22·44, for (2), as at ∗37·51"
 reading,∗37·52,∗22·44,star37,,,"used, not cited","∗20·57, DʻR, at ∗22·621 standing for the letter of a class, with no identity of a description with a class cited; ∗22·44, for (2), as at ∗37·51"
-reading,∗37·6,∗10·11,star37,first line,all_iff,tacit (T3),"T3-07: the hypothesis as (∗37·05) has it, for y | the same with (y)"
-reading,∗37·6,∗10·11,star37,second line,genC,tacit (T3),"T3-06: E! Rʻy .⊃: x = Rʻy .≡. xRy | the same under (y), within the hypothesis"
-reading,∗37·6,∗10·27,star37,second line,genC,tacit (T3),"T3-06: E! Rʻy .⊃: x = Rʻy .≡. xRy | the same under (y), within the hypothesis"
-reading,∗37·6,∗10·271,star37,first line,all_iff,tacit (T3),"T3-07: the hypothesis as (∗37·05) has it, for y | the same with (y)"
+reading,∗37·6,∗10·1,star37,in Lean,EE_at,"in Lean only, not a step of PM","T3-03: E!! R“β, that is y ∈ β .⊃ᵧ. E! Rʻy | the case of y"
+reading,∗37·6,∗10·11,star37,in Lean,im_iffC,"in Lean only, not a step of PM","T3-02: E!! R“β .⊃: y ∈ β . x = Rʻy .≡. y ∈ β . xRy, for y | the same with (y), before ∗10·281"
+reading,∗37·6,∗10·11,star37,second line,im_iffC,tacit (T3),"T3-06: E! Rʻy .⊃: x = Rʻy .≡. xRy | the same under (y), within the hypothesis"
+reading,∗37·6,∗10·11,star37,third line,im_iffC,tacit (T3),"T3-06: E! Rʻy .⊃: x = Rʻy .≡. xRy, and what ∗5·32 makes of it with y ∈ β, for y | the same under (y), within the hypothesis"
+reading,∗37·6,∗10·21,star37,in Lean,im_iffC,"in Lean only, not a step of PM","T3-02: E!! R“β .⊃: y ∈ β . x = Rʻy .≡. y ∈ β . xRy, for y | the same with (y), before ∗10·281"
+reading,∗37·6,∗10·27,star37,second line,im_iffC,tacit (T3),"T3-06: E! Rʻy .⊃: x = Rʻy .≡. xRy | the same under (y), within the hypothesis"
+reading,∗37·6,∗10·27,star37,third line,im_iffC,tacit (T3),"T3-06: E! Rʻy .⊃: x = Rʻy .≡. xRy, and what ∗5·32 makes of it with y ∈ β, for y | the same under (y), within the hypothesis"
 reading,∗37·601,∗10·11,star37,lines of the second half,gen0,tacit (T3),"T3-01: what is had for y, and for x | the same with (y), with (x)"
 reading,∗37·601,∗20·43,star37,(1) and (2) are joined,eq1_43,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
-reading,∗37·61,∗10·11,star37,at the end,all_iffC,tacit (T3),"T3-07: y ∈ β .⊃: xRy .⊃ₓ. x ∈ α :≡: y ∈ β .⊃. Rʻy ∈ α | the same with (y) on both sides, below the hypothesis"
-reading,∗37·61,∗10·11,star37,line (2),genC,tacit (T3),"T3-06: E! Rʻy .⊃: Rʻy ∈ α .≡: xRy .⊃ₓ. x ∈ α | the same under (y), within the hypothesis"
-reading,∗37·61,∗10·27,star37,line (2),genC,tacit (T3),"T3-06: E! Rʻy .⊃: Rʻy ∈ α .≡: xRy .⊃ₓ. x ∈ α | the same under (y), within the hypothesis"
-reading,∗37·61,∗10·271,star37,at the end,all_iffC,tacit (T3),"T3-07: y ∈ β .⊃: xRy .⊃ₓ. x ∈ α :≡: y ∈ β .⊃. Rʻy ∈ α | the same with (y) on both sides, below the hypothesis"
-reading,∗37·63,∗10·11,star37,at the end,all_iffC,tacit (T3),"T3-07: y ∈ α .⊃: xRy .⊃ₓ. ψx :≡: y ∈ α .⊃. ψ(Rʻy) | the same with (y) on both sides, below the hypothesis"
-reading,∗37·63,∗10·11,star37,line (2),genC,tacit (T3),"T3-06: E! Rʻy .⊃: ψ(Rʻy) .≡: xRy .⊃ₓ. ψx | the same under (y), within the hypothesis"
-reading,∗37·63,∗10·27,star37,line (2),genC,tacit (T3),"T3-06: E! Rʻy .⊃: ψ(Rʻy) .≡: xRy .⊃ₓ. ψx | the same under (y), within the hypothesis"
-reading,∗37·63,∗10·271,star37,at the end,all_iffC,tacit (T3),"T3-07: y ∈ α .⊃: xRy .⊃ₓ. ψx :≡: y ∈ α .⊃. ψ(Rʻy) | the same with (y) on both sides, below the hypothesis"
+reading,∗37·61,∗10·1,star37,in Lean,EE_at all_at,"in Lean only, not a step of PM","T3-03: E!! R“β, that is y ∈ β .⊃ᵧ. E! Rʻy; the assertion of either side of (1) for every argument | the case of y, and of x"
+reading,∗37·61,∗10·11,star37,at the end,all_iffC,tacit (T3),"T3-07: y ∈ β .⊃: xRy .⊃ₓ. x ∈ α :≡: y ∈ β .⊃. Rʻy ∈ α, for y | the same with (y) on both sides, below the hypothesis"
+reading,∗37·61,∗10·11,star37,"at the end, before (y) is distributed",all_iffC,tacit (T3),"T3-06: y ∈ β .⊃: Rʻy ∈ α .≡: xRy .⊃ₓ. x ∈ α | y ∈ β .⊃. Rʻy ∈ α :≡: y ∈ β .⊃: xRy .⊃ₓ. x ∈ α, both under (y)"
+reading,∗37·61,∗10·11,star37,in Lean,genC all_iffC,"in Lean only, not a step of PM","T3-02: each half of (1), for y and x, below the side that it comes from; and (2) for y, below the hypothesis | the same with (x), with (y), below the same"
+reading,∗37·61,∗10·11,star37,line (2),all_iffC,tacit (T3),"T3-06: E! Rʻy .⊃: Rʻy ∈ α .≡: xRy .⊃ₓ. x ∈ α | the same under (y), within the hypothesis"
+reading,∗37·61,∗10·21,star37,in Lean,genC all_iffC,"in Lean only, not a step of PM","T3-02: each half of (1), for y and x, below the side that it comes from; and (2) for y, below the hypothesis | the same with (x), with (y), below the same"
+reading,∗37·61,∗10·27,star37,"at the end, before (y) is distributed",all_iffC,tacit (T3),"T3-06: y ∈ β .⊃: Rʻy ∈ α .≡: xRy .⊃ₓ. x ∈ α | y ∈ β .⊃. Rʻy ∈ α :≡: y ∈ β .⊃: xRy .⊃ₓ. x ∈ α, both under (y)"
+reading,∗37·61,∗10·27,star37,line (2),all_iffC,tacit (T3),"T3-06: E! Rʻy .⊃: Rʻy ∈ α .≡: xRy .⊃ₓ. x ∈ α | the same under (y), within the hypothesis"
+reading,∗37·61,∗10·271,star37,at the end,all_iffC,tacit (T3),"T3-07: y ∈ β .⊃: xRy .⊃ₓ. x ∈ α :≡: y ∈ β .⊃. Rʻy ∈ α, for y | the same with (y) on both sides, below the hypothesis"
+reading,∗37·63,∗10·1,star37,in Lean,EE_at all_at,"in Lean only, not a step of PM","T3-03: E!! R“α, that is y ∈ α .⊃ᵧ. E! Rʻy; the assertion of either side of (1) for every argument | the case of y, and of x"
+reading,∗37·63,∗10·11,star37,at the end,all_iffC,tacit (T3),"T3-07: y ∈ α .⊃: xRy .⊃ₓ. ψx :≡: y ∈ α .⊃. ψ(Rʻy), for y | the same with (y) on both sides, below the hypothesis"
+reading,∗37·63,∗10·11,star37,"at the end, before (y) is distributed",all_iffC,tacit (T3),"T3-06: y ∈ α .⊃: ψ(Rʻy) .≡: xRy .⊃ₓ. ψx | y ∈ α .⊃. ψ(Rʻy) :≡: y ∈ α .⊃: xRy .⊃ₓ. ψx, both under (y)"
+reading,∗37·63,∗10·11,star37,in Lean,genC all_iffC,"in Lean only, not a step of PM","T3-02: each half of (1), for y and x, below the side that it comes from; and (2) for y, below the hypothesis | the same with (x), with (y), below the same"
+reading,∗37·63,∗10·11,star37,line (2),all_iffC,tacit (T3),"T3-06: E! Rʻy .⊃: ψ(Rʻy) .≡: xRy .⊃ₓ. ψx | the same under (y), within the hypothesis"
+reading,∗37·63,∗10·21,star37,in Lean,genC all_iffC,"in Lean only, not a step of PM","T3-02: each half of (1), for y and x, below the side that it comes from; and (2) for y, below the hypothesis | the same with (x), with (y), below the same"
+reading,∗37·63,∗10·27,star37,"at the end, before (y) is distributed",all_iffC,tacit (T3),"T3-06: y ∈ α .⊃: ψ(Rʻy) .≡: xRy .⊃ₓ. ψx | y ∈ α .⊃. ψ(Rʻy) :≡: y ∈ α .⊃: xRy .⊃ₓ. ψx, both under (y)"
+reading,∗37·63,∗10·27,star37,line (2),all_iffC,tacit (T3),"T3-06: E! Rʻy .⊃: ψ(Rʻy) .≡: xRy .⊃ₓ. ψx | the same under (y), within the hypothesis"
+reading,∗37·63,∗10·271,star37,at the end,all_iffC,tacit (T3),"T3-07: y ∈ α .⊃: xRy .⊃ₓ. ψx :≡: y ∈ α .⊃. ψ(Rʻy), for y | the same with (y) on both sides, below the hypothesis"
 reading,∗37·64,∗10·1,star37,first line,QTrace.inst,tacit (T3),"T3-03: E!! R“α, that is y ∈ α .⊃ᵧ. E! Rʻy | the case of y"
 reading,∗37·64,∗10·11,star37,last line,ex_iffC,tacit (T3),T3-09: (∃y) . y ∈ α . xRy : ψx :≡. x ∈ R“α . ψx | the same under (∃x) on both sides
 reading,∗37·64,∗10·281,star37,last line,ex_iffC,tacit (T3),T3-09: (∃y) . y ∈ α . xRy : ψx :≡. x ∈ R“α . ψx | the same under (∃x) on both sides
 reading,∗37·65,∗10·1,star37,(1) in the fourth line,QTrace.inst,tacit (T3),"T3-03: (1), which has (y) | the case of y"
+reading,∗37·65,∗10·1,star37,last line,all_at,tacit (T3),"T3-03: α ⊂ R“β, in Hp, that is x ∈ α .⊃ₓ. x ∈ R“β | the case of x"
 reading,∗37·65,∗10·11,star37,at the end,genC,tacit (T3),"T3-02: x ∈ R“(R̆“α ∩ β) .≡. x ∈ α, below the hypothesis | the same with (x), below the hypothesis"
-reading,∗37·65,∗10·11,star37,last line,genC,tacit (T3),"T3-06: x ∈ α .⊃. x ∈ R“β, from Hp | the use of Hp for every x"
+reading,∗37·65,∗10·11,star37,line (1),EE_at,tacit (T3),"T3-06: E! Rʻy .⊃: zRy . xRy .⊃. z = x | the same under (y), within the hypothesis, where E! Rʻy stands below y ∈ β"
 reading,∗37·65,∗10·11,star37,second to seventh lines,ex_iff,tacit (T3),"T3-09: what each reference gives for y and z, or for y | the same under (∃y, z), or under (∃y), on both sides"
 reading,∗37·65,∗10·21,star37,at the end,genC,tacit (T3),"T3-02: x ∈ R“(R̆“α ∩ β) .≡. x ∈ α, below the hypothesis | the same with (x), below the hypothesis"
-reading,∗37·65,∗10·27,star37,last line,genC,tacit (T3),"T3-06: x ∈ α .⊃. x ∈ R“β, from Hp | the use of Hp for every x"
+reading,∗37·65,∗10·27,star37,line (1),EE_at,tacit (T3),"T3-06: E! Rʻy .⊃: zRy . xRy .⊃. z = x | the same under (y), within the hypothesis, where E! Rʻy stands below y ∈ β"
 reading,∗37·65,∗10·281,star37,second to seventh lines,ex_iff,tacit (T3),"T3-09: what each reference gives for y and z, or for y | the same under (∃y, z), or under (∃y), on both sides"
 reading,∗37·65,∗20·43,star37,"from the last line to the equation, with its sides turned",eq1_43,"left out, as PM announce (T4)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗37·65,∗22·33,star37,second line: from membership in the common part to the two memberships,cap65_ok,"left out, as PM announce (T4)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
@@ -94571,12 +94361,12 @@ reading,∗37·79,∗10·11,star37,to the hypothesis,gen0,tacit (T3),T3-01: E! R
 reading,∗37·791,∗10·11,star37,to the hypothesis,gen0,tacit (T3),T3-01: E! R⃖ʻx | (x) . E! R⃖ʻx
 reading,∗37·8,∗10·11,star37,first line,ex_iff,tacit (T3),T3-09: x(α↑β)y . ySz .≡. x ∈ α . y ∈ β . ySz | the same under (∃y) on both sides
 reading,∗37·8,∗10·281,star37,first line,ex_iff,tacit (T3),T3-09: x(α↑β)y . ySz .≡. x ∈ α . y ∈ β . ySz | the same under (∃y) on both sides
-reading,∗37·8,∗11·11,star37,"from the last line, for x and z, to the equation",eqAt,"left out, as PM announce (T4)","p. 272: p. 272, before ∗34·3: ""We shall in future omit these steps, and write '⊃⊢. Prop' after we have established xRy .≡. xSy or Hp .⊃: xRy .≡. xSy"" | scope: from ∗34·3 on (standard §4.8 (2), provisional); this use has not been reviewed by Codex | evidence: {""last_line"": ""x{(ûv̂(u∈α.v∈β))|S}z.≡.x{ûv̂(u∈α.v∈ŵ((∃y).y∈β.wS̆y))}z"", ""proposition"": ""(ûv̂(u∈α.v∈β))|S=ûv̂(u∈α.v∈ŵ((∃y).y∈β.wS̆y))"", ""ending_checked"": ""yes"", ""ending_form"": ""normalized"", ""ending_obligations"": ""none"", ""ending_as_printed"": ""first line: \""⊢ : x{(α↑β) | S}z .≡. (∃y) . x ∈ α . y ∈ β . ySz .\"" Last line: \""≡. x(α↑S̆“β)z :⊃⊢. Prop\"" Proposition: \""⊢ . (α↑β) | S = α↑S̆“β\"""", ""lemma"": ""eqAt""}"
-reading,∗37·8,∗21·43,star37,"from the last line, for x and z, to the equation",eqAt,"left out, as PM announce (T4)","p. 272: p. 272, before ∗34·3: ""We shall in future omit these steps, and write '⊃⊢. Prop' after we have established xRy .≡. xSy or Hp .⊃: xRy .≡. xSy"" | scope: from ∗34·3 on (standard §4.8 (2), provisional); this use has not been reviewed by Codex | evidence: {""last_line"": ""x{(ûv̂(u∈α.v∈β))|S}z.≡.x{ûv̂(u∈α.v∈ŵ((∃y).y∈β.wS̆y))}z"", ""proposition"": ""(ûv̂(u∈α.v∈β))|S=ûv̂(u∈α.v∈ŵ((∃y).y∈β.wS̆y))"", ""ending_checked"": ""yes"", ""ending_form"": ""normalized"", ""ending_obligations"": ""none"", ""ending_as_printed"": ""first line: \""⊢ : x{(α↑β) | S}z .≡. (∃y) . x ∈ α . y ∈ β . ySz .\"" Last line: \""≡. x(α↑S̆“β)z :⊃⊢. Prop\"" Proposition: \""⊢ . (α↑β) | S = α↑S̆“β\"""", ""lemma"": ""eqAt""}"
+reading,∗37·8,∗11·11,star37,"from the last line, for x and z, to the equation",eqAt,"left out, as PM announce (T4)","p. 272: p. 272, before ∗34·3: ""We shall in future omit these steps, and write '⊃⊢. Prop' after we have established xRy .≡. xSy or Hp .⊃: xRy .≡. xSy"" | scope: from ∗34·3 on (standard §4.8 (2), provisional); Codex accepted this use (review of 4304d724, §4, 30 December 2026) | evidence: {""last_line"": ""x{(ûv̂(u∈α.v∈β))|S}z.≡.x{ûv̂(u∈α.v∈ŵ((∃y).y∈β.wS̆y))}z"", ""proposition"": ""(ûv̂(u∈α.v∈β))|S=ûv̂(u∈α.v∈ŵ((∃y).y∈β.wS̆y))"", ""ending_checked"": ""yes"", ""ending_form"": ""normalized"", ""ending_obligations"": ""none"", ""ending_as_printed"": ""first line: \""⊢ : x{(α↑β) | S}z .≡. (∃y) . x ∈ α . y ∈ β . ySz .\"" Last line: \""≡. x(α↑S̆“β)z :⊃⊢. Prop\"" Proposition: \""⊢ . (α↑β) | S = α↑S̆“β\"""", ""lemma"": ""eqAt""}"
+reading,∗37·8,∗21·43,star37,"from the last line, for x and z, to the equation",eqAt,"left out, as PM announce (T4)","p. 272: p. 272, before ∗34·3: ""We shall in future omit these steps, and write '⊃⊢. Prop' after we have established xRy .≡. xSy or Hp .⊃: xRy .≡. xSy"" | scope: from ∗34·3 on (standard §4.8 (2), provisional); Codex accepted this use (review of 4304d724, §4, 30 December 2026) | evidence: {""last_line"": ""x{(ûv̂(u∈α.v∈β))|S}z.≡.x{ûv̂(u∈α.v∈ŵ((∃y).y∈β.wS̆y))}z"", ""proposition"": ""(ûv̂(u∈α.v∈β))|S=ûv̂(u∈α.v∈ŵ((∃y).y∈β.wS̆y))"", ""ending_checked"": ""yes"", ""ending_form"": ""normalized"", ""ending_obligations"": ""none"", ""ending_as_printed"": ""first line: \""⊢ : x{(α↑β) | S}z .≡. (∃y) . x ∈ α . y ∈ β . ySz .\"" Last line: \""≡. x(α↑S̆“β)z :⊃⊢. Prop\"" Proposition: \""⊢ . (α↑β) | S = α↑S̆“β\"""", ""lemma"": ""eqAt""}"
 reading,∗37·81,∗10·11,star37,"first line, as at ∗37·8",ex_iff,tacit (T3),T3-09: xRy . y(α↑β)z .≡. xRy . y ∈ α . z ∈ β | the same under (∃y) on both sides
 reading,∗37·81,∗10·281,star37,"first line, as at ∗37·8",ex_iff,tacit (T3),T3-09: xRy . y(α↑β)z .≡. xRy . y ∈ α . z ∈ β | the same under (∃y) on both sides
-reading,∗37·81,∗11·11,star37,"from the last line, for x and z, to the equation, as at ∗37·8",eqAt,"left out, as PM announce (T4)","p. 272: p. 272, before ∗34·3: ""We shall in future omit these steps, and write '⊃⊢. Prop' after we have established xRy .≡. xSy or Hp .⊃: xRy .≡. xSy"" | scope: from ∗34·3 on (standard §4.8 (2), provisional); this use has not been reviewed by Codex | evidence: {""last_line"": ""x{R|(ûv̂(u∈α.v∈β))}z.≡.x{ûv̂(u∈ŵ((∃y).y∈α.wRy).v∈β)}z"", ""proposition"": ""R|(ûv̂(u∈α.v∈β))=ûv̂(u∈ŵ((∃y).y∈α.wRy).v∈β)"", ""ending_checked"": ""yes"", ""ending_form"": ""normalized"", ""ending_obligations"": ""none"", ""ending_as_printed"": ""no line is printed at this number, only \""Proof as in ∗37·8\"", whose first and last lines are \""⊢ : x{(α↑β) | S}z .≡. (∃y) . x ∈ α . y ∈ β . ySz .\"" and \""≡. x(α↑S̆“β)z :⊃⊢. Prop\""; turned by us to this proposition: \""x{R | (α↑β)}z .≡. x{(R“α)↑β}z\"" Proposition: \""⊢ . R | (α↑β) = (R“α)↑β\"""", ""lemma"": ""eqAt""}"
-reading,∗37·81,∗21·43,star37,"from the last line, for x and z, to the equation, as at ∗37·8",eqAt,"left out, as PM announce (T4)","p. 272: p. 272, before ∗34·3: ""We shall in future omit these steps, and write '⊃⊢. Prop' after we have established xRy .≡. xSy or Hp .⊃: xRy .≡. xSy"" | scope: from ∗34·3 on (standard §4.8 (2), provisional); this use has not been reviewed by Codex | evidence: {""last_line"": ""x{R|(ûv̂(u∈α.v∈β))}z.≡.x{ûv̂(u∈ŵ((∃y).y∈α.wRy).v∈β)}z"", ""proposition"": ""R|(ûv̂(u∈α.v∈β))=ûv̂(u∈ŵ((∃y).y∈α.wRy).v∈β)"", ""ending_checked"": ""yes"", ""ending_form"": ""normalized"", ""ending_obligations"": ""none"", ""ending_as_printed"": ""no line is printed at this number, only \""Proof as in ∗37·8\"", whose first and last lines are \""⊢ : x{(α↑β) | S}z .≡. (∃y) . x ∈ α . y ∈ β . ySz .\"" and \""≡. x(α↑S̆“β)z :⊃⊢. Prop\""; turned by us to this proposition: \""x{R | (α↑β)}z .≡. x{(R“α)↑β}z\"" Proposition: \""⊢ . R | (α↑β) = (R“α)↑β\"""", ""lemma"": ""eqAt""}"
+reading,∗37·81,∗11·11,star37,"from the last line, for x and z, to the equation, as at ∗37·8",eqAt,"left out, as PM announce (T4)","p. 272: p. 272, before ∗34·3: ""We shall in future omit these steps, and write '⊃⊢. Prop' after we have established xRy .≡. xSy or Hp .⊃: xRy .≡. xSy"" | scope: from ∗34·3 on (standard §4.8 (2), provisional); Codex accepted this use (review of 4304d724, §4, 30 December 2026) | evidence: {""last_line"": ""x{R|(ûv̂(u∈α.v∈β))}z.≡.x{ûv̂(u∈ŵ((∃y).y∈α.wRy).v∈β)}z"", ""proposition"": ""R|(ûv̂(u∈α.v∈β))=ûv̂(u∈ŵ((∃y).y∈α.wRy).v∈β)"", ""ending_checked"": ""yes"", ""ending_form"": ""normalized"", ""ending_obligations"": ""none"", ""ending_as_printed"": ""no line is printed at this number, only \""Proof as in ∗37·8\"", whose first and last lines are \""⊢ : x{(α↑β) | S}z .≡. (∃y) . x ∈ α . y ∈ β . ySz .\"" and \""≡. x(α↑S̆“β)z :⊃⊢. Prop\""; turned by us to this proposition: \""x{R | (α↑β)}z .≡. x{(R“α)↑β}z\"" Proposition: \""⊢ . R | (α↑β) = (R“α)↑β\"""", ""lemma"": ""eqAt""}"
+reading,∗37·81,∗21·43,star37,"from the last line, for x and z, to the equation, as at ∗37·8",eqAt,"left out, as PM announce (T4)","p. 272: p. 272, before ∗34·3: ""We shall in future omit these steps, and write '⊃⊢. Prop' after we have established xRy .≡. xSy or Hp .⊃: xRy .≡. xSy"" | scope: from ∗34·3 on (standard §4.8 (2), provisional); Codex accepted this use (review of 4304d724, §4, 30 December 2026) | evidence: {""last_line"": ""x{R|(ûv̂(u∈α.v∈β))}z.≡.x{ûv̂(u∈ŵ((∃y).y∈α.wRy).v∈β)}z"", ""proposition"": ""R|(ûv̂(u∈α.v∈β))=ûv̂(u∈ŵ((∃y).y∈α.wRy).v∈β)"", ""ending_checked"": ""yes"", ""ending_form"": ""normalized"", ""ending_obligations"": ""none"", ""ending_as_printed"": ""no line is printed at this number, only \""Proof as in ∗37·8\"", whose first and last lines are \""⊢ : x{(α↑β) | S}z .≡. (∃y) . x ∈ α . y ∈ β . ySz .\"" and \""≡. x(α↑S̆“β)z :⊃⊢. Prop\""; turned by us to this proposition: \""x{R | (α↑β)}z .≡. x{(R“α)↑β}z\"" Proposition: \""⊢ . R | (α↑β) = (R“α)↑β\"""", ""lemma"": ""eqAt""}"
 reading,∗37·82,∗21·22,star37,,,"used, not cited","∗34·27, to put (R“α)↑β for R | (α↑β) before ""| S""; ∗21·22, to join the equations"
 reading,∗37·82,∗34·27,star37,,,"used, not cited","∗34·27, to put (R“α)↑β for R | (α↑β) before ""| S""; ∗21·22, to join the equations"
 strength,∗10·01,∗9·1 at further quantified matrices,elementary letters,M2.SectionB.Hist.t10_01,,not derivable in Hist: proved in Lean,
