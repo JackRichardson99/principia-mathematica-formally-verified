@@ -4,7 +4,7 @@
 
 ## 1. The pages
 
-∗37 is on pp. 293–310 of the first edition (1910). I read all of them on the scan of the Michigan copy, beside the transcription at Project Gutenberg (no. 78050), and looked for entries in the errata of Volume I and in the "Additional errata to Volume I" in Vol. II (1912). No other reader has seen them for this work yet.
+∗37 is on pp. 293–310 of the first edition (1910). I read all of them on the scan of the Michigan copy, beside the transcription at Project Gutenberg (no. 78050), and looked for entries in the errata of Volume I and in the "Additional errata to Volume I" in Vol. II (1912). Another Claude read them again, on the same images, and corrected two page numbers and three notes. So the two readings are not independent. On p. 305 the scan is damaged at "∗5·32" and "∗37·1" in the proof of ∗37·6; what is left fits those numbers.
 
 | | |
 |---|---|
@@ -55,7 +55,7 @@
 
 - **R has terms of any two types** where the words allow, and β the type of its relata.
 - ∗37·25 to ·28 and ·43 to ·441 likewise. ∗37·36 to ·39, with R², ∗37·41 and ∗37·413, with R⥏α, and ∗37·47, are about relations between terms of one type.
-- ∗37·73 ·731 give β to the referents and to the relata of R, so that these are of one type. The Λ’s of ·731 are not all of one type, as PM remark on p. 310.
+- ∗37·73 ·731 give β to the referents and to the relata of R, so that these are of one type. The Λ’s of ·731 are not all of one type, as PM remark on p. 309.
 - **Classes for terms:** `Kd` says of each type whether its terms are individuals, functions and the like, or classes. The proofs from ∗37·6 on hold for both.
 - R, P, Q and α, β, κ are given by significant functions of any order that determine them.
 

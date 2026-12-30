@@ -111,7 +111,7 @@ Before ∗37·7: "It will be observed that the hypothesis E!! R⃗“β or E!! R
 | ·702 ·703 ·706 ·707 ·708 ·709 ·712 ·713 | EXACT-ANALOGUE | PARTIAL |
 | ·71 ·711 | PARTIAL | PARTIAL |
 
-**Against it:** PM print the reference all the same at ·7 ·701 ·704 ·705 ·79 ·791. So one could say that at the other ten it is missing. That would leave 35 EXACT, 20 EXACT-ANALOGUE and 77 PARTIAL.
+**Against it:** PM print the reference all the same at ·7 ·701 ·704 ·705 ·79 ·791, and at ·73 too, which applies ∗37·45 and not ∗37·6 ff. So one could say that at the other ten it is missing. That would leave 35 EXACT, 20 EXACT-ANALOGUE and 77 PARTIAL.
 
 ### The notice of p. 272: two uses, awaiting Codex
 
@@ -148,6 +148,7 @@ Nothing of this has been adopted.
 - **∗37·46, ∗37·772 ·773: ∗22·33 and ∗24·63 at a class that has a description in it and is none.** So it was accepted for ∗33 to ∗36.
 - **∗37·41: ∗36·11 is discharged by the definition (∗36·01),** as at ∗36·13. PM cite it.
 - **∗37·36 ·37 ·39: R² is R | R** by (∗34·02), a definition, which is not cited there (T2).
+- **∗37·64 ·65** use E!! R“β for "y ∈ β .⊃ᵧ. E! Rʻy" and do not cite ∗37·104, which PM cite for it at ·61 ·63. The definition (∗37·05) makes the two one, so that this is T2 and no gap.
 - **∗37·703 ·709** have β for the class that ·701 calls α.
 - **∗37·72:** its last line has the sides the other way round than the proposition.
 
@@ -205,7 +206,7 @@ The figures are worked out with `build_graph.py` of the branch `claude/graph-sta
 2. **The two endings under p. 272,** ·8 and ·81.
 3. **∗37·355:** is the scope rightly read?
 4. **P. 257:** the first extension would free five routes here. Kept narrow.
-5. **An independent reader for pp. 293–310.** One Claude has read them, on images of one copy. A second reading by another Claude is asked for.
+5. **An independent reader for pp. 293–310.** Two Claudes have read them, on images of one copy. The second found no difference in statements, printed references or lines, and wrong page numbers at ·12 and ·352 and three slips in notes, now corrected; no class was touched.
 
 ## 7. Not shown
 

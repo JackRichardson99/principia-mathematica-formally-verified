@@ -13,7 +13,7 @@ number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emenda
 ∗37·106,296,proposition,E! Rʻx .⊃: x ∈ R̆“β .≡. Rʻx ∈ β,E! Rʻx .⊃: x ∈ R̆“β .≡. Rʻx ∈ β,AS PRINTED,,,,p37_106
 ∗37·11,296,proposition,R_∈ʻβ = R“β,R_∈ʻβ = R“β,AS PRINTED,,,,p37_11
 ∗37·111,296,proposition,E! R_∈ʻβ,E! R_∈ʻβ,AS PRINTED,,,,p37_111
-∗37·12,297,proposition,(β) . R“β = Qʻβ .≡. R_∈ = Q,(β) . R“β = Qʻβ .≡. R_∈ = Q,AS PRINTED,,,,p37_12
+∗37·12,296,proposition,(β) . R“β = Qʻβ .≡. R_∈ = Q,(β) . R“β = Qʻβ .≡. R_∈ = Q,AS PRINTED,,,,p37_12
 ∗37·13,297,proposition,P = Q .⊃. P“β = Q“β,P = Q .⊃. P“β = Q“β,AS PRINTED,,,,p37_13
 ∗37·131,297,proposition,P = Q .⊃. P_∈ = Q_∈,P = Q .⊃. P_∈ = Q_∈,AS PRINTED,,,,p37_131
 ∗37·14,297,proposition,P = Q .≡. P_∈ = Q_∈,P = Q .≡. P_∈ = Q_∈,AS PRINTED,,,,p37_14
@@ -60,14 +60,14 @@ number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emenda
 ∗37·341,302,proposition,{Cnvʻ(P | Q)}_∈ = (Q̆)_∈ | (P̆)_∈,{Cnvʻ(P | Q)}_∈ = (Q̆)_∈ | (P̆)_∈,AS PRINTED,,,,p37_341
 ∗37·35,302,proposition,(z) . Rʻz = PʻQʻz .⊃. (γ) . R“γ = P“Q“γ,(z) . Rʻz = PʻQʻz .⊃. (γ) . R“γ = P“Q“γ,AS PRINTED,,,,p37_35
 ∗37·351,302,proposition,(α) . Rʻα = PʻQ“α .⊃. (κ) . R“κ = P“Q“ʻκ,(α) . Rʻα = PʻQ“α .⊃. (κ) . R“κ = P“Q“ʻκ,AS PRINTED,,,,p37_351
-∗37·352,303,proposition,(α) . R“α = PʻQ“α .⊃. (κ) . R“ʻκ = P“Q“ʻκ,(α) . R“α = PʻQ“α .⊃. (κ) . R“ʻκ = P“Q“ʻκ,AS PRINTED,,,,p37_352
+∗37·352,302,proposition,(α) . R“α = PʻQ“α .⊃. (κ) . R“ʻκ = P“Q“ʻκ,(α) . R“α = PʻQ“α .⊃. (κ) . R“ʻκ = P“Q“ʻκ,AS PRINTED,,,,p37_352
 ∗37·353,303,proposition,(z) . RʻSʻz = PʻQʻz .⊃. (γ) . R“S“γ = P“Q“γ,(z) . RʻSʻz = PʻQʻz .⊃. (γ) . R“S“γ = P“Q“γ,AS PRINTED,,,,p37_353
 ∗37·354,303,proposition,(α) . RʻSʻα = PʻQ“α .⊃. (κ) . R“S“κ = P“Q“ʻκ,(α) . RʻSʻα = PʻQ“α .⊃. (κ) . R“S“κ = P“Q“ʻκ,AS PRINTED,,,"one dot after ⊢ where a colon is wanted: ""⊢ . (α) . RʻSʻα = …""",p37_354
 ∗37·355,303,proposition,(z) . RʻSʻz = P“Qʻz .⊃. (γ) . R“S“γ = P“ʻQ“γ,(z) . RʻSʻz = P“Qʻz .⊃. (γ) . R“S“γ = P“ʻQ“γ,AS PRINTED,,,,p37_355
 ∗37·36,303,proposition,DʻR² = R“DʻR . ᗡʻR² = R̆“ᗡʻR,DʻR² = R“DʻR . ᗡʻR² = R̆“ᗡʻR,AS PRINTED,,,,p37_36
 ∗37·37,303,proposition,(R²)_∈ = (R_∈)²,(R²)_∈ = (R_∈)²,AS PRINTED,,,,p37_37
 ∗37·371,303,definition,R_∈² = (R_∈)²,R_∈² = (R_∈)²,AS PRINTED,,,"printed once. It is a rule about brackets, which PM extend to all suffixes",none
-∗37·38,303,proposition,(R²)⃗ʻx = R“R⃗ʻx,(R²)⃗ʻx = R“R⃗ʻx,AS PRINTED,,,the arrow is over R²,p37_38
+∗37·38,303,proposition,(R²)⃗ʻx = R“R⃗ʻx,(R²)⃗ʻx = R“R⃗ʻx,AS PRINTED,,,the arrow is printed over R alone; it is taken to stand over R²,p37_38
 ∗37·39,303,proposition,R²“α = R“R“α,R²“α = R“R“α,AS PRINTED,,,,p37_39
 ∗37·4,303,proposition,ᗡʻ(α↿R) = R̆“α,ᗡʻ(α↿R) = R̆“α,AS PRINTED,,,,p37_4
 ∗37·401,303,proposition,Dʻ(R↾β) = R“β,Dʻ(R↾β) = R“β,AS PRINTED,,,"also in the summary, p. 295",p37_401
@@ -112,8 +112,8 @@ number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emenda
 ∗37·705,309,proposition,x ∈ α .⊃. R⃖ʻx ∈ R⃖“α,x ∈ α .⊃. R⃖ʻx ∈ R⃖“α,AS PRINTED,,,,p37_705
 ∗37·706,309,proposition,α ∈ R⃗“β .⊃_α. ψα :≡: y ∈ β .⊃ᵧ. ψ(R⃗ʻy),α ∈ R⃗“β .⊃_α. ψα :≡: y ∈ β .⊃ᵧ. ψ(R⃗ʻy),AS PRINTED,,,,p37_706
 ∗37·707,309,proposition,β ∈ R⃖“α .⊃_β. ψβ :≡: x ∈ α .⊃ₓ. ψ(R⃖ʻx),β ∈ R⃖“α .⊃_β. ψβ :≡: x ∈ α .⊃ₓ. ψ(R⃖ʻx),AS PRINTED,,,,p37_707
-∗37·708,309,proposition,(∃α) . α ∈ R⃗“β . ψα .≡. (∃y) . y ∈ β . ψ(R⃗ʻy),(∃α) . α ∈ R⃗“β . ψα .≡. (∃y) . y ∈ β . ψ(R⃗ʻy),AS PRINTED,,,,p37_708
-∗37·709,309,proposition,(∃α) . α ∈ R⃖“β . ψα .≡. (∃x) . x ∈ β . ψ(R⃖ʻx),(∃α) . α ∈ R⃖“β . ψα .≡. (∃x) . x ∈ β . ψ(R⃖ʻx),AS PRINTED,,,PM have β here for the class that ∗37·701 calls α,p37_709
+∗37·708,309,proposition,(∃α) . α ∈ R⃗“β . ψα .≡. (∃y) . y ∈ β . ψ(R⃗ʻy),(∃α) . α ∈ R⃗“β . ψα .≡. (∃y) . y ∈ β . ψ(R⃗ʻy),AS PRINTED,,,"""⊢ :."" is printed where ""⊢ :"" would do",p37_708
+∗37·709,309,proposition,(∃α) . α ∈ R⃖“β . ψα .≡. (∃x) . x ∈ β . ψ(R⃖ʻx),(∃α) . α ∈ R⃖“β . ψα .≡. (∃x) . x ∈ β . ψ(R⃖ʻx),AS PRINTED,,,"PM have β here for the class that ∗37·701 calls α; ""⊢ :."" is printed where ""⊢ :"" would do",p37_709
 ∗37·71,309,proposition,κ ⊂ R⃗“β .⊃. κ = R⃗“{(CnvʻR⃗)“κ ∩ β},κ ⊂ R⃗“β .⊃. κ = R⃗“{(CnvʻR⃗)“κ ∩ β},AS PRINTED,,,,p37_71
 ∗37·711,309,proposition,κ ⊂ R⃖“β .⊃. κ = R⃖“{(CnvʻR⃖)“κ ∩ β},κ ⊂ R⃖“β .⊃. κ = R⃖“{(CnvʻR⃖)“κ ∩ β},AS PRINTED,,,,p37_711
 ∗37·712,309,proposition,κ ⊂ R⃗“β .≡. (∃γ) . γ ⊂ β . κ = R⃗“γ,κ ⊂ R⃗“β .≡. (∃γ) . γ ⊂ β . κ = R⃗“γ,AS PRINTED,,,,p37_712
@@ -121,7 +121,7 @@ number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emenda
 ∗37·72,309,proposition,R = P | Q .⊃. R⃗“γ = P“ʻQ⃗“γ,R = P | Q .⊃. R⃗“γ = P“ʻQ⃗“γ,AS PRINTED,,,,p37_72
 ∗37·721,309,proposition,R = P | Q .⊃. R⃖“γ = Q̆“ʻP⃖“γ,R = P | Q .⊃. R⃖“γ = Q̆“ʻP⃖“γ,AS PRINTED,,,,p37_721
 ∗37·73,309,proposition,∃!β .≡. ∃!R⃗“β .≡. ∃!R⃖“β,∃!β .≡. ∃!R⃗“β .≡. ∃!R⃖“β,AS PRINTED,,,"β is given to the referents and to the relata of R, so that these are of one type",p37_73
-∗37·731,309,proposition,β = Λ .≡. R⃗“β = Λ .≡. R⃖“β = Λ,β = Λ .≡. R⃗“β = Λ .≡. R⃖“β = Λ,AS PRINTED,,,"PM remark, p. 310, that the Λ’s are not all of one type; each is taken of the type that its place asks for",p37_731
+∗37·731,309,proposition,β = Λ .≡. R⃗“β = Λ .≡. R⃖“β = Λ,β = Λ .≡. R⃗“β = Λ .≡. R⃖“β = Λ,AS PRINTED,,,"PM remark, p. 309, that the Λ’s are not all of one type; each is taken of the type that its place asks for",p37_731
 ∗37·74,310,proposition,β ⊂ ᗡʻR .≡: α ∈ R⃗“β .⊃_α. ∃!α,β ⊂ ᗡʻR .≡: α ∈ R⃗“β .⊃_α. ∃!α,AS PRINTED,,,,p37_74
 ∗37·75,310,proposition,α ⊂ DʻR .≡: β ∈ R⃖“α .⊃_β. ∃!β,α ⊂ DʻR .≡: β ∈ R⃖“α .⊃_β. ∃!β,AS PRINTED,,,,p37_75
 ∗37·76,310,proposition,R⃗“β ⊂ Cls,R⃗“β ⊂ Cls,AS PRINTED,,,,p37_76
