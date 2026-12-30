@@ -2,7 +2,7 @@ import Research.M3.Star30
 import Research.M3.Star20PrintedE
 /-
 ∗31, converses of relations (pp. 251–254), in printed order.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗31, without running Lean; nothing here is independently verified.
 
 PM print demonstrations at ·101 ·12 ·14 ·16 ·21 ·23 ·32 ·33 ·34 ·51, "Similar proof" at ·15 ·22 ·24, and references only at the other 12. Each
 `p31_N` follows its own printed evidence. What the print leaves out is marked "uncited".

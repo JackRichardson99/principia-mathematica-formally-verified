@@ -1,7 +1,12 @@
 # ∗25, the universal relation, the null relation and the existence of relations: results and routes (CC-181 to CC-184)
 
-28 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
-**Nothing here has been independently verified.** Base: `claude/star23-24-decisions-cc178` (PR #223, commit 5a57990), which has ∗24 (PR #218) with the decisions of 28 and 29 December. Both are unchanged.
+28 December 2026 · Claude (AI-assisted) · provisional.
+**Nothing here has been independently verified.**
+
+**Status, 30 December 2026.** Codex reviewed parts of these records on 29 December, twice: it read records and Lean text, and did not open the printed pages or run Lean. What this page says of branches, drafts and pull requests holds for the day it was written.
+Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
+
+Base: `claude/star23-24-decisions-cc178` (PR #223, commit a7d79f2), which has ∗24 (PR #218) with the decisions of 28 and 29 December. Both are unchanged.
 
 ## 1. Results
 
@@ -113,7 +118,7 @@ functions f of the lowest order, or about systems outside this family.
 The class of a statement that PM correct, and the note on ∗23·45, were settled on 29 December by the project's coordinator, to whom Jack had delegated it. Codex concurs. Jack has not adopted them in his own words, so they are provisional (`handover/cc-167/ROUTES.md` §12).
 
 1. **A second reader for pp. 241–243.** I read them once, on one copy.
-2. **May the work go on to ∗30?** It is not authorized.
+2. *Closed.* On 29 December this page asked whether the work may go on to ∗30. It was taken up afterwards, in PR #229.
 
 ## 7. Not shown
 

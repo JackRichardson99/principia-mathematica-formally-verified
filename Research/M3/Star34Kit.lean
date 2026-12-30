@@ -1,7 +1,7 @@
 import Research.M3.Star33
 /-
 ∗34 · Tools: the relative product, and propositions of ∗10 and ∗11 at names.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗34, without running Lean; nothing here is independently verified. No existing file is changed.
 
   `prodF b p q`     (∃y) . p(x,y) . q(y,z), as a function of x and z; y is of type b
   `Kls.prod R S`    R | S, **∗34·01**      `R.sq` R², **∗34·02**      `R.cu` R³, **∗34·03**      `prod3 P Q R` P | Q | R, **∗34·22**

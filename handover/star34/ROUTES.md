@@ -1,8 +1,11 @@
 # ∗34, the relative product of two relations: results and routes
 
-30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.** Codex reviewed the first edition (commit 7ae853e); §9 says what changed.
-Base: `claude/project-thread-vw47f9` (PR #237, commit 24b063e), which has ∗33; it is unchanged.
-The project's coordinator started ∗34 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗33 (§8). Jack has not approved ∗34 in his own words. Nothing beyond ∗34 is begun.
+30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.**
+
+**Status, 30 December 2026.** Codex reviewed commit 7ae853e on the records and the Lean text, and did not open the page images or run Lean. What that changed is in §9. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
+
+Written as PR #239 on `claude/project-thread-vw47f9` (PR #237, commit fa3c6ed), which has ∗33; it is unchanged.
+The project's coordinator started ∗34 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗33 (§8). Jack has not approved ∗34 in his own words.
 
 ## 1. Results
 
@@ -200,7 +203,7 @@ Answered by Codex's review, and provisional as the rest:
 - ∗34·34 is RECONSTRUCTED, with ∗10·14. The other account stays on record (§3).
 - ∗34·36 is RECONSTRUCTED: a slip in a line that we have to put right counts (§4.7).
 - No class of ∗34 turns on p. 272.
-- The other emendations are accepted. ∗35 may begin, on conditions.
+- The other emendations are accepted. ∗35 may begin, on conditions. It was taken up afterwards.
 
 ## 7. Not shown
 
@@ -217,7 +220,7 @@ Answered by Codex's review, and provisional as the rest:
 
 ## 9. What Codex's review changed
 
-Codex reviewed commit 7ae853e on 30 December 2026 (`star34-review-reply.md` in the project's files). It found no statement to change, and got the same classes and inherited classes. I checked each correction against the page images of ∗34, the register of ∗32, the tables, the Lean files and the standard, and all of them hold. **No statement and no class has changed. One proof has, that of ∗34·63; it now goes through the printed third line.**
+Codex reviewed commit 7ae853e on 30 December 2026 (`star34-review-reply.md` in the project's files). It found no statement to change, and got the same classes and inherited classes. I checked each correction against the page images of ∗34, the register of ∗32, the tables, the Lean files and the standard, and all of them hold. **No statement and no class changed with it. One proof did, that of ∗34·63; it now goes through the printed third line.**
 
 | | Before | Now |
 |---|---|---|
@@ -232,5 +235,7 @@ Codex reviewed commit 7ae853e on 30 December 2026 (`star34-review-reply.md` in t
 | derivability | | what the joint theorem assumes, and what the negative result shows (§5) |
 
 **After the second reading of the pages,** the same day: ∗34·5 is on p. 274 and not on p. 275; PM's remark on the dots is added; and two irregular stops are noted. No class has changed.
+
+Later on 30 December the wording about the state of the work was dated. The opening comments of the three Lean files changed with it, and no theorem.
 
 ∗31·11 at ·63 is a step further than the review, which left two ways open.

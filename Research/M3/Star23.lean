@@ -3,7 +3,7 @@ import Research.M3.Star22Premisses
 /-
 CC-160, CC-163, CC-164 · ∗23, the calculus of relations: the definitions ∗23·01 to ·05, ·53 and ·71,
 and the 72 propositions, in printed order.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
 PM print no demonstration in ∗23: "Proofs will be omitted in the present number, as they are
 precisely analogous to those of analogous propositions in ∗22" (p. 226). `Star22` and `Star22Rest`

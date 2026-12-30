@@ -3,7 +3,7 @@ import Research.M3.Star20Strength
 /-
 CC-141, CC-142 · Pilot for ∗22: the definitions ∗22·01 to ·05 and ·53, and the printed
 demonstrations of ∗22·1 to ·52.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
 ∗22 adds no primitive. α, β, γ stand for ẑ(ψz), ẑ(χz), ẑ(θz) with any significant ψ, χ, θ
 (p. 217: "x̂(φx)" where they are not apparent variables), and an operation on classes is an
