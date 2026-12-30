@@ -1,6 +1,6 @@
 number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
-∗35·15,in Lean,"the equations of ∗35·11·13·14 as ""≡"" with (x,y)","x{…}y .≡ₓ,ᵧ. x{…}y for the two sides",T3-07,∗11·11·33,mkF,"ours: the equations are joined under the quantifiers, where PM would have ∗21·22 and ∗23·51·52"
-∗35·18,in Lean,"the equations of ∗35·11·16·17 as ""≡"" with (x,y)","x{…}y .≡ₓ,ᵧ. x{…}y for the two sides",T3-07,∗11·11·33,mkF,"ours: the equations are joined under the quantifiers, where PM would have ∗21·22 and ∗23·5·51·52"
+∗35·15,in Lean,"the equations of ∗35·11·13·14 as ""≡"" with (x,y)","x{…}y .≡ₓ,ᵧ. x{…}y for the two sides",T3-07,∗11·11·33,mkF,"ours: the equations are joined under the quantifiers, where PM would have ∗21·22 and ∗23·481·51·52"
+∗35·18,in Lean,"the equations of ∗35·11·16·17 as ""≡"" with (x,y)","x{…}y .≡ₓ,ᵧ. x{…}y for the two sides",T3-07,∗11·11·33,mkF,"ours: the equations are joined under the quantifiers, where PM would have ∗21·22 and ∗23·481·5·51·52"
 ∗35·21,(1) and (2),"x(α↿R↾β)y .≡. x{(α↿R)↾β}y, and the like of (2)","the same with (x,y)",T3-01,∗11·11,eqAt,PM
 ∗35·22,second line,x(α↿R)z .≡. x ∈ α . xRz,(∃z) . x(α↿R)z . zSy .≡. (∃z) . x ∈ α . xRz . zSy,T3-09,∗10·11·281,Th_pull,PM
 ∗35·23,"second line, as at ∗35·22",z(R↾β)y .≡. zRy . y ∈ β,(∃z) . xSz . z(R↾β)y .≡. (∃z) . xSz . zRy . y ∈ β,T3-09,∗10·11·281,Th_pull,"PM, in the model"
@@ -86,7 +86,8 @@ number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
 ∗35·83,line (1),DʻR ⊂ α,x ∈ DʻR .⊃. x ∈ α,T3-03,∗10·1,lAt,PM
 ∗35·83,"line (2), at its end",Hp .⊃: xRy .⊃. x(α↑β)y,Hp .⊃. R ⋐ α↑β,T3-02,∗11·11·3,leAtC,PM
 ∗35·83,"line (3), first half",xRy .⊃. x(α↑β)y :⊃: xRy .⊃. x ∈ α . y ∈ β,"the same with (x,y) on both sides of ⊃",T3-06,∗11·11·32,lnI,PM
-∗35·83,"line (3), before ∗33·35·351","xRy .⊃. x ∈ α . y ∈ β :⊃: xRy .⊃. x ∈ α, and the like for y","the same with (x,y) on both sides of ⊃",T3-06,∗11·11·32,lnI,PM
+∗35·83,"line (3), before ∗33·35","xRy .⊃. x ∈ α . y ∈ β :⊃: xRy .⊃. x ∈ α, by ∗3·26","the same with (x,y) on both sides of ⊃",T3-06,∗11·11·32,lnI,PM
+∗35·83,"line (3), before ∗33·351","xRy .⊃. x ∈ α . y ∈ β :⊃: xRy .⊃. y ∈ β, by ∗3·27","the same with (x,y) on both sides of ⊃",T3-06,∗11·11·32,lnI,PM
 ∗35·84,at the end,x{Cnvʻ(α↑β)}y .≡. x(β↑α)y,"the same with (x,y)",T3-01,∗11·11,cnvEq,PM
 ∗35·85,at the end,∃!β .⊃: x ∈ Dʻ(α↑β) .≡. x ∈ α,"the same with (x), below ∃!β",T3-02,∗10·11·21,genC,PM
 ∗35·86,at the end,∃!α .⊃: y ∈ ᗡʻ(α↑β) .≡. y ∈ β,"the same with (y), below ∃!α",T3-02,∗10·11·21,genC,"PM, in the model"

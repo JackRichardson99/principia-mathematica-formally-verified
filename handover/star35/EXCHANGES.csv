@@ -1,3 +1,3 @@
-number,page,direction_in_pm,order_before,order_after,which,why_forced,lean
-∗35·671,285,a cited proposition,"(∃y,z)","(∃z,y)",1,cited: ∗11·23. Not forced and not a gap,ex11_2
-∗35·672,285,a cited proposition,"(∃x,y)","(∃y,x)",1,"cited in the model, ∗35·671, which has ∗11·23 for the same exchange. Not a gap",ex11_2
+number,page,direction_in_pm,order_before,order_after,which,why_forced,lean,occurrence,exchanged_by,authority
+∗35·671,285,a cited proposition,"(∃y,z)","(∃z,y)",1,cited: ∗11·23. Not forced and not a gap,ex11_2,1,∗11·23,cited
+∗35·672,285,a cited proposition,"(∃x,y)","(∃y,x)",1,"cited in the model, ∗35·671, which has ∗11·23 for the same exchange. Not a gap",ex11_2,1,∗11·23,cited in the model ∗35·671

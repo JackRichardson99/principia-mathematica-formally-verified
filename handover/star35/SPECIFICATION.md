@@ -38,7 +38,7 @@
 | ∗35·02 R↾β = x̂ŷ(xRy . y ∈ β) | `R ↾ β` | `star35_01` |
 | ∗35·03 α↿R↾β = x̂ŷ(x ∈ α . xRy . y ∈ β) | `bim α R β` | `star35_01` |
 | ∗35·04 α↑β = x̂ŷ(x ∈ α . y ∈ β) | `α ⇑ β` | `star35_01` |
-| ∗35·05 Rʻx↑β = (Rʻx)↑β | none | a rule about brackets: "The last definition serves merely for the avoidance of brackets". Not used in the number |
+| ∗35·05 Rʻx↑β = (Rʻx)↑β | none | a rule about brackets: "The last definition serves merely for the avoidance of brackets". Used at ·881, where "DʻR↑β" is (DʻR)↑β (`upD`), and not cited there |
 | ∗35·24 α↿R \| S = (α↿R) \| S | `limP α R S` | `star35_24` |
 | ∗35·25 S \| R↾β = (S \| R)↾β | `limQ S R β` | `star35_24` |
 | ∗35·27 α↿R \| S↾β = (α↿R \| S)↾β | `limPQ α R S β` | `star35_24` |

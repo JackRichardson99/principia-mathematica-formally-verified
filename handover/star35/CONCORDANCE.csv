@@ -22,10 +22,10 @@ number,step,line,citation_as_printed_or_what_is_added,lean_theorem,printed_here
 ∗35·15,l1,(α↿R↾β) ∩̇ (α′↿S↾β′) = (α↿R) ∩̇ (R↾β) ∩̇ (α′↿S) ∩̇ (S↾β′),∗35·11,p35_15,∗35·11
 ∗35·15,l2,= {(α ∩ α′)↿(R ∩̇ S)} ∩̇ {(R ∩̇ S)↾(β ∩ β′)},∗35·13 . ∗35·14,p35_15,∗35·13 ∗35·14
 ∗35·15,l3,= {(α ∩ α′)↿(R ∩̇ S)↾(β ∩ β′)},∗35·11,p35_15,∗35·11
-∗35·15,Prop,(α↿R↾β) ∩̇ (α′↿S↾β′) = (α ∩ α′)↿(R ∩̇ S)↾(β ∩ β′),nothing is cited: uncited: ∗21·22 ∗23·51 ∗23·52,p35_15,none
-∗35·16,"l1 to l4, Prop",as ∗35·13,"∗23·33 . ∗35·1 . ∗22·33 (Similar proof to ∗35·13), with S for the second relation; left out under p. 272: ∗11·11 . ∗21·43",p35_16,none
-∗35·17,"l1 to l4, Prop",as ∗35·13,"∗23·33 . ∗35·1 . ∗22·33 (Similar proof to ∗35·13), with ∗35·101 for ∗35·1; left out under p. 272: ∗11·11 . ∗21·43",p35_17,none
-∗35·18,"l1 to l4, Prop",as ∗35·15,"∗35·11 . ∗35·13 . ∗35·14 (Similar proof to ∗35·15), with ∗35·16·17 for ∗35·13·14; uncited: ∗21·22 ∗23·5 ∗23·51 ∗23·52",p35_18,none
+∗35·15,Prop,(α↿R↾β) ∩̇ (α′↿S↾β′) = (α ∩ α′)↿(R ∩̇ S)↾(β ∩ β′),nothing is cited: uncited: ∗21·22 ∗23·481 ∗23·51 ∗23·52,p35_15,none
+∗35·16,"l1 to l4, Prop",as ∗35·13,"∗23·33 . ∗35·1 (Similar proof to ∗35·13), with S or R, without a class, for one of the two relations, so that ∗22·33 falls away; left out under p. 272: ∗11·11 . ∗21·43",p35_16,none
+∗35·17,"l1 to l4, Prop",as ∗35·13,"∗23·33 . ∗35·1 (Similar proof to ∗35·13), with ∗35·101 for ∗35·1, and ∗22·33 falling away as at ∗35·16; left out under p. 272: ∗11·11 . ∗21·43",p35_17,none
+∗35·18,"l1 to l4, Prop",as ∗35·15,"∗35·11 . ∗35·13 . ∗35·14 (Similar proof to ∗35·15), with ∗35·16·17 for ∗35·13·14; uncited: ∗21·22 ∗23·481 ∗23·5 ∗23·51 ∗23·52",p35_18,none
 ∗35·21,l1,x(α↿R↾β)y .≡. x ∈ α . xRy . y ∈ β.,∗35·102,p35_102,∗35·102
 ∗35·21,l2,≡. x(α↿R)y . y ∈ β.,∗35·1,p35_1,∗35·1
 ∗35·21,l3,≡. x{(α↿R)↾β}y (1),∗35·101,p35_101,∗35·101
@@ -107,13 +107,13 @@ number,step,line,citation_as_printed_or_what_is_added,lean_theorem,printed_here
 ∗35·472,Prop,DʻP ∩ α = Λ .⊃. (R↾α) | P = Λ̇,"nothing printed. Our reconstruction: the proof of ∗35·471, with ∗35·101 for ∗35·1",p35_472,none
 ∗35·473,Prop,ᗡʻP ∩ α = Λ .⊃. P | (α↿R↾β) = Λ̇,"nothing printed. Our reconstruction: the proof of ∗35·471, with ∗35·102 for ∗35·1",p35_473,none
 ∗35·474,Prop,DʻP ∩ β = Λ .⊃. (α↿R↾β) | P = Λ̇,"nothing printed. Our reconstruction: the proof of ∗35·471, with ∗35·102 for ∗35·1",p35_474,none
-∗35·48,l1,Hp .⊃: y ∈ ᗡʻP .⊃ᵧ. y ∈ α:,∗22·1,p35_48,∗22·1
-∗35·48,l2,⊃: y ∈ ᗡʻP . y ∈ α .≡ᵧ. y ∈ ᗡʻP:,∗4·71,p35_48,∗4·71
-∗35·48,l3,⊃: xPy . y ∈ ᗡʻP . y ∈ α .≡ᵧ. xPy . y ∈ ᗡʻP (1),∗10·311,p35_48,∗10·311
-∗35·48,l4,xPy . y ∈ ᗡʻP .≡. xPy (2),∗33·14 . ∗4·71,p35_48,∗33·14 ∗4·71
-∗35·48,l5,Hp .⊃: xPy . y ∈ α .≡ᵧ. xPy:,nothing is cited: from the lines above,p35_48,none
-∗35·48,l6,⊃: xPy . y ∈ α . yRz .≡ᵧ. xPy . yRz:,∗10·311,p35_48,∗10·311
-∗35·48,l7,⊃: xPy . y(α↿R)z .≡ᵧ. xPy . yRz:,∗35·1,p35_1,∗35·1
+∗35·48,l1,Hp .⊃: y ∈ ᗡʻP .⊃ᵧ. y ∈ α:,∗22·1,"p35_48 (at a name y, within one step of the proof; not proved apart)",∗22·1
+∗35·48,l2,⊃: y ∈ ᗡʻP . y ∈ α .≡ᵧ. y ∈ ᗡʻP:,∗4·71,"p35_48 (at a name y, within one step of the proof; not proved apart)",∗4·71
+∗35·48,l3,⊃: xPy . y ∈ ᗡʻP . y ∈ α .≡ᵧ. xPy . y ∈ ᗡʻP (1),∗10·311,"p35_48 (at a name y, within one step of the proof; not proved apart)",∗10·311
+∗35·48,l4,xPy . y ∈ ᗡʻP .≡. xPy (2),∗33·14 . ∗4·71,"p35_48 (at a name y, within one step of the proof; not proved apart)",∗33·14 ∗4·71
+∗35·48,l5,Hp .⊃: xPy . y ∈ α .≡ᵧ. xPy:,nothing is cited: from the lines above,"p35_48 (at a name y, within one step of the proof; not proved apart)",none
+∗35·48,l6,⊃: xPy . y ∈ α . yRz .≡ᵧ. xPy . yRz:,∗10·311,"p35_48 (at a name y, within one step of the proof; not proved apart)",∗10·311
+∗35·48,l7,⊃: xPy . y(α↿R)z .≡ᵧ. xPy . yRz:,∗35·1,"p35_1 (at a name y, within one step of the proof; not proved apart)",∗35·1
 ∗35·48,l8,⊃: (∃y) . xPy . y(α↿R)z .≡. (∃y) . xPy . yRz:,∗10·281,p35_48,∗10·281
 ∗35·48,l9,⊃: x(P | α↿R)z .≡. x(P | R)z,∗34·1,p34_1,∗34·1
 ∗35·48,Prop,ᗡʻP ⊂ α .⊃. P | (α↿R) = P | R,nothing is cited: ∗11·11·3 (T3-02); uncited: ∗21·43,p35_48,none
@@ -176,7 +176,7 @@ number,step,line,citation_as_printed_or_what_is_added,lean_theorem,printed_here
 ∗35·75,l6,⊃ ⊢.Λ↿R↾β = Λ̇ (3),∗25·13,p35_75,∗25·13
 ∗35·75,l7,α↿R↾Λ ⋐ R↾Λ.,∗35·44 . ∗35·21,p35_75,∗35·44 ∗35·21
 ∗35·75,l8,⊃ ⊢.α↿R↾Λ = Λ̇ (4),∗25·13,p35_75,∗25·13
-∗35·75,Prop,Λ↿R = R↾Λ = Λ↿R↾β = α↿R↾Λ = Λ̇,"the lines above, by their numbers; uncited: ∗20·22 ∗20·57 ∗21·21 ∗21·22 ∗22·51 ∗24·23",p35_75,none
+∗35·75,Prop,Λ↿R = R↾Λ = Λ↿R↾β = α↿R↾Λ = Λ̇,"the lines above, by their numbers; uncited: ∗20·22 ∗20·57 ∗21·21 ∗21·22 ∗22·51 ∗23·54 ∗24·23",p35_75,none
 ∗35·76,l1,x(V↿R)y .≡. x ∈ V . xRy.,∗35·1,p35_1,∗35·1
 ∗35·76,l2,≡. xRy (1),∗24·104 . ∗4·73,p35_76,∗24·104 ∗4·73
 ∗35·76,l3,x(R↾V)y .≡. xRy . y ∈ V.,∗35·101,p35_101,∗35·101
@@ -256,11 +256,11 @@ number,step,line,citation_as_printed_or_what_is_added,lean_theorem,printed_here
 ∗35·9,l3,⊃. Dʻ(α↑α) = Λ . ᗡʻ(α↑α) = Λ.,∗33·29,p35_9,∗33·29
 ∗35·9,l4,⊃. Dʻ(α↑α) = α . ᗡʻ(α↑α) = α (2),∗24·51,p35_9,∗24·51
 ∗35·9,l5,Dʻ(α↑α) = ᗡʻ(α↑α) = α,∗4·83,p35_9,∗4·83
-∗35·9,Prop,Dʻ(α↑α) = ᗡʻ(α↑α) = Cʻ(α↑α) = α,nothing is cited: uncited: ∗20·22 ∗20·57 ∗22·56 ∗25·51 ∗33·16,p35_9,none
+∗35·9,Prop,Dʻ(α↑α) = ᗡʻ(α↑α) = Cʻ(α↑α) = α,nothing is cited: uncited: ∗20·22 ∗20·57 ∗22·56 ∗25·51 ∗30·37 ∗33·16,p35_9,none
 ∗35·91,l1,"R ⋐ α↑α .≡: xRy .⊃ₓ,ᵧ. x,y ∈ α:",∗35·103,p35_103,∗35·103
 ∗35·91,l2,≡: CʻR ⊂ α,∗33·352,p35_91,∗33·352
 ∗35·91,Prop,R ⋐ α↑α .≡. CʻR ⊂ α,"nothing is cited: the last line is the proposition, by definition or as it stands",p35_91,none
-∗35·92,Prop,(∃α) . P = α↑α .⊃: R ⋐ P .≡. CʻR ⊂ CʻP,∗35·9 . ∗35·91; ∗10·11·23 (T3-04); uncited: ∗20·57 ∗30·37,p35_92,∗35·9 ∗35·91
+∗35·92,Prop,(∃α) . P = α↑α .⊃: R ⋐ P .≡. CʻR ⊂ CʻP,∗35·9 . ∗35·91; ∗10·11·23 (T3-04); uncited: ∗20·57 ∗23·55 ∗30·37,p35_92,∗35·9 ∗35·91
 ∗35·93,l1,(α) . φα .⊃. φ(DʻR):,∗33·12 . ∗14·18,p35_93,∗33·12 ∗14·18
 ∗35·93,l2,⊃ ⊢:(α) . φα .⊃. (R) . φ(DʻR) (1),∗10·11 . ∗10·21,p35_93,∗10·11 ∗10·21
 ∗35·93,l3,(R) . φ(DʻR) .⊃. φ{Dʻ(α↑α)}.,∗10·1,p35_93,∗10·1

@@ -11,7 +11,7 @@ Experimental, AI-drafted, pending review by Codex. No existing file is changed.
   `rimD Ax R S`   R↾D‘S     `limI Ax R S`   ᗡ‘R↿S     `upD Ax R γ`   D‘R↑γ     `upI Ax α S`   α↑ᗡ‘S; each description has the smallest scope
   `fV (A1 a) f`   φα, for a function φ of classes: [φ!ẑ] . f{ẑ(φ!z)}     `DoV W (fV (A1 a) f)`   φ(D‘R), R the loose variable     `eqUp P`   P = α↑α, α the loose variable
 
-**∗35·05**, R‘x↑β = (R‘x)↑β, is a rule about brackets and is not used in the number.
+**∗35·05**, R‘x↑β = (R‘x)↑β, is a rule about brackets. ·881 uses it: "D‘R↑β" is (D‘R)↑β, here `upD Ax R β`.
 "A = B = C" is "A = B . B = C", as ∗13·02·03 direct for "x = y = z".
 
 Premisses, where a route asks for them: `Cyl11` is ∗12·11 at "x ∈ α" and "y ∈ β" as functions of x and y; ∗12·11 at the functions that ∗35·01 to ·04 put is got from it (`Star35Kit`).
@@ -93,10 +93,10 @@ theorem p35_15 : Pr G Ax ((bim α R β) ∩ᶜ (bim α' S β') ≐ bim (α ∩�
   have l1 := eqF (Ax := Ax) _ _ (p35_11 α R β); have l1' := eqF (Ax := Ax) _ _ (p35_11 α' S β') -- ∗35·11
   have l2 := eqF (Ax := Ax) _ _ (p35_13 α α' R S); have l3 := eqF (Ax := Ax) _ _ (p35_14 R S β β') -- ∗35·13·14
   have l4 := eqF (Ax := Ax) _ _ (p35_11 (α ∩ᶜ α') (R ∩ᶜ S) (β ∩ᶜ β')) -- ∗35·11
-  have k1 : Fa G Ax (A2 a b) (∊((bim α R β) ∩ᶜ (bim α' S β')) ≡ᶠ ∊(((α ↿ R) ∩ᶜ (R ↾ β)) ∩ᶜ ((α' ↿ S) ∩ᶜ (S ↾ β')))) := mkF (fc l1 (fc l1' (fc (fcap (bim α R β) (bim α' S β')) (fc (fcap ((α ↿ R) ∩ᶜ (R ↾ β)) ((α' ↿ S) ∩ᶜ (S ↾ β'))) f0)))) (tyI (tyM _) (tyM _)) (by tauto5) -- ∗23·481
+  have k1 : Fa G Ax (A2 a b) (∊((bim α R β) ∩ᶜ (bim α' S β')) ≡ᶠ ∊(((α ↿ R) ∩ᶜ (R ↾ β)) ∩ᶜ ((α' ↿ S) ∩ᶜ (S ↾ β')))) := mkF (fc l1 (fc l1' (fc (fcap (bim α R β) (bim α' S β')) (fc (fcap ((α ↿ R) ∩ᶜ (R ↾ β)) ((α' ↿ S) ∩ᶜ (S ↾ β'))) f0)))) (tyI (tyM _) (tyM _)) (by tauto5) -- uncited: ∗23·481
   have k2 : Fa G Ax (A2 a b) (∊(((α ↿ R) ∩ᶜ (R ↾ β)) ∩ᶜ ((α' ↿ S) ∩ᶜ (S ↾ β'))) ≡ᶠ ∊(((α ↿ R) ∩ᶜ (α' ↿ S)) ∩ᶜ ((R ↾ β) ∩ᶜ (S ↾ β')))) := -- uncited: ∗23·51 ·52
     mkF (fc (fcap ((α ↿ R) ∩ᶜ (R ↾ β)) ((α' ↿ S) ∩ᶜ (S ↾ β'))) (fc (fcap (α ↿ R) (R ↾ β)) (fc (fcap (α' ↿ S) (S ↾ β')) (fc (fcap ((α ↿ R) ∩ᶜ (α' ↿ S)) ((R ↾ β) ∩ᶜ (S ↾ β'))) (fc (fcap (α ↿ R) (α' ↿ S)) (fc (fcap (R ↾ β) (S ↾ β')) f0)))))) (tyI (tyM _) (tyM _)) (by tauto5)
-  have k3 : Fa G Ax (A2 a b) (∊(((α ↿ R) ∩ᶜ (α' ↿ S)) ∩ᶜ ((R ↾ β) ∩ᶜ (S ↾ β'))) ≡ᶠ ∊(((α ∩ᶜ α') ↿ (R ∩ᶜ S)) ∩ᶜ ((R ∩ᶜ S) ↾ (β ∩ᶜ β')))) := mkF (fc l2 (fc l3 (fc (fcap ((α ↿ R) ∩ᶜ (α' ↿ S)) ((R ↾ β) ∩ᶜ (S ↾ β'))) (fc (fcap ((α ∩ᶜ α') ↿ (R ∩ᶜ S)) ((R ∩ᶜ S) ↾ (β ∩ᶜ β'))) f0)))) (tyI (tyM _) (tyM _)) (by tauto5) -- ∗23·481
+  have k3 : Fa G Ax (A2 a b) (∊(((α ↿ R) ∩ᶜ (α' ↿ S)) ∩ᶜ ((R ↾ β) ∩ᶜ (S ↾ β'))) ≡ᶠ ∊(((α ∩ᶜ α') ↿ (R ∩ᶜ S)) ∩ᶜ ((R ∩ᶜ S) ↾ (β ∩ᶜ β')))) := mkF (fc l2 (fc l3 (fc (fcap ((α ↿ R) ∩ᶜ (α' ↿ S)) ((R ↾ β) ∩ᶜ (S ↾ β'))) (fc (fcap ((α ∩ᶜ α') ↿ (R ∩ᶜ S)) ((R ∩ᶜ S) ↾ (β ∩ᶜ β'))) f0)))) (tyI (tyM _) (tyM _)) (by tauto5) -- uncited: ∗23·481
   exact ofEqF _ _ (mkF (fc k1 (fc k2 (fc k3 (fc l4 f0)))) (tyI (tyM _) (tyM _)) (by tauto5)) -- ∗13·17
 omit Eb in
 /-- **∗35·16**: (α↿R) ∩̇ S = α↿(R ∩̇ S) = R ∩̇ α↿S. "Similar proof to ∗35·13." -/
@@ -574,7 +574,7 @@ theorem p35_75 : Pr G Ax ((𝚲 : Kls G (A1 a)) ↿ R ≐ R ↾ (𝚲 : Kls G (A
   have g1 := eqF (Ax := Ax) _ _ (l21_1 L R β); have g2 := eqF (Ax := Ax) _ _ (l21_2 α R M) -- ∗35·21
   have o1 : Fa G Ax (A2 a b) (∊((L ↿ R) ↾ β) ⊃ᶠ ∊(L ↿ R)) := ⟨⟨tyM _, tyM _⟩, p35_441 (L ↿ R) β⟩ -- ∗35·441
   have o2 : Fa G Ax (A2 a b) (∊(α ↿ (R ↾ M)) ⊃ᶠ ∊(R ↾ M)) := ⟨⟨tyM _, tyM _⟩, p35_44 α (R ↾ M)⟩ -- ∗35·44
-  have l3 : Pr G Ax (bim L R β ≐ N) := .mp l1 (nulLe (L ↿ R) (bim L R β) (mkF (fc g1 (fc o1 f0)) ⟨tyM _, tyM _⟩ (by tauto5))) -- (3): (1) . ∗25·13
+  have l3 : Pr G Ax (bim L R β ≐ N) := .mp l1 (nulLe (L ↿ R) (bim L R β) (mkF (fc g1 (fc o1 f0)) ⟨tyM _, tyM _⟩ (by tauto5))) -- (3): (1) . ∗25·13; uncited: ∗23·54, to put ∗35·21 into ∗35·441
   have l4 : Pr G Ax (bim α R M ≐ N) := .mp l2 (nulLe (R ↾ M) (bim α R M) (mkF (fc g2 (fc o2 f0)) ⟨tyM _, tyM _⟩ (by tauto5))) -- (4): (2) . ∗25·13
   have t : ∀ (K K' : Rl G a b) [RdC Ax K] [RdC Ax K'], Pr G Ax (K ≐ N) → Pr G Ax (K' ≐ N) → Pr G Ax (K ≐ K') := fun K K' _ _ h h' => by5 E0.cc [h, h', eqTurn (Ax := Ax) K' N, eqJoin (Ax := Ax) K N K'] -- uncited: ∗21·21·22
   exact s_and E0.cc (t _ _ l1 l2) (s_and E0.cc (t _ _ l2 l3) (s_and E0.cc (t _ _ l3 l4) l4)) -- (1) . (2) . (3) . (4)
@@ -583,8 +583,8 @@ theorem p35_83 : Pr G Ax (allN (A1 a) (xIn a (uD Ax R) ⊃ᶠ ∊α) ⋏ allN (A
   have l2 : Pr G Ax (allN (A1 a) (xIn a (uD Ax R) ⊃ᶠ ∊α) ⋏ allN (A1 b) (xIn b (uI Ax R) ⊃ᶠ ∊β) ⊃ᶠ R ⋐ α ⇑ β) := leAtC _ _ ⟨okDs α R, okIs R β⟩ fun x y hx hy => -- (2) . ∗11·11·3
     by5 E0.cc [p33_14 (Ax := Ax) R hx hy, lAt (iD (Ax := Ax) R) α hx, lAt (iI (Ax := Ax) R) β hy, p35_103 (Ax := Ax) α β hx hy] -- (1): ∗33·14 . ∗22·46; Comm . ∗35·103
   have t0 := tyM R; have t1 : TY G (pushN (A2 a b) rnil) (rshift ∊α) := q_shift (tyM α) b; have t2 : TY G (pushN (A2 a b) rnil) ∊β := q_more (tyM β) _
-  have m1 : Pr G Ax (R ⋐ α ⇑ β ⊃ᶠ allN (A2 a b) (∊R ⊃ᶠ rshift ∊α)) := lnI (fc (f35_103 α β) f0) (p := ∊R ⊃ᶠ ∊(α ⇑ β)) ⟨t0, tyM _⟩ ⟨t0, t1⟩ (by tauto5) -- ∗35·103 . ∗11·391
-  have m2 : Pr G Ax (R ⋐ α ⇑ β ⊃ᶠ allN (A2 a b) (∊R ⊃ᶠ ∊β)) := lnI (fc (f35_103 α β) f0) (p := ∊R ⊃ᶠ ∊(α ⇑ β)) ⟨t0, tyM _⟩ ⟨t0, t2⟩ (by tauto5)
+  have m1 : Pr G Ax (R ⋐ α ⇑ β ⊃ᶠ allN (A2 a b) (∊R ⊃ᶠ rshift ∊α)) := lnI (fc (f35_103 α β) f0) (p := ∊R ⊃ᶠ ∊(α ⇑ β)) ⟨t0, tyM _⟩ ⟨t0, t1⟩ (by tauto5) -- ∗35·103; then each half by itself, by ∗3·26 under (x,y) (∗11·32), and not ∗11·391
+  have m2 : Pr G Ax (R ⋐ α ⇑ β ⊃ᶠ allN (A2 a b) (∊R ⊃ᶠ ∊β)) := lnI (fc (f35_103 α β) f0) (p := ∊R ⊃ᶠ ∊(α ⇑ β)) ⟨t0, tyM _⟩ ⟨t0, t2⟩ (by tauto5) -- the other half, by ∗3·27
   exact by5 E0.cc [l2, m1, m2, p33_35 (Ax := Ax) R α, p33_351 (Ax := Ax) R β] -- (3): ∗33·35·351; (2) . (3)
 omit Q0 Z0 H0 w0' k0' in
 /-- **∗35·85**: ∃!β .⊃. D‘(α↑β) = α. -/
@@ -758,7 +758,7 @@ theorem p35_89 : Pr G Ax ((∃!ᶜ β ⊃ᶠ (α ⇑ β).prod (β ⇑ γ) ≐ α
   have l1 : ∀ x z, G x = some a → G z = some c → Pr G Ax (rat2 x z ∊((α ⇑ β).prod (β ⇑ γ)) ≡ᶠ ∃!ᶜ β ⋏ rat2 x z ∊(α ⇑ γ)) := fun x z hx hz => by -- (1)
     have m1 : Pr G Ax (Th b ∊(α ⇑ β) ∊(β ⇑ γ) x z ≡ᶠ (rat x ∊α ⋏ rat z ∊γ) ⋏ .ex b ∊β) := exPull E2.rich E2.cc P0.pa.2.1 ⟨qrat_ok hx (tyM α), qrat_ok hz (tyM γ)⟩ (ty_Th hx hz (tyM _) (tyM _)) (tyM β) fun y hy => by -- ∗35·103 . ∗4·24 . ∗10·35
       rw [at_Th]; exact by5 E2.cc [p35_103 (Ax := Ax) α β hx hy, p35_103 (Ax := Ax) β γ hy hz]
-    have m2 : Pr G Ax (∃!ᶜ β ≡ᶠ .ex b ∊β) := p24_5 β -- ∗24·5, uncited
+    have m2 : Pr G Ax (∃!ᶜ β ≡ᶠ .ex b ∊β) := p24_5 β -- in PM (∗24·03), the definition
     exact by5 E2.cc [p34_1 (Ax := Ax) (α ⇑ β) (β ⇑ γ) hx hz, m1, m2, p35_103 (Ax := Ax) α γ hx hz] -- ∗34·1; ∗35·103
   have l2 : Pr G Ax (∃!ᶜ β ⊃ᶠ (α ⇑ β).prod (β ⇑ γ) ≐ α ⇑ γ) := eqAtC _ _ (okX β) fun x z hx hz => by5 E2.cc [l1 x z hx hz] -- ∗11·11·3 . ∗21·43, uncited
   have l3 : Pr G Ax (∼ᶠ∃!ᶜ β ⊃ᶠ (α ⇑ β).prod (β ⇑ γ) ≐ 𝚲) := s_impT E2.cc (genC2 E2.rich P2.pa.1 P2.pa.2.1 (u := ∼ᶠ∊((α ⇑ β).prod (β ⇑ γ))) (tyM ((α ⇑ β).prod (β ⇑ γ))) (C := ∼ᶠ∃!ᶜ β) (okX β) fun x z hx hz => by
@@ -901,7 +901,7 @@ omit cn w3 k3 w1 k1 w2 k2 in
 theorem l9 (W : Mk G Ax a a a a) [D11 W] [D1 W] (h1 : Pr G Ax (∃!ᶜ α ⊃ᶠ DoD W (α ⇑ α) (isK α))) (h2 : Pr G Ax (DoD W (𝚲 : Rl G a a) (isK (𝚲 : Kls G (A1 a))))) : Pr G Ax (DoD W (α ⇑ α) (isK α)) := by
   let T := α ⇑ α; let L : Rl G a a := 𝚲
   have I := dIs (Ax := Ax) W T; have J := dIs (Ax := Ax) W L
-  have m1 : Pr G Ax (T ≐ L ⊃ᶠ allN (A1 a) (xIn a (dV W T) ≡ᶠ xIn a (dV W L))) := s_impT Ea.cc (domEq W T L) (s_iff1 Ea.cc (I.eq43 J)) -- uncited: ∗13·12
+  have m1 : Pr G Ax (T ≐ L ⊃ᶠ allN (A1 a) (xIn a (dV W T) ≡ᶠ xIn a (dV W L))) := s_impT Ea.cc (domEq W T L) (s_iff1 Ea.cc (I.eq43 J)) -- uncited: ∗30·37 or the like. In Lean by the identity of relations, ∗13·12
   have m2 := J.toF h2 -- ∗33·29
   have m3 : Pr G Ax (T ≐ L ⊃ᶠ DoD W T (isK (𝚲 : Kls G (A1 a)))) := s_impT Ea.cc m1 (s_impT Ea.cc (lnI (fc m2 f0) (tyI I.tyx J.tyx) (tyI I.tyx (tyM _)) (by tauto5)) (s_iff2 Ea.cc (I.eqK 𝚲)))
   have m4 : Pr G Ax (α ≐ 𝚲 ⊃ᶠ (DoD W T (isK (𝚲 : Kls G (A1 a))) ⊃ᶠ DoD W T (isK α))) := by -- ∗24·51, and ∗20·22
@@ -976,7 +976,7 @@ theorem p35_92 : Pr G Ax (.ex (cl (A1 a)) (eqUp P) ⊃ᶠ (R ⋐ P ≡ᶠ allN (
   let α := Kls.var (A1 a) g hg; let T := α ⇑ α
   have K := iC (Ax := Ax) T
   have m1 := p35_91 (Ax := Ax) R α -- ∗35·91
-  have m2 : Pr G Ax (P ≐ T ⊃ᶠ (R ⋐ P ≡ᶠ R ⋐ T)) := by
+  have m2 : Pr G Ax (P ≐ T ⊃ᶠ (R ⋐ P ≡ᶠ R ⋐ T)) := by -- uncited: ∗23·55
     have e := k20_43 (Ax := Ax) P T
     have c1 := lines_two E0.rich E0.cc P0.pa (f0 (Ax := Ax)) (p := ∊P ≡ᶠ ∊T) (q := ∊R ⊃ᶠ ∊P) (r := ∊R ⊃ᶠ ∊T) (tyI (tyM _) (tyM _)) ⟨tyM _, tyM _⟩ ⟨tyM _, tyM _⟩ (by tauto5)
     have c2 := lines_two E0.rich E0.cc P0.pa (f0 (Ax := Ax)) (p := ∊P ≡ᶠ ∊T) (q := ∊R ⊃ᶠ ∊T) (r := ∊R ⊃ᶠ ∊P) (tyI (tyM _) (tyM _)) ⟨tyM _, tyM _⟩ ⟨tyM _, tyM _⟩ (by tauto5)

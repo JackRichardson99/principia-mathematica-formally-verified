@@ -3,7 +3,7 @@ number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emenda
 ∗35·02,280,definition,R↾β = x̂ŷ(xRy . y ∈ β),R↾β = x̂ŷ(xRy . y ∈ β),AS PRINTED,,,,star35_01
 ∗35·03,280,definition,α↿R↾β = x̂ŷ(x ∈ α . xRy . y ∈ β),α↿R↾β = x̂ŷ(x ∈ α . xRy . y ∈ β),AS PRINTED,,,,star35_01
 ∗35·04,280,definition,α↑β = x̂ŷ(x ∈ α . y ∈ β),α↑β = x̂ŷ(x ∈ α . y ∈ β),AS PRINTED,,,also p. 278,star35_01
-∗35·05,280,definition,Rʻx↑β = (Rʻx)↑β,Rʻx↑β = (Rʻx)↑β,AS PRINTED,,,"a rule about brackets: ""The last definition serves merely for the avoidance of brackets""; not used in the number",none
+∗35·05,280,definition,Rʻx↑β = (Rʻx)↑β,Rʻx↑β = (Rʻx)↑β,AS PRINTED,,,"a rule about brackets: ""The last definition serves merely for the avoidance of brackets""; used at ∗35·881, where ""DʻR↑β"" is (DʻR)↑β, and not cited there",none
 ∗35·1,280,proposition,x(α↿R)y .≡. x ∈ α . xRy,x(α↿R)y .≡. x ∈ α . xRy,AS PRINTED,,,,p35_1
 ∗35·101,280,proposition,x(R↾β)y .≡. xRy . y ∈ β,x(R↾β)y .≡. xRy . y ∈ β,AS PRINTED,,,no reference is printed,p35_101
 ∗35·102,280,proposition,x(α↿R↾β)y .≡. x ∈ α . xRy . y ∈ β,x(α↿R↾β)y .≡. x ∈ α . xRy . y ∈ β,AS PRINTED,,,no reference is printed,p35_102
