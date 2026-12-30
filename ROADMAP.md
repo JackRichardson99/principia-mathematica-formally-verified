@@ -76,6 +76,6 @@ The first-edition body remains the formalization base; log variants alongside pr
 1. Independent review of Section A, beginning with the 24 routes that differ from the printed ones.
 2. Review the drafts of ∗9–∗25 in the order given in §10 of the [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/f5d346f53531c7c063fa09ac9b79fe121ff1aaee/handover/cc-190/CC-190-REVIEW-PACKAGE.md), then ∗30 to ∗36.
 3. Decide which drafts to merge, and in what order.
-4. Inventory ∗37 and ∗38 from the printed pages before its proofs are attempted.
+4. Inventory ∗37 and ∗38 from the printed pages before their proofs are attempted.
 
 [Research tracking and governance](Research/Methodology/README.md) specifies review states, working issue fields and release gates. AI assistance: ChatGPT drafted this roadmap under the project lead's direction. Claude brought it up to date on 29 and 30 December 2026.
