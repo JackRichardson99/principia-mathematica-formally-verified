@@ -27,7 +27,7 @@ from inherited import EVIDENCE, evidence, not_carried, page as inherited_page, p
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32, 33]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -459,7 +459,7 @@ class Entries:
                     self.add(n, "M3." + t, "definition", "Research.M3")
 
     def own_proofs(self, root):
-        """∗30 (PR #229), ∗31 (PR #232) and ∗32 (PR #234). PM print a demonstration or references for each proposition, so there is no model. The proofs come with the audits."""
+        """∗30 (PR #229), ∗31 (PR #232), ∗32 (PR #234) and ∗33 (PR #237). PM print a demonstration or references for each proposition, so there is no model. The proofs come with the audits."""
         for d in OWN_PROOFS:
             for r in table(root, d + "/STATEMENT-FIDELITY.csv"):
                 n = num(r["number"])
@@ -500,6 +500,54 @@ def asked(r):
     sys.exit(f"{r['number']}: asked by {who!r}, which is neither PM nor ours")
 
 
+CONJECTURED = "conjectured model, ours: PM do not direct to it, and it is not followed"
+# What a printed proof uses and does not cite. From ∗33 on an audit has it in a column of its own, `uncited_numbers`. In an older one it stands in prose, and
+# prose also names the place of a step, another way to take it, the reference that it replaces, or a model. Codex (review of ∗33, 6.2) found that such numbers
+# had become dependencies at seven routes of ∗33, and that a field beginning "as in" had been skipped whole. So nothing is guessed any more: a field that is
+# not a plain list (`PLAIN`) is entered here by hand, and the build stops at one that is missing.
+# number -> (the numbers, what is wanting besides and has no number)
+CONVERSE = "the converse of ∗23·45, which PM print with ⊃ only"
+UNCITED = {
+    "20.57": ("20.21 20.25 12.1", ""), "21.57": ("21.21 21.25 12.11", ""),                                   # "∗20·25 for ∗13·183": the second is cited
+    **{n: ("", "other") for n in ("20.631", "20.632", "21.631", "21.632")},                                      # "citation not used"
+    "22.32": ("20.3 20.15", ""), "23.32": ("21.3 21.15", ""), "31.34": ("21.57 21.21 21.22", ""),                # in brackets: another way (Codex, review of ∗32, 1)
+    "22.6": ("20.17 12.1", ""), "22.94": ("20.17 12.1", ""), "23.6": ("21.17 12.11", ""), "23.94": ("21.17 12.11", ""),      # "for the printed ∗10·1"
+    "23.74": ("", CONVERSE), "25.47": ("23.51", CONVERSE),                                                       # ∗23·45 itself is cited there
+    "30.22": ("10.24", ""), "30.37": ("10.24", ""), "30.501": ("14.242", ""),
+    **{n: ("21.57", "") for n in ("31.131", "31.16", "31.21", "31.22", "31.33")}, "31.132": ("21.57 12.11", ""), "31.14": ("21.57 21.2", ""), "31.15": ("21.57 21.2", ""),
+    "31.41": ("21.57 21.18", ""), "31.51": ("21.57 21.18 21.17 12.11", ""),
+    "32.132": ("20.59 12.1", ""), "32.133": ("20.59 12.1", ""), "32.18": ("20.59", ""), "32.181": ("20.59", ""),
+    **{n: ("21.57 20.59 20.25", "") for n in ("32.24", "32.241")},                                               # "∗20·59 for a relation", which has no number in ∗21
+    **{n: ("21.57 20.15 20.59", "") for n in ("32.3", "32.31", "32.32", "32.33", "32.34", "32.35")},
+    "32.41": ("20.57 10.35 14.113", ""), "32.42": ("20.57", "")}
+PLAIN = r"(∗\d+(·\d+)+(,? \(?twice\)?)?|(a )?change of scope,? by ∗12·11?)"
+# Cited by PM at one step and wanting at another, so that the number is in both lists.
+ALSO_CITED = {"24.4": "22.51 22.57", "24.431": "22.51", "24.432": "22.51 22.57", "25.4": "23.51 23.57", "25.431": "23.51", "25.432": "23.51 23.57"}
+
+
+def uncited_in(r):
+    """(the numbers, what else is wanting) of a row of ROUTE-CLASSES.csv. A number that the route also cites must be one of `ALSO_CITED`."""
+    n = num(r["number"])
+    if "uncited_numbers" in r:
+        text = r["uncited_numbers"].strip()
+        if text != "none" and not re.fullmatch(r"∗\d+(·\d+)+( ∗\d+(·\d+)+)*", text):
+            sys.exit(f"{r['number']}: uncited_numbers has {text!r}, which is neither a list of numbers nor \"none\"")
+        ks = [num(k) for k in cited_numbers(text)]
+        rest = "other" if not ks and r["uncited"].strip() not in ("", "none") else ""
+    elif n in UNCITED:
+        ks, rest = UNCITED[n][0].split(), UNCITED[n][1]
+        if not set(ks) <= {num(k) for k in cited_numbers(r["uncited"])}:
+            sys.exit(f"{r['number']}: UNCITED has a number that the audit does not name: {r['uncited']!r}")
+    elif r["uncited"] and not re.fullmatch(PLAIN + r"([; ]+" + PLAIN + ")*", r["uncited"]):
+        sys.exit(f"{r['number']}: enter by hand in UNCITED what is wanting: {r['uncited']!r}")
+    else:
+        ks, rest = [num(k) for k in cited_numbers(r["uncited"])], ""
+    cited = {num(k) for k in cited_numbers(" ".join(r.get(c) or "" for c in ("printed_citations", "discharged_by_definition", "citations_substituted")))}
+    if set(ks) & cited != set(ALSO_CITED.get(n, "").split()):
+        sys.exit(f"{r['number']}: {sorted(set(ks) & cited)} is given as cited and as not cited")
+    return ks, rest
+
+
 def derived_from(r):
     """The numbers from which a left-out step is derived. A row without any is an error: no edge is lost in silence."""
     found = cited_numbers(r["derivation"])
@@ -516,10 +564,10 @@ def readings(root, dirs=None):
     for d in dirs:
         for r in table(root, f"{d}/ROUTE-CLASSES.csv"):
             done.add(r["number"])
-            if not re.match(r"citations? not used|as in ", r["uncited"]):
-                # in brackets: another way to take the step, which the route does not use. It stays in the note (Codex, review of ∗32, 1)
-                for k in cited_numbers(re.sub(r"for the printed \S+|\([^()]*\)", "", r["uncited"])):
-                    yield ("reading", r["number"], k, d.split("/")[1], "", "", "used, not cited", r["uncited"])
+            for k in uncited_in(r)[0]:
+                yield ("reading", r["number"], star(k), d.split("/")[1], "", "", "used, not cited", r["uncited"])
+            for k in cited_numbers(r.get("conjectured_model") or ""):
+                yield ("reading", r["number"], k, d.split("/")[1], "", "", CONJECTURED, r["reason"])
         for r in table(root, f"{d}/TACIT-STEPS.csv"):
             how = asked(r)
             for k in cited_numbers(r.get("pm_rule") or r["pm_rule_two_variables"]):
@@ -578,11 +626,11 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32", "handover/star33"]
 STAR23 = "handover/cc-167"
 STAR24 = "handover/star24"
 STAR25 = "handover/star25"
-OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32"]
+OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32", "handover/star33"]
 # Where PM print no reference at all: the page that sends the reader to another number, and its words.
 ANALOGY = {"23": ("226", "precisely analogous", "22"), "25": ("241", "precisely as in", "24")}
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
@@ -619,16 +667,20 @@ def second_table(root, L):
 
 # Slips of the transcription, by the page notes of PR #195 and #218: what the page of 1910 has, and what stands in its place there.
 # The slip stays in printed-citations.csv and in the graph, under its own name. Nothing is reckoned from it: see `as_printed`.
-ON_THE_PAGE = {("22.59", "10.22"): "", ("22.61", "22.44"): "44.58", ("22.61", "22.58"): "44.58", ("24.42", "24.41"): "24.411"}
+ON_THE_PAGE = {("22.59", "10.22"): "", ("22.61", "22.44"): "44.58", ("22.61", "22.58"): "44.58", ("24.42", "24.41"): "24.411",
+               ("33.263", "10.28"): "", ("33.263", "10.27"): ""}      # p. 265 has "∗10·28·27"; the transcription "∗10∗28∗27"
 SLIPS = {(n, wrong) for (n, _), wrong in ON_THE_PAGE.items() if wrong}
 SLIP = "in the transcription only, not in PM"
 # Citations that PM corrected themselves in the errata of 1912 (Vol. II, "Additional errata to Volume I"; PR #225 has the list):
 # (number, as corrected) -> as printed in 1910. The transcription's note says that the errata of all three volumes are worked in.
-CORRECTED = {("5.11", "2.5"): "2.51", ("5.12", "2.51"): "2.52", ("31.16", "23.35"): "21.35", ("32.35", "32.3"): "32.2"}
+CORRECTED = {("5.11", "2.5"): "2.51", ("5.12", "2.51"): "2.52", ("31.16", "23.35"): "21.35", ("32.35", "32.3"): "32.2",
+             ("33.16", "22.34"): "20.34", ("33.26", "23.34"): "21.34"}
 # Where it has worked in only a part: ∗31·16 has ∗21·35 in the 2nd and 4th lines (p. 253, page image), PM correct both, and the
 # transcription only the 2nd. The printed number stays in the index and in the graph under its own name, and nothing is reckoned from it.
 SUPERSEDED = {("31.16", "21.35")}
 PUT_RIGHT = "as printed, corrected by PM in 1912"
+# A printed citation of a number that is not in PM, which their errata do not mention (p. 263, page image). The edge says so; no emendation is made here.
+NOT_IN_PM = {("33.125", "32.123")}
 # Weakest first: the precedence of CC-126, which Jack and Codex approved.
 PRECEDENCE = ["UNRESOLVED", "ALTERNATIVE", "PARTIAL", "RECONSTRUCTED", "EXACT-ANALOGUE", "EXACT"]
 
@@ -791,6 +843,9 @@ def check_columns(root, dirs=None):
         bad += [(d, "ROUTE-CLASSES.csv", c) for c in need if c not in rows[0]]
         if any(int(num(r["number"]).split(".")[0]) >= 30 for r in rows) and "citations_as_printed" not in rows[0]:
             bad.append((d, "ROUTE-CLASSES.csv", "citations_as_printed"))
+        if any(int(num(r["number"]).split(".")[0]) >= 33 for r in rows):
+            bad += [(d, "ROUTE-CLASSES.csv", "uncited_numbers")] * ("uncited_numbers" not in rows[0])
+            bad += [(d, "CONCORDANCE.csv", "printed_here")] * ((root / d / "CONCORDANCE.csv").exists() and "printed_here" not in table(root, d + "/CONCORDANCE.csv")[0])
         if own:
             bad += [(d, "INHERITED-FIDELITY.csv", c) for c in {**dict.fromkeys(need), **dict.fromkeys(rows[0])} if "inherit" in c and c not in own[0]]
     return bad
@@ -1040,7 +1095,7 @@ def build(root, raw):
         n, c = r["entry"], r["citation"]
         if not c or n not in E.kind:
             continue
-        edges.append(("printed", star(n), star(c) if "." in c else c, r["place"], "", "", f"p. {r['page']}", " ".join(star(x) for x in r["family"].split()) or (f"as corrected in PM's errata of 1912; {star(CORRECTED[n, c])} is printed" if (n, c) in CORRECTED else "") or ("read from the page; the transcription has " + (star(ON_THE_PAGE[n, c]) if ON_THE_PAGE[n, c] else "no such number") if (n, c) in ON_THE_PAGE else "")))
+        edges.append(("printed", star(n), star(c) if "." in c else c, r["place"], "", "", f"p. {r['page']}", " ".join(star(x) for x in r["family"].split()) or (f"as corrected in PM's errata of 1912; {star(CORRECTED[n, c])} is printed" if (n, c) in CORRECTED else "") or ("read from the page; the transcription has " + (star(ON_THE_PAGE[n, c]) if ON_THE_PAGE[n, c] else "no such number") if (n, c) in ON_THE_PAGE else "") or (f"as printed; PM have no {star(c)}, and their errata do not mention it" if (n, c) in NOT_IN_PM else "")))
         members = r["family"].split() or [c]
         got = set().union(*(reach[n][m] for m in members))
         roles = set(E.results[n].values())
@@ -1116,13 +1171,14 @@ def build(root, raw):
         for r in table(root, d + "/ROUTE-CLASSES.csv"):
             n = num(r["number"])
             follow[n] |= {num(k) for k in cited_numbers(r["printed_citations"] + " " + r["discharged_by_definition"])}
-            uncited[n] = r["uncited"]
+            ks, rest = uncited_in(r)
+            uncited[n] = ({star(k) for k in ks}, rest, r["uncited"])
             why[n] = "; ".join(x for x in (r["uncited"] and (r["uncited"] if "not used" in r["uncited"] or r["uncited"].startswith("as in") else "not cited: " + r["uncited"]),
                                           r["exchanges"] and "exchange: " + r["exchanges"], r["emendations"]) if x) or r["reason"]
     impact = assessment(judged, follow, omitted, E.kind, E.page, why, uncited, E.route, order, star)
     read = defaultdict(set)
     for e in edges:
-        if e[0] == "reading" and e[2].startswith("∗") and not e[6].startswith(("left out", "in Lean only")):
+        if e[0] == "reading" and e[2].startswith("∗") and not e[6].startswith(("left out", "in Lean only", "conjectured")):
             read[num(e[1])].add(num(e[2]))
     figures = inherited_page(judged, follow, omitted, read, order, star, rows, inherits)
     owned, uses = defaultdict(list), defaultdict(set)      # the Lean proofs of each number, and what each uses
@@ -1203,6 +1259,11 @@ KNOWN_DIFFERENCES = {
     "31.14": ("23.02", ""), "31.16": ("23.04", ""),    # a definition that the audit names and PM do not
     "31.15": ("31.14 23.03", ""), "31.22": ("31.21", ""), "31.24": ("31.23", ""),      # "similar proof": the one before it
     "32.15": ("32.14", ""), "32.241": ("32.24", ""),   # the same
+    # ∗33: nothing is printed at thirteen numbers. At twelve of them (∗33·101 to ·152, ·61 and ·62, without ·103) the audit takes the model from the note of p. 262,
+    # which is about ᗡ and C and not about F; definitions of ᗡ, C and F that the audit names; "similar proof" and "proof as in" otherwise
+    "33.101": ("33.1 33.02", ""), "33.102": ("33.1 33.03", ""),
+    **{f"33.{a}": (f"33.{b}", "") for a, b in (("111", "11"), ("112", "11"), ("121", "12"), ("122", "12"), ("131", "13"), ("132", "13"), ("151", "15"), ("152", "15"),
+                                             ("61", "6"), ("62", "6"), ("182", "181"), ("21", "2"), ("251", "25"), ("252", "25"), ("261", "26"), ("264", "263"), ("271", "27"), ("41", "4"))},
     **{f"32.3{i}": ("32.3", "") for i in range(1, 6)}}  # the note below them, as PM corrected it: see IN_A_NOTE
 
 # Names that PM print and the list by lines of ∗24 (#218) leaves out. They are propositional and stand there under T1. No class turns on them.
@@ -1233,10 +1294,12 @@ def audited_citations(root, rows, dirs=None):
     names = {r["citation"] for r in rows if r["citation"] and "." not in r["citation"]}
     for d in AUDITED if dirs is None else dirs:
         routes = [r for r in table(root, d + "/ROUTE-CLASSES.csv") if num(r["number"]).split(".")[0] not in ANALOGY]
-        lines, column = defaultdict(str), "citation_as_printed_or_what_is_added"
+        lines, here, column = defaultdict(str), defaultdict(list), "citation_as_printed_or_what_is_added"
         if (root / d / "CONCORDANCE.csv").exists():
             for r in table(root, d + "/CONCORDANCE.csv"):
                 lines[num(r["number"])] += " " + (r.get(column) or "")
+                if "printed_here" in r:
+                    here[num(r["number"])].append(r["printed_here"])
         for r in routes:
             n = num(r["number"])
             hand = {num(k) for k in cited_numbers(r["printed_citations"] + " " + r["discharged_by_definition"])} - {n}
@@ -1252,7 +1315,14 @@ def audited_citations(root, rows, dirs=None):
                 other = named(full) ^ named(r["printed_citations"] + " " + r["discharged_by_definition"])
                 if whole - page or page - whole != NAMES_NOT_IN_FULL.get(n, set()) or other:
                     out.append((n, d + ", citations_as_printed", whole - page, page - whole | other))
-            if lines[n].strip():
+            if here[n]:                                # what the page has at each line, in a column of its own: nothing is read from prose
+                named = lambda text: {w for w in names if re.search(rf"\b{w}\b", text)}
+                said = {k for x in here[n] for k in {num(k) for k in cited_numbers(x)} | named(x)} - {n}
+                # "Proof as in ∗33·3" is printed at the route and at no line of it: the lines are ours. The model is compared above, in `citations_as_printed`
+                page = set() if r.get("basis") == "as in" else {CORRECTED.get((n, c), c) for c in index[n]} - {n}
+                if said != page or any(x.strip() == "" for x in here[n]):
+                    out.append((n, d + "/CONCORDANCE.csv, printed_here", said - page, page - said))
+            elif lines[n].strip():
                 text = lines[n] + " " + r["printed_citations"]
                 said = {w for w in names if re.search(rf"\b{w}\b", text)}
                 lost = index[n] - {num(k) for k in cited_numbers(text)} - said - {n}
@@ -1283,7 +1353,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
     out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
-            "One count for each citation of an entry through ∗32, by place in the text. \"Demonstration\" takes in second",
+            "One count for each citation of an entry through ∗33, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
             row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
     c = Counter((r[3], r[2] == "prose") for r in status)

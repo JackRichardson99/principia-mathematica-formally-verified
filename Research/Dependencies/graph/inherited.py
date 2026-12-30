@@ -88,9 +88,48 @@ def lists_only(text):
     return True
 
 
+# One canonical spelling: "℩" (U+2129) for the inverted iota of a description and "ʻ" (U+02BB) for "R of x". The upright iota, with which the standard writes ∗20·57,
+# is no letter here in any of its forms. Codex, review of ∗33, 7.2: "(ια)(fα)" had passed as a class.
+LETTERS = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZαβγδεζηθκλμνξπρςστυφϕχψωΛᗡ"
+
+
+def marked(c):
+    """A mark on a letter: hat, dot, breve or arrow."""
+    return "\u0300" <= c <= "\u036f" or "\u20d0" <= c <= "\u20ff"
+
+
 def known_signs(text):
-    """Letters with their marks, digits, and the signs that this module has a rule for. "⊢" is no part of a formula."""
-    return all(unicodedata.category(c)[0] in "LM" or c.isdigit() or c in CONNECTIVES + BETWEEN + BEFORE + "()[]{}.:,′" for c in text)
+    """The letters of `LETTERS` with their marks, digits, and the signs that this module has a rule for. "⊢" is no part of a formula."""
+    return all(c in LETTERS or marked(c) or c in "0123456789" or c in CONNECTIVES + BETWEEN + BEFORE + "()[]{}.:,′" for c in unicodedata.normalize("NFD", text))
+
+
+def term(text):
+    """"relation", "class", or nothing if the text is not a term of one of the two kinds. For `equality_ending`, which must not take a formula for a term.
+      relation = a capital Latin letter but V, ᗡ, Cnv, sg or gs, Λ or V with a dot, with marks and primes; an abstract with two hats; relations joined by ∩, ∪ with a dot, ⊍ or |; ∸ before one;
+      class    = a small Greek letter, Λ, V, with primes; an abstract with one hat; classes joined by ∩ or ∪; − before one;
+      abstract = small letters with hats and then a formula in round or curly brackets. Brackets of any kind may stand round a term.
+    What kind a letter really has only the audit can say. A description is neither."""
+    text = unicodedata.normalize("NFD", text)
+    if not text or in_brackets(text) is None or not known_signs(text):
+        return ""
+    flat, joints, i = outside(text), [], 0
+    for m in re.finditer(r"([∩∪])(\u0307?)|[⊍|]", flat):
+        joints.append((m.start(), m.end(), "relation" if m[2] or not m[1] else "class"))
+    if joints:
+        cuts = [0, *(x for a, b, _ in joints for x in (a, b)), len(text)]
+        kinds = {term(text[a:b]) for a, b in zip(cuts[::2], cuts[1::2])} | {k for _, _, k in joints}
+        return kinds.pop() if len(kinds) == 1 else ""
+    if text[0] in "−∸":
+        kind = "class" if text[0] == "−" else "relation"
+        return kind if term(text[1:]) == kind else ""
+    if text[0] in PAIRS.values() and len(in_brackets(text)) == 1 and text[-1] in PAIRS:
+        return term(text[1:-1])
+    if m := re.fullmatch(r"((?:[a-zα-ωϕ]\u0302){1,2})[({](.+)[)}]", text):
+        whole = len(in_brackets(text)) == 1 and well_formed(m[2]) and not term(m[2]) and not re.fullmatch(r"\w", m[2])
+        return ("class" if m[1].count("\u0302") == 1 else "relation") if whole else ""
+    if re.fullmatch(r"[α-ωϕΛV]′*", text):
+        return "class"
+    return "relation" if re.fullmatch(r"(?:[A-UW-Zᗡ][\u0300-\u036f\u20d0-\u20ff]*|Cnv|sg|gs|[ΛV]\u0307)′*", text) else ""
 
 
 def well_formed(text):
@@ -159,10 +198,11 @@ def equality_ending(line, proposition):
     that the argument letters are not in it; the line may have "Hp" for it. ∗11·3 (∗10·21) is for the second form only.
     A description on either side, or in it, is refused. That two descriptions hold of the same arguments does not show that they are equal, for they may describe nothing,
     and p. 272 lets no proof of existence and no change of scope go. Such a case needs a record of its own and a decision.
-    What this cannot see is for the audit to say in the column `ending_checked`: that the line is the last that PM print, that x and y are the argument
+    "℩" and "ʻ" are the one way to write them (`LETTERS`), and brackets side by side, as in "(…)(…)", are refused as well. Each side must be a `term`, and of the kind that the line asks for.
+    What this cannot see is for the audit to say in the column `ending_checked`: that the line is the last that PM print, that the letters are of these kinds, that x and y are the argument
     letters, of the types of the two relations, and that neither is free in the hypothesis. A letter is looked for by its shape alone,
     so one that is bound in the hypothesis is refused too. If the line or the proposition is put in another form for this check, as by a new bound letter,
-    `ending_checked` begins with "yes, normalized" and `ending_as_printed` has PM's own words. `ending_obligations` must say "none": no proof of existence, no scope
+    `ending_form` is "normalized" and `ending_as_printed` has PM's own words; that the two say the same is for the audit to see. `ending_obligations` must say "none": no proof of existence, no scope
     and nothing else is open before ∗11·11 and ∗21·43 can be applied to these very expressions."""
     bare = lambda t: t[1:-1] if re.fullmatch(r"\([^()]*\)|\{[^{}]*\}", t) else t
     one, two = under_hypothesis(line), under_hypothesis(proposition)
@@ -171,10 +211,13 @@ def equality_ending(line, proposition):
     cut, sides = main_connective(one[1]), sides_of(two[1])
     if not cut or cut[1] != "≡" or not sides or any(c in CONNECTIVES + ".:" for t in (cut[0], cut[2], *sides) for c in outside(t)) or any(c in "ʻ℩" for t in sides for c in t):
         return set()
-    for form, plain, under in ((r"([a-z])∈(.+)()", {"10.11", "20.43"}, "10.21"), (r"([a-z])([A-ZΛ][\u0300-\u036f\u20d0-\u20ff]*′*|\(.+\)|\{.+\})([a-z])", {"11.11", "21.43"}, "11.3")):
+    for form, plain, under in ((r"([a-z])∈(.+)()", {"10.11", "20.43"}, "10.21"), (r"([a-z])([A-ZΛᗡ][\u0300-\u036f\u20d0-\u20ff]*′*|\(.+\)|\{.+\})([a-z])", {"11.11", "21.43"}, "11.3")):
         m = [re.fullmatch(form, t) for t in (cut[0], cut[2])]
         if all(m):
             (x, a, y), (x2, b, y2) = m[0].groups(), m[1].groups()
+            kind = "relation" if y else "class"
+            if {term(a), term(b)} != {kind} or any(")(" in t for t in sides):
+                return set()
             if (x, y) == (x2, y2) and x != y and [bare(a), bare(b)] == [bare(t) for t in sides] and not {x, y} - {""} & set(two[0] + two[1]):
                 return plain | ({under} if two[0] else set())
             return set()
@@ -192,7 +235,7 @@ def class_transfer(identity, prop, lemma, between):
 
 
 # The evidence for N22 and N24 goes with the record, each field by its name. In T4-STEPS.csv each has a column of that name.
-EVIDENCE = ("identity", "identity_between", "property_transferred", "last_line", "proposition", "ending_checked", "ending_obligations", "ending_as_printed")
+EVIDENCE = ("identity", "identity_between", "property_transferred", "last_line", "proposition", "ending_checked", "ending_form", "ending_obligations", "ending_as_printed")
 MARK = " | evidence: "
 
 
@@ -221,9 +264,10 @@ def evidence(record):
 
 
 def ending_vouched(has):
-    """What the audit must say of an ending under p. 272: see `equality_ending`."""
-    said = has.get("ending_checked", "")
-    return bool(re.match(r"yes\b", said)) and has.get("ending_obligations", "").strip() == "none" and ("normalized" not in said or bool(has.get("ending_as_printed", "").strip()))
+    """What the audit must say of an ending under p. 272: see `equality_ending`. Every field has fixed words and nothing is read from prose. Codex, review of ∗33, 7.4:
+    "yes, Normalized" had passed without PM's wording."""
+    form, own = has.get("ending_form", ""), has.get("ending_as_printed", "").strip()
+    return has.get("ending_checked") == "yes" and has.get("ending_obligations") == "none" and (form == "as printed" and not own or form == "normalized" and bool(own))
 
 
 def permits(source, target, record=None, applied=True):
@@ -257,9 +301,24 @@ def not_carried(left):
     return sorted(bad)
 
 
+# Weakest first, as in build_graph.py. ALTERNATIVE has no route yet.
+WEAKEST = ("UNRESOLVED", "ALTERNATIVE", "PARTIAL")
+
+
 def inherits(judged, follow, more=None):
-    """The EXACT routes with a PARTIAL route anywhere behind them. `more`: number -> further numbers to follow."""
-    more, out = more or {}, set()
+    """The EXACT routes whose inherited class is PARTIAL: a PARTIAL route stands behind them and nothing weaker."""
+    return {n for n, classes in classes_behind(judged, follow, more).items() if next((c for c in WEAKEST if c in classes), None) == "PARTIAL"}
+
+
+def goes_back(judged, follow, more=None, to="PARTIAL"):
+    """The EXACT routes with a PARTIAL route anywhere behind them, whatever else stands there. Not the inherited class: until ∗33 the two agreed at every
+    route, since nothing went back to an UNRESOLVED one, and this count was given out for the other (Codex, review of ∗33, 2.5)."""
+    return {n for n, classes in classes_behind(judged, follow, more).items() if to in classes}
+
+
+def classes_behind(judged, follow, more=None):
+    """EXACT route -> the local classes of the routes anywhere behind it. `more`: number -> further numbers to follow."""
+    more, out = more or {}, {}
     for n in judged:
         if judged[n]["local"] != "EXACT":
             continue
@@ -269,8 +328,7 @@ def inherits(judged, follow, more=None):
             new = (set(follow.get(m, ())) | set(more.get(m, ()))) - seen
             seen |= new
             todo += new
-        if any(m in judged and judged[m]["local"] == "PARTIAL" for m in seen - {n}):
-            out.add(n)
+        out[n] = {judged[m]["local"] for m in seen - {n} if m in judged}
     return out
 
 
@@ -321,8 +379,13 @@ def page(judged, follow, omitted, read, order, star, rows, apart):
     b = inherits(judged, follow, omitted)
     named = inherits(judged, follow, {n: ks & (P221 | P221_REL) for n, ks in omitted.items()})
     wide = inherits(judged, follow, {n: set(omitted.get(n, ())) | set(read.get(n, ())) for n in {*omitted, *read}})
-    if not a <= b <= wide:
+    more = {n: set(omitted.get(n, ())) | set(read.get(n, ())) for n in {*omitted, *read}}
+    back, back2 = goes_back(judged, follow), goes_back(judged, follow, omitted)
+    open_, open2 = goes_back(judged, follow, to="UNRESOLVED"), goes_back(judged, follow, omitted, "UNRESOLVED")
+    if not back <= back2 <= goes_back(judged, follow, more) or not open_ <= open2:
         raise SystemExit("a route is freed by following more references")
+    if a != back - open_ or b != back2 - open2:
+        raise SystemExit("the inherited class is not the weakest one behind the route")
     say = lambda s: f"{len(s)} of {len(exact)}"
     out = ["# Inherited PARTIAL: the two figures and their scope", "",
            "Generated by `build_graph.py` (`inherited.py`); do not edit. Provisional. **Nothing here has been independently verified.**", "",
@@ -338,8 +401,16 @@ def page(judged, follow, omitted, read, order, star, rows, apart):
            "- They count routes whose *local* class is EXACT. Inheriting PARTIAL does not change that class.",
            "- They are about fidelity to the printed text, and not about derivability. Every proposition counted has a Lean proof, under the premisses that its statement gives.",
            "- The expanded graph is **not** the graph of what the Lean proofs use. That is the layer `lean`, and neither figure follows it.",
-           f"- ∗1 to ∗13 have no classes and count for nothing. So the other {len(exact - a)} and {len(exact - b)} routes are not cleared: only nothing PARTIAL from ∗14 on is known behind them.",
-           "- UNRESOLVED does not count as PARTIAL. No classed route goes back to an UNRESOLVED one.", "",
+           f"- ∗1 to ∗13 have no classes and count for nothing. So the other {len(exact - a)} and {len(exact - b)} routes are not cleared: only nothing PARTIAL from ∗14 on is known behind them, or an UNRESOLVED route besides.",
+           "- The inherited class is the *weakest* class behind the route, and UNRESOLVED is weaker than PARTIAL. So a route that goes back to both inherits UNRESOLVED and is in neither figure.", "",
+           "## Inheriting PARTIAL, and going back to a PARTIAL route", "",
+           "These are two notions. Until ∗33 they gave the same count, since no classed route went back to an UNRESOLVED one. The figures to quote are those of the first row.", "",
+           row(["EXACT routes", "Printed citations", "Expanded graph"]), "|---|---|---|",
+           row(["inherit PARTIAL: it is the weakest class behind them", say(a), say(b)]),
+           row(["inherit UNRESOLVED", say(open_), say(open2)]),
+           row(["go back to a PARTIAL route, whatever else stands behind them", say(back), say(back2)]), "",
+           "They inherit UNRESOLVED: " + (" ".join(star(n) for n in sorted(open2, key=order)) or "none") + ". Of all classed routes: " +
+           (" ".join(star(n) for n in sorted((n for n in rows if apart[n]["with_omitted"][0] == "UNRESOLVED"), key=order)) or "none") + ". `impact-*.csv` and `sensitivity-*.csv` count the last row.", "",
            "## By section", "",
            row(["", "EXACT", "Printed citations", "Expanded graph", "Difference"]), "|---|---|---|---|---|"]
     count = lambda s: Counter(n.split(".")[0] for n in s)
@@ -351,11 +422,12 @@ def page(judged, follow, omitted, read, order, star, rows, apart):
     out += [row([w, *(sum(judged[n]["basis"] == k for n in s) for s in (exact, a, b))]) for w, k in (("printed lines", "lines"), ("references alone", "references"))]
     old = {n for n in exact if order(n)[0] <= 25}
     if old != exact:
-        ends = [e for e in (25, 30, 31) if e < max(order(n)[0] for n in exact)]
+        ends = [e for e in (25, 30, 31, 32) if e < max(order(n)[0] for n in exact)]
         upto = [(e, {n for n in exact if order(n)[0] <= e}) for e in ends]
         out += ["", "Figures quoted earlier have a shorter range: " + "; ".join(f"through ∗{e}, {len(a & o)} and {len(b & o)} of {len(o)}" for e, o in upto) + ". Say which range is meant."]
-    if b != {n for n in exact if apart[n]["with_omitted"][0] == "PARTIAL"}:
-        raise SystemExit("the second figure is not that of the reading `with_omitted`")
+    for s, name in ((a, "printed"), (b, "with_omitted")):
+        if s != {n for n in exact if apart[n][name][0] == "PARTIAL"}:
+            raise SystemExit(f"a figure is not that of the reading `{name}`")
     out += ["", f"## The {len(b - a)} routes that make the difference", "", " ".join(star(n) for n in sorted(b - a, key=order)), "",
             "The references that PM announce they will omit are of three kinds: the four that p. 221 names (∗22·33 ·34 ·35 and ∗20·43; for ∗23 and ∗25 their counterparts), propositions of ∗10 under the notices of ∗22, and from ∗32·14 on ∗20·57 under that of p. 257.",
             f"The four alone give {say(named)}." + (" The rest change nothing: ∗10 has no classes, and an EXACT route with ∗20·57 behind it has another PARTIAL route behind it by p. 221 or by its citations." if named == b else ""), "",
