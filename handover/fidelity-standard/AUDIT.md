@@ -1,6 +1,6 @@
 # The routes of ∗14, ∗20 and ∗21 under the approved standard
 
-26 December 2026 · Claude (AI-assisted). Standard: `STANDARD.md`, version 2.2. **Provisional**: every class here awaits review.
+26 December 2026 · Claude (AI-assisted). Standard: `STANDARD.md`, version 2.2. **Provisional**. (On 26 December: "every class here awaits review".) Codex has since reviewed a part, §13; it did not go through all 150 routes, read the pages or run Lean.
 Lean checks the proofs and the lemmas named. It does not check a class.
 
 127 routes were gone through one by one: the 102 of PR #186 (audited before in PR #200) and the 25 of PR #189 (sixteen once called exact, nine in part;
@@ -188,3 +188,86 @@ At ∗20·81 PM cite ∗10·121 and ∗10·13 for a point about significance tha
 | EXACT, and RECONSTRUCTED at worst | 1 | 1 |
 
 "Nothing weaker behind it" is counted within ∗14, ∗20 and ∗21. ∗9 to ∗13 still have no classes.
+
+## 10. The questions of §§8 and 9, decided
+
+28 December 2026. Jack relayed Codex's directions (`STANDARD.md` §§4.5, 5.1). They answer questions 1 to 3 of §9 and the question on ∗20·6 in §8. Those sections are left as they were written.
+
+| Question | Decision | Class before | Class now | Record |
+|---|---|---|---|---|
+| ∗14·3 | stays UNRESOLVED; the restricted reconstruction apart | UNRESOLVED | UNRESOLVED | `STAR14-3.md` |
+| α at ∗20·53 ·54, R at ∗21·53 ·54 | the restricted reading is accepted; the other is kept apart | EXACT | EXACT | `ALTERNATIVE-READINGS.csv` |
+| ∗10·01 at ∗20·6 | a proved equivalence is allowed | EXACT | EXACT | `DEFINITIONS-BY-EQUIVALENCE.csv` |
+| the same at ∗21·6 | the same | EXACT-ANALOGUE | EXACT-ANALOGUE | the same |
+
+**No local or inherited class changes, and no count.** In `ROUTE-CLASSES.csv` seven reasons are reworded, to say that the point is decided and where the alternative is, and two rows have one ground more (below). Question 4 of §9, ∗20·81 against ∗20·631, was not decided.
+
+**Analogy with ∗21 (p. 212).** The numbers of ∗10 used for two variables in the routes of ∗21 were looked through again, since a missing counterpart in ∗11 is not authorized of itself. ∗10·32 at ∗21·21, ∗10·301 at ∗21·22 and ∗10·43 at ∗21·3 are printed there by PM
+themselves. Two are not: ∗10·321 at ∗21·13 and ∗10·322 at ∗21·14 come from the lines of ∗20·13 and ∗20·14, and ∗11 has no counterpart of either. We had taken them by p. 212, and that is no longer enough.
+Both routes are PARTIAL already, on ∗11·55 and ∗13·16. This is a third ground, and their column "uncited" now names it. `STAR20-13-14.md` §7 says of ∗10·321 what was held before.
+
+**New Lean:** `Research/M3/DecidedReadings.lean`, four theorems. `def_10_01` is ∗10·01 for every formula, and `p20_6_by_def` gives ∗20·6 as a case of it. `p20_53_wide` and `p20_54_wide` show what ∗20·17 gives on the readings not adopted.
+
+**E1 (∗14·111, p. 184).** Reported on the same day by the work on the printed pages (CC-186, CC-187), which will have its own record: the authors' "Additional errata to Volume I", in Volume II (1912), have for the last line 'for second "x = c" read "x = b"'. That confirms that x = c is printed twice. But the second
+stands after ψ, so the authors' correction gives φ the c and ψ the b, and the proposition has it the other way. E1 changes the first, which is what the proposition needs. It is kept, and is ours and not theirs. ∗14·111 is PARTIAL either way.
+
+## 11. Page 161 accepted, and T5
+
+29 December 2026. Jack accepted p. 161 as authority for two-variable forms that ∗11 does not state, and relayed Codex's five conditions (`STANDARD.md` §4.6, version 2.3). In the 150 routes it concerns two, ∗21·13 (∗10·321) and ∗21·14 (∗10·322), which §10 had given a third ground for being PARTIAL.
+
+| Condition | ∗10·321 at ∗21·13 | ∗10·322 at ∗21·14 |
+|---|---|---|
+| 1. identifiable | cited in the third line of ∗20·13 | cited in the last line of ∗20·14 |
+| 2. structure | (x, y) for x, and nothing else | the same |
+| 3. binding, scope, freshness, types | `xy_10_321`: (x) over (y), as ∗11·01; types predicative; unused variables by `Rich` | `xy_10_322`: the same |
+| 4. derivable | `analogues21_pure`, without any further axiom | the same |
+| 5. nothing concealed | the route draws no more from it than it says | the same |
+
+The authority for the use is p. 212, where that for ∗23 is p. 226. So the third ground falls, and "uncited" no longer names the two. **Both routes stay PARTIAL,** on the uncited ∗11·55 and ∗13·16, by the decision of 26 December. No class and no count of the 150 routes changes.
+In ∗23 five routes go back to EXACT-ANALOGUE (`../cc-167/ROUTES.md` §9, on `claude/star23-24-decisions-cc178`).
+
+**New Lean:** `Research/M3/Analogues21.lean`, seven theorems: the two propositions for one variable as printed, for two, and for any list of arguments.
+
+## 12. E1 and the authors' own correction
+
+29 December 2026, decided by the project's coordinator under the authority that Jack delegated; Codex concurs; not adopted by Jack in his own words, so provisional (§14): **E1 is kept, and recorded as departing from the authors' own errata.** ∗14·111 stays PARTIAL.
+
+| Last line of the demonstration, p. 184 | after φ | after ψ |
+|---|---|---|
+| as printed | φx .≡ₓ. x = c | ψx .≡ₓ. x = c |
+| "Additional errata to Volume I" (Volume II, 1912): 'for second "x = c" read "x = b"' | φx .≡ₓ. x = c | ψx .≡ₓ. x = **b** |
+| E1 | φx .≡ₓ. x = **b** | ψx .≡ₓ. x = c |
+| the proposition itself, and the line before | b | c |
+
+The matrix is f(b, c), with b belonging to φ and c to ψ. The authors' correction exchanges the two; E1 agrees with the proposition. ∗14·112, "as in ∗14·111", carries E1, which is ours, and stays RECONSTRUCTED.
+
+## 13. After Codex's review of the CC-190 package
+
+29 December 2026. Codex read the records and selected Lean proofs of PR #227 and what it rests on, and wrote that it did not open the printed pages or run Lean. We reproduced each finding below before changing anything. **No local or inherited class changes, and no count.**
+
+| Finding | Reproduced? | Done |
+|---|---|---|
+| T5 (3): a proved schema does not show that a substitution meets the side conditions | yes; the register spoke of the schema only | `STANDARD.md` §4.6; new column "condition_3_at_this_use" in `UNNUMBERED-ANALOGUES.csv` |
+| ∗20·81 RECONSTRUCTED, ∗20·631 PARTIAL: keep both (§9, question 4) | yes: `p20_81_3` and `p20_81_lines` use the equality of types that `p20_81_type` proves; `g_631` puts typing evidence together again and uses no citation | both kept; Codex concurs with the classes as they were. For the status see §14 |
+| ∗20·631: the citations should include ∗20·01 and ∗10·121 | yes, p. 207 read again | corrected, and marked as references in prose |
+| "30 notices" is out of date | yes, once, in `CLAUDE-HANDOVER.md` | 35 |
+
+Codex also concurred in what was decided provisionally, which does not adopt it (§14): E1 at ∗14·111 (§12), the rule on the authors' corrections (`STANDARD.md` §4.7), and the use of T5 through p. 212 for ∗21·13 and ∗21·14. That use was ours: the ruling as relayed named pp. 161 and 226.
+
+**Two more of the same kind, found by comparing all of `CONCORDANCE.csv` with `ROUTE-CLASSES.csv`.** ∗20·632 lacked ∗10·122, which PM name in prose (p. 207). ∗14·27 lacked ∗10·23 and ∗14·11, which PM cite before "Prop" (p. 192). Neither changes a class: ∗14·11 is EXACT and rests on no other route.
+`scripts/check_fidelity_tables.py` now compares the two tables. It leaves out routes "as in" another, whose lines are the model's, and definitions that PM put in round brackets, which come under T2.
+
+## 14. Who decided what
+
+29 December 2026, after Codex's second look, which found that §§12 and 13 and `STANDARD.md` §4.7 ran three things together. Its first review "supported those recommendations. It did not exercise Jack's authority." So they are kept apart here. **No class changes.**
+
+| Question | Decided by | Codex | Adopted by Jack in his own words |
+|---|---|---|---|
+| T5, on five conditions (`STANDARD.md` §4.6) | Jack, who chose p. 161 and relayed Codex's approval | approved it with the five conditions | **yes** |
+| T5 through p. 212, at ∗21·13 and ∗21·14 (§11) | us, applying T5 | concurs | no |
+| a correction by the authors does not of itself lower a class (`STANDARD.md` §4.7) | the coordinator, under the authority that Jack delegated on 29 December | concurs | no |
+| E1 at ∗14·111 is kept (§12) | the same | concurs | no |
+| ∗20·81 RECONSTRUCTED and ∗20·631 PARTIAL (§9, question 4) | us, on 27 December; left to Codex by the coordinator | concurs | no |
+| T5 (3), that the instantiation is checked at each use | us, on Codex's advice | its proposal | no |
+
+"No" means that he has not been asked, or has not said so, and not that he objects. What stands with "no" is in force as provisional, and he can undo it. The decisions on ∗23 are in `../cc-167/ROUTES.md` §12, on `claude/star23-24-decisions-cc178`.

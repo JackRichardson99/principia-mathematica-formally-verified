@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the tables of handover/fidelity-standard against STANDARD.md, version 2.2, as far as that can be done by reading text.
+"""Check the tables of handover/fidelity-standard against STANDARD.md, version 2.3, as far as that can be done by reading text.
 
 It checks that every uncited quantifier step names a rule of T3-RULES.csv, a rule of PM and a Lean lemma of that rule which
 occurs in the named Lean theorem; that the local classes keep the rules of the standard; and that the inherited classes are those
@@ -8,7 +8,7 @@ import csv, glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "handover", "fidelity-standard")
 ORDER = ["EXACT", "EXACT-ANALOGUE", "RECONSTRUCTED", "PARTIAL", "ALTERNATIVE", "UNRESOLVED"]
-VERSIONS = {"2.0", "2.1", "2.2"}
+VERSIONS = {"2.0", "2.1", "2.2", "2.3"}
 
 
 def table(*path):
@@ -76,6 +76,13 @@ def main():
     for f in ("STAR-14-ROUTES", "STAR-20-INVENTORY", "STAR-21-INVENTORY"):
         for r in table("cc-120", f + ".csv"):
             cited.setdefault(r["number"], numbers(r["printed_citations"]))
+    for r in table("fidelity-standard", "CONCORDANCE.csv"):
+        route = routes.get(r["number"])
+        if route and route["basis"] != "as in":
+            printed = numbers(re.sub(r"\([^()]*∗[^()]*\)", " ", r["printed_citation"]))
+            for m in printed:
+                if m not in cited[r["number"]]:
+                    bad.append(r["number"] + ": %s is cited on a printed line and not in ROUTE-CLASSES.csv" % m)
     for n, r in routes.items():
         c = r["local_class"]
         if c not in ORDER or r["standard"] not in VERSIONS:
@@ -103,6 +110,28 @@ def main():
         listed = r["inherits"].split("unaudited: ")
         if set(numbers(listed[1]) if len(listed) > 1 else []) != open_:
             bad.append(n + ": the unaudited numbers")
+    for r in table("fidelity-standard", "ALTERNATIVE-READINGS.csv"):
+        stands = r["status"] in ("accepted", "the class given stands on this")
+        route = routes.get(r["number"], {})
+        if stands and (r["local_class_on_this_reading"], r["inherited_class_on_this_reading"]) != (route.get("local_class"), route.get("inherited_class")):
+            bad.append("%s: the class on the accepted reading is not that of ROUTE-CLASSES.csv" % r["number"])
+        if not stands and "kept apart" not in r["status"]:
+            bad.append("%s: a reading is neither accepted nor kept apart" % r["number"])
+    for r in table("fidelity-standard", "DEFINITIONS-BY-EQUIVALENCE.csv"):
+        bad += ["%s: %s is not in the table of routes" % (r["definition"], n) for n in numbers(r["used_in"]) if n not in routes]
+        if not all(v.strip() for v in r.values()) or r["lean_theorem"] not in code:
+            bad.append(r["definition"] + ": a field is empty, or the Lean theorem is not there")
+    unnumbered = {r["number"]: r for r in table("fidelity-standard", "UNNUMBERED-ANALOGUES.csv")}
+    for n, r in unnumbered.items():
+        conditions = [r[c] for c in r if c.startswith("condition_")]
+        if n not in routes or not all(v.strip() for v in r.values()) or r["lean_lemma"] not in code or r["lean_one_variable"] not in code:
+            bad.append(n + ": an unnumbered analogue with an empty field, or without its route or Lean theorem")
+        if len(conditions) != 6 or not r["condition_3_at_this_use"] or not all(c.startswith("met") for c in conditions) or not r["analogue_of"].startswith("∗10·"):
+            bad.append(n + ": an unnumbered analogue that does not meet the five conditions of T5")
+        if "p. 161" not in r["authority"] or "(use)" not in r["authority"]:
+            bad.append(n + ": an unnumbered analogue without both passages")
+    if {n for n, r in routes.items() if "T5" in r["tacit_steps"]} != set(unnumbered):
+        bad.append("T5: the routes and UNNUMBERED-ANALOGUES.csv differ")
     for b in bad:
         print(b)
     print("%d routes, %d uncited quantifier steps in %d of them: %s" % (len(routes), len(steps), len(with_steps), "%d faults" % len(bad) if bad else "in order"))
