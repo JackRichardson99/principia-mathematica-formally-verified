@@ -217,4 +217,11 @@ The figures are worked out with `build_graph.py` of the branch `claude/graph-sta
 
 513 theorems. Axioms: 45 none, 97 `propext` and `Quot.sound`, 371 `propext`, `Classical.choice` and `Quot.sound`. No `sorry`, `admit` or new axiom, and no earlier Lean file is changed.
 `check_cc012.py`, `check_handover_names.py` and the check of hashes in the workflow cover this directory too. No check was removed or relaxed.
-The graph's checks of the audit (columns, inherited classes, copies, sources) were run on these tables with ∗37 added to its lists, and find nothing. Its comparison of citations, with the index of the transcription extended to ∗37, differs at 18 routes, each of which has to be entered there by hand: the eight of §2 with "Similar proof" and no number, and the ten of p. 308, where PM cite in running text.
+**The dependency graph was built in full with ∗37 added,** in a copy, from its programs on `claude/graph-star37` (commit c312b1e): the checks of columns, inherited classes, copies, sources, citations, steps, notices, axioms and running text find nothing at ∗37, after these entries that are for the graph's thread to make or to refuse:
+
+- eight models for the "Similar proof" of §2;
+- the ten citations of p. 308, which stand in running text before ∗37·7 and not at the number;
+- a rule for "“" in the check of p. 272, by which "R“β" is written out by (∗37·01). Without it the check cannot confirm the two endings;
+- the text on p. 305 before ∗37·6, which names ∗37·05 and ∗37·7 and is no part of the proof of ∗37·52.
+
+By that copy 185 of the 322 routes that are EXACT through ∗37 inherit PARTIAL by what PM cite, and 214 with the references that PM announce they leave out. The figures of record are those of the graph's own branch.
