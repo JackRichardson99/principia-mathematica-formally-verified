@@ -26,7 +26,7 @@ these is given: UNRESOLVED, ALTERNATIVE, PARTIAL, RECONSTRUCTED, EXACT-ANALOGUE,
 | | Step | |
 |---|---|---|
 | T1 | tautologies, ∗1 to ∗5, and detachment | as in version 1 |
-| T2 | putting definiens for definiendum | as in version 1, with §5 below |
+| T2 | putting definiens for definiendum | as in version 1, with §§5, 5.1 and 5.2 below |
 | T3 | an uncited quantifier step | only on the conditions of §4 |
 | T4 | a proposition that PM have said, earlier in the text, they will leave out of references | as in version 1, with T4.1 in §4.2 |
 | T5 | a form for two variables of a proposition of ∗10 that the model cites and ∗11 does not state | only on the conditions of §4.6 |
@@ -303,14 +303,19 @@ PM name the numbers for relations only. Those for classes are ours, as the like 
 
 **(3) P. 291 (N25) is in force from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else.** After ∗36·13 PM say: "The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again." (Read on the page image, Michigan copy.)
 
-- **Status:** decided on 30 December 2026 by the coordinator, under the same authority. **Codex has not reviewed it yet,** and Jack has not adopted it in his own words. It is provisional on both counts, and so are the classes that rest on it.
+- **Status:** decided on 30 December 2026 by the coordinator, under the same authority. **Codex has reviewed it** (review of ∗36, §3): the three limits are right, the notice ends with ∗36, and the nine EXACT uses are accepted by number. That is a reviewer's judgment, on the transcription. Jack has not adopted the notice in his own words, so it is provisional.
 - **What may be left out:** the reference to ∗36·11, P⥏α = α↿P↾α, where a proposition of ∗35 is put into the notation of ∗36. The step then falls under T4.
 - **Not before ∗36·2, and not after ∗36.** PM say "the following propositions", and they print the reference again in later numbers. ∗36·13 cites it.
 - **It lets go a reference and nothing else.** The propositions of ∗35 have to be cited. Any further need, as ∗21·43, ∗21·57, an exchange or a change of scope, is judged without it.
 - **Each use is recorded** in `T4-STEPS.csv` of ∗36, with the page, and with ∗36·11 alone in "derivation".
-- **Inheritance.** With omitted references followed, the route has ∗36·11 behind it, with the class that ∗36·11 has.
-- **Uses and effect** (PR #243, commit cdedd9d): 12 routes, of which ·2 ·203 ·23 ·24 ·241 ·27 ·28 ·29 ·34 are EXACT, and ·21 ·26 ·4 PARTIAL for other reasons. ∗36 has 12 EXACT and 11 PARTIAL. If the missing reference counted as a gap, it would have 3 and 20.
-- **An open question for the review:** by the definition ∗36·01 the two sides of ∗36·11 are one formula, and T2 may let one be written for the other without any reference. If so, no class rests on this notice. Until that is settled the omission is recorded under T4, because PM themselves speak of a reference left out.
+- **Inheritance.** With omitted references followed, the route has ∗36·11 behind it, which is PARTIAL (§5.2).
+- **Uses** (PR #243, commit cdedd9d): 14 records at 12 routes. Codex accepts ·2 ·203 ·23 ·24 ·241 ·27 ·28 ·29 ·34, all EXACT. ·21 ·26 ·4 are PARTIAL for other reasons, and the notice is rightly used there for the conversions alone.
+- **No class rests on it.** By the definition ∗36·01 the two sides of ∗36·11 are one formula, so T2 already allows what is done at these places (§5.2). Three things are kept apart:
+  - PM do say that they leave the reference out. The notice and its fourteen records stay, as evidence of how PM work.
+  - Fidelity to the printed inference needs nothing more there: T2 is enough.
+  - The reading that follows omitted references keeps ∗36·11 behind these routes, since PM themselves name it as left out.
+
+  ∗36 has 12 EXACT and 11 PARTIAL. It would have 3 and 20 only if both T2 and the notice were denied.
 
 **No class of ∗14 to ∗31 changes.** No route there uses any of these notices. The first uses of p. 257 are in ∗32.
 
@@ -332,6 +337,18 @@ It may be used as T2, where PM cite the definition or put definiens for definien
 3. **The place.** It is used where the definition would be used, and for nothing further.
 
 It is not a "discharged" citation: that needs one formula on both sides. `DEFINITIONS-BY-EQUIVALENCE.csv` lists the cases. There is one so far, ∗10·01.
+
+### 5.2 Conversion by a definition, and the assertion of the equality (provisional)
+
+Decided on 30 December 2026 by the project's coordinator, under the authority that Jack delegated on 29 December, on Codex's advice (review of ∗36, §§4 and 5). Not adopted by Jack in his own words. It says how far T2 goes, and changes no class.
+
+PM say on p. 102 (read on the page image, Michigan copy): "when two different sets of symbols express the same proposition in virtue of a definition, say ∗1·01, and one of these, which we will call (1), has been asserted, the assertion of the other is made by writing "[(1).(∗1·01)]" before it, meaning that, in virtue of ∗1·01, the new set of symbols asserts the same proposition as was asserted in (1)."
+
+- **T2 covers conversion.** An assertion that the route *already has* may be put into the symbols of a definition that PM print, or out of them. This needs no equation, no substitution of equals and no reflexivity. PM name the definition on p. 102; where they do not print that reference, T2 lets it go, as in version 1. So a proposition of ∗35 about α↿P↾α may be written with P⥏α by ∗36·01.
+- **Its conditions.** The definition is one that PM print. The two assertions are one formula once it is written out, and Lean checks that, or §5.1 is met. Nothing else changes: not the scope of a description, not the order or number of the terms, not the types.
+- **T2 does not cover the assertion of the equality itself.** Written out, ⊢ . P⥏α = α↿P↾α is ⊢ . α↿P↾α = α↿P↾α. That is still an assertion, and nothing in the route has asserted it. It needs reflexivity, ∗20·2 for classes and ∗21·2 for relations, and if that is not cited the reference is wanting. The citation of the definition alone does not give it.
+  - So **∗36·11** stays PARTIAL, for ∗21·2, and **∗24·101** stays PARTIAL, for ∗20·2 (Λ = −V, by ∗24·02).
+  - A rule that lets PM assert the equation of a definition with no more than the definition cited is possible and has not been made. It would have to be justified by itself and applied to the earlier cases as well.
 
 ## 6. Forced exchanges
 
@@ -378,7 +395,7 @@ From ∗33 on there are two columns more, for the dependency graph: "uncited_num
 
 **Under 2.3, without a new version:** 29 December 2026, a correction by the authors themselves (§4.7), provisional: decided by the coordinator, Codex concurs, not adopted by Jack in his own words; and the clarification of T5 (3), that the instantiation is checked at each use (§4.6).
 
-30 December 2026, how the notices of pp. 257 and 272 apply (§4.8), provisional in the same way: p. 257 from ∗32·14, p. 272 from ∗34·3 and not in force yet. Later that day, after Codex's review of ∗34, p. 272 was put in force from ∗34·3, under five limits. After its review of ∗35: similar proofs, descriptions in a hypothesis, and the sixteen uses at ∗35 (§4.8 (2)); and the general warning in the errata of Volume I (§4.7). And the notice of p. 291, from ∗36·2 and inside ∗36 (§4.8 (3)).
+30 December 2026, how the notices of pp. 257 and 272 apply (§4.8), provisional in the same way: p. 257 from ∗32·14, p. 272 from ∗34·3 and not in force yet. Later that day, after Codex's review of ∗34, p. 272 was put in force from ∗34·3, under five limits. After its review of ∗35: similar proofs, descriptions in a hypothesis, and the sixteen uses at ∗35 (§4.8 (2)); and the general warning in the errata of Volume I (§4.7). And the notice of p. 291, from ∗36·2 and inside ∗36 (§4.8 (3)). After Codex's review of ∗36: that notice is reviewed, and §5.2 says how far T2 goes, so that no class rests on it.
 
 **Decisions under 2.2, without a new version:** 26 December 2026, ∗13·16 and ∗11·55 stay substantive (§4.4).
 28 December 2026, by Jack, relaying Codex: the reach of p. 221, commutative and associative laws, transfer by analogy, ∗14·3, the readings of ∗20·53 ·54 and ∗21·53 ·54 (§4.5), and definitions by proved equivalence (§5.1).
