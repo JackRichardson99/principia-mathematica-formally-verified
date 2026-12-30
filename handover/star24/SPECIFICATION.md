@@ -1,6 +1,6 @@
 # ∗24: pages, definitions, types and premisses
 
-27 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex. Results are in `ROUTES.md`.
+27 December 2026 · Claude (AI-assisted) · provisional. Results are in `ROUTES.md`.
 
 ## 1. The pages
 

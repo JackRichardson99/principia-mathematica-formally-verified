@@ -1,7 +1,7 @@
 import Research.M3.Star22
 /-
 CC-141, CC-142 · What ∗22 needs, as against what PM's route to it uses.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
 In `Star22` the route to ∗22·33·34·35 is ∗20·3 at "x ∈ α . x ∈ β" and so on, hence ∗12·1 there.
 These functions contain an apparent variable (the φ of ∗20·01). But whatever ψ may be, "x ∈ ẑ(ψz)"

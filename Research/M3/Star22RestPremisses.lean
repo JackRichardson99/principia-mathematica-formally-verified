@@ -2,7 +2,7 @@ import Research.M3.Star22Rest
 import Research.M3.Star22Premisses
 /-
 CC-142 (continued) · What ∗22·54 to ·95 need, as against what PM's route to them uses.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
 `Star22Premisses` showed that ∗12·1 at a product, sum or negation of classes is had from strict
 comprehension (`BoolAt`), whatever the classes. What is left are its uses at α, β, γ themselves.
