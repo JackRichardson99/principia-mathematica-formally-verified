@@ -396,46 +396,4 @@ theorem p37_265 : Pr G Ax (R “ α ≐ R “ aC Ax α R ⋏ R.cnv “ α ≐ R.
   have l3 : Pr G Ax (aC Ax α R.cnv ≐ aC Ax α R) := ofEqF1 _ _ (mkF (fc l2 (fc ((iC (Ax := Ax) R).capDs33 α) (fc ((iC (Ax := Ax) R.cnv).capDs33 α) f0))) (tyI (as := A1 a) (tyM _) (tyM _)) (by tauto5)) -- uncited: ∗22·481
   exact s_and Ea.cc (l37_265 (Ax := Ax) R α) (tr l1 (.mp l3 (imgKls (Ax := Ax) R.cnv (aC Ax α R.cnv) (aC Ax α R))))
 end Fd
-
-/-! ## 3. The relative product: ∗37·3 to ·302, ·32 to ·33, ·36, ·38, ·39 -/
-section Dp
-variable [P0 : PrA (A2 a b)] [P1 : PrA (A2 b c)] [P2 : PrA (A2 a c)] [Q0 : PrA (A2 b a)] [Q1 : PrA (A2 c b)] [Q2 : PrA (A2 c a)] [Pa : PrA (A1 a)] [Pb : PrA (A1 b)] [Pc : PrA (A1 c)] [E0 : Cal G Ax (A2 a b)] [E1 : Cal G Ax (A2 b c)] [E2 : Cal G Ax (A2 a c)] [E1' : Cal G Ax (A2 c b)] [E2' : Cal G Ax (A2 c a)] [Ea : Cal G Ax (A1 a)] [Eb : Cal G Ax (A1 b)] [Ec : Cal G Ax (A1 c)]
-  [M0 : Img11 G Ax a b] [M1 : Img11 G Ax b c] [M2 : Img11 G Ax a c] [W : Prod11 G Ax a b c] (P : Rl G a b) (Q : Rl G b c) (R : Rl G a c) (γ : Kls G (A1 c)) [r : RdC Ax P] [s : RdC Ax Q] [t : RdC Ax R]
-/-- **∗37·33**: (P | Q)‘‘γ = P‘‘Q‘‘γ. -/
-theorem p37_33 : Pr G Ax (P.prod Q “ γ ≐ P “ Q “ γ) := klAt _ _ fun x hx => by -- ∗10·11 . ∗20·43, let go by p. 272
-  have rich := Ea.rich; have cc := Ea.cc; have pb := P0.pa.2.1; have pc := P1.pa.2.1
-  have tP : TY G (rpush b rnil) (atx x ∊P) := q_at (tyM P) hx; have tQ := tyM Q; have tγ := tyM γ
-  have l1 := p37_1 (Ax := Ax) (P.prod Q) γ hx -- ∗37·1
-  -- (∃z) . z ∈ γ . x(P | Q)z .≡. (∃z,y) . z ∈ γ . xPy . yQz: ∗34·1 . ∗11·55
-  have t2 : TY G (rpush b (rpush c rnil)) (rshift ∊γ ⋏ lift1 (atx x ∊P) ⋏ exch ∊Q) := ⟨q_shift tγ b, q_lift tP c, q_swap tQ⟩
-  have l2 : Pr G Ax (Im c ∊γ ∊(P.prod Q) x ≡ᶠ .ex c (.ex b (rshift ∊γ ⋏ lift1 (atx x ∊P) ⋏ exch ∊Q))) := by
-    refine ex_iff rich cc pc (ty_Im hx tγ (tyM (P.prod Q))) (w := .ex b (rshift ∊γ ⋏ lift1 (atx x ∊P) ⋏ exch ∊Q)) ⟨pb, t2⟩ fun z hz => ?_
-    have m := p34_1 (Ax := Ax) P Q hx hz
-    have tT := ty_Th (a := a) (c := c) hx hz (tyM P) tQ
-    have m1 : Pr G Ax (rat z ∊γ ⋏ .ex b (atx x ∊P ⋏ rat z ∊Q) ≡ᶠ .ex b (rshift (rat z ∊γ) ⋏ atx x ∊P ⋏ rat z ∊Q)) := cite10_35 (Ax := Ax) rich cc pb (qrat_ok hz tγ) tT
-    show Pr G Ax (rat z ∊γ ⋏ rat2 x z ∊(P.prod Q) ≡ᶠ .ex b (atx z (rshift ∊γ) ⋏ atx z (lift1 (atx x ∊P)) ⋏ atx z (exch ∊Q)))
-    rw [show atx z (rshift ∊γ) = rshift (rat z ∊γ) from under_shift _ _, show atx z (exch ∊Q) = rat z ∊Q from exch_at (a := b) ∊Q z,
-      show atx z (lift1 (atx x ∊P)) = atx x ∊P from (by rw [lift_one tP]; exact fix1 tP (fun _ => rfl) rfl)]
-    have o := qrat_ok hz tγ
-    have m : Pr G Ax (rat2 x z ∊(P.prod Q) ≡ᶠ .ex b (atx x ∊P ⋏ rat z ∊Q)) := m
-    exact by5 cc [m, m1]
-  have l3 := ex11_2 (Ax := Ax) (P0 := Q1) rich cc t2 -- ∗11·23
-  have e : exch (rshift ∊γ ⋏ lift1 (atx x ∊P) ⋏ exch ∊Q) = (∊γ ⋏ rshift (atx x ∊P) ⋏ ∊Q) := by
-    show RF.conj (exch _) (RF.conj (exch (lift1 _)) (exch (exch _))) = _
-    rw [lift_one tP, exch_one tP, exch2, exch_sh tγ]
-  rw [e] at l3
-  have t4 : TY G (pushN (A2 b c) rnil) (∊γ ⋏ rshift (atx x ∊P) ⋏ ∊Q) := ⟨q_more tγ _, q_shift tP c, tQ⟩
-  have l4 : Pr G Ax (.ex b (.ex c (∊γ ⋏ rshift (atx x ∊P) ⋏ ∊Q)) ≡ᶠ Im b ∊(Q “ γ) ∊P x) := by -- ∗11·55 . ∗37·1
-    refine ex_iff rich cc pb (u := .ex c (∊γ ⋏ rshift (atx x ∊P) ⋏ ∊Q)) ⟨pc, t4⟩ (ty_Im hx (tyM _) (tyM P)) fun y hy => ?_
-    have oP := ok2 (tyM P) hx hy
-    show Pr G Ax (.ex c (atx y ∊γ ⋏ atx y (rshift (atx x ∊P)) ⋏ atx y ∊Q) ≡ᶠ rat y ∊(Q “ γ) ⋏ rat2 x y ∊P)
-    rw [show atx y ∊γ = ∊γ from fix1 tγ (fun _ => rfl) rfl, show atx y (rshift (atx x ∊P)) = rshift (rat2 x y ∊P) from under_shift _ _]
-    have m1 : Pr G Ax (.ex c (∊γ ⋏ rshift (rat2 x y ∊P) ⋏ atx y ∊Q) ≡ᶠ rat2 x y ∊P ⋏ .ex c (∊γ ⋏ atx y ∊Q)) := exPull rich cc pc oP (u := ∊γ ⋏ rshift (rat2 x y ∊P) ⋏ atx y ∊Q) ⟨tγ, q_shift oP c, q_at tQ hy⟩ (ty_Im hy tγ tQ) fun z hz => by
-      have o1 := qrat_ok hz tγ; have o2 := ok2 tQ hy hz
-      show Pr G Ax (rat z ∊γ ⋏ rat z (rshift _) ⋏ rat2 y z ∊Q ≡ᶠ rat2 x y ∊P ⋏ rat z ∊γ ⋏ rat2 y z ∊Q)
-      rw [ratShift]; exact lin0 (by sig) (by prop)
-    have m2 : Pr G Ax (rat y ∊(Q “ γ) ≡ᶠ .ex c (∊γ ⋏ atx y ∊Q)) := p37_1 (Ax := Ax) Q γ hy
-    exact by5 cc [m1, m2]
-  exact iff_syll cc l1 (iff_syll cc l2 (iff_syll cc l3 (iff_syll cc l4 (iff_comm' cc (p37_1 (Ax := Ax) P (Q “ γ) hx))))) -- ∗37·1
-end Dp
 end M3
