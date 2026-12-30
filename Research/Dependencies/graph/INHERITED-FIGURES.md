@@ -13,11 +13,10 @@ Give both figures, each with its scope. (Decision of Jack and Codex, 28 December
 
 **To quote:** "Of the 275 routes with local class EXACT, 161 inherit PARTIAL through the printed citations, and 185 through the expanded graph, which adds the references PM say they omit."
 
-**9 of the 275 are not settled.** Their class rests on the notice of p. 272, and Codex has not reviewed the use yet: ∗35·11 ∗35·12 ∗35·13 ∗35·22 ∗35·31 ∗35·354 ∗35·82 ∗35·822 ∗35·831. The same holds of 7 routes of another class (`notice-routes.csv`). If none of these uses is accepted, the routes are PARTIAL, and the figures are 160 and 183 of 266.
-
 ## What both have in common
 
 - They count routes whose *local* class is EXACT. Inheriting PARTIAL does not change that class.
+- A route that PM prove "as" another is followed to that model and no further. What the adapted proof uses in place of a citation of the model does not count: ∗35·17 needs ∗35·101, which is UNRESOLVED, where its model ∗35·13 cites ∗35·1 (Codex, review of ∗35, 2.5).
 - They are about fidelity to the printed text, and not about derivability. Every proposition counted has a Lean proof, under the premisses that its statement gives.
 - The expanded graph is **not** the graph of what the Lean proofs use. That is the layer `lean`, and neither figure follows it.
 - ∗1 to ∗13 have no classes and count for nothing. So the other 114 and 90 routes are not cleared: only nothing PARTIAL from ∗14 on is known behind them, or an UNRESOLVED route besides.
@@ -72,6 +71,22 @@ The four alone give 185 of 275. The rest change nothing: ∗10 has no classes, a
 
 Steps that PM neither cite nor announce as omitted: the tacit steps of the approved standard (T3), and references that an audit found missing. They are in the layer `reading`.
 If they were followed as well, the figure would be the same as for the expanded graph.
+
+
+## If ∗35·101 ·102 ·103 had the proof of ∗35·1
+
+PM print nothing there, and the classes stay UNRESOLVED (Codex, review of ∗35, 5). If a later ruling gave them the proof of ∗35·1, they would be EXACT and cite ∗21·3 with their definitions. The EXACT routes would then inherit:
+
+|  | Citations | Routes | UNRESOLVED | ALTERNATIVE | PARTIAL | RECONSTRUCTED | EXACT-ANALOGUE | EXACT | nothing |
+|---|---|---|---|---|---|---|---|---|---|
+| ∗35, its own EXACT routes | printed | 20 |  |  | 10 |  | 10 |  |  |
+| ∗35, its own EXACT routes | expanded | 20 |  |  | 13 |  | 7 |  |  |
+| all EXACT routes | printed | 275 | 1 |  | 169 | 2 | 16 | 51 | 36 |
+| all EXACT routes | expanded | 275 | 1 |  | 195 | 2 | 13 | 46 | 18 |
+| the same, with the three | printed | 278 | 1 |  | 169 | 2 | 19 | 51 | 36 |
+| the same, with the three | expanded | 278 | 1 |  | 195 | 2 | 16 | 46 | 18 |
+
+This is a supposition and no figure to quote.
 
 ## Five readings, kept apart by name
 

@@ -459,7 +459,8 @@ class Entries:
                     self.add(n, "M3." + t, "definition", "Research.M3")
 
     def own_proofs(self, root):
-        """∗30 (PR #229), ∗31 (PR #232), ∗32 (PR #234), ∗33 (PR #237), ∗34 (PR #239) and ∗35 (PR #241). PM print a demonstration or references for each proposition, so there is no model. The proofs come with the audits."""
+        """∗30 (PR #229), ∗31 (PR #232), ∗32 (PR #234), ∗33 (PR #237), ∗34 (PR #239) and ∗35 (PR #241). There is no general analogy here, as for ∗23 and ∗25. PM print a demonstration or references, or direct to a model at the place, or print
+        nothing (∗33·103, ∗35·101 ·102 ·103 ·472 ·473 ·474). The proofs come with the audits."""
         for d in OWN_PROOFS:
             for r in table(root, d + "/STATEMENT-FIDELITY.csv"):
                 n = num(r["number"])
@@ -534,6 +535,12 @@ def uncited_in(r):
             sys.exit(f"{r['number']}: uncited_numbers has {text!r}, which is neither a list of numbers nor \"none\"")
         ks = [num(k) for k in cited_numbers(text)]
         rest = "other" if not ks and r["uncited"].strip() not in ("", "none") else ""
+        if "uncited_other" in r:                            # from ∗35 on: what is wanting and has no number, whether or not something with a number is wanting too
+            if not r["uncited_other"].strip():
+                sys.exit(f"{r['number']}: uncited_other is empty; it must have words or \"none\"")
+            rest = "" if r["uncited_other"].strip() == "none" else r["uncited_other"].strip()
+        elif int(n.split(".")[0]) >= 35:
+            sys.exit(f"{r['number']}: no column uncited_other. At ∗35·26 an omission without a number was lost beside two with one (Codex, review of ∗35, 6.5)")
     elif n in UNCITED:
         ks, rest = UNCITED[n][0].split(), UNCITED[n][1]
         if not set(ks) <= {num(k) for k in cited_numbers(r["uncited"])}:
@@ -560,12 +567,12 @@ def readings(root, dirs=None):
     """What the hand-made tables say a printed proof uses without citing it: our reading.
     A number audited under the approved standard is read from its audit alone. For the others from
     ∗22·54 on, PR #198 has tested the forecasts of the inventory in Lean, and takes their place."""
-    done, dirs, gaps = set(), AUDITED if dirs is None else dirs, set()
+    done, dirs, gaps, printed = set(), AUDITED if dirs is None else dirs, set(), {}
     for d in dirs:
         for r in table(root, f"{d}/ROUTE-CLASSES.csv"):
             done.add(r["number"])
-            if "11.2" in uncited_in(r)[0]:
-                gaps.add(r["number"])
+            gaps |= {(r["number"], k) for k in uncited_in(r)[0] if k in PERMUTATIONS}
+            printed[r["number"]] = set(cited_numbers(r.get("printed_citations") or ""))
             for k in uncited_in(r)[0]:
                 yield ("reading", r["number"], star(k), d.split("/")[1], "", "", "used, not cited", r["uncited"])
             for k in cited_numbers(r.get("conjectured_model") or ""):
@@ -593,25 +600,53 @@ def readings(root, dirs=None):
                 yield ("reading", r["number"], r["analogue_of"], d.split("/")[1], "", r["lean_lemma"], UNNUMBERED,
                        f"for ({r['variables']}): not {r['analogue_of']} itself, and not printed in PM | {r['authority']} | {r['statement_for_two']}")
         if (root / d / "EXCHANGES.csv").exists():
-            for r in table(root, f"{d}/EXCHANGES.csv"):
-                kind = exchange(r, gaps)
+            rows = table(root, f"{d}/EXCHANGES.csv")
+            if len(set(named := [(r["number"], r["occurrence"]) for r in rows if "occurrence" in r])) != len(named):
+                sys.exit(f"{d}/EXCHANGES.csv: an occurrence is given twice")
+            for r in rows:
+                kind, by = exchange(r, gaps, printed, sum(x["number"] == r["number"] for x in rows))
                 if not kind:
                     continue
-                yield ("reading", r["number"], "∗11·2", d.split("/")[1], "", r["lean"], kind,
+                yield ("reading", r["number"], by, d.split("/")[1], "", r["lean"], kind,
                        f"p. {r['page']}: {r['direction_in_pm']} | {r['order_before']} to {r['order_after']}: {r['why_forced']}")
     yield from (e for e in older_readings(root) if e[1] not in done)
 
 
-def exchange(r, gaps):
-    """What a row of EXCHANGES.csv is. Until ∗34 a table had only exchanges that an analogy forces; that of ∗34 lists every one. One that PM cite a proposition for has no edge here,
-    since the citation is in the layer `printed`; and one for which the audit has ∗11·2 as uncited is a gap."""
+# What PM have for changing the order of quantifiers. A number of these that an audit gives as uncited is an exchange left without its reference.
+PERMUTATIONS = {"11.2", "11.21", "11.22", "11.23", "11.24", "11.6"}
+# The words of the older tables, ∗20 to ∗34, where PM direct to a model. Anything else stops the build: an empty field had passed as "forced" (Codex, review of ∗35, 6.4).
+DIRECTED = r'"?(Similar proof|Proof as in|The proof proceeds as in)\b.*|the same'
+
+
+def exchange(r, gaps, printed, many=1):
+    """(what a row of EXCHANGES.csv is, the proposition that makes the exchange). Nothing for the first if PM cite the proposition, there or in the model: the citation is in the layer `printed`.
+    From ∗35 on each occurrence has a row, with `exchanged_by`, a number, and `authority`: "cited", "cited in the model ∗n", "directed analogy" or "none". Every one is checked against the
+    audit's own lists: what is cited must be among the printed citations (of the model), and what has no authority among the uncited numbers.
+    `gaps`: (number, permutation) for each that the audit gives as uncited. `printed`: number -> its printed citations. `many`: how many rows the number has.
+    The older tables have neither column. There the exchange is ∗11·2, unless it is cited; and since a gap is known for the route only, a route with a gap may have one row and no more."""
+    n, forced, gap = r["number"], "exchange, forced by the analogy that PM direct to", "exchange, used and not cited: a gap"
+    if "authority" in r:
+        by, what = r["exchanged_by"], r["authority"]
+        model = re.fullmatch(r"cited in the model (∗\d+·\d+)", what)
+        if not re.fullmatch(r"∗\d+·\d+", by) or not r["occurrence"].isdigit():
+            sys.exit(f"{n}: an exchange without its number or its occurrence")
+        if what == "cited" and by in printed.get(n, ()) or model and by in printed.get(model[1], ()):
+            return None, by
+        if what == "directed analogy" and (n, num(by)) not in gaps:
+            return forced, by
+        if what == "none" and (n, num(by)) in gaps:
+            return gap, by
+        sys.exit(f"{n}: an exchange by {by} with the authority {what!r}, which the audit's lists do not bear out")
     if r["direction_in_pm"] == "a cited proposition":
-        return None
-    if r["number"] in gaps:
-        return "exchange, used and not cited: a gap"
-    if r["direction_in_pm"] == "none":
-        sys.exit(f"{r['number']}: an exchange that is neither cited, nor directed by PM, nor among the uncited steps")
-    return "exchange, forced by the analogy that PM direct to"
+        return None, ""
+    here = {k for m, k in gaps if m == n}
+    if here and (many > 1 or here != {"11.2"}):
+        sys.exit(f"{n}: which exchange is the gap, and by which proposition, needs the columns `occurrence`, `exchanged_by` and `authority`")
+    if here:
+        return gap, "∗11·2"
+    if not re.fullmatch(DIRECTED, r["direction_in_pm"]):
+        sys.exit(f"{n}: an exchange that is neither cited, nor directed by PM, nor among the uncited steps: {r['direction_in_pm']!r}")
+    return forced, "∗11·2"
 
 
 def older_readings(root):
@@ -1312,7 +1347,8 @@ def prose_references(rows, judged, named):
     """(table, open): every number in the running text at an audited route, and what it is taken for. Codex (review of ∗34, 5) put a reference into the text at ∗34·26,
     and nothing reported that the audit does not name it. So where the text could name the model, that is where a route is classed "as in" or where nothing is printed
     as a reference, each number must be named by the audit or stand in `REMARKS`; the others are `open` and stop the build. Where PM print references besides,
-    the text is not looked at one by one, and the table says so."""
+    the text is NOT examined: a direction to a further proposition, printed beside an ordinary demonstration, would be missed here. The table says so at each such number.
+    So this finds a model that an audit fails to name, and does not show that every number in PM's text has been taken account of (Codex, review of ∗35, 6.3)."""
     cited, table_, open_ = {r["entry"] for r in rows if r["citation"] and r["place"] not in ("prose", "second demonstration")}, [], []
     seen = {(r["entry"], r["citation"]) for r in rows if r["place"] == "prose"}
     for r in rows:
@@ -1324,7 +1360,7 @@ def prose_references(rows, judged, named):
         elif (n, k) in REMARKS:
             what = "a remark, read by itself: " + REMARKS[n, k]
         elif judged[n]["basis"] != "as in" and n in cited:
-            what = "text beside printed references, not looked at by itself"
+            what = "text beside printed references, NOT examined"
         else:
             what = "NOT CLASSIFIED"
             open_.append((n, k))
@@ -1350,8 +1386,11 @@ def notice_routes(edges, judged):
     rows = []
     for (i, n), (ks, alone) in sorted(out.items(), key=lambda x: (x[0][0], order(x[0][1]))):
         rests = alone and judged[n]["local"] in ("EXACT", "EXACT-ANALOGUE", "RECONSTRUCTED")
+        verdict, where = REVIEWED_ENDINGS.get(n, ("", "")) if i == "N24" else ("", "")
+        if verdict not in ("", "accepted", "refused") or verdict == "refused" and rests:
+            sys.exit(f"{star(n)}: its class rests on p. {WITH_EVIDENCE[i]}, and the use was {verdict or 'not judged'}")
         rows.append([WITH_EVIDENCE[i], star(n), " ".join(star(k) for k in sorted(ks, key=order)), judged[n]["local"], "yes" if rests else "no",
-                     (REVIEWED_ENDINGS.get(n) or "not reviewed yet") if rests and i == "N24" else ""])
+                     (f"{verdict}: {where}" if verdict else "not reviewed yet") if rests and i == "N24" else ""])
     return rows
 
 

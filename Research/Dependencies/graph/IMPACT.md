@@ -252,6 +252,7 @@ not a proposal: the approved standard allows none of these. The share is reckone
 | ∗31·11 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗31·12 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗34·21 | 2 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| that P = Q gives P↾β = Q↾β and α↿P = α↿Q | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗14·113 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗14·144 | 1 | none | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | ∗20·2 | 1 | ∗24·101 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
