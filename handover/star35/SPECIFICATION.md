@@ -4,11 +4,11 @@
 
 ## 1. The pages
 
-∗35 is on pp. 278–290 of the first edition (1910). I read all thirteen on the scan of the Michigan copy, beside the transcription at Project Gutenberg (no. 78050), and compared them with the "Additional errata to Volume I" in Vol. II (1912).
+∗35 is on pp. 278–290 of the first edition (1910). I read all thirteen on the scan of the Michigan copy (another Claude read them again, on the same images, and corrected four points of the records), beside the transcription at Project Gutenberg (no. 78050), and compared them with the "Additional errata to Volume I" in Vol. II (1912).
 
 | | |
 |---|---|
-| Introduction | pp. 278–280, with ∗35·01 ·04 and fifteen propositions set out in advance |
+| Introduction | pp. 278–280, with ∗35·01 ·04 and sixteen propositions set out in advance (·21 ·31 ·354 ·412 ·452 ·48 ·52 ·61 ·64 ·65 ·66 ·7 ·71 ·82 ·85 ·86) |
 | Definitions | 8: ∗35·01 ·02 ·03 ·04 ·05 (p. 280); ·24 ·25 (p. 281) and ·27 (p. 282), which have the numbers of propositions |
 | Propositions | 97: ∗35·1 to ·12 (p. 280), ·13 to ·23 (p. 281), ·26 to ·412 (p. 282), ·413 to ·461 (p. 283), ·462 to ·53 (p. 284), ·61 to ·68 (p. 285), ·7 to ·76 (p. 286), ·81 to ·831 (p. 287), ·832 to ·882 (p. 288), ·89 to ·92 (p. 289), ·93 to ·942 (p. 290) |
 | Printed demonstrations | 38 |
@@ -27,6 +27,8 @@
 **The errata of 1912 have one entry for these pages:** p. 289, ∗35·89, "α↑γ" for "β↑γ". It changes a letter and no reference. The errata in Volume I itself have none.
 **A slip that PM do not correct:** the second "Dʻ" in line (1) of ∗35·9, for ᗡʻ. The page and the transcription agree in it.
 ∗35·832 has no "⊢" on the page.
+
+**Two remarks in the introduction that bear on the routes.** P. 278, after ∗35·01: "with similar definitions for R↾α and α↿R↾β". It speaks of definitions, not of proofs. P. 280, after ∗35·82: "Owing to this proposition, the properties of α↑β can be deduced from the already proved properties of α↿R↾β, by putting R = V̇." No route that PM print after it is put so, and it cannot serve ∗35·103, which ∗35·82 cites. No class rests on either.
 
 ## 2. Definitions
 
@@ -75,7 +77,7 @@
 
 - **"α = β = γ"** is "α = β . β = γ", as for ∗34. So ·16 ·17 ·18 ·21 ·26 ·75 ·76 ·9.
 - **"R | α↿S"** at ·354 is R | (α↿S), as its third line has it. ∗35·24 is about "α↿R | S".
-- **"R ∩̇ α↿S"**, "α↿R ⊍ α′↿R" and the like: ↿ and ↾ bind closer than ∩̇, ⊍ and =.
+- **"R ∩̇ α↿S"** (·16), "R ∩̇ S↾β" (·17), "α↿R ⊍ α′↿R" and the like: ↿ and ↾ bind closer than ∩̇, ⊍ and =.
 - **"∗35·891 α/β"** at ·892 is ∗35·891 with α for β.
 - **∗22·33 at descriptions** (·35 ·61 ·471) is ∗20·3 at the class itself, as was accepted for ∗33.
 - **∗10·1 at ·93** is taken for a relation, α↑α, which has a predicative function by "Cyl11". PM quote propositions of ∗10 so for classes and relations.

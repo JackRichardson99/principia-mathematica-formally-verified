@@ -103,7 +103,8 @@ PM do cite several of these at other places of ∗35: ∗23·34 at ·42, ∗23·
 | without it | 11 | 6 | 74 | 6 |
 
 - **What was checked at each:** that the line is the last before "Prop"; that its first and its last side are the sides of the equation, in that order; that x and y (x and z at ·354) are real variables, different and not free elsewhere; that there is no hypothesis; that no side has a description. So nothing has to be shown to exist and there is no scope.
-- **All are "normalized".** The last line is a chain of "≡", of which I take the first and the last side. And the check in the graph has no rule for the signs "↿", "↾" and "↑", so that these are written out by ∗35·01 to ·04 with new bound letters: x(α↿R)y as x{ûv̂(u∈α.uRv)}y. The column for the ending as printed has PM's own line, with their signs. The check as it stands at commit 92a10a1 takes all 19 records. I have not changed it.
+- **All are "normalized".** The last line is a chain of "≡", of which I take the first and the last side. And the check in the graph has no rule for the signs "↿", "↾" and "↑", so that these are written out by ∗35·01 to ·04 with new bound letters: x(α↿R)y as x{ûv̂(u∈α.uRv)}y. The column for the ending as printed has PM's own first line, last line and proposition, with their signs, dots and brackets. The check as it stands at commit 92a10a1 takes all 19 records. I have not changed it.
+- **Where the page differs from the normalized form in dots or brackets:** ∗35·22 ends "≡: … :.⊃⊢" and ·831 "≡:. … ::⊃⊢", the dots showing scope only. At ·11 ·822 the first side, and at ·82 both, are in round brackets, where we have braces. ∗35·354 is stated with "R | α↿S" without brackets, which its last line has; ·16 and ·17 likewise have "R ∩̇ α↿S" and "R ∩̇ S↾β". None of this changes what the check of p. 272 finds.
 - **∗35·16 and ·17 are two equations each,** and have two records.
 - **A similar proof has no last line of its own.** I take that of the model, turned to the new proposition, since the notice belongs to the way in which the model is written. If Codex does not accept that, the seven are PARTIAL.
 
@@ -199,11 +200,11 @@ The figures are worked out with `build_graph.py` of PR #240 (commit 92a10a1) ove
 ## 6. Open questions, for Jack and Codex
 
 1. **The 16 endings under p. 272,** one by one (`P272-ENDINGS.csv`): do the normalized forms say what PM print, and may a similar proof take the ending of its model?
-2. **∗35·101 ·102 ·103:** does the rule of ∗33·103 hold where the like of the proposition stands just before, with its references? 53 inherited classes turn on it. The same for ·472 ·473 ·474.
+2. **∗35·101 ·102 ·103:** does the rule of ∗33·103 hold where the like of the proposition stands just before, with its references? P. 278 says "with similar definitions for R↾α and α↿R↾β", but speaks of the definitions only. 53 inherited classes turn on it. The same for ·472 ·473 ·474.
 3. **∗35·48 ·481:** should a description that stands only in the hypothesis be refused?
 4. **P. 257:** the first extension would free three routes here, and both ten (§3). Kept narrow, as the coordinator decided on Codex's advice; the last word is Jack's.
 5. **∗35·83:** is ∗22·46 at DʻR a use of ∗20·57?
-6. **A second reader for pp. 278–290.** I have read them on one copy only.
+6. **An independent reader for pp. 278–290.** Two Claudes have read them, on images of one copy. The second found no difference in statements, pages or references, and four slips in the records, now corrected.
 
 ## 7. Not shown
 
