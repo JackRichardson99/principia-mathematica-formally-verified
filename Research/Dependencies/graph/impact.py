@@ -48,7 +48,8 @@ def shares(need, count):
 def best_sets(need, count, most):
     """For k = 1 … most: the largest number of routes that k repairs can free, and every set that does it.
     What a set frees is decided by its core, the union of the needs that lie in it. So the cores are tried, and not every set: that gives the same answer
-    (a test compares the two), and does not grow with the number of ways to choose k out of all."""
+    (a test compares the two), and here it is much faster. It can still be slow in the worst case: there may be as many cores as there are sets, as when each route needs
+    one repair, and all the sets that do equally well are returned (Codex, review of ∗34, 6.3)."""
     groups = Counter(need[n] for n in count if n in need)
     names = sorted({m for s in groups for m in s})
     most = min(most, len(names))

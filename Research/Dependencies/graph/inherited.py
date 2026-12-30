@@ -18,7 +18,8 @@ P221_REL = {"21.43", "23.33", "23.34", "23.35"}
 # A notice holds from its place on and never before it. ∗23 and ∗25 have those of their models by pp. 226 and 241; no other section has that.
 # N19: the paragraph after ∗22·63 begins on p. 222, but the words that restrict the references are on p. 223.
 # N22 (after ∗32·133) and N24 (before ∗34·3) were read on the page images too. How they apply is the provisional choice of the project's coordinator,
-# after Codex's reading, 30 December 2026. Both ask for evidence in the record: see `class_transfer` and `equality_ending`. N24 stays switched off for now.
+# after Codex's reading, 30 December 2026. Both ask for evidence in the record: see `class_transfer` and `equality_ending`.
+# N24 is switched on since Codex's review of ∗34 (4.4), from ∗34·3 inclusive and under its five limits: see `equality_ending` and `REVIEWED_ENDINGS`. Provisional.
 # Its targets for classes are the like of those that p. 272 names for relations.
 NOTICES = [
     ("N18", ("221",), None, "22.53", P221.__contains__, True),
@@ -27,7 +28,10 @@ NOTICES = [
     ("N19 by p. 226", ("223", "226"), "23", "23.63", lambda k: k.startswith(("10.", "11.")) or k in P221_REL - {"21.43"}, True),
     ("N18 by p. 241", ("221", "241"), "25", "25.1", P221_REL.__contains__, True),
     ("N22", ("257",), None, "32.14", {"20.57"}.__contains__, True),
-    ("N24", ("272",), None, "34.3", {"11.11", "11.3", "21.43", "10.11", "10.21", "20.43"}.__contains__, False)]
+    ("N24", ("272",), None, "34.3", {"11.11", "11.3", "21.43", "10.11", "10.21", "20.43"}.__contains__, True)]
+# The routes whose class rests on p. 272 and that Codex has looked at one by one: number -> where. Codex asks for that at the first ones (review of ∗34, 4.4, 3).
+# A route that is not here is listed as "not reviewed yet" in `notice-routes.csv` and GRAPH.md.
+REVIEWED_ENDINGS = {}
 
 
 def place(n):
@@ -99,15 +103,59 @@ def marked(c):
 
 
 def known_signs(text):
-    """The letters of `LETTERS` with their marks, digits, and the signs that this module has a rule for. "⊢" is no part of a formula."""
-    return all(c in LETTERS or marked(c) or c in "0123456789" or c in CONNECTIVES + BETWEEN + BEFORE + "()[]{}.:,′" for c in unicodedata.normalize("NFD", text))
+    """The letters of `LETTERS` with their marks, and the signs that this module has a rule for. "⊢" is no part of a formula, and neither is a digit: no form that is accepted has one."""
+    return all(c in LETTERS or marked(c) or c in CONNECTIVES + BETWEEN + BEFORE + "()[]{}.:,′" for c in unicodedata.normalize("NFD", text))
+
+
+def formula(text):
+    """Whether the text is a formula, for the body of an abstract, where Codex found "12" let through (review of ∗34, 4.3). Again narrow on purpose:
+      formula = formulae joined by "⊃", "≡", "∨" or by dots; "∼" before one; one in brackets; one after a quantifier "(x)", "(∃x)" or "(x,y)";
+      or p, q, r, s; φx, φ!x, φ(x,y) with φ, ψ, χ, θ, f or g; xRy; x∈α; x=y; terms of one kind joined by "=", "⊂" (classes) or "⋐" (relations); "∃!" before a term.
+    A description is refused, as it is everywhere in this check."""
+    text = unicodedata.normalize("NFD", text)
+    if not text or not known_signs(text) or in_brackets(text) is None:
+        return False
+    quantifier, size = r"\(∃?[a-z](?:,[a-z])*\)", lambda t: t.count(".") + 2 * t.count(":")
+    if m := re.match(rf"{quantifier}([.:]+)", text):           # its dots are more than any that follow, so all the rest is under it
+        if all(size(m[1]) > size(t) for t in re.findall(r"[.:]+", outside(text[m.end():]))):
+            return formula(text[m.end():])
+    cut = main_connective(text)
+    if cut is None:
+        return False
+    if cut[1]:
+        return formula(cut[0]) and formula(cut[2])
+    parts, at = [], 0
+    for m in re.finditer(r"[.:]+", outside(text)):
+        parts, at = [*parts, text[at:m.start()]], m.end()
+    parts.append(text[at:])
+    if len(parts) > 1:
+        return not re.fullmatch(quantifier, parts[-1]) and all(re.fullmatch(quantifier, t) or formula(t) for t in parts)
+    if text[0] == "∼":
+        return formula(text[1:])
+    if m := re.match(quantifier, text):
+        return formula(text[m.end():])
+    if text[0] in PAIRS.values() and text[-1] in PAIRS and len(in_brackets(text)) == 1:
+        return formula(text[1:-1])
+    if re.fullmatch(r"[pqrs]|[φϕψχθfg]!?(?:[a-z]|\([a-z](?:,[a-z])*\))", text):
+        return True
+    if text.startswith("∃!"):
+        return bool(term(text[2:]))
+    if m := re.fullmatch(r"[a-z]∈(.+)", text):
+        return term(m[1]) == "class"
+    signs = [(i, c) for i, c in enumerate(outside(text)) if c in "=⊂⋐"]
+    if len(signs) == 1:
+        (i, c), = signs
+        kinds = {"thing" if re.fullmatch(r"[a-z]", t) else term(t) for t in (text[:i], text[i + 1:])}
+        return kinds in {"=": ({"thing"}, {"class"}, {"relation"}), "⊂": ({"class"},), "⋐": ({"relation"},)}[c]
+    m = re.fullmatch(r"[a-z]([A-ZᗡΛ][\u0300-\u036f\u20d0-\u20ff]*′*|[({].+[)}])[a-z]", text)
+    return bool(m) and term(m[1]) == "relation"
 
 
 def term(text):
     """"relation", "class", or nothing if the text is not a term of one of the two kinds. For `equality_ending`, which must not take a formula for a term.
       relation = a capital Latin letter but V, ᗡ, Cnv, sg or gs, Λ or V with a dot, with marks and primes; an abstract with two hats; relations joined by ∩, ∪ with a dot, ⊍ or |; ∸ before one;
       class    = a small Greek letter, Λ, V, with primes; an abstract with one hat; classes joined by ∩ or ∪; − before one;
-      abstract = small letters with hats and then a formula in round or curly brackets. Brackets of any kind may stand round a term.
+      abstract = small letters with hats and then a `formula` in round or curly brackets. Brackets of any kind may stand round a term.
     What kind a letter really has only the audit can say. A description is neither."""
     text = unicodedata.normalize("NFD", text)
     if not text or in_brackets(text) is None or not known_signs(text):
@@ -125,7 +173,7 @@ def term(text):
     if text[0] in PAIRS.values() and len(in_brackets(text)) == 1 and text[-1] in PAIRS:
         return term(text[1:-1])
     if m := re.fullmatch(r"((?:[a-zα-ωϕ]\u0302){1,2})[({](.+)[)}]", text):
-        whole = len(in_brackets(text)) == 1 and well_formed(m[2]) and not term(m[2]) and not re.fullmatch(r"\w", m[2])
+        whole = len(in_brackets(text)) == 1 and formula(m[2])
         return ("class" if m[1].count("\u0302") == 1 else "relation") if whole else ""
     if re.fullmatch(r"[α-ωϕΛV]′*", text):
         return "class"
@@ -198,6 +246,8 @@ def equality_ending(line, proposition):
     that the argument letters are not in it; the line may have "Hp" for it. ∗11·3 (∗10·21) is for the second form only.
     A description on either side, or in it, is refused. That two descriptions hold of the same arguments does not show that they are equal, for they may describe nothing,
     and p. 272 lets no proof of existence and no change of scope go. Such a case needs a record of its own and a decision.
+    An abstract with round brackets inside is refused between argument letters, as in "x(ẑŵ(zRw))y", and taken as "x{ẑŵ(zRw)}y". Such a line, or one with "R²", is entered as normalized, with PM's own
+    words beside it. To pass is necessary and never sufficient: this looks at signs, dots, brackets and kinds, and not at what a formula says.
     "℩" and "ʻ" are the one way to write them (`LETTERS`), and brackets side by side, as in "(…)(…)", are refused as well. Each side must be a `term`, and of the kind that the line asks for.
     What this cannot see is for the audit to say in the column `ending_checked`: that the line is the last that PM print, that the letters are of these kinds, that x and y are the argument
     letters, of the types of the two relations, and that neither is free in the hypothesis. A letter is looked for by its shape alone,

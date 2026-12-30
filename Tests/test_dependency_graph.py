@@ -302,11 +302,15 @@ class Notices(unittest.TestCase):
     MOVES = dict(identity="Rʻy = x̂(xRy)", identity_between="classes", property_transferred="∃!", lemma="move")
     END, MOVE = ih.with_evidence("p. 272: words", ENDS), ih.with_evidence("p. 257: words", MOVES)
 
-    def test_page_272_has_its_place_and_is_not_applied_yet(self):
+    def test_page_272_has_its_place(self):
+        """Switched on after Codex's review of ∗34, 4.4, from ∗34·3 inclusive, and with evidence only."""
         for n, holds in (("34.29", False), ("34.299991", False), ("34.3", True), ("34.301", True), ("35.1", True)):
             self.assertEqual(ih.permits(n, "21.43", self.END, applied=False), ["N24"] if holds else [], n)
-            self.assertEqual(ih.permits(n, "21.43", self.END), [])
-        self.assertEqual(ih.permits("34.3", "21.43", applied=False), [])
+            self.assertEqual(ih.permits(n, "21.43", self.END), ["N24"] if holds else [])
+        for record in (None, "p. 272: words", ih.with_evidence("p. 271: words", self.ENDS)):
+            self.assertEqual(ih.permits("34.3", "21.43", record), [], record)
+        for k in ("13.12", "14.21", "21.57", "11.2", "12.11"):
+            self.assertEqual(ih.permits("34.3", k, self.END), [], k)
         # p. 221 goes on by itself, and the step is still one step
         self.assertEqual(ih.permits("34.3", "20.43", "p. 221: words"), ["N18"])
 
@@ -424,7 +428,7 @@ class Notices(unittest.TestCase):
             record = self.through(last_line=line, proposition=prop, **self.SAID)
             self.assertEqual(ih.evidence(record), dict(last_line=line, proposition=prop, lemma="end", **self.SAID))
             self.assertEqual(ih.permits("34.3", "21.43", record, applied=False), ["N24"] if holds else [], (line, prop))
-            self.assertEqual(ih.permits("34.3", "21.43", record), [])
+            self.assertEqual(ih.permits("34.3", "21.43", record), ["N24"] if holds else [])
 
     def test_what_is_in_brackets_is_another_way_and_no_step(self):
         """Codex, review of ∗32, 1: ∗21·18 at ∗31·34 is an alternative in the record, and had an edge as a step that is used."""
@@ -469,7 +473,29 @@ class Notices(unittest.TestCase):
                               ("xV̇y .≡. xR′y", "V̇ = R′", "21.43"), ("x{ẑŵ(zRw)}y .≡. xRy", "ẑŵ(zRw) = R", "21.43")):
             record = self.through(last_line=line, proposition=prop, **self.SAID)
             self.assertEqual("N24" in ih.permits("34.3", k or "21.43", record, applied=False), bool(k), (line, prop))
-            self.assertNotIn("N24", ih.permits("34.3", k or "21.43", record))
+
+    def test_an_abstract_needs_a_formula(self):
+        """Codex, review of ∗34, 4.2 and 4.3: the first two had passed. The third is a good line that is refused for its brackets; with braces it passes."""
+        for line, prop, k, holds in (
+                ("x∈ẑ(12) .≡. x∈β", "ẑ(12) = β", "20.43", False), ("x{ẑŵ(12)}y .≡. xSy", "ẑŵ(12) = S", "21.43", False),
+                ("x(ẑŵ(zRw))y .≡. xSy", "ẑŵ(zRw) = S", "21.43", False), ("x{ẑŵ(zRw)}y .≡. xSy", "ẑŵ(zRw) = S", "21.43", True),
+                ("x∈ẑ(zR) .≡. x∈β", "ẑ(zR) = β", "20.43", False), ("x∈ẑ(ab) .≡. x∈β", "ẑ(ab) = β", "20.43", False), ("x∈ẑ(z=1) .≡. x∈β", "ẑ(z=1) = β", "20.43", False),
+                ("x∈ẑ(zαw) .≡. x∈β", "ẑ(zαw) = β", "20.43", False), ("x∈ẑ(z∈R) .≡. x∈β", "ẑ(z∈R) = β", "20.43", False), ("x∈ẑ(z∈Rʻa) .≡. x∈β", "ẑ(z∈Rʻa) = β", "20.43", False),
+                ("x{ẑŵ((∃u).zRu.uSw)}y .≡. xTy", "ẑŵ((∃u).zRu.uSw) = T", "21.43", True), ("Hp .⊃: xRy .≡. xSy", "P² = Q .⊃. R = S", "21.43", False)):
+            record = self.through(last_line=line, proposition=prop, **self.SAID)
+            self.assertEqual("N24" in ih.permits("34.3", k, record), holds, (line, prop))
+        for text in ("p", "φz", "φ!z", "φ(x,y)", "zRw", "z{R|S}w", "z∈α", "z∈α∩β", "z=a", "R=S", "α⊂β", "R⋐S", "∼(z∈α)", "p.⊃.q", "(∃y).xRy.ySz", "(x,y):xRy.⊃.xSy", "∃!α", "zRw.∨.zSw", "z=a.∨.z=b"):
+            self.assertTrue(ih.formula(text), text)
+        for text in ("", "12", "z", "ab", "R", "α", "z=R", "z⊂α", "α=R", "zRw=p", "(z)", "(∃y)", "z.w", "p⊃", "R|S", "z∈(℩α)(fα)", "(z)=w", "p.⊃.q.⊃.r", "zRwz"):
+            self.assertFalse(ih.formula(text), text)
+
+    def test_the_graph_lists_what_rests_on_a_notice(self):
+        """Codex, review of ∗34, 4.4: the first classes that rest on p. 272 are to be reviewed one by one."""
+        e = lambda n, k, note: ("reading", n, k, "", "", "", "left out, as PM announce (T4)", note)
+        edges = [e("∗34·3", "∗21·43", self.END), e("∗34·3", "∗11·11", self.END), e("∗34·31", "∗21·43", self.END), e("∗34·3", "∗20·43", "p. 221: words"), e("∗32·14", "∗20·57", self.MOVE)]
+        judged = {"34.3": {"local": "EXACT"}, "34.31": {"local": "PARTIAL"}, "32.14": {"local": "RECONSTRUCTED"}}
+        self.assertEqual(bg.notice_routes(edges, judged), [["257", "∗32·14", "∗20·57", "RECONSTRUCTED", "yes", ""], ["272", "∗34·3", "∗11·11 ∗21·43", "EXACT", "yes", "not reviewed yet"],
+                                                           ["272", "∗34·31", "∗21·43", "PARTIAL", "no", ""]])
 
     def test_the_evidence_goes_from_the_table_to_the_graph(self):
         with tempfile.TemporaryDirectory() as t:
@@ -652,6 +678,19 @@ class PrintedCitations(unittest.TestCase):
 
     def test_the_later_sections_are_covered(self):
         self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34"}, set(bg.AUDITED))
+
+    def test_a_model_that_the_audit_does_not_name_is_reported(self):
+        """Codex, review of ∗34, 5: a reference put into the text at ∗34·26 was reported by nothing."""
+        row = lambda n, k, place="prose": dict(entry=n, page="271", citation=k, place=place)
+        known = [row(*x) for x in bg.REMARKS]
+        judged = {"34.26": {"basis": "as in"}, "14.112": {"basis": "as in"}, "34.2": {"basis": "lines"}, "34.9": {"basis": "references"}}
+        named = {"34.26": {"34.25"}}
+        for more, open_ in (([], []), ([row("34.26", "34.23")], [("34.26", "34.23")]), ([row("34.26", "34.25")], []), ([row("34.26", "Transp")], [("34.26", "Transp")]),
+                            ([row("34.2", "34.1", "demonstration"), row("34.2", "34.23")], []), ([row("34.9", "34.23")], [("34.9", "34.23")]), ([row("33.1", "33.2")], [])):
+            table, got = bg.prose_references(known + more, judged, named)
+            self.assertEqual(got, open_, more)
+            self.assertEqual(sum(r[4] == "NOT CLASSIFIED" for r in table), len(open_))
+        self.assertEqual(bg.prose_references(known[1:], judged, named)[1], [("14.112", "14.03")])       # a remark that the text no longer has
 
     def test_a_remark_after_a_similar_proof_is_no_model(self):
         """P. 271: "[Similar proof] The above two forms of the distributive law, and the associative law (∗34·21), are the only ones"."""

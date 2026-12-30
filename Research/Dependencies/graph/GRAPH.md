@@ -414,6 +414,23 @@ Where the printed proofs apply ∗9·1 or ∗9·11, itself or through a theorem 
 | x outside every quantifier | 1 | 0 | 3 | 4 |
 
 
+## Routes that leave a reference out by p. 257 or p. 272
+
+The class of a route rests on the notice if it is better than PARTIAL and nothing else lets the reference go. `notice-routes.csv`.
+
+| Page | Routes that use it | Class rests on it | Of these, not reviewed one by one |
+|---|---|---|---|
+| 257 | ∗32·18 ∗32·181 ∗32·3 ∗32·31 ∗32·32 ∗32·33 ∗32·34 ∗32·35 ∗33·28 ∗33·42 ∗33·47 ∗33·48 ∗34·83 | none | – |
+| 272 | none | none | none |
+
+## Numbers in running text at audited routes
+
+What each is taken for (`prose-references.csv`). Where the text could name the model of a proof, a number that is not classified stops the build.
+
+- text beside printed references: 120
+- named by the audit: 34
+- a remark: 2
+
 ## Check of the hand-made citation tables
 
 78 rows of `citation-crosscheck.csv` differ from the transcription. Most add citations from comments,

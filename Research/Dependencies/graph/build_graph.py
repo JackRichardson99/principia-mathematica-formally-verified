@@ -23,7 +23,7 @@ from collections import Counter, defaultdict, deque
 from pathlib import Path
 
 from impact import assessment
-from inherited import EVIDENCE, evidence, not_carried, page as inherited_page, permits, with_evidence
+from inherited import EVIDENCE, REVIEWED_ENDINGS, evidence, not_carried, page as inherited_page, permits, with_evidence
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
@@ -1152,7 +1152,12 @@ def build(root, raw):
         nodes.append([star(n), n.split(".")[0], E.kind[n], E.page.get(n, ""), E.route.get(n, ""), E.fidelity.get(n, ""), len(ds),
                       sum(v == "printed route" for v in ds.values()), " ".join(sorted(calc)), " ".join(sorted(classes))])
     local = {n: c["local"] for n, c in judged.items()}
-    also = models_in_the_text(cites, judged, {num(r["number"]): {num(k) for k in cited_numbers(r["printed_citations"])} for d in AUDITED for r in table(root, d + "/ROUTE-CLASSES.csv")})
+    named = {num(r["number"]): {num(k) for k in cited_numbers(r["printed_citations"])} for d in AUDITED for r in table(root, d + "/ROUTE-CLASSES.csv")}
+    also = models_in_the_text(cites, judged, named)
+    text_refs, unclassified = prose_references(cites, judged, {num(r["number"]): {num(k) for k in cited_numbers(r["printed_citations"] + " " + r["discharged_by_definition"])}
+                                                               for d in AUDITED for r in table(root, d + "/ROUTE-CLASSES.csv")})
+    if unclassified:
+        sys.exit("running text at " + "; ".join(f"{star(n)}: {star(k) if '.' in k else k}" for n, k in unclassified) + ": the audit does not name it and it is not in REMARKS, or the text no longer has it")
     edges += [("printed", star(n), star(m), "general analogy", "", "", "p. " + ANALOGY[n.split(".")[0]][0],
                'PM print no reference: the proofs are "{1}" {2}∗{3}'.format(*ANALOGY[n.split(".")[0]][:2], "to those of " if n.startswith("23.") else "", ANALOGY[n.split(".")[0]][2])) for n, m in E.model.items()]
     also += list(E.model.items())                # ∗23 and ∗25 have no reference of their own (pp. 226, 241)
@@ -1198,7 +1203,7 @@ def build(root, raw):
                  " ".join(star(m) for m in sorted(kin[n][1], key=order)) if kin[n][0] not in ("none", "EXACT") else "",
                  " ".join(star(m) for m in prop(kin[n][2]) if order(m)[0] >= 14), sum(order(m)[0] < 14 for m in prop(kin[n][2]))]
                 for n, c in sorted(judged.items(), key=lambda x: order(x[0]))]
-    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for
+    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for, text_refs, notice_routes(edges, judged)
 
 
 # ---------------------------------------------------------------- checks
@@ -1278,9 +1283,63 @@ NAMES_NOT_IN_FULL = {"30.341": {"Comm"}, "30.36": {"Imp"}, "30.37": {"Ass"}}
 IN_A_NOTE = {f"32.3{i}": {"32.2"} for i in range(1, 6)}
 
 
+# Numbers in PM's running text that are neither a model nor a reference of the proof, each read by itself. (number, reference): what PM say there.
+REMARKS = {
+    ("14.112", "14.03"): "p. 184, transcription: \"we assume the convention explained on p. 182, after the statement of ∗14·03\"; the model is ∗14·111, which is cited",
+    ("34.26", "34.21"): "p. 271, page image: \"The above two forms of the distributive law, and the associative law (∗34·21), are the only ones\"; the model is ∗34·25",
+}
+
+
+def prose_references(rows, judged, named):
+    """(table, open): every number in the running text at an audited route, and what it is taken for. Codex (review of ∗34, 5) put a reference into the text at ∗34·26,
+    and nothing reported that the audit does not name it. So where the text could name the model, that is where a route is classed "as in" or where nothing is printed
+    as a reference, each number must be named by the audit or stand in `REMARKS`; the others are `open` and stop the build. Where PM print references besides,
+    the text is not looked at one by one, and the table says so."""
+    cited, table_, open_ = {r["entry"] for r in rows if r["citation"] and r["place"] not in ("prose", "second demonstration")}, [], []
+    seen = {(r["entry"], r["citation"]) for r in rows if r["place"] == "prose"}
+    for r in rows:
+        n, k = r["entry"], r["citation"]
+        if r["place"] != "prose" or not k or n not in judged:
+            continue
+        if k in named.get(n, ()):
+            what = "named by the audit"
+        elif (n, k) in REMARKS:
+            what = "a remark, read by itself: " + REMARKS[n, k]
+        elif judged[n]["basis"] != "as in" and n in cited:
+            what = "text beside printed references, not looked at by itself"
+        else:
+            what = "NOT CLASSIFIED"
+            open_.append((n, k))
+        table_.append([star(n), r["page"], star(k) if "." in k else k, judged[n]["basis"], what])
+    return table_, open_ + [x for x in REMARKS if x[0] in judged and x not in seen]
+
+
+# Notices that need evidence for each use: the page of each.
+WITH_EVIDENCE = {"N22": "257", "N24": "272"}
+
+
+def notice_routes(edges, judged):
+    """Every route that leaves out a reference under p. 257 or p. 272, and whether its class rests on that: it does if the class is better than PARTIAL and no other
+    notice lets the reference go. PARTIAL routes have another ground. Codex asks that the first uses of p. 272 on which a class rests be reviewed one by one."""
+    out = defaultdict(lambda: [set(), False])
+    for e in edges:
+        if e[0] == "reading" and e[6].startswith("left out"):
+            ids = permits(num(e[1]), num(e[2]), e[7])
+            for i in ids:
+                if i in WITH_EVIDENCE:
+                    out[i, num(e[1])][0].add(num(e[2]))
+                    out[i, num(e[1])][1] |= len(ids) == 1
+    rows = []
+    for (i, n), (ks, alone) in sorted(out.items(), key=lambda x: (x[0][0], order(x[0][1]))):
+        rests = alone and judged[n]["local"] in ("EXACT", "EXACT-ANALOGUE", "RECONSTRUCTED")
+        rows.append([WITH_EVIDENCE[i], star(n), " ".join(star(k) for k in sorted(ks, key=order)), judged[n]["local"], "yes" if rests else "no",
+                     (REVIEWED_ENDINGS.get(n) or "not reviewed yet") if rests and i == "N24" else ""])
+    return rows
+
+
 def models_in_the_text(cites, judged, named):
     """[(number, model)]: "Proof as in ∗n" is running text in the index, and so is any remark that follows. It is the model only where the audit names it too.
-    Until ∗34 every number in the text of an "as in" route was followed; at ∗34·26 "the associative law (∗34·21)" (p. 271, page image) is a remark, and so is ∗14·03 at ∗14·112."""
+    Until ∗34 every number in the text of an "as in" route was followed. That an audit fails to name a model is found by `prose_references`, and not here."""
     return [(r["entry"], r["citation"]) for r in cites if r["place"] == "prose" and judged.get(r["entry"], {}).get("basis") == "as in" and r["citation"] in named[r["entry"]]]
 
 
@@ -1338,7 +1397,7 @@ def audited_citations(root, rows, dirs=None):
     return out
 
 
-def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, fidelity):
+def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, fidelity, text_refs, noticed):
     """GRAPH.md. Every figure is counted from the tables."""
     secs = [str(x) for x in SECTIONS if any(r[1] == str(x) for r in nodes)]
     sec = lambda n: n[1:].split("·")[0]
@@ -1474,6 +1533,17 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
             row(["The function", "∗9", "∗10", "∗11", "all"]), "|---|---|---|---|---|"]
     out += [row([x, *[inst[s, x] for s in ("9", "10", "11")], sum(inst[s, x] for s in ("9", "10", "11"))]) for x in kinds9]
     out += [""]
+    out += ["", "## Routes that leave a reference out by p. 257 or p. 272", "",
+            "The class of a route rests on the notice if it is better than PARTIAL and nothing else lets the reference go. `notice-routes.csv`.", "",
+            row(["Page", "Routes that use it", "Class rests on it", "Of these, not reviewed one by one"]), "|---|---|---|---|"]
+    for p in sorted(WITH_EVIDENCE.values()):
+        use = [r for r in noticed if r[0] == p]
+        rest = [r[1] for r in use if r[4] == "yes"]
+        out.append(row([p, " ".join(r[1] for r in use) or "none", " ".join(rest) or "none", " ".join(r[1] for r in use if r[5] == "not reviewed yet") or "none" if p == "272" else "–"]))
+    kinds = Counter(r[4].split(",")[0] for r in text_refs)
+    out += ["", "## Numbers in running text at audited routes", "",
+            "What each is taken for (`prose-references.csv`). Where the text could name the model of a proof, a number that is not classified stops the build.", ""]
+    out += [f"- {k}: {v}" for k, v in kinds.most_common()]
     out += ["", f"## Check of the hand-made citation tables", "",
             f"{len(cross)} rows of `citation-crosscheck.csv` differ from the transcription. Most add citations from comments,",
             "which the tables leave out on purpose. Rows where the table has a citation that the entry does not: " +
@@ -1496,7 +1566,7 @@ def main():
     p.add_argument("--out", type=Path, default=HERE)
     p.add_argument("--check", action="store_true")
     a = p.parse_args()
-    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for = build(a.root, a.raw)
+    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for, text_refs, noticed = build(a.root, a.raw)
     checked = check_axioms(a.root, L, ax)
     files = {
         "nodes.csv": text(["number", "section", "kind", "page", "route_older_wording", "class_cc126", "lean_results", "printed_route_results", "calculi", "calculus_classes"], nodes),
@@ -1517,7 +1587,9 @@ def main():
     files["INHERITED-FIGURES.md"] = figures
     files["inheritance-readings.csv"] = text(["number", "local_class"] + [f"{name}_{x}" for name in READINGS for x in ("class", "decided_by", "partial")], kept)
     files["audit-steps.csv"] = text(["number", "rests_on", "rule", "whose_step", "lean_lemma", "times"], asked_for)
-    files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached, fidelity)
+    files["prose-references.csv"] = text(["number", "page", "reference", "basis", "taken_for"], text_refs)
+    files["notice-routes.csv"] = text(["notice_page", "number", "left_out", "local_class", "class_rests_on_it", "reviewed_by_codex"], noticed)
+    files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached, fidelity, text_refs, noticed)
     print(f"{checked} axiom reports recomputed, all as recorded")
     print("calculi outside the classification (metatheory only):", " ".join(unknown))
     print("nodes", len(nodes), "| declarations", len(decls), "| edges", dict(Counter(e[0] for e in set(edges))))
