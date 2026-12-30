@@ -6,12 +6,14 @@ Give both figures, each with its scope. (Decision of Jack and Codex, 28 December
 
 |  | Printed citations | Expanded graph |
 |---|---|---|
-| **EXACT routes that inherit PARTIAL** | **161 of 275** | **185 of 275** |
+| **EXACT routes that inherit PARTIAL** | **161 of 287** | **187 of 287** |
 | What is followed | the numbers that PM cite in the first demonstration or the definition, all the way back; also "proof as in", and for ∗23 the proposition of ∗22 with the same number (p. 226), for ∗25 that of ∗24 (p. 241) | the same, and the references that PM announce they will leave out, where an audit found one left out |
 | What it says | a chain of references that PM print leads from the route to one that is PARTIAL | a chain of references that PM print, or that they announce they will omit, does so |
 | Column of `fidelity.csv` | `inherited_class` | `inherited_class_with_omitted` |
 
-**To quote:** "Of the 275 routes with local class EXACT, 161 inherit PARTIAL through the printed citations, and 185 through the expanded graph, which adds the references PM say they omit."
+**To quote:** "Of the 287 routes with local class EXACT, 161 inherit PARTIAL through the printed citations, and 187 through the expanded graph, which adds the references PM say they omit."
+
+**9 of the 287 are not settled.** Their class rests on a notice of PM about references they leave out, and Codex has not reviewed the use yet: ∗36·2 ∗36·203 ∗36·23 ∗36·24 ∗36·241 ∗36·27 ∗36·28 ∗36·29 ∗36·34. See `notice-routes.csv`. If none of these uses is accepted, the routes are PARTIAL, and the figures are 161 and 185 of 278.
 
 ## What both have in common
 
@@ -19,7 +21,7 @@ Give both figures, each with its scope. (Decision of Jack and Codex, 28 December
 - A route that PM prove "as" another is followed to that model and no further. What the adapted proof uses in place of a citation of the model does not count: ∗35·17 needs ∗35·101, which is UNRESOLVED, where its model ∗35·13 cites ∗35·1 (Codex, review of ∗35, 2.5).
 - They are about fidelity to the printed text, and not about derivability. Every proposition counted has a Lean proof, under the premisses that its statement gives.
 - The expanded graph is **not** the graph of what the Lean proofs use. That is the layer `lean`, and neither figure follows it.
-- ∗1 to ∗13 have no classes and count for nothing. So the other 114 and 90 routes are not cleared: only nothing PARTIAL from ∗14 on is known behind them, or an UNRESOLVED route besides.
+- ∗1 to ∗13 have no classes and count for nothing. So the other 126 and 100 routes are not cleared: only nothing PARTIAL from ∗14 on is known behind them, or an UNRESOLVED route besides.
 - The inherited class is the *weakest* class behind the route, and UNRESOLVED is weaker than PARTIAL. So a route that goes back to both inherits UNRESOLVED and is in neither figure.
 
 ## Inheriting PARTIAL, and going back to a PARTIAL route
@@ -28,11 +30,11 @@ These are two notions. Until ∗33 they gave the same count, since no classed ro
 
 | EXACT routes | Printed citations | Expanded graph |
 |---|---|---|
-| inherit PARTIAL: it is the weakest class behind them | 161 of 275 | 185 of 275 |
-| inherit UNRESOLVED | 13 of 275 | 13 of 275 |
-| go back to a PARTIAL route, whatever else stands behind them | 170 of 275 | 196 of 275 |
+| inherit PARTIAL: it is the weakest class behind them | 161 of 287 | 187 of 287 |
+| inherit UNRESOLVED | 23 of 287 | 23 of 287 |
+| go back to a PARTIAL route, whatever else stands behind them | 180 of 287 | 208 of 287 |
 
-They inherit UNRESOLVED: ∗33·51 ∗35·11 ∗35·12 ∗35·31 ∗35·354 ∗35·812 ∗35·82 ∗35·822 ∗35·831 ∗35·87 ∗35·88 ∗35·892 ∗35·91. Of all classed routes: ∗33·5 ∗33·51 ∗35·11 ∗35·12 ∗35·15 ∗35·18 ∗35·21 ∗35·26 ∗35·31 ∗35·32 ∗35·33 ∗35·34 ∗35·354 ∗35·412 ∗35·413 ∗35·421 ∗35·422 ∗35·51 ∗35·52 ∗35·53 ∗35·644 ∗35·671 ∗35·672 ∗35·68 ∗35·7 ∗35·71 ∗35·75 ∗35·76 ∗35·812 ∗35·82 ∗35·822 ∗35·83 ∗35·831 ∗35·832 ∗35·834 ∗35·84 ∗35·85 ∗35·86 ∗35·87 ∗35·88 ∗35·881 ∗35·882 ∗35·89 ∗35·891 ∗35·892 ∗35·895 ∗35·9 ∗35·91 ∗35·92 ∗35·93 ∗35·931 ∗35·932 ∗35·94 ∗35·941 ∗35·942. `impact-*.csv` and `sensitivity-*.csv` count the last row.
+They inherit UNRESOLVED: ∗33·51 ∗35·11 ∗35·12 ∗35·31 ∗35·354 ∗35·812 ∗35·82 ∗35·822 ∗35·831 ∗35·87 ∗35·88 ∗35·892 ∗35·91 ∗36·13 ∗36·2 ∗36·203 ∗36·22 ∗36·23 ∗36·27 ∗36·28 ∗36·29 ∗36·34 ∗36·35. Of all classed routes: ∗33·5 ∗33·51 ∗35·11 ∗35·12 ∗35·15 ∗35·18 ∗35·21 ∗35·26 ∗35·31 ∗35·32 ∗35·33 ∗35·34 ∗35·354 ∗35·412 ∗35·413 ∗35·421 ∗35·422 ∗35·51 ∗35·52 ∗35·53 ∗35·644 ∗35·671 ∗35·672 ∗35·68 ∗35·7 ∗35·71 ∗35·75 ∗35·76 ∗35·812 ∗35·82 ∗35·822 ∗35·83 ∗35·831 ∗35·832 ∗35·834 ∗35·84 ∗35·85 ∗35·86 ∗35·87 ∗35·88 ∗35·881 ∗35·882 ∗35·89 ∗35·891 ∗35·892 ∗35·895 ∗35·9 ∗35·91 ∗35·92 ∗35·93 ∗35·931 ∗35·932 ∗35·94 ∗35·941 ∗35·942 ∗36·13 ∗36·2 ∗36·201 ∗36·202 ∗36·203 ∗36·21 ∗36·22 ∗36·23 ∗36·25 ∗36·26 ∗36·27 ∗36·28 ∗36·29 ∗36·3 ∗36·31 ∗36·32 ∗36·33 ∗36·34 ∗36·35 ∗36·4. `impact-*.csv` and `sensitivity-*.csv` count the last row.
 
 ## By section
 
@@ -51,21 +53,22 @@ They inherit UNRESOLVED: ∗33·51 ∗35·11 ∗35·12 ∗35·31 ∗35·354 ∗3
 | ∗33 | 7 | 6 | 6 |  |
 | ∗34 | 15 | 11 | 11 |  |
 | ∗35 | 20 | 2 | 3 | 1 |
-| **all** | 275 | 161 | 185 | 24 |
+| ∗36 | 12 | 0 | 2 | 2 |
+| **all** | 287 | 161 | 187 | 26 |
 
 | Compared on | EXACT | Printed citations | Expanded graph |
 |---|---|---|---|
-| printed lines | 121 | 71 | 72 |
-| references alone | 154 | 90 | 113 |
+| printed lines | 122 | 71 | 72 |
+| references alone | 165 | 90 | 115 |
 
-Figures quoted earlier have a shorter range: through ∗25, 114 and 137 of 193; through ∗30, 129 and 152 of 218; through ∗31, 136 and 159 of 227; through ∗32, 142 and 165 of 233; through ∗33, 148 and 171 of 240; through ∗34, 159 and 182 of 255. Say which range is meant.
+Figures quoted earlier have a shorter range: through ∗25, 114 and 137 of 193; through ∗30, 129 and 152 of 218; through ∗31, 136 and 159 of 227; through ∗32, 142 and 165 of 233; through ∗33, 148 and 171 of 240; through ∗34, 159 and 182 of 255; through ∗35, 161 and 185 of 275. Say which range is meant.
 
-## The 24 routes that make the difference
+## The 26 routes that make the difference
 
-∗22·551 ∗22·56 ∗22·57 ∗22·58 ∗22·61 ∗22·63 ∗22·65 ∗22·66 ∗22·7 ∗22·72 ∗22·73 ∗22·8 ∗22·81 ∗22·811 ∗22·82 ∗22·83 ∗22·831 ∗22·86 ∗22·87 ∗22·88 ∗22·89 ∗22·9 ∗24·17 ∗35·22
+∗22·551 ∗22·56 ∗22·57 ∗22·58 ∗22·61 ∗22·63 ∗22·65 ∗22·66 ∗22·7 ∗22·72 ∗22·73 ∗22·8 ∗22·81 ∗22·811 ∗22·82 ∗22·83 ∗22·831 ∗22·86 ∗22·87 ∗22·88 ∗22·89 ∗22·9 ∗24·17 ∗35·22 ∗36·24 ∗36·241
 
-The references that PM announce they will omit are of three kinds: the four that p. 221 names (∗22·33 ·34 ·35 and ∗20·43; for ∗23 and ∗25 their counterparts), propositions of ∗10 under the notices of ∗22, and from ∗32·14 on ∗20·57 under that of p. 257.
-The four alone give 185 of 275. The rest change nothing: ∗10 has no classes, and an EXACT route with ∗20·57 behind it has another PARTIAL route behind it by p. 221 or by its citations.
+The references that PM announce they will omit are these: the four that p. 221 names (∗22·33 ·34 ·35 and ∗20·43; for ∗23 and ∗25 their counterparts), propositions of ∗10 under the notices of ∗22, and from ∗32·14 on ∗20·57 under that of p. 257, from ∗34·3 on the last steps of a proof of equality (∗21·43) under that of p. 272, and in ∗36 ∗36·11 under that of p. 291.
+The four alone give 185 of 287.
 
 ## What neither figure counts
 
@@ -81,17 +84,17 @@ PM print nothing there, and the classes stay UNRESOLVED (Codex, review of ∗35,
 |---|---|---|---|---|---|---|---|---|---|
 | ∗35, its own EXACT routes | printed | 20 |  |  | 10 |  | 10 |  |  |
 | ∗35, its own EXACT routes | expanded | 20 |  |  | 13 |  | 7 |  |  |
-| all EXACT routes | printed | 275 | 1 |  | 169 | 2 | 16 | 51 | 36 |
-| all EXACT routes | expanded | 275 | 1 |  | 195 | 2 | 13 | 46 | 18 |
-| the same, with the three | printed | 278 | 1 |  | 169 | 2 | 19 | 51 | 36 |
-| the same, with the three | expanded | 278 | 1 |  | 195 | 2 | 16 | 46 | 18 |
+| all EXACT routes | printed | 287 | 1 |  | 179 | 2 | 18 | 51 | 36 |
+| all EXACT routes | expanded | 287 | 1 |  | 207 | 2 | 13 | 46 | 18 |
+| the same, with the three | printed | 290 | 1 |  | 179 | 2 | 21 | 51 | 36 |
+| the same, with the three | expanded | 290 | 1 |  | 207 | 2 | 16 | 46 | 18 |
 
 This is a supposition and no figure to quote.
 
 ## Five readings, kept apart by name
 
 The two figures above are about EXACT routes, and none of those is in ∗23 or ∗25. For the routes of ∗23 and ∗25, and for later ones that cite them, "what stands behind it" can be read in more than one way.
-EXACT routes that go back to ∗23 or ∗25, so that the readings name different PARTIAL routes behind them: ∗31·23 ∗31·5 ∗34·23 ∗34·6 ∗35·11 ∗35·12 ∗35·13 ∗35·471 ∗35·822 ∗35·831 ∗35·88. Each inherits the same class whichever way ∗23 and ∗25 are entered, so neither figure turns on it.
+EXACT routes that go back to ∗23 or ∗25, so that the readings name different PARTIAL routes behind them: ∗31·23 ∗31·5 ∗34·23 ∗34·6 ∗35·11 ∗35·12 ∗35·13 ∗35·471 ∗35·822 ∗35·831 ∗35·88 ∗36·2 ∗36·203 ∗36·23 ∗36·27 ∗36·29. Each inherits the same class whichever way ∗23 and ∗25 are entered, so neither figure turns on it.
 `inheritance-readings.csv` has for each route and each reading the inherited class, the routes that decide it and the PARTIAL routes behind it. All are made from the tables of the audits (`followed` in `build_graph.py`).
 
 | Reading | What is followed | Field of the audits |
@@ -122,6 +125,7 @@ Routes that inherit PARTIAL, of any local class:
 | ∗33 | 69 | 65 | 65 | 65 | 65 | 65 | 3 |
 | ∗34 | 53 | 47 | 47 | 47 | 47 | 47 | 1 |
 | ∗35 | 97 | 25 | 27 | 25 | 27 | 27 | 1 |
-| **all** | 747 | 492 | 545 | 488 | 542 | 545 | 65 |
+| ∗36 | 23 | 0 | 2 | 0 | 2 | 2 |  |
+| **all** | 770 | 492 | 547 | 488 | 544 | 547 | 65 |
 
 `with_omitted` and `combined` give the same class at every route, but not the same sources. Until 29 December 2026 the graph gave out the second under the name of the first; Codex found it.

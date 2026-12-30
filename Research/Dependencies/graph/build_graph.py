@@ -23,11 +23,11 @@ from collections import Counter, defaultdict, deque
 from pathlib import Path
 
 from impact import assessment
-from inherited import EVIDENCE, REVIEWED_ENDINGS, evidence, not_carried, page as inherited_page, permits, with_evidence
+from inherited import EVIDENCE, REVIEWED_291, REVIEWED_ENDINGS, evidence, not_carried, page as inherited_page, permits, with_evidence
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32, 33, 34, 35]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32, 33, 34, 35, 36]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -459,7 +459,7 @@ class Entries:
                     self.add(n, "M3." + t, "definition", "Research.M3")
 
     def own_proofs(self, root):
-        """∗30 (PR #229), ∗31 (PR #232), ∗32 (PR #234), ∗33 (PR #237), ∗34 (PR #239) and ∗35 (PR #241). There is no general analogy here, as for ∗23 and ∗25. PM print a demonstration or references, or direct to a model at the place, or print
+        """∗30 (PR #229), ∗31 (PR #232), ∗32 (PR #234), ∗33 (PR #237), ∗34 (PR #239), ∗35 (PR #241) and ∗36 (PR #243). There is no general analogy here, as for ∗23 and ∗25. PM print a demonstration or references, or direct to a model at the place, or print
         nothing (∗33·103, ∗35·101 ·102 ·103 ·472 ·473 ·474). The proofs come with the audits."""
         for d in OWN_PROOFS:
             for r in table(root, d + "/STATEMENT-FIDELITY.csv"):
@@ -678,11 +678,11 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36"]
 STAR23 = "handover/cc-167"
 STAR24 = "handover/star24"
 STAR25 = "handover/star25"
-OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35"]
+OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36"]
 # Where PM print no reference at all: the page that sends the reader to another number, and its words.
 ANALOGY = {"23": ("226", "precisely analogous", "22"), "25": ("241", "precisely as in", "24")}
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
@@ -1370,27 +1370,30 @@ def prose_references(rows, judged, named):
 
 # Notices that need evidence for each use: the page of each.
 WITH_EVIDENCE = {"N22": "257", "N24": "272"}
+# The notices of which the graph lists every use. That of p. 291 is about one named reference in one number, so that the record needs no more than the page.
+LISTED = {**WITH_EVIDENCE, "N25": "291"}
+REVIEWED = {"N24": REVIEWED_ENDINGS, "N25": REVIEWED_291}          # those whose uses are to be reviewed one by one before a class rests on them
 
 
 def notice_routes(edges, judged):
-    """Every route that leaves out a reference under p. 257 or p. 272, and whether its class rests on that: it does if the class is better than PARTIAL and no other
+    """Every route that leaves out a reference under p. 257, p. 272 or p. 291, and whether its class rests on that: it does if the class is better than PARTIAL and no other
     notice lets the reference go. PARTIAL routes have another ground. Codex asks that the first uses of p. 272 on which a class rests be reviewed one by one."""
     out = defaultdict(lambda: [set(), False])
     for e in edges:
         if e[0] == "reading" and e[6].startswith("left out"):
             ids = permits(num(e[1]), num(e[2]), e[7])
             for i in ids:
-                if i in WITH_EVIDENCE:
+                if i in LISTED:
                     out[i, num(e[1])][0].add(num(e[2]))
                     out[i, num(e[1])][1] |= len(ids) == 1
     rows = []
     for (i, n), (ks, alone) in sorted(out.items(), key=lambda x: (x[0][0], order(x[0][1]))):
         rests = alone and judged[n]["local"] in ("EXACT", "EXACT-ANALOGUE", "RECONSTRUCTED")
-        verdict, where = REVIEWED_ENDINGS.get(n, ("", "")) if i == "N24" else ("", "")
+        verdict, where = REVIEWED.get(i, {}).get(n, ("", ""))
         if verdict not in ("", "accepted", "refused") or verdict == "refused" and rests:
-            sys.exit(f"{star(n)}: its class rests on p. {WITH_EVIDENCE[i]}, and the use was {verdict or 'not judged'}")
-        rows.append([WITH_EVIDENCE[i], star(n), " ".join(star(k) for k in sorted(ks, key=order)), judged[n]["local"], "yes" if rests else "no",
-                     (f"{verdict}: {where}" if verdict else "not reviewed yet") if rests and i == "N24" else ""])
+            sys.exit(f"{star(n)}: its class rests on p. {LISTED[i]}, and the use was {verdict or 'not judged'}")
+        rows.append([LISTED[i], star(n), " ".join(star(k) for k in sorted(ks, key=order)), judged[n]["local"], "yes" if rests else "no",
+                     (f"{verdict}: {where}" if verdict else "not reviewed yet") if rests and i in REVIEWED else ""])
     return rows
 
 
@@ -1476,7 +1479,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
     out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
-            "One count for each citation of an entry through ∗35, by place in the text. \"Demonstration\" takes in second",
+            "One count for each citation of an entry through ∗36, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
             row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
     c = Counter((r[3], r[2] == "prose") for r in status)
@@ -1590,13 +1593,13 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
             row(["The function", "∗9", "∗10", "∗11", "all"]), "|---|---|---|---|---|"]
     out += [row([x, *[inst[s, x] for s in ("9", "10", "11")], sum(inst[s, x] for s in ("9", "10", "11"))]) for x in kinds9]
     out += [""]
-    out += ["", "## Routes that leave a reference out by p. 257 or p. 272", "",
+    out += ["", "## Routes that leave a reference out by p. 257, p. 272 or p. 291", "",
             "The class of a route rests on the notice if it is better than PARTIAL and nothing else lets the reference go. `notice-routes.csv`.", "",
             row(["Page", "Routes that use it", "Class rests on it", "Of these, not reviewed one by one"]), "|---|---|---|---|"]
-    for p in sorted(WITH_EVIDENCE.values()):
+    for i, p in LISTED.items():
         use = [r for r in noticed if r[0] == p]
         rest = [r[1] for r in use if r[4] == "yes"]
-        out.append(row([p, " ".join(r[1] for r in use) or "none", " ".join(rest) or "none", " ".join(r[1] for r in use if r[5] == "not reviewed yet") or "none" if p == "272" else "–"]))
+        out.append(row([p, " ".join(r[1] for r in use) or "none", " ".join(rest) or "none", " ".join(r[1] for r in use if r[5] == "not reviewed yet") or "none" if i in REVIEWED else "–"]))
     kinds = Counter(r[4].split(",")[0] for r in text_refs)
     out += ["", "## Numbers in running text at audited routes", "",
             "What each is taken for (`prose-references.csv`). Where the text could name the model of a proof, a number that is not classified stops the build.", ""]

@@ -490,6 +490,25 @@ class Notices(unittest.TestCase):
         for text in ("", "12", "z", "ab", "R", "α", "z=R", "z⊂α", "α=R", "zRw=p", "(z)", "(∃y)", "z.w", "p⊃", "R|S", "z∈(℩α)(fα)", "(z)=w", "p.⊃.q.⊃.r", "zRwz"):
             self.assertFalse(ih.formula(text), text)
 
+    def test_page_291_is_for_one_reference_in_one_number(self):
+        """P. 291, after ∗36·13: "by means of ∗36·11, which, as it is used in each case, is not referred to again"."""
+        for source, target, record, holds in (("36.2", "36.11", "p. 291: words", True), ("36.4", "36.11", "p. 291: words", True), ("36.203", "36.11", "p. 291: words", True),
+                                              ("36.13", "36.11", "p. 291: words", False), ("36.11", "36.11", "p. 291: words", False), ("37.1", "36.11", "p. 291: words", False), ("35.9", "36.11", "p. 291: words", False),
+                                              ("36.2", "36.13", "p. 291: words", False), ("36.2", "36.01", "p. 291: words", False), ("36.3", "21.43", "p. 291: words", False),
+                                              ("36.2", "36.11", "p. 272: words", False), ("36.2", "36.11", "words", False)):
+            self.assertEqual("N25" in ih.permits(source, target, record), holds, (source, target, record))
+        edges = [("reading", n, "∗36·11", "", "", "", "left out, as PM announce (T4)", "p. 291: words") for n in ("∗36·2", "∗36·21")]
+        judged, was = {"36.2": {"local": "EXACT"}, "36.21": {"local": "PARTIAL"}}, dict(bg.REVIEWED_291)
+        try:
+            bg.REVIEWED_291.clear()
+            self.assertEqual(bg.notice_routes(edges, judged), [["291", "∗36·2", "∗36·11", "EXACT", "yes", "not reviewed yet"], ["291", "∗36·21", "∗36·11", "PARTIAL", "no", ""]])
+            bg.REVIEWED_291["36.2"] = ("refused", "words")
+            with self.assertRaises(SystemExit):
+                bg.notice_routes(edges, judged)
+        finally:
+            bg.REVIEWED_291.clear()
+            bg.REVIEWED_291.update(was)
+
     def test_a_description_in_the_hypothesis_alone(self):
         """Codex, review of ∗35, 6.1 A: the first two had passed, the second being ∗35·48 itself. The third is ∗35·481. Without the description all three are good."""
         wide, left = "ûv̂(u∈α.uRv)", "ûv̂(uPv.v∈β)"
@@ -733,7 +752,7 @@ class PrintedCitations(unittest.TestCase):
                 self.assertEqual(len(bg.audited_citations(Path(t), index, ["h/star32"])), wrong, (follows, full))
 
     def test_the_later_sections_are_covered(self):
-        self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35"}, set(bg.AUDITED))
+        self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36"}, set(bg.AUDITED))
 
     def test_the_figures_without_the_uses_that_wait_for_review(self):
         j = lambda **k: {n: {"local": c} for n, c in k.items()}
