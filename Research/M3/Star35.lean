@@ -289,6 +289,9 @@ def limPQ (α : Kls G (A1 a)) (R : Rl G a b) (S : Rl G b c) (γ : Kls G (A1 c)) 
 instance : RdC Ax (limP α R S) := (inferInstance : RdC Ax ((α ↿ R).prod S))
 omit E0 E1 Ea Eb C0 C1 W r s in
 instance [Cyl11 G Ax a c] : RdC Ax (limQ R S γ) := (inferInstance : RdC Ax ((R.prod S) ↾ γ))
+omit [PrA (A1 b)] in
+/-- **∗35·24 ·25 ·27** as definitions. -/
+theorem star35_24 : limP α R S = (α ↿ R).prod S ∧ limQ R S γ = (R.prod S) ↾ γ ∧ limPQ α R S γ = (limP α R S) ↾ γ := ⟨rfl, rfl, rfl⟩
 omit Eb in
 /-- Line (1) of ∗35·26, with ∗11·11 and ∗21·43. -/
 theorem l26 : Pr G Ax ((α ↿ R).prod (S ↾ γ) ≐ bim α (R.prod S) γ) := eqAt _ _ fun x y hx hy => by
@@ -1194,6 +1197,7 @@ end M3
 #print axioms M3.Th_pull
 #print axioms M3.p35_22
 #print axioms M3.p35_23
+#print axioms M3.star35_24
 #print axioms M3.l26
 #print axioms M3.p35_26
 #print axioms M3.p35_354

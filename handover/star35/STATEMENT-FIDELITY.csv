@@ -1,0 +1,106 @@
+number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emendation,authority_for_emendation,page_note,lean
+∗35·01,280,definition,α↿R = x̂ŷ(x ∈ α . xRy),α↿R = x̂ŷ(x ∈ α . xRy),AS PRINTED,,,"the summary, p. 278, has it too; the transcription there has the hook of ↾",star35_01
+∗35·02,280,definition,R↾β = x̂ŷ(xRy . y ∈ β),R↾β = x̂ŷ(xRy . y ∈ β),AS PRINTED,,,,star35_01
+∗35·03,280,definition,α↿R↾β = x̂ŷ(x ∈ α . xRy . y ∈ β),α↿R↾β = x̂ŷ(x ∈ α . xRy . y ∈ β),AS PRINTED,,,,star35_01
+∗35·04,280,definition,α↑β = x̂ŷ(x ∈ α . y ∈ β),α↑β = x̂ŷ(x ∈ α . y ∈ β),AS PRINTED,,,also p. 278,star35_01
+∗35·05,280,definition,Rʻx↑β = (Rʻx)↑β,Rʻx↑β = (Rʻx)↑β,AS PRINTED,,,"a rule about brackets: ""The last definition serves merely for the avoidance of brackets""; not used in the number",none: a rule about brackets
+∗35·1,280,proposition,x(α↿R)y .≡. x ∈ α . xRy,x(α↿R)y .≡. x ∈ α . xRy,AS PRINTED,,,,p35_1
+∗35·101,280,proposition,x(R↾β)y .≡. xRy . y ∈ β,x(R↾β)y .≡. xRy . y ∈ β,AS PRINTED,,,no reference is printed,p35_101
+∗35·102,280,proposition,x(α↿R↾β)y .≡. x ∈ α . xRy . y ∈ β,x(α↿R↾β)y .≡. x ∈ α . xRy . y ∈ β,AS PRINTED,,,no reference is printed,p35_102
+∗35·103,280,proposition,x(α↑β)y .≡. x ∈ α . y ∈ β,x(α↑β)y .≡. x ∈ α . y ∈ β,AS PRINTED,,,no reference is printed,p35_103
+∗35·11,280,proposition,α↿R↾β = (α↿R) ∩̇ (R↾β),α↿R↾β = (α↿R) ∩̇ (R↾β),AS PRINTED,,,,p35_11
+∗35·12,280,proposition,(α↿R) ∩̇ (S↾β) = α↿(R ∩̇ S)↾β,(α↿R) ∩̇ (S↾β) = α↿(R ∩̇ S)↾β,AS PRINTED,,,,p35_12
+∗35·13,281,proposition,(α↿R) ∩̇ (β↿S) = (α ∩ β)↿(R ∩̇ S),(α↿R) ∩̇ (β↿S) = (α ∩ β)↿(R ∩̇ S),AS PRINTED,,,,p35_13
+∗35·14,281,proposition,(R↾α) ∩̇ (S↾β) = (R ∩̇ S)↾(α ∩ β),(R↾α) ∩̇ (S↾β) = (R ∩̇ S)↾(α ∩ β),AS PRINTED,,,,p35_14
+∗35·15,281,proposition,(α↿R↾β) ∩̇ (α′↿S↾β′) = (α ∩ α′)↿(R ∩̇ S)↾(β ∩ β′),(α↿R↾β) ∩̇ (α′↿S↾β′) = (α ∩ α′)↿(R ∩̇ S)↾(β ∩ β′),AS PRINTED,,,,p35_15
+∗35·16,281,proposition,(α↿R) ∩̇ S = α↿(R ∩̇ S) = R ∩̇ α↿S,(α↿R) ∩̇ S = α↿(R ∩̇ S) = R ∩̇ α↿S,AS PRINTED,,,,p35_16
+∗35·17,281,proposition,(R↾β) ∩̇ S = (R ∩̇ S)↾β = R ∩̇ S↾β,(R↾β) ∩̇ S = (R ∩̇ S)↾β = R ∩̇ S↾β,AS PRINTED,,,,p35_17
+∗35·18,281,proposition,(α↿R↾β) ∩̇ S = α↿(R ∩̇ S)↾β = R ∩̇ α↿S↾β,(α↿R↾β) ∩̇ S = α↿(R ∩̇ S)↾β = R ∩̇ α↿S↾β,AS PRINTED,,,,p35_18
+∗35·21,281,proposition,α↿R↾β = (α↿R)↾β = α↿(R↾β),α↿R↾β = (α↿R)↾β = α↿(R↾β),AS PRINTED,,,,p35_21
+∗35·22,281,proposition,(α↿R) | S = α↿(R | S),(α↿R) | S = α↿(R | S),AS PRINTED,,,,p35_22
+∗35·23,281,proposition,S | (R↾β) = (S | R)↾β,S | (R↾β) = (S | R)↾β,AS PRINTED,,,,p35_23
+∗35·24,281,definition,α↿R | S = (α↿R) | S,α↿R | S = (α↿R) | S,AS PRINTED,,,has the number of a proposition,star35_24
+∗35·25,281,definition,S | R↾β = (S | R)↾β,S | R↾β = (S | R)↾β,AS PRINTED,,,has the number of a proposition,star35_24
+∗35·26,282,proposition,(α↿R) | (S↾β) = α↿(R | S)↾β = {α↿(R | S)}↾β = α↿{(R | S)↾β} = {(α↿R) | S}↾β = α↿{R | (S↾β)} = (α↿R | S)↾β = α↿(R | S↾β),(α↿R) | (S↾β) = α↿(R | S)↾β = {α↿(R | S)}↾β = α↿{(R | S)↾β} = {(α↿R) | S}↾β = α↿{R | (S↾β)} = (α↿R | S)↾β = α↿(R | S↾β),AS PRINTED,,,the page has {(α↿R) | S}↾β; the transcription has a bracket too many,p35_26
+∗35·27,282,definition,α↿R | S↾β = (α↿R | S)↾β,α↿R | S↾β = (α↿R | S)↾β,AS PRINTED,,,has the number of a proposition,star35_24
+∗35·31,282,proposition,(R↾α)↾β = R↾(α ∩ β),(R↾α)↾β = R↾(α ∩ β),AS PRINTED,,,,p35_31
+∗35·32,282,proposition,α↿(β↿R) = (α ∩ β)↿R,α↿(β↿R) = (α ∩ β)↿R,AS PRINTED,,,,p35_32
+∗35·33,282,proposition,(α↿R↾β)↾γ = {α↿R↾(β ∩ γ)},(α↿R↾β)↾γ = {α↿R↾(β ∩ γ)},AS PRINTED,,,,p35_33
+∗35·34,282,proposition,α↿(β↿R↾γ) = {(α ∩ β)↿R↾γ},α↿(β↿R↾γ) = {(α ∩ β)↿R↾γ},AS PRINTED,,,,p35_34
+∗35·35,282,proposition,α↿R = (α ∩ DʻR)↿R,α↿R = (α ∩ DʻR)↿R,AS PRINTED,,,,p35_35
+∗35·351,282,proposition,R↾β = R↾(β ∩ ᗡʻR),R↾β = R↾(β ∩ ᗡʻR),AS PRINTED,,,,p35_351
+∗35·352,282,proposition,α↿R↾β = (α ∩ DʻR)↿R↾(β ∩ ᗡʻR),α↿R↾β = (α ∩ DʻR)↿R↾(β ∩ ᗡʻR),AS PRINTED,,,,p35_352
+∗35·354,282,proposition,(R↾α) | S = R | α↿S,(R↾α) | S = R | α↿S,AS PRINTED,,,,p35_354
+∗35·41,282,proposition,(α ∪ α′)↿R = α↿R ⊍ α′↿R,(α ∪ α′)↿R = α↿R ⊍ α′↿R,AS PRINTED,,,,p35_41
+∗35·412,282,proposition,R↾(β ∪ β′) = R↾β ⊍ R↾β′,R↾(β ∪ β′) = R↾β ⊍ R↾β′,AS PRINTED,,,,p35_412
+∗35·413,283,proposition,(α ∪ α′)↿R↾(β ∪ β′) = (α↿R↾β) ⊍ (α↿R↾β′) ⊍ (α′↿R↾β) ⊍ (α′↿R↾β′),(α ∪ α′)↿R↾(β ∪ β′) = (α↿R↾β) ⊍ (α↿R↾β′) ⊍ (α′↿R↾β) ⊍ (α′↿R↾β′),AS PRINTED,,,,p35_413
+∗35·42,283,proposition,α↿(R ⊍ S) = (α↿R) ⊍ (α↿S),α↿(R ⊍ S) = (α↿R) ⊍ (α↿S),AS PRINTED,,,,p35_42
+∗35·421,283,proposition,(R ⊍ S)↾β = (R↾β) ⊍ (S↾β),(R ⊍ S)↾β = (R↾β) ⊍ (S↾β),AS PRINTED,,,,p35_421
+∗35·422,283,proposition,α↿(R ⊍ S)↾β = (α↿R↾β) ⊍ (α↿S↾β),α↿(R ⊍ S)↾β = (α↿R↾β) ⊍ (α↿S↾β),AS PRINTED,,,,p35_422
+∗35·43,283,proposition,α ⊂ β .⊃. α↿R ⋐ β↿R,α ⊂ β .⊃. α↿R ⋐ β↿R,AS PRINTED,,,,p35_43
+∗35·431,283,proposition,β ⊂ γ .⊃. R↾β ⋐ R↾γ,β ⊂ γ .⊃. R↾β ⋐ R↾γ,AS PRINTED,,,,p35_431
+∗35·432,283,proposition,α ⊂ γ . β ⊂ δ .⊃. α↿R↾β ⋐ γ↿R↾δ,α ⊂ γ . β ⊂ δ .⊃. α↿R↾β ⋐ γ↿R↾δ,AS PRINTED,,,,p35_432
+∗35·44,283,proposition,α↿R ⋐ R,α↿R ⋐ R,AS PRINTED,,,,p35_44
+∗35·441,283,proposition,R↾β ⋐ R,R↾β ⋐ R,AS PRINTED,,,,p35_441
+∗35·442,283,proposition,α↿R↾β ⋐ R,α↿R↾β ⋐ R,AS PRINTED,,,,p35_442
+∗35·451,283,proposition,DʻR ⊂ α .⊃. α↿R = R,DʻR ⊂ α .⊃. α↿R = R,AS PRINTED,,,,p35_451
+∗35·452,283,proposition,ᗡʻR ⊂ β .⊃. R↾β = R,ᗡʻR ⊂ β .⊃. R↾β = R,AS PRINTED,,,,p35_452
+∗35·453,283,proposition,DʻR ⊂ α .⊃. α↿R↾β = R↾β,DʻR ⊂ α .⊃. α↿R↾β = R↾β,AS PRINTED,,,,p35_453
+∗35·454,283,proposition,ᗡʻR ⊂ β .⊃. α↿R↾β = α↿R,ᗡʻR ⊂ β .⊃. α↿R↾β = α↿R,AS PRINTED,,,,p35_454
+∗35·46,283,proposition,R ⋐ S .⊃. α↿R ⋐ α↿S,R ⋐ S .⊃. α↿R ⋐ α↿S,AS PRINTED,,,,p35_46
+∗35·461,283,proposition,R ⋐ S .⊃. R↾β ⋐ S↾β,R ⋐ S .⊃. R↾β ⋐ S↾β,AS PRINTED,,,,p35_461
+∗35·462,284,proposition,R ⋐ S .⊃. α↿R↾β ⋐ α↿S↾β,R ⋐ S .⊃. α↿R↾β ⋐ α↿S↾β,AS PRINTED,,,,p35_462
+∗35·471,284,proposition,ᗡʻP ∩ α = Λ .⊃. P | (α↿R) = Λ̇,ᗡʻP ∩ α = Λ .⊃. P | (α↿R) = Λ̇,AS PRINTED,,,,p35_471
+∗35·472,284,proposition,DʻP ∩ α = Λ .⊃. (R↾α) | P = Λ̇,DʻP ∩ α = Λ .⊃. (R↾α) | P = Λ̇,AS PRINTED,,,no reference is printed,p35_472
+∗35·473,284,proposition,ᗡʻP ∩ α = Λ .⊃. P | (α↿R↾β) = Λ̇,ᗡʻP ∩ α = Λ .⊃. P | (α↿R↾β) = Λ̇,AS PRINTED,,,no reference is printed,p35_473
+∗35·474,284,proposition,DʻP ∩ β = Λ .⊃. (α↿R↾β) | P = Λ̇,DʻP ∩ β = Λ .⊃. (α↿R↾β) | P = Λ̇,AS PRINTED,,,no reference is printed,p35_474
+∗35·48,284,proposition,ᗡʻP ⊂ α .⊃. P | (α↿R) = P | R,ᗡʻP ⊂ α .⊃. P | (α↿R) = P | R,AS PRINTED,,,,p35_48
+∗35·481,284,proposition,DʻR ⊂ β .⊃. (P↾β) | R = P | R,DʻR ⊂ β .⊃. (P↾β) | R = P | R,AS PRINTED,,,,p35_481
+∗35·51,284,proposition,Cnvʻ(α↿R) = R̆↾α,Cnvʻ(α↿R) = R̆↾α,AS PRINTED,,,,p35_51
+∗35·52,284,proposition,Cnvʻ(R↾β) = β↿R̆,Cnvʻ(R↾β) = β↿R̆,AS PRINTED,,,,p35_52
+∗35·53,284,proposition,Cnvʻ(α↿R↾β) = β↿R̆↾α,Cnvʻ(α↿R↾β) = β↿R̆↾α,AS PRINTED,,,,p35_53
+∗35·61,285,proposition,Dʻ(α↿R) = α ∩ DʻR,Dʻ(α↿R) = α ∩ DʻR,AS PRINTED,,,,p35_61
+∗35·62,285,proposition,α ⊂ DʻR .⊃. Dʻ(α↿R) = α,α ⊂ DʻR .⊃. Dʻ(α↿R) = α,AS PRINTED,,,,p35_62
+∗35·63,285,proposition,DʻR ⊂ α .≡. α↿R = R,DʻR ⊂ α .≡. α↿R = R,AS PRINTED,,,,p35_63
+∗35·64,285,proposition,ᗡʻ(R↾β) = β ∩ ᗡʻR,ᗡʻ(R↾β) = β ∩ ᗡʻR,AS PRINTED,,,,p35_64
+∗35·641,285,proposition,α ∩ DʻR = Λ .⊃. α↿R = Λ̇,α ∩ DʻR = Λ .⊃. α↿R = Λ̇,AS PRINTED,,,,p35_641
+∗35·642,285,proposition,α ∩ ᗡʻR = Λ .⊃. R↾α = Λ̇,α ∩ ᗡʻR = Λ .⊃. R↾α = Λ̇,AS PRINTED,,,,p35_642
+∗35·643,285,proposition,α ∩ DʻR = Λ .⊃. α↿(R ⊍ S) = α↿S,α ∩ DʻR = Λ .⊃. α↿(R ⊍ S) = α↿S,AS PRINTED,,,,p35_643
+∗35·644,285,proposition,α ∩ ᗡʻR = Λ .⊃. (R ⊍ S)↾α = S↾α,α ∩ ᗡʻR = Λ .⊃. (R ⊍ S)↾α = S↾α,AS PRINTED,,,,p35_644
+∗35·65,285,proposition,β ⊂ ᗡʻR .⊃. ᗡʻ(R↾β) = β,β ⊂ ᗡʻR .⊃. ᗡʻ(R↾β) = β,AS PRINTED,,,,p35_65
+∗35·66,285,proposition,ᗡʻR ⊂ β .≡. R↾β = R,ᗡʻR ⊂ β .≡. R↾β = R,AS PRINTED,,,,p35_66
+∗35·671,285,proposition,Dʻ(R | S) = Dʻ(R↾DʻS),Dʻ(R | S) = Dʻ(R↾DʻS),AS PRINTED,,,,p35_671
+∗35·672,285,proposition,ᗡʻ(R | S) = ᗡʻ(ᗡʻR↿S),ᗡʻ(R | S) = ᗡʻ(ᗡʻR↿S),AS PRINTED,,,,p35_672
+∗35·68,285,proposition,α ∩ β = Λ .⊃. (α↿R↾β)² = Λ̇,α ∩ β = Λ .⊃. (α↿R↾β)² = Λ̇,AS PRINTED,,,,p35_68
+∗35·7,286,proposition,φ{(R↾β)ʻy} .≡. y ∈ β . φ(Rʻy),φ{(R↾β)ʻy} .≡. y ∈ β . φ(Rʻy),AS PRINTED,,,,p35_7
+∗35·71,286,proposition,y ∈ β .⊃ᵧ. Rʻy = Sʻy :⊃. R↾β = S↾β,y ∈ β .⊃ᵧ. Rʻy = Sʻy :⊃. R↾β = S↾β,AS PRINTED,,,,p35_71
+∗35·75,286,proposition,Λ↿R = R↾Λ = Λ↿R↾β = α↿R↾Λ = Λ̇,Λ↿R = R↾Λ = Λ↿R↾β = α↿R↾Λ = Λ̇,AS PRINTED,,,,p35_75
+∗35·76,286,proposition,V↿R = R↾V = V↿R↾V = R,V↿R = R↾V = V↿R↾V = R,AS PRINTED,,,,p35_76
+∗35·81,287,proposition,x(α↿V̇)y .≡. x ∈ α,x(α↿V̇)y .≡. x ∈ α,AS PRINTED,,,,p35_81
+∗35·812,287,proposition,x(V̇↾β)y .≡. y ∈ β,x(V̇↾β)y .≡. y ∈ β,AS PRINTED,,,,p35_812
+∗35·82,287,proposition,α↑β = α↿V̇↾β,α↑β = α↿V̇↾β,AS PRINTED,,,,p35_82
+∗35·822,287,proposition,α↿R↾β = R ∩̇ (α↑β),α↿R↾β = R ∩̇ (α↑β),AS PRINTED,,,,p35_822
+∗35·83,287,proposition,DʻR ⊂ α . ᗡʻR ⊂ β .≡. R ⋐ α↑β,DʻR ⊂ α . ᗡʻR ⊂ β .≡. R ⋐ α↑β,AS PRINTED,,,,p35_83
+∗35·831,287,proposition,∸(α↑β) = (−α↑β) ⊍ (α↑−β) ⊍ (−α↑−β),∸(α↑β) = (−α↑β) ⊍ (α↑−β) ⊍ (−α↑−β),AS PRINTED,,,,p35_831
+∗35·832,288,proposition,∸(α↿R↾β) = (−α↑β) ⊍ (α↑−β) ⊍ (−α↑−β) ⊍ ∸R,∸(α↿R↾β) = (−α↑β) ⊍ (α↑−β) ⊍ (−α↑−β) ⊍ ∸R,AS PRINTED,,,"no ""⊢"" is printed",p35_832
+∗35·834,288,proposition,(α↑β) ∩̇ (γ↑δ) = (α ∩ γ)↑(β ∩ δ),(α↑β) ∩̇ (γ↑δ) = (α ∩ γ)↑(β ∩ δ),AS PRINTED,,,,p35_834
+∗35·84,288,proposition,Cnvʻ(α↑β) = β↑α,Cnvʻ(α↑β) = β↑α,AS PRINTED,,,,p35_84
+∗35·85,288,proposition,∃!β .⊃. Dʻ(α↑β) = α,∃!β .⊃. Dʻ(α↑β) = α,AS PRINTED,,,,p35_85
+∗35·86,288,proposition,∃!α .⊃. ᗡʻ(α↑β) = β,∃!α .⊃. ᗡʻ(α↑β) = β,AS PRINTED,,,,p35_86
+∗35·87,288,proposition,∃̇!(α↑β) .≡. ∃!α . ∃!β,∃̇!(α↑β) .≡. ∃!α . ∃!β,AS PRINTED,,,,p35_87
+∗35·88,288,proposition,α↑β = Λ̇ .≡: α = Λ .∨. β = Λ,α↑β = Λ̇ .≡: α = Λ .∨. β = Λ,AS PRINTED,,,,p35_88
+∗35·881,288,proposition,ᗡʻR ⊂ α .⊃. R | (α↑β) = DʻR↑β,ᗡʻR ⊂ α .⊃. R | (α↑β) = DʻR↑β,AS PRINTED,,,,p35_881
+∗35·882,288,proposition,DʻR ⊂ β .⊃. (α↑β) | R = α↑ᗡʻR,DʻR ⊂ β .⊃. (α↑β) | R = α↑ᗡʻR,AS PRINTED,,,,p35_882
+∗35·89,289,proposition,∃!β .⊃. (α↑β) | (β↑γ) = (β↑γ) : ∼∃!β .⊃. (α↑β) | (β↑γ) = Λ̇,∃!β .⊃. (α↑β) | (β↑γ) = (α↑γ) : ∼∃!β .⊃. (α↑β) | (β↑γ) = Λ̇,EMENDED (letter),"PM's own, 1912: ""α↑γ"" for ""β↑γ""","""Additional errata to Volume I"", in Vol. II (1912), p. 289","the page has ""= (β↑γ)"". The transcription has it corrected, without a mark",p35_89
+∗35·891,289,proposition,∃!β .∨. ∼∃!α :⊃. (α↑β) | (β↑α) = (α↑α),∃!β .∨. ∼∃!α :⊃. (α↑β) | (β↑α) = (α↑α),AS PRINTED,,,,p35_891
+∗35·892,289,proposition,(α↑α)² = (α↑α),(α↑α)² = (α↑α),AS PRINTED,,,"printed with "":"" after ⊢",p35_892
+∗35·895,289,proposition,α ∩ β = Λ .⊃. (α↑β)² = Λ̇,α ∩ β = Λ .⊃. (α↑β)² = Λ̇,AS PRINTED,,,,p35_895
+∗35·9,289,proposition,Dʻ(α↑α) = ᗡʻ(α↑α) = Cʻ(α↑α) = α,Dʻ(α↑α) = ᗡʻ(α↑α) = Cʻ(α↑α) = α,AS PRINTED,,,"the demonstration has ""Dʻ(α↑α) = α"" twice in line (1); the second should have ᗡʻ",p35_9
+∗35·91,289,proposition,R ⋐ α↑α .≡. CʻR ⊂ α,R ⋐ α↑α .≡. CʻR ⊂ α,AS PRINTED,,,,p35_91
+∗35·92,289,proposition,(∃α) . P = α↑α .⊃: R ⋐ P .≡. CʻR ⊂ CʻP,(∃α) . P = α↑α .⊃: R ⋐ P .≡. CʻR ⊂ CʻP,AS PRINTED,,,,p35_92
+∗35·93,290,proposition,(R) . φ(DʻR) .≡. (α) . φα,(R) . φ(DʻR) .≡. (α) . φα,AS PRINTED,,,,p35_93
+∗35·931,290,proposition,(R) . φ(ᗡʻR) .≡. (α) . φα,(R) . φ(ᗡʻR) .≡. (α) . φα,AS PRINTED,,,,p35_931
+∗35·932,290,proposition,(R) . φ(CʻR) .≡. (α) . φα,(R) . φ(CʻR) .≡. (α) . φα,AS PRINTED,,,,p35_932
+∗35·94,290,proposition,(∃R) . φ(DʻR) .≡. (∃α) . φα,(∃R) . φ(DʻR) .≡. (∃α) . φα,AS PRINTED,,,,p35_94
+∗35·941,290,proposition,(∃R) . φ(ᗡʻR) .≡. (∃α) . φα,(∃R) . φ(ᗡʻR) .≡. (∃α) . φα,AS PRINTED,,,,p35_941
+∗35·942,290,proposition,(∃R) . φ(CʻR) .≡. (∃α) . φα,(∃R) . φ(CʻR) .≡. (∃α) . φα,AS PRINTED,,,,p35_942

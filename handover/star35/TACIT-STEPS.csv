@@ -1,0 +1,112 @@
+number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
+∗35·15,in Lean,"the equations of ∗35·11·13·14 as ""≡"" with (x,y)","x{…}y .≡ₓ,ᵧ. x{…}y for the two sides",T3-07,∗11·11·33,mkF,"ours: the equations are joined under the quantifiers, where PM would have ∗21·22 and ∗23·51·52"
+∗35·18,in Lean,"the equations of ∗35·11·16·17 as ""≡"" with (x,y)","x{…}y .≡ₓ,ᵧ. x{…}y for the two sides",T3-07,∗11·11·33,mkF,"ours: the equations are joined under the quantifiers, where PM would have ∗21·22 and ∗23·5·51·52"
+∗35·21,(1) and (2),"x(α↿R↾β)y .≡. x{(α↿R)↾β}y, and the like of (2)","the same with (x,y)",T3-01,∗11·11,eqAt,PM
+∗35·22,second line,x(α↿R)z .≡. x ∈ α . xRz,(∃z) . x(α↿R)z . zSy .≡. (∃z) . x ∈ α . xRz . zSy,T3-09,∗10·11·281,Th_pull,PM
+∗35·23,"second line, as at ∗35·22",z(R↾β)y .≡. zRy . y ∈ β,(∃z) . xSz . z(R↾β)y .≡. (∃z) . xSz . zRy . y ∈ β,T3-09,∗10·11·281,Th_pull,"PM, in the model"
+∗35·26,second line,x(α↿R)z .≡. x ∈ α . xRz : z(S↾β)y .≡. zSy . y ∈ β,the same under (∃z) on both sides,T3-09,∗10·11·281,Th_pull,PM
+∗35·26,"line (1), at its end",x{(α↿R) | (S↾β)}y .≡. x{α↿(R | S)↾β}y,"the same with (x,y)",T3-01,∗11·11,eqAt,PM
+∗35·26,"in Lean, second half","(α↿R) | S = α↿(R | S), as ""≡"" with (x,y)","{(α↿R) | S}↾β = {α↿(R | S)}↾β, as ""≡"" with (x,y), and the like",T3-07,∗11·11·33,mkF,ours: equals are put within ↿ and ↾ under the quantifiers
+∗35·35,at the end,x(α↿R)y .≡. x{(α ∩ DʻR)↿R}y,"the same with (x,y)",T3-01,∗11·11,eqAt,PM
+∗35·351,at the end,x(R↾β)y .≡. x{R↾(β ∩ ᗡʻR)}y,"the same with (x,y)",T3-01,∗11·11,eqAt,"PM, in the model"
+∗35·352,at the end,x(α↿R↾β)y .≡. x{(α ∩ DʻR)↿R↾(β ∩ ᗡʻR)}y,"the same with (x,y)",T3-01,∗11·11,eqAt,"PM, in the model"
+∗35·354,first line,x(R↾α)y .≡. xRy . y ∈ α,(∃y) . x(R↾α)y . ySz .≡. (∃y) . xRy . y ∈ α . ySz,T3-09,∗10·11·281,Th_iff,PM
+∗35·354,second line,y(α↿S)z .≡. y ∈ α . ySz,(∃y) . xRy . y ∈ α . ySz .≡. (∃y) . xRy . y(α↿S)z,T3-09,∗10·11·281,Th_iff,PM
+∗35·41,at the end,x{(α ∪ α′)↿R}y .≡. x(α↿R ⊍ α′↿R)y,"the same with (x,y)",T3-01,∗11·11,eqAt,PM
+∗35·412,at the end,x{R↾(β ∪ β′)}y .≡. x(R↾β ⊍ R↾β′)y,"the same with (x,y)",T3-01,∗11·11,eqAt,PM
+∗35·413,at the end,the equivalence for x and y,"the same with (x,y)",T3-01,∗11·11,eqAt,PM
+∗35·42,at the end,x{α↿(R ⊍ S)}y .≡. x{(α↿R) ⊍ (α↿S)}y,"the same with (x,y)",T3-01,∗11·11,eqAt,PM
+∗35·421,at the end,x{(R ⊍ S)↾β}y .≡. x{(R↾β) ⊍ (S↾β)}y,"the same with (x,y)",T3-01,∗11·11,eqAt,PM
+∗35·422,at the end,x{α↿(R ⊍ S)↾β}y .≡. x{(α↿R↾β) ⊍ (α↿S↾β)}y,"the same with (x,y)",T3-01,∗11·11,eqAt,PM
+∗35·43,second line,"α ⊂ β, that is x ∈ α .⊃ₓ. x ∈ β",x ∈ α .⊃. x ∈ β,T3-03,∗10·1,le1,PM
+∗35·43,at the end,α ⊂ β .⊃: x(α↿R)y .⊃. x(β↿R)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,leAtC,PM
+∗35·431,"second line, as at ∗35·43","β ⊂ γ, that is y ∈ β .⊃ᵧ. y ∈ γ",y ∈ β .⊃. y ∈ γ,T3-03,∗10·1,le1,"PM, in the model"
+∗35·431,at the end,β ⊂ γ .⊃: x(R↾β)y .⊃. x(R↾γ)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,leAtC,"PM, in the model"
+∗35·432,"second line, as at ∗35·43","α ⊂ γ . β ⊂ δ, that is x ∈ α .⊃ₓ. x ∈ γ : y ∈ β .⊃ᵧ. y ∈ δ",x ∈ α .⊃. x ∈ γ : y ∈ β .⊃. y ∈ δ,T3-03,∗10·1,le1,"PM, in the model"
+∗35·432,at the end,Hp .⊃: x(α↿R↾β)y .⊃. x(γ↿R↾δ)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,leAtC,"PM, in the model"
+∗35·44,at the end,x(α↿R)y .⊃. xRy,"the same with (x,y)",T3-01,∗11·11,leAt,PM
+∗35·441,at the end,x(R↾β)y .⊃. xRy,"the same with (x,y)",T3-01,∗11·11,leAt,"PM, in the model"
+∗35·442,at the end,x(α↿R↾β)y .⊃. xRy,"the same with (x,y)",T3-01,∗11·11,leAt,"PM, in the model"
+∗35·451,first line,DʻR ⊂ α,x ∈ DʻR .⊃. x ∈ α,T3-03,∗10·1,lAt,PM
+∗35·451,at the end,Hp .⊃: x(α↿R)y .≡. xRy,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,eqAtC,PM
+∗35·452,"first line, as at ∗35·451",ᗡʻR ⊂ β,y ∈ ᗡʻR .⊃. y ∈ β,T3-03,∗10·1,lAt,"PM, in the model"
+∗35·452,at the end,Hp .⊃: x(R↾β)y .≡. xRy,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,eqAtC,"PM, in the model"
+∗35·453,"first line, as at ∗35·451",DʻR ⊂ α,x ∈ DʻR .⊃. x ∈ α,T3-03,∗10·1,lAt,"PM, in the model"
+∗35·453,at the end,Hp .⊃: x(α↿R↾β)y .≡. x(R↾β)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,eqAtC,"PM, in the model"
+∗35·454,"first line, as at ∗35·451",ᗡʻR ⊂ β,y ∈ ᗡʻR .⊃. y ∈ β,T3-03,∗10·1,lAt,"PM, in the model"
+∗35·454,at the end,Hp .⊃: x(α↿R↾β)y .≡. x(α↿R)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,eqAtC,"PM, in the model"
+∗35·46,first line,"R ⋐ S, that is xRy .⊃ₓ,ᵧ. xSy",xRy .⊃. xSy,T3-03,∗11·1,atLe,PM
+∗35·46,at the end,Hp .⊃: x(α↿R)y .⊃. x(α↿S)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,leAtC,PM
+∗35·461,"first line, as at ∗35·46","R ⋐ S, that is xRy .⊃ₓ,ᵧ. xSy",xRy .⊃. xSy,T3-03,∗11·1,atLe,"PM, in the model"
+∗35·461,at the end,Hp .⊃: x(R↾β)y .⊃. x(S↾β)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,leAtC,"PM, in the model"
+∗35·462,"first line, as at ∗35·46","R ⋐ S, that is xRy .⊃ₓ,ᵧ. xSy",xRy .⊃. xSy,T3-03,∗11·1,atLe,"PM, in the model"
+∗35·462,at the end,Hp .⊃: x(α↿R↾β)y .⊃. x(α↿S↾β)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,leAtC,"PM, in the model"
+∗35·471,second line,y(α↿R)z .≡. y ∈ α . yRz,(∃y) . xPy . y(α↿R)z .⊃. (∃y) . xPy . y ∈ α . yRz,T3-08,∗10·11·28,nullProd,PM
+∗35·471,"third line, before ∗10·5",xPy .⊃. y ∈ ᗡʻP,(∃y) . xPy . y ∈ α . yRz .⊃. (∃y) . y ∈ ᗡʻP . y ∈ α . yRz,T3-08,∗10·11·28,nullProd,PM
+∗35·471,fourth line,y ∈ ᗡʻP . y ∈ α .≡. y ∈ ᗡʻP ∩ α,the same under (∃y) on both sides,T3-09,∗10·11·281,nullProd,PM
+∗35·48,second line,y ∈ ᗡʻP .⊃ᵧ. y ∈ α,y ∈ ᗡʻP . y ∈ α .≡ᵧ. y ∈ ᗡʻP,T3-06,∗10·11·27,Th_iffC,PM
+∗35·48,"(2), before it is joined to (1)",xPy . y ∈ ᗡʻP .≡. xPy,the same with (y),T3-01,∗10·11,Th_iffC,PM
+∗35·48,from (1) and (2),xPy . y ∈ ᗡʻP . y ∈ α .≡ᵧ. xPy . y ∈ ᗡʻP,xPy . y ∈ α .≡ᵧ. xPy,T3-06,∗10·11·27,Th_iffC,PM
+∗35·48,by ∗35·1,y ∈ α . yRz .≡. y(α↿R)z,"the same within ""≡ᵧ""",T3-06,∗10·11·27,Th_iffC,PM
+∗35·48,at the end,Hp .⊃: x(P | α↿R)z .≡. x(P | R)z,"the same with (x,z), below the hypothesis",T3-02,∗11·11·3,eqAtC,PM
+∗35·481,"as at ∗35·48, lines 2 to 7",y ∈ DʻR .⊃ᵧ. y ∈ β,xPy . y ∈ β . yRz .≡ᵧ. xPy . yRz,T3-06,∗10·11·27,Th_iffC,"PM, in the model"
+∗35·481,"(2), as at ∗35·48",yRz . y ∈ DʻR .≡. yRz,the same with (y),T3-01,∗10·11,Th_iffC,"PM, in the model"
+∗35·481,at the end,Hp .⊃: x{(P↾β) | R}z .≡. x(P | R)z,"the same with (x,z), below the hypothesis",T3-02,∗11·11·3,eqAtC,"PM, in the model"
+∗35·51,at the end,x{Cnvʻ(α↿R)}y .≡. x(R̆↾α)y,"the same with (x,y)",T3-01,∗11·11,cnvEq,PM
+∗35·52,at the end,x{Cnvʻ(R↾β)}y .≡. x(β↿R̆)y,"the same with (x,y)",T3-01,∗11·11,cnvEq,"PM, in the model"
+∗35·53,at the end,x{Cnvʻ(α↿R↾β)}y .≡. x(β↿R̆↾α)y,"the same with (x,y)",T3-01,∗11·11,cnvEq,"PM, in the model"
+∗35·61,second line,x(α↿R)y .≡. x ∈ α . xRy,(∃y) . x(α↿R)y .≡. (∃y) . x ∈ α . xRy,T3-09,∗10·11·281,exPull,PM
+∗35·61,at the end,x ∈ Dʻ(α↿R) .≡. x ∈ α ∩ DʻR,the same with (x),T3-01,∗10·11,xinAll,PM
+∗35·62,in Lean,"x ∈ DʻR .≡ₓ. x ∈ x̂{(∃y) . xRy}, and α ⊂ DʻR","the inclusion for the class, and the equation for the description",T3-06,∗10·11·27,lnI,"ours: the class of ∗33·11 is put for DʻR, where PM would have ∗20·57"
+∗35·63,in Lean,"Dʻ(α↿R) = DʻR, with ∗35·61",DʻR ∩ α = DʻR for the class of ∗33·11,T3-06,∗10·11·27,lnI,"ours: the equations are joined under the quantifier, where PM would have ∗20·22 and ∗22·51"
+∗35·64,"second line, as at ∗35·61",x(R↾β)y .≡. xRy . y ∈ β,(∃x) . x(R↾β)y .≡. (∃x) . xRy . y ∈ β,T3-09,∗10·11·281,exPull,"PM, in the model"
+∗35·64,at the end,y ∈ ᗡʻ(R↾β) .≡. y ∈ β ∩ ᗡʻR,the same with (y),T3-01,∗10·11,xinAll,"PM, in the model"
+∗35·641,in Lean,x ∈ α ∩ DʻR .≡ₓ. x ∈ Λ,x ∈ Dʻ(α↿R) .≡ₓ. x ∈ Λ,T3-06,∗10·11·27,lnI,"ours: the equations are joined under the quantifier, where PM would have ∗20·22"
+∗35·642,in Lean,y ∈ β ∩ ᗡʻR .≡ᵧ. y ∈ Λ,y ∈ ᗡʻ(R↾β) .≡ᵧ. y ∈ Λ,T3-06,∗10·11·27,lnI,"ours: the equations are joined under the quantifier, where PM would have ∗20·22"
+∗35·65,in Lean,"y ∈ ᗡʻR .≡ᵧ. y ∈ ŷ{(∃x) . xRy}, and β ⊂ ᗡʻR","the inclusion for the class, and the equation for the description",T3-06,∗10·11·27,lnI,"ours: the class of ∗33·111 is put for ᗡʻR, where PM would have ∗20·57"
+∗35·66,in Lean,"ᗡʻ(R↾β) = ᗡʻR, with ∗35·64",ᗡʻR ∩ β = ᗡʻR for the class of ∗33·111,T3-06,∗10·11·27,lnI,"ours: the equations are joined under the quantifier, where PM would have ∗20·22 and ∗22·51"
+∗35·671,second line,x(R | S)y .≡. (∃z) . xRz . zSy,"(∃y) . x(R | S)y .≡. (∃y,z) . xRz . zSy",T3-09,∗10·11·281,ex_iff,PM
+∗35·671,fourth line,(∃y) . xRz . zSy .≡: xRz : (∃y) . zSy,the same under (∃z) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗35·671,fifth line,(∃y) . zSy .≡. z ∈ DʻS,the same under (∃z) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗35·671,sixth line,xRz . z ∈ DʻS .≡. x(R↾DʻS)z,the same under (∃z) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗35·671,at the end,x ∈ Dʻ(R | S) .≡. x ∈ Dʻ(R↾DʻS),the same with (x),T3-01,∗10·11,gen0,PM
+∗35·672,"second line, as at ∗35·671",x(R | S)z .≡. (∃y) . xRy . ySz,"(∃x) . x(R | S)z .≡. (∃x,y) . xRy . ySz",T3-09,∗10·11·281,ex_iff,"PM, in the model"
+∗35·672,"fourth line, as at ∗35·671",(∃x) . xRy . ySz .≡: (∃x) . xRy : ySz,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,"PM, in the model"
+∗35·672,"fifth line, as at ∗35·671",(∃x) . xRy .≡. y ∈ ᗡʻR,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,"PM, in the model"
+∗35·672,"sixth line, as at ∗35·671",y ∈ ᗡʻR . ySz .≡. y(ᗡʻR↿S)z,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,"PM, in the model"
+∗35·672,at the end,z ∈ ᗡʻ(R | S) .≡. z ∈ ᗡʻ(ᗡʻR↿S),the same with (z),T3-01,∗10·11,gen0,"PM, in the model"
+∗35·68,"in Lean, second line","x ∈ Dʻ(α↿R↾β) .⊃ₓ. x ∈ α, and the like for ᗡʻ",x ∈ Dʻ(α↿R↾β) ∩ ᗡʻ(α↿R↾β) .⊃ₓ. x ∈ α ∩ β,T3-06,∗10·11·27,mkF,ours: ∗22·49 is taken under the quantifier
+∗35·7,"line (3), first half",y ∈ β .⊃: x(R↾β)y .≡. xRy,"the same with (x), below y ∈ β",T3-02,∗10·11·21,genC,PM
+∗35·71,first line,y ∈ β .⊃. Rʻy = Sʻy :⊃: y ∈ β .⊃. y ∈ β . Rʻy = Sʻy,the same with (y) on both sides of ⊃,T3-06,∗10·11·27,genC,PM
+∗35·71,"second line, ∗35·7 for S within the scope of (R↾β)ʻy",y ∈ β .⊃: x = (S↾β)ʻy .≡. x = Sʻy,"the same under (∃x), with x = (R↾β)ʻy",T3-09,∗10·11·281,ex_iffC,PM
+∗35·71,second line,y ∈ β . Rʻy = Sʻy .⊃. (R↾β)ʻy = (S↾β)ʻy,the same with (y) on both sides of ⊃,T3-06,∗10·11·27,genC,PM
+∗35·71,third line,y ∈ ᗡʻ(R↾β) ∪ ᗡʻ(S↾β) .⊃. y ∈ β,"the same with (y), in the hypothesis",T3-06,∗10·11·27,genC,PM
+∗35·75,"in Lean, lines (1) and (2)","x ∈ Dʻ(Λ↿R) .≡ₓ. x ∈ Λ ∩ DʻR, and ∼(x ∈ Λ)",x ∈ Dʻ(Λ↿R) .≡ₓ. x ∈ Λ,T3-07,∗10·11·271,mkF,"ours: in place of ∗24·23, ∗22·51 and ∗20·22"
+∗35·76,"(1), (2) and (3)","x(V↿R)y .≡. xRy, and the like","the same with (x,y)",T3-01,∗11·11,eqAt,PM
+∗35·83,line (1),DʻR ⊂ α,x ∈ DʻR .⊃. x ∈ α,T3-03,∗10·1,lAt,PM
+∗35·83,"line (2), at its end",Hp .⊃: xRy .⊃. x(α↑β)y,Hp .⊃. R ⋐ α↑β,T3-02,∗11·11·3,leAtC,PM
+∗35·83,"line (3), first half",xRy .⊃. x(α↑β)y :⊃: xRy .⊃. x ∈ α . y ∈ β,"the same with (x,y) on both sides of ⊃",T3-06,∗11·11·32,lnI,PM
+∗35·83,"line (3), before ∗33·35·351","xRy .⊃. x ∈ α . y ∈ β :⊃: xRy .⊃. x ∈ α, and the like for y","the same with (x,y) on both sides of ⊃",T3-06,∗11·11·32,lnI,PM
+∗35·84,at the end,x{Cnvʻ(α↑β)}y .≡. x(β↑α)y,"the same with (x,y)",T3-01,∗11·11,cnvEq,PM
+∗35·85,at the end,∃!β .⊃: x ∈ Dʻ(α↑β) .≡. x ∈ α,"the same with (x), below ∃!β",T3-02,∗10·11·21,genC,PM
+∗35·86,at the end,∃!α .⊃: y ∈ ᗡʻ(α↑β) .≡. y ∈ β,"the same with (y), below ∃!α",T3-02,∗10·11·21,genC,"PM, in the model"
+∗35·87,first line,x(α↑β)y .≡. x ∈ α . y ∈ β,"the same under (∃x,y) on both sides",T3-09,∗11·11·341,n10_281,PM
+∗35·881,line (1),z(α↑β)y .≡. z ∈ α . y ∈ β,"the same under (∃z), with xRz",T3-09,∗10·11·281,ex_iffC,PM
+∗35·881,"line (2), first half",ᗡʻR ⊂ α,z ∈ ᗡʻR .⊃. z ∈ α,T3-03,∗10·1,lAt,PM
+∗35·881,from (1) and (2),ᗡʻR ⊂ α .⊃: xRz .≡. xRz . z ∈ α,"the same with (z), below the hypothesis",T3-02,∗10·11·21,ex_iffC,PM
+∗35·881,from (1) and (2),xRz .≡. xRz . z ∈ α,"the same under (∃z) on both sides, with y ∈ β",T3-09,∗10·11·281,ex_iffC,PM
+∗35·881,at the end,Hp .⊃: x{R | (α↑β)}y .≡. x(DʻR↑β)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,eqAtC,PM
+∗35·882,"line (1), as at ∗35·881",x(α↑β)z .≡. x ∈ α . z ∈ β,"the same under (∃z), with zRy",T3-09,∗10·11·281,ex_iffC,"PM, in the model"
+∗35·882,"line (2), first half, as at ∗35·881",DʻR ⊂ β,z ∈ DʻR .⊃. z ∈ β,T3-03,∗10·1,lAt,"PM, in the model"
+∗35·882,"from (1) and (2), as at ∗35·881",DʻR ⊂ β .⊃: zRy .≡. zRy . z ∈ β,"the same with (z), below the hypothesis",T3-02,∗10·11·21,ex_iffC,"PM, in the model"
+∗35·882,"from (1) and (2), as at ∗35·881",zRy .≡. zRy . z ∈ β,"the same under (∃z) on both sides, with x ∈ α",T3-09,∗10·11·281,ex_iffC,"PM, in the model"
+∗35·882,at the end,Hp .⊃: x{(α↑β) | R}y .≡. x(α↑ᗡʻR)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,eqAtC,"PM, in the model"
+∗35·89,third line,x(α↑β)y . y(β↑γ)z .≡. x ∈ α . y ∈ β . y ∈ β . z ∈ γ,the same under (∃y) on both sides,T3-09,∗10·11·281,exPull,PM
+∗35·89,fourth line,y ∈ β . y ∈ β .≡. y ∈ β,the same under (∃y) on both sides,T3-09,∗10·11·281,exPull,PM
+∗35·89,at the end,∃!β .⊃: x{(α↑β) | (β↑γ)}z .≡. x(α↑γ)z,"the same with (x,z), below ∃!β",T3-02,∗11·11·3,eqAtC,PM
+∗35·89,at the end,∼∃!β .⊃. ∼[x{(α↑β) | (β↑γ)}z],"the same with (x,z), below ∼∃!β",T3-02,∗11·11·3,genC2,PM
+∗35·91,first line,"xRy .⊃. x(α↑α)y :≡: xRy .⊃. x,y ∈ α","the same with (x,y) on both sides of ≡",T3-07,∗11·11·33,p35_91,PM
+∗35·92,at the end,P = α↑α .⊃: R ⋐ P .≡. CʻR ⊂ CʻP,(∃α) . P = α↑α .⊃: R ⋐ P .≡. CʻR ⊂ CʻP,T3-04,∗10·11·23,exE,PM
+∗35·94,within (∃R),[DʻR] . ∼φ(DʻR) .≡. ∼φ(DʻR),the same with (R) on both sides of ≡,T3-07,∗10·11·271,l94,PM
+∗35·941,within (∃R),[ᗡʻR] . ∼φ(ᗡʻR) .≡. ∼φ(ᗡʻR),the same with (R) on both sides of ≡,T3-07,∗10·11·271,l94,PM
+∗35·942,within (∃R),[CʻR] . ∼φ(CʻR) .≡. ∼φ(CʻR),the same with (R) on both sides of ≡,T3-07,∗10·11·271,l94,PM
