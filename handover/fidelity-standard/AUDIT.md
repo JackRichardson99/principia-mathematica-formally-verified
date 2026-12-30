@@ -1,6 +1,6 @@
 # The routes of ∗14, ∗20 and ∗21 under the approved standard
 
-26 December 2026 · Claude (AI-assisted). Standard: `STANDARD.md`, version 2.2. **Provisional**: every class here awaits review.
+26 December 2026 · Claude (AI-assisted). Standard: `STANDARD.md`, version 2.2. **Provisional**. (On 26 December: "every class here awaits review".) Codex has since reviewed a part, §13; it did not go through all 150 routes, read the pages or run Lean.
 Lean checks the proofs and the lemmas named. It does not check a class.
 
 127 routes were gone through one by one: the 102 of PR #186 (audited before in PR #200) and the 25 of PR #189 (sixteen once called exact, nine in part;

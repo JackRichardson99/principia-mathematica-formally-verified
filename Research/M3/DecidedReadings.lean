@@ -1,7 +1,7 @@
 import Research.M3.Star20AuditedC
 /-
 For the decisions of 28 December 2026 (`handover/fidelity-standard/STANDARD.md` §§4.5, 5.1).
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
  * `def_10_01`: PM's definition ∗10·01, (∃x) . φx .=. ∼{(x) . ∼φx}, as an equivalence of our calculus, where (∃x) is
    primitive, for every formula φ and every predicative type. The proof uses ∗10·1, ∗10·24, ∗10·11·21, ∗10·11·23 and ∗1 to ∗5.

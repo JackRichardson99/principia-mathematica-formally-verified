@@ -1,7 +1,7 @@
 import Research.M3.Star20Printed
 /-
 CC-179 · ∗10·321 and ∗10·322 for two variables, which ∗21·13 and ∗21·14 use after the model of ∗20·13 and ∗20·14, and which ∗11 does not state.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
 "All the propositions of ∗10 have analogues which hold for two or more variables. The more important of these are proved in what
 follows" (p. 161). These two are not among them. PM print neither them nor a number for them, and the names here are ours:

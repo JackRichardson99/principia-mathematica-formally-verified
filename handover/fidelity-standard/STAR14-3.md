@@ -1,6 +1,6 @@
 # ∗14·3: the reconstruction for truth-functions
 
-28 December 2026 · Claude (AI-assisted). **Provisional**, not independently reviewed.
+28 December 2026 · Claude (AI-assisted). **Provisional**, not independently verified.
 **∗14·3 is UNRESOLVED and stays so** (`STANDARD.md` §4.5). This page describes what has been proved about one restricted reading of it. It is no ground for another class.
 
 ## What is printed (p. 194)

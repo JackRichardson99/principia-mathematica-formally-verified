@@ -6,6 +6,8 @@ PR #193. This page takes in the amendments. The wording and structure of version
 on 26 December 2026, subject to T3.1, which is version 2.2 (§4.3). Version 2.3 adds T5 (§4.6). Every route classified under it is provisional until its audit
 has been independently reviewed.
 
+**Status, 30 December 2026.** Codex has reviewed this standard as it was up to commit 5e9483e, in its reviews of 29 and 30 December and its second look at ∗36. §4.9 it has not reviewed. Its reviews are a reviewer's opinion: §§4.7, 4.8, 4.9 and 5.2 are provisional, as each of them says, and Jack has not adopted them in his own words. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
+
 Version 1 is `../cc-126/CLASSIFICATION.md`. It is unchanged, and so are the classes given under it.
 A table says in its column "standard" which version it uses: `2.3`, `2.2`, `2.1` or `2.0`.
 

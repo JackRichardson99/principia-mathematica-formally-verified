@@ -1,6 +1,6 @@
 # How PM announce what they leave out (CC-188)
 
-28 December 2026 · Claude (AI-assisted). **Provisional**: not independently reviewed. No class is given or changed here.
+28 December 2026 · Claude (AI-assisted). **Provisional**: not independently verified. Codex has reviewed the notices of pp. 161 and 162, 221, 226, 257, 272 and 291 in a transcription, and not the whole list. No class is given or changed here.
 
 **The question.** "Investigate whether PM's conventions concerning omitted references develop systematically across later sections" (Jack, 28 December 2026, relaying Codex).
 
