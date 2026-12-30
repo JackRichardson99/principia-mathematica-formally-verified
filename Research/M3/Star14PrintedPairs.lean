@@ -128,8 +128,8 @@ theorem p14_131 (sy : HSymm G Ax a) : Pr G Ax (elim (.iff (dd a φ ψ) (dd a ψ 
     exact line [k]
   simp only [elim, ee] at l1 ⊢
   exact line [l1, l2]
-/-- **∗14·131**, second proof [∗14·111 . ∗4·3 . ∗13·16 . ∗11·11·341 . ∗11·2 . ∗14·111]; the
-    page has "∗13·6", and there is no such number. The form of ∗14·111 used is ∗14·112. -/
+/-- **∗14·131**, second proof [∗14·111 . ∗4·3 . ∗13·16 . ∗11·11·341 . ∗11·2 . ∗14·111]; p. 187
+    has ∗13·16, as here; "∗13·6" was the transcription's. The form of ∗14·111 used is ∗14·112. -/
 theorem p14_131' (sy : HSymm G Ax a) : Pr G Ax (elim (.iff (dd a φ ψ) (dd a ψ φ))) := by
   have t := q_isThe pa hφ; have t' := q_isThe pa hψ
   have tf : TY G (rpush a (rpush a rnil)) (identT a (bound 1) (bound 0)) := by typ2
