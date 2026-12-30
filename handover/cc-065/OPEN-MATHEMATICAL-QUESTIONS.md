@@ -33,7 +33,7 @@ non-derivability from a failed attempt.
 15. ∗12·11: only for function letters, or for any expression in two variables? C = D
     under p. 173 depends on it.
 16. "Predicative when it is a matrix": strict or literal? The literal reading
-    contains reducibility.
+    contains reducibility at every number of arguments.
 17. "Same type" in ∗10·121: with or without order?
 
 ## Closed since CC-044 (numbers of that list)

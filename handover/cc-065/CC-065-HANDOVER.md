@@ -28,14 +28,29 @@ All concern our calculi, not PM's own system.
    not conservative over M2.
 6. **Comprehension and reducibility are independent of each other.**
 7. **Matrix or order?** Neither reading of "predicative" includes the other. With
-   reducibility the strict matrix reading and the order reading agree. The literal
-   matrix reading already *contains* reducibility.
+   reducibility **at every number of arguments** (`RedN`) the strict matrix reading and
+   the order reading prove the same theorems, in a well-formed context with enough names
+   of every type. PM do not assume that much: they have ∗12·1 and ∗12·11 only, and on
+   p. 174 decline the axiom for three or more variables. With those two alone the
+   readings do **not** agree: PR #185 separates them at three arguments. The literal
+   matrix reading already *contains* reducibility at every number of arguments, in any
+   well-formed context. With enough names as well, it has exactly the theorems of the
+   order reading with `RedN`.
 8. **∗10·121** is right for types without orders. Its failure comes from orders, not
    from exact matching; cumulative typing makes it worse.
 9. **`XTrace` = `GTrace`?** Still open, now reduced to one scheme.
 
 ## Corrections
 
+- **26 December 2026, after review by Codex.** Result 7, decision 1, question 16 of
+  `OPEN-MATHEMATICAL-QUESTIONS.md` and `PREDICATIVITY-AND-VARIABLES.md` said "with
+  reducibility" without the number of arguments. They now say that every number is
+  meant. The header comment of `MatrixPredicativity.lean` is corrected in the same way.
+  No theorem or proof is changed. The separation cited is in PR #185, not on this branch:
+  `Research/M3/Ternary.lean` there, general_separate for this calculus and
+  expressions_separate for the historical one, both given a name of a predicative
+  function of four individuals. They take the two axioms at all expressions, which
+  includes function letters.
 - **PM says which account of types it uses.** The Preface (p. viii) calls ∗12's
   account "stricter" and the one "assumed throughout the rest of the book". Our
   calculus follows the Introduction on "predicative". This was not noticed before.
@@ -117,7 +132,9 @@ removed or weakened.
 ## Decisions for Jack and Codex
 
 1. **Does ∗12's account replace the order reading?** The Preface favours it. With
-   reducibility the strict matrix reading proves the same theorems; without it, less.
+   reducibility at every number of arguments the strict matrix reading proves the same
+   theorems (result 7). Without reducibility, or with PM's ∗12·1 and ∗12·11 only, it
+   proves less.
 2. **Should the fragment with predicative binders become the historical baseline**,
    and M3 its extension?
 3. **Is ∗12·11 meant for function letters or for all expressions?**

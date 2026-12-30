@@ -17,9 +17,9 @@ form are set beside it, at every arity:
 Results.
 `matrix_not_order`, `order_not_matrix` : neither property includes the other.
 `matrix_strict` : the strict reading proves less than the order reading.
-`strict_with_reducibility` : with reducibility the two have the same theorems.
+`strict_with_reducibility` : with reducibility at every arity, the same theorems.
 `literal_is_reducibility` : the literal reading has exactly the theorems of the
-    order reading *with* reducibility; ∗12·1 and ∗12·11 are instances of it.
+    order reading *with* reducibility at every arity, ∗12·1 and ∗12·11 included.
 -/
 namespace M3
 open M2 M2.SectionB M2.SectionB.RouteA M2.SectionB.Typed M2.SectionB.TermSpec
@@ -310,7 +310,7 @@ theorem matrix_strict {z : Nat} (hG : WFC G) (hz : G z = some (two .ind .ind 1))
   obtain ⟨y, hy⟩ := (key (2*N+1)).mpr (h.mp ((key (2*N)).mp ⟨N, rfl⟩))
   omega
 
-/-! ## 5. With reducibility the readings coincide -/
+/-! ## 5. With reducibility at every arity the readings coincide -/
 
 theorem supA_of (sup : ∀ a, WF a → Sup G a) : ∀ {as : Args}, WFA as → SupA G as := by
   intro as; induction as using Args.rec (motive_1 := fun _ => True) with

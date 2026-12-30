@@ -38,10 +38,14 @@ function. Everything else is the same.
 | With reducibility at all arities, strict and order readings have the same theorems | `strict_with_reducibility` |
 | The literal reading *is* the order reading with reducibility at all arities | `literal_is_reducibility` |
 
-So the choice matters exactly where reducibility is absent. Read literally, the
-definition on p. 172 already contains ∗12·1 and ∗12·11: "f x̂" is a matrix whatever
-the order of f. That is an observation about `LitComp`. It is a reason to doubt
-the literal reading, not evidence that PM's axiom is redundant.
+The last two rows assume a well-formed context with enough names of every type. So the
+choice makes no difference where reducibility is assumed at *every* number of arguments.
+With ∗12·1 and ∗12·11 alone, which is what PM assume, it does: PR #185 separates the
+strict and order readings at three arguments.
+
+Read literally, the definition on p. 172 already contains ∗12·1 and ∗12·11: "f x̂" is a
+matrix whatever the order of f. That is an observation about `LitComp`. It is a reason to
+doubt the literal reading, not evidence that PM's axiom is redundant.
 
 Results that A does *not* prove something hold for the strict reading as well,
 since it proves less. That A *does* prove ∗13·16 was not separately re-derived
