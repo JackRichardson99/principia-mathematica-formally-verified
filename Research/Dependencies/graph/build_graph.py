@@ -23,7 +23,7 @@ from collections import Counter, defaultdict, deque
 from pathlib import Path
 
 from impact import assessment
-from inherited import EVIDENCE, not_carried, page as inherited_page, permits
+from inherited import EVIDENCE, evidence, not_carried, page as inherited_page, permits
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
@@ -737,6 +737,43 @@ def check_inherited(rows, out):
     return bad
 
 
+def stands_behind(L, lemma, results):
+    """Whether `lemma`, a name in M3, is a theorem that one of the results uses, itself or through others. It says nothing about what the lemma proves."""
+    seen, todo = set(), list(results)
+    while todo:
+        k = todo.pop()
+        if k in seen or k not in L.info:
+            continue
+        seen.add(k)
+        todo += L.info[k]["val"]
+    return any(k[0] == "M3." + lemma and L.info[k]["kind"] == "theorem" for k in seen)
+
+
+def check_sources(rows, g, out):
+    """Where the readings name different routes behind a number, each difference must come from a route with a model that the number goes back to, and from
+    what that route is given in the one reading and not in the other: the omissions carried over to it (`with_omitted` and `combined`), or the counterparts in
+    place of its model (the printed readings and the substituted ones). Returns (number, reading, reading) where a set is not what this accounts for.
+    Codex, review of ∗31, 5. The deciding routes are compared too, and not only the PARTIAL ones."""
+    bad = []
+    for one, two in (("with_omitted", "combined"), ("printed", "substituted"), ("with_omitted", "substituted_with_omitted")):
+        differ = {m for m in rows if g[one][m] != g[two][m]}
+        if any("citations_substituted" not in rows[m] for m in differ):
+            bad += [(m, one, two) for m in differ if "citations_substituted" not in rows[m]]
+        for n in rows:
+            # what is behind n without passing through such a route, and then what each of them brings in by either reading
+            stop = {m: set() if m in differ else ks for m, ks in g[one].items()}
+            plain = back(stop, n)
+            sets = []
+            for name in (one, two):
+                have = {k for m in plain & differ for k in back(g[name], m)} | plain
+                have = {k for k in have - {n} if k in rows}
+                low = min((PRECEDENCE.index(rows[k]["local_class"]) for k in have), default=None)
+                sets.append(("none" if low is None else PRECEDENCE[low], {k for k in have if PRECEDENCE.index(rows[k]["local_class"]) == low}, {k for k in have if rows[k]["local_class"] == "PARTIAL"}))
+            if sets != [out[n][one], out[n][two]] or not plain & differ and out[n][one] != out[n][two]:
+                bad.append((n, one, two))
+    return bad
+
+
 def check_columns(root, dirs=None):
     """The inherited fields that an audit must have, whether or not it has them. (directory, table, column) for each that is missing.
     All need the first pair; an audit with a table of left-out steps the pair with omitted references; ∗23 and ∗25, whose proofs
@@ -986,6 +1023,8 @@ def build(root, raw):
     rows, inherits = apart(root)
     if wrong := check_inherited(rows, inherits) + check_copies(root, rows):
         sys.exit("inherited classes or their sources are wrong at " + ", ".join(f"{star(n)} ({what})" for n, what in wrong))
+    if wrong := check_sources(rows, followed(root)[1], inherits):
+        sys.exit("the readings differ, and no route with a model accounts for it: " + ", ".join(f"{star(n)} ({a}, {b})" for n, a, b in wrong))
     transcribed, status = table(HERE, "printed-citations.csv"), []
     if missing := (SLIPS | SUPERSEDED) - {(r["entry"], r["citation"]) for r in transcribed}:
         sys.exit(f"not in the transcription: {missing}")
@@ -1036,6 +1075,8 @@ def build(root, raw):
     for e in edges:
         if e[0] == "reading" and e[6].startswith("left out") and not permits(num(e[1]), num(e[2]), e[7]):
             sys.exit(f"{e[1]} leaves out {e[2]}, and no notice that is applied there permits it: {e[7]}")
+        if e[0] == "reading" and evidence(e[7]) and not stands_behind(L, evidence(e[7]).get("lemma", ""), E.results[num(e[1])]):
+            sys.exit(f"{e[1]} leaves out {e[2]}: the lemma of the record is no theorem that a Lean proof of {e[1]} uses")
     if wrong := not_carried([(num(e[1]), num(e[2]), e[7]) for e in edges if e[0] == "reading" and e[6].startswith("left out")]):
         sys.exit("left out in ∗23 or ∗25 and not in the model: " + ", ".join(f"{star(n)} {star(k)}" for n, k in wrong))
     asks, has = steps(root), steps_in(set(edges))
