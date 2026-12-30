@@ -153,7 +153,7 @@ Jack relayed Codex's directions on the questions that had been open. The words i
 - T4 and T4.1 hold in ∗24 and after it for ∗22·33, ∗22·34, ∗22·35 and ∗20·43, and for nothing else on the strength of that page. The title of §4.2 speaks of ∗22 because it was written for ∗22.
 - The notice does not name ∗21·43 or ∗23·33 ·34 ·35. In ∗23 and ∗25 they may be left out where the model in ∗22 or ∗24 leaves out ∗20·43 or ∗22·33 ·34 ·35, because PM say that the proofs are as those (pp. 226, 241). That is the authority there, and not p. 221.
 - The notice of p. 223, on ∗10·11 "and such further propositions of ∗10 as may be required", is for "later propositions in this number", which is ∗22.
-- Later notices: p. 257 on ∗20·57 and p. 272 on ∗11·11·3 with ∗21·43 at the end of a proof of equality. They add to p. 221 and do not withdraw it. Each holds from where it stands. How they apply was decided on 30 December 2026 (§4.8): p. 257 is in force from ∗32·14, and p. 272 from ∗34·3, on conditions. `../omissions/CONVENTIONS.md` §2 has them all.
+- Later notices: p. 257 on ∗20·57 and p. 272 on ∗11·11·3 with ∗21·43 at the end of a proof of equality. They add to p. 221 and do not withdraw it. Each holds from where it stands. How they apply was decided on 30 December 2026 (§4.8): p. 257 is in force from ∗32·14, and p. 272 from ∗34·3, on conditions. So was p. 291 on ∗36·11, for ∗36 alone. `../omissions/CONVENTIONS.md` §2 has them all.
 
 **(2) Commutative and associative laws.** "Do not admit uncited commutativity and associativity as tacit steps without further textual authorization." An uncited ∗22·51, ·52, ·57 or ·7, or ∗23·51, ·52, ·57 or ·7, makes a route PARTIAL. No passage that authorizes it has been found (`../omissions/CONVENTIONS.md` §4).
 The laws of ∗4 for ∨ and for the product of propositions are T1, as before.
@@ -214,9 +214,9 @@ The rule:
 - The printed form, and its refutation if there is one, stay on record.
 - It concerns ∗23·81, and ∗25·37 and ∗25·412, which are PARTIAL on other grounds. In the 150 routes of ∗14, ∗20 and ∗21 it changes nothing: there the 1912 list has only ∗14·111, where E1 departs from it (`AUDIT.md` §12).
 
-### 4.8 The notices of pp. 257 and 272 (provisional)
+### 4.8 The notices of pp. 257, 272 and 291 (provisional)
 
-Status, three things kept apart:
+Status, three things kept apart, for pp. 257 and 272; that of p. 291 is under (3):
 
 - **Decided** on 30 December 2026 by the project's coordinator, another Claude, under the authority that Jack delegated on 29 December for the open decisions.
 - **Codex advised both**, in its reviews of ∗30 (§3), ∗31 (§§4 and 7), ∗32 (§§3, 4 and 8), ∗33 (§§3 and 7), ∗34 (§§1 and 4) and ∗35 (§§3, 4 and 8). It read the notices in a transcription; we read them on the page images (Michigan copy, one reader). Its advice does not adopt the rule.
@@ -301,7 +301,18 @@ PM name the numbers for relations only. Those for classes are ours, as the like 
 - **∗34 has no use of it.** The one ending of this kind there is ∗34·63. Its left side is a description, Cnvʻ(R²), and it needs ∗21·57, which is not cited. So it is refused, and is PARTIAL in any case. No class of ∗34 depends on the notice.
 - ∗20·43 is covered by p. 221 as well, on its own terms (§4.5 (1)). One occurrence is recorded once.
 
-**No class of ∗14 to ∗31 changes.** No route there uses either notice. The first uses of p. 257 are in ∗32.
+**(3) P. 291 (N25) is in force from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else.** After ∗36·13 PM say: "The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again." (Read on the page image, Michigan copy.)
+
+- **Status:** decided on 30 December 2026 by the coordinator, under the same authority. **Codex has not reviewed it yet,** and Jack has not adopted it in his own words. It is provisional on both counts, and so are the classes that rest on it.
+- **What may be left out:** the reference to ∗36·11, P⥏α = α↿P↾α, where a proposition of ∗35 is put into the notation of ∗36. The step then falls under T4.
+- **Not before ∗36·2, and not after ∗36.** PM say "the following propositions", and they print the reference again in later numbers. ∗36·13 cites it.
+- **It lets go a reference and nothing else.** The propositions of ∗35 have to be cited. Any further need, as ∗21·43, ∗21·57, an exchange or a change of scope, is judged without it.
+- **Each use is recorded** in `T4-STEPS.csv` of ∗36, with the page, and with ∗36·11 alone in "derivation".
+- **Inheritance.** With omitted references followed, the route has ∗36·11 behind it, with the class that ∗36·11 has.
+- **Uses and effect** (PR #243, commit cdedd9d): 12 routes, of which ·2 ·203 ·23 ·24 ·241 ·27 ·28 ·29 ·34 are EXACT, and ·21 ·26 ·4 PARTIAL for other reasons. ∗36 has 12 EXACT and 11 PARTIAL. If the missing reference counted as a gap, it would have 3 and 20.
+- **An open question for the review:** by the definition ∗36·01 the two sides of ∗36·11 are one formula, and T2 may let one be written for the other without any reference. If so, no class rests on this notice. Until that is settled the omission is recorded under T4, because PM themselves speak of a reference left out.
+
+**No class of ∗14 to ∗31 changes.** No route there uses any of these notices. The first uses of p. 257 are in ∗32.
 
 ## 5. Discharged by definition
 
@@ -367,7 +378,7 @@ From ∗33 on there are two columns more, for the dependency graph: "uncited_num
 
 **Under 2.3, without a new version:** 29 December 2026, a correction by the authors themselves (§4.7), provisional: decided by the coordinator, Codex concurs, not adopted by Jack in his own words; and the clarification of T5 (3), that the instantiation is checked at each use (§4.6).
 
-30 December 2026, how the notices of pp. 257 and 272 apply (§4.8), provisional in the same way: p. 257 from ∗32·14, p. 272 from ∗34·3 and not in force yet. Later that day, after Codex's review of ∗34, p. 272 was put in force from ∗34·3, under five limits. After its review of ∗35: similar proofs, descriptions in a hypothesis, and the sixteen uses at ∗35 (§4.8 (2)); and the general warning in the errata of Volume I (§4.7).
+30 December 2026, how the notices of pp. 257 and 272 apply (§4.8), provisional in the same way: p. 257 from ∗32·14, p. 272 from ∗34·3 and not in force yet. Later that day, after Codex's review of ∗34, p. 272 was put in force from ∗34·3, under five limits. After its review of ∗35: similar proofs, descriptions in a hypothesis, and the sixteen uses at ∗35 (§4.8 (2)); and the general warning in the errata of Volume I (§4.7). And the notice of p. 291, from ∗36·2 and inside ∗36 (§4.8 (3)).
 
 **Decisions under 2.2, without a new version:** 26 December 2026, ∗13·16 and ∗11·55 stay substantive (§4.4).
 28 December 2026, by Jack, relaying Codex: the reach of p. 221, commutative and associative laws, transfer by analogy, ∗14·3, the readings of ∗20·53 ·54 and ∗21·53 ·54 (§4.5), and definitions by proved equivalence (§5.1).
