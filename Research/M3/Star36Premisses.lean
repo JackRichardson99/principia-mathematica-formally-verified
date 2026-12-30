@@ -1,7 +1,7 @@
 import Research.M3.Star36
 import Research.M3.Star35Premisses
 /-
-What ∗36 rests on. Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+What ∗36 rests on. Experimental, AI-drafted, provisional, not independently verified. Codex's review: `handover/star36/ROUTES.md` §9. No earlier Lean file was changed for it.
 
   §1  the propositions with the premisses put in: all 23 from ∗12·1 and ∗12·11 (`RB`); and from comprehension by order without them (`OB`), on no condition on orders, since all terms are of one type
   §2  what cannot be spared: ∗12·11 at P for ·25, ·28 and ·33
