@@ -1,7 +1,9 @@
 # ∗23: results and routes (CC-159 to CC-167)
 
-26 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
+26 December 2026 · Claude (AI-assisted) · provisional.
 **Nothing here has been independently verified.** **Amended twice:** on 28 December 2026 five routes of §3 became PARTIAL (§8), and on 29 December they went back to EXACT-ANALOGUE (§9). On the same day ∗23·81 and ∗23·74 changed (§10), and Codex reviewed the records (§§11, 12). **The present figures are in §10:** 61 EXACT-ANALOGUE, 2 RECONSTRUCTED, 9 PARTIAL. Those of §§1 to 9 are kept as they were given. Base: `claude/star22-audit-cc142` (PR #201), which is unchanged.
+
+**Status, 30 December 2026.** Codex reviewed parts of these records on 29 December, twice: it read records and Lean text, and did not open the printed pages or run Lean. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
 
 ## 1. Results
 
