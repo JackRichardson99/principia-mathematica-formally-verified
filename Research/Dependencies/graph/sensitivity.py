@@ -116,7 +116,7 @@ def tables(judged, g, more, kinds, owned, uses, order, star):
            "the tables beside it have the combined reading too, which adds the omitted references (`INHERITED-FIGURES.md`). *Direct*: the route's own references name the PARTIAL route. *Transitive*: it is reached through another number.",
            "*Overlapping*: two PARTIAL routes stand behind the same route. *Jointly necessary*: the whole set must be repaired before a route is free, and no part of the set is enough.", "",
            "## Direct and transitive", "",
-           "For the EXACT routes that inherit PARTIAL. The first count is what repairing the route adds if it comes first, the second what it adds if it comes last; every other order lies between.", "",
+           "For the EXACT routes that go back to a PARTIAL one. The first count is what repairing the route adds if it comes first, the second what it adds if it comes last; every other order lies between.", "",
            row(["PARTIAL route", "Freed if repaired first", "Freed if repaired last", "Direct only", "Direct and transitive", "Transitive only", "Some Lean proof does without it", "Every Lean proof uses it"]), "|---" * 8 + "|"]
     for p in behind_exact:
         ns = [n for n in exact if p in need.get(n, ())]
@@ -142,7 +142,7 @@ def tables(judged, g, more, kinds, owned, uses, order, star):
     always = [(p, q) for p in behind_exact for q in behind_exact if p != q and both(p, q) == both(p, p)]
     out += ["", "Never behind an EXACT route without the other: " + ("; ".join(f"{star(p)} without {star(q)}" for p, q in always) or "none") + ".", "",
             "## Jointly necessary sets", "",
-            "Each route that inherits PARTIAL belongs to exactly one set, so these counts do not overlap. A set of one is a route that a single repair would free.", "",
+            "Each route that goes back to PARTIAL belongs to exactly one set, so these counts do not overlap. A set of one is a route that a single repair would free.", "",
             row(["The set", "Size", "EXACT routes", "… on lines", "… on references", "Any routes"]), "|---" * 6 + "|"]
     out += [row([r[0], *r[1:6]]) for r in sets if r[2]]
     out += [row(["**all**", "", *[sum(r[i] for r in sets if r[2]) for i in (2, 3, 4, 5)]]), "",
@@ -153,14 +153,14 @@ def tables(judged, g, more, kinds, owned, uses, order, star):
     top = sorted(gate, key=lambda m: (-gate[m], order(m)))
     out += [row([star(m), local.get(m, "none"), gate[m]]) for m in top[:12]]
     out += ["", "## Single citations", "",
-            "If one printed citation had been misread, or were not needed for the route, how many EXACT routes would no longer inherit PARTIAL? These are the citations to check first against the page.", "",
+            "If one printed citation had been misread, or were not needed for the route, how many EXACT routes would no longer go back to a PARTIAL one? These are the citations to check first against the page.", "",
             row(["The route", "cites", "EXACT routes that hang on it"]), "|---|---|---|"]
     out += [row([star(a), star(b), k]) for a, b, k in cuts[:12]]
     out += ["", f"{len(cuts)} citations have some route hanging on them; all are in `sensitivity-citations.csv`. To leave out any other single citation frees no EXACT route.", "",
             "## If another route proved PARTIAL", "",
-            f"{sum(n not in need for n in exact)} EXACT routes inherit nothing PARTIAL now. The classes are provisional, so this says how many of them would, if the number named were PARTIAL. These are the classes to review first. In the last column a route",
-            "that inherits PARTIAL already by an omitted reference is not counted again.", "",
-            row(["Number", "Class now", "EXACT routes that would then inherit PARTIAL", "Combined"]), "|---|---|---|---|"]
+            f"{sum(n not in need for n in exact)} EXACT routes go back to nothing PARTIAL now. The classes are provisional, so this says how many of them would, if the number named were PARTIAL. These are the classes to review first. In the last column a route",
+            "that goes back to PARTIAL already by an omitted reference is not counted again.", "",
+            row(["Number", "Class now", "EXACT routes that would then go back to PARTIAL", "Combined"]), "|---|---|---|---|"]
     out += [row([star(m), local.get(m, "none: unaudited"), risk[m], risk2[m]]) for m in props[:15]]
     out += ["", "## What this cannot show", "",
             "1. It follows references and not reasons. A route may cite a number for a part of it that is in order.",

@@ -33,7 +33,7 @@
       "what": "PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)"
     },
     {
-      "commit": "6e547d703ccc0dae403cab0ae9fcf297b3e8711b",
+      "commit": "6e788d8f09004f6b43d2175b2066bfade28d2bd9",
       "what": "PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)"
     },
     {
@@ -93,7 +93,7 @@
       "what": "PR #234 on #232, ∗32, referents and relata of a given term"
     },
     {
-      "commit": "7ddb14a6bc2d1dba58c02c887acc11f2b05e5620",
+      "commit": "24b063e06b2061036f9582d858584f7b36d24121",
       "what": "PR #237 on #234, ∗33, domains, converse domains and fields of relations"
     }
   ]

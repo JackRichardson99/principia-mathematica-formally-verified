@@ -62443,7 +62443,6 @@ reading,∗20·51,∗10·271,fidelity-standard,p20_51b,all_iff,tacit (T3),T3-07:
 reading,∗20·55,∗12·1,fidelity-standard,,,"used, not cited",∗20·21; a change of scope by ∗12·1
 reading,∗20·55,∗20·21,fidelity-standard,,,"used, not cited",∗20·21; a change of scope by ∗12·1
 reading,∗20·57,∗12·1,fidelity-standard,,,"used, not cited",∗20·21; ∗20·25 for ∗13·183; a change of scope by ∗12·1
-reading,∗20·57,∗13·183,fidelity-standard,,,"used, not cited",∗20·21; ∗20·25 for ∗13·183; a change of scope by ∗12·1
 reading,∗20·57,∗20·21,fidelity-standard,,,"used, not cited",∗20·21; ∗20·25 for ∗13·183; a change of scope by ∗12·1
 reading,∗20·57,∗20·25,fidelity-standard,,,"used, not cited",∗20·21; ∗20·25 for ∗13·183; a change of scope by ∗12·1
 reading,∗20·58,∗12·1,fidelity-standard,,,"used, not cited",∗20·21; a change of scope by ∗12·1
@@ -62522,7 +62521,6 @@ reading,∗21·43,∗11·33,fidelity-standard,in_both p21_3all,gen0 under2 all_i
 reading,∗21·55,∗12·11,fidelity-standard,,,"used, not cited",∗21·21; a change of scope by ∗12·11
 reading,∗21·55,∗21·21,fidelity-standard,,,"used, not cited",∗21·21; a change of scope by ∗12·11
 reading,∗21·57,∗12·11,fidelity-standard,,,"used, not cited",∗21·21; ∗21·25 for ∗13·183; a change of scope by ∗12·11
-reading,∗21·57,∗13·183,fidelity-standard,,,"used, not cited",∗21·21; ∗21·25 for ∗13·183; a change of scope by ∗12·11
 reading,∗21·57,∗21·21,fidelity-standard,,,"used, not cited",∗21·21; ∗21·25 for ∗13·183; a change of scope by ∗12·11
 reading,∗21·57,∗21·25,fidelity-standard,,,"used, not cited",∗21·21; ∗21·25 for ∗13·183; a change of scope by ∗12·11
 reading,∗21·58,∗12·11,fidelity-standard,,,"used, not cited",∗21·21; a change of scope by ∗12·11
@@ -62819,7 +62817,6 @@ reading,∗23·73,∗11·11,cc-167,,lines_imp,"left out, as PM announce (T4)","p
 reading,∗23·73,∗11·32,cc-167,,lines_imp,"left out, as PM announce (T4)","p. 222–223, 226: the model ∗22·73 has it by T4 (p. 222–223); carried over by p. 226 | scope: ∗23, by the general analogy of p. 226"
 reading,∗23·73,∗21·43,cc-167,,c20_43,"left out, as PM announce (T4)","p. 221, 226: the model ∗22·73 has it by T4 (p. 221); carried over by p. 226 | scope: ∗23, by the general analogy of p. 226"
 reading,∗23·73,∗23·34,cc-167,,f_cup,"left out, as PM announce (T4)","p. 221, 226: the model ∗22·73 has it by T4 (p. 221); carried over by p. 226 | scope: ∗23, by the general analogy of p. 226"
-reading,∗23·74,∗23·45,cc-167,,,"used, not cited",the converse of ∗23·45
 reading,∗23·8,∗11·11,cc-167,,lines,"left out, as PM announce (T4)","p. 222–223, 226: the model ∗22·8 has it by T4 (p. 222–223); carried over by p. 226 | scope: ∗23, by the general analogy of p. 226"
 reading,∗23·8,∗21·43,cc-167,,c20_43,"left out, as PM announce (T4)","p. 221, 226: the model ∗22·8 has it by T4 (p. 221); carried over by p. 226 | scope: ∗23, by the general analogy of p. 226"
 reading,∗23·8,∗23·35,cc-167,,f_neg,"left out, as PM announce (T4)","p. 221, 226: the model ∗22·8 has it by T4 (p. 221); carried over by p. 226 | scope: ∗23, by the general analogy of p. 226"
@@ -63190,7 +63187,6 @@ reading,∗25·44,∗21·43,star25,turned round,eqSy,"left out, as PM announce (
 reading,∗25·45,∗21·43,star25,carried to the left of =,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·45 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·45,∗23·51,star25,,,"used, not cited",∗23·51
 reading,∗25·47,∗21·43,star25,carried to the left of =,cEq1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·47 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
-reading,∗25·47,∗23·45,star25,,,"used, not cited",∗23·51 ∗23·45 (⊂)
 reading,∗25·47,∗23·51,star25,,,"used, not cited",∗23·51 ∗23·45 (⊂)
 reading,∗25·48,∗21·43,star25,"carried into ⊍, summand after",u1 cCup1,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·48 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
 reading,∗25·48,∗21·43,star25,"carried into ⊍, summand before",u2 cCup2,"left out, as PM announce (T4.1)","p. 221, 241: the model ∗24·48 has it by T4.1 (p. 221); carried over by p. 241 | scope: ∗25, by the general analogy of p. 241"
@@ -63331,6 +63327,8 @@ reading,∗31·14,∗21·2,star31,,,"used, not cited","∗21·57, for a descript
 reading,∗31·14,∗21·57,star31,,,"used, not cited","∗21·57, for a description put where the cited proposition has a relation; ∗21·2"
 reading,∗31·15,∗11·1,star31,"(1), fourth line, as at ∗31·14",by_21_33,tacit (T3),"T3-03: (x,y) : x{CnvʻP ⊍ CnvʻQ}y .≡. x(CnvʻP)y .∨. x(CnvʻQ)y | x{CnvʻP ⊍ CnvʻQ}y .≡. x(CnvʻP)y .∨. x(CnvʻQ)y"
 reading,∗31·15,∗11·1,star31,"(1), second line, as at ∗31·14",by_21_33,tacit (T3),"T3-03: (x,y) : x(P ⊍ Q)y .≡. xPy .∨. xQy | y(P ⊍ Q)x .≡. yPx .∨. yQx"
+reading,∗31·15,∗21·2,star31,,,"used, not cited",as in ∗31·14: ∗21·57 and ∗21·2
+reading,∗31·15,∗21·57,star31,,,"used, not cited",as in ∗31·14: ∗21·57 and ∗21·2
 reading,∗31·16,∗21·57,star31,,,"used, not cited","∗21·57, for a description put where the cited proposition has a relation"
 reading,∗31·17,∗10·11,star31,after ∗30·3,isN_z,tacit (T3),T3-07: zP̆x .≡. xPz | zP̆x .≡_z. z = y :≡: xPz .≡_z. z = y
 reading,∗31·17,∗10·271,star31,after ∗30·3,isN_z,tacit (T3),T3-07: zP̆x .≡. xPz | zP̆x .≡_z. z = y :≡: xPz .≡_z. z = y
@@ -63341,6 +63339,7 @@ reading,∗31·18,∗10·281,star31,after that,ex_iff,tacit (T3),T3-09: zP̆x .�
 reading,∗31·21,∗11·1,star31,"(1), second line",swapped,tacit (T3),"T3-03: (x,y) . ∼(xΛ̇y) | ∼(yΛ̇x)"
 reading,∗31·21,∗21·57,star31,,,"used, not cited","∗21·57, for a description put where the cited proposition has a relation"
 reading,∗31·22,∗11·1,star31,"(1), second line, as at ∗31·21",swapped,tacit (T3),"T3-03: (x,y) . xV̇y | yV̇x"
+reading,∗31·22,∗21·57,star31,,,"used, not cited",as in ∗31·21: ∗21·57
 reading,∗31·23,∗11·11,star31,"second line, before the cited ∗11·33",f31_11,tacit (T3),"T3-01: xP̆y .≡. yPx | xP̆y .≡ₓ,ᵧ. yPx"
 reading,∗31·24,∗11·11,star31,"second line, as at ∗31·23, before its ∗11·33",f31_11,tacit (T3),"T3-01: ∼(xP̆y) .≡. ∼(yPx) | ∼(xP̆y) .≡ₓ,ᵧ. ∼(yPx)"
 reading,∗31·32,∗11·11,star31,second line,lnE,tacit (T3),"T3-07: yP̆x .≡. xPy : yQ̆x .≡. xQy | xPy .≡ₓ,ᵧ. xQy :≡: yP̆x .≡ₓ,ᵧ. yQ̆x"
@@ -63413,6 +63412,9 @@ reading,∗32·24,∗21·57,star32,,,"used, not cited","∗21·57, for a descrip
 reading,∗32·241,∗10·1,star32,"third line, after the uncited ∗20·25, as at ∗32·24",none,tacit (T3),T3-03: α = x̂(yR̆x) .≡_α. α = x̂(xRy) | α = x̂(yR̆x) .≡. α = x̂(xRy)
 reading,∗32·241,∗10·11,star32,"third line, ∗31·11 before ∗20·15, as at ∗32·24",f31_11,tacit (T3),T3-01: yR̆x .≡. xRy | yR̆x .≡ₓ. xRy
 reading,∗32·241,∗11·1,star32,"second line, from ∗21·33, as at ∗32·24",none,tacit (T3),"T3-03: α(gsʻR̆)y .≡_{α,y}. α = x̂(yR̆x) | α(gsʻR̆)y .≡. α = x̂(yR̆x)"
+reading,∗32·241,∗20·25,star32,,,"used, not cited","as in ∗32·24: ∗21·57, ∗20·59 for a relation, and ∗20·25"
+reading,∗32·241,∗20·59,star32,,,"used, not cited","as in ∗32·24: ∗21·57, ∗20·59 for a relation, and ∗20·25"
+reading,∗32·241,∗21·57,star32,,,"used, not cited","as in ∗32·24: ∗21·57, ∗20·59 for a relation, and ∗20·25"
 reading,∗32·25,∗12·11,star32,,,"used, not cited",a change of scope by ∗12·11
 reading,∗32·251,∗12·11,star32,,,"used, not cited",a change of scope by ∗12·11
 reading,∗32·3,∗10·11,star32,"second line, ∗23·33 before ∗20·15",at_yf,tacit (T3),T3-01: x(R ∩̇ S)y .≡. xRy . xSy | x(R ∩̇ S)y .≡ₓ. xRy . xSy
@@ -63426,38 +63428,53 @@ reading,∗32·3,∗20·57,star32,"the whole: what is proved of the class in the
 reading,∗32·3,∗20·59,star32,,,"used, not cited","∗21·57, for sgʻ(R ∩̇ S) put where the cited proposition has a relation; ∗20·15, to pass to the second line; ∗20·59, to turn round the cited identities and that of the first line"
 reading,∗32·3,∗21·57,star32,,,"used, not cited","∗21·57, for sgʻ(R ∩̇ S) put where the cited proposition has a relation; ∗20·15, to pass to the second line; ∗20·59, to turn round the cited identities and that of the first line"
 reading,∗32·31,∗10·11,star32,"second line, ∗23·33 before ∗20·15",at_yf,tacit (T3),T3-01: x(R ∩̇ S)y .≡. xRy . xSy | x(R ∩̇ S)y .≡ᵧ. xRy . xSy
+reading,∗32·31,∗20·15,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
 reading,∗32·31,∗20·43,star32,"joined, the second line to the third",eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·31,∗20·43,star32,"joined, the third line to the last",eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·31,∗20·43,star32,turned round: ∗22·39 has the third line first,eqTurn,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·31,∗20·57,star32,"the last line, first class; the identity is ∗32·111, and PM cite nothing here (∗32·131 by the model). In Lean: q18 gives y ∈ R⃖ʻx .≡ᵧ. xRy, sec_3 the same for the class, and from both the two compound classes are equal by k20_15 (in lines_3)",q18,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ŷ(xRy) = R⃖ʻx"", ""identity_between"": ""classes"", ""property_transferred"": ""ŷ(xRy . xSy) = α ∩ ŷ(xSy)"", ""lemma"": ""q18""}"
 reading,∗32·31,∗20·57,star32,"the last line, second class; the identity is ∗32·111, and PM cite nothing here (∗32·131 by the model), at S. In Lean by a use of q18 of its own, together with the first",q18,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ŷ(xSy) = S⃖ʻx"", ""identity_between"": ""classes"", ""property_transferred"": ""ŷ(xRy . xSy) = R⃖ʻx ∩ α"", ""lemma"": ""q18""}"
 reading,∗32·31,∗20·57,star32,"the whole: what is proved of the class in the first line is said of the description on the left. The identity is the first line of the proof (sgY_13), turned round",putS_eq,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ŷ{x(R ∩̇ S)y} = {gsʻ(R ∩̇ S)}ʻx"", ""identity_between"": ""classes"", ""property_transferred"": ""α = R⃖ʻx ∩ S⃖ʻx"", ""lemma"": ""putS_eq""}"
+reading,∗32·31,∗20·59,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
+reading,∗32·31,∗21·57,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
 reading,∗32·32,∗10·11,star32,"second line, ∗23·34 before ∗20·15",at_yf,tacit (T3),T3-01: x(R ⊍ S)y .≡. xRy .∨. xSy | x(R ⊍ S)y .≡ₓ. xRy .∨. xSy
+reading,∗32·32,∗20·15,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
 reading,∗32·32,∗20·43,star32,"joined, the second line to the third",eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·32,∗20·43,star32,"joined, the third line to the last",eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·32,∗20·43,star32,turned round: ∗22·391 has the third line first,eqTurn,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·32,∗20·57,star32,"the last line, first class; the identity is ∗32·11, and PM cite ∗32·13. In Lean: q18 gives x ∈ R⃗ʻy .≡ₓ. xRy, sec_3 the same for the class, and from both the two compound classes are equal by k20_15 (in lines_3)",q18,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂(xRy) = R⃗ʻy"", ""identity_between"": ""classes"", ""property_transferred"": ""x̂(xRy .∨. xSy) = α ∪ x̂(xSy)"", ""lemma"": ""q18""}"
 reading,∗32·32,∗20·57,star32,"the last line, second class; the identity is ∗32·11, and PM cite ∗32·13, at S. In Lean by a use of q18 of its own, together with the first",q18,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂(xSy) = S⃗ʻy"", ""identity_between"": ""classes"", ""property_transferred"": ""x̂(xRy .∨. xSy) = R⃗ʻy ∪ α"", ""lemma"": ""q18""}"
 reading,∗32·32,∗20·57,star32,"the whole: what is proved of the class in the first line is said of the description on the left. The identity is the first line of the proof (sgY_13), turned round",putS_eq,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂{x(R ⊍ S)y} = {sgʻ(R ⊍ S)}ʻy"", ""identity_between"": ""classes"", ""property_transferred"": ""α = R⃗ʻy ∪ S⃗ʻy"", ""lemma"": ""putS_eq""}"
+reading,∗32·32,∗20·59,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
+reading,∗32·32,∗21·57,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
 reading,∗32·33,∗10·11,star32,"second line, ∗23·34 before ∗20·15",at_yf,tacit (T3),T3-01: x(R ⊍ S)y .≡. xRy .∨. xSy | x(R ⊍ S)y .≡ᵧ. xRy .∨. xSy
+reading,∗32·33,∗20·15,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
 reading,∗32·33,∗20·43,star32,"joined, the second line to the third",eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·33,∗20·43,star32,"joined, the third line to the last",eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·33,∗20·43,star32,turned round: ∗22·391 has the third line first,eqTurn,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·33,∗20·57,star32,"the last line, first class; the identity is ∗32·111, and PM cite nothing here (∗32·131 by the model). In Lean: q18 gives y ∈ R⃖ʻx .≡ᵧ. xRy, sec_3 the same for the class, and from both the two compound classes are equal by k20_15 (in lines_3)",q18,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ŷ(xRy) = R⃖ʻx"", ""identity_between"": ""classes"", ""property_transferred"": ""ŷ(xRy .∨. xSy) = α ∪ ŷ(xSy)"", ""lemma"": ""q18""}"
 reading,∗32·33,∗20·57,star32,"the last line, second class; the identity is ∗32·111, and PM cite nothing here (∗32·131 by the model), at S. In Lean by a use of q18 of its own, together with the first",q18,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ŷ(xSy) = S⃖ʻx"", ""identity_between"": ""classes"", ""property_transferred"": ""ŷ(xRy .∨. xSy) = R⃖ʻx ∪ α"", ""lemma"": ""q18""}"
 reading,∗32·33,∗20·57,star32,"the whole: what is proved of the class in the first line is said of the description on the left. The identity is the first line of the proof (sgY_13), turned round",putS_eq,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ŷ{x(R ⊍ S)y} = {gsʻ(R ⊍ S)}ʻx"", ""identity_between"": ""classes"", ""property_transferred"": ""α = R⃖ʻx ∪ S⃖ʻx"", ""lemma"": ""putS_eq""}"
+reading,∗32·33,∗20·59,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
+reading,∗32·33,∗21·57,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
 reading,∗32·34,∗10·11,star32,"second line, ∗23·35 before ∗20·15",at_yf,tacit (T3),T3-01: x(∸R)y .≡. ∼(xRy) | x(∸R)y .≡ₓ. ∼(xRy)
+reading,∗32·34,∗20·15,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
 reading,∗32·34,∗20·43,star32,"joined, the second line to the third",eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·34,∗20·43,star32,"joined, the third line to the last",eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·34,∗20·43,star32,turned round: ∗22·392 has the third line first,eqTurn,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·34,∗20·57,star32,"the last line; the identity is ∗32·11, and PM cite ∗32·13. In Lean: q18 gives x ∈ R⃗ʻy .≡ₓ. xRy, sec_3 the same for the class, and from both the two compound classes are equal by k20_15 (in lines_3)",q18,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂(xRy) = R⃗ʻy"", ""identity_between"": ""classes"", ""property_transferred"": ""x̂{∼(xRy)} = −α"", ""lemma"": ""q18""}"
 reading,∗32·34,∗20·57,star32,"the whole: what is proved of the class in the first line is said of the description on the left. The identity is the first line of the proof (sgY_13), turned round",putS_eq,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂{x(∸R)y} = {sgʻ(∸R)}ʻy"", ""identity_between"": ""classes"", ""property_transferred"": ""α = −R⃗ʻy"", ""lemma"": ""putS_eq""}"
+reading,∗32·34,∗20·59,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
+reading,∗32·34,∗21·57,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
 reading,∗32·35,∗10·11,star32,"second line, ∗23·35 before ∗20·15",at_yf,tacit (T3),T3-01: x(∸R)y .≡. ∼(xRy) | x(∸R)y .≡ᵧ. ∼(xRy)
+reading,∗32·35,∗20·15,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
 reading,∗32·35,∗20·43,star32,"joined, the second line to the third",eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·35,∗20·43,star32,"joined, the third line to the last",eqJoin,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·35,∗20·43,star32,turned round: ∗22·392 has the third line first,eqTurn,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·35,∗20·57,star32,"the last line; the identity is ∗32·111, and PM cite nothing here (∗32·131 by the model). In Lean: q18 gives y ∈ R⃖ʻx .≡ᵧ. xRy, sec_3 the same for the class, and from both the two compound classes are equal by k20_15 (in lines_3)",q18,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ŷ(xRy) = R⃖ʻx"", ""identity_between"": ""classes"", ""property_transferred"": ""ŷ{∼(xRy)} = −α"", ""lemma"": ""q18""}"
 reading,∗32·35,∗20·57,star32,"the whole: what is proved of the class in the first line is said of the description on the left. The identity is the first line of the proof (sgY_13), turned round",putS_eq,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ŷ{x(∸R)y} = {gsʻ(∸R)}ʻx"", ""identity_between"": ""classes"", ""property_transferred"": ""α = −R⃖ʻx"", ""lemma"": ""putS_eq""}"
+reading,∗32·35,∗20·59,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
+reading,∗32·35,∗21·57,star32,,,"used, not cited","as in ∗32·3: ∗21·57, ∗20·15 and ∗20·59"
 reading,∗32·4,∗10·11,star32,the first half,ex_iff,tacit (T3),T3-09: xRz .≡. x ∈ R⃗ʻz | (∃x) . xRz .≡. (∃x) . x ∈ R⃗ʻz
 reading,∗32·4,∗10·281,star32,the first half,ex_iff,tacit (T3),T3-09: xRz .≡. x ∈ R⃗ʻz | (∃x) . xRz .≡. (∃x) . x ∈ R⃗ʻz
 reading,∗32·4,∗11·11,star32,the second half,uniq_iff,tacit (T3),"T3-07: xRz . yRz .⊃. x = y :≡: x, y ∈ R⃗ʻz .⊃. x = y | xRz . yRz .⊃ₓ,ᵧ. x = y :≡: x, y ∈ R⃗ʻz .⊃ₓ,ᵧ. x = y"
@@ -63478,14 +63495,24 @@ reading,∗32·42,∗10·271,star32,after ∗32·18,ref_18,tacit (T3),T3-07: x �
 reading,∗32·42,∗20·43,star32,carried into another expression,ref_43,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗32·42,∗20·57,star32,,,"used, not cited","∗20·57, for R⃗ʻy and S⃗ʻy, no identity being cited"
 reading,∗33·1,∗12·11,star33,,,"used, not cited",a change of scope by ∗12·11
+reading,∗33·101,∗12·11,star33,,,"used, not cited",as in ∗33·1: a change of scope by ∗12·11
+reading,∗33·102,∗12·11,star33,,,"used, not cited",as in ∗33·1: a change of scope by ∗12·11
+reading,∗33·103,∗12·11,star33,,,"conjectured model, ours: PM do not direct to it, and it is not followed","PM print no demonstration and no reference, and the note of p. 262 speaks of ᗡ and C only. So there is no demonstration of theirs to compare with, and the class is UNRESOLVED (Codex, review of ∗33, §5.2). The proposition is proved. Our proof goes by a model that we conjecture, and it has a change of scope by ∗12·11; on the first submission it was classed PARTIAL, as ∗33·1"
+reading,∗33·103,∗21·3,star33,,,"conjectured model, ours: PM do not direct to it, and it is not followed","PM print no demonstration and no reference, and the note of p. 262 speaks of ᗡ and C only. So there is no demonstration of theirs to compare with, and the class is UNRESOLVED (Codex, review of ∗33, §5.2). The proposition is proved. Our proof goes by a model that we conjecture, and it has a change of scope by ∗12·11; on the first submission it was classed PARTIAL, as ∗33·1"
+reading,∗33·103,∗33·04,star33,,,"conjectured model, ours: PM do not direct to it, and it is not followed","PM print no demonstration and no reference, and the note of p. 262 speaks of ᗡ and C only. So there is no demonstration of theirs to compare with, and the class is UNRESOLVED (Codex, review of ∗33, §5.2). The proposition is proved. Our proof goes by a model that we conjecture, and it has a change of scope by ∗12·11; on the first submission it was classed PARTIAL, as ∗33·1"
+reading,∗33·103,∗33·1,star33,,,"conjectured model, ours: PM do not direct to it, and it is not followed","PM print no demonstration and no reference, and the note of p. 262 speaks of ᗡ and C only. So there is no demonstration of theirs to compare with, and the class is UNRESOLVED (Codex, review of ∗33, §5.2). The proposition is proved. Our proof goes by a model that we conjecture, and it has a change of scope by ∗12·11; on the first submission it was classed PARTIAL, as ∗33·1"
 reading,∗33·11,∗10·11,star33,before ∗30·3,d1_all,tacit (T3),T3-01: αDR .≡. α = x̂{(∃y) . xRy} | αDR .≡_α. α = x̂{(∃y) . xRy}
 reading,∗33·11,∗12·1,star33,,,"used, not cited",a change of scope by ∗12·1
 reading,∗33·111,∗10·11,star33,before ∗30·3,d1_all,tacit (T3),T3-01: βᗡR .≡. β = ŷ{(∃x) . xRy} | βᗡR .≡_β. β = ŷ{(∃x) . xRy}
+reading,∗33·111,∗12·1,star33,,,"used, not cited",as in ∗33·11: a change of scope by ∗12·1
 reading,∗33·112,∗10·11,star33,before ∗30·3,d1_all,tacit (T3),T3-01: γCR .≡. γ = x̂{(∃y) : xRy .∨. yRx} | γCR .≡_γ. γ = x̂{(∃y) : xRy .∨. yRx}
+reading,∗33·112,∗12·1,star33,,,"used, not cited",as in ∗33·11: a change of scope by ∗12·1
 reading,∗33·123,∗12·1,star33,,,"used, not cited","a change of scope by ∗12·1, if α is any class"
 reading,∗33·124,∗12·1,star33,,,"used, not cited","a change of scope by ∗12·1, if β is any class"
 reading,∗33·125,∗12·1,star33,,,"used, not cited","a change of scope by ∗12·1, if γ is any class"
 reading,∗33·13,∗20·59,star33,,,"used, not cited","∗20·59, to turn the cited identity round"
+reading,∗33·131,∗20·59,star33,,,"used, not cited",as in ∗33·13: ∗20·59
+reading,∗33·132,∗20·59,star33,,,"used, not cited",as in ∗33·13: ∗20·59
 reading,∗33·15,∗10·11,star33,Prop,lnA,tacit (T3),T3-01: x ∈ R⃗ʻy .⊃. x ∈ DʻR | x ∈ R⃗ʻy .⊃ₓ. x ∈ DʻR
 reading,∗33·151,∗10·11,star33,"Prop, as at ∗33·15",lnA,tacit (T3),T3-01: y ∈ R⃖ʻx .⊃. y ∈ ᗡʻR | y ∈ R⃖ʻx .⊃ᵧ. y ∈ ᗡʻR
 reading,∗33·152,∗10·11,star33,"Prop, as at ∗33·15",lnA,tacit (T3),T3-01: z ∈ R⃗ʻx ∪ R⃖ʻx .⊃. z ∈ CʻR | the same with ⊃_z
@@ -63513,7 +63540,11 @@ reading,∗33·182,∗10·11,star33,in Lean,lnE,"in Lean only, not a step of PM"
 reading,∗33·182,∗10·271,star33,in Lean,lnE,"in Lean only, not a step of PM","T3-07: DʻR ⊂ ᗡʻR, and ᗡʻR = DʻR ∪ ᗡʻR | the same of the classes, before and after ∗22·62"
 reading,∗33·182,∗20·43,star33,"joined, with ∗33·16",carry16,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·182,∗20·43,star33,turned round: ∗22·62 has the sum first,d62,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
+reading,∗33·182,∗20·57,star33,,,"used, not cited","as in ∗33·181, but for ∗22·57: ∗20·57"
 reading,∗33·2,∗20·57,star33,,,"used, not cited","∗20·57, for ᗡʻR and DʻR̆, no identity with a class being cited"
+reading,∗33·21,∗11·1,star33,in Lean,swapped,"in Lean only, not a step of PM","T3-03; T3-01: (y,x) : xRy .≡. yR̆x | (x,y) : xRy .≡. yR̆x"
+reading,∗33·21,∗11·11,star33,in Lean,swapped,"in Lean only, not a step of PM","T3-03; T3-01: (y,x) : xRy .≡. yR̆x | (x,y) : xRy .≡. yR̆x"
+reading,∗33·21,∗20·57,star33,,,"used, not cited",as in ∗33·2: ∗20·57
 reading,∗33·22,∗20·43,star33,"joined, with ∗33·16 at R̆",Is.ofF2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·22,∗20·43,star33,∗33·2 is carried into the sum,Is.toF2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·22,∗20·43,star33,∗33·21 is carried into the sum,Is.toF2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
@@ -63526,24 +63557,32 @@ reading,∗33·24,∗10·281,star33,first line,n10_281,tacit (T3),T3-09: x ∈ D
 reading,∗33·24,∗10·281,star33,sixth line,n10_281,tacit (T3),T3-09: x ∈ CʻR .≡: (∃y) : xRy .∨. yRx | the same under (∃x) on both sides
 reading,∗33·24,∗10·281,star33,third line,n10_281,tacit (T3),T3-09: y ∈ ᗡʻR .≡. (∃x) . xRy | (∃y) . y ∈ ᗡʻR .≡: (∃y) : (∃x) . xRy
 reading,∗33·241,∗20·57,star33,,,"used, not cited","∗20·57, for DʻR, ᗡʻR and CʻR, no identity with a class being cited"
-reading,∗33·25,∗10·11,star33,before ∗10·281,ex281,tacit (T3),T3-09: x(R ∩̇ S)y .≡. xRy . xSy | x(R ∩̇ S)y .≡ᵧ. xRy . xSy
-reading,∗33·251,∗10·11,star33,"before ∗10·281, as at ∗33·25",ex281,tacit (T3),T3-09: x(R ∩̇ S)y .≡. xRy . xSy | the same with ≡ₓ
-reading,∗33·252,∗10·11,star33,"before ∗10·28, as at ∗33·25 before ∗10·281",ex28,tacit (T3),T3-08: x(R ∩̇ S)y .∨. y(R ∩̇ S)x :⊃: xRy .∨. yRx : xSy .∨. ySx | the same with ⊃ᵧ
-reading,∗33·26,∗10·11,star33,before ∗10·281,ex281,tacit (T3),T3-09: x(R ⊍ S)y .≡: xRy .∨. xSy | x(R ⊍ S)y .≡ᵧ: xRy .∨. xSy
+reading,∗33·25,∗10·11,star33,before ∗10·281,ex281,tacit (T3),T3-01: x(R ∩̇ S)y .≡. xRy . xSy | x(R ∩̇ S)y .≡ᵧ. xRy . xSy
+reading,∗33·251,∗10·11,star33,"before ∗10·281, as at ∗33·25",ex281,tacit (T3),T3-01: x(R ∩̇ S)y .≡. xRy . xSy | the same with ≡ₓ
+reading,∗33·251,∗11·1,star33,in Lean,swapped,"in Lean only, not a step of PM","T3-03; T3-01: (x,y) : x(R ∩̇ S)y .≡. xRy . xSy | the same with (y,x)"
+reading,∗33·251,∗11·11,star33,in Lean,swapped,"in Lean only, not a step of PM","T3-03; T3-01: (x,y) : x(R ∩̇ S)y .≡. xRy . xSy | the same with (y,x)"
+reading,∗33·252,∗10·11,star33,"before ∗10·28, as at ∗33·25 before ∗10·281",ex28,tacit (T3),T3-01: x(R ∩̇ S)y .∨. y(R ∩̇ S)x :⊃: xRy .∨. yRx : xSy .∨. ySx | the same with ⊃ᵧ
+reading,∗33·252,∗11·1,star33,in Lean,swapped,"in Lean only, not a step of PM","T3-03; T3-01: (x,y) : x(R ∩̇ S)y .≡. xRy . xSy | the same with (y,x), for ""y(R ∩̇ S)x"""
+reading,∗33·252,∗11·11,star33,in Lean,swapped,"in Lean only, not a step of PM","T3-03; T3-01: (x,y) : x(R ∩̇ S)y .≡. xRy . xSy | the same with (y,x), for ""y(R ∩̇ S)x"""
+reading,∗33·26,∗10·11,star33,before ∗10·281,ex281,tacit (T3),T3-01: x(R ⊍ S)y .≡: xRy .∨. xSy | x(R ⊍ S)y .≡ᵧ: xRy .∨. xSy
 reading,∗33·26,∗20·57,star33,,,"used, not cited","∗20·57, for Dʻ(R ⊍ S), no identity with a class being cited"
-reading,∗33·261,∗10·11,star33,"before ∗10·281, as at ∗33·26",ex281,tacit (T3),T3-09: x(R ⊍ S)y .≡: xRy .∨. xSy | the same with ≡ₓ
+reading,∗33·261,∗10·11,star33,"before ∗10·281, as at ∗33·26",ex281,tacit (T3),T3-01: x(R ⊍ S)y .≡: xRy .∨. xSy | the same with ≡ₓ
+reading,∗33·261,∗11·1,star33,in Lean,swapped,"in Lean only, not a step of PM","T3-03; T3-01: (x,y) : x(R ⊍ S)y .≡: xRy .∨. xSy | the same with (y,x)"
+reading,∗33·261,∗11·11,star33,in Lean,swapped,"in Lean only, not a step of PM","T3-03; T3-01: (x,y) : x(R ⊍ S)y .≡: xRy .∨. xSy | the same with (y,x)"
+reading,∗33·261,∗20·57,star33,,,"used, not cited",as in ∗33·26: ∗20·57
 reading,∗33·262,∗20·43,star33,"∗33·16 at R and at S is carried into the sum, and all is joined",Is.ofF,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·262,∗20·43,star33,∗33·26 is carried into the sum,Is.toF,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·262,∗20·43,star33,∗33·261 is carried into the sum,Is.toF,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·262,∗20·57,star33,,,"used, not cited","∗22·57 and ∗22·7; ∗20·57, for the domains, converse domains and fields, no identity with a class being cited"
 reading,∗33·262,∗22·57,star33,,,"used, not cited","∗22·57 and ∗22·7; ∗20·57, for the domains, converse domains and fields, no identity with a class being cited"
 reading,∗33·262,∗22·7,star33,,,"used, not cited","∗22·57 and ∗22·7; ∗20·57, for the domains, converse domains and fields, no identity with a class being cited"
-reading,∗33·263,∗10·11,star33,between ∗10·28 and ∗10·27,ex28,tacit (T3),"T3-06: xRy .⊃ᵧ. xSy :⊃: (∃y) . xRy .⊃. (∃y) . xSy | the same with (x), before ∗10·27"
+reading,∗33·263,∗10·11,star33,between ∗10·28 and ∗10·27,ex28,tacit (T3),"T3-01: xRy .⊃ᵧ. xSy :⊃: (∃y) . xRy .⊃. (∃y) . xSy | the same with (x), before ∗10·27"
 reading,∗33·263,∗10·11,star33,third line,lnI,tacit (T3),T3-06: (x) : (∃y) . xRy .⊃. (∃y) . xSy | (x) : x ∈ DʻR .⊃. x ∈ DʻS
 reading,∗33·263,∗10·27,star33,third line,lnI,tacit (T3),T3-06: (x) : (∃y) . xRy .⊃. (∃y) . xSy | (x) : x ∈ DʻR .⊃. x ∈ DʻS
-reading,∗33·264,∗10·11,star33,"between ∗10·28 and ∗10·27, as at ∗33·263",ex28,tacit (T3),"T3-06: xRy .⊃ₓ. xSy :⊃: (∃x) . xRy .⊃. (∃x) . xSy | the same with (y), before ∗10·27"
+reading,∗33·264,∗10·11,star33,"between ∗10·28 and ∗10·27, as at ∗33·263",ex28,tacit (T3),"T3-01: xRy .⊃ₓ. xSy :⊃: (∃x) . xRy .⊃. (∃x) . xSy | the same with (y), before ∗10·27"
 reading,∗33·264,∗10·11,star33,"third line, as at ∗33·263",lnI,tacit (T3),T3-06: (y) : (∃x) . xRy .⊃. (∃x) . xSy | (y) : y ∈ ᗡʻR .⊃. y ∈ ᗡʻS
 reading,∗33·264,∗10·27,star33,"third line, as at ∗33·263",lnI,tacit (T3),T3-06: (y) : (∃x) . xRy .⊃. (∃x) . xSy | (y) : y ∈ ᗡʻR .⊃. y ∈ ᗡʻS
+reading,∗33·264,∗11·2,star33,,c11_2,"exchange, forced by the analogy that PM direct to","p. 265: ""Similar proof"", to ∗33·263 | (x) : (y) to (y) : (x): ∗23·1 gives xRy .⊃. xSy with (x) : (y), and by ∗33·131 ∗10·28 is wanted for (∃x) and ∗10·27 for (y), so that (x) must stand within (y). In ∗33·263 the two orders agree"
 reading,∗33·265,∗10·11,star33,in Lean,lnI,"in Lean only, not a step of PM","T3-06: the inclusions of ∗33·263 ·264, and what ∗22·72 gives of the classes | the same of the classes, and of the descriptions"
 reading,∗33·265,∗10·27,star33,in Lean,lnI,"in Lean only, not a step of PM","T3-06: the inclusions of ∗33·263 ·264, and what ∗22·72 gives of the classes | the same of the classes, and of the descriptions"
 reading,∗33·265,∗20·43,star33,∗33·16 is carried into both sides,fC16,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
@@ -63555,7 +63594,6 @@ reading,∗33·271,∗20·43,star33,"joined, with ∗33·261",Is.ofF2,"left out,
 reading,∗33·271,∗20·43,star33,∗33·21 is carried into the sum,Is.toF2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·271,∗20·57,star33,,,"used, not cited","∗22·57; and, as in ∗33·27, ∗20·57"
 reading,∗33·271,∗22·57,star33,,,"used, not cited","∗22·57; and, as in ∗33·27, ∗20·57"
-reading,∗33·271,∗33·27,star33,,,"used, not cited","∗22·57; and, as in ∗33·27, ∗20·57"
 reading,∗33·272,∗20·43,star33,"joined, the first equation",Is.ofF2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·272,∗20·43,star33,"joined, the second equation",Is.ofF2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·272,∗20·43,star33,"joined, the third equation",Is.ofF2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
@@ -63566,16 +63604,14 @@ reading,∗33·28,∗10·11,star33,first line,ex25,tacit (T3),T3-06: (y) . xV̇y
 reading,∗33·28,∗10·11,star33,second line,mkF,tacit (T3),"T3-07: x ∈ DʻV̇ .≡. (∃y) . xV̇y : x ∈ ᗡʻV̇ .≡. (∃y) . yV̇x | (x) . x ∈ DʻV̇ :≡: (x) : (∃y) . xV̇y, and the like for ᗡ"
 reading,∗33·28,∗10·27,star33,first line,ex25,tacit (T3),T3-06: (y) . xV̇y .⊃. (∃y) . xV̇y | (x) : (y) . xV̇y :⊃: (x) : (∃y) . xV̇y
 reading,∗33·28,∗10·271,star33,second line,mkF,tacit (T3),"T3-07: x ∈ DʻV̇ .≡. (∃y) . xV̇y : x ∈ ᗡʻV̇ .≡. (∃y) . yV̇x | (x) . x ∈ DʻV̇ :≡: (x) : (∃y) . xV̇y, and the like for ᗡ"
-reading,∗33·28,∗11·1,star33,"first line, second half",swapped,tacit (T3),"T3-03: (x,y) . xV̇y | yV̇x"
-reading,∗33·28,∗11·11,star33,"first line, second half",swapped,tacit (T3),"T3-01: yV̇x | (x,y) . yV̇x"
+reading,∗33·28,∗11·2,star33,,,"used, not cited","∗20·57, for DʻV̇ and ᗡʻV̇ at ∗24·14, no identity with a class being cited; ∗20·59, to turn the identities of line (1) round; ∗11·2, in the first line"
 reading,∗33·28,∗20·43,star33,"joined, the fifth line",Is.ofF,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·28,∗20·43,star33,"joined, the first equation",Is.ofF2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·28,∗20·43,star33,"joined, the second equation",Is.ofF2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
-reading,∗33·28,∗20·57,star33,,,"used, not cited","∗20·57, for DʻV̇ and ᗡʻV̇ at ∗24·14, no identity with a class being cited; ∗20·59, to turn the identities of line (1) round"
-reading,∗33·28,∗20·57,star33,"V is put for DʻV̇. The identity is the first half of line (1), by ∗24·14, turned round (∗20·59, uncited). V is written out by ∗24·01",Is.toF,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂(x = x) = DʻV̇"", ""identity_between"": ""classes"", ""property_transferred"": ""CʻV̇ = α ∪ ᗡʻV̇"", ""lemma"": ""Is.toF""}"
-reading,∗33·28,∗20·57,star33,"V is put for ᗡʻV̇. The identity is the second half of line (1), by ∗24·14, turned round (∗20·59, uncited). V is written out by ∗24·01",Is.toF,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂(x = x) = ᗡʻV̇"", ""identity_between"": ""classes"", ""property_transferred"": ""CʻV̇ = V ∪ α"", ""lemma"": ""Is.toF""}"
-reading,∗33·28,∗20·59,star33,,,"used, not cited","∗20·57, for DʻV̇ and ᗡʻV̇ at ∗24·14, no identity with a class being cited; ∗20·59, to turn the identities of line (1) round"
-reading,∗33·28,∗24·14,star33,,,"used, not cited","∗20·57, for DʻV̇ and ᗡʻV̇ at ∗24·14, no identity with a class being cited; ∗20·59, to turn the identities of line (1) round"
+reading,∗33·28,∗20·57,star33,,,"used, not cited","∗20·57, for DʻV̇ and ᗡʻV̇ at ∗24·14, no identity with a class being cited; ∗20·59, to turn the identities of line (1) round; ∗11·2, in the first line"
+reading,∗33·28,∗20·57,star33,"V is put for DʻV̇. The identity is the first half of line (1), by ∗24·14, turned round (∗20·59, uncited). V is written out by ∗24·01. In Lean `Is.toF` takes the printed identity at an `Is`, which already holds what the description is by ∗33·11 (`dIs`), so that finding the lemma in the proof does not alone show the historical step",Is.toF,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂(x = x) = DʻV̇"", ""identity_between"": ""classes"", ""property_transferred"": ""CʻV̇ = α ∪ ᗡʻV̇"", ""lemma"": ""Is.toF""}"
+reading,∗33·28,∗20·57,star33,"V is put for ᗡʻV̇. The identity is the second half of line (1), by ∗24·14, turned round (∗20·59, uncited). V is written out by ∗24·01. In Lean `Is.toF` takes the printed identity at an `Is`, which already holds what the description is by ∗33·111 (`dIs`), so that finding the lemma in the proof does not alone show the historical step",Is.toF,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂(x = x) = ᗡʻV̇"", ""identity_between"": ""classes"", ""property_transferred"": ""CʻV̇ = V ∪ α"", ""lemma"": ""Is.toF""}"
+reading,∗33·28,∗20·59,star33,,,"used, not cited","∗20·57, for DʻV̇ and ᗡʻV̇ at ∗24·14, no identity with a class being cited; ∗20·59, to turn the identities of line (1) round; ∗11·2, in the first line"
 reading,∗33·29,∗20·43,star33,"joined, the first equation",Is.ofF2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·29,∗20·43,star33,"joined, the second equation",Is.ofF2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·29,∗20·57,star33,,,"used, not cited","∗20·57, for DʻΛ̇, ᗡʻΛ̇ and CʻΛ̇, no identity with a class being cited"
@@ -63592,13 +63628,13 @@ reading,∗33·31,∗10·271,star33,"first line, as at ∗33·3",lnE,tacit (T3),
 reading,∗33·31,∗10·271,star33,"second line, as at ∗33·3",lnE,tacit (T3),T3-07: y ∈ β .⊃. (∃x) . xRy :≡: y ∈ β .⊃. y ∈ ᗡʻR | the same with ⊃ᵧ on both sides
 reading,∗33·31,∗10·281,star33,"first line, within ∃! R⃗ʻy, as at ∗33·3",fexR,tacit (T3),T3-09: x ∈ R⃗ʻy .≡. xRy | (∃x) . x ∈ R⃗ʻy .≡. (∃x) . xRy
 reading,∗33·32,∗24·51,star33,,,"used, not cited",∗24·51
+reading,∗33·33,∗24·51,star33,,,"used, not cited",as in ∗33·32: ∗24·51
 reading,∗33·34,∗10·11,star33,in Lean,lnI,"in Lean only, not a step of PM","T3-06: the inclusions of ∗33·161 | the same of the classes, before ∗22·49"
 reading,∗33·34,∗10·11,star33,"in Lean, for ∗22·44",lnI,"in Lean only, not a step of PM",T3-06: x ∈ DʻR ∩ DʻS .⊃. x ∈ CʻR ∩ CʻS | CʻR ∩ CʻS ⊂ Λ .⊃. DʻR ∩ DʻS ⊂ Λ
 reading,∗33·34,∗10·27,star33,in Lean,lnI,"in Lean only, not a step of PM","T3-06: the inclusions of ∗33·161 | the same of the classes, before ∗22·49"
 reading,∗33·34,∗10·27,star33,"in Lean, for ∗22·44",lnI,"in Lean only, not a step of PM",T3-06: x ∈ DʻR ∩ DʻS .⊃. x ∈ CʻR ∩ CʻS | CʻR ∩ CʻS ⊂ Λ .⊃. DʻR ∩ DʻS ⊂ Λ
 reading,∗33·34,∗20·57,star33,,,"used, not cited","∗22·44; ∗20·57, for the domains and fields at ∗22·49, no identity with a class being cited"
 reading,∗33·34,∗22·44,star33,,,"used, not cited","∗22·44; ∗20·57, for the domains and fields at ∗22·49, no identity with a class being cited"
-reading,∗33·34,∗22·49,star33,,,"used, not cited","∗22·44; ∗20·57, for the domains and fields at ∗22·49, no identity with a class being cited"
 reading,∗33·35,∗10·11,star33,first line,lnE,tacit (T3),T3-07: x ∈ DʻR .⊃. x ∈ α :≡: (∃y) . xRy .⊃. x ∈ α | the same with ⊃ₓ on both sides
 reading,∗33·35,∗10·11,star33,second line,lnE,tacit (T3),T3-07: (∃y) . xRy .⊃. x ∈ α :≡: xRy .⊃ᵧ. x ∈ α | the same under (x) on both sides
 reading,∗33·35,∗10·271,star33,first line,lnE,tacit (T3),T3-07: x ∈ DʻR .⊃. x ∈ α :≡: (∃y) . xRy .⊃. x ∈ α | the same with ⊃ₓ on both sides
@@ -63612,25 +63648,27 @@ reading,∗33·352,∗10·11,star33,in Lean,lnE,"in Lean only, not a step of PM"
 reading,∗33·352,∗10·271,star33,in Lean,lnE,"in Lean only, not a step of PM","T3-07: DʻR ⊂ α, ᗡʻR ⊂ α, CʻR ⊂ α | the same of the classes, before and after ∗22·59"
 reading,∗33·352,∗20·43,star33,∗33·16 is carried into the inclusion,fC16,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·352,∗20·57,star33,,,"used, not cited","∗20·57, for DʻR and ᗡʻR at ∗22·59, no identity with a class being cited"
-reading,∗33·352,∗22·59,star33,,,"used, not cited","∗20·57, for DʻR and ᗡʻR at ∗22·59, no identity with a class being cited"
 reading,∗33·4,∗10·11,star33,second line,fexR,tacit (T3),T3-09: xRy .≡. y ∈ R⃖ʻx | (∃y) . xRy .≡. (∃y) . y ∈ R⃖ʻx
 reading,∗33·4,∗10·281,star33,second line,fexR,tacit (T3),T3-09: xRy .≡. y ∈ R⃖ʻx | (∃y) . xRy .≡. (∃y) . y ∈ R⃖ʻx
 reading,∗33·4,∗20·57,star33,,,"used, not cited","∗20·57, for DʻR, no identity with a class being cited"
 reading,∗33·41,∗10·11,star33,"second line, as at ∗33·4",fexR,tacit (T3),T3-09: xRy .≡. x ∈ R⃗ʻy | (∃x) . xRy .≡. (∃x) . x ∈ R⃗ʻy
 reading,∗33·41,∗10·281,star33,"second line, as at ∗33·4",fexR,tacit (T3),T3-09: xRy .≡. x ∈ R⃗ʻy | (∃x) . xRy .≡. (∃x) . x ∈ R⃗ʻy
+reading,∗33·41,∗20·57,star33,,,"used, not cited",as in ∗33·4: ∗20·57
 reading,∗33·42,∗10·11,star33,before ∗20·15,fexU,tacit (T3),T3-01: ∃! (R⃗ʻx ∪ R⃖ʻx) .≡: ∃! R⃗ʻx .∨. ∃! R⃖ʻx | the same with ≡ₓ
 reading,∗33·42,∗20·43,star33,"the lines are joined. In Lean under (x), before ∗20·33",p33_42,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·42,∗20·57,star33,,,"used, not cited","∗22·57; ∗20·59, to turn the cited identities round; ∗20·57, for R⃗ʻx and R⃖ʻx at ∗24·56, no identity with a class being cited"
-reading,∗33·42,∗20·57,star33,"the class of ∗33·4 is put for DʻR. The identity is ∗33·4 turned round (∗20·59, uncited), and PM cite ∗33·4",Is.eq33,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂{∃! R⃖ʻx} = DʻR"", ""identity_between"": ""classes"", ""property_transferred"": ""CʻR = α ∪ ᗡʻR"", ""lemma"": ""Is.eq33""}"
-reading,∗33·42,∗20·57,star33,"the class of ∗33·41 is put for ᗡʻR. The identity is ∗33·41 turned round (∗20·59, uncited), and PM cite ∗33·41",Is.eq33,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂{∃! R⃗ʻx} = ᗡʻR"", ""identity_between"": ""classes"", ""property_transferred"": ""CʻR = x̂{∃! R⃖ʻx} ∪ α"", ""lemma"": ""Is.eq33""}"
+reading,∗33·42,∗20·57,star33,"the class of ∗33·4 is put for DʻR. The identity is ∗33·4 turned round (∗20·59, uncited), and PM cite ∗33·4. In Lean `Is.eq33` takes the printed identity at an `Is`, which already holds what the description is by ∗33·11 (`dIs`), so that finding the lemma in the proof does not alone show the historical step",Is.eq33,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂{∃! R⃖ʻx} = DʻR"", ""identity_between"": ""classes"", ""property_transferred"": ""CʻR = α ∪ ᗡʻR"", ""lemma"": ""Is.eq33""}"
+reading,∗33·42,∗20·57,star33,"the class of ∗33·41 is put for ᗡʻR. The identity is ∗33·41 turned round (∗20·59, uncited), and PM cite ∗33·41. In Lean `Is.eq33` takes the printed identity at an `Is`, which already holds what the description is by ∗33·111 (`dIs`), so that finding the lemma in the proof does not alone show the historical step",Is.eq33,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂{∃! R⃗ʻx} = ᗡʻR"", ""identity_between"": ""classes"", ""property_transferred"": ""CʻR = x̂{∃! R⃖ʻx} ∪ α"", ""lemma"": ""Is.eq33""}"
 reading,∗33·42,∗20·59,star33,,,"used, not cited","∗22·57; ∗20·59, to turn the cited identities round; ∗20·57, for R⃗ʻx and R⃖ʻx at ∗24·56, no identity with a class being cited"
 reading,∗33·42,∗22·57,star33,,,"used, not cited","∗22·57; ∗20·59, to turn the cited identities round; ∗20·57, for R⃗ʻx and R⃖ʻx at ∗24·56, no identity with a class being cited"
-reading,∗33·42,∗24·56,star33,,,"used, not cited","∗22·57; ∗20·59, to turn the cited identities round; ∗20·57, for R⃗ʻx and R⃖ʻx at ∗24·56, no identity with a class being cited"
 reading,∗33·43,∗30·18,star33,,,"used, not cited","∗30·18, to put Rʻy for x"
 reading,∗33·431,∗10·1,star33,first line,QTrace.inst,tacit (T3),T3-03: (y) . E! Rʻy | E! Rʻy
 reading,∗33·431,∗10·11,star33,in Lean,lnI,"in Lean only, not a step of PM",T3-06: y ∈ ᗡʻR .⊃: y ∈ β .⊃. y ∈ ᗡʻR | (y) . y ∈ ᗡʻR .⊃: y ∈ β .⊃ᵧ. y ∈ ᗡʻR
 reading,∗33·431,∗10·27,star33,in Lean,lnI,"in Lean only, not a step of PM",T3-06: y ∈ ᗡʻR .⊃: y ∈ β .⊃. y ∈ ᗡʻR | (y) . y ∈ ᗡʻR .⊃: y ∈ β .⊃ᵧ. y ∈ ᗡʻR
 reading,∗33·432,∗20·57,star33,,,"used, not cited","∗20·57, for ᗡʻR, no identity with a class being cited"
+reading,∗33·44,∗10·1,star33,in Lean,ex_iff,"in Lean only, not a step of PM","T3-03; T3-09: (y) : y ∈ ᗡʻR .≡. y ∈ DʻR̆ | the same at a name y, and then under (∃y) in ""[R̆ʻx] . R̆ʻx ∈ ᗡʻR"""
+reading,∗33·44,∗10·11,star33,in Lean,ex_iff,"in Lean only, not a step of PM","T3-03; T3-09: (y) : y ∈ ᗡʻR .≡. y ∈ DʻR̆ | the same at a name y, and then under (∃y) in ""[R̆ʻx] . R̆ʻx ∈ ᗡʻR"""
+reading,∗33·44,∗10·281,star33,in Lean,ex_iff,"in Lean only, not a step of PM","T3-03; T3-09: (y) : y ∈ ᗡʻR .≡. y ∈ DʻR̆ | the same at a name y, and then under (∃y) in ""[R̆ʻx] . R̆ʻx ∈ ᗡʻR"""
 reading,∗33·44,∗20·43,star33,∗33·2 is taken at R̆ʻx,Is.toF2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·44,∗20·43,star33,∗33·21 is taken at x,Is.toF2,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·44,∗20·57,star33,,,"used, not cited","∗30·18, at R̆ʻx; ∗20·57, for DʻR, ᗡʻR, DʻR̆ and ᗡʻR̆, no identity with a class being cited"
@@ -63642,7 +63680,6 @@ reading,∗33·45,∗10·11,star33,third line,ex_iff,tacit (T3),"T3-09: (∃c) :
 reading,∗33·45,∗10·23,star33,fourth line,exE,tacit (T3),T3-04: xRy .≡ₓ. x = b : xSy .≡ₓ. x = b :⊃: xRy .≡ₓ. xSy | (∃b) : xRy .≡ₓ. x = b : xSy .≡ₓ. x = b :⊃: xRy .≡ₓ. xSy
 reading,∗33·45,∗10·281,star33,third line,ex_iff,tacit (T3),"T3-09: (∃c) : xSy .≡ₓ. x = c : b = c :≡: xSy .≡ₓ. x = b | the same with the first factor, under (∃b)"
 reading,∗33·45,∗13·16,star33,,,"used, not cited","∗13·16, before ∗13·195"
-reading,∗33·45,∗13·195,star33,,,"used, not cited","∗13·16, before ∗13·195"
 reading,∗33·45,∗22·34,star33,"the sum is taken apart, for R and for S",Is.cup_at,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·46,∗10·1,star33,"fifth line, Hp, as at ∗33·45",QTrace.inst,tacit (T3),T3-03: x ∈ DʻR ∪ DʻS .⊃ₓ. R̆ʻx = S̆ʻx | x ∈ DʻR ∪ DʻS .⊃. R̆ʻx = S̆ʻx
 reading,∗33·46,∗10·1,star33,"fifth line, as at ∗33·45",QTrace.inst,tacit (T3),T3-03: yR̆x .≡ᵧ. yS̆x | yR̆x .≡. yS̆x
@@ -63653,22 +63690,41 @@ reading,∗33·46,∗10·281,star33,"third line, as at ∗33·45",ex_iff,tacit (
 reading,∗33·46,∗13·16,star33,,,"used, not cited","∗31·11; and, as in ∗33·45, ∗13·16"
 reading,∗33·46,∗22·34,star33,"the sum is taken apart, for R and for S",Is.cup_at,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
 reading,∗33·46,∗31·11,star33,,,"used, not cited","∗31·11; and, as in ∗33·45, ∗13·16"
-reading,∗33·46,∗33·45,star33,,,"used, not cited","∗31·11; and, as in ∗33·45, ∗13·16"
+reading,∗33·47,∗10·1,star33,"in Lean, from the equation",QTrace.inst,"in Lean only, not a step of PM","T3-03: the cited identity, as an equivalence for every member | the same at a name"
 reading,∗33·47,∗10·1,star33,"second line, Hp",QTrace.inst,tacit (T3),T3-03: y ∈ ᗡʻR ∪ ᗡʻS .⊃ᵧ. R⃗ʻy = S⃗ʻy | y ∈ ᗡʻR ∪ ᗡʻS .⊃. R⃗ʻy = S⃗ʻy
+reading,∗33·47,∗10·11,star33,"in Lean, for ∗13·172",lines_two,"in Lean only, not a step of PM",T3-06: z ∈ R⃗ʻy .≡. z ∈ Λ : z ∈ S⃗ʻy .≡. z ∈ Λ :⊃: z ∈ R⃗ʻy .≡. z ∈ S⃗ʻy | the same with (z) on both sides of the ⊃
 reading,∗33·47,∗10·11,star33,second line,genC,tacit (T3),T3-02: Hp .⊃. R⃗ʻy = S⃗ʻy | Hp .⊃. (y) . R⃗ʻy = S⃗ʻy
 reading,∗33·47,∗10·21,star33,second line,genC,tacit (T3),T3-02: Hp .⊃. R⃗ʻy = S⃗ʻy | Hp .⊃. (y) . R⃗ʻy = S⃗ʻy
-reading,∗33·47,∗20·57,star33,,,"used, not cited","∗24·51; ∗20·57, for ᗡʻR, ᗡʻS, R⃗ʻy and S⃗ʻy, no identity with a class being cited"
+reading,∗33·47,∗10·27,star33,"in Lean, for ∗13·172",lines_two,"in Lean only, not a step of PM",T3-06: z ∈ R⃗ʻy .≡. z ∈ Λ : z ∈ S⃗ʻy .≡. z ∈ Λ :⊃: z ∈ R⃗ʻy .≡. z ∈ S⃗ʻy | the same with (z) on both sides of the ⊃
+reading,∗33·47,∗20·3,star33,,,"used, not cited","∗24·51; ∗20·59 and ∗20·3, to have the membership from the cited identity ∗33·41; ∗20·57, for R⃗ʻy and S⃗ʻy, no identity with a class being cited"
+reading,∗33·47,∗20·57,star33,,,"used, not cited","∗24·51; ∗20·59 and ∗20·3, to have the membership from the cited identity ∗33·41; ∗20·57, for R⃗ʻy and S⃗ʻy, no identity with a class being cited"
+reading,∗33·47,∗20·57,star33,"membership in the class of ∗33·41 is put for membership in ᗡʻR. The identity is ∗33·41 turned round (∗20·59, uncited), and PM cite ∗33·41. In Lean `Is.eq33` takes the printed identity at an `Is`, which already holds what the description is by ∗33·111 (`dIs`), so that finding the lemma in the proof does not alone show the historical step",Is.eq33,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ŷ{∃! R⃗ʻy} = ᗡʻR"", ""identity_between"": ""classes"", ""property_transferred"": ""y ∈ α .≡. ∃! R⃗ʻy"", ""lemma"": ""Is.eq33""}"
+reading,∗33·47,∗20·57,star33,"membership in the class of ∗33·41 is put for membership in ᗡʻS. The identity is ∗33·41 turned round (∗20·59, uncited), and PM cite ∗33·41. In Lean `Is.eq33` takes the printed identity at an `Is`, which already holds what the description is by ∗33·111 (`dIs`), so that finding the lemma in the proof does not alone show the historical step",Is.eq33,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""ŷ{∃! S⃗ʻy} = ᗡʻS"", ""identity_between"": ""classes"", ""property_transferred"": ""y ∈ α .≡. ∃! S⃗ʻy"", ""lemma"": ""Is.eq33""}"
+reading,∗33·47,∗20·59,star33,,,"used, not cited","∗24·51; ∗20·59 and ∗20·3, to have the membership from the cited identity ∗33·41; ∗20·57, for R⃗ʻy and S⃗ʻy, no identity with a class being cited"
 reading,∗33·47,∗22·34,star33,the sum is taken apart,Is.cup_at,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
-reading,∗33·47,∗24·51,star33,,,"used, not cited","∗24·51; ∗20·57, for ᗡʻR, ᗡʻS, R⃗ʻy and S⃗ʻy, no identity with a class being cited"
+reading,∗33·47,∗24·51,star33,,,"used, not cited","∗24·51; ∗20·59 and ∗20·3, to have the membership from the cited identity ∗33·41; ∗20·57, for R⃗ʻy and S⃗ʻy, no identity with a class being cited"
+reading,∗33·48,∗10·1,star33,"in Lean, from the equation",QTrace.inst,"in Lean only, not a step of PM","T3-03: the cited identity, as an equivalence for every member | the same at a name"
 reading,∗33·48,∗10·1,star33,"second line, Hp, as at ∗33·47",QTrace.inst,tacit (T3),T3-03: x ∈ DʻR ∪ DʻS .⊃ₓ. R⃖ʻx = S⃖ʻx | x ∈ DʻR ∪ DʻS .⊃. R⃖ʻx = S⃖ʻx
+reading,∗33·48,∗10·11,star33,"in Lean, for ∗13·172",lines_two,"in Lean only, not a step of PM",T3-06: z ∈ R⃖ʻx .≡. z ∈ Λ : z ∈ S⃖ʻx .≡. z ∈ Λ :⊃: z ∈ R⃖ʻx .≡. z ∈ S⃖ʻx | the same with (z) on both sides of the ⊃
 reading,∗33·48,∗10·11,star33,"second line, as at ∗33·47",genC,tacit (T3),T3-02: Hp .⊃. R⃖ʻx = S⃖ʻx | Hp .⊃. (x) . R⃖ʻx = S⃖ʻx
 reading,∗33·48,∗10·21,star33,"second line, as at ∗33·47",genC,tacit (T3),T3-02: Hp .⊃. R⃖ʻx = S⃖ʻx | Hp .⊃. (x) . R⃖ʻx = S⃖ʻx
+reading,∗33·48,∗10·27,star33,"in Lean, for ∗13·172",lines_two,"in Lean only, not a step of PM",T3-06: z ∈ R⃖ʻx .≡. z ∈ Λ : z ∈ S⃖ʻx .≡. z ∈ Λ :⊃: z ∈ R⃖ʻx .≡. z ∈ S⃖ʻx | the same with (z) on both sides of the ⊃
+reading,∗33·48,∗20·3,star33,,,"used, not cited","as in ∗33·47: ∗24·51; ∗20·59 and ∗20·3, for the identity ∗33·4; ∗20·57, for R⃖ʻx and S⃖ʻx"
+reading,∗33·48,∗20·57,star33,,,"used, not cited","as in ∗33·47: ∗24·51; ∗20·59 and ∗20·3, for the identity ∗33·4; ∗20·57, for R⃖ʻx and S⃖ʻx"
+reading,∗33·48,∗20·57,star33,"membership in the class of ∗33·4 is put for membership in DʻR. The identity is ∗33·4 turned round (∗20·59, uncited), and PM cite ∗33·4, by the model. In Lean `Is.eq33` takes the printed identity at an `Is`, which already holds what the description is by ∗33·11 (`dIs`), so that finding the lemma in the proof does not alone show the historical step",Is.eq33,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂{∃! R⃖ʻx} = DʻR"", ""identity_between"": ""classes"", ""property_transferred"": ""x ∈ α .≡. ∃! R⃖ʻx"", ""lemma"": ""Is.eq33""}"
+reading,∗33·48,∗20·57,star33,"membership in the class of ∗33·4 is put for membership in DʻS. The identity is ∗33·4 turned round (∗20·59, uncited), and PM cite ∗33·4, by the model. In Lean `Is.eq33` takes the printed identity at an `Is`, which already holds what the description is by ∗33·11 (`dIs`), so that finding the lemma in the proof does not alone show the historical step",Is.eq33,"left out, as PM announce (T4)","p. 257: p. 257, after ∗32·133: ""The use of ∗20·57 will in general be tacit"" | scope: from ∗32·14 on, for ∗20·57 only (standard §4.8, provisional) | evidence: {""identity"": ""x̂{∃! S⃖ʻx} = DʻS"", ""identity_between"": ""classes"", ""property_transferred"": ""x ∈ α .≡. ∃! S⃖ʻx"", ""lemma"": ""Is.eq33""}"
+reading,∗33·48,∗20·59,star33,,,"used, not cited","as in ∗33·47: ∗24·51; ∗20·59 and ∗20·3, for the identity ∗33·4; ∗20·57, for R⃖ʻx and S⃖ʻx"
 reading,∗33·48,∗22·34,star33,the sum is taken apart,Is.cup_at,"left out, as PM announce (T4.1)","p. 221: p. 221, after ∗22·52: ""References to ∗22·33·34·35 and to ∗20·43 will in future often be omitted"" | scope: no end is stated; accepted for ∗24 and later on 28 December 2026, for the four propositions it names"
+reading,∗33·48,∗24·51,star33,,,"used, not cited","as in ∗33·47: ∗24·51; ∗20·59 and ∗20·3, for the identity ∗33·4; ∗20·57, for R⃖ʻx and S⃖ʻx"
 reading,∗33·5,∗10·11,star33,second line,gen0,tacit (T3),T3-01: xFR .≡: (∃y) : xRy .∨. yRx | xFR .≡ₓ: (∃y) : xRy .∨. yRx
 reading,∗33·5,∗20·15,star33,,,"used, not cited",∗20·15 and ∗20·25
 reading,∗33·5,∗20·25,star33,,,"used, not cited",∗20·15 and ∗20·25
 reading,∗33·6,∗12·1,star33,,,"used, not cited","changes of scope by ∗12·1 at α and ∗12·11 at R, if they are any class and relation"
 reading,∗33·6,∗12·11,star33,,,"used, not cited","changes of scope by ∗12·1 at α and ∗12·11 at R, if they are any class and relation"
+reading,∗33·61,∗12·1,star33,,,"used, not cited",as in ∗33·6: changes of scope by ∗12·1 and ∗12·11
+reading,∗33·61,∗12·11,star33,,,"used, not cited",as in ∗33·6: changes of scope by ∗12·1 and ∗12·11
+reading,∗33·62,∗12·1,star33,,,"used, not cited",as in ∗33·6: changes of scope by ∗12·1 and ∗12·11
+reading,∗33·62,∗12·11,star33,,,"used, not cited",as in ∗33·6: changes of scope by ∗12·1 and ∗12·11
 strength,∗10·01,∗9·1 at further quantified matrices,elementary letters,M2.SectionB.Hist.t10_01,,not derivable in Hist: proved in Lean,
 strength,∗10·14,∗9·1 at (∃y).elementary,elementary letters,M2.SectionB.Hist.t10_14,,not derivable in Hist: proved in Lean,
 strength,∗10·2,∗9·1 at further quantified matrices,elementary letters,M2.SectionB.Hist.t10_2,,not derivable in Hist: proved in Lean,

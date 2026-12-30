@@ -13,7 +13,7 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `798a3e9`: PR #202 on #200, the approved standard of CC-126, version 2.1, and the routes of ∗14, ∗20 and ∗21 under it
 - `99a9534`: PR #206 on #202, version 2.2 of the standard (T3.1) and the reconstruction of ∗20·13 and ∗20·14
 - `21f1a18`: PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)
-- `6e547d7`: PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)
+- `6e788d8`: PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)
 - `a74fe86`: PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)
 - `da0372d`: PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)
 - `0bbd9a5`: PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)
@@ -28,7 +28,7 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `429f64f`: PR #229 on #224, ∗30, descriptive functions
 - `2923254`: PR #232 on #229, ∗31, converses of relations
 - `47b0ca8`: PR #234 on #232, ∗32, referents and relata of a given term
-- `7ddb14a`: PR #237 on #234, ∗33, domains, converse domains and fields of relations
+- `24b063e`: PR #237 on #234, ∗33, domains, converse domains and fields of relations
 
 5559 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
@@ -133,7 +133,7 @@ and rules of the calculus left out. Rows depend on columns; an empty cell is 0.
 ## Classes of CC-126
 
 597 routes are classed, each by an audit of its own under the approved standard (CC-126, approved with amendments;
-`handover/fidelity-standard/STANDARD.md`): EXACT 240; PARTIAL 182; EXACT-ANALOGUE 148; RECONSTRUCTED 26; UNRESOLVED 1. All are provisional, pending review.
+`handover/fidelity-standard/STANDARD.md`): EXACT 240; PARTIAL 181; EXACT-ANALOGUE 148; RECONSTRUCTED 26; UNRESOLVED 2. All are provisional, pending review.
 Of the 240 called EXACT, 145 rest on references alone: PM print no lines to compare.
 0 routes are not audited. They keep the older word, "partial" or "in part", which is not a class.
 
@@ -143,21 +143,21 @@ The two tables give two figures. `INHERITED-FIGURES.md` defines the scope of eac
 
 | Local class; inherits, by the printed citations | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | ALTERNATIVE | UNRESOLVED | none |
 |---|---|---|---|---|---|---|---|
-| EXACT | 51 | 2 | 2 | 149 |  |  | 36 |
+| EXACT | 51 | 2 | 2 | 148 |  | 1 | 36 |
 | EXACT-ANALOGUE | 39 | 4 |  | 105 |  |  |  |
 | RECONSTRUCTED | 4 | 1 | 9 | 8 |  |  | 4 |
-| PARTIAL | 12 | 5 |  | 160 |  |  | 5 |
-| UNRESOLVED |  |  |  | 1 |  |  |  |
+| PARTIAL | 12 | 5 |  | 158 |  | 1 | 5 |
+| UNRESOLVED |  |  |  | 1 |  |  | 1 |
 
 | Local class; inherits, with the references that PM say they leave out | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | ALTERNATIVE | UNRESOLVED | none |
 |---|---|---|---|---|---|---|---|
-| EXACT | 46 | 2 | 2 | 172 |  |  | 18 |
+| EXACT | 46 | 2 | 2 | 171 |  | 1 | 18 |
 | EXACT-ANALOGUE | 16 | 4 |  | 128 |  |  |  |
 | RECONSTRUCTED | 4 | 1 | 6 | 12 |  |  | 3 |
-| PARTIAL | 11 | 5 |  | 161 |  |  | 5 |
-| UNRESOLVED |  |  |  | 1 |  |  |  |
+| PARTIAL | 11 | 5 |  | 159 |  | 1 | 5 |
+| UNRESOLVED |  |  |  | 1 |  |  | 1 |
 
-The inherited classes of the audits were computed again from the index of the transcription. They differ at ∗20·631 (audit PARTIAL, index none); ∗22·391 (audit PARTIAL, index none); ∗22·392 (audit PARTIAL, index none); ∗23·391 (audit PARTIAL, index EXACT-ANALOGUE); ∗23·392 (audit PARTIAL, index EXACT-ANALOGUE); ∗31·15 (audit PARTIAL, index none); ∗31·22 (audit PARTIAL, index none); ∗31·24 (audit PARTIAL, index none); ∗32·15 (audit PARTIAL, index none); ∗32·241 (audit PARTIAL, index none); ∗32·31 (audit PARTIAL, index none); ∗32·32 (audit PARTIAL, index none); ∗32·33 (audit PARTIAL, index none); ∗32·34 (audit PARTIAL, index none); ∗33·101 (audit PARTIAL, index none); ∗33·102 (audit PARTIAL, index none); ∗33·103 (audit PARTIAL, index none); ∗33·111 (audit PARTIAL, index none); ∗33·112 (audit PARTIAL, index none); ∗33·121 (audit PARTIAL, index none); ∗33·122 (audit PARTIAL, index none); ∗33·131 (audit PARTIAL, index none); ∗33·132 (audit PARTIAL, index none); ∗33·151 (audit PARTIAL, index none); ∗33·152 (audit PARTIAL, index none); ∗33·182 (audit PARTIAL, index none); ∗33·21 (audit PARTIAL, index none); ∗33·251 (audit PARTIAL, index none); ∗33·252 (audit PARTIAL, index none); ∗33·261 (audit PARTIAL, index none); ∗33·264 (audit PARTIAL, index none); ∗33·271 (audit PARTIAL, index none); ∗33·41 (audit PARTIAL, index none); ∗33·61 (audit PARTIAL, index none); ∗33·62 (audit PARTIAL, index none). `README.md` §1 says why.
+The inherited classes of the audits were computed again from the index of the transcription. They differ at ∗20·631 (audit PARTIAL, index none); ∗22·391 (audit PARTIAL, index none); ∗22·392 (audit PARTIAL, index none); ∗23·391 (audit PARTIAL, index EXACT-ANALOGUE); ∗23·392 (audit PARTIAL, index EXACT-ANALOGUE); ∗31·15 (audit PARTIAL, index none); ∗31·22 (audit PARTIAL, index none); ∗31·24 (audit PARTIAL, index none); ∗32·15 (audit PARTIAL, index none); ∗32·241 (audit PARTIAL, index none); ∗32·31 (audit PARTIAL, index none); ∗32·32 (audit PARTIAL, index none); ∗32·33 (audit PARTIAL, index none); ∗32·34 (audit PARTIAL, index none); ∗33·101 (audit PARTIAL, index none); ∗33·102 (audit PARTIAL, index none); ∗33·111 (audit PARTIAL, index none); ∗33·112 (audit PARTIAL, index none); ∗33·121 (audit PARTIAL, index none); ∗33·122 (audit PARTIAL, index none); ∗33·131 (audit PARTIAL, index none); ∗33·132 (audit PARTIAL, index none); ∗33·151 (audit PARTIAL, index none); ∗33·152 (audit PARTIAL, index none); ∗33·182 (audit PARTIAL, index none); ∗33·21 (audit PARTIAL, index none); ∗33·251 (audit PARTIAL, index none); ∗33·252 (audit PARTIAL, index none); ∗33·261 (audit PARTIAL, index none); ∗33·264 (audit PARTIAL, index none); ∗33·271 (audit PARTIAL, index none); ∗33·41 (audit PARTIAL, index none); ∗33·61 (audit PARTIAL, index none); ∗33·62 (audit PARTIAL, index none). `README.md` §1 says why.
 
 ## Steps that are not cited
 
@@ -165,13 +165,14 @@ One count for each number used in a step, by the reading of the audits. Authorit
 
 | How it stands | Numbers | Routes |
 |---|---|---|
-| tacit (T3) | 488 | 182 |
+| tacit (T3) | 486 | 182 |
 | left out, as PM announce (T4.1) | 362 | 115 |
-| used, not cited | 252 | 155 |
-| left out, as PM announce (T4) | 170 | 58 |
-| in Lean only, not a step of PM | 72 | 34 |
-| exchange, forced by the analogy that PM direct to | 7 | 5 |
+| used, not cited | 284 | 176 |
+| left out, as PM announce (T4) | 174 | 60 |
+| in Lean only, not a step of PM | 89 | 41 |
+| exchange, forced by the analogy that PM direct to | 8 | 6 |
 | textually authorized, unnumbered analogue | 7 | 7 |
+| conjectured model, ours: PM do not direct to it, and it is not followed | 4 | 1 |
 
 ## Classified routes with a citation that the Lean proofs do not use under its number
 
