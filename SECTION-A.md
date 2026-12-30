@@ -29,7 +29,7 @@ See [CHAPTER-1.md](CHAPTER-1.md) for the ∗1 dispositions.
 - **Configuration.** [comparator.json](comparator.json) lists 191 theorem targets: the 189 numbered theorems, the detachment control `detach` and the editorial variant `E001_printed`. It also lists six definitions. The permitted axioms are `propext`, `Classical.choice` and `Quot.sound`, and `verify.sh` refuses to run if that list changes.
 - **Axioms.** Lean reports that every theorem target, and the substitution metatheorem `instantiate`, depends on no axioms at all.
 - **Controls.** Two temporary solutions must compile and fail comparison. One changes the conclusion of `detach`. The other restates the last theorem target, currently ∗5·75, as p ⊃ p.
-- **Runs.** On the branch of [PR #13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13), the Comparator workflow passed on the revision that completed ∗5 ([run 50404387551](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50404387551), commit `5c7e97b`). [GitHub Actions](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/workflows/comparator.yml) holds the run for each later revision, and the run on the merge commit should replace this link once the PR is merged.
+- **Runs.** On the branch of [PR #13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13), the Comparator workflow passed on the revision that completed ∗5 ([run 50404387551](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50404387551), commit `5c7e97b`). [GitHub Actions](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/workflows/comparator.yml) holds the run for each later revision. The PR was merged on 20 December 2026 and the [run on the merge commit `18a14c9`](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50578686073) passed.
 - **Metadata.** `python3 scripts/check_ledger.py` reports 189/189 numbered theorem targets, 2 controls and 6 definitions, and checks that no printed citation in `deps_pm` points forward.
 
 ## Fidelity of the proofs
@@ -44,7 +44,7 @@ A comparator pass shows that each derivation proves its challenge statement. It 
 | ∗4 | [CHAPTER-4.md](CHAPTER-4.md) | 42 | 8 | 1 | 7 |
 | ∗5 | [CHAPTER-5.md](CHAPTER-5.md) | 11 | 9 | 5 | 13 |
 
-The ∗2 report judges each local demonstration; see it for the sources it used. The pilot reconstructs the derived rule ∗3·03 and is not classified on this scale. **The ∗3–∗5 classifications compare the Lean references with the printed citation lists only. The page images were not consulted for them.** The 24 different routes in ∗3–∗5 are the first candidates for collation.
+The ∗2 report judges each local demonstration; see it for the sources it used. The pilot reconstructs the derived rule ∗3·03 and is not classified on this scale. **The ∗3–∗5 classifications compare the Lean references with the printed citation lists only. The page images were not consulted for them.** A later AI-assisted [comparison with the 1910 images](SECTION-A-COLLATION.md) covers these 121 routes and leaves the counts above as they were. Independent review is open, starting with the 24 different routes.
 
 ## Source questions
 
@@ -79,6 +79,6 @@ Still open:
 - [ ] Review the ∗1 dispositions ([issue #2](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues/2)).
 - [ ] Resolve the ∗2·8 citation and confirm the scope-dot readings listed above.
 - [ ] Fold the printed Errata into the errata ledger.
-- [ ] Replace branch run links with the run on the merge commit.
+- [x] Add the run on the merge commit ([run 50578686073](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50578686073)).
 
 **AI assistance.** Claude (Claude Code) wrote this report at Jack Richardson's request. The ∗2 proofs and earlier metadata were drafted with ChatGPT under the project owner's direction.
