@@ -36,6 +36,8 @@ def sources(tree):
     contains = lambda a, b: subprocess.run(["git", "-C", str(REPO), "merge-base", "--is-ancestor", b, a]).returncode == 0
     for o in src["overlays"]:
         c = o["commit"]
+        if "external" in o and subprocess.run(["git", "-C", str(REPO), "cat-file", "-e", c + "^{commit}"], capture_output=True).returncode:
+            sys.exit(f"{c[:7]} ({o['what']}) is in no branch that is merged. Fetch it first: git fetch origin {o['external']}")
         if not contains(c, base):
             sys.exit(f"{c[:7]} ({o['what']}) is not built on the base")
         out = git("diff", "--name-status", "--no-renames", "-z", base, c).decode().split("\0")

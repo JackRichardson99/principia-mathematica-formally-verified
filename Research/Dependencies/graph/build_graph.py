@@ -1366,8 +1366,8 @@ KNOWN_DIFFERENCES = {
 # Names that PM print and the list by lines of ∗24 (#218) leaves out. They are propositional and stand there under T1. No class turns on them.
 NAMES_NOT_LISTED = {"24.52": {"Transp"}, "24.54": {"Transp"}, "24.55": {"Transp"}, "24.57": {"Transp", "Exp"}, "24.571": {"Imp"}}
 
-# Names that PM print and "citations_as_printed" of ∗30 (#229) leaves out. The list by lines there has them.
-NAMES_NOT_IN_FULL = {"30.341": {"Comm"}, "30.36": {"Imp"}, "30.37": {"Ass"}}
+# Names that PM print and "citations_as_printed" of an audit leaves out. None now: ∗30 lacked three, at ∗30·341 ·36 ·37, until 30 December 2026.
+NAMES_NOT_IN_FULL = {}
 
 # Where PM name the model in a note below and not at the proposition. "The proofs of the above propositions are similar to that of ∗32·2" (p. 259, page image)
 # stands after ∗32·35, and PM's errata of 1912 have ∗32·3. The index has the note as running text at ∗32·35; the audit's full list has the printed number.

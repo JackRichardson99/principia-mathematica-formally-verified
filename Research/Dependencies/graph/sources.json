@@ -10,7 +10,8 @@
     },
     {
       "commit": "ad5fc30f52b0f3c40cc0beac605fefbc499ed37e",
-      "what": "PR #192 on #188, M2 questions (CC-121 to CC-124, CC-136, CC-137)"
+      "what": "PR #192 on #188, M2 questions (CC-121 to CC-124, CC-136, CC-137)",
+      "external": "refs/pull/192/head"
     },
     {
       "commit": "af09d9c079e39c804a50840a14bc42c939bdb2fd",

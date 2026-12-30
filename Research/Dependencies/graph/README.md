@@ -225,7 +225,7 @@ names the number all the same, the status says that too.
   - A route that leaves out a reference under either keeps its local class and still inherits, in the readings with omissions, what stands behind that reference. ∗20·57 is itself PARTIAL.
 - The printed citations of every audit whose routes have demonstrations of their own (∗14, ∗20 to ∗22, ∗24, ∗30 to ∗36) are compared with the index, number by number (`audited_citations`). It stops at any difference but those in `KNOWN_DIFFERENCES`, each with its reason.
   For ∗24 and ∗30 to ∗36 names such as *Comm* are compared as well. ∗30 has no difference in numbers. ∗31 has five: a definition that the audit names and PM do not (∗31·14 ·16), and the model of a "similar proof" (∗31·15 ·22 ·24). ∗32 has seven, all of the second kind (∗32·15 ·241 ·31 to ·35). ∗33 has 20, all at a "similar proof" or where nothing is printed. ∗34 has five, all at a "similar proof" (∗34·203 ·24 ·26 ·28 ·703). ∗35 has nine, all of that kind (∗35·452 ·453 ·454 ·461 ·462 ·481 ·672 ·86 ·882), and ∗36 none. From ∗33 on the list by lines has a column `printed_here`, which must hold what the page has, numbers and names ("none" where the route follows a model, since the lines there are ours), and nothing is taken from its prose (Codex, review of ∗33, 6.1). The list by lines of ∗24 leaves out a printed *Transp*, *Exp* or *Imp* at five numbers (`NAMES_NOT_LISTED`); these are propositional steps, and no class turns on them.
-  From ∗30 on an audit must also have `citations_as_printed`, which must be what the index has, numbers and names, with PM's own later corrections undone. Until ∗31 it was compared with the other two columns of the audit only. The stronger comparison found that the column of ∗30 leaves out a printed *Comm*, *Imp* and *Ass* at ∗30·341 ·36 ·37 (`NAMES_NOT_IN_FULL`); its list by lines has them.
+  From ∗30 on an audit must also have `citations_as_printed`, which must be what the index has, numbers and names, with PM's own later corrections undone. Until ∗31 it was compared with the other two columns of the audit only. The stronger comparison found that the column of ∗30 leaves out a printed *Comm*, *Imp* and *Ass* at ∗30·341 ·36 ·37 ; the audit has added them since, so `NAMES_NOT_IN_FULL` is empty.
   `citation-crosscheck.csv` is the older comparison, with the hand-made tables of ∗10 to ∗22.
 - Every audit must have the inherited fields that its kind of proof calls for (`check_columns`). Until 29 December 2026 a field was compared only if it was there; Codex found it, and that the notice of p. 223 was entered as p. 222. No figure changed.
 - `Tests/test_dependency_graph.py` has the negative controls.
@@ -235,10 +235,15 @@ names the number all the same, the status says that too.
 Lean 4.35.0 and Python 3.10 or later, from the repository root, with the commits of `sources.json` fetched:
 
 ```sh
+git fetch origin refs/pull/192/head                                      # the one external input, see below
 python3 Research/Dependencies/graph/assemble.py /tmp/graph-tree          # about 5 minutes on 4 cores
 python3 Research/Dependencies/graph/build_graph.py --root /tmp/graph-tree --raw /tmp/graph-tree/raw.txt --check
 python3 -m unittest Tests.test_dependency_graph
 ```
+
+**One external input.** Every commit of `sources.json` but one is in the history of the pull requests that go into `main`. `ad5fc30f`, PR #192, stays out of the merge and is marked `external`. GitHub
+keeps it under `refs/pull/192/head`, also when its branch is deleted, and the workflow fetches it from there. It alone has `Research/M2/TracePerm.lean` and `Research/M3/CaseRuleForms.lean`; the handover
+inventory (`scripts/round_inventory.py`) reads it too. No numbered result, edge or class of the graph comes from these two files: they count among the compiled modules and the 18 axiom reports of `cc-137` only.
 
 `printed-citations.csv` is made by `printed_citations.py` from
 <https://www.gutenberg.org/cache/epub/78050/pg78050-images.html>; the copy used has SHA-256
