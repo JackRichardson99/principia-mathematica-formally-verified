@@ -80,7 +80,7 @@
 
 - **"p ≡ q ≡ r ≡ s"** in ∗33·24 ·241 is "p ≡ q . q ≡ r . r ≡ s", and **"α = β = γ = δ"** in ∗33·272 ·28 ·29 is "α = β . β = γ . γ = δ".
 - **"x, y ∈ CʻR"** is x ∈ CʻR . y ∈ CʻR.
-- **∗22·33 ·34 at descriptions** are ∗20·3 at the class itself (`ROUTES.md` §3).
-- **∗33·103** is taken as an analogue of ∗33·1.
+- **∗22·33 ·34 at descriptions** are ∗20·3 at the class itself. That ∗12·1 may be had for it is shown by ∗20·57 (`ROUTES.md` §3).
+- **∗33·103** has no printed proof. That it goes as ∗33·1 is our conjecture (`ROUTES.md` §2).
 - **∗30·41 at ∗33·47 ·48** is for relations whose values are classes, and is proved for them (`l3041`).
 - **"(1) . (2) . ⊃⊢. Prop"** and the like are ∗1 to ∗5.

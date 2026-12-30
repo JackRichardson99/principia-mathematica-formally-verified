@@ -11,22 +11,24 @@ number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
 ∗33·18,in Lean,x ∈ DʻR .≡. x ∈ ᗡʻR :⊃: x ∈ DʻR .≡. x ∈ DʻR ∪ ᗡʻR,the same with (x) on both sides,T3-06,∗10·11·27,lnI,"ours: the substitution is made under the quantifier, by the propositional calculus"
 ∗33·181,in Lean,"ᗡʻR ⊂ DʻR, and DʻR = ᗡʻR ∪ DʻR","the same of the classes, before and after ∗22·62",T3-07,∗10·11·271,lnE,"ours: the class of ∗33·11 and the like is put for the description, and the inclusion is carried over"
 ∗33·182,in Lean,"DʻR ⊂ ᗡʻR, and ᗡʻR = DʻR ∪ ᗡʻR","the same of the classes, before and after ∗22·62",T3-07,∗10·11·271,lnE,"ours: the class of ∗33·11 and the like is put for the description, and the inclusion is carried over"
+∗33·21,in Lean,"(y,x) : xRy .≡. yR̆x","(x,y) : xRy .≡. yR̆x",T3-03; T3-01,∗11·1 ∗11·11,swapped,"ours: `swapped` puts the quantifiers of a theorem already had in the other order. PM have it at free x and y, and generalize in the order they want, so that nothing is exchanged on paper"
 ∗33·24,first line,x ∈ DʻR .≡. (∃y) . xRy,(∃x) . x ∈ DʻR .≡: (∃x) : (∃y) . xRy,T3-09,∗10·11·281,n10_281,PM
 ∗33·24,third line,y ∈ ᗡʻR .≡. (∃x) . xRy,(∃y) . y ∈ ᗡʻR .≡: (∃y) : (∃x) . xRy,T3-09,∗10·11·281,n10_281,PM
 ∗33·24,sixth line,x ∈ CʻR .≡: (∃y) : xRy .∨. yRx,the same under (∃x) on both sides,T3-09,∗10·11·281,n10_281,PM
-∗33·25,before ∗10·281,x(R ∩̇ S)y .≡. xRy . xSy,x(R ∩̇ S)y .≡ᵧ. xRy . xSy,T3-09,∗10·11,ex281,PM
-∗33·251,"before ∗10·281, as at ∗33·25",x(R ∩̇ S)y .≡. xRy . xSy,the same with ≡ₓ,T3-09,∗10·11,ex281,"PM, in the model"
-∗33·252,"before ∗10·28, as at ∗33·25 before ∗10·281",x(R ∩̇ S)y .∨. y(R ∩̇ S)x :⊃: xRy .∨. yRx : xSy .∨. ySx,the same with ⊃ᵧ,T3-08,∗10·11,ex28,"PM, in the model"
-∗33·26,before ∗10·281,x(R ⊍ S)y .≡: xRy .∨. xSy,x(R ⊍ S)y .≡ᵧ: xRy .∨. xSy,T3-09,∗10·11,ex281,PM
-∗33·261,"before ∗10·281, as at ∗33·26",x(R ⊍ S)y .≡: xRy .∨. xSy,the same with ≡ₓ,T3-09,∗10·11,ex281,"PM, in the model"
-∗33·263,between ∗10·28 and ∗10·27,xRy .⊃ᵧ. xSy :⊃: (∃y) . xRy .⊃. (∃y) . xSy,"the same with (x), before ∗10·27",T3-06,∗10·11,ex28,PM
+∗33·25,before ∗10·281,x(R ∩̇ S)y .≡. xRy . xSy,x(R ∩̇ S)y .≡ᵧ. xRy . xSy,T3-01,∗10·11,ex281,PM
+∗33·251,"before ∗10·281, as at ∗33·25",x(R ∩̇ S)y .≡. xRy . xSy,the same with ≡ₓ,T3-01,∗10·11,ex281,"PM, in the model"
+∗33·251,in Lean,"(x,y) : x(R ∩̇ S)y .≡. xRy . xSy","the same with (y,x)",T3-03; T3-01,∗11·1 ∗11·11,swapped,"ours: `swapped` puts the quantifiers of a theorem already had in the other order. PM have it at free x and y, and generalize in the order they want, so that nothing is exchanged on paper"
+∗33·252,"before ∗10·28, as at ∗33·25 before ∗10·281",x(R ∩̇ S)y .∨. y(R ∩̇ S)x :⊃: xRy .∨. yRx : xSy .∨. ySx,the same with ⊃ᵧ,T3-01,∗10·11,ex28,"PM, in the model"
+∗33·252,in Lean,"(x,y) : x(R ∩̇ S)y .≡. xRy . xSy","the same with (y,x), for ""y(R ∩̇ S)x""",T3-03; T3-01,∗11·1 ∗11·11,swapped,"ours: `swapped` puts the quantifiers of a theorem already had in the other order. PM have it at free x and y, and generalize in the order they want, so that nothing is exchanged on paper"
+∗33·26,before ∗10·281,x(R ⊍ S)y .≡: xRy .∨. xSy,x(R ⊍ S)y .≡ᵧ: xRy .∨. xSy,T3-01,∗10·11,ex281,PM
+∗33·261,"before ∗10·281, as at ∗33·26",x(R ⊍ S)y .≡: xRy .∨. xSy,the same with ≡ₓ,T3-01,∗10·11,ex281,"PM, in the model"
+∗33·261,in Lean,"(x,y) : x(R ⊍ S)y .≡: xRy .∨. xSy","the same with (y,x)",T3-03; T3-01,∗11·1 ∗11·11,swapped,"ours: `swapped` puts the quantifiers of a theorem already had in the other order. PM have it at free x and y, and generalize in the order they want, so that nothing is exchanged on paper"
+∗33·263,between ∗10·28 and ∗10·27,xRy .⊃ᵧ. xSy :⊃: (∃y) . xRy .⊃. (∃y) . xSy,"the same with (x), before ∗10·27",T3-01,∗10·11,ex28,PM
 ∗33·263,third line,(x) : (∃y) . xRy .⊃. (∃y) . xSy,(x) : x ∈ DʻR .⊃. x ∈ DʻS,T3-06,∗10·11·27,lnI,PM
-∗33·264,"between ∗10·28 and ∗10·27, as at ∗33·263",xRy .⊃ₓ. xSy :⊃: (∃x) . xRy .⊃. (∃x) . xSy,"the same with (y), before ∗10·27",T3-06,∗10·11,ex28,"PM, in the model"
+∗33·264,"between ∗10·28 and ∗10·27, as at ∗33·263",xRy .⊃ₓ. xSy :⊃: (∃x) . xRy .⊃. (∃x) . xSy,"the same with (y), before ∗10·27",T3-01,∗10·11,ex28,"PM, in the model"
 ∗33·264,"third line, as at ∗33·263",(y) : (∃x) . xRy .⊃. (∃x) . xSy,(y) : y ∈ ᗡʻR .⊃. y ∈ ᗡʻS,T3-06,∗10·11·27,lnI,"PM, in the model"
 ∗33·265,in Lean,"the inclusions of ∗33·263 ·264, and what ∗22·72 gives of the classes","the same of the classes, and of the descriptions",T3-06,∗10·11·27,lnI,"ours: the class of ∗33·11 and the like is put for the description, and the inclusion is carried over"
 ∗33·28,first line,(y) . xV̇y .⊃. (∃y) . xV̇y,(x) : (y) . xV̇y :⊃: (x) : (∃y) . xV̇y,T3-06,∗10·11·27,ex25,PM
-∗33·28,"first line, second half","(x,y) . xV̇y",yV̇x,T3-03,∗11·1,swapped,PM
-∗33·28,"first line, second half",yV̇x,"(x,y) . yV̇x",T3-01,∗11·11,swapped,PM
 ∗33·28,second line,x ∈ DʻV̇ .≡. (∃y) . xV̇y : x ∈ ᗡʻV̇ .≡. (∃y) . yV̇x,"(x) . x ∈ DʻV̇ :≡: (x) : (∃y) . xV̇y, and the like for ᗡ",T3-07,∗10·11·271,mkF,PM
 ∗33·3,"first line, within ∃! R⃖ʻx",y ∈ R⃖ʻx .≡. xRy,(∃y) . y ∈ R⃖ʻx .≡. (∃y) . xRy,T3-09,∗10·11·281,fexR,PM
 ∗33·3,first line,x ∈ α .⊃. ∃! R⃖ʻx :≡: x ∈ α .⊃. (∃y) . xRy,the same with ⊃ₓ on both sides,T3-07,∗10·11·271,lnE,PM
@@ -46,6 +48,7 @@ number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
 ∗33·42,before ∗20·15,∃! (R⃗ʻx ∪ R⃖ʻx) .≡: ∃! R⃗ʻx .∨. ∃! R⃖ʻx,the same with ≡ₓ,T3-01,∗10·11,fexU,PM
 ∗33·431,first line,(y) . E! Rʻy,E! Rʻy,T3-03,∗10·1,QTrace.inst,PM
 ∗33·431,in Lean,y ∈ ᗡʻR .⊃: y ∈ β .⊃. y ∈ ᗡʻR,(y) . y ∈ ᗡʻR .⊃: y ∈ β .⊃ᵧ. y ∈ ᗡʻR,T3-06,∗10·11·27,lnI,ours: y is generalized before Simp and not after
+∗33·44,in Lean,(y) : y ∈ ᗡʻR .≡. y ∈ DʻR̆,"the same at a name y, and then under (∃y) in ""[R̆ʻx] . R̆ʻx ∈ ᗡʻR""",T3-03; T3-09,∗10·1 ∗10·11·281,ex_iff,"ours: the second transfer is made inside the description, where PM have R̆ʻx for the variable"
 ∗33·45,third line,(∃c) : xSy .≡ₓ. x = c : b = c :≡: xSy .≡ₓ. x = b,"the same with the first factor, under (∃b)",T3-09,∗10·11·281,ex_iff,PM
 ∗33·45,fourth line,xRy .≡ₓ. x = b : xSy .≡ₓ. x = b :⊃: xRy .≡ₓ. xSy,(∃b) : xRy .≡ₓ. x = b : xSy .≡ₓ. x = b :⊃: xRy .≡ₓ. xSy,T3-04,∗10·11·23,exE,PM
 ∗33·45,"fifth line, Hp",y ∈ ᗡʻR ∪ ᗡʻS .⊃ᵧ. Rʻy = Sʻy,y ∈ ᗡʻR ∪ ᗡʻS .⊃. Rʻy = Sʻy,T3-03,∗10·1,QTrace.inst,PM
@@ -56,6 +59,10 @@ number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
 ∗33·46,"fifth line, as at ∗33·45",yR̆x .≡ᵧ. yS̆x,yR̆x .≡. yS̆x,T3-03,∗10·1,QTrace.inst,"PM, in the model"
 ∗33·47,"second line, Hp",y ∈ ᗡʻR ∪ ᗡʻS .⊃ᵧ. R⃗ʻy = S⃗ʻy,y ∈ ᗡʻR ∪ ᗡʻS .⊃. R⃗ʻy = S⃗ʻy,T3-03,∗10·1,QTrace.inst,PM
 ∗33·47,second line,Hp .⊃. R⃗ʻy = S⃗ʻy,Hp .⊃. (y) . R⃗ʻy = S⃗ʻy,T3-02,∗10·11·21,genC,PM
+∗33·47,"in Lean, for ∗13·172",z ∈ R⃗ʻy .≡. z ∈ Λ : z ∈ S⃗ʻy .≡. z ∈ Λ :⊃: z ∈ R⃗ʻy .≡. z ∈ S⃗ʻy,the same with (z) on both sides of the ⊃,T3-06,∗10·11·27,lines_two,"ours: the equations with Λ are joined under the quantifier (`l47`, by `eqK` and `eq43`), where PM have ∗13·172"
+∗33·47,"in Lean, from the equation","the cited identity, as an equivalence for every member",the same at a name,T3-03,∗10·1,QTrace.inst,ours: `Is.eq33` turns the identity into (z) : z ∈ (ια)(uα) .≡. ψz
 ∗33·48,"second line, Hp, as at ∗33·47",x ∈ DʻR ∪ DʻS .⊃ₓ. R⃖ʻx = S⃖ʻx,x ∈ DʻR ∪ DʻS .⊃. R⃖ʻx = S⃖ʻx,T3-03,∗10·1,QTrace.inst,"PM, in the model"
 ∗33·48,"second line, as at ∗33·47",Hp .⊃. R⃖ʻx = S⃖ʻx,Hp .⊃. (x) . R⃖ʻx = S⃖ʻx,T3-02,∗10·11·21,genC,"PM, in the model"
+∗33·48,"in Lean, for ∗13·172",z ∈ R⃖ʻx .≡. z ∈ Λ : z ∈ S⃖ʻx .≡. z ∈ Λ :⊃: z ∈ R⃖ʻx .≡. z ∈ S⃖ʻx,the same with (z) on both sides of the ⊃,T3-06,∗10·11·27,lines_two,"ours: the equations with Λ are joined under the quantifier (`l47`, by `eqK` and `eq43`), where PM have ∗13·172"
+∗33·48,"in Lean, from the equation","the cited identity, as an equivalence for every member",the same at a name,T3-03,∗10·1,QTrace.inst,ours: `Is.eq33` turns the identity into (z) : z ∈ (ια)(uα) .≡. ψz
 ∗33·5,second line,xFR .≡: (∃y) : xRy .∨. yRx,xFR .≡ₓ: (∃y) : xRy .∨. yRx,T3-01,∗10·11,gen0,PM

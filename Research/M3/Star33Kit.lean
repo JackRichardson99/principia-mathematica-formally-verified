@@ -5,7 +5,8 @@ Experimental, AI-drafted, pending review by Codex. No existing file is changed.
 
 D‘R, ᗡ‘R, C‘R, R⃗‘y and R⃖‘x are descriptions (ια)(uα), and each is shown to be a class q. `Is Ax u q` says so, and §1 gives for it what PM quote at such
 a description: ∗20·33, ∗20·43, ∗22·34 (·33), ∗24·14, ∗24·51. The step from q to the description is ∗20·57 each time, taken only inside these lemmas; but
-`cup34` and `cap33` have none, being ∗20·3 at the class ẑ{z ∈ (ια)(uα) .∨. z ∈ (ια)(wα)} (or with ".") itself.
+`cup34` and `cap33` are ∗20·3 at the class ẑ{z ∈ (ια)(uα) .∨. z ∈ (ια)(wα)} (or with ".") itself. That ∗12·1 may be had for this
+class (`redCup`, `redCap`) is shown by `mem`, and so by ∗20·57.
 
   `xIn a u`     x ∈ (ια)(uα) as a function of x, the scope being the smallest (`Star32`)
   `cupX`, `capX`   (ια)(uα) ∪ (ια)(wα), (ια)(uα) ∩ (ια)(wα), by ∗22·03 ·02

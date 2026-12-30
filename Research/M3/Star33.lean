@@ -193,7 +193,7 @@ theorem dIs : Is Ax (dV W R) (W.K R) where
   ty := ty_dV W R
   red := k1.red R
   is := by_iff Ea.cc (iff_mp' Ea.cc (d11 W R) (g20_59 (Lid Ax) (ty_dV W R) (W.K R).ty (k1.red R).red)) (g30_3 (Lid Ax) (ty_dV W R) (W.K R).ty (k1.red R).red)
-/-- **∗33·123**: αDR .≡. α = D‘R [∗30·4 . ∗33·12]; uncited: the scope of α, by ∗12·11, if α is any class. -/
+/-- **∗33·123**: αDR .≡. α = D‘R [∗30·4 . ∗33·12]; uncited: the scope of α, by ∗12·1, if α is any class. -/
 theorem d123 [a' : RdC Ax α] : Pr G Ax (isD W α R ≡ᶠ DoD W R (visV id (A1 a) α.f)) := by
   refine iff_comm' Ea.cc (.mp (d12 W R) (g30_4 (Lid Ax) (ty_dV W R) α.ty a'.red (ok_isD W α R) fun g hg => ?_))
   rw [open_dV]
@@ -625,7 +625,7 @@ theorem p33_28 : Pr G Ax (IotaEq id (A1 a) (uD Ax (𝐕 : Rl G a a)) (uI Ax (�
   let V : Rl G a a := 𝐕; let K : Kls G (A1 a) := 𝐕
   have i := (iD (Ax := Ax) V).tyx; have j := (iI (Ax := Ax) V).tyx; have m := (iC (Ax := Ax) V).tyx
   have v1 : Fa G Ax (A2 a a) ∊V := ⟨tyM V, p25_104⟩ -- ∗25·104
-  have v2 : Fa G Ax (A2 a a) V.cv := swapped v1
+  have v2 : Fa G Ax (A2 a a) V.cv := swapped v1 -- uncited: an exchange, ∗11·2
   have l1 : Fa G Ax (A1 a) (.ex a ∊V) := ex25 Ea.rich (tyM V) v1.2 -- ∗10·25
   have l2 : Fa G Ax (A1 a) (.ex a V.cv) := ex25 Ea.rich V.cnv.ty v2.2
   have l3 : Fa G Ax (A1 a) (xIn a (uD Ax V)) := mkF (fc l1 (fc (f13 V) f0)) i (by tauto5) -- ∗33·13
@@ -1001,7 +1001,7 @@ class DF11 (G : RCtx) (Ax : RF → Prop) (a : RTy) [PrA (A2 a a)] [Cal G Ax (A2 
   red : RedAt G Ax (A2 a (cl (A2 a a))) (EF G Ax a).f
 variable [w : DF11 G Ax a] [C : Conv11 G Ax a a] (R : Rl G a a) [r : RdC Ax R]
 omit C in
-/-- **∗33·103** [∗21·3 . (∗33·04)]: xFR .≡: (∃y) : xRy .∨. yRx; uncited: the scope of R, by ∗12·11. -/
+/-- **∗33·103**: xFR .≡: (∃y) : xRy .∨. yRx. PM print neither proof nor reference; ∗21·3 with (∗33·04), as at ∗33·1, and ∗12·11 for the scope of R, are our reconstruction. -/
 theorem p33_103 {x : Nat} (hx : G x = some a) : Pr G Ax (xF Ax x R ≡ᶠ .ex a (R.xat x ⋎ R.yat x)) := by
   have pa := P0.pa.1
   have k1 := g21_3r (Ax := Ax) (EF G Ax a).ty w.red R.ty hx
