@@ -1,7 +1,7 @@
 import Research.M3.Star37De
 /-
 ∗37, plural descriptive functions (pp. 293–310): E!!R‘‘β, for terms and for classes. ∗37·104, ·35, ·353, ·45 and ·6 to ·69.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. What Codex reviewed, and what it did not: `handover/star37/ROUTES.md` §9. No existing file is changed.
 
 `φ` is "y ∈ β" and `r` is "xRy", as functions; `K`, `L` say of what kind x and y are (`Star37Kd`). β may be given in any way: `Cla` asks only that "y ∈ β" is a function of y
 that does not depend on how y is given, `Rel` the same of "xRy". `R‘‘β` is `im t φ r`, x̂{(∃y) . y ∈ β . xRy}: ∗37·01. The propositions as printed, for letters, are at the end of each section.
@@ -228,7 +228,7 @@ theorem k37_69 (hφ : Cla G Ax L φ) (hr : Rela G Ax K L r) (hq : Rela G Ax K L 
   exact im_iffC hφ.ty hr.ty hq.ty hx oH fun y hy => by -- (2) . ∗10·11·21·281
     have o := qrat_ok hy hφ.ty
     exact by5 F0.cc [all_at (Ax := Ax) hφ.ty tD hy, k14_21d (Ax := Ax) K hr.ty hq.ty hy, k30_4 (Ax := Ax) K hr.ty hx hy, k14_142 (Ax := Ax) K hr.ty hq.ty hx hy, k30_4 (Ax := Ax) K hq.ty hx hy]
-/-- **∗37·45**: (y) . E!R‘y .⊃: ∃!R‘‘β .≡. ∃!β. -/
+/-- **∗37·45**: (y) . E!R‘y .⊃: ∃!R‘‘β .≡. ∃!β. For arguments that may be classes, and as an auxiliary to ·47 and ·73. This is a direct proof by the witnesses and not PM's; theirs, by ∗33·431 and ∗37·43, is followed in `p37_45`. -/
 theorem k37_45 (hφ : Cla G Ax L φ) (hr : Rela G Ax K L r) : Pr G Ax (.all t (EV K r) ⊃ᶠ (.ex s (isM K (im t φ r)) ≡ᶠ .ex t φ)) := by
   have tI := im_cla hφ hr; have tm' := ty_isM K tI.ty
   have oH : OK G (.all t (EV K r)) := ⟨Prd.pr, ty_EV hr.ty K⟩; have o1 : OK G (.ex s (isM K (im t φ r))) := ⟨Prd.pr, tm'⟩; have o2 : OK G (.ex t φ) := ⟨Prd.pr, hφ.ty⟩

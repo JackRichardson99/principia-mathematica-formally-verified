@@ -1,16 +1,16 @@
 # ∗37, plural descriptive functions: results and routes
 
-30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified,** and Codex has not seen it.
+30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.** Codex reviewed commit 4304d724 on 30 December 2026; §9 has what it looked at, what it did not, and what was corrected.
 Written on `claude/project-thread-z134r9` (PR #243, commit 3a49ed6), which has ∗36. The commits and PRs named below are those that the work was done with, and say nothing of where it has been merged since.
 The project's coordinator started ∗37 on 30 December under the authority that Jack delegated. Jack has not approved ∗37 in their own words. ∗38 is not begun.
 
 ## 1. Results
 
-- **∗37 is complete: 6 definitions and 132 propositions, all proved as printed.** PM print lines at 50, references only at 65, and "Proof as in" or "Similar proof" at 17. None is without a reference.
+- **∗37 is complete: 6 definitions and 132 propositions, all proved as printed.** Of the definitions, four define a form of expression and two, ·03 and ·371, only say how a sign is to be read. PM print lines at 50, references only at 65, and "Proof as in" or "Similar proof" at 17. None is without a reference.
 - **Provisional local classes: 35 EXACT, 28 EXACT-ANALOGUE, 69 PARTIAL,** and none of the others.
 - **Of the 35 EXACT, 24 inherit PARTIAL and 2 UNRESOLVED;** of the 28 EXACT-ANALOGUE, 24 and 1. Quote the classes only with that (§4).
-- **Ten classes rest on readings that Codex has not reviewed.** Two (·8 ·81) rest on the notice of p. 272, and eight (·702 ·703 ·706 ·707 ·708 ·709 ·712 ·713) on a sentence of p. 308. Without both there would be 34 EXACT, 19 EXACT-ANALOGUE and 79 PARTIAL (§3).
-- **All 132 follow from ∗12·1 and ∗12·11. The 66 that are about terms, and not about classes of classes or relations of classes, follow from comprehension by order too,** if all terms are of one type. The other 66 were not examined for that (§5).
+- **Ten classes rest on two readings that Codex accepts,** case by case, and that the coordinator adopted provisionally; Jack has not in their own words. Two (·8 ·81) rest on the notice of p. 272, and eight (·702 ·703 ·706 ·707 ·708 ·709 ·712 ·713) on a sentence of p. 308. Without both there would be 34 EXACT, 19 EXACT-ANALOGUE and 79 PARTIAL (§3).
+- **All 132 follow from ∗12·1 and ∗12·11. 66 of them were proved from comprehension by order too,** without reducibility, if all terms are of one type and the letters concerned have predicative functions. The other 66 were not examined for that (§5, with the numbers of both).
 - **No new primitive** was needed.
 
 | Question | File |
@@ -24,7 +24,7 @@ The project's coordinator started ∗37 on 30 December under the authority that 
 |---|---|
 | `SPECIFICATION.md` | pages, definitions, scopes, types, premisses, readings that are ours |
 | `CONCORDANCE.csv` | the lines of each proof beside the printed references, with what is added |
-| `TACIT-STEPS.csv` | 104 uncited quantifier steps that the standard allows |
+| `TACIT-STEPS.csv` | uncited quantifier steps that the standard allows: 108 in PM's argument, and 6 that only our Lean makes |
 | `T4-STEPS.csv` | 30 references left out under a notice of PM: 24 by p. 221, 4 by p. 257, 2 by p. 272 |
 | `P272-ENDINGS.csv` | the two endings for which p. 272 is used, and one where it is not |
 | `P308-CITATIONS.csv` | the ten routes that need the sentence of p. 308, with the class without it |
@@ -40,7 +40,10 @@ In `Research/M3`: `Star37Kit` and `Star37`, `Star37Prod`, `Star37Lim`, `Star37Su
 As for ∗36. Each proof begins from ∗37's own printed evidence, and each analogy is one that PM direct, with its model named in `LOCAL-FIDELITY.csv`.
 Where PM print only "Similar proof", with no number (·201 ·211 ·221 ·301 ·311 ·401 ·502 ·52), the model is the nearest demonstration before it. That is our reading of the page.
 
-**Terms of two kinds.** R“β is used with terms and, from ·24 on, also with classes for terms: R_∈“κ, R⃗“β, P“Q_∈ʻα. So the general propositions, such as ∗37·6, are proved once for both kinds (`Kd`, in `Star37Kd`), and no proposition is assumed for the second kind.
+**Terms of two kinds.** R“β is used with terms and, from ·24 on, also with classes for terms: R_∈“κ, R⃗“β, P“Q_∈ʻα. So the general propositions, such as ∗37·6, are proved once for both kinds (`Kd`, in `Star37Kd`), and no proposition is assumed for the second kind. It works for the types to which these proofs apply it, and is no general principle of typical ambiguity.
+
+**Where Lean and the printed lines differ in form.** ∗37·61 and ·63 have one proof in Lean, `k37_63a`, and ·6 and ·65 have theirs by `k37_6` and `k37_65`. These use what PM cite, and have no theorem of its own for each printed line; where they generalize at another place than PM do, `TACIT-STEPS.csv` says so at ·6, ·61 and ·63.
+**∗37·45 is proved twice.** `p37_45` follows PM, by ∗33·431 and ∗37·43. `k37_45`, for arguments that may be classes, is a direct proof by the witnesses. It serves only as the ∗37·45 that ·47 and ·73 quote, and is not PM's demonstration carried to a higher type.
 
 ## 3. Local classes
 
@@ -100,7 +103,7 @@ A route can stand in more than one row. `LOCAL-FIDELITY.csv` says where each is 
 
 PM do cite several of these at other places of ∗37: ∗14·131 at ·353 and ·68, ∗11·2 at ·61 and ·63, ∗32·23 at ·302, ∗37·11 at ·351. So their omission is no rule of theirs.
 
-### The sentence of p. 308: awaiting Codex
+### The sentence of p. 308: accepted by Codex, provisional
 
 Before ∗37·7: "It will be observed that the hypothesis E!! R⃗“β or E!! R⃖“β is always verified, in virtue of ∗32·12·121. Hence the following applications of ∗37·6 ff.:"
 
@@ -113,7 +116,7 @@ Before ∗37·7: "It will be observed that the hypothesis E!! R⃗“β or E!! R
 
 **Against it:** PM print the reference all the same at ·7 ·701 ·704 ·705 ·79 ·791, and at ·73 too, which applies ∗37·45 and not ∗37·6 ff. So one could say that at the other ten it is missing. That would leave 35 EXACT, 20 EXACT-ANALOGUE and 77 PARTIAL.
 
-### The notice of p. 272: two uses, awaiting Codex
+### The notice of p. 272: two uses, accepted by Codex, provisional
 
 | Route | The ending | With the notice | Without it |
 |---|---|---|---|
@@ -144,7 +147,7 @@ Nothing of this has been adopted.
 ### Readings on which a class depends
 
 - **∗37·231: "a Greek letter always stands for an expression of the form ẑ(φ!z)"** (p. 299). The printed lines are read by it. The route is PARTIAL for another reason.
-- **∗37·355: the scope of Qʻz in "RʻSʻz = P“Qʻz"** is the whole equation, as PM's rule for descriptions has it, and so it is proved. If one took the scope to be the inside of P“, the hypothesis could hold where Qʻz does not exist, both sides being then Λ, and the conclusion would not follow. That last remark is an argument on paper and was not checked in Lean.
+- **∗37·355: the scope of Qʻz in "RʻSʻz = P“Qʻz"** is the whole equation, as PM's rule for descriptions has it, and so it is proved. If one took the scope to be the inside of P“, the hypothesis could hold where Qʻz does not exist, both sides being then Λ, and the conclusion would not follow. That last remark is an argument on paper and was not checked in Lean. Codex agrees with it, and gives a case: one z in γ; Sʻz exists, Rʻ(Sʻz) = Λ, Qʻz does not exist, P is empty. Then R“S“γ has Λ for a member and P“ʻQ“γ has none.
 - **∗37·46, ∗37·772 ·773: ∗22·33 and ∗24·63 at a class that has a description in it and is none.** So it was accepted for ∗33 to ∗36.
 - **∗37·41: ∗36·11 is discharged by the definition (∗36·01),** as at ∗36·13. PM cite it.
 - **∗37·36 ·37 ·39: R² is R | R** by (∗34·02), a definition, which is not cited there (T2).
@@ -194,23 +197,26 @@ The figures are worked out with `build_graph.py` of the branch `claude/graph-sta
 | What is enough | Routes |
 |---|---|
 | ∗12·1 and ∗12·11 | all 132, for letters given by typed functions of any order, over predicative types and in a well-formed context with no end of letters of every type (`star37_red1` to `star37_red4`, `star37_redK1` to `star37_redK4`, `star37_red106`) |
-| comprehension by order, with no reducibility, all terms being of one type, the letters that need one having predicative functions | the 66 about terms (`star37_order1` to `star37_order4`, `star37_order106`) |
+| comprehension by order, with no reducibility, all terms being of one type, the letters named in `DERIVABILITY.csv` having predicative functions | the 66 of `star37_order1` to `star37_order4` and `star37_order106`: ·1 ·105 ·106 ·13 ·15 ·16 ·17 ·171 ·18 ·181 ·2 ·201 ·202 ·21 ·211 ·212 ·22 ·221 ·222 ·25 ·26 ·261 ·262 ·263 ·264 ·265 ·27 ·271 ·28 ·29 ·3 ·301 ·302 ·32 ·321 ·322 ·323 ·33 ·36 ·38 ·39 ·4 ·401 ·402 ·41 ·411 ·412 ·413 ·42 ·421 ·43 ·431 ·44 ·441 ·45 ·451 ·46 ·461 ·462 ·501 ·502 ·51 ·52 ·8 ·81 ·82 |
+| the same: **not examined** | the 66 of `star37_redK1` to `star37_redK4`: ·101 ·102 ·103 ·104 ·11 ·111 ·12 ·131 ·14 ·23 ·231 ·24 ·31 ·311 ·34 ·341 ·35 ·351 ·352 ·353 ·354 ·355 ·37 ·47 ·5 ·6 ·601 ·61 ·62 ·63 ·64 ·65 ·66 ·67 ·68 ·69 ·7 ·701 ·702 ·703 ·704 ·705 ·706 ·707 ·708 ·709 ·71 ·711 ·712 ·713 ·72 ·721 ·73 ·731 ·74 ·75 ·76 ·761 ·77 ·771 ·772 ·773 ·78 ·781 ·79 ·791 |
 
-- **R“β exists by comprehension by order** if y is of no higher order than x and R has a predicative function (`img11_order`). ∗12·1 gives it with no condition (`img11_red`).
+- **R“β exists by comprehension by order** if y is of no higher order than x and R has a predicative function (`img11_order`). ∗12·1 gives it whatever those orders are (`img11_red`).
+- **At ∗37·106 R needs a predicative function too,** for ∗13·101 at its section (`star37_order106`). At ·105 ·171 ·181 ·4 no letter does.
+- **The second 66 are not "those about classes".** Many, such as ·35 ·353 ·6 ·61 ·63, hold of ordinary terms as well; they were proved for both kinds at once, from ∗12·1 and ∗12·11. Nothing here shows that they need reducibility, or that they fail without it.
 - **One type for all terms is a convenience,** to have one condition for the 66. What is needed for terms of different types was not worked out.
-- **Not examined:** whether comprehension by order gives any of the 66 that are about classes; and which propositions have instances that need ∗12·11.
+- **Not examined:** whether comprehension by order gives any of the second 66; and which propositions have instances that need ∗12·11.
 
-## 6. Open questions, for Codex and Jack
+## 6. Open questions, for Jack
 
-1. **The sentence of p. 308:** is it a citation of ∗32·12·121 for the ten routes that do not print it (§3)? Eight classes turn on it.
-2. **The two endings under p. 272,** ·8 and ·81.
-3. **∗37·355:** is the scope rightly read?
-4. **P. 257:** the first extension would free five routes here. Kept narrow.
-5. **An independent reader for pp. 293–310.** Two Claudes have read them, on images of one copy. The second found no difference in statements, printed references or lines, and wrong page numbers at ·12 and ·352 and three slips in notes, now corrected; no class was touched.
+1. **Whether to adopt what is provisional here:** the sentence of p. 308 as a citation (eight classes), and the two endings under p. 272. Codex accepts both.
+2. **P. 257:** the first extension would free five routes here. Kept narrow; Codex sees no reason here to widen it.
+3. **An independent reader for pp. 293–310.** Two Claudes have read them, on images of one copy. The second found no difference in statements, printed references or lines, and wrong page numbers at ·12 and ·352 and three slips in notes, now corrected; no class was touched. Codex had the transcription only.
 
 ## 7. Not shown
 
 - Whether strict comprehension gives any of ∗37.
+- That reducibility is needed for any proposition of ∗37.
+- The case against the narrow scope at ·355, in Lean.
 - What PM say in the summary only, on pp. 293–296, about the use of plural descriptive functions.
 - Everything carried forward from below: the calculi of `Research/M3` are experimental reconstructions of PM's, and ∗1 to ∗13 are not classed.
 
@@ -218,7 +224,7 @@ The figures are worked out with `build_graph.py` of the branch `claude/graph-sta
 
 513 theorems. Axioms: 45 none, 97 `propext` and `Quot.sound`, 371 `propext`, `Classical.choice` and `Quot.sound`. No `sorry`, `admit` or new axiom, and no earlier Lean file is changed.
 `check_cc012.py`, `check_handover_names.py` and the check of hashes in the workflow cover this directory too. No check was removed or relaxed.
-**The dependency graph was built in full with ∗37 added,** in a copy, from its programs on `claude/graph-star37` (commit c312b1e): the checks of columns, inherited classes, copies, sources, citations, steps, notices, axioms and running text find nothing at ∗37, after these entries that are for the graph's thread to make or to refuse:
+**The dependency graph was built in full with ∗37 added,** as it was at commit 4304d724, before the corrections of §9, in a copy, from its programs on `claude/graph-star37` (commit c312b1e): the checks of columns, inherited classes, copies, sources, citations, steps, notices, axioms and running text find nothing at ∗37, after these entries that are for the graph's thread to make or to refuse:
 
 - eight models for the "Similar proof" of §2;
 - the ten citations of p. 308, which stand in running text before ∗37·7 and not at the number;
@@ -226,3 +232,22 @@ The figures are worked out with `build_graph.py` of the branch `claude/graph-sta
 - the text on p. 305 before ∗37·6, which names ∗37·05 and ∗37·7 and is no part of the proof of ∗37·52.
 
 By that copy 185 of the 322 routes that are EXACT through ∗37 inherit PARTIAL by what PM cite, and 214 with the references that PM announce they leave out. The figures of record are those of the graph's own branch.
+
+## 9. After Codex's review
+
+Codex reviewed commit 4304d724 on 30 December 2026, and advised to correct first and then to merge as provisional work. That is Codex's opinion. That the readings stand is the coordinator's provisional decision, under the authority Jack delegated, and not adopted by Jack in their own words. No statement and no class changed.
+
+**What the review covers.** Codex compared all 132 statements, and looked one by one at the routes classed EXACT and EXACT-ANALOGUE. It did not read every line of the Lean proofs, and took the 69 PARTIAL routes by groups. It had the Gutenberg transcription and no images of the pages, so that it cannot say which faults are the transcription's alone. It ran no Lean and none of the checks, and saw neither the graph with ∗37 nor the results of CI. The corrections below have not been seen by it.
+
+| Point | What was done |
+|---|---|
+| ∗37·111: the Lean proof took a name for R“β by ∗12·1 and made the witness, and did not use ∗37·11 and ∗14·21, which PM cite | proved anew: `k37_111` takes the equation of `k37_11` and gets the existence from it by ∗14·21 (`k14_21`). So the class stays EXACT-ANALOGUE, and inherits PARTIAL as before |
+| ∗37·106: "no letter is concerned" | wrong: R needs a predicative function (§5). ·105 ·171 ·181 ·4, where the same is said, were compared with the Lean theorems and are right |
+| ∗37·106: xRy in a step | yRx |
+| ∗37·13: the last step | T3-02. T3-06 stands for the second and third lines, with their own endpoints |
+| ∗37·65: the last step | T3-03, the case of x. T3-06 stands at line (1), where E! Rʻy lies below y ∈ β |
+| ∗37·6 ·61 ·63: PM's steps and Lean's not kept apart | separate rows; the first line of ·6 is no step by itself. The endpoints at ·353 ·501 ·502 are made plain too |
+| The two groups of 66 were called terms and classes | told by what was proved, with the numbers (§5) |
+| The status of `Kd`, of the shared proofs and of `k37_45` | §2 |
+
+**Accepted:** the class of every other route, the eight models for "Similar proof", the eight classes on p. 308 (·702 ·703 ·706 ·707 ·708 ·709 ·712 ·713), the endings of ·8 and ·81, and the scope at ·355.

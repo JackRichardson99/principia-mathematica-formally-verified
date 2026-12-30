@@ -1,7 +1,7 @@
 import Research.M3.Star37G
 /-
 ∗37 · R_∈: ·12 to ·14, ·34, ·351 to ·355, ·47, ·5 in general form (pp. 297–305).
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. What Codex reviewed, and what it did not: `handover/star37/ROUTES.md` §9. No existing file is changed.
 -/
 namespace M3
 open M2 M2.SectionB M2.SectionB.RouteA M2.SectionB.Typed M2.SectionB.TermSpec

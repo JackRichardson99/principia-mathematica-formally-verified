@@ -1,7 +1,7 @@
 import Research.M3.Star37J
 /-
 ∗37 · R⃗‘‘β and R⃖‘‘α, ∗37·7 to ·791; and ∗37·31·311, where R⃗ stands beside R_∈.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. What Codex reviewed, and what it did not: `handover/star37/ROUTES.md` §9. No existing file is changed.
 
 R⃗ is `sect R.hat` and R⃖ is `sect R.cnv` (∗32·01·02), so what is needed is proved once of `sect P`, for any P. The hypothesis "E!!R⃗‘‘β", which PM leave out from ∗37·7 on
 because it "is always verified, in virtue of ∗32·12·121" (p. 308), is discharged by `EE_of`: ∗32·12 (or ·121) . ∗2·02 . ∗10·11, and (∗37·05).

@@ -1,7 +1,7 @@
 import Research.M3.Star36
 /-
 ∗37 · Tools: R‘‘β, the class of the terms that have the relation R to members of β.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. What Codex reviewed, and what it did not: `handover/star37/ROUTES.md` §9. No existing file is changed.
 
   `imgK p r`   x̂{(∃y) . py . r(x,y)}        `R “ β`   R‘‘β, **∗37·01**: x̂{(∃y) . y ∈ β . xRy}
   `Im b p r x` (∃y) . py . r(x,y), x being a name

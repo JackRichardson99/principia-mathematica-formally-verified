@@ -2,7 +2,7 @@ import Research.M3.Star37F
 import Research.M3.Star37Lim
 /-
 ∗37 · R_∈, and ·35, ·353 with "(γ)" (pp. 296–305).
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. What Codex reviewed, and what it did not: `handover/star37/ROUTES.md` §9. No existing file is changed.
 
   `reF a b r`  α = R‘‘β as a function of α and β, "xRy" being r: **∗37·02**       `rE a b r`  α R_∈ β, by ∗21·08·081
   R‘‘‘κ is R_∈‘‘κ, **∗37·04**: `im (cl (A1 b)) (isM (.cs b) κ.f) (rE a b r)`. (R̆)_∈ is `reF b a ∊R.cnv`, and **∗37·03** gives the reading of "R̆_∈" without brackets.
@@ -77,10 +77,6 @@ theorem V_re (hr : TY G (pushN (A2 a b) rnil) r) (hg : G g = some (cl (A1 a))) (
   have o1 := ok_eq1 (G := G) (.tm a) (q_lett (as := A1 a) hg) c.ty
   have k1 := V_I (Ax := Ax) (.cs a) R.ty hg hy o1 fun x hx => by exact by5 F0.cc [k37_101 (Ax := Ax) hr hx hy, eqR1 (Ax := Ax) hg hx c.ty]
   exact by5 F0.cc [k1, V_mem (Ax := Ax) (.cs a) R.ty hg hy, k37_101 (Ax := Ax) hr hg hy]
-/-- **∗37·111**: E!R_∈‘β [∗37·11 . ∗14·21]. -/
-theorem k37_111 (hr : TY G (pushN (A2 a b) rnil) r) (hy : G y = some (cl (A1 b))) : Pr G Ax (rat y (EV (.cs a) (rE a b r))) := by
-  have c := im_cla (Ax := Ax) (K := .tm a) (nmC hy) (relT hr); have R := rER (Ax := Ax) hr
-  exact has_name (.tm a) c.ty (qrat_ok hy (ty_EV R.ty _)) fun g hg => by exact by5 F0.cc [V_re (Ax := Ax) hr hg hy, EV_I (Ax := Ax) (.cs a) R.ty hy hg]
 /-- "[R‘y] . R‘y = K", K given by q. -/
 def isDe (a : RTy) [Prd a] (w q : RF) : RF := .ex (cl (A1 a)) (the (.cs a) w ⋏ isV id (A1 a) q)
 /-- "[R‘y] . K = R‘y". -/
@@ -110,6 +106,14 @@ theorem ty_isDe (hp : TY G (pushN (A2 (cl (A1 a)) t) rnil) p) (hq : TY G (rpush 
 theorem k37_11 (hr : TY G (pushN (A2 a b) rnil) r) (hy : G y = some (cl (A1 b))) : Pr G Ax (isDe a (rat y (rE a b r)) (im b (nm b y) r)) := by
   have c := im_cla (Ax := Ax) (K := .tm a) (nmC hy) (relT hr); have R := rER (Ax := Ax) hr
   exact has_name (.tm a) c.ty (ty_isDe R.ty c.ty hy).1 fun g hg => by exact by5 F0.cc [V_re (Ax := Ax) hr hg hy, V_isDe (Ax := Ax) R.ty c.ty hy hg]
+/-- **∗37·111**: E!R_∈‘β [∗37·11 . ∗14·21]. ∗14·21 is used at "[R_∈‘β] . R_∈‘β = R‘‘β", which ∗37·11 asserts; no name is taken for R‘‘β here. -/
+theorem k37_111 (hr : TY G (pushN (A2 a b) rnil) r) (hy : G y = some (cl (A1 b))) : Pr G Ax (rat y (EV (.cs a) (rE a b r))) := by
+  have R := rER (Ax := Ax) hr
+  have t := q_isV (G := G) (law_id (A1 a)) (B := rnil) (im_cla (Ax := Ax) (K := .tm a) (nmC hy) (relT hr)).ty
+  have l1 : Pr G Ax (isDe a (rat y (rE a b r)) (im b (nm b y) r)) := k37_11 hr hy -- ∗37·11
+  have l2 := k14_21 (Ax := Ax) (.cs a) R.ty t hy -- ∗14·21
+  rw [at_DV _ t] at l2
+  exact .mp l1 l2
 end Re
 end M3
 
@@ -122,7 +126,7 @@ end M3
 #print axioms M3.k37_101
 #print axioms M3.eqR1
 #print axioms M3.V_re
-#print axioms M3.k37_111
 #print axioms M3.V_isDe
 #print axioms M3.ty_isDe
 #print axioms M3.k37_11
+#print axioms M3.k37_111

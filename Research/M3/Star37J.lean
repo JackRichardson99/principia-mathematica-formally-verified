@@ -1,7 +1,7 @@
 import Research.M3.Star37I
 /-
 ∗37 · The propositions in which the terms of a class or a relation are classes: ∗37·101 to ·14, ·23 to ·24, ·31, ·34 to ·37, ·47, ·5, ·6 to ·69.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. What Codex reviewed, and what it did not: `handover/star37/ROUTES.md` §9. No existing file is changed.
 
 A Greek letter, or a relation letter, that stands for any class or relation is a `Kls` or `Rl`. A Greek letter that is the variable of "R_∈‘β", "αR_∈β" or "α ∈ R‘‘‘κ" is the
 name of a predicative function: "a Greek letter always stands for an expression of the form ẑ(φ!z)" (PM, p. 299). The proofs are in the files E to H; what is proved there of

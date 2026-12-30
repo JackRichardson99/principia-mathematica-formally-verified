@@ -2,7 +2,7 @@ import Research.M3.Star37Lim
 import Research.M3.Star34Premisses
 /-
 ∗37 · Tools: putting arguments into a function, and the premisses of the part about classes.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. What Codex reviewed, and what it did not: `handover/star37/ROUTES.md` §9. No existing file is changed.
 
   `p ⟪t⟫`      pt, for p a function of one argument        `p ⟪t, u⟫`  p(t,u), for p a function of two
   `Red12 G Ax`  ∗12·1 and ∗12·11 at every function, with what they give of ∗13 and ∗20. PM assume no less; which of its cases a proposition needs is not examined here

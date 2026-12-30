@@ -1,7 +1,7 @@
 import Research.M3.Star37E
 /-
 ∗37 · Classes as variables, and R_∈ (∗37·02·03·04).
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. What Codex reviewed, and what it did not: `handover/star37/ROUTES.md` §9. No existing file is changed.
 
   `gv M`        "z ∈ γ", γ the loose variable next after z; z is of kind M
   `imF t φ r`   x̂{(∃y) . y ∈ β . xRy} where β has the loose variable next after x

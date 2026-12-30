@@ -1,7 +1,7 @@
 import Research.M3.Star37Kd
 /-
 ∗37 · Tools: descriptions R‘y whose terms may be classes. ∗14, ∗30 and ∗34·41·42 at both kinds.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. What Codex reviewed, and what it did not: `handover/star37/ROUTES.md` §9. No existing file is changed.
 
 p, q, r are "xRy", "yQz", "xSz" as functions of two arguments, the first being the variable 1 and the second the variable 0.
 

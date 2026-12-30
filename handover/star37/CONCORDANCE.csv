@@ -13,7 +13,7 @@ number,step,line,citation_as_printed_or_what_is_added,lean_theorem,printed_here
 ∗37·13,l1,"Hp .⊃: xPy .≡ₓ,ᵧ. xQy",∗21·43,p37_13,∗21·43
 ∗37·13,l2,"⊃: y ∈ β . xPy .≡ₓ,ᵧ. y ∈ β . xQy",Fact,p37_13,Fact
 ∗37·13,l3,⊃: (∃y) . y ∈ β . xPy .≡ₓ. (∃y) . y ∈ β . xQy,∗10·281,p37_13,∗10·281
-∗37·13,Prop,⊃: x ∈ P“β .≡ₓ. x ∈ Q“β :⊃⊢. Prop,∗37·1; in the whole route besides: left out under p. 221: ∗20·43; ∗10·11·27 (T3-06),p37_13,∗37·1
+∗37·13,Prop,⊃: x ∈ P“β .≡ₓ. x ∈ Q“β :⊃⊢. Prop,∗37·1; in the whole route besides: left out under p. 221: ∗20·43; ∗10·11·27 (T3-06); ∗10·11·21 (T3-02),p37_13,∗37·1
 ∗37·131,l1,"Hp .⊃: α = P“β .≡_α,β. α = Q“β",∗37·13,k37_13r,∗37·13
 ∗37·131,Prop,"⊃: α P_∈ β .≡_α,β. α Q_∈ β :⊃⊢. Prop",∗37·101; in the whole route besides: uncited: ∗20·25 ∗21·43; ∗10·11·21 (T3-02),p37_131,∗37·101
 ∗37·14,l1,"P_∈ = Q_∈ .≡: α = P“β .≡_α,β. α = Q“β",∗37·101 . ∗21·15,k37_101,∗37·101 ∗21·15
@@ -209,7 +209,7 @@ number,step,line,citation_as_printed_or_what_is_added,lean_theorem,printed_here
 ∗37·6,l3,⊃:. y ∈ β . x = Rʻy .≡ᵧ. y ∈ β . xRy,∗5·32,p37_6,∗5·32
 ∗37·6,l4,⊃:. (∃y) . y ∈ β . x = Rʻy .≡. (∃y) . y ∈ β . xRy,∗10·281,p37_6,∗10·281
 ∗37·6,l5,≡. x ∈ R“β (1),∗37·1,p37_6,∗37·1
-∗37·6,Prop,E!! R“β .⊃. R“β = x̂{(∃y) . y ∈ β . x = Rʻy},(1) . ∗10·11·21 . ∗20·33; in the whole route besides: ∗10·11·27 (T3-06); ∗10·11·271 (T3-07),p37_6,∗10·11 ∗10·21 ∗20·33
+∗37·6,Prop,E!! R“β .⊃. R“β = x̂{(∃y) . y ∈ β . x = Rʻy},(1) . ∗10·11·21 . ∗20·33; in the whole route besides: ∗10·11·27 (T3-06),p37_6,∗10·11 ∗10·21 ∗20·33
 ∗37·601,l1,Hp .⊃: x ∈ V .⊃ₓ. E! Rʻx,∗2·02 . ∗10·11·27,p37_601,∗2·02 ∗10·11 ∗10·27
 ∗37·601,l2,⊃: E!! R“V,∗37·104,p37_601,∗37·104
 ∗37·601,l3,⊃: R“V = x̂{(∃y) . y ∈ V . x = Rʻy} (1),∗37·6,k37_6,∗37·6

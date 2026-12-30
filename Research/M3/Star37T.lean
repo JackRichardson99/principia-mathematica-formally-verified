@@ -1,7 +1,7 @@
 import Research.M3.Star37H
 /-
 ∗37 · Tools: ∗21·3 for a relation of relations or classes to relations or classes, whatever the operators; D‘R, ᗡ‘R and Cnv‘R when the terms of R are classes.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. What Codex reviewed, and what it did not: `handover/star37/ROUTES.md` §9. No existing file is changed.
 
 §1 is §6 of `Star32Kit.lean` with an operator `U` for the second argument too: there it was always the identity. The proofs are the same.
 -/

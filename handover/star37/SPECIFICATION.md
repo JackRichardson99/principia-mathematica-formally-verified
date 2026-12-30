@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Summary | pp. 293–296, with definitions and some twenty propositions set out in advance |
-| Definitions | 6: ∗37·01 to ·05 (p. 296), ·371 (p. 303) |
+| Definitions | 6: ∗37·01 to ·05 (p. 296), ·371 (p. 303). ·03 and ·371 only say how a sign is read |
 | Propositions | 132: ∗37·1 to ·82 (pp. 296–310) |
 | Printed demonstrations | 50 |
 | References only | 65 |
@@ -67,7 +67,7 @@
 | "Img11" | ∗12·1 at (∃y) . y ∈ β . xRy, as a function of x: that R“β exists |
 | "Cyl11", "Prod11", "Conv11", "Cnv11", "Arr11", "Sg11", "D11", "D1" | as in ∗31 to ∗36 |
 | "RdC" | ∗12·1 or ∗12·11 at the letter named |
-| "Red12" | ∗12·1 and ∗12·11 at every function of the types concerned: used throughout for the 66 propositions about classes |
+| "Red12" | ∗12·1 and ∗12·11 at every function of the types concerned: used for the 66 propositions of `star37_redK1` to `star37_redK4`, whose arguments may be terms or classes |
 
 ## 6. Readings that are ours
 

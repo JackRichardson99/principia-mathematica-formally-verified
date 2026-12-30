@@ -1,14 +1,14 @@
 import Research.M3.Star37K
 import Research.M3.Star36Premisses
 /-
-What ∗37 rests on. Experimental, AI-drafted, provisional, not independently verified, pending review by Codex. No existing file is changed.
+What ∗37 rests on. Experimental, AI-drafted, provisional, not independently verified. What Codex reviewed, and what it did not: `handover/star37/ROUTES.md` §9. No existing file is changed.
 
   §1  ∗12·1 at "(∃y) . y ∈ β . xRy": given by ∗12·1, and by comprehension by order if y is of no higher order than x and R has a predicative function
   §2  `RB`, that is ∗12·1 and ∗12·11 for expressions, gives all that the part about classes asks (`Red12`)
-  §3  the 132 propositions with the premisses put in: all of them from ∗12·1 and ∗12·11; and the 66 about terms from comprehension by order without them, the terms being of one type
+  §3  the 132 propositions with the premisses put in: all of them from ∗12·1 and ∗12·11; and 66 of them, those of `star37_order1` to `star37_order4` and `star37_order106`, from comprehension by order without them, the terms being of one type and the letters named there having predicative functions
   §4  the citations of ∗37 that are discharged by definition
 
-Not examined: whether comprehension by order gives any of the 66 propositions about classes; what ∗37 needs where the types are of different orders; where ∗12·11 cannot be spared.
+Not examined: whether comprehension by order gives any of the other 66, those of `star37_redK1` to `star37_redK4`, many of which hold of terms as well as of classes and were proved for both at once; what ∗37 needs where the types are of different orders; where ∗12·11 cannot be spared.
 -/
 namespace M3
 open M2 M2.SectionB M2.SectionB.RouteA M2.SectionB.Typed M2.SectionB.TermSpec
@@ -381,7 +381,7 @@ theorem star37_redK4 {a b : RTy} [Prd a] [Prd b] [RB G ks] :
 /-- **∗37·106**, which rests on ∗13·16 and ∗13·101 too (∗30·33): these come from ∗12·1. -/
 theorem star37_red106 {a b : RTy} [Prd a] [Prd b] [RB G ks] (R : Rl G a b) (α : Kls G (A1 a)) {y : Nat} (hy : G y = some b) :
     type_of% (p37_106 (Ax := Hist G m .expressions ks) R α (red12.symm (Prd.pr (a := a))) hy (red12.subs (Prd.pr (a := a)) (ty_yat R hy))) := p37_106 (Ax := Hist G m .expressions ks) R α (red12.symm (Prd.pr (a := a))) hy (red12.subs (Prd.pr (a := a)) (ty_yat R hy))
-/-- **∗37·106** from comprehension by order. -/
+/-- **∗37·106** from comprehension by order, R having a predicative function: ∗13·101 at its section is had from that. -/
 theorem star37_order106 {a : RTy} [Prd a] [B : OB G] (R : Rl G a a) [RdC (Hist G .order r ks) R] (α : Kls G (A1 a)) {y : Nat} (hy : G y = some a) :
     Pr G (Hist G .order r ks) (elim (.imp (EDs R y) (.iff (.base (rat y ∊(R.cnv “ α))) (Dsc R y (.base ∊α))))) :=
   p37_106 (Ax := Hist G .order r ks) R α (order_symm (r := r) (ks := ks) B.wf B.rich Prd.pr) hy fun hx hz =>

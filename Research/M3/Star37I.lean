@@ -1,7 +1,7 @@
 import Research.M3.Star37T
 /-
 ∗37 · D‘R, ᗡ‘R and Cnv‘R when the terms of R may be classes: ∗33·01·02·11·111 and ∗31·02·12 at those types, by the lines of the propositions about terms.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. What Codex reviewed, and what it did not: `handover/star37/ROUTES.md` §9. No existing file is changed.
 -/
 namespace M3
 open M2 M2.SectionB M2.SectionB.RouteA M2.SectionB.Typed M2.SectionB.TermSpec

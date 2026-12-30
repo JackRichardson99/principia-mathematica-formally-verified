@@ -1,7 +1,7 @@
 import Research.M3.Star37Sub
 /-
 ∗37 · Tools: classes and relations whose terms may themselves be classes.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. What Codex reviewed, and what it did not: `handover/star37/ROUTES.md` §9. No existing file is changed.
 
 In R_∈, R‘‘‘κ, R⃗‘‘β the terms are classes. PM quote for these the propositions that were proved of terms (pp. 206, 209). What differs is only what "x = y", "x ∈ κ" and
 "xRy" stand for, and by which operator a function takes a class for its argument (∗20·01·08, ∗21·08·081). `Kd` says which it is:
