@@ -502,6 +502,74 @@ them in part. ∗20 and ∗21 are proved with classes and relations as incomplet
 new primitive; 25 of their printed routes are not reconstructed. `XTrace` against `GTrace`
 is still open, but narrower. `scripts/check_cc012.py` now covers 2398 declarations.
 
+## CC-121 to CC-124 (25 Dec, continuing CC-117)
+
+All provisional, pending review by Codex; draft only, on `claude/project-thread-3xl266`,
+stacked on PR #186. Files in `handover/cc-124/`; start with `CC-124-HANDOVER.md`. ∗9·31 is
+derivable in `Trace` at elementary matrices, and ∗9·2 to ∗9·521 except ∗9·3 and ∗9·31 at
+quantified φ, ψ. `XTrace` against `GTrace` is still open: it is equivalent to proof by cases
+on an elementary proposition in `XTrace`. `scripts/check_cc012.py` now covers 2529 declarations.
+
+## CC-129 to CC-135 (25 Dec, a restricted calculus of ∗9)
+
+All provisional, pending review by Codex; draft only, on `claude/project-thread-xq531t`,
+stacked on PR #188. Files in `handover/cc-135/`; start with `CC-135-HANDOVER.md`. With ∗9·1 for
+elementary functions only, ∗9·21, ∗9·22, ∗9·3 and ∗9·31 are not derivable, and generalized ∗9·1 is not admissible;
+the extension is conservative exactly for the prefixes ∀…∀ and ∀…∀∃. 98 of 130 propositions of ∗9 to ∗11
+need more. `Trace` is unchanged. `scripts/check_cc012.py` now covers 3019 declarations.
+
+## CC-137, third round (26 Dec)
+
+Provisional, pending review by Codex; draft only, on `claude/m2-prefix-complete`, stacked on
+PR #196. See `handover/cc-137-prefix/PREFIX-COMPLETENESS.md`. `Trace` proves every valid formula of prefix
+∀…∀∃…∃. `XTrace` against `GTrace` is still open, but only for formulas with a ∀ after an ∃ in every
+order. `scripts/check_cc012.py` now covers 3029 declarations.
+
+## CC-129 to CC-135, second round (26 Dec)
+
+Provisional, pending review by Codex; draft only, on `claude/histx-strength-cc135`, stacked on PR #197. See
+`handover/cc-135-2/SECOND-ROUND.md`. The exact strength of `HistX` is settled. Generalized ∗9·11 without generalized ∗9·1
+brings back none of the 96 propositions. ∗9 repeated n times allows at most 2n+1 ∃, and all repetitions together
+are `GTrace`, up to where a definition may be read from left to right. `Trace` is unchanged.
+`scripts/check_cc012.py` now covers 3261 declarations.
+
+## CC-151 to CC-154, CC-156, CC-157 (26 Dec, a calculus of the printed practice)
+
+Provisional, pending review by Codex; draft only, on `claude/practice-calculus-cc151`, stacked on PR #203. See
+`handover/cc-151/PRACTICE-CALCULUS.md`. `Prac` allows ∗9·1 where the printed demonstrations need it, x being in the scope of no other
+quantifier. It proves ∗9·21, ∗9·22, ∗9·3, ∗9·31 and 85 of the 130 propositions of ∗9 to ∗11, all of ∗9 and ∗10 among them.
+It is one reconstruction, not *the* historical calculus. PR #203 was wrong that PM gives no way to count repetitions: p. 135 does.
+`scripts/check_cc012.py` now covers 3550 declarations.
+
+## CC-155 (26 Dec)
+
+Provisional, pending review by Codex; draft only, on `claude/calculi-strength-cc155`, stacked on `claude/practice-calculus-cc151`. See
+`handover/cc-155/COMPARISON.md`. For admissible formulas `HistX` is contained in `Trace`. `Prac` and `Trace` prove the same wherever the
+strength of `Prac` is known, and `Prac` and `Stage` are incomparable. Open: `Prac` in `Trace` for the rest, `XTrace` against `Trace`, `XTrace` against `GTrace`.
+`scripts/check_cc012.py` now covers 3587 declarations.
+
+## CC-152 and CC-156, second round (27 Dec, no least calculus, and the count of p. 135)
+
+Provisional, pending review by Codex; draft only, on `claude/practice-least-cc152`, stacked on PR #212. See
+`handover/cc-152-2/LEAST-AND-LETTERS.md`. Two calculi smaller than `Prac` each give ∗9·21, ∗9·22, ∗9·3 and ∗9·31, and nothing contained in both gives the
+first three, so there is no least calculus of this kind. `Own n` counts applications of ∗9 by the apparent variables in the letters: k are
+needed and suffice for p ⊃ p with k variables. The functions allowed at later applications are our choice, since PM do not list them.
+`scripts/check_cc012.py` now covers 3629 declarations.
+
+## CC-177 and CC-189 (28 Dec, `Prac` as working reconstruction, and limits of the restricted calculi)
+
+By Codex's direction, passed on by Jack, `Prac` is the provisional working reconstruction of ∗9. `Hist`, `LeftC`, `RightC` and `Own` are kept, and no calculus is claimed to
+be the historical one. See `handover/cc-177/PRAC-ADOPTED.md`. New results in `handover/cc-177/STRENGTH-LIMITS.md`, provisional, pending review by Codex: two more limits on the
+theorems of `Prac`; no least calculus whatever functions are allowed; in the experimental calculus `Own`, some instances with n+1 variables in all three letters take one application more, for every n. Revised on 29 December after Codex's review: `Own` is kept for comparison and is not an established rendering of p. 135. Draft only, on
+`claude/prac-adopted-cc177`, stacked on PR #217. `scripts/check_cc012.py` now covers 3660 declarations.
+
+## CC-189 (29 Dec, the comparisons with `Trace`, `XTrace` and `GTrace`)
+
+Provisional, pending review by Codex; draft only, on `claude/m2-trace-cal-cc189`, which joins PR #209 and PR #221. See `handover/cc-189/TRACE-COMPARISON.md`.
+In a context with enough names (`GenX.Supply G`), every admissible (`Fine G p`) theorem of `Prac` is a theorem of `Trace`, and `Trace` has more. In the structures `PValues` with finitely
+many values, ∗1·2 passes from the elementary values to all that are built by the quantifiers. The link from these structures to `XTrace` and `GTrace` is not formalized.
+Open: `XTrace` against `Trace`, `XTrace` against `GTrace`. `Near` of `CalculiCompare.lean` is called `NearCa` there, because of a clash of names.
+`scripts/check_cc012.py` now covers 3743 declarations.
 ## CC-112 and CC-116 continued (25 Dec)
 
 All provisional, pending review by Codex; draft only, on `claude/project-thread-n2i8q9`, stacked on PR #186.

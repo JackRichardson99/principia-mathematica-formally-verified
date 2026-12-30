@@ -1,0 +1,38 @@
+declaration,file,axioms,assignment
+M2.SectionB.Hist.ev_un,Research/M2/CalculiCompare.lean,propext,CC-155
+M2.SectionB.Hist.fl_ungo,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.fl_plain,Research/M2/CalculiCompare.lean,propext,CC-155
+M2.SectionB.Hist.fl_push,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.grow,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.ev_xsteps,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.inner_asteps,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.pre_univ,Research/M2/CalculiCompare.lean,"propext, Quot.sound",CC-155
+M2.SectionB.Hist.pre_exist,Research/M2/CalculiCompare.lean,"propext, Quot.sound",CC-155
+M2.SectionB.Hist.cnt_asteps,Research/M2/CalculiCompare.lean,"propext, Quot.sound",CC-155
+M2.SectionB.Hist.NearCa.steps,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.NearCa.valid,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.NearCa.open,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.miss_ok,Research/M2/CalculiCompare.lean,none,CC-155
+M2.SectionB.Hist.NearCa.hyp,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.pre_hyp,Research/M2/CalculiCompare.lean,none,CC-155
+M2.SectionB.Hist.ev_below,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.NearCa.plain,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.NearCa.drink,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.weaken,Research/M2/CalculiCompare.lean,none,CC-155
+M2.SectionB.Hist.trace_near,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.trace_fl,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.free_fl,Research/M2/CalculiCompare.lean,"propext, Quot.sound",CC-155
+M2.SectionB.Hist.histX_trace,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.thru,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.xtrace_free,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.twice_fine,Research/M2/CalculiCompare.lean,none,CC-155
+M2.SectionB.Hist.twice_trace,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.under2_fine,Research/M2/CalculiCompare.lean,none,CC-155
+M2.SectionB.Hist.under2_stage,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.blocks_fine,Research/M2/CalculiCompare.lean,none,CC-155
+M2.SectionB.Hist.blocks_xtrace,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.exs_pre,Research/M2/CalculiCompare.lean,"propext, Quot.sound",CC-155
+M2.SectionB.Hist.low_of_low2,Research/M2/CalculiCompare.lean,propext,CC-155
+M2.SectionB.Hist.histX_stage,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155
+M2.SectionB.Hist.one_ok,Research/M2/CalculiCompare.lean,none,CC-155
+M2.SectionB.Hist.compare,Research/M2/CalculiCompare.lean,"propext, Classical.choice, Quot.sound",CC-155

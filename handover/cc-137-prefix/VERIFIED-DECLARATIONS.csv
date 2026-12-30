@@ -1,0 +1,11 @@
+declaration,file,axioms,assignment
+M2.SectionB.Hist.ae_ex,Research/M2/PrefixComplete.lean,"propext, Quot.sound",CC-137
+M2.SectionB.Hist.ae_rep,Research/M2/PrefixComplete.lean,"propext, Quot.sound",CC-137
+M2.SectionB.Hist.expand_ex,Research/M2/PrefixComplete.lean,"propext, Classical.choice, Quot.sound",CC-137
+M2.SectionB.Hist.ex_complete,Research/M2/PrefixComplete.lean,"propext, Classical.choice, Quot.sound",CC-137
+M2.SectionB.Hist.trace_complete,Research/M2/PrefixComplete.lean,"propext, Classical.choice, Quot.sound",CC-137
+M2.SectionB.Hist.trace_ae_iff,Research/M2/PrefixComplete.lean,"propext, Classical.choice, Quot.sound",CC-137
+M2.SectionB.Hist.xtrace_ae,Research/M2/PrefixComplete.lean,"propext, Classical.choice, Quot.sound",CC-137
+M2.SectionB.Hist.separating,Research/M2/PrefixComplete.lean,"propext, Classical.choice, Quot.sound",CC-137
+M2.SectionB.Hist.three_fine,Research/M2/PrefixComplete.lean,none,CC-137
+M2.SectionB.Hist.three_example,Research/M2/PrefixComplete.lean,"propext, Classical.choice, Quot.sound",CC-137
