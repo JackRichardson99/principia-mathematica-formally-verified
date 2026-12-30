@@ -417,9 +417,6 @@ end M3
 #print axioms M3.rd_img
 #print axioms M3.imgKls
 #print axioms M3.l37_29
-#print axioms M3.Jm
-#print axioms M3.imI
-#print axioms M3.imD
 #print axioms M3.ty_Jm
 #print axioms M3.Im_cnv
 #print axioms M3.p37_105
@@ -428,8 +425,6 @@ end M3
 #print axioms M3.p37_171
 #print axioms M3.p37_16
 #print axioms M3.p37_181
-#print axioms M3.rdImI
-#print axioms M3.rdImD
 #print axioms M3.imI_at
 #print axioms M3.imD_at
 #print axioms M3.p37_25

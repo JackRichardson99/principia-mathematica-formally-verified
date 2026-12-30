@@ -1,0 +1,11 @@
+number,page,direction_in_pm,order_before,order_after,which,why_forced,lean,occurrence,exchanged_by,authority
+∗37·14,297,a cited proposition,"(α, β)","(β, α)",1,second line: ∗13·183 is for (α) with β fixed. Cited further on in the same demonstration: ∗11·2. Not a gap,p37_14,1,∗11·2,cited
+∗37·14,297,a cited proposition,"(w, x)","(x, w)",2,cited: ∗11·2. Not forced and not a gap,p37_14,2,∗11·2,cited
+∗37·171,298,nothing is said,"(y, x)","(x, y)",1,"∗10·23 is used at (∃x) for each y, and the last line has (x, y)",p37_171,1,∗11·2,none
+∗37·24,299,a cited proposition,"(∃β, y)","(∃y, β)",1,cited: ∗11·23. Not forced and not a gap,cite11_23,1,∗11·23,cited
+∗37·264,300,a cited proposition,(∃x) : (∃y),(∃y) : (∃x),1,cited: ∗11·6. Not forced and not a gap,p37_264,1,∗11·6,cited
+∗37·32,301,a cited proposition,(∃z) : (∃y),(∃y) : (∃z),1,cited: ∗11·23. Not forced and not a gap,ex11_2,1,∗11·23,cited
+∗37·33,302,a cited proposition,"(∃z, y)","(∃y, z)",1,cited: ∗11·23. Not forced and not a gap,ex11_2,1,∗11·23,cited
+∗37·61,306,a cited proposition,"(x, y)","(y, x)",1,cited: ∗11·2. Not forced and not a gap,p37_61,1,∗11·2,cited
+∗37·63,307,a cited proposition,"(x, y)","(y, x)",1,cited: ∗11·2. Not forced and not a gap,p37_63,1,∗11·2,cited
+∗37·64,307,a cited proposition,(∃y) : (∃x),(∃x) : (∃y),1,cited: ∗11·6. Not forced and not a gap,p37_64,1,∗11·6,cited

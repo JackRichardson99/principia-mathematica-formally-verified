@@ -275,17 +275,6 @@ end M
 end Laws
 end M3
 
-#print axioms M3.memVW
-#print axioms M3.eqv
-#print axioms M3.op1
-#print axioms M3.op2
-#print axioms M3.isM
-#print axioms M3.isR
-#print axioms M3.eq1
-#print axioms M3.eq2
-#print axioms M3.Eqn
-#print axioms M3.Exl
-#print axioms M3.Exl2
 #print axioms M3.Kd.prd
 #print axioms M3.ty_eqv
 #print axioms M3.law1

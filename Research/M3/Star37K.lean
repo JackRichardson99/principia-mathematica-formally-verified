@@ -453,7 +453,6 @@ end Rest
 end K
 end M3
 
-#print axioms M3.ar
 #print axioms M3.arR
 #print axioms M3.V_of
 #print axioms M3.ar_at
@@ -464,14 +463,11 @@ end M3
 #print axioms M3.E121
 #print axioms M3.inRef_V
 #print axioms M3.l72
-#print axioms M3.sgR
 #print axioms M3.sgR_at
 #print axioms M3.sgRR
 #print axioms M3.l31
 #print axioms M3.p37_31
 #print axioms M3.p37_311
-#print axioms M3.vcK
-#print axioms M3.lcK
 #print axioms M3.vcK_at
 #print axioms M3.vcC
 #print axioms M3.inVK
@@ -479,7 +475,6 @@ end M3
 #print axioms M3.ninL
 #print axioms M3.k24_51
 #print axioms M3.exVC
-#print axioms M3.cnvR
 #print axioms M3.ty_cnvR
 #print axioms M3.cnvR_at
 #print axioms M3.E308
@@ -518,7 +513,6 @@ end M3
 #print axioms M3.l77
 #print axioms M3.p37_77
 #print axioms M3.p37_771
-#print axioms M3.imCC
 #print axioms M3.tyII
 #print axioms M3.tyDD
 #print axioms M3.p37_772

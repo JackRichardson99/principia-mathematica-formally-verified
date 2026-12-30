@@ -554,7 +554,6 @@ end M3
 #print axioms M3.img_carryR
 #print axioms M3.img_carryB
 #print axioms M3.img11_order
-#print axioms M3.red12
 #print axioms M3.star37_red1
 #print axioms M3.star37_red2
 #print axioms M3.star37_red3

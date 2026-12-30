@@ -1,0 +1,105 @@
+number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
+∗37·103,first half,α R_∈ β .≡. α = R“β,(∃β) . β ∈ κ . α R_∈ β .≡. (∃β) . β ∈ κ . α = R“β,T3-09,∗10·11·281,ex_iff,PM
+∗37·105,∗31·11 within ∗37·1,x R̆ y .≡. yRx,(∃y) . y ∈ β . x R̆ y .≡. (∃y) . y ∈ β . yRx,T3-09,∗10·11·281,ex_iff,PM
+∗37·106,first line,"E! Rʻx .⊃: y = Rʻx .≡. xRy, in the form that the letters ask for",the same under (∃y),T3-09,∗10·11·281,ex_iff,PM
+∗37·106,first line,"the equivalence for y, below the hypothesis","the same with (y), below the hypothesis",T3-02,∗10·11·21,genC,PM
+∗37·11,to ∗30·3,α R_∈ β .≡. α = R“β,the same with (α),T3-01,∗10·11,gen0,PM
+∗37·12,to ∗30·42,E! R_∈ʻβ,(β) . E! R_∈ʻβ,T3-01,∗10·11,gen0,PM
+∗37·12,∗37·11 within ∗30·42,R_∈ʻβ = Qʻβ .≡. R“β = Qʻβ,(β) . R_∈ʻβ = Qʻβ .≡. (β) . R“β = Qʻβ,T3-07,∗10·11·271,all_iff,PM
+∗37·13,last line,"for each x, x ∈ P“β .≡. x ∈ Q“β, from the line before","the same with (x), below the hypothesis",T3-06,∗10·11·27,genC,PM
+∗37·131,last line,"α P_∈ β .≡. α Q_∈ β, below the hypothesis","the same with (α, β), below the hypothesis",T3-02,∗10·11·21,genC,PM
+∗37·14,fourth line,(β) : … β …,the same at β = ẑ(z = w),T3-03,∗10·1,inst,PM
+∗37·14,second line,(α) : α = P“β .≡. α = Q“β :≡: P“β = Q“β,the same with (β) on both sides,T3-07,∗10·11·271,all_iff,PM
+∗37·15,at the end,x ∈ R“α .⊃. x ∈ DʻR,the same with (x),T3-01,∗10·11,gen0,PM
+∗37·17,last line,(∃y) . y ∈ β . xRy .⊃. x ∈ α :≡: y ∈ β . xRy .⊃ᵧ. x ∈ α,the same with (x) on both sides,T3-07,∗10·11·271,lnE,PM
+∗37·171,last line,(∃x) . x ∈ α . xRy .⊃. y ∈ β :≡: x ∈ α . xRy .⊃ₓ. y ∈ β,the same with (y) on both sides,T3-07,∗10·11·271,lnE,PM
+∗37·18,last line,y ∈ β . xRy,(∃y) . y ∈ β . xRy,T3-05,∗10·24,exI,PM
+∗37·18,at the end,"x ∈ R⃗ʻy .⊃. x ∈ R“β, below the hypothesis","the same with (x), below the hypothesis",T3-02,∗10·11·21,genC,PM
+∗37·181,"last line, as at ∗37·18",x ∈ α . xRy,(∃x) . x ∈ α . xRy,T3-05,∗10·24,exI,"PM, in the model"
+∗37·181,"at the end, as at ∗37·18","y ∈ R⃖ʻx .⊃. y ∈ R̆“α, below the hypothesis","the same with (y), below the hypothesis",T3-02,∗10·11·21,genC,"PM, in the model"
+∗37·2,first line and at the end,"y ∈ α .⊃. y ∈ β, and x ∈ P“α .⊃. x ∈ P“β, below the hypothesis","the same with (y), with (x), below the hypothesis",T3-02,∗10·11·21,subAtC,PM
+∗37·201,"first line, as at ∗37·2","(x, y) : xPy .⊃. xQy","the same at x, for each y",T3-03,∗10·1,inst,"PM, in the model"
+∗37·201,"at the end, as at ∗37·2","x ∈ P“α .⊃. x ∈ Q“α, below the hypothesis","the same with (x), below the hypothesis",T3-02,∗10·11·21,subAtC,"PM, in the model"
+∗37·21,second line,y ∈ α ∩ β . xPy .≡. y ∈ α . y ∈ β . xPy,the same under (∃y) on both sides,T3-09,∗10·11·281,Im_E,PM
+∗37·21,at the end,x ∈ P“(α ∩ β) .⊃. x ∈ P“α ∩ P“β,the same with (x),T3-01,∗10·11,subAt,PM
+∗37·211,"second line, as at ∗37·21",y ∈ α . x(P ∩̇ Q)y .≡. y ∈ α . xPy . xQy,the same under (∃y) on both sides,T3-09,∗10·11·281,Im_E,"PM, in the model"
+∗37·211,"at the end, as at ∗37·21",x ∈ (P ∩̇ Q)“α .⊃. x ∈ P“α ∩ Q“α,the same with (x),T3-01,∗10·11,subAt,"PM, in the model"
+∗37·22,second line,y ∈ α ∪ β . xPy .≡: y ∈ α .∨. y ∈ β : xPy,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗37·22,third line,"the two forms of ∗4·4, for y",the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗37·22,at the end,x ∈ P“(α ∪ β) .≡. x ∈ P“α ∪ P“β,the same with (x),T3-01,∗10·11,klAt,PM
+∗37·221,"second and third lines, as at ∗37·22",y ∈ α . x(P ⊍ Q)y .≡: y ∈ α . xPy .∨. y ∈ α . xQy,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,"PM, in the model"
+∗37·221,"at the end, as at ∗37·22",x ∈ (P ⊍ Q)“α .≡. x ∈ P“α ∪ Q“α,the same with (x),T3-01,∗10·11,klAt,"PM, in the model"
+∗37·23,∗37·101 within ∗33·11,α R_∈ β .≡. α = R“β,(∃β) . α R_∈ β .≡. (∃β) . α = R“β,T3-09,∗10·11·281,ex_iff,PM
+∗37·23,"the same, for α",the equivalence just had,the same with (α),T3-01,∗10·11,gen0,PM
+∗37·231,at the end,ẑ(φ!z) ∈ ᗡʻR_∈ .≡. ẑ(φ!z) ∈ Cls,the same with (φ),T3-01,∗10·11,gen0,PM
+∗37·24,first line,α R_∈ β .≡. α = R“β,the same under (∃β) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗37·24,second line,α = R“β .≡: x ∈ α .≡ₓ. (∃y) . y ∈ β . xRy,the same under (∃β) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗37·24,third to last lines,what each line says for x,"the same with (x), below what the first line assumes",T3-06,∗10·11·27,genC,PM
+∗37·24,sixth line,xRy . (∃β) . y ∈ β .⊃. xRy,the same under (∃y) on both sides,T3-08,∗10·11·28,ex_imp,PM
+∗37·25,second line of each half,"xRy .≡. y ∈ ᗡʻR . xRy, and the like for DʻR","the same under (∃y), under (∃x), on both sides",T3-09,∗10·11·281,ex_iff,PM
+∗37·25,at the end of each half,"x ∈ DʻR .≡. x ∈ R“ᗡʻR, and the like","the same with (x), with (y)",T3-01,∗10·11,gen0,PM
+∗37·26,second and third lines,y ∈ β . xRy .≡. y ∈ β . y ∈ ᗡʻR . xRy .≡. y ∈ β ∩ ᗡʻR . xRy,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗37·26,at the end,x ∈ R“β .≡. x ∈ R“(β ∩ ᗡʻR),the same with (x),T3-01,∗10·11,klAt,PM
+∗37·264,first line,x ∈ α ∩ R“β .≡: x ∈ α : (∃y) . y ∈ β . xRy,the same under (∃x) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗37·264,the lines after (2),y ∈ β : (∃x) . x ∈ α . xRy :≡. y ∈ β . y ∈ R̆“α,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗37·29,third line,"∼(x ∈ R“Λ), from (1)","∼(∃x) . x ∈ R“Λ, by (x)",T3-01,∗10·11,gen0,PM
+∗37·3,third line,yQz .≡. y ∈ Q⃗ʻz,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗37·3,third line,"the equivalence just had, for x",the same with (x),T3-01,∗10·11,klAt,PM
+∗37·301,"third line, as at ∗37·3",xPy .≡. y ∈ P⃖ʻx,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,"PM, in the model"
+∗37·301,"third line, as at ∗37·3","the equivalence just had, for z",the same with (z),T3-01,∗10·11,klAt,"PM, in the model"
+∗37·31,line (1),{sgʻ(P | Q)}ʻz = P_∈ʻQ⃗ʻz,the same with (z),T3-01,∗10·11,gen0,PM
+∗37·311,"line (1), as at ∗37·31",{gsʻ(P | Q)}ʻx = (Q̆)_∈ʻP⃖ʻx,the same with (x),T3-01,∗10·11,gen0,"PM, in the model"
+∗37·32,first line,x(P | Q)z .≡. (∃y) . xPy . yQz,the same under (∃z) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗37·32,the lines of ∗11·55 and ∗33·13,(∃z) . xPy . yQz .≡: xPy : (∃z) . yQz :≡. xPy . y ∈ DʻQ,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗37·33,second to fifth lines,"what each reference gives for z, or for y","the same under (∃z), or under (∃y), on both sides",T3-09,∗10·11·281,ex_iff,PM
+∗37·33,at the end,x ∈ (P | Q)“γ .≡. x ∈ P“Q“γ,the same with (x),T3-01,∗10·11,klAt,PM
+∗37·35,at the end,"R“γ = P“Q“γ, below the hypothesis","the same with (γ), below the hypothesis",T3-02,∗10·11·21,genC,PM
+∗37·353,the first three lines,what is had for z,"the same with (z), below the hypothesis",T3-06,∗10·11·27,genC,PM
+∗37·4,first line,x(α↿R)y .≡. x ∈ α . xRy,the same under (∃x) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗37·4,at the end,y ∈ ᗡʻ(α↿R) .≡. y ∈ R̆“α,the same with (y),T3-01,∗10·11,gen0,PM
+∗37·401,"first line, as at ∗37·4",x(R↾β)y .≡. xRy . y ∈ β,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,"PM, in the model"
+∗37·401,"at the end, as at ∗37·4",x ∈ Dʻ(R↾β) .≡. x ∈ R“β,the same with (x),T3-01,∗10·11,gen0,"PM, in the model"
+∗37·402,first line,x(α↿R↾β)y .≡. x ∈ α . xRy . y ∈ β,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗37·402,at the end,"x ∈ Dʻ(α↿R↾β) .≡. x ∈ α ∩ R“β, and the like for y","the same with (x), with (y)",T3-01,∗10·11,gen0,PM
+∗37·45,∗33·431 at β,(y) . E! Rʻy .⊃. (β) . β ⊂ ᗡʻR,the same at the β of the proposition,T3-03,∗10·1,inst,PM
+∗37·451,"∗33·431 at α, as at ∗37·45",(x) . E! R̆ʻx .⊃. (α) . α ⊂ ᗡʻR̆,the same at the α of the proposition,T3-03,∗10·1,inst,"PM, in the model"
+∗37·46,∗32·181 within ∗37·1,xRy .≡. y ∈ R⃖ʻx,(∃y) . y ∈ α . xRy .≡. (∃y) . y ∈ α . y ∈ R⃖ʻx,T3-09,∗10·11·281,ex_iff,PM
+∗37·47,first line,E! R_∈ʻβ,(β) . E! R_∈ʻβ,T3-01,∗10·11,gen0,PM
+∗37·5,at the end,"P“ʻκ = Q“κ, below the hypothesis","the same with (κ), below the hypothesis",T3-02,∗10·11·21,genC,PM
+∗37·501,at the end,y ∈ β ∩ ᗡʻR .⊃. y ∈ R̆“R“β,the same with (y),T3-01,∗10·11,subAt,PM
+∗37·501,fourth line,"xRy .⊃ₓ. xRy . x ∈ R“β, from the line before for each x","the same with (x), below the hypothesis",T3-06,∗10·11·27,genC,PM
+∗37·502,"at the end, as at ∗37·501",x ∈ α ∩ DʻR .⊃. x ∈ R“R̆“α,the same with (x),T3-01,∗10·11,subAt,"PM, in the model"
+∗37·502,"fourth line, as at ∗37·501","xRy .⊃ᵧ. xRy . y ∈ R̆“α, from the line before for each y","the same with (y), below the hypothesis",T3-06,∗10·11·27,genC,"PM, in the model"
+∗37·6,second line,E! Rʻy .⊃: x = Rʻy .≡. xRy,"the same under (y), within the hypothesis",T3-06,∗10·11·27,genC,PM
+∗37·6,first line,"the hypothesis as (∗37·05) has it, for y",the same with (y),T3-07,∗10·11·271,all_iff,PM
+∗37·601,lines of the second half,"what is had for y, and for x","the same with (y), with (x)",T3-01,∗10·11,gen0,PM
+∗37·61,line (2),E! Rʻy .⊃: Rʻy ∈ α .≡: xRy .⊃ₓ. x ∈ α,"the same under (y), within the hypothesis",T3-06,∗10·11·27,genC,PM
+∗37·61,at the end,y ∈ β .⊃: xRy .⊃ₓ. x ∈ α :≡: y ∈ β .⊃. Rʻy ∈ α,"the same with (y) on both sides, below the hypothesis",T3-07,∗10·11·271,all_iffC,PM
+∗37·63,line (2),E! Rʻy .⊃: ψ(Rʻy) .≡: xRy .⊃ₓ. ψx,"the same under (y), within the hypothesis",T3-06,∗10·11·27,genC,PM
+∗37·63,at the end,y ∈ α .⊃: xRy .⊃ₓ. ψx :≡: y ∈ α .⊃. ψ(Rʻy),"the same with (y) on both sides, below the hypothesis",T3-07,∗10·11·271,all_iffC,PM
+∗37·64,first line,"E!! R“α, that is y ∈ α .⊃ᵧ. E! Rʻy",the case of y,T3-03,∗10·1,inst,PM
+∗37·64,last line,(∃y) . y ∈ α . xRy : ψx :≡. x ∈ R“α . ψx,the same under (∃x) on both sides,T3-09,∗10·11·281,ex_iffC,PM
+∗37·65,(1) in the fourth line,"(1), which has (y)",the case of y,T3-03,∗10·1,inst,PM
+∗37·65,second to seventh lines,"what each reference gives for y and z, or for y","the same under (∃y, z), or under (∃y), on both sides",T3-09,∗10·11·281,ex_iff,PM
+∗37·65,at the end,"x ∈ R“(R̆“α ∩ β) .≡. x ∈ α, below the hypothesis","the same with (x), below the hypothesis",T3-02,∗10·11·21,genC,PM
+∗37·65,last line,"x ∈ α .⊃. x ∈ R“β, from Hp",the use of Hp for every x,T3-06,∗10·11·27,genC,PM
+∗37·69,the line after (2),"the equivalence (2), for y, below the hypothesis","the same with (y), below the hypothesis",T3-02,∗10·11·21,genC,PM
+∗37·7,to the hypothesis,E! R⃗ʻy,"(y) . E! R⃗ʻy, and so y ∈ β .⊃ᵧ. E! R⃗ʻy",T3-01,∗10·11,gen0,PM
+∗37·701,to the hypothesis,E! R⃖ʻx,"(x) . E! R⃖ʻx, and so x ∈ α .⊃ₓ. E! R⃖ʻx",T3-01,∗10·11,gen0,PM
+∗37·702,to the hypothesis,E! R⃗ʻy,"(y) . E! R⃗ʻy, and so y ∈ β .⊃ᵧ. E! R⃗ʻy",T3-01,∗10·11,gen0,PM
+∗37·703,to the hypothesis,E! R⃖ʻx,"(x) . E! R⃖ʻx, and so x ∈ α .⊃ₓ. E! R⃖ʻx",T3-01,∗10·11,gen0,PM
+∗37·706,to the hypothesis,E! R⃗ʻy,"(y) . E! R⃗ʻy, and so y ∈ β .⊃ᵧ. E! R⃗ʻy",T3-01,∗10·11,gen0,PM
+∗37·707,to the hypothesis,E! R⃖ʻx,"(x) . E! R⃖ʻx, and so x ∈ α .⊃ₓ. E! R⃖ʻx",T3-01,∗10·11,gen0,PM
+∗37·708,to the hypothesis,E! R⃗ʻy,"(y) . E! R⃗ʻy, and so y ∈ β .⊃ᵧ. E! R⃗ʻy",T3-01,∗10·11,gen0,PM
+∗37·709,to the hypothesis,E! R⃖ʻx,"(x) . E! R⃖ʻx, and so x ∈ α .⊃ₓ. E! R⃖ʻx",T3-01,∗10·11,gen0,PM
+∗37·71,to the hypothesis,E! R⃗ʻy,"(y) . E! R⃗ʻy, and so y ∈ β .⊃ᵧ. E! R⃗ʻy",T3-01,∗10·11,gen0,PM
+∗37·711,to the hypothesis,E! R⃖ʻx,"(x) . E! R⃖ʻx, and so x ∈ α .⊃ₓ. E! R⃖ʻx",T3-01,∗10·11,gen0,PM
+∗37·712,to the hypothesis,E! R⃗ʻy,"(y) . E! R⃗ʻy, and so y ∈ β .⊃ᵧ. E! R⃗ʻy",T3-01,∗10·11,gen0,PM
+∗37·713,to the hypothesis,E! R⃖ʻx,"(x) . E! R⃖ʻx, and so x ∈ α .⊃ₓ. E! R⃖ʻx",T3-01,∗10·11,gen0,PM
+∗37·72,first line,"P_∈ʻQ⃗ʻz = R⃗ʻz, below the hypothesis",the same with (z),T3-01,∗10·11,gen0,PM
+∗37·721,"first line, as at ∗37·72","(Q̆)_∈ʻP⃖ʻx = R⃖ʻx, below the hypothesis",the same with (x),T3-01,∗10·11,gen0,"PM, in the model"
+∗37·73,to the hypothesis of ∗37·45,"E! R⃗ʻy, E! R⃖ʻx","the same with (y), with (x)",T3-01,∗10·11,gen0,PM
+∗37·79,to the hypothesis,E! R⃗ʻy,(y) . E! R⃗ʻy,T3-01,∗10·11,gen0,PM
+∗37·791,to the hypothesis,E! R⃖ʻx,(x) . E! R⃖ʻx,T3-01,∗10·11,gen0,PM
+∗37·8,first line,x(α↑β)y . ySz .≡. x ∈ α . y ∈ β . ySz,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗37·81,"first line, as at ∗37·8",xRy . y(α↑β)z .≡. xRy . y ∈ α . z ∈ β,the same under (∃y) on both sides,T3-09,∗10·11·281,ex_iff,"PM, in the model"

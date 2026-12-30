@@ -330,16 +330,8 @@ theorem prd_ext (K : Kd s) (L : Kd t) (M : Kd u) (hp : TY G (pushN (A2 s t) rnil
 end Laws
 end M3
 
-#print axioms M3.the
 #print axioms M3.the_tm
 #print axioms M3.the_cs
-#print axioms M3.DV
-#print axioms M3.EV
-#print axioms M3.eqV
-#print axioms M3.DDV
-#print axioms M3.cmp
-#print axioms M3.prd
-#print axioms M3.Val
 #print axioms M3.open_the
 #print axioms M3.act_the
 #print axioms M3.at_DV

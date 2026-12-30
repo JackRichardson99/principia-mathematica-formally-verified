@@ -151,9 +151,6 @@ theorem g21_3bT [P2 : PrA (A2 (cl cs) (cl ds))] [E2 : Cal G Ax (A2 (cl cs) (cl d
 end Both
 end M3
 
-#print axioms M3.S2T
-#print axioms M3.B2T
-#print axioms M3.MemKT
 #print axioms M3.law_S2T
 #print axioms M3.open_ClS2
 #print axioms M3.clS_E

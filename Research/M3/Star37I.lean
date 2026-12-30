@@ -228,24 +228,15 @@ theorem II_eq {q : RF} (hq : TY G (rpush t rnil) q) : Pr G Ax (IIis K L r q â‰¡á
 end Dom
 end M3
 
-#print axioms M3.isRv
 #print axioms M3.isRv_eq
 #print axioms M3.isRv_sub
 #print axioms M3.q_swapB
 #print axioms M3.ty_isRv
-#print axioms M3.Fnc
-#print axioms M3.vO
 #print axioms M3.ty_vO
 #print axioms M3.open_vO
 #print axioms M3.vO_3
 #print axioms M3.vO_all
 #print axioms M3.vO_11
-#print axioms M3.fD_
-#print axioms M3.fI_
-#print axioms M3.fC_
-#print axioms M3.pD
-#print axioms M3.pI
-#print axioms M3.pC
 #print axioms M3.ty_fD_
 #print axioms M3.ty_fI_
 #print axioms M3.ty_fC_
@@ -260,11 +251,6 @@ end M3
 #print axioms M3.fnD_
 #print axioms M3.fnI_
 #print axioms M3.fnC_
-#print axioms M3.DDo
-#print axioms M3.IIo
-#print axioms M3.CCo
-#print axioms M3.DDis
-#print axioms M3.IIis
 #print axioms M3.kD11
 #print axioms M3.kI11
 #print axioms M3.kC12

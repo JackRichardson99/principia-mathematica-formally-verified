@@ -341,11 +341,6 @@ theorem k37_353 {N : Kd v} (hχ : Cla G Ax M χ) (hr : Rela G Ax K N r) (hw : Re
 end Six
 end M3
 
-#print axioms M3.Cla
-#print axioms M3.Rela
-#print axioms M3.im
-#print axioms M3.EE
-#print axioms M3.sb
 #print axioms M3.claM
 #print axioms M3.relR
 #print axioms M3.claT

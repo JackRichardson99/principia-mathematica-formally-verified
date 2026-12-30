@@ -116,6 +116,27 @@ theorem p37_231 : Pr G Ax (IIis (.cs a) (.cs b) (reF a b ∊R) (isCls (A1 b))) :
     exact s_impT F0.cc (s_iff2 F0.cc (p37_101 (Ax := Ax) R hg hy)) i -- ∗37·101, (1)
   have l3 := isM_3 (Ax := Ax) (.cs b) cI.ty cI.ex hy -- ∗33·131
   exact by5 F0.cc [l2, l3, inCls (Ax := Ax) hy] -- (3) . (4)
+/-- The middle lines of ∗37·24, for z: (∃β,y) . y ∈ β . zRy; (∃y,β) . y ∈ β . zRy (∗11·23); (∃y) : zRy : (∃β) . y ∈ β (∗11·55); (∃y) . zRy (∗10·5). -/
+theorem l37_24 {p : RF} (tp : TY G (rpush b rnil) p) : Pr G Ax (.ex (cl (A1 b)) (.ex b (gv (.tm b) ⋏ p)) ⊃ᶠ .ex b p) := by
+  have pc : Predicative (cl (A1 b)) := cl_pred PrA.pa
+  have tf : TY G (rpush b (rpush (cl (A1 b)) rnil)) (gv (.tm b) ⋏ p) := ⟨ty_gv _ _, q_more tp _⟩
+  have tg : TY G (rpush (cl (A1 b)) (rpush b rnil)) (exch (gv (.tm b))) := q_swap (ty_gv _ _)
+  have l1 : Pr G Ax (.ex (cl (A1 b)) (.ex b (gv (.tm b) ⋏ p)) ≡ᶠ .ex b (.ex (cl (A1 b)) (exch (gv (.tm b) ⋏ p)))) :=
+    cite11_23 (Ax := Ax) F0.rich F0.cc pc Prd.pr tf fun x y => open_exch x y _ -- ∗11·23
+  have l2 : Pr G Ax (.ex b (.ex (cl (A1 b)) (exch (gv (.tm b) ⋏ p))) ≡ᶠ .ex b (p ⋏ .ex (cl (A1 b)) (exch (gv (.tm b))))) := by -- ∗11·55
+    refine ex_iff F0.rich F0.cc Prd.pr ⟨pc, q_swap tf⟩ (w := p ⋏ .ex (cl (A1 b)) (exch (gv (.tm b)))) ⟨tp, pc, tg⟩ fun w hw => ?_
+    refine exPull F0.rich F0.cc pc (qrat_ok hw tp) (u := atx w (exch (gv (.tm b) ⋏ p))) (w := atx w (exch (gv (.tm b)))) (q_at (q_swap tf) hw) (q_at tg hw) fun g hg => ?_
+    rw [← open_exch, ← open_exch]
+    have e : rat w (atx g (gv (.tm b) ⋏ p)) = (rat w (atx g (gv (.tm b))) ⋏ rat w p) := by
+      show (_ ⋏ rat w (atx g p)) = _
+      rw [show atx g p = p from fix1 tp (fun _ => rfl) rfl]
+    have o1 := qrat_ok hw (q_at (ty_gv (.tm b) rnil) hg); have o2 := qrat_ok hw tp
+    rw [e]; exact lin0 (by sig) (by prop)
+  have l3 : Pr G Ax (.ex b (p ⋏ .ex (cl (A1 b)) (exch (gv (.tm b)))) ⊃ᶠ .ex b p) := -- ∗10·5
+    ex_imp F0.rich F0.cc Prd.pr (u := p ⋏ .ex (cl (A1 b)) (exch (gv (.tm b)))) (w := p) ⟨tp, pc, tg⟩ tp fun w hw => by
+      have o1 := qrat_ok hw tp; have o2 : OK G (rat w (.ex (cl (A1 b)) (exch (gv (.tm b))))) := qrat_ok hw (⟨pc, tg⟩ : TY G (rpush b rnil) (.ex (cl (A1 b)) (exch (gv (.tm b)))))
+      show Pr G Ax (_ ⋏ _ ⊃ᶠ _); exact lin0 (by sig) (by prop)
+  exact s_impT F0.cc (s_iff1 F0.cc (iff_syll F0.cc l1 l2)) l3
 /-- **∗37·24**: α ∈ D‘R_∈ .⊃. α ⊂ D‘R. -/
 theorem p37_24 (hx : G x = some (cl (A1 a))) : Pr G Ax (DDo (.cs a) (.cs b) (reF a b ∊R) (rat x (gv (.cs a))) ⊃ᶠ allN (A1 a) (nm a x ⊃ᶠ xIn a (uD Ax R))) := by
   have t0 := ty_reF (tyM R); have R' := rER (Ax := Ax) (tyM R); have I := iD (Ax := Ax) R
@@ -128,9 +149,15 @@ theorem p37_24 (hx : G x = some (cl (A1 a))) : Pr G Ax (DDo (.cs a) (.cs b) (reF
   refine s_impT F0.cc (s_iff1 F0.cc (p37_101 (Ax := Ax) R hx hy)) (genC F0.rich Prd.pr (ok_eq1 _ (q_lett (as := A1 a) hx) cφ.ty) (u := nm a x ⊃ᶠ xIn a (uD Ax R)) ⟨tn, I.tyx⟩ fun z hz => ?_) -- ∗37·101
   have m1 := eq1_E (Ax := Ax) (.tm a) (q_lett (as := A1 a) hx) cφ.ty hz -- ∗20·33
   have m2 := k37_1 (Ax := Ax) (K := .tm a) (nmC hy) (relT (tyM R)) hz -- ∗37·1
-  have m3 : Pr G Ax (Im b (nm b y) ∊R z ⊃ᶠ .ex b (R.xat z)) := ex_imp F0.rich F0.cc Prd.pr (u := nm b y ⋏ atx z ∊R) (w := atx z ∊R) ⟨(nmC (Ax := Ax) hy).ty, q_at (tyM R) hz⟩ (q_at (tyM R) hz) fun w hw => by -- ∗10·5
-    have o1 := qrat_ok hw (nmC (Ax := Ax) hy).ty; have o2 := ok2 (tyM R) hz hw
-    show Pr G Ax (rat w (nm b y) ⋏ rat2 z w ∊R ⊃ᶠ rat2 z w ∊R); exact lin0 (by sig) (by prop)
+  have tz : TY G (rpush b rnil) (atx z ∊R) := q_at (tyM R) hz
+  have tE : TY G (rpush (cl (A1 b)) rnil) (.ex b (gv (.tm b) ⋏ atx z ∊R)) := ⟨Prd.pr, ty_gv _ _, q_more tz _⟩
+  have n1 : Pr G Ax (Im b (nm b y) ∊R z ⊃ᶠ .ex (cl (A1 b)) (.ex b (gv (.tm b) ⋏ atx z ∊R))) := by -- from the case β to (∃β); with the elimination of (∃β) above, ∗11·61
+    have k : Pr G Ax (rat y (.ex b (gv (.tm b) ⋏ atx z ∊R)) ⊃ᶠ .ex (cl (A1 b)) (.ex b (gv (.tm b) ⋏ atx z ∊R))) := .exI hy tE (cl_pred PrA.pa)
+    have e : rat y (.ex b (gv (.tm b) ⋏ atx z ∊R)) = Im b (nm b y) ∊R z := by
+      show RF.ex b (atx y (gv (.tm b)) ⋏ atx y (atx z ∊R)) = _
+      rw [show atx y (atx z ∊R) = atx z ∊R from fix1 tz (fun _ => rfl) rfl, show atx y (gv (.tm b)) = nm b y from at_gv _ y]; rfl
+    rwa [e] at k
+  have m3 : Pr G Ax (Im b (nm b y) ∊R z ⊃ᶠ .ex b (R.xat z)) := s_impT F0.cc n1 (l37_24 tz) -- ∗11·23 . ∗11·55 . ∗10·5
   have m4 : Pr G Ax (rat z (xIn a (uD Ax R)) ≡ᶠ .ex b (R.xat z)) := by
     have k := (I.app).at1 hz; exact iff_syll F0.cc k (iff_rr (⟨Prd.pr, q_at (tyM R) hz⟩ : OK G (.ex b (R.xat z)))) -- ∗33·13
   show Pr G Ax (_ ⊃ᶠ (rat z (nm a x) ⊃ᶠ rat z (xIn a (uD Ax R))))
@@ -251,8 +278,6 @@ end Two
 end J
 end M3
 
-#print axioms M3.inn
-#print axioms M3.rl
 #print axioms M3.p37_101
 #print axioms M3.p37_102
 #print axioms M3.p37_103
@@ -271,6 +296,7 @@ end M3
 #print axioms M3.p37_23
 #print axioms M3.inCls
 #print axioms M3.p37_231
+#print axioms M3.l37_24
 #print axioms M3.p37_24
 #print axioms M3.prod_prd
 #print axioms M3.eq2_cong
@@ -293,11 +319,9 @@ end M3
 #print axioms M3.p37_62
 #print axioms M3.p37_63
 #print axioms M3.p37_64
-#print axioms M3.cap65
 #print axioms M3.at_flip
 #print axioms M3.Rela.of
 #print axioms M3.cap65_ok
-#print axioms M3.rcv
 #print axioms M3.rcv_at
 #print axioms M3.p37_65
 #print axioms M3.p37_66

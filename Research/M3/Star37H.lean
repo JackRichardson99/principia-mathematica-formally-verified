@@ -298,11 +298,6 @@ theorem k37_5 (hr : TY G (pushN (A2 a b) rnil) r) (hf : TY G (pushN (A2 (cl (A1 
 end Re
 end M3
 
-#print axioms M3.deF
-#print axioms M3.q35
-#print axioms M3.q353
-#print axioms M3.pQ
-#print axioms M3.DVV
 #print axioms M3.ty_nest
 #print axioms M3.at_nest
 #print axioms M3.ty35
@@ -336,5 +331,4 @@ end M3
 #print axioms M3.at_DVV
 #print axioms M3.k37_355
 #print axioms M3.k37_47
-#print axioms M3.q5
 #print axioms M3.k37_5

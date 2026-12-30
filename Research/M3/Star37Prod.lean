@@ -34,7 +34,7 @@ variable [P0 : PrA (A2 a b)] [P1 : PrA (A2 b c)] [P2 : PrA (A2 a c)] [Q0 : PrA (
   [M0 : Img11 G Ax a b] [M1 : Img11 G Ax b c] [M2 : Img11 G Ax a c] [W : Prod11 G Ax a b c] (P : Rl G a b) (Q : Rl G b c) (R : Rl G a c) (γ : Kls G (A1 c)) [r : RdC Ax P] [s : RdC Ax Q] [t : RdC Ax R]
 omit Q0 Q2 E0 E1 E1' E2' Ec in
 /-- **∗37·33**: (P | Q)‘‘γ = P‘‘Q‘‘γ. -/
-theorem p37_33 : Pr G Ax (P.prod Q “ γ ≐ P “ Q “ γ) := klAt _ _ fun x hx => by -- ∗10·11 . ∗20·43, let go by p. 272
+theorem p37_33 : Pr G Ax (P.prod Q “ γ ≐ P “ Q “ γ) := klAt _ _ fun x hx => by -- ∗10·11, uncited; ∗20·43, left out under p. 221
   have rich := Ea.rich; have cc := Ea.cc; have pb := P0.pa.2.1; have pc := P1.pa.2.1
   have tP : TY G (rpush b rnil) (atx x ∊P) := q_at (tyM P) hx; have tQ := tyM Q; have tγ := tyM γ
   have l1 := p37_1 (Ax := Ax) (P.prod Q) γ hx -- ∗37·1
@@ -339,8 +339,6 @@ end M3
 #print axioms M3.rdRef'
 #print axioms M3.p37_301
 #print axioms M3.p37_302
-#print axioms M3.imDD
-#print axioms M3.imII
 #print axioms M3.rdDD
 #print axioms M3.l37_32
 #print axioms M3.rdII

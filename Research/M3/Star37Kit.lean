@@ -130,9 +130,6 @@ theorem turn : Pr G Ax (IotaS id (A1 a) u (kIs K) ≡ᶠ IotaS id (A1 a) u (isK 
 end Is
 end M3
 
-#print axioms M3.imgK
-#print axioms M3.Kls.img
-#print axioms M3.Im
 #print axioms M3.at_Im
 #print axioms M3.ty_Im
 #print axioms M3.ok_Im

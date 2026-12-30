@@ -113,9 +113,6 @@ theorem k37_11 (hr : TY G (pushN (A2 a b) rnil) r) (hy : G y = some (cl (A1 b)))
 end Re
 end M3
 
-#print axioms M3.reF
-#print axioms M3.rE
-#print axioms M3.nm
 #print axioms M3.ty_reF
 #print axioms M3.reF_at
 #print axioms M3.eqNm
@@ -126,8 +123,6 @@ end M3
 #print axioms M3.eqR1
 #print axioms M3.V_re
 #print axioms M3.k37_111
-#print axioms M3.isDe
-#print axioms M3.deIs
 #print axioms M3.V_isDe
 #print axioms M3.ty_isDe
 #print axioms M3.k37_11

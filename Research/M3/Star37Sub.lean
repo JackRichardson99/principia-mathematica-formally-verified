@@ -85,8 +85,6 @@ end M3
 
 #print axioms M3.has_congr
 #print axioms M3.q_congr
-#print axioms M3.put1
-#print axioms M3.put2
 #print axioms M3.put1_act
 #print axioms M3.put2_act
 #print axioms M3.act1
