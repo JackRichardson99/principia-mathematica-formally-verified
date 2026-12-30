@@ -1,6 +1,6 @@
 # Cross-section dependency graph (CC-143)
 
-27 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
+Begun 27 December 2026 · Claude (AI-assisted) · provisional. Reviewed by Codex on 29 and 30 December 2026 in this state, which goes through ∗25; later sections are in later branches. A review is no independent verification.
 **Nothing here has been independently verified.** Covers the formalized material through ∗25, the existence of relations:
 all propositions of ∗22 (72, PR #198), ∗23 (72, PR #211), ∗24 (70, PR #218) and ∗25 (70, PR #224) have Lean results.
 
@@ -52,7 +52,8 @@ have references alone are counted apart. The page also counts by omission: which
 
 **How the figures come about: `SENSITIVITY.md`** (CC-150), with `sensitivity-*.csv`. It tells apart direct and transitive dependence, overlaps, and the sets that are jointly necessary, and
 names the single citations and classes on which most hangs. "Necessary" is about the inherited class there. Whether a *proposition* needs the PARTIAL number is another question: the table of pairs says
-for each whether some Lean proof does without it. No class is changed by any of this.
+for each whether some Lean proof does without it. A step listed beside the proof that uses it is not counted as a proof of its own; it had been until 30 December, and four pairs, at ∗20·56, ∗21·56 and ∗22·5, said wrongly that a proof does without the number.
+The rule goes by use: a complete proof that another complete proof uses is left out too, so "every Lean proof uses it" may be said too often. No class is changed by any of this.
 
 **∗23 has no printed reference.** PM say on p. 226 that its proofs are "precisely analogous" to those of ∗22. So each entry of ∗23 has one `printed` edge, "general analogy", to
 the entry of ∗22 with the same number, and `inherited_class` goes back through it. No route of ∗23 is EXACT, since there is nothing printed to compare: the best is EXACT-ANALOGUE. What
