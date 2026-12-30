@@ -213,15 +213,15 @@ theorem kI11 : Pr G Ax (IIis K L r (fI_ K L r)) := vO_11 (lawful1 L) (lawful2 K 
 theorem kC12 : Pr G Ax (CCo K L r (isV (op2 L K) (A2 t s) (fC_ K L r))) := vO_11 (lawful2 L K) (lawful2 K L) (fnC_ K L) hr
 /-- What is said of D‘R is said of the class of ∗33·11: ∗20·57. -/
 theorem putD {f C : RF} (hf : TY G (rpush (cl (A1 s)) rnil) f) (oC : OK G C) (e : ∀ g, G g = some (cl (A1 s)) → Pr G Ax (CoS (op1 K) (A1 s) (lett (A1 s) g) (fD_ K L r) ⊃ᶠ (rat g f ≡ᶠ C))) : Pr G Ax (DDo K L r f ≡ᶠ C) :=
-  .mp (vO_all (Ax := Ax) (lawful1 K) (lawful2 K L) (fnD_ K L) hr) (iotaS_put (Ax := Ax) (lawful1 K) (ty_vO (lawful1 K) (lawful2 K L) (fnD_ (Ax := Ax) K L).ty hr) (ty_fD_ K L hr) (F0.red PrA.pa (ty_fD_ K L hr)) hf oC e)
+  .mp (vO_all (Ax := Ax) (lawful1 (Ax := Ax) K) (lawful2 (Ax := Ax) K L) (fnD_ K L) hr) (iotaS_put (Ax := Ax) (lawful1 (Ax := Ax) K) (ty_vO (lawful1 (Ax := Ax) K) (lawful2 (Ax := Ax) K L) (fnD_ (Ax := Ax) K L).ty hr) (ty_fD_ K L hr) (F0.red PrA.pa (ty_fD_ K L hr)) hf oC e)
 theorem putI {f C : RF} (hf : TY G (rpush (cl (A1 t)) rnil) f) (oC : OK G C) (e : ∀ g, G g = some (cl (A1 t)) → Pr G Ax (CoS (op1 L) (A1 t) (lett (A1 t) g) (fI_ K L r) ⊃ᶠ (rat g f ≡ᶠ C))) : Pr G Ax (IIo K L r f ≡ᶠ C) :=
-  .mp (vO_all (Ax := Ax) (lawful1 L) (lawful2 K L) (fnI_ K L) hr) (iotaS_put (Ax := Ax) (lawful1 L) (ty_vO (lawful1 L) (lawful2 K L) (fnI_ (Ax := Ax) K L).ty hr) (ty_fI_ K L hr) (F0.red PrA.pa (ty_fI_ K L hr)) hf oC e)
+  .mp (vO_all (Ax := Ax) (lawful1 (Ax := Ax) L) (lawful2 (Ax := Ax) K L) (fnI_ K L) hr) (iotaS_put (Ax := Ax) (lawful1 (Ax := Ax) L) (ty_vO (lawful1 (Ax := Ax) L) (lawful2 (Ax := Ax) K L) (fnI_ (Ax := Ax) K L).ty hr) (ty_fI_ K L hr) (F0.red PrA.pa (ty_fI_ K L hr)) hf oC e)
 theorem putC {f C : RF} (hf : TY G (rpush (cl (A2 t s)) rnil) f) (oC : OK G C) (e : ∀ g, G g = some (cl (A2 t s)) → Pr G Ax (CoS (op2 L K) (A2 t s) (lett (A2 t s) g) (fC_ K L r) ⊃ᶠ (rat g f ≡ᶠ C))) : Pr G Ax (CCo K L r f ≡ᶠ C) :=
-  .mp (vO_all (Ax := Ax) (lawful2 L K) (lawful2 K L) (fnC_ K L) hr) (iotaS_put (Ax := Ax) (lawful2 L K) (ty_vO (lawful2 L K) (lawful2 K L) (fnC_ (Ax := Ax) K L).ty hr) (ty_fC_ K L hr) (F0.red PrA.pa (ty_fC_ K L hr)) hf oC e)
+  .mp (vO_all (Ax := Ax) (lawful2 (Ax := Ax) L K) (lawful2 (Ax := Ax) K L) (fnC_ K L) hr) (iotaS_put (Ax := Ax) (lawful2 (Ax := Ax) L K) (ty_vO (lawful2 (Ax := Ax) L K) (lawful2 (Ax := Ax) K L) (fnC_ (Ax := Ax) K L).ty hr) (ty_fC_ K L hr) (F0.red PrA.pa (ty_fC_ K L hr)) hf oC e)
 /-- D‘R = λ .≡. x̂{(∃y) . xRy} = λ. -/
 theorem DD_eq {q : RF} (hq : TY G (rpush s rnil) q) : Pr G Ax (DDis K L r q ≡ᶠ eq1 K (fD_ K L r) q) :=
-  putS_eq (lawful1 K) (ty_vO (lawful1 K) (lawful2 K L) (fnD_ (Ax := Ax) K L).ty hr) (ty_fD_ K L hr) (F0.red PrA.pa (ty_fD_ K L hr)) (vO_all (lawful1 K) (lawful2 K L) (fnD_ K L) hr) hq
+  putS_eq (lawful1 (Ax := Ax) K) (ty_vO (lawful1 (Ax := Ax) K) (lawful2 (Ax := Ax) K L) (fnD_ (Ax := Ax) K L).ty hr) (ty_fD_ K L hr) (F0.red PrA.pa (ty_fD_ K L hr)) (vO_all (lawful1 (Ax := Ax) K) (lawful2 (Ax := Ax) K L) (fnD_ K L) hr) hq
 theorem II_eq {q : RF} (hq : TY G (rpush t rnil) q) : Pr G Ax (IIis K L r q ≡ᶠ eq1 L (fI_ K L r) q) :=
-  putS_eq (lawful1 L) (ty_vO (lawful1 L) (lawful2 K L) (fnI_ (Ax := Ax) K L).ty hr) (ty_fI_ K L hr) (F0.red PrA.pa (ty_fI_ K L hr)) (vO_all (lawful1 L) (lawful2 K L) (fnI_ K L) hr) hq
+  putS_eq (lawful1 (Ax := Ax) L) (ty_vO (lawful1 (Ax := Ax) L) (lawful2 (Ax := Ax) K L) (fnI_ (Ax := Ax) K L).ty hr) (ty_fI_ K L hr) (F0.red PrA.pa (ty_fI_ K L hr)) (vO_all (lawful1 (Ax := Ax) L) (lawful2 (Ax := Ax) K L) (fnI_ K L) hr) hq
 end Dom
 end M3

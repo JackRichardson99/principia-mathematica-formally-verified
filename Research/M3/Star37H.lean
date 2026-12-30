@@ -92,7 +92,7 @@ theorem k30_42 (hf : TY G (pushN (A2 s t) rnil) f) (hf' : TY G (pushN (A2 s t) r
 omit [Prd t] in
 theorem ty_deF (hq : TY G (pushN (A2 (cl (A1 a)) t) rnil) q) (hQ : TY G (rpush a (rpush t rnil)) Q) : TY G (rpush t rnil) (deF a q Q) := ⟨cl_pred PrA.pa, ty_the _ (q_swap hq), q_EqS (law_id _) PrA.pa (q_lift hQ _) (cv_typed _ _)⟩
 omit [Prd t] in
-theorem at_deF (hQ : TY G (rpush a (rpush t rnil)) Q) (hy : G y = some t) : rat y (deF a q Q) = deIs a (rat y q) (rapply (under (openA (free y))) Q) := by
+theorem at_deF : rat y (deF a q Q) = deIs a (rat y q) (rapply (under (openA (free y))) Q) := by
   show RF.ex _ (rapply (under _) (the _ _) ⋏ rapply (under _) (EqS _ _ _ _)) = _
   rw [act_the _ (fun _ => rfl), apply_EqS (law_id _), under_cv', show rapply (under (openA (free y))) (exch q) = rat y q from ex_at y q]
   exact congrArg (fun w => RF.ex _ (the _ _ ⋏ EqS id (A1 a) w (cv (A1 a)))) (lift1_under _ _)
@@ -101,7 +101,7 @@ theorem deF_DDV (hr : TY G (pushN (A2 a b) rnil) r) (hq : TY G (pushN (A2 (cl (A
     Pr G Ax (rat y (deF a q (imF b (gv (.tm b)) r)) ≡ᶠ rat y (DDV (.cs a) (rE a b r) q)) := by
   have tI := ty_imF (G := G) (ty_gv (.tm b) rnil) hr; have R := rER (Ax := Ax) hr; have c := im_cla (Ax := Ax) (K := .tm a) (nmC hy) (relT hr)
   have o1 := qrat_ok hy (ty_deF hq tI); have o2 := qrat_ok hy (ty_DDV R.ty (.cs a) hq)
-  rw [at_deF tI hy, at_imF (ty_gv (.tm b) rnil) hr hy, at_gv] at *
+  rw [at_deF, at_imF (ty_gv (.tm b) rnil) hr hy, at_gv] at *
   have k2 := DDV_E (Ax := Ax) (.cs a) R.ty hq hy o1 fun g hg => by exact by5 F0.cc [V_re (Ax := Ax) hr hg hy, V_isDe (Ax := Ax) hq c.ty hy hg]
   have k1 : Pr G Ax (deIs a (rat y q) (im b (nm b y) r) ⊃ᶠ rat y (DDV (.cs a) (rE a b r) q)) := by
     have t2 := q_visV (G := G) (law_id (A1 a)) (B := rnil) c.ty
