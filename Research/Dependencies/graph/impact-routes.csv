@@ -1,4 +1,4 @@
-number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_behind_it_with_omitted,unaudited_behind_it_with_omitted,standing_with_omitted
+number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_behind_it_combined,unaudited_behind_it_combined,standing_combined
 ∗14·1,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗14·101,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗14·11,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
@@ -274,9 +274,9 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗23·7,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
 ∗23·72,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,∗20·13 ∗20·14,,PARTIAL behind it
 ∗23·73,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
-∗23·74,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗22·43,,PARTIAL behind it,∗20·13 ∗20·14 ∗22·43,,PARTIAL behind it
+∗23·74,PARTIAL,as in,∗20·13 ∗20·14 ∗22·43,,PARTIAL behind it,∗20·13 ∗20·14 ∗22·43,,PARTIAL behind it
 ∗23·8,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
-∗23·81,RECONSTRUCTED,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,∗20·13 ∗20·14,,PARTIAL behind it
+∗23·81,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,∗20·13 ∗20·14,,PARTIAL behind it
 ∗23·811,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
 ∗23·82,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,∗20·13 ∗20·14,,PARTIAL behind it
 ∗23·83,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
@@ -331,7 +331,7 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗24·41,EXACT,lines,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗24·411,PARTIAL,lines,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗24·412,PARTIAL,lines,∗20·13 ∗20·14 ∗24·23 ∗24·411,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·23 ∗24·411,,PARTIAL behind it
-∗24·42,EXACT,lines,∗20·13 ∗20·14 ∗24·411,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·411,,PARTIAL behind it
+∗24·42,EXACT,lines,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗24·43,EXACT,lines,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
 ∗24·431,PARTIAL,lines,∗20·13 ∗20·14 ∗24·24,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·24,,PARTIAL behind it
 ∗24·432,PARTIAL,lines,∗20·13 ∗20·14 ∗22·48 ∗24·35,,PARTIAL behind it,∗20·13 ∗20·14 ∗22·48 ∗24·35,,PARTIAL behind it
@@ -363,3 +363,73 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗24·61,EXACT,references,∗20·13 ∗20·14 ∗24·24,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·24,,PARTIAL behind it
 ∗24·62,EXACT,references,∗20·13 ∗20·14 ∗24·23,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·23,,PARTIAL behind it
 ∗24·63,EXACT-ANALOGUE,lines,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·1,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·101,PARTIAL,as in,∗24·101,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·101,,PARTIAL behind it
+∗25·102,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·103,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗25·104,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗25·105,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·11,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗25·12,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·13,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·14,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗25·141,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗25·15,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗25·17,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·21,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·22,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·23,PARTIAL,as in,∗20·13 ∗20·14 ∗24·23,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·23,,PARTIAL behind it
+∗25·24,PARTIAL,as in,∗20·13 ∗20·14 ∗24·24,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·24,,PARTIAL behind it
+∗25·26,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·27,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·3,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·31,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·311,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·312,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·313,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·32,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·33,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗25·34,PARTIAL,as in,∗20·13 ∗20·14 ∗22·48 ∗24·23 ∗24·34,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48 ∗24·23 ∗24·34,,PARTIAL behind it
+∗25·35,PARTIAL,as in,∗20·13 ∗20·14 ∗22·48 ∗24·35,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48 ∗24·35,,PARTIAL behind it
+∗25·36,PARTIAL,as in,∗20·13 ∗20·14 ∗24·24 ∗24·36,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·24 ∗24·36,,PARTIAL behind it
+∗25·37,PARTIAL,as in,∗20·13 ∗20·14 ∗24·37,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·37,,PARTIAL behind it
+∗25·38,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗22·48,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48,,PARTIAL behind it
+∗25·39,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·4,PARTIAL,as in,∗20·13 ∗20·14 ∗24·4,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·4,,PARTIAL behind it
+∗25·401,PARTIAL,as in,∗20·13 ∗20·14 ∗24·24 ∗24·401,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·24 ∗24·401,,PARTIAL behind it
+∗25·402,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗22·49 ∗22·55,,PARTIAL behind it,∗20·13 ∗20·14 ∗22·49 ∗22·55,,PARTIAL behind it
+∗25·41,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗25·411,PARTIAL,as in,∗20·13 ∗20·14 ∗24·411,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·411,,PARTIAL behind it
+∗25·412,PARTIAL,as in,∗20·13 ∗20·14 ∗24·23 ∗24·411 ∗24·412,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·23 ∗24·411 ∗24·412,,PARTIAL behind it
+∗25·42,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗25·43,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·431,PARTIAL,as in,∗20·13 ∗20·14 ∗24·24 ∗24·431,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·24 ∗24·431,,PARTIAL behind it
+∗25·432,PARTIAL,as in,∗20·13 ∗20·14 ∗22·48 ∗24·35 ∗24·432,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48 ∗24·35 ∗24·432,,PARTIAL behind it
+∗25·44,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗22·48 ∗24·24 ∗24·35 ∗24·431 ∗24·432,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48 ∗24·24 ∗24·35 ∗24·431 ∗24·432,,PARTIAL behind it
+∗25·45,PARTIAL,as in,∗20·13 ∗20·14 ∗24·45,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·45,,PARTIAL behind it
+∗25·46,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗24·45,,PARTIAL behind it,∗20·13 ∗20·14 ∗24·45,,PARTIAL behind it
+∗25·47,PARTIAL,as in,∗20·13 ∗20·14 ∗24·47,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·47,,PARTIAL behind it
+∗25·48,PARTIAL,as in,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48,,PARTIAL behind it
+∗25·481,PARTIAL,as in,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48 ∗24·481,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48 ∗24·481,,PARTIAL behind it
+∗25·482,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48,,PARTIAL behind it,∗20·13 ∗20·14 ∗22·48 ∗22·55 ∗24·24 ∗24·48,,PARTIAL behind it
+∗25·49,PARTIAL,as in,∗20·13 ∗20·14 ∗24·24 ∗24·49,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·24 ∗24·49,,PARTIAL behind it
+∗25·491,PARTIAL,as in,∗20·13 ∗20·14 ∗22·48 ∗24·4 ∗24·491,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48 ∗24·4 ∗24·491,,PARTIAL behind it
+∗25·492,PARTIAL,as in,∗20·13 ∗20·14 ∗22·48 ∗24·492,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48 ∗24·492,,PARTIAL behind it
+∗25·493,PARTIAL,as in,∗20·13 ∗20·14 ∗24·493,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·493,,PARTIAL behind it
+∗25·494,PARTIAL,as in,∗20·13 ∗20·14 ∗24·24 ∗24·494,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·24 ∗24·494,,PARTIAL behind it
+∗25·495,PARTIAL,as in,∗20·13 ∗20·14 ∗24·495,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·495,,PARTIAL behind it
+∗25·5,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗25·51,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·52,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗25·53,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·54,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·55,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·56,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·561,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗25·57,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗22·48,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗22·48,,PARTIAL behind it
+∗25·571,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗22·48,,PARTIAL behind it,∗20·13 ∗20·14 ∗22·48,,PARTIAL behind it
+∗25·58,EXACT-ANALOGUE,as in,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗25·6,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗25·61,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗24·24,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·24,,PARTIAL behind it
+∗25·62,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗24·23,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·23,,PARTIAL behind it
+∗25·63,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it

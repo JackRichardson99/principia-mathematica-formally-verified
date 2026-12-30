@@ -530,3 +530,6 @@ reconstruction of the demonstrated practice; neither is called the historical ca
 
 Second part, 27 Dec: draft pull requests #216 to #219, `handover/cc-170-2/UPDATE.md`. ∗24 is proved, the last 21 routes of ∗14, ∗20 and ∗21 are classed, and no least calculus gives the four propositions of
 ∗9. The graph goes through ∗24. All open points are together in §5 there.
+
+CC-171, 28 Dec: the two figures for inherited PARTIAL, 114 and 137 of 193, are both quoted, and `Research/Dependencies/graph/INHERITED-FIGURES.md` defines the scope of each. This settles question 1 of
+`handover/cc-170-2/UPDATE.md` §5, which stays as it was written.

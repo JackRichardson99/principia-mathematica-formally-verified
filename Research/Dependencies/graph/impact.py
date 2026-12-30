@@ -131,11 +131,11 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
            "An EXACT route inherits PARTIAL if its citations go back to a PARTIAL one. \"Repair\" only supposes that a route were no longer PARTIAL. It does not say that this is possible:",
            "most of them are PARTIAL for an omission in the print, and what can be done about it is for the audits to say. A route is freed only when *every* PARTIAL route behind it is repaired. What it then inherits may still be",
            "RECONSTRUCTED, and an unaudited number behind it stays unaudited.", "",
-           "Two readings are kept apart. *Printed*: the citations that PM print. *With omitted*: also the references that PM say they leave out, from ∗22·52 on.", "",
+           "Two readings are kept apart. *Printed*: the citations that PM print. *Combined*: also the references that PM say they leave out, from ∗22·52 on. For a route of ∗23 or ∗25 that follows the printed model and the relation proof at once, and so names more sources than the audits do; it is not the inherited class of the route. `INHERITED-FIGURES.md` defines the readings. For EXACT routes, which are all that the tables below count unless they say otherwise, it is the same as `with_omitted`.", "",
            f"## The {len(partial)} PARTIAL routes, ranked", "",
            "\"Behind\" counts the routes that go back to it; these counts overlap. \"Freed alone\": by this one repair. \"Share\": each EXACT route that inherits PARTIAL is one point, divided equally among the",
            "PARTIAL routes behind it. So the shares do not overlap, and add up to the number of these routes. The ranking goes by the share.", "",
-           row(["", "Route", "Why it is PARTIAL", "Behind EXACT", "… on lines", "… on references", "Behind any route", "Freed alone, EXACT", "… any", "Share", "With omitted: behind EXACT", "freed alone", "share"]), "|---" * 13 + "|"]
+           row(["", "Route", "Why it is PARTIAL", "Behind EXACT", "… on lines", "… on references", "Behind any route", "Freed alone, EXACT", "… any", "Share", "Combined: behind EXACT", "freed alone", "share"]), "|---" * 13 + "|"]
     for r in ranked:
         if r[10] or r[14]:
             out.append(row([r[0], r[1], r[4].replace("|", "/"), r[7], r[8], r[9], r[10], r[11], r[12], r[13], r[14], r[15], r[16]]))
@@ -144,7 +144,7 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
             f"Nothing that has a class goes back to the other {len(idle)}: {', '.join(idle)}. Repairing one of them changes that route alone.", "",
             "## The best repairs together", "",
             "For each number of repairs, the most EXACT routes that can be freed, found by trying every set. The last column but one leaves out those with an unaudited number of ∗14 or later behind them.", ""]
-    for title, nd, bl in (("Printed", need, blind), ("With omitted", need2, blind2)):
+    for title, nd, bl in (("Printed", need, blind), ("Combined", need2, blind2)):
         out += [row([title, "Repair", "EXACT routes freed", "… on lines", "… on references", "… with nothing unaudited behind", f"Freed among all {len(nd)} that inherit PARTIAL"]), "|---" * 7 + "|"]
         for k, top, sets in best_sets(nd, exact, 6):
             f = freed(nd, set(sets[0]))
@@ -158,10 +158,10 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
     out += ["## The omissions behind it", "",
             "The same count, by what is wanting and not by route. \"Allowed\" supposes that this one reference might be left out everywhere without making a route PARTIAL. It is a calculation and",
             "not a proposal: the approved standard allows none of these. The share is reckoned as above, among the omissions.", "",
-            row(["Not cited", "PARTIAL routes that want it", "… and nothing else", "Behind EXACT", "If it alone were allowed: EXACT freed", "Share", "With omitted: behind EXACT", "freed", "share"]), "|---" * 9 + "|"]
+            row(["Not cited", "PARTIAL routes that want it", "… and nothing else", "Behind EXACT", "If it alone were allowed: EXACT freed", "Share", "Combined: behind EXACT", "freed", "share"]), "|---" * 9 + "|"]
     out += [row([x, sum(x in s for s in lacks.values()), names(m for m in partial if lacks[m] == {x}) or "none", holds(wants, x, exact), alone(wants, x, exact), num(part[x]),
                  holds(wants2, x, exact), alone(wants2, x, exact), num(part2[x])]) for x in found]
-    out += ["", row(["Allowed together", "EXACT routes freed, printed", "… and with omitted"]), "|---|---|---|"]
+    out += ["", row(["Allowed together", "EXACT routes freed, printed", "… and combined"]), "|---|---|---|"]
     for k, top, sets in best_sets(wants, exact, 4)[1:]:
         for x in sets[:3]:
             out.append(row([", ".join(sorted(x)), top, sum(n in freed(wants2, set(x)) for n in exact)]))
@@ -170,7 +170,7 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
             "On lines: PM print a demonstration, and it was compared line by line. On references: PM print only a bracket of references, so there were no lines to compare.", "",
             "An unaudited number is never taken as cleared. ∗1 to ∗13 have no classes at all, and nearly every route goes back to them, so even the last row does not say that everything behind a route is sound.", ""]
     order_of = ["PARTIAL behind it", "PARTIAL and unaudited behind it", "nothing PARTIAL known, unaudited behind it", "nothing PARTIAL and nothing unaudited from ∗14 on"]
-    for title, col in (("Printed", 5), ("With omitted", 8)):
+    for title, col in (("Printed", 5), ("Combined", 8)):
         k = Counter((r[2] == "references", r[col]) for r in routes if r[1] == "EXACT")
         out += [row([title, "On lines", "On references", "All"]), "|---|---|---|---|"]
         out += [row([w, k[False, w], k[True, w], k[False, w] + k[True, w]]) for w in order_of]
@@ -178,16 +178,16 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
     out += ["## Unaudited and unresolved numbers", ""]
     if unaudited:
         out += [f"{len(unaudited)} numbers of ∗14 or later have no class. What they would get is not known: none counts as EXACT, and none as PARTIAL.", "",
-                row(["Number", "Older word", "Behind EXACT, printed", "… that has nothing PARTIAL behind it", "Behind EXACT, with omitted", "PARTIAL behind the number itself"]), "|---|---|---|---|---|---|"]
+                row(["Number", "Older word", "Behind EXACT, printed", "… that has nothing PARTIAL behind it", "Behind EXACT, combined", "PARTIAL behind the number itself"]), "|---|---|---|---|---|---|"]
         out += [row([r[0], r[1] or "none", r[2], r[4], r[5], r[6] or "none"]) for r in unaudited if r[2] or r[5]]
         rest = [r[0] for r in unaudited if not (r[2] or r[5])]
         out += ["", "No EXACT route goes back to: " + (", ".join(rest) or "none") + ".", ""]
     else:
-        out += ["Every proposition of ∗14 and ∗20 to ∗24 that has a Lean route, or stands behind one, has been audited. ∗1 to ∗13 have not been, and nothing here clears them.", ""]
+        out += ["Every proposition of ∗14 and ∗20 to ∗25 that has a Lean route, or stands behind one, has been audited. ∗1 to ∗13 have not been, and nothing here clears them.", ""]
     if unsettled:
         out += [f"UNRESOLVED: {', '.join(star(m) for m in sorted(unsettled, key=order))}. The text does not settle the class, so it counts neither as PARTIAL nor as cleared. No route that has a class goes back to it.", ""]
     heads = (["rank", "number", "page", "basis", "why_partial", "partial_behind_it", "cited_directly_by", "behind_exact", "behind_exact_on_lines", "behind_exact_on_references", "behind_any", "exact_freed_alone",
-              "any_freed_alone", "share", "behind_exact_with_omitted", "exact_freed_alone_with_omitted", "share_with_omitted"],
-             ["number", "local_class", "basis", "partial_behind_it", "unaudited_behind_it", "standing", "partial_behind_it_with_omitted", "unaudited_behind_it_with_omitted", "standing_with_omitted"],
-             ["number", "older_word", "behind_exact", "behind_any", "behind_exact_with_nothing_partial", "behind_exact_with_omitted", "partial_behind_the_number"])
+              "any_freed_alone", "share", "behind_exact_combined", "exact_freed_alone_combined", "share_combined"],
+             ["number", "local_class", "basis", "partial_behind_it", "unaudited_behind_it", "standing", "partial_behind_it_combined", "unaudited_behind_it_combined", "standing_combined"],
+             ["number", "older_word", "behind_exact", "behind_any", "behind_exact_with_nothing_partial", "behind_exact_combined", "partial_behind_the_number"])
     return {"impact-partial.csv": (heads[0], ranked), "impact-routes.csv": (heads[1], routes), "impact-unaudited.csv": (heads[2], unaudited)}, "\n".join(out)
