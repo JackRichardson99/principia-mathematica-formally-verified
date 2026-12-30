@@ -1,7 +1,7 @@
 import Research.M3.Star22Rest
 /-
 CC-142, audit of the routes of ∗22 · Citations that are discharged by a definition.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
 Jack's decision on CC-126 (26 December 2026): "A definitionally vacuous citation may count as
 discharged under T2 if Lean checks the definitional identity. Record it as definitionally discharged

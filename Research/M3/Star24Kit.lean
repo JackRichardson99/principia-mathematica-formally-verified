@@ -1,7 +1,7 @@
 import Research.M3.Star22Audit
 /-
 Assignment "∗24" · Tools for ∗24: classes with their types, the premisses, and ∗22 in the form that ∗24 cites.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
   `Kls G as`     α, β, γ, κ …: a significant function of the arguments `as`, for the class ẑ(φz) it determines (p. 217).
                α ∩ β, α ∪ β, − α, α − β are ∗22·02·03·04·05 at these functions
