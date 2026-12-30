@@ -18,7 +18,7 @@ local notation "TY" => QTyped Predicative
 
 /-- **∗37·02** -/
 def reF (a b : RTy) [Prd b] (r : RF) : RF := EqS id (A1 a) (lN (A1 a) (cv (A1 a))) (imF b (gv (.tm b)) r)
-def rE (a b : RTy) [Prd a] [Prd b] (r : RF) : RF := isR (.cs a) (.cs b) (reF a b r)
+abbrev rE (a b : RTy) [Prd a] [Prd b] (r : RF) : RF := isR (.cs a) (.cs b) (reF a b r)
 
 section Re
 variable [F0 : Red12 G Ax] [Prd a] [Prd b] [Prd c] [Prd s] [Prd t] [Prd u] [Prd v] {φ ψ χ r r' q p C : RF} {x y z g h : Nat} {K : Kd s} {L : Kd t} {M : Kd u}
