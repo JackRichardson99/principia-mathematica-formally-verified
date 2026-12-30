@@ -216,7 +216,7 @@ The rule:
 Status, three things kept apart:
 
 - **Decided** on 30 December 2026 by the project's coordinator, another Claude, under the authority that Jack delegated on 29 December for the open decisions.
-- **Codex advised both**, in its reviews of ∗30 (§3), ∗31 (§§4 and 7) and ∗32 (§§3, 4 and 8). It read the notices in a transcription; we read them on the page images (Michigan copy, one reader). Its advice does not adopt the rule.
+- **Codex advised both**, in its reviews of ∗30 (§3), ∗31 (§§4 and 7), ∗32 (§§3, 4 and 8) and ∗33 (§§3 and 7). It read the notices in a transcription; we read them on the page images (Michigan copy, one reader). Its advice does not adopt the rule.
 - **Not adopted by Jack in his own words.** Until he does, the rule is provisional.
 
 **(1) P. 257 (N22) is in force from ∗32·14 on, for ∗20·57 and nothing else.** After ∗32·133 PM say: "The use of ∗20·57 will in general be tacit. It happens constantly that we have propositions such as ∗32·13, in which a descriptive expression is shown to be identical with a class. In such cases, whenever the properties of the class are asserted of the descriptive expression, ∗20·57 is relevant."
@@ -226,9 +226,21 @@ Status, three things kept apart:
 - **Not ∗21·57.** A descriptive expression for a relation, as CnvʻP, has nothing from this page. An expression for a class that a relation determines, as the class of referents of y in ∗32·13, is one for a class and is covered.
 - **It lets go a reference and nothing else.** The identity must itself be proved, and cited where the route uses it. **That it must be cited there is a safeguard of this project and not in PM's words:** they speak of an expression that "is shown to be identical with a class", which can mean shown earlier. But they announce only that ∗20·57 will be left out, and nothing about the proposition that gives the identity. An uncited change of scope, assumption of existence or turning round of an identity stays an uncited need.
   ∗20·57 has the class first, "ẑ(φz) = (ια)(fα)". ∗32·11 has that order. ∗32·13 has the other, and ∗20·59, by which PM get it, is not named in the notice.
-- **A wider reading, possible and not adopted.** The notice could also cover the turning of ∗32·13 that ∗20·57 needs. For it: ∗32·13 is PM's own example, and just before, at ∗32·132 and ·133, they cite ∗32·13 (∗32·131) with ∗20·57 and say nothing of ∗20·59. Against it: the notice names one proposition, ∗20·59 is a theorem of its own, and PM cite it at ∗32·13 and ·131.
-  Codex recommended keeping the narrow reading "for now", and the coordinator kept it on 30 December 2026. If the wider one is ever adopted, its limits are Codex's: only the conversion needed to apply ∗20·57, and only for an identity between a class and a description that the route expressly cites; the conversion is shown, and ∗20·59 stays among the sources when omitted references are followed;
-  nothing changes at ∗32·132 and ·133; no other identity may be turned round, and ∗21·57 stays out. Its effect in ∗32: ∗32·18 and ·181 would go from PARTIAL to EXACT, both inheriting PARTIAL, and no other class would change.
+- **Two wider readings, possible and not adopted.** They are separate questions, and the second goes further. Codex advised against both "for now", and the coordinator kept the rule as it is, on 30 December 2026, after the reviews of ∗32 and again of ∗33. Neither would reach back before ∗32·14 or cover ∗21·57.
+
+  *First extension: the notice also covers turning the identity round (∗20·59).*
+  - For it: ∗32·13 is PM's own example, and it has the description first. Before the notice, at ∗32·132 and ·133, they cite ∗32·13 (∗32·131) with ∗20·57 and say nothing of ∗20·59. **After it, at ∗33·13 (p. 263), they do so again: "[∗33·11 . ∗20·3·57]", and ∗33·11 has the description first.** Codex finds the case "appreciably stronger" for that.
+  - Against it: the notice names one proposition. ∗20·59 is a theorem of its own, and PM cite it at ∗32·13 ·131 and ∗33·11. At ∗33·13 they cite ∗20·57 itself, so what is left out there is ∗20·59 alone.
+  - Limits, if it is adopted (Codex's): only the turning that one application of ∗20·57 needs; the identity is cited; the conversion is shown; ∗20·59 stays among the sources when omitted references are followed; no other identity may be turned round.
+  - Effect: ∗32·18 ·181 and ∗33·13 to EXACT, ∗33·131 ·132 to EXACT-ANALOGUE. ∗33 would have 8 EXACT, 9 EXACT-ANALOGUE, 6 RECONSTRUCTED, 46 PARTIAL, for 7, 7, 6, 49.
+
+  *Second extension: besides that, the identity need not be cited where it is used, if it has been shown before.*
+  - For it: "is shown to be identical with a class" can mean shown earlier. In ∗33 PM go on using what ∗33·13 ·131 ·132 give, and do not print ∗33·11 ·111 ·112 each time.
+  - Against it: the auditor would have to supply a proposition that the demonstration does not name, and there can be more than one, each with its own needs of scope and reducibility. At ∗33·13 PM do name the identity, and ∗20·57 too.
+  - Limits: none have been worked out. Codex does not yet find in it "a sufficiently determinate permission".
+  - Effect: in ∗33, with the first, 19 EXACT, 13 EXACT-ANALOGUE, 7 RECONSTRUCTED, 30 PARTIAL. ∗33·28 stays PARTIAL even so, because its proof exchanges two quantifiers. For ∗32 it has not been worked out.
+
+  The figures for ∗33 are Codex's, on the classes first submitted (PR #237, commit 7ddb14a), and have to be made again if a class of ∗33 changes.
 - **Each use is recorded** in `T4-STEPS.csv` of its section, with the page, and in columns of these names: "identity", the identity as the route has it; "property_transferred"; "lean_lemma", the lemma that makes the transfer; "identity_between", which says "classes". As for every notice, "derivation" has the references that PM leave out, so here ∗20·57 alone; "what_is_done" names the proposition that proves the identity and the one that PM cite. The auditor has to see that the identity is proved in Lean and that both its sides are of a type of classes, and only then writes "classes".
   The dependency graph checks only what the fields say. It cannot tell a class from a relation.
 - **Inheritance.** With omitted references followed, the route has ∗20·57 behind it. ∗20·57 is PARTIAL, so such a route inherits PARTIAL in that reading, also if it is EXACT itself.
@@ -246,8 +258,11 @@ PM name the numbers for relations only. Those for classes are ours, as the like 
 
 - **Conditions.** The equivalence is the last line before "Prop". Its sides are the sides of the equation, in the same order. x and y are real variables, different from each other, and free neither in the hypothesis nor in what is equated. The hypothesis and its scope do not change: "p .⊃. xRy :≡: xSy" is another formula and does not count. The types are right. Where a side is a description, as Rʻu, it must also be proved that it exists and that its scope is right: two descriptions that describe nothing make "x ∈ Rʻu .≡. x ∈ Sʻv" true and "Rʻu = Sʻv" false. The notice supplies neither.
 - **Not covered:** an implication one way, an inclusion, an equation turned round, extensionality in the middle of a proof, or any further step.
-- **Switched off.** The check of such endings in the dependency graph is not sound yet. Codex's review of ∗31 (§4.2) found that it accepted malformed evidence; its review of ∗32 (§8) found those cases mended, and others open, first that a relative product "S | T" could be cut short on the way to the check. **Until it is corrected and Codex has reviewed it, no route may rely on p. 272,** and one that leaves out ∗21·43 there is not to be classed EXACT on the strength of this page. No route has reached ∗34 yet.
-- **When it is in force,** each use is recorded with "last_line" and "proposition", as PM print them, and "ending_checked", which begins with "yes" once the auditor has seen that the line is PM's last, that x and y have the right types, that neither is free in the hypothesis, and that whatever the descriptions and their scopes require has been proved. If a form has to be normalized for the check, as by renaming a bound variable, it stands in a field of its own beside PM's wording, never in its place.
+- **Switched off.** The check of such endings in the dependency graph is not sound yet. Codex's review of ∗31 (§4.2) found that it accepted malformed evidence; its review of ∗32 (§8) found those mended, and a relative product "S | T" cut short on the way to the check; its review of ∗33 (§7) found that mended too, and others open, first that a description written with "ι" passed where one written with "℩" was refused. **Until it is corrected and Codex has reviewed it, no route may rely on p. 272,** and one that leaves out ∗21·43 there is not to be classed EXACT on the strength of this page. No route has reached ∗34 yet.
+- **When it is in force,** each use is recorded in these fields:
+  - "last_line" and "proposition": the form that is checked. "ending_form": exactly "as printed" or "normalized". With "normalized", as after renaming a bound variable, "ending_as_printed" has PM's own wording; with "as printed" it is empty.
+  - "ending_obligations": "none", once whatever the descriptions and their scopes require has been proved. "ending_checked": "yes", once the auditor has seen that the line is PM's last, that each letter is of the kind it is taken for, that x and y have the right types and are not free in the hypothesis, and that a normalized form says what the print says.
+  - The dependency graph reads these fields and nothing in prose. In them a description is written with "℩" or "ʻ" and in no other way. For now it refuses every description, on either side or inside one, until there is a separate decision; and a formula where a term is needed. **The first proposed uses are reviewed one by one before a class rests on them.**
 - ∗20·43 is covered by p. 221 as well, on its own terms (§4.5 (1)). One occurrence is recorded once.
 
 **No class of ∗14 to ∗31 changes.** No route there uses either notice. The first uses of p. 257 are in ∗32.
@@ -287,7 +302,7 @@ do, and the Lean theorem in which the exchange stands by itself.
 | inherits | the routes that give that class, and apart from them those that have no class yet: "unaudited: …" |
 
 A weak inherited class does not lower the local one, and a strong local class does not cover a weak inherited one. Both must be
-given when a route is cited as EXACT. An unaudited number is never counted as a class.
+given when a route is cited as EXACT. An unaudited number is never counted as a class. UNRESOLVED is the weakest in that order, so a route with an UNRESOLVED and a PARTIAL one behind it inherits UNRESOLVED; how many go back to a PARTIAL route is another count and is named so.
 
 ## 8. Basis of comparison
 
@@ -301,6 +316,8 @@ tacit_steps, exchanges, discharged_by_definition, emendations, uncited, lean_rou
 
 "class_before" is the class or word given last before this table, with its meaning then. The other rules of version 1 §4
 (own text, emended is not wrong, one route one class, premisses apart, earlier records stay) hold still.
+
+From ∗33 on there are two columns more, for the dependency graph: "uncited_numbers" in `ROUTE-CLASSES.csv`, only the numbers that are used and not cited, or "none"; and "printed_here" in `CONCORDANCE.csv`, what the page prints at that line, or "none".
 
 ## 10. Versions
 
