@@ -12,8 +12,8 @@ For the EXACT routes that inherit PARTIAL. The first count is what repairing the
 
 | PARTIAL route | Freed if repaired first | Freed if repaired last | Direct only | Direct and transitive | Transitive only | Some Lean proof does without it | Every Lean proof uses it |
 |---|---|---|---|---|---|---|---|
-| ∗20·14 | 0 | 104 | 1 | 0 | 103 | 57 | 47 |
-| ∗20·13 | 0 | 89 | 1 | 0 | 88 | 42 | 47 |
+| ∗20·14 | 0 | 104 | 1 | 0 | 103 | 56 | 48 |
+| ∗20·13 | 0 | 89 | 1 | 0 | 88 | 41 | 48 |
 | ∗21·13 | 0 | 15 | 1 | 0 | 14 | 15 | 0 |
 | ∗21·14 | 0 | 15 | 1 | 0 | 14 | 15 | 0 |
 | ∗14·202 | 8 | 8 | 3 | 1 | 4 | 8 | 0 |
@@ -39,7 +39,7 @@ For the EXACT routes that inherit PARTIAL. The first count is what repairing the
 92 inherit only through others.
 
 The last two columns are about Lean and not about the print. Where some Lean proof does without the number, the *proposition* does not need it, though the printed route goes back to it. The proof is named in
-`sensitivity-pairs.csv`. For 64 of the 114 routes this is so for each PARTIAL number behind it, taken singly. It does not make the route less PARTIAL in what it inherits, and it does not show that the
+`sensitivity-pairs.csv`. For 63 of the 114 routes this is so for each PARTIAL number behind it, taken singly. It does not make the route less PARTIAL in what it inherits, and it does not show that the
 proof found proves nothing equivalent in a lemma without a number.
 
 ## Overlaps
