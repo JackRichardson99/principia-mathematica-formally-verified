@@ -12,16 +12,17 @@ For the EXACT routes that inherit PARTIAL. The first count is what repairing the
 
 | PARTIAL route | Freed if repaired first | Freed if repaired last | Direct only | Direct and transitive | Transitive only | Some Lean proof does without it | Every Lean proof uses it |
 |---|---|---|---|---|---|---|---|
-| ∗20·14 | 0 | 107 | 1 | 0 | 106 | 60 | 47 |
-| ∗20·13 | 0 | 89 | 1 | 0 | 88 | 42 | 47 |
-| ∗14·202 | 16 | 20 | 4 | 1 | 15 | 11 | 9 |
-| ∗21·13 | 0 | 18 | 1 | 0 | 17 | 18 | 0 |
-| ∗21·14 | 0 | 18 | 1 | 0 | 17 | 18 | 0 |
+| ∗20·14 | 0 | 112 | 1 | 0 | 111 | 62 | 50 |
+| ∗20·13 | 0 | 91 | 1 | 0 | 90 | 44 | 47 |
+| ∗14·202 | 17 | 22 | 4 | 1 | 17 | 12 | 10 |
+| ∗21·13 | 0 | 21 | 1 | 0 | 20 | 18 | 3 |
+| ∗21·14 | 0 | 21 | 1 | 0 | 20 | 18 | 3 |
 | ∗22·48 | 0 | 6 | 1 | 0 | 5 | 3 | 3 |
 | ∗20·4 | 0 | 4 | 1 | 0 | 3 | 0 | 4 |
 | ∗14·111 | 3 | 3 | 0 | 1 | 2 | 2 | 1 |
 | ∗22·43 | 1 | 3 | 2 | 0 | 1 | 0 | 3 |
 | ∗24·24 | 0 | 3 | 1 | 0 | 2 | 0 | 3 |
+| ∗31·1 | 1 | 3 | 2 | 0 | 1 | 1 | 2 |
 | ∗14·241 | 0 | 2 | 1 | 0 | 1 | 0 | 2 |
 | ∗20·19 | 0 | 2 | 2 | 0 | 0 | 2 | 0 |
 | ∗22·55 | 0 | 2 | 1 | 0 | 1 | 0 | 2 |
@@ -38,48 +39,57 @@ For the EXACT routes that inherit PARTIAL. The first count is what repairing the
 | ∗24·45 | 0 | 1 | 1 | 0 | 0 | 1 | 0 |
 | ∗24·48 | 0 | 1 | 1 | 0 | 0 | 0 | 1 |
 | ∗30·41 | 0 | 1 | 1 | 0 | 0 | 0 | 1 |
+| ∗31·12 | 0 | 1 | 0 | 0 | 1 | 1 | 0 |
+| ∗31·131 | 0 | 1 | 0 | 0 | 1 | 1 | 0 |
+| ∗31·33 | 0 | 1 | 0 | 0 | 1 | 1 | 0 |
+| ∗31·51 | 0 | 1 | 1 | 0 | 0 | 0 | 1 |
 
-290 pairs in all: 28 direct only, 2 both, 260 transitive only. 26 of the 129 routes cite a PARTIAL route themselves; the other
-103 inherit only through others.
+312 pairs in all: 31 direct only, 2 both, 279 transitive only. 29 of the 136 routes cite a PARTIAL route themselves; the other
+107 inherit only through others.
 
 The last two columns are about Lean and not about the print. Where some Lean proof does without the number, the *proposition* does not need it, though the printed route goes back to it. The proof is named in
-`sensitivity-pairs.csv`. For 67 of the 129 routes this is so for each PARTIAL number behind it, taken singly. It does not make the route less PARTIAL in what it inherits, and it does not show that the
+`sensitivity-pairs.csv`. For 69 of the 136 routes this is so for each PARTIAL number behind it, taken singly. It does not make the route less PARTIAL in what it inherits, and it does not show that the
 proof found proves nothing equivalent in a lemma without a number.
 
 ## Overlaps
 
 How many EXACT routes have both behind them. On the diagonal: how many have the one.
 
-|  | ∗20·14 | ∗20·13 | ∗14·202 | ∗21·13 | ∗21·14 | ∗22·48 | ∗20·4 | ∗14·111 | ∗22·43 | ∗24·24 | ∗14·241 | ∗20·19 | ∗22·55 | ∗14·142 | ∗14·32 | ∗21·19 | ∗21·4 | ∗22·49 | ∗22·94 | ∗24·23 | ∗24·35 | ∗24·431 | ∗24·432 | ∗24·45 | ∗24·48 | ∗30·41 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **∗20·14** | 107 | 89 | 2 | 18 | 18 | 6 | 4 |  | 2 | 3 | 1 | 2 | 2 | 1 |  | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| **∗20·13** | 89 | 89 |  |  |  | 6 | 4 |  | 2 | 3 |  | 2 | 2 |  |  |  |  | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |  |
-| **∗14·202** | 2 |  | 20 | 2 | 2 |  |  |  |  |  | 2 |  |  | 1 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |
-| **∗21·13** | 18 |  | 2 | 18 | 18 |  |  |  |  |  | 1 |  |  | 1 |  | 1 | 1 |  |  |  |  |  |  |  |  | 1 |
-| **∗21·14** | 18 |  | 2 | 18 | 18 |  |  |  |  |  | 1 |  |  | 1 |  | 1 | 1 |  |  |  |  |  |  |  |  | 1 |
-| **∗22·48** | 6 | 6 |  |  |  | 6 |  |  |  | 2 |  |  | 1 |  |  |  |  |  |  |  | 1 | 1 | 1 |  | 1 |  |
-| **∗20·4** | 4 | 4 |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗14·111** |  |  |  |  |  |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗22·43** | 2 | 2 |  |  |  |  |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗24·24** | 3 | 3 |  |  |  | 2 |  |  |  | 3 |  |  | 1 |  |  |  |  |  |  |  | 1 | 1 | 1 |  | 1 |  |
-| **∗14·241** | 1 |  | 2 | 1 | 1 |  |  |  |  |  | 2 |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |
-| **∗20·19** | 2 | 2 |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **∗22·55** | 2 | 2 |  |  |  | 1 |  |  |  | 1 |  |  | 2 |  |  |  |  | 1 |  |  |  |  |  |  | 1 |  |
-| **∗14·142** | 1 |  | 1 | 1 | 1 |  |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |
-| **∗14·32** |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| **∗21·19** | 1 |  |  | 1 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |
-| **∗21·4** | 1 |  |  | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |
-| **∗22·49** | 1 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
-| **∗22·94** | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
-| **∗24·23** | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
-| **∗24·35** | 1 | 1 |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 |  |  |  |
-| **∗24·431** | 1 | 1 |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 |  |  |  |
-| **∗24·432** | 1 | 1 |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 |  |  |  |
-| **∗24·45** | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |
-| **∗24·48** | 1 | 1 |  |  |  | 1 |  |  |  | 1 |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |
-| **∗30·41** | 1 |  | 1 | 1 | 1 |  |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |
+|  | ∗20·14 | ∗20·13 | ∗14·202 | ∗21·13 | ∗21·14 | ∗22·48 | ∗20·4 | ∗14·111 | ∗22·43 | ∗24·24 | ∗31·1 | ∗14·241 | ∗20·19 | ∗22·55 | ∗14·142 | ∗14·32 | ∗21·19 | ∗21·4 | ∗22·49 | ∗22·94 | ∗24·23 | ∗24·35 | ∗24·431 | ∗24·432 | ∗24·45 | ∗24·48 | ∗30·41 | ∗31·12 | ∗31·131 | ∗31·33 | ∗31·51 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **∗20·14** | 112 | 91 | 3 | 21 | 21 | 6 | 4 |  | 2 | 3 | 2 | 1 | 2 | 2 | 1 |  | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| **∗20·13** | 91 | 91 |  |  |  | 6 | 4 |  | 2 | 3 |  |  | 2 | 2 |  |  |  |  | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |  |  |  |  |  |
+| **∗14·202** | 3 |  | 22 | 3 | 3 |  |  |  |  |  | 1 | 2 |  |  | 1 | 1 |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 | 1 |
+| **∗21·13** | 21 |  | 3 | 21 | 21 |  |  |  |  |  | 2 | 1 |  |  | 1 |  | 1 | 1 |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 | 1 |
+| **∗21·14** | 21 |  | 3 | 21 | 21 |  |  |  |  |  | 2 | 1 |  |  | 1 |  | 1 | 1 |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 | 1 |
+| **∗22·48** | 6 | 6 |  |  |  | 6 |  |  |  | 2 |  |  |  | 1 |  |  |  |  |  |  |  | 1 | 1 | 1 |  | 1 |  |  |  |  |  |
+| **∗20·4** | 4 | 4 |  |  |  |  | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗14·111** |  |  |  |  |  |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗22·43** | 2 | 2 |  |  |  |  |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗24·24** | 3 | 3 |  |  |  | 2 |  |  |  | 3 |  |  |  | 1 |  |  |  |  |  |  |  | 1 | 1 | 1 |  | 1 |  |  |  |  |  |
+| **∗31·1** | 2 |  | 1 | 2 | 2 |  |  |  |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 |
+| **∗14·241** | 1 |  | 2 | 1 | 1 |  |  |  |  |  |  | 2 |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
+| **∗20·19** | 2 | 2 |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗22·55** | 2 | 2 |  |  |  | 1 |  |  |  | 1 |  |  |  | 2 |  |  |  |  | 1 |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| **∗14·142** | 1 |  | 1 | 1 | 1 |  |  |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
+| **∗14·32** |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗21·19** | 1 |  |  | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗21·4** | 1 |  |  | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗22·49** | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |
+| **∗22·94** | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
+| **∗24·23** | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |
+| **∗24·35** | 1 | 1 |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 |  |  |  |  |  |  |  |
+| **∗24·431** | 1 | 1 |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 |  |  |  |  |  |  |  |
+| **∗24·432** | 1 | 1 |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 |  |  |  |  |  |  |  |
+| **∗24·45** | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| **∗24·48** | 1 | 1 |  |  |  | 1 |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| **∗30·41** | 1 |  | 1 | 1 | 1 |  |  |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
+| **∗31·12** | 1 |  | 1 | 1 | 1 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 |
+| **∗31·131** | 1 |  | 1 | 1 | 1 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 |
+| **∗31·33** | 1 |  | 1 | 1 | 1 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 |
+| **∗31·51** | 1 |  | 1 | 1 | 1 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 |
 
-Never behind an EXACT route without the other: ∗20·13 without ∗20·14; ∗21·13 without ∗20·14; ∗21·13 without ∗21·14; ∗21·14 without ∗20·14; ∗21·14 without ∗21·13; ∗22·48 without ∗20·14; ∗22·48 without ∗20·13; ∗20·4 without ∗20·14; ∗20·4 without ∗20·13; ∗24·24 without ∗20·14; ∗24·24 without ∗20·13; ∗14·241 without ∗14·202; ∗20·19 without ∗20·14; ∗20·19 without ∗20·13; ∗22·55 without ∗20·14; ∗22·55 without ∗20·13; ∗14·142 without ∗20·14; ∗14·142 without ∗14·202; ∗14·142 without ∗21·13; ∗14·142 without ∗21·14; ∗14·142 without ∗14·241; ∗14·142 without ∗30·41; ∗14·32 without ∗14·202; ∗21·19 without ∗20·14; ∗21·19 without ∗21·13; ∗21·19 without ∗21·14; ∗21·4 without ∗20·14; ∗21·4 without ∗21·13; ∗21·4 without ∗21·14; ∗22·49 without ∗20·14; ∗22·49 without ∗20·13; ∗22·49 without ∗22·55; ∗22·94 without ∗20·14; ∗22·94 without ∗20·13; ∗24·23 without ∗20·14; ∗24·23 without ∗20·13; ∗24·35 without ∗20·14; ∗24·35 without ∗20·13; ∗24·35 without ∗22·48; ∗24·35 without ∗24·24; ∗24·35 without ∗24·431; ∗24·35 without ∗24·432; ∗24·431 without ∗20·14; ∗24·431 without ∗20·13; ∗24·431 without ∗22·48; ∗24·431 without ∗24·24; ∗24·431 without ∗24·35; ∗24·431 without ∗24·432; ∗24·432 without ∗20·14; ∗24·432 without ∗20·13; ∗24·432 without ∗22·48; ∗24·432 without ∗24·24; ∗24·432 without ∗24·35; ∗24·432 without ∗24·431; ∗24·45 without ∗20·14; ∗24·45 without ∗20·13; ∗24·48 without ∗20·14; ∗24·48 without ∗20·13; ∗24·48 without ∗22·48; ∗24·48 without ∗24·24; ∗24·48 without ∗22·55; ∗30·41 without ∗20·14; ∗30·41 without ∗14·202; ∗30·41 without ∗21·13; ∗30·41 without ∗21·14; ∗30·41 without ∗14·241; ∗30·41 without ∗14·142.
+Never behind an EXACT route without the other: ∗20·13 without ∗20·14; ∗21·13 without ∗20·14; ∗21·13 without ∗21·14; ∗21·14 without ∗20·14; ∗21·14 without ∗21·13; ∗22·48 without ∗20·14; ∗22·48 without ∗20·13; ∗20·4 without ∗20·14; ∗20·4 without ∗20·13; ∗24·24 without ∗20·14; ∗24·24 without ∗20·13; ∗14·241 without ∗14·202; ∗20·19 without ∗20·14; ∗20·19 without ∗20·13; ∗22·55 without ∗20·14; ∗22·55 without ∗20·13; ∗14·142 without ∗20·14; ∗14·142 without ∗14·202; ∗14·142 without ∗21·13; ∗14·142 without ∗21·14; ∗14·142 without ∗14·241; ∗14·142 without ∗30·41; ∗14·32 without ∗14·202; ∗21·19 without ∗20·14; ∗21·19 without ∗21·13; ∗21·19 without ∗21·14; ∗21·4 without ∗20·14; ∗21·4 without ∗21·13; ∗21·4 without ∗21·14; ∗22·49 without ∗20·14; ∗22·49 without ∗20·13; ∗22·49 without ∗22·55; ∗22·94 without ∗20·14; ∗22·94 without ∗20·13; ∗24·23 without ∗20·14; ∗24·23 without ∗20·13; ∗24·35 without ∗20·14; ∗24·35 without ∗20·13; ∗24·35 without ∗22·48; ∗24·35 without ∗24·24; ∗24·35 without ∗24·431; ∗24·35 without ∗24·432; ∗24·431 without ∗20·14; ∗24·431 without ∗20·13; ∗24·431 without ∗22·48; ∗24·431 without ∗24·24; ∗24·431 without ∗24·35; ∗24·431 without ∗24·432; ∗24·432 without ∗20·14; ∗24·432 without ∗20·13; ∗24·432 without ∗22·48; ∗24·432 without ∗24·24; ∗24·432 without ∗24·35; ∗24·432 without ∗24·431; ∗24·45 without ∗20·14; ∗24·45 without ∗20·13; ∗24·48 without ∗20·14; ∗24·48 without ∗20·13; ∗24·48 without ∗22·48; ∗24·48 without ∗24·24; ∗24·48 without ∗22·55; ∗30·41 without ∗20·14; ∗30·41 without ∗14·202; ∗30·41 without ∗21·13; ∗30·41 without ∗21·14; ∗30·41 without ∗14·241; ∗30·41 without ∗14·142; ∗31·12 without ∗20·14; ∗31·12 without ∗14·202; ∗31·12 without ∗21·13; ∗31·12 without ∗21·14; ∗31·12 without ∗31·1; ∗31·12 without ∗31·131; ∗31·12 without ∗31·33; ∗31·12 without ∗31·51; ∗31·131 without ∗20·14; ∗31·131 without ∗14·202; ∗31·131 without ∗21·13; ∗31·131 without ∗21·14; ∗31·131 without ∗31·1; ∗31·131 without ∗31·12; ∗31·131 without ∗31·33; ∗31·131 without ∗31·51; ∗31·33 without ∗20·14; ∗31·33 without ∗14·202; ∗31·33 without ∗21·13; ∗31·33 without ∗21·14; ∗31·33 without ∗31·1; ∗31·33 without ∗31·12; ∗31·33 without ∗31·131; ∗31·33 without ∗31·51; ∗31·51 without ∗20·14; ∗31·51 without ∗14·202; ∗31·51 without ∗21·13; ∗31·51 without ∗21·14; ∗31·51 without ∗31·1; ∗31·51 without ∗31·12; ∗31·51 without ∗31·131; ∗31·51 without ∗31·33.
 
 ## Jointly necessary sets
 
@@ -87,9 +97,9 @@ Each route that inherits PARTIAL belongs to exactly one set, so these counts do 
 
 | The set | Size | EXACT routes | … on lines | … on references | Any routes |
 |---|---|---|---|---|---|
-| ∗20·13 ∗20·14 | 2 | 70 | 35 | 35 | 155 |
-| ∗14·202 | 1 | 16 | 7 | 9 | 23 |
-| ∗20·14 ∗21·13 ∗21·14 | 3 | 14 | 0 | 14 | 20 |
+| ∗20·13 ∗20·14 | 2 | 72 | 36 | 36 | 158 |
+| ∗14·202 | 1 | 17 | 7 | 10 | 24 |
+| ∗20·14 ∗21·13 ∗21·14 | 3 | 15 | 1 | 14 | 21 |
 | ∗20·13 ∗20·14 ∗22·48 | 3 | 4 | 4 | 0 | 10 |
 | ∗20·13 ∗20·14 ∗20·4 | 3 | 4 | 0 | 4 | 7 |
 | ∗14·111 | 1 | 3 | 0 | 3 | 6 |
@@ -103,15 +113,18 @@ Each route that inherits PARTIAL belongs to exactly one set, so these counts do 
 | ∗20·13 ∗20·14 ∗24·45 | 3 | 1 | 1 | 0 | 3 |
 | ∗20·13 ∗20·14 ∗22·49 ∗22·55 | 4 | 1 | 1 | 0 | 2 |
 | ∗20·13 ∗20·14 ∗22·48 ∗24·24 ∗24·35 ∗24·431 ∗24·432 | 7 | 1 | 0 | 1 | 2 |
+| ∗31·1 | 1 | 1 | 0 | 1 | 1 |
 | ∗14·202 ∗14·241 | 2 | 1 | 0 | 1 | 1 |
 | ∗14·202 ∗14·32 | 2 | 1 | 0 | 1 | 1 |
 | ∗14·202 ∗20·14 ∗21·13 ∗21·14 | 4 | 1 | 0 | 1 | 1 |
 | ∗20·14 ∗21·13 ∗21·14 ∗21·19 | 4 | 1 | 0 | 1 | 1 |
 | ∗20·14 ∗21·13 ∗21·14 ∗21·4 | 4 | 1 | 0 | 1 | 1 |
+| ∗20·14 ∗21·13 ∗21·14 ∗31·1 | 4 | 1 | 1 | 0 | 1 |
 | ∗14·142 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗30·41 | 7 | 1 | 0 | 1 | 1 |
-| **all** |  | 129 | 51 | 78 | 262 |
+| ∗14·202 ∗20·14 ∗21·13 ∗21·14 ∗31·1 ∗31·12 ∗31·131 ∗31·33 ∗31·51 | 9 | 1 | 0 | 1 | 1 |
+| **all** |  | 136 | 54 | 82 | 270 |
 
-37 more sets stand behind routes of other classes only (`sensitivity-sets.csv`).
+46 more sets stand behind routes of other classes only (`sensitivity-sets.csv`).
 
 ## Gates
 
@@ -119,9 +132,9 @@ A gate of a route is a number, itself not PARTIAL, through which *every* chain o
 
 | Gate | Class | EXACT routes for which it is a gate |
 |---|---|---|
-| ∗20·15 | EXACT | 69 |
+| ∗20·15 | EXACT | 71 |
+| ∗21·15 | EXACT | 14 |
 | ∗20·2 | EXACT | 13 |
-| ∗21·15 | EXACT | 13 |
 | ∗14·242 | EXACT | 8 |
 | ∗22·62 | EXACT | 6 |
 | ∗20·31 | EXACT | 4 |
@@ -146,26 +159,26 @@ If one printed citation had been misread, or were not needed for the route, how 
 | ∗22·31 | ∗20·2 | 4 |
 | ∗22·621 | ∗22·62 | 4 |
 | ∗20·43 | ∗20·31 | 3 |
+| ∗21·43 | ∗21·15 | 3 |
 | ∗22·33 | ∗22·2 | 3 |
 | ∗22·34 | ∗22·3 | 3 |
 | ∗22·35 | ∗22·31 | 3 |
-| ∗14·204 | ∗14·202 | 2 |
 
-77 citations have some route hanging on them; all are in `sensitivity-citations.csv`. To leave out any other single citation frees no EXACT route.
+83 citations have some route hanging on them; all are in `sensitivity-citations.csv`. To leave out any other single citation frees no EXACT route.
 
 ## If another route proved PARTIAL
 
-89 EXACT routes inherit nothing PARTIAL now. The classes are provisional, so this says how many of them would, if the number named were PARTIAL. These are the classes to review first. In the last column a route
+91 EXACT routes inherit nothing PARTIAL now. The classes are provisional, so this says how many of them would, if the number named were PARTIAL. These are the classes to review first. In the last column a route
 that inherits PARTIAL already by an omitted reference is not counted again.
 
 | Number | Class now | EXACT routes that would then inherit PARTIAL | Combined |
 |---|---|---|---|
 | ∗14·1 | EXACT | 23 | 23 |
+| ∗14·11 | EXACT | 14 | 14 |
 | ∗20·1 | EXACT | 14 | 14 |
-| ∗14·11 | EXACT | 13 | 13 |
+| ∗21·1 | EXACT | 7 | 7 |
 | ∗20·3 | EXACT | 6 | 6 |
 | ∗14·101 | EXACT | 5 | 5 |
-| ∗21·1 | EXACT | 5 | 5 |
 | ∗14·15 | EXACT | 4 | 4 |
 | ∗14·122 | EXACT | 3 | 3 |
 | ∗20·11 | EXACT | 3 | 3 |

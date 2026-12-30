@@ -76,6 +76,7 @@ def grounds(text):
     A citation that is not used, or another ground in words, is "other": no allowance for a reference mends it."""
     out = set()
     for part in text.split(";"):
+        part = re.sub(r"^\s*as in ∗[\d·]+: ", "", part)            # "as in ∗31·21: ∗21·57" says what is wanting; a bare "as in" does not
         if "scope" in part:
             out.add("a change of scope")
         elif "not used" in part or part.strip().startswith("as in") or "∗" not in part:
@@ -176,7 +177,7 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
     for k, top, sets in best_sets(wants, exact, 4)[1:]:
         for x in sets[:3]:
             out.append(row([", ".join(sorted(x)), top, sum(n in freed(wants2, set(x)) for n in exact)]))
-    out += ["", "\"other\": a citation that the reconstruction does not use. " + scopes(uncited, partial, names), "",
+    out += ["", "\"other\": a citation that the reconstruction does not use, or an omission that an audit gives only as \"as in\" another route. " + scopes(uncited, partial, names), "",
             "## EXACT routes, on lines and on references", "",
             "On lines: PM print a demonstration, and it was compared line by line. On references: PM print only a bracket of references, so there were no lines to compare.", "",
             "An unaudited number is never taken as cleared. ∗1 to ∗13 have no classes at all, and nearly every route goes back to them, so even the last row does not say that everything behind a route is sound.", ""]
@@ -194,7 +195,7 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
         rest = [r[0] for r in unaudited if not (r[2] or r[5])]
         out += ["", "No EXACT route goes back to: " + (", ".join(rest) or "none") + ".", ""]
     else:
-        out += ["Every proposition of ∗14, ∗20 to ∗25 and ∗30 that has a Lean route, or stands behind one, has been audited. ∗1 to ∗13 have not been, and nothing here clears them.", ""]
+        out += ["Every proposition of ∗14, ∗20 to ∗25, ∗30 and ∗31 that has a Lean route, or stands behind one, has been audited. ∗1 to ∗13 have not been, and nothing here clears them.", ""]
     if unsettled:
         out += [f"UNRESOLVED: {', '.join(star(m) for m in sorted(unsettled, key=order))}. The text does not settle the class, so it counts neither as PARTIAL nor as cleared. No route that has a class goes back to it.", ""]
     heads = (["rank", "number", "page", "basis", "why_partial", "partial_behind_it", "cited_directly_by", "behind_exact", "behind_exact_on_lines", "behind_exact_on_references", "behind_any", "exact_freed_alone",

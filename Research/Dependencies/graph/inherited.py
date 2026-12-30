@@ -46,19 +46,60 @@ def pages_named(record):
 
 
 CONNECTIVES = "⊃≡∨"
+BETWEEN, BEFORE = "=∈⊂⋐∩∪⊍|ʻ", "∼∸∃!"            # signs that need something on both sides, and signs that need something after them
+PAIRS = {")": "(", "}": "{", "]": "["}
+
+
+def in_brackets(text):
+    """What stands in the outermost brackets, one string for each. Nothing if a bracket is closed by another kind, before it is opened, or not at all."""
+    out, open_, start = [], [], 0
+    for i, c in enumerate(text):
+        if c in PAIRS.values():
+            start = i + 1 if not open_ else start
+            open_.append(c)
+        elif c in PAIRS:
+            if not open_ or open_.pop() != PAIRS[c]:
+                return None
+            if not open_:
+                out.append(text[start:i])
+    return None if open_ else out
+
+
+def outside(text):
+    """The text with "_" for every bracket and what stands in it, character for character."""
+    flat, depth = "", 0
+    for c in text:
+        depth -= c in PAIRS
+        flat += "_" if depth or c in PAIRS or c in PAIRS.values() else c
+        depth += c in PAIRS.values()
+    return flat
+
+
+def well_formed(text):
+    """Whether the text can be a formula or a term at all, as far as signs, dots and brackets go. The grammar is narrow on purpose:
+      formula = side sign side, with "⊃", "≡" or "∨" and dots that settle the scope; or parts with dots between them; or one part;
+      part = letters, signs and brackets, not empty; a sign of BETWEEN has something on each side and one of BEFORE something after it;
+      bracket = its own kind at both ends, and in it a formula, or letters with commas.
+    A sign with a subscript is refused beside its dots. It does not tell what a letter stands for, nor whether the formula makes sense."""
+    inner = in_brackets(text)
+    if inner is None or not all(well_formed(t) for t in inner):
+        return False
+    cut = main_connective(text)
+    if cut is None:
+        return False
+    if cut[1]:
+        return well_formed(cut[0]) and well_formed(cut[2])
+    both, lead = re.escape(BETWEEN), re.escape(BEFORE)
+    return all(part and not re.search(rf"^[{both}]|[{both}{lead}]$|[{both}{lead}][{both}]", part) for part in re.split(r"[.:,]+", outside(text)))
 
 
 def main_connective(text):
     """(left, sign, right) at the connective of widest scope, by PM's dots (p. 9 ff.): the dots beside it must be more than those that any other connective
     turns towards it, and at least as many as those of a conjunction or after a quantifier. "" for the sign if there is none; nothing at all if the dots do not settle it.
-    What stands in brackets is not looked into. `text` has no spaces."""
-    flat, depth = "", 0
-    for c in text:
-        depth -= c in ")}]"
-        flat += "_" if depth or c in "()[]{}" else c
-        depth += c in "([{"
-    if depth:
+    A sign with nothing on one side is refused. What stands in brackets is not looked into here: see `well_formed`. `text` has no spaces."""
+    if in_brackets(text) is None:
         return None
+    flat = outside(text)
     size = lambda t: t.count(".") + 2 * t.count(":")
     runs = [(m.start(), m.end(), size(m[0])) for m in re.finditer(r"[.:]+", flat)]
     signs = [i for i, c in enumerate(flat) if c in CONNECTIVES]
@@ -72,13 +113,14 @@ def main_connective(text):
     if len(widest) != 1:
         return None
     i = widest[0]
-    return re.sub(r"[.:]+$", "", text[:i]), text[i], re.sub(r"^[.:]+", "", text[i + 1:])
+    left, right = re.sub(r"[.:]+$", "", text[:i]), re.sub(r"^[.:]+", "", text[i + 1:])
+    return (left, text[i], right) if left and right else None
 
 
 def under_hypothesis(text):
-    """"H .⊃: A" gives (H, A), and "A" gives ("", A). Nothing if the scope is not plain."""
+    """"H .⊃: A" gives (H, A), and "A" gives ("", A). Nothing if the scope is not plain or the text is not well formed."""
     text = re.sub(r"^⊢[.:]*", "", re.sub(r"\s", "", text))
-    cut = main_connective(text)
+    cut = main_connective(text) if well_formed(text) else None
     return None if cut is None else (cut[0], cut[2]) if cut[1] == "⊃" else ("", text)
 
 
@@ -86,7 +128,10 @@ def equality_ending(line, proposition):
     """What p. 272 lets go at the end of a proof that two relations, or two classes, are equal. Else nothing.
     `line`: the last line that PM print, "xRy .≡. xSy" or "Hp .⊃: xRy .≡. xSy" (with x∈α .≡. x∈β for classes), with its dots and without a quantifier.
     `proposition`: what is proved, "R = S" or "H .⊃. R = S", of the same two and in the same order. H is written out there, so that it can be seen
-    that the argument letters are not in it; the line may have "Hp" for it. ∗11·3 (∗10·21) is for the second form only."""
+    that the argument letters are not in it; the line may have "Hp" for it. ∗11·3 (∗10·21) is for the second form only.
+    What this cannot see is for the audit to say in the column `ending_checked`: that the line is the last that PM print, that x and y are the argument
+    letters, of the types of the two relations, and that neither is free in the hypothesis. A letter is looked for by its shape alone,
+    so one that is bound in the hypothesis is refused too; then rename it in the record."""
     bare = lambda t: t[1:-1] if re.fullmatch(r"\([^()]*\)|\{[^{}]*\}", t) else t
     one, two = under_hypothesis(line), under_hypothesis(proposition)
     if not one or not two or bool(one[0]) != bool(two[0]) or one[0] not in ("Hp", two[0]) or "Hp" in two[0]:
@@ -94,7 +139,7 @@ def equality_ending(line, proposition):
     cut, sides = main_connective(one[1]), two[1].split("=")
     if not cut or cut[1] != "≡" or len(sides) != 2 or not all(sides) or any(c in CONNECTIVES + ".:" for t in (cut[0], cut[2], *sides) for c in re.sub(r"\([^()]*\)|\{[^{}]*\}", "", t)):
         return set()
-    for form, plain, under in ((r"([a-z])∈(.+)()", {"10.11", "20.43"}, "10.21"), (r"([a-z])(.+)([a-z])", {"11.11", "21.43"}, "11.3")):
+    for form, plain, under in ((r"([a-z])∈(.+)()", {"10.11", "20.43"}, "10.21"), (r"([a-z])([A-ZΛ][\u0300-\u036f\u20d0-\u20ff]*|\(.+\)|\{.+\})([a-z])", {"11.11", "21.43"}, "11.3")):
         m = [re.fullmatch(form, t) for t in (cut[0], cut[2])]
         if all(m):
             (x, a, y), (x2, b, y2) = m[0].groups(), m[1].groups()
@@ -104,15 +149,18 @@ def equality_ending(line, proposition):
     return set()
 
 
-def class_transfer(identity, prop, lemma):
+def class_transfer(identity, prop, lemma, between):
     """What p. 257 asks for: "a descriptive expression is shown to be identical with a class", and properties of the class are asserted of the expression.
-    The record must say which identity, which property and by which lemma. That the identity is established, and is one of classes, is for the audit to see."""
+    The record must say which identity, which property and by which lemma, and `identity_between` must be "classes": the text of an identity does not show it.
+    A capital letter, or Cnvʻ, on either side is a relation by PM's own usage and is refused all the same. `build_graph.py` stops if the lemma is no theorem
+    that a Lean proof of the number uses. That the lemma proves this identity, and that its two sides are classes, is for the audit to see."""
     sides = re.sub(r"\s|⊢[.:]*", "", identity).split("=")
-    return len(sides) == 2 and all(sides) and any(c in identity for c in "ʻ℩") and bool(prop.strip()) and bool(lemma.strip())
+    relation = lambda t: re.fullmatch(r"[A-Z][\u0300-\u036f\u20d0-\u20ff]*|Cnvʻ.*", t)
+    return len(sides) == 2 and all(well_formed(t) and not relation(t) for t in sides) and any(c in identity for c in "ʻ℩") and bool(prop.strip()) and bool(lemma.strip()) and between.strip() == "classes"
 
 
 # The evidence for N22 and N24 stands at the end of the record, as " | name: value". In T4-STEPS.csv each has a column of that name.
-EVIDENCE = ("identity", "property_transferred", "last_line", "proposition")
+EVIDENCE = ("identity", "identity_between", "property_transferred", "last_line", "proposition", "ending_checked")
 
 
 def evidence(record):
@@ -123,8 +171,8 @@ def permits(source, target, record=None, applied=True):
     """The notices under which `source` may leave out `target`. `record`: the text of the authority, which must name the pages, with the evidence.
     Without a record N22 and N24 permit nothing, since they need theirs."""
     sec, has = source.split(".")[0], evidence(record)
-    shown = {"N22": lambda: class_transfer(has.get("identity", ""), has.get("property_transferred", ""), has.get("lemma", "")),
-             "N24": lambda: target in equality_ending(has.get("last_line", ""), has.get("proposition", ""))}
+    shown = {"N22": lambda: class_transfer(has.get("identity", ""), has.get("property_transferred", ""), has.get("lemma", ""), has.get("identity_between", "")),
+             "N24": lambda: has.get("ending_checked", "").startswith("yes") and target in equality_ending(has.get("last_line", ""), has.get("proposition", ""))}
     return [i for i, pages, only, first, what, now in NOTICES
             if (sec == only if only else sec not in ("23", "25")) and place(source) >= place(first) and what(target)
             and (now or not applied) and (record is None or set(pages) <= pages_named(record)) and (i not in shown or shown[i]())]
@@ -167,7 +215,7 @@ def inherits(judged, follow, more=None):
     return out
 
 
-def apart_table(rows, inherits, row):
+def apart_table(rows, inherits, row, star):
     """The section of the page on the readings that the graph keeps apart. `inherits`: see `apart` in build_graph.py."""
     names = ("printed", "with_omitted", "substituted", "substituted_with_omitted", "combined")
     what = {"printed": "what PM cite. A route of ∗23 or ∗25, where PM cite nothing, goes to its model in ∗22 or ∗24 and to nothing else",
@@ -177,8 +225,17 @@ def apart_table(rows, inherits, row):
             "combined": "`with_omitted`, and for ∗23 and ∗25 also the omissions carried over to them. So a route there follows its model and its own relation proof at once"}
     field = {"printed": "`inherited_class`", "with_omitted": "`inherited_class_with_omitted`", "substituted": "`inherited_class_substituted`",
              "substituted_with_omitted": "`inherited_class_substituted_with_omitted`", "combined": "none: it is for impact analysis only"}
+    # With the omissions or without, which is the difference between the two figures; and in each, by what route ∗23 and ∗25 are entered.
+    alike = lambda n, i: all(len({x if isinstance(x := inherits[n][k][i], str) else tuple(sorted(x)) for k in ks}) == 1
+                             for ks in (("printed", "substituted"), ("with_omitted", "substituted_with_omitted", "combined")))
+    far = [n for n in rows if n.split(".")[0] not in ("23", "25") and not alike(n, 2)]
+    later = [f"EXACT routes that go back to ∗23 or ∗25, so that the readings name different PARTIAL routes behind them: {' '.join(star(n) for n in far if rows[n]['local_class'] == 'EXACT')}. "
+             "Each inherits the same class whichever way ∗23 and ∗25 are entered, so neither figure turns on it."] if far else []
+    if any(not alike(n, 0) for n in rows if rows[n]["local_class"] == "EXACT"):
+        raise SystemExit("an EXACT route inherits a different class by another reading: say so on the page")
     out = ["## Five readings, kept apart by name", "",
-           "The two figures above are about EXACT routes, and none of those is in ∗23 or ∗25 or goes back to them. For the routes of ∗23 and ∗25, and for later ones that cite them, \"what stands behind it\" can be read in more than one way.",
+           "The two figures above are about EXACT routes, and none of those is in ∗23 or ∗25. For the routes of ∗23 and ∗25, and for later ones that cite them, \"what stands behind it\" can be read in more than one way.",
+           *later,
            "`inheritance-readings.csv` has for each route and each reading the inherited class, the routes that decide it and the PARTIAL routes behind it. All are made from the tables of the audits (`followed` in `build_graph.py`).", "",
            row(["Reading", "What is followed", "Field of the audits"]), "|---|---|---|"]
     out += [row([f"`{k}`", what[k], field[k]]) for k in names]
@@ -235,14 +292,16 @@ def page(judged, follow, omitted, read, order, star, rows, apart):
     out += [row([w, *(sum(judged[n]["basis"] == k for n in s) for s in (exact, a, b))]) for w, k in (("printed lines", "lines"), ("references alone", "references"))]
     old = {n for n in exact if order(n)[0] <= 25}
     if old != exact:
-        out += ["", f"The figures quoted before ∗30 was taken in are those through ∗25: {len(a & old)} and {len(b & old)} of {len(old)}. Say which range is meant."]
-    if any(apart[n]["with_omitted"] != apart[n]["combined"] for n in exact):
-        raise SystemExit("for an EXACT route the readings `with_omitted` and `combined` differ")
+        ends = [e for e in (25, 30) if e < max(order(n)[0] for n in exact)]
+        upto = [(e, {n for n in exact if order(n)[0] <= e}) for e in ends]
+        out += ["", "Figures quoted earlier have a shorter range: " + "; ".join(f"through ∗{e}, {len(a & o)} and {len(b & o)} of {len(o)}" for e, o in upto) + ". Say which range is meant."]
+    if b != {n for n in exact if apart[n]["with_omitted"][0] == "PARTIAL"}:
+        raise SystemExit("the second figure is not that of the reading `with_omitted`")
     out += ["", f"## The {len(b - a)} routes that make the difference", "", " ".join(star(n) for n in sorted(b - a, key=order)), "",
             "The references that PM announce they will omit are of two kinds: the four that p. 221 names (∗22·33 ·34 ·35 and ∗20·43; for ∗23 and ∗25 their counterparts), and propositions of ∗10 under the notices of ∗22.",
             f"The four alone give {say(named)}." + (" The rest change nothing, since ∗10 has no classes." if named == b else ""), "",
             "## What neither figure counts", "",
             "Steps that PM neither cite nor announce as omitted: the tacit steps of the approved standard (T3), and references that an audit found missing. They are in the layer `reading`.",
             f"If they were followed as well, " + (f"the figure would be the same as for the expanded graph." if wide == b else f"{say(wide)} would inherit PARTIAL. This is a check on the scope and not a third figure to quote."), ""]
-    out += apart_table(rows, apart, row)
+    out += apart_table(rows, apart, row, star)
     return "\n".join(out)

@@ -200,6 +200,7 @@ class Impact(unittest.TestCase):
         self.assertEqual(im.grounds("∗20·21; ∗20·25 for ∗13·183; a change of scope by ∗12·1"), {"∗20·21", "∗20·25", "a change of scope"})
         self.assertEqual(im.grounds("∗11·23, twice"), {"∗11·23"})
         self.assertEqual(im.grounds("∗20·3; ∗20·15 (∗20·13)"), {"∗20·3", "∗20·15"})
+        self.assertEqual(im.grounds("as in ∗31·14: ∗21·57 and ∗21·2"), {"∗21·57", "∗21·2"})
         for x in ("citation not used: ∗10·122", "as in ∗20·631", ""):
             self.assertEqual(im.grounds(x), {"other"})
 
@@ -260,8 +261,8 @@ class Notices(unittest.TestCase):
         self.assertEqual([bool(ih.permits(n, "23.33")) for n in ("23.5", "23.53", "24.1", "25.1", "30.1")], [False, True, False, True, False])
         self.assertEqual(ih.permits("25.1", "11.11"), [])
 
-    END = "p. 272: words | last_line: xRy .≡. xSy | proposition: R = S"
-    MOVE = "p. 257: words | identity: Rʻy = x̂(xRy) | property_transferred: ∃! | lemma: move"
+    END = "p. 272: words | last_line: xRy .≡. xSy | proposition: R = S | ending_checked: yes, p. 272"
+    MOVE = "p. 257: words | identity: Rʻy = x̂(xRy) | identity_between: classes | property_transferred: ∃! | lemma: move"
 
     def test_page_272_has_its_place_and_is_not_applied_yet(self):
         for n, holds in (("34.29", False), ("34.299991", False), ("34.3", True), ("34.301", True), ("35.1", True)):
@@ -277,7 +278,10 @@ class Notices(unittest.TestCase):
         for k in ("21.57", "20.56", "20.59", "14.21", "13.16"):
             self.assertEqual(ih.permits("32.14", k, self.MOVE), [], k)
         for wrong in ("p. 257: words", self.MOVE.replace("257", "256"), self.MOVE.replace("lemma: move", "lemma: "), self.MOVE.replace("∃!", ""),
-                      self.MOVE.replace("Rʻy", "α"), self.MOVE.replace(" = ", " ⊂ "), self.MOVE.split(" | property")[0]):
+                      self.MOVE.replace("Rʻy", "α"), self.MOVE.replace(" = ", " ⊂ "), self.MOVE.split(" | property")[0],
+                      self.MOVE.replace("between: classes", "between: relations"), self.MOVE.replace(" | identity_between: classes", ""),
+                      # Codex, review of ∗31, 4.4: an identity of relations had passed
+                      self.MOVE.replace("Rʻy = x̂(xRy)", "CnvʻP = Q"), self.MOVE.replace("x̂(xRy)", "Q"), self.MOVE.replace("x̂(xRy)", "x̂()")):
             self.assertEqual(ih.permits("32.14", "20.57", wrong), [], wrong)
 
     def test_the_record_must_name_the_pages(self):
@@ -313,7 +317,31 @@ class Notices(unittest.TestCase):
                 ("Hp .⊃: xRy .≡. xSy", "Hp .⊃. R = S", set()), ("p .⊃ₓ: xRy .≡. xSy", "p .⊃. R = S", set()), ("q .⊃: xRy .≡. xSy", "p .⊃. R = S", set()), ("R = S", "R = S", set()), ("", "", set())):
             self.assertEqual(ih.equality_ending(line, prop), gives, (line, prop))
             for k in rel | cls | {"11.3", "10.21"}:
-                self.assertEqual(ih.permits("34.3", k, f"p. 272: words | last_line: {line} | proposition: {prop}", applied=False), ["N24"] if k in gives else [], (line, prop, k))
+                self.assertEqual(ih.permits("34.3", k, f"p. 272: words | last_line: {line} | proposition: {prop} | ending_checked: yes", applied=False), ["N24"] if k in gives else [], (line, prop, k))
+
+    def test_malformed_lines_are_refused(self):
+        """Codex, review of ∗31, 4.2: the first five had passed."""
+        good = ("Hp .⊃: xRy .≡. xSy", "(p ∨ q) .⊃. R = S")
+        self.assertEqual(ih.equality_ending(*good), {"11.11", "21.43", "11.3"})
+        for line, prop in ((".⊃: xRy .≡. xSy", "R = S"), ("Hp .⊃: xRy .≡. xSy", "(p] .⊃. R = S"), ("p)⊃(q .⊃: xRy .≡. xSy", "p)⊃(q .⊃. R = S"),
+                           ("x()y .≡. xSy", "() = S"), ("Hp .⊃: xRy .≡. xSy", "(p .⊃. ) .⊃. R = S"),
+                           (".⊃: xRy .≡. xSy", ".⊃. R = S"), ("Hp .⊃: xRy .≡. xSy", "{p) .⊃. R = S"), ("Hp .⊃: xRy .≡. xSy", "([p)] .⊃. R = S"), ("Hp .⊃: xRy .≡. xSy", "() .⊃. R = S"),
+                           ("Hp .⊃: xRy .≡. xSy", "((p) .⊃. R = S"), ("Hp .⊃: xRy .≡. xSy", "(p ⊃ q ≡ r) .⊃. R = S"), ("Hp .⊃: xRy .≡. xSy", "P = .⊃. R = S"), ("Hp .⊃: xRy .≡. xSy", "∼ .⊃. R = S"),
+                           ("Hp .⊃: xRy .≡. xSy", "(p . (q ∨)) .⊃. R = S"), ("xRy .≡.", "R = S"), (".≡. xSy", "R = S"), ("x{R|}y .≡. xSy", "R| = S"), ("x∈() .≡. x∈β", "() = β"),
+                           ("xaRy .≡. xSy", "aR = S"), ("xR|Ty .≡. xSy", "R|T = S")):
+            self.assertEqual(ih.equality_ending(line, prop), set(), (line, prop))
+        for text in ("", ".", "p.", "(p", "p)", "()", "(,)", "p.⊃.", "⊃", "=", "p==q", "∼", "p.⊃.q.⊃.r"):
+            self.assertFalse(ih.well_formed(text), text)
+        for text in ("p", "p.⊃:q.⊃.r", "(x,y):xRy", "∼(p∨q)", "x{P|(Q⊍R)}y", "R=∸S", "(∃x).φx"):
+            self.assertTrue(ih.well_formed(text), text)
+
+    def test_a_letter_bound_in_the_hypothesis_is_refused_until_it_is_renamed(self):
+        self.assertEqual(ih.equality_ending("Hp .⊃: xRy .≡. xSy", "(x).φx .⊃. R = S"), set())
+        self.assertTrue(ih.equality_ending("Hp .⊃: xRy .≡. xSy", "{(z).φz} .⊃. R = S"))
+
+    def test_the_audit_must_say_that_it_checked_the_ending(self):
+        for wrong in (self.END.split(" | ending")[0], self.END.replace("yes", "no")):
+            self.assertEqual(ih.permits("34.3", "21.43", wrong, applied=False), [])
 
     def test_the_evidence_goes_from_the_table_to_the_graph(self):
         with tempfile.TemporaryDirectory() as t:
@@ -321,7 +349,7 @@ class Notices(unittest.TestCase):
             d.mkdir(parents=True)
             (d / "ROUTE-CLASSES.csv").write_text("number,uncited\n∗32·14,\n", encoding="utf8")
             (d / "TACIT-STEPS.csv").write_text("number\n", encoding="utf8")
-            (d / "T4-STEPS.csv").write_text("number,derivation,lean_lemma,rule,page,authority,scope,identity,property_transferred\n∗32·14,∗20·57,move,T4,257,words,s,Rʻy = x̂(xRy),∃!\n", encoding="utf8")
+            (d / "T4-STEPS.csv").write_text("number,derivation,lean_lemma,rule,page,authority,scope,identity,identity_between,property_transferred\n∗32·14,∗20·57,move,T4,257,words,s,Rʻy = x̂(xRy),classes,∃!\n", encoding="utf8")
             was, bg.older_readings = bg.older_readings, lambda root: []
             try:
                 (e,) = bg.readings(Path(t), ["h/star32"])
@@ -401,6 +429,23 @@ class Readings(unittest.TestCase):
                 write("INHERITED-FIDELITY.csv", [c])
                 self.assertEqual(bg.check_columns(Path(t), ["h/b"]), [("h/b", "INHERITED-FIDELITY.csv", c)])
 
+    def test_a_difference_of_sources_must_come_from_a_model(self):
+        """Codex, review of ∗31, 5: a changed list of deciding routes had passed at a route that goes back to no model."""
+        rows = {n: {"local_class": c, **({"citations_substituted": ""} if n == "25.1" else {})} for n, c in
+                (("20.1", "PARTIAL"), ("21.1", "PARTIAL"), ("24.1", "EXACT"), ("25.1", "EXACT-ANALOGUE"), ("31.1", "EXACT"), ("31.2", "EXACT"))}
+        base = {"20.1": set(), "21.1": set(), "24.1": {"20.1"}, "31.1": {"25.1"}, "31.2": {"20.1"}}
+        g = {"printed": {**base, "25.1": {"24.1"}}, "substituted": {**base, "25.1": {"21.1"}}}
+        g.update(with_omitted=g["printed"], substituted_with_omitted=g["substituted"], combined={**base, "25.1": {"24.1", "21.1"}})
+        p, q = {"20.1"}, {"21.1"}
+        say = lambda a, b, c: {k: ("PARTIAL", v, v) for k, v in zip(("printed", "with_omitted", "substituted", "substituted_with_omitted", "combined"), (a, a, b, b, c))}
+        none = {k: ("none", set(), set()) for k in g}
+        out = {"20.1": none, "21.1": none, "24.1": say(p, p, p), "25.1": say(p, q, p | q), "31.1": say(p, q, p | q), "31.2": say(p, p, p)}
+        self.assertEqual(bg.check_sources(rows, g, out), [])
+        for n, wrong in (("31.2", ("PARTIAL", p | q, p)), ("31.2", ("PARTIAL", p, p | q)), ("31.1", ("PARTIAL", p, p)), ("31.1", ("EXACT", p | q, p | q))):
+            self.assertEqual(bg.check_sources(rows, g, {**out, n: {**out[n], "combined": wrong}}), [(n, "with_omitted", "combined")])
+        stray = {**g, "combined": {**g["combined"], "31.2": {"20.1", "21.1"}}}
+        self.assertIn(("31.2", "with_omitted", "combined"), bg.check_sources(rows, stray, {**out, "31.2": say(p, p, p | q)}))
+
     def test_the_sources_of_the_combined_reading_are_not_those_of_the_audit(self):
         fields = list(self.GOOD)
         fields[3] = "∗20·1 ∗21·1"
@@ -445,15 +490,30 @@ class PrintedCitations(unittest.TestCase):
 
     def test_the_full_list_of_an_audit_is_compared(self):
         """Codex's second review of ∗30, 1.5: a citation lost from `citations_as_printed` alone had passed."""
-        for full, gives in (("∗14·1 ∗30·01", []), ("∗14·1", [(set(), {"30.01"})]), ("", [(set(), {"14.1", "30.01"})]), ("∗14·1·5 ∗30·01", [({"14.5"}, set())])):
+        for full, gives in (("∗14·1 Comm ∗30·01", []), ("∗14·1 Comm", [(set(), {"30.01"})]), ("", [(set(), {"14.1", "30.01", "Comm"})]),
+                            ("∗14·1 ∗30·01", [(set(), {"Comm"})]), ("∗14·1·5 Comm ∗30·01", [({"14.5"}, set())])):
             with tempfile.TemporaryDirectory() as t:
                 d = Path(t) / "h/star30"
                 d.mkdir(parents=True)
-                (d / "ROUTE-CLASSES.csv").write_text(f"number,printed_citations,discharged_by_definition,citations_as_printed\n∗30·1,∗14·1,∗30·01: dis,{full}\n", encoding="utf8")
+                (d / "ROUTE-CLASSES.csv").write_text(f"number,printed_citations,discharged_by_definition,citations_as_printed\n∗30·1,∗14·1 Comm,∗30·01: dis,{full}\n", encoding="utf8")
                 self.assertEqual([(b, c) for _, _, b, c in bg.audited_citations(Path(t), self.INDEX, ["h/star30"])], gives, full)
 
-    def test_star_30_is_covered(self):
-        self.assertIn("handover/star30", bg.AUDITED)
+    def test_a_number_that_pm_corrected_themselves(self):
+        """∗31·16: the page has ∗21·35 twice, PM's errata of 1912 have ∗23·35 for both, and the transcription has one of each. The audit
+        must follow the corrected number and list the printed one."""
+        row = dict(entry="31.16", page="253", family="", place="demonstration")
+        index = [dict(row, citation=c) for c in ("31.131", "23.35", "21.35", "11.11", "21.43")]
+        self.assertNotIn("21.35", bg.cites_in_proof(index)["31.16"])
+        right, printed = "∗31·131 ∗23·35 ∗11·11 ∗21·43", "∗31·131 ∗21·35 ∗11·11 ∗21·43"
+        for follows, full, wrong in ((right, printed, 0), (printed, printed, 1), (right, right, 1)):
+            with tempfile.TemporaryDirectory() as t:
+                d = Path(t) / "h/star31"
+                d.mkdir(parents=True)
+                (d / "ROUTE-CLASSES.csv").write_text(f"number,printed_citations,discharged_by_definition,citations_as_printed\n∗31·16,{follows},(∗23·04): dis,{full}\n", encoding="utf8")
+                self.assertEqual(len(bg.audited_citations(Path(t), index, ["h/star31"])), wrong, (follows, full))
+
+    def test_the_later_sections_are_covered(self):
+        self.assertLessEqual({"handover/star30", "handover/star31"}, set(bg.AUDITED))
 
 
 class Committed(unittest.TestCase):
@@ -515,11 +575,26 @@ class Committed(unittest.TestCase):
         for f in self.t["fidelity"]:
             r = mine[f["number"]]
             self.assertEqual((f["inherited_class"], f["inherited_class_with_omitted"]), (r["printed_class"], r["with_omitted_class"]), f["number"])
+        more = set()
         for f in self.t["impact-routes"]:
             r = mine[f["number"]]
             self.assertEqual((f["partial_behind_it"], f["partial_behind_it_combined"]), (r["printed_partial"], r["combined_partial"]), f["number"])
-            if f["number"][:3] not in ("∗23", "∗25"):
-                self.assertEqual(r["with_omitted_partial"], r["combined_partial"], f["number"])
+            if r["with_omitted_partial"] != r["combined_partial"]:
+                more.add(f["number"])
+        # Outside ∗23 and ∗25 only what goes back to them can differ, and only in the sources.
+        self.assertEqual({n for n in more if n[:3] not in ("∗23", "∗25")}, {"∗31·23", "∗31·24", "∗31·5"})
+        for n in more:
+            self.assertEqual(mine[n]["with_omitted_class"], mine[n]["combined_class"], n)
+
+    def test_the_differences_at_star_31_are_these(self):
+        """Codex, review of ∗31, 5: the numbers themselves, and not only which routes differ."""
+        mine = {r["number"]: r for r in self.t["inheritance-readings"]}
+        old, new = {"∗20·13", "∗20·14"}, {"∗20·14", "∗21·13", "∗21·14"}
+        for n in ("∗31·23", "∗31·24", "∗31·5"):
+            for name, gives in (("printed", old), ("with_omitted", old), ("substituted", new), ("substituted_with_omitted", new), ("combined", old | new)):
+                self.assertEqual(mine[n][name + "_class"], "PARTIAL")
+                for what in ("decided_by", "partial"):
+                    self.assertEqual(set(mine[n][f"{name}_{what}"].split()), gives, (n, name, what))
 
     def test_nothing_is_reckoned_from_a_slip_of_the_transcription(self):
         """Codex's review of CC-190, F2: ∗24·411 stood behind ∗24·42, where the page has ∗24·41."""
@@ -530,6 +605,9 @@ class Committed(unittest.TestCase):
             if wrong:
                 self.assertEqual(printed[st(n), st(wrong)], bg.SLIP)
                 self.assertNotIn(wrong, bg.cited_by(bg.as_printed(self.t["printed-citations"]))[n])
+        for n, wrong in bg.SUPERSEDED:
+            self.assertEqual(printed[st(n), st(wrong)], bg.PUT_RIGHT)
+            self.assertNotIn(wrong, bg.cited_by(bg.as_printed(self.t["printed-citations"]))[n])
         self.assertNotIn("∗24·411", {r["number"]: r for r in self.t["impact-routes"]}["∗24·42"]["partial_behind_it_combined"].split())
 
     def edge_rows(self):
