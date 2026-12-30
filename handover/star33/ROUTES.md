@@ -1,8 +1,11 @@
 # ∗33, domains, converse domains and fields: results and routes
 
-30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.** Codex reviewed the first edition (commit 7ddb14a); §9 says what changed.
-Base: `claude/project-thread-3h1w87` (PR #234, commit 47b0ca8), which has ∗32; it is unchanged.
-The project's coordinator started ∗33 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗32 (§9). Jack has not approved ∗33 in his own words. Nothing beyond ∗33 is begun.
+30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.**
+
+**Status, 30 December 2026.** Codex reviewed commit 7ddb14a on the records and the Lean text, and did not open the page images or run Lean. What that changed is in §9. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
+
+Written as PR #237 on `claude/project-thread-3h1w87` (PR #234, commit 774a5ca), which has ∗32; it is unchanged.
+The project's coordinator started ∗33 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗32 (§9). Jack has not approved ∗33 in his own words.
 
 ## 1. Results
 
@@ -188,7 +191,7 @@ Answered by Codex's review, and provisional as the rest:
 - ∗33·25 is RECONSTRUCTED, with the two emendations. The PARTIAL reading stays on record (§3).
 - The emendations at ∗33·125 ·263 ·28 ·29 ·32 are accepted.
 - The note of p. 262 is authority to look for the analogous proof at the twelve places.
-- ∗34 may begin, on conditions.
+- ∗34 may begin, on conditions. It was taken up afterwards.
 
 ## 7. Not shown
 
@@ -207,7 +210,7 @@ The notice of p. 272 is switched off and does not reach back to ∗33. No route 
 
 ## 9. What Codex's review changed
 
-Codex reviewed commit 7ddb14a on 30 December 2026 (`star33-review-reply.md` in the project's files). It found no wrong statement. I checked each correction against the tables, the Lean files and the standard, and all of them hold. **No statement and no proof has changed; in the Lean files only comments have.**
+Codex reviewed commit 7ddb14a on 30 December 2026 (`star33-review-reply.md` in the project's files). It found no wrong statement. I checked each correction against the tables, the Lean files and the standard, and all of them hold. **No statement and no proof changed with it; in the Lean files only comments did.**
 
 | | Before | Now |
 |---|---|---|
@@ -224,6 +227,8 @@ Codex reviewed commit 7ddb14a on 30 December 2026 (`star33-review-reply.md` in t
 | `redCup`, `redCap` | not mentioned | said to rest on ∗20·57 (§3) |
 | derivability | "anything said of DʻR" | with the scope, and the calculus, stated (§5) |
 | comment on `d123` | ∗12·11 | ∗12·1 |
+
+Later on 30 December the wording about the state of the work was dated. The opening comments of the three Lean files changed with it, and no theorem.
 
 At ∗33·263 ·264 and in the use of ∗20·3 at ·47 ·48 I went a little further than the review, by the same rules.
 Two columns are new for the graph: uncited_numbers in `ROUTE-CLASSES.csv` has only numbers that a proof of PM uses without citing them, and printed_here in `CONCORDANCE.csv` only what is printed at that line.

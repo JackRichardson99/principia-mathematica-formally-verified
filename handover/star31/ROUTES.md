@@ -1,8 +1,11 @@
 # ∗31, converses of relations: results and routes
 
-30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.** Codex reviewed commit de57673 by reading and did not run Lean. What that changed is in §9.
-Base: `claude/project-thread-ph4lth` (PR #229, commit 429f64f), which has ∗30; it is unchanged.
-The project's coordinator started ∗31 on 30 December under the authority that Jack delegated, on the six conditions of Codex's reply of that day (§4). Jack has not approved ∗31 in his own words. Nothing beyond ∗31 is begun.
+30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.**
+
+**Status, 30 December 2026.** Codex reviewed commit de57673 on the records and the Lean text, and did not open the page images or run Lean. What that changed is in §9. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
+
+Written as PR #232 on `claude/project-thread-ph4lth` (PR #229, commit ab3374c), which has ∗30; it is unchanged.
+The project's coordinator started ∗31 on 30 December under the authority that Jack delegated, on the six conditions of Codex's reply of that day (§4). Jack has not approved ∗31 in his own words.
 
 ## 1. Results
 
@@ -51,6 +54,7 @@ Standard: CC-126, version 2.3.
 - In Lean it is one lemma, `iota_put`, and every use of it can be found.
 - **The strongest evidence the other way is on p. 247**, on ∗30·18, E! Rʻy : (z) . φz :⊃. φ(Rʻy). PM say that, if Rʻy exists, its being an incomplete symbol "does not prevent its being substituted as a value of z whenever we have (z).φz, or an assertion of the propositional function φz". That is a rule about putting descriptions for variables, it is printed before ∗31, and by p. 206 it may be read of relations. Codex pointed to it.
 - **We do not take it as enough**, for two reasons. (1) It asks that the description exist. For CnvʻP that is ∗31·13, which only ∗31·132 cites. (2) It puts the description into φ as a whole. In ∗31 each "CnvʻP" has the smallest scope, inside an equivalence, a product or a negation. At ∗31·131, ∗21·43 with CnvʻP for the scope of the whole is not yet the line with "P̆ = CnvʻP" and "x(CnvʻP)y" eliminated apart. That is the work of `isCnv`, `iota_put` and `put_43'`. Standard 2.3 has no class of permitted steps for it.
+- **∗32 has evidence of practice.** At ∗32·23 and ·231 PM cite ∗21·57 for the description sgʻR, and at ∗32·24, just after, they put the same kind of description for a relation without it (`handover/star32/ROUTES.md`, in PR #234). So they held ∗21·57 to be what is needed, and sometimes left it out. That gives no leave to, and Codex agrees that it changes nothing here.
 - If a later ruling allows it, with existence and scope shown at each use, ∗31·131 ·16 ·21 ·33 would be EXACT and ·22 EXACT-ANALOGUE: 13, 3 and 9 in all. ∗31·132 ·14 ·15 ·34 ·41 ·51 would stay PARTIAL on their other grounds.
 
 **A change of scope: ∗31·1 ·12 ·132.** ∗21·3, for a relation of relations, gives "xQy .≡ₓ,ᵧ. yPx" with the whole expression for the scope of Q and of P. The print has each with the smallest scope. If Q and P are any relations, that takes **∗12·11** (`cnv_scope`). At ∗31·12 the same happens when P̆ is put into ∗30·31, and at ∗31·132 when Q is put into ∗30·4. This is the ground on which ∗20·25 is PARTIAL. If the letters stood for predicative functions only, ∗31·1 would be EXACT-ANALOGUE.
@@ -102,7 +106,7 @@ The figures are worked out with `build_graph.py` of PR #230 (commit 0de895b) ove
 1. **CnvʻP for a relation without ∗21·57.** Is p. 247 on ∗30·18 (§3) to be taken as leave for it? Codex and we say not under the present standard; neither found a better passage. It decides ∗31·131 ·16 ·21 ·22 ·33. The class stands until there is a ruling.
 2. **Relation letters in propositions quoted one type up** (∗31·1 ·12 ·132): may they stand for any relation without a further reference? We say no, after ∗20·25.
 3. **A second reader for pp. 251–254.** I read them once, on one copy. Codex compared the statements and proofs with the transcription only.
-4. **May the work go on beyond ∗31?** Codex supports a provisional start on ∗32, and the coordinator has begun it in a thread of its own. The notice of p. 257 (N22) has to be entered in the standard before ∗32·14.
+4. *Closed.* On 30 December this page asked whether the work may go on beyond ∗31. ∗32 was taken up afterwards, in PR #234.
 
 ## 7. Not shown
 
@@ -131,3 +135,5 @@ Codex reviewed commit de57673 on 30 December (`star31-review-reply.md` in the pr
 | ∗31·16 | the transcription is mixed (`SPECIFICATION.md` §1) |
 
 In `Star31.lean` five comments now name every uncited step. No line of proof is changed.
+
+Later on 30 December the evidence of ∗32·23 to ·24 was added to §3, and the wording about the state of the work was dated. The opening comments of the two Lean files changed with it, and no theorem.

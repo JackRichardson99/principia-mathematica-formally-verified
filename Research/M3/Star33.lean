@@ -1,7 +1,7 @@
 import Research.M3.Star33Kit
 /-
 ∗33, domains, converse domains and fields of relations (pp. 260–268), in printed order within each section of §3.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗33, without running Lean; nothing here is independently verified.
 
 PM print demonstrations at 28 of the 69 propositions, send the reader to a similar proof at 13, give references only at 15, and print nothing at 13 (·101 ·102 ·103 ·111 ·112 ·121 ·122
 ·131 ·132 ·151 ·152 ·61 ·62: see the note on p. 262). `CONCORDANCE.csv` in `handover/star33` has them one by one. What the print leaves out is marked "uncited".

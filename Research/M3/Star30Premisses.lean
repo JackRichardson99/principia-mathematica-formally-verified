@@ -1,7 +1,7 @@
 import Research.M3.Star30
 import Research.M3.Star25Premisses
 /-
-What ∗30 rests on. Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+What ∗30 rests on. Experimental, AI-drafted, provisional. Codex's reviews of 29 and 30 December 2026 read this file and the records of ∗30, without running Lean; nothing here is independently verified.
 
   §1  ∗13·101 at "xRy", for x and for y, from strict comprehension: for x if y is of no higher order than x, for y if x is of no higher order than y.
       ∗12·1 gives both in every case

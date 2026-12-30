@@ -1,7 +1,7 @@
 import Research.M3.Star33
 import Research.M3.Star32Premisses
 /-
-What ∗33 rests on. Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+What ∗33 rests on. Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗33, without running Lean; nothing here is independently verified.
 
   §1  ∗12·1 and ∗12·11 at the functions of the definitions. "α = x̂{(∃y) . xRy}" is of too high an order for comprehension by order, because "=" is ∗13·01, but it is
       equivalent to an expression of a lower order without "=". So comprehension by order gives D, ᗡ, C and F, whatever the orders of x and y. It gives the class

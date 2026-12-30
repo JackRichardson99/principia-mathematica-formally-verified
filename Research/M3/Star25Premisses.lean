@@ -1,7 +1,7 @@
 import Research.M3.Star25
 import Research.M3.Star24Premisses
 /-
-CC-182, CC-184 · What ∗25 rests on, and the two misprints of p. 242. Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+CC-182, CC-184 · What ∗25 rests on, and the two misprints of p. 242. Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
   §1  the premisses of `Star25`, from ∗12·1 and ∗12·11 or from strict comprehension. The results of `Star24Premisses` at two arguments:
       16 propositions hold without the ∗12·11 that the route asks for (`f25_…`), and 23 have instances that are not derivable without ∗12·11:
