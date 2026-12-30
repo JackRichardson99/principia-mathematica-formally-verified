@@ -227,7 +227,9 @@ theorem p30_2 : Pr G Ax (elim (.iff (EDs R y) (.base (.ex a (isThe a (R.yat y)))
 theorem p30_21 (sy : HSymm G Ax a) (sR : HSubs G Ax a (R.yat y)) : Pr G Ax (elim (.iff (EDs R y) (.base (.conj (.ex a (R.yat y)) (uniq a (R.yat y)))))) :=
   p14_203 rich cc P0.pa.1 (ty_yat R hy) sy sR
 omit P0 hy in
-/-- ∗14·28 [∗13·15 . ∗4·73 . ∗10·281], the two descriptions eliminated one after the other: E!(ιx)(φx) .≡. (ιx)(φx) = (ιx)(φx). -/
+/-- ∗14·28 with the description eliminated twice, once for each occurrence: E!(ιx)(φx) .≡. (ιx)(φx) = (ιx)(φx).
+    This is not the ∗14·28 that PM prove on p. 193 and that `route_28` follows. There one b serves for both occurrences, (∃b) : φx .≡ₓ. x = b : b = b.
+    Here the second has a (∃c) of its own, brought in by ∗10·24 (`QTrace.exI`), which PM do not cite. -/
 theorem two_28 (pa : Predicative a) {φ : RF} (hφ : TY G (rpush a rnil) φ) : Pr G Ax (elim (.iff (.E a (.base φ)) (dd a φ φ))) := by
   have t := q_isThe pa hφ
   have te : TY G (rpush a rnil) (Ez a φ) := by typ2
@@ -235,7 +237,7 @@ theorem two_28 (pa : Predicative a) {φ : RF} (hφ : TY G (rpush a rnil) φ) : P
   refine ex_iff rich cc pa (u := isThe a φ) (w := .conj (isThe a φ) (Ez a φ)) t ⟨t, te⟩ fun x hx => ?_
   have i := QTrace.exI (Ax := Ax) hx (u := .conj (isThe a φ) (identT a (free x) (bound 0))) (by typ2) pa
   exact line [i, q_refl (Ax := Ax) rich pa hx]
-/-- **∗30·22** [∗14·28 . (∗30·01)]: E! Rʻy .≡. Rʻy = (ιx)(xRy). -/
+/-- **∗30·22** [∗14·28 . (∗30·01)]: E! Rʻy .≡. Rʻy = (ιx)(xRy). By `two_28`, not by the ∗14·28 of p. 193: the route is PARTIAL. -/
 theorem p30_22 : Pr G Ax (elim (.iff (EDs R y) (Dsc R y (.scope a (.base (lift1 (R.yat y))) (.base (identT a (bound 1) (bound 0))))))) :=
   two_28 rich cc P0.pa.1 (ty_yat R hy)
 /-- **∗30·3** [∗14·202]: x = Rʻy .≡: zRy .≡_z. z = x. -/
@@ -374,7 +376,7 @@ theorem p30_37 (sa : HSymm G Ax a) (sb : HSymm G Ax b) (sR : ∀ x, G x = some a
   change Pr G Ax (.imp (ident' b y z) (.imp (rat y (fnEq R y)) (rat z (fnEq R y)))) at m1
   change Pr G Ax (.imp (ident' b z y) (.imp (rat z (fnEq R y)) (rat y (fnEq R y)))) at m2
   rw [fnEq_at, fnEq_at] at m1 m2
-  have l1 : Pr G Ax (elim (.imp (EDs R y) (DD R y R y))) := lin1 cc l28 fun o => lin0 ⟨o, o.1.1, o.1.2⟩ (by intro v; simp only [EDs, DD, elim, ↓pv_iff, ↓pv_imp]; exact Iff.mp) -- (1) ∗14·28
+  have l1 : Pr G Ax (elim (.imp (EDs R y) (DD R y R y))) := lin1 cc l28 fun o => lin0 ⟨o, o.1.1, o.1.2⟩ (by intro v; simp only [EDs, DD, elim, ↓pv_iff, ↓pv_imp]; exact Iff.mp) -- (1) ∗14·28, with two eliminations: uncited ∗10·24, see `two_28`
   have l2 : Pr G Ax (.imp (ident' b y z) (.iff (elim (DD R y R y)) (elim (DD R y R z)))) := s_two cc m1 m2 (cite16 cc sb hy hz) -- (2) ∗13·12
   exact s_ass cc l1 l2 -- Ass
 /-- **∗30·4** [∗14·241]: E! Rʻy .⊃: x = Rʻy .≡. xRy. PM's letter is a; from "for every a" to a: ∗10·1. -/
@@ -443,7 +445,7 @@ theorem p30_41 [E : Cal G Ax (A2 a b)] [RdC Ax R] [RdC Ax S] (sa : HSymm G Ax a)
     have k := k20_43 (Ax := Ax) R S
     generalize elim (allDD R S) = A at *
     exact line [l2a, k]
-  have l3 : Pr G Ax (.imp (.conj (elim (allE R)) (R ≐ S)) (elim (allDD R S))) := genC rich pb ⟨oE, o1⟩ tD fun y hy => by -- (3) ∗30·36 . ∗10·11·27; "∗10·35" is for ∗10·33
+  have l3 : Pr G Ax (.imp (.conj (elim (allE R)) (R ≐ S)) (elim (allDD R S))) := genC rich pb ⟨oE, o1⟩ tD fun y hy => by -- (3) ∗30·36, at y by ∗10·1 and generalized by ∗10·11·21. The printed ∗10·35 is not used here; for a use of it see `line3_by_35`
     have h := ty_yat R hy; have h' := ty_yat S hy
     have t := q_isThe pa h; have t' := q_isThe pa h'
     have k := p30_36 (Ax := Ax) R S hy sa

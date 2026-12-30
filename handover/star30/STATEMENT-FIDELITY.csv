@@ -26,7 +26,7 @@ number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emenda
 ∗30·36,249,proposition,E! Rʻy . R = S .⊃. Rʻy = Sʻy,E! Rʻy . R = S .⊃. Rʻy = Sʻy,AS PRINTED,,,,p30_36
 ∗30·37,249,proposition,E! Rʻy . y = z .⊃. Rʻy = Rʻz,E! Rʻy . y = z .⊃. Rʻy = Rʻz,AS PRINTED,,,,p30_37
 ∗30·4,249,proposition,E! Rʻy .⊃: a = Rʻy .≡. aRy,E! Rʻy .⊃: a = Rʻy .≡. aRy,AS PRINTED,,,"PM call it ""a very important proposition, of which the use is constant""; proved with x for the letter a",p30_4
-∗30·41,250,proposition,(y) . Rʻy = Sʻy .≡: (y) . E! Rʻy : R = S,(y) . Rʻy = Sʻy .≡: (y) . E! Rʻy : R = S,AS PRINTED,,,"probable misprints in the demonstration: ""∗14·13·142"" for ""∗14·131·142"", and ""∗10·11·27·35"" for ""·33"". The emendations are ours and are not used to raise the class",p30_41
+∗30·41,250,proposition,(y) . Rʻy = Sʻy .≡: (y) . E! Rʻy : R = S,(y) . Rʻy = Sʻy .≡: (y) . E! Rʻy : R = S,AS PRINTED,,,"""∗14·13·142"" in the demonstration may be meant for ""∗14·131·142"". That is our conjecture and no correction of PM's; the reference is kept as printed. ""∗10·11·27·35"" stands: ∗10·35 has a use there",p30_41
 ∗30·42,250,proposition,(y) . E! Rʻy .⊃: (y) . Rʻy = Sʻy .≡. R = S,(y) . E! Rʻy .⊃: (y) . Rʻy = Sʻy .≡. R = S,AS PRINTED,,,,p30_42
 ∗30·5,250,proposition,E! PʻQʻz .⊃. E! Qʻz,E! PʻQʻz .⊃. E! Qʻz,AS PRINTED,,,,p30_5
 ∗30·501,250,proposition,"φ(PʻQʻz) .≡. (∃b,c) . c = Qʻz . b = Pʻc . φb","φ(PʻQʻz) .≡. (∃b,c) . c = Qʻz . b = Pʻc . φb",AS PRINTED,,,"""On the meaning of φ(PʻQʻz) see note to the definition ∗30·02""",p30_501

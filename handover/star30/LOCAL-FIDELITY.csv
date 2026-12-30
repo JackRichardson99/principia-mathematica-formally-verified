@@ -1,32 +1,32 @@
-number,page,basis,local_class,standard,printed_citations,uncited,tacit_steps,exchanges,emendations,cited_and_not_used,reason,lean_route
-∗30·1,248,references,EXACT,2.3,∗4·2 ∗30·01,,T1; T2,,,,"∗4·2, one side being written by ∗30·01",p30_1
-∗30·11,248,references,EXACT,2.3,∗30·1 ∗14·1,,T1; T2,,,,∗30·1 joined to ∗14·1,p30_11
-∗30·12,248,references,EXACT,2.3,∗14·31,,T2,,,,∗14·31 at xRy,p30_12
-∗30·13,248,references,EXACT,2.3,∗14·32,,T1; T2,,,,∗14·32 at xRy; that has ≡ for this ⊃,p30_13
-∗30·14,248,references,EXACT,2.3,∗14·33,,T2,,,,∗14·33 at xRy,p30_14
-∗30·141,248,references,EXACT,2.3,∗14·331,,T2,,,,∗14·331 at xRy,p30_141
-∗30·142,248,references,EXACT,2.3,∗14·332,,T2,,,,∗14·332 at xRy,p30_142
-∗30·15,248,references,EXACT,2.3,∗14·34,,T2,,,,∗14·34 at xRy,p30_15
-∗30·16,248,references,EXACT,2.3,∗14·113,,T1; T2,,,,"∗14·113 at xRy and xSz, turned round by ∗4·21",p30_16
-∗30·17,248,references,EXACT,2.3,∗14·112,,T2,,,,∗14·112 at xRy and xSz,p30_17
-∗30·18,248,references,EXACT,2.3,∗14·18,,T1; T2,,,,∗14·18 at xRy,p30_18
-∗30·19,249,references,EXACT,2.3,∗14·15,,T2,,,,∗14·15 at xRy,p30_19
-∗30·2,249,references,EXACT,2.3,∗4·2 ∗14·11 ∗30·01,,T1; T2,,,,"∗14·11 at xRy, by the definition and not by ∗30·1, as PM remark (p. 249)",p30_2
-∗30·21,249,references,EXACT,2.3,∗14·203 ∗30·01,,T2,,,,∗14·203 at xRy,p30_21
-∗30·22,249,references,EXACT,2.3,∗14·28 ∗30·01,,T2,,,,"∗14·28 at xRy, each occurrence of the description being eliminated",p30_22
-∗30·3,249,references,EXACT,2.3,∗14·202,,T1; T2,,,,from the members of ∗14·202 at xRy,p30_3
-∗30·31,249,references,EXACT,2.3,∗14·122 ∗30·3,,T1; T2,,,,∗30·3 joined to the first equivalence of ∗14·122,p30_31
-∗30·32,249,references,EXACT,2.3,∗14·22,,T2,,,,∗14·22 at xRy,p30_32
-∗30·33,249,references,EXACT,2.3,∗14·26,,T1; T2,,,,"∗14·26 at xRy, the equivalents in another order",p30_33
-∗30·34,249,references,EXACT,2.3,∗14·271,,T2,,,,∗14·271 at xRy and xSy,p30_34
-∗30·341,249,lines,EXACT,2.3,∗14·21 ∗14·27,,T1; T2,,,,"each printed line in the printed order, by what is cited",p30_341
-∗30·35,249,references,EXACT,2.3,∗30·34 ∗21·43,,T1; T2; T3-02 T3-03,,,,"∗21·43 gives (x,y) : xRy .≡. xSy; at the given y this is the hypothesis of ∗30·34",p30_35
-∗30·36,249,references,EXACT,2.3,∗14·27 ∗21·43,,T1; T2; T3-02 T3-03,,,,"as ∗30·35, with ∗14·27",p30_36
-∗30·37,249,lines,EXACT,2.3,∗14·28 ∗13·12,,T1; T2,,,,each printed line in the printed order; ∗13·12 is at the function Rʻy = Rʻŵ of w,p30_37
-∗30·4,249,references,EXACT,2.3,∗14·241,,T1; T2; T3-03,,,,∗14·241 at xRy has (x); taken at the letter a,p30_4
-∗30·41,250,lines,PARTIAL,2.3,∗14·21 ∗10·11·27 ∗14·13·142 ∗30·4 ∗21·43 ∗30·36 ∗10·35,∗14·131 ∗10·33,T1; T2; T3-02 T3-03,,,∗14·13 ∗10·35,"line (2) needs Sʻy = Rʻy from Rʻy = Sʻy, twice: for the converse of ∗14·142, and for E! Sʻy, which ∗30·4 at S needs and line (1) does not give. That is ∗14·131, not cited. In line (3), R = S is taken into (y); that is ∗10·33, and PM cite ∗10·35, which is about (∃x)",p30_41
-∗30·42,250,references,EXACT,2.3,∗30·41,,T1,,,,∗30·41 by ∗5·32 and the like,p30_42
-∗30·5,250,lines,EXACT,2.3,∗30·2 ∗10·1 ∗13·15 ∗14·21,,T1; T2; T3-08 T3-04,,,,"each printed line in the printed order, by what is cited",p30_5
-∗30·501,250,lines,PARTIAL,2.3,∗14·1 ∗14·122 ∗14·205 ∗14·202,a change of the scope of Qʻz,T1; T2; T3-09,,,,"in the first line ""Qʻz"" stands twice, each time with the smallest scope; ∗14·205 begins from one Qʻz whose scope is all that follows (∃b). That the two agree is true, but needs a proof (`scope_501`) and has no reference",p30_501
-∗30·51,250,references,PARTIAL,2.3,∗30·501 ∗13·195,∗13·16 ∗10·35,T1; T3-09,,,,"∗30·501 at b = b' gives (∃b',c) . c = Qʻz . b' = Pʻc . b = b'. For ∗13·195, ""b = b'"" has to come out of (∃c) (∗10·35, or ∗11·55), and has to be turned round (∗13·16)",p30_51
-∗30·52,250,references,PARTIAL,2.3,∗30·51 ∗14·204,∗14·13,T1; T3-09,,,,"∗14·204 has PʻQʻz = b, and ∗30·51 has b = PʻQʻz",p30_52
+number,page,basis,local_class,standard,citations_as_printed,printed_citations,discharged_by_definition,cited_and_not_used,uncited,tacit_steps,exchanges,emendations,reason,lean_route
+∗30·1,248,references,EXACT,2.3,∗4·2 ∗30·01,,∗4·2: dis30_1; (∗30·01): dis30_1,,,T1; T2,,,"∗4·2, one side being written by ∗30·01",p30_1
+∗30·11,248,references,EXACT,2.3,∗30·1 ∗14·1,,∗30·1: dis30_1; ∗14·1: dis30_1,,,T1; T2,,,∗30·1 joined to ∗14·1,p30_11
+∗30·12,248,references,EXACT,2.3,∗14·31,∗14·31,,,,T2,,,∗14·31 at xRy,p30_12
+∗30·13,248,references,EXACT,2.3,∗14·32,∗14·32,,,,T1; T2,,,∗14·32 at xRy; that has ≡ for this ⊃,p30_13
+∗30·14,248,references,EXACT,2.3,∗14·33,∗14·33,,,,T2,,,∗14·33 at xRy,p30_14
+∗30·141,248,references,EXACT,2.3,∗14·331,∗14·331,,,,T2,,,∗14·331 at xRy,p30_141
+∗30·142,248,references,EXACT,2.3,∗14·332,∗14·332,,,,T2,,,∗14·332 at xRy,p30_142
+∗30·15,248,references,EXACT,2.3,∗14·34,∗14·34,,,,T2,,,∗14·34 at xRy,p30_15
+∗30·16,248,references,EXACT,2.3,∗14·113,∗14·113,,,,T1; T2,,,"∗14·113 at xRy and xSz, turned round by ∗4·21",p30_16
+∗30·17,248,references,EXACT,2.3,∗14·112,∗14·112,,,,T2,,,∗14·112 at xRy and xSz,p30_17
+∗30·18,248,references,EXACT,2.3,∗14·18,∗14·18,,,,T1; T2,,,∗14·18 at xRy,p30_18
+∗30·19,249,references,EXACT,2.3,∗14·15,∗14·15,,,,T2,,,∗14·15 at xRy,p30_19
+∗30·2,249,references,EXACT,2.3,∗4·2 ∗14·11 ∗30·01,,∗4·2: dis30_2; ∗14·11: dis30_2; (∗30·01): dis30_2,,,T1; T2,,,"∗14·11 at xRy, by the definition and not by ∗30·1, as PM remark (p. 249)",p30_2
+∗30·21,249,references,EXACT,2.3,∗14·203 ∗30·01,∗14·203,(∗30·01): dis30_2,,,T2,,,∗14·203 at xRy,p30_21
+∗30·22,249,references,PARTIAL,2.3,∗14·28 ∗30·01,∗14·28,(∗30·01): dis30_2,,"the second elimination of the repeated description with a scope of its own, by ∗10·24",T1; T2,,,"∗14·28 as PM prove it on p. 193 has one b for both occurrences, (∃b) : xRy .≡ₓ. x = b : b = b (`route_28`). Our statement eliminates each occurrence, and the second then has a (∃c) of its own. `two_28` proves that form, by ∗10·24, which is not cited. The passage from one elimination to two is a change of scope (standard §4.1), so T3-05 does not cover it",p30_22
+∗30·3,249,references,EXACT,2.3,∗14·202,∗14·202,,,,T1; T2,,,from the members of ∗14·202 at xRy,p30_3
+∗30·31,249,references,EXACT,2.3,∗14·122 ∗30·3,∗14·122 ∗30·3,,,,T1; T2,,,∗30·3 joined to the first equivalence of ∗14·122,p30_31
+∗30·32,249,references,EXACT,2.3,∗14·22,∗14·22,,,,T2,,,∗14·22 at xRy,p30_32
+∗30·33,249,references,EXACT,2.3,∗14·26,∗14·26,,,,T1; T2,,,"∗14·26 at xRy, the equivalents in another order",p30_33
+∗30·34,249,references,EXACT,2.3,∗14·271,∗14·271,,,,T2,,,∗14·271 at xRy and xSy,p30_34
+∗30·341,249,lines,EXACT,2.3,∗14·21 ∗14·27,∗14·21 ∗14·27,,,,T1; T2,,,"each printed line in the printed order, by what is cited",p30_341
+∗30·35,249,references,EXACT,2.3,∗30·34 ∗21·43,∗30·34 ∗21·43,,,,T1; T2; T3-02 T3-03,,,"∗21·43 gives (x,y) : xRy .≡. xSy; at the given y this is the hypothesis of ∗30·34",p30_35
+∗30·36,249,references,EXACT,2.3,∗14·27 ∗21·43,∗14·27 ∗21·43,,,,T1; T2; T3-02 T3-03,,,"as ∗30·35, with ∗14·27",p30_36
+∗30·37,249,lines,PARTIAL,2.3,∗14·28 ∗13·12,∗14·28 ∗13·12,,,"the second elimination of the repeated description with a scope of its own, by ∗10·24",T1; T2,,,"line (1) is ∗14·28 with two eliminations, as in ∗30·22, and has the same gap. Line (2) needs that form: ∗13·12 is at the function Rʻy = Rʻŵ of w, whose case at y is Rʻy = Rʻy with two eliminations. The other steps are as printed",p30_37
+∗30·4,249,references,EXACT,2.3,∗14·241,∗14·241,,,,T1; T2; T3-03,,,∗14·241 at xRy has (x); taken at the letter a,p30_4
+∗30·41,250,lines,PARTIAL,2.3,∗14·21 ∗10·11·27 ∗14·13·142 ∗30·4 ∗21·43 ∗30·36 ∗10·35,∗14·21 ∗10·11·27 ∗14·13·142 ∗30·4 ∗21·43 ∗30·36 ∗10·35,,∗14·13 ∗10·35,∗14·131,T1; T2; T3-02 T3-03,,,"line (2) needs Sʻy = Rʻy from Rʻy = Sʻy, twice: for the converse of ∗14·142, and for E! Sʻy, which ∗30·4 at S needs and line (1) does not give. That is ∗14·131, not cited. PM's middle line, (y) :. x = Rʻy .≡ₓ. x = Sʻy, is inside our step and is not set out. Line (3) goes in Lean by ∗10·1 and ∗10·11·21 under the joint hypothesis (T3-03, T3-02), and does not use the printed ∗10·35. That reference can be used, by the duality of ∗10·01 (`line3_by_35`), so it is not recorded as a misprint",p30_41
+∗30·42,250,references,EXACT,2.3,∗30·41,∗30·41,,,,T1,,,∗30·41 by ∗5·32 and the like,p30_42
+∗30·5,250,lines,EXACT,2.3,∗30·2 ∗10·1 ∗13·15 ∗14·21,∗10·1 ∗13·15 ∗14·21,∗30·2: dis30_5,,,T1; T2; T3-08 T3-04,,,"each printed line in the printed order, by what is cited",p30_5
+∗30·501,250,lines,PARTIAL,2.3,∗14·1 ∗14·122 ∗14·205 ∗14·202,∗14·122 ∗14·205 ∗14·202,∗14·1: dis30_5,,"a change of the scope of Qʻz, by ∗14·242",T1; T2; T3-09,,,"in the first line ""Qʻz"" stands twice, each time with the smallest scope; ∗14·205 begins from one Qʻz whose scope is all that follows (∃b). That the two agree is true, but needs a proof (`scope_501`: ∗14·242 at xPc, then the uniqueness clause under (x) and the whole under (∃c)) and has no reference",p30_501
+∗30·51,250,references,PARTIAL,2.3,∗30·501 ∗13·195,∗30·501 ∗13·195,,,∗13·16 ∗10·35,T1; T3-09,,,"∗30·501 at b = b' gives (∃b',c) . c = Qʻz . b' = Pʻc . b = b'. For ∗13·195, ""b = b'"" has to come out of (∃c) (∗10·35, or ∗11·55), and has to be turned round (∗13·16)",p30_51
+∗30·52,250,references,PARTIAL,2.3,∗30·51 ∗14·204,∗30·51 ∗14·204,,,∗14·13,T1; T3-09,,,"∗14·204 has PʻQʻz = b, and ∗30·51 has b = PʻQʻz",p30_52

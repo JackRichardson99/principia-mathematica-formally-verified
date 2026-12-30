@@ -7,6 +7,7 @@ What ∗30 rests on. Experimental, AI-drafted, pending review by Codex. No exist
       ∗12·1 gives both in every case
   §2  the propositions about =, with these premisses put in: from strict comprehension, and from ∗12·1 (with ∗12·11 where the route asks for it at R and S)
   §3  proofs of our own that need less than the printed route: ·4 without ∗13·101; ·35 ·36 ·41 ·42 without ∗12·11 at R and S
+  §4  the citations of ∗30 that are discharged by definition, and line (3) of ∗30·41 with ∗10·35 as printed
 -/
 namespace M3
 open M2 M2.SectionB M2.SectionB.RouteA M2.SectionB.Typed M2.SectionB.TermSpec
@@ -20,7 +21,7 @@ local notation "TY" => QTyped Predicative
 /-! ## 1. ∗13·101 at xRy -/
 
 section Subs
-/-- ∗13·101 at "xRŷ, y given", as a function of x: the first half of `subs2N_strict`, with ≤ for =. -/
+/-- ∗13·101 at "x̂Ry, y given", as a function of x: the first half of `subs2N_strict`, with ≤ for =. In Lean the argument y that is given is w, and x, y are the two values of the argument x. -/
 theorem subs_x_strict (hG : WFC G) (rich : Rich G) (pa : Predicative a) (pb : Predicative b) (e : order b ≤ order a) {r : RedMode} {ks : List Nat} (R : Rl G a b) {w : Nat} (hw : G w = some b) :
     HSubs G (Hist G .strict r ks) a (R.yat w) := fun {x y} hx hy => by
   have cc := hist_closed (G := G) hG .strict r ks
@@ -34,7 +35,7 @@ theorem subs_x_strict (hG : WFC G) (rich : Rich G) (pa : Predicative a) (pb : Pr
   refine .ax (.inl (.mk (as := .cons a .nil) ⟨⟨predicativeA_wf _ (pa_one pa), Nat.lt_succ_self _⟩, ⟨_, .ap (.ap (.var hg) (.idx rfl)) (.var hw)⟩, ?_⟩ (pa_one pa) trivial))
   show max (max (look G g) (order a)) (look G w) ≤ max (order a) 0 + 1
   simp only [look, hg, hw]; show max (max (max (order a) (max (order b) 0) + 1) (order a)) (order b) ≤ _; omega
-/-- The same at "x̂Ry, x given", as a function of y. -/
+/-- The same at "xRŷ, x given", as a function of y. In Lean the argument x that is given is z, and x, y are the two values of the argument y. -/
 theorem subs_y_strict (hG : WFC G) (rich : Rich G) (pa : Predicative a) (pb : Predicative b) (e : order a ≤ order b) {r : RedMode} {ks : List Nat} (R : Rl G a b) {z : Nat} (hz : G z = some a) :
     HSubs G (Hist G .strict r ks) b (R.xat z) := fun {x y} hx hy => by
   have cc := hist_closed (G := G) hG .strict r ks
@@ -186,6 +187,49 @@ theorem p30_41_strict (hG : WFC G) (rich : Rich G) (pa : Predicative a) (pb : Pr
   letI := prA2 pa pb
   haveI := cal_2_strict hG rich pa pb (r := r) (ks := ks)
   ⟨f30_41 R S (strict_symm hG rich pa), f30_42 R S (strict_symm hG rich pa)⟩
+/-! ## 4. Two points of the review of 29 December 2026 -/
+
+section Discharged
+variable (R : Rl G a b) (P : Rl G a b) (Q : Rl G b c)
+/-- Standard §5: where a citation in ∗30 has nothing left to do, both sides being one formula. ∗4·2 and ∗30·01 at ·1; ∗30·1 and ∗14·1 at ·11; -/
+theorem dis30_1 (y : Nat) (ψ : RF) : elim (Dsc R y (.base ψ)) = elim (.scope a (.base (R.yat y)) (.base ψ)) ∧ elim (Dsc R y (.base ψ)) = .ex a (.conj (isThe a (R.yat y)) ψ) := ⟨rfl, rfl⟩
+/-- ∗4·2, ∗14·11 and ∗30·01 at ·2; -/
+theorem dis30_2 (y : Nat) : elim (EDs R y) = elim (.E a (.base (R.yat y))) ∧ elim (EDs R y) = .ex a (isThe a (R.yat y)) := ⟨rfl, rfl⟩
+/-- ∗30·2 at ·5, and ∗14·1 at ·501, with PʻQʻz. -/
+theorem dis30_5 (z : Nat) (ψ : RF) : elim (EDs2 P Q z) = .ex a (isThe a (xPQ P Q z)) ∧ elim (Dsc2 P Q z (.base ψ)) = .ex a (.conj (isThe a (xPQ P Q z)) ψ) := ⟨rfl, rfl⟩
+end Discharged
+section Dual
+variable (rich : Rich G) (cc : Closed Predicative G Ax) (pb : Predicative b)
+include rich cc pb
+/-- ∗10·01, (∃y) being primitive here. -/
+theorem ex_dual {u : RF} (hu : TY G (rpush b rnil) u) : Pr G Ax (.iff (.ex b u) (.neg (.all b (.neg u)))) := by
+  have k : Pr G Ax (.imp (.neg (.ex b u)) (.all b (.neg u))) := genC rich pb (by typ2) (u := .neg u) (by typ2) fun y hy => by
+    show Pr G Ax (.imp _ (.neg (rat y u)))
+    exact line [.exI hy hu pb]
+  exact line [k, .exDef pb hu]
+/-- **∗10·35 can do the work of line (3) of ∗30·41**, by the duality of ∗10·01: from ⊢: φy . p .⊃. ψy to ⊢:. (y) . φy : p :⊃. (y) . ψy.
+    The argument is Codex's (review of ∗30, §4.2). It shows a use for the printed reference, and not that PM had it in mind. -/
+theorem by_10_35 {p u w : RF} (hp : OK G p) (hu : TY G (rpush b rnil) u) (hw : TY G (rpush b rnil) w)
+    (d : ∀ y, G y = some b → Pr G Ax (.imp (.conj (rat y u) p) (rat y w))) : Pr G Ax (.imp (.conj (.all b u) p) (.all b w)) := by
+  have tk : TY G (rpush b rnil) (.conj (rshift p) (.neg w)) := ⟨q_shift hp b, hw⟩
+  have l1 : Pr G Ax (.imp (.all b u) (.all b (.neg (.conj (rshift p) (.neg w))))) := genC rich pb (by typ2) (u := .neg (.conj (rshift p) (.neg w))) tk fun y hy => by -- ∗10·11·27
+    have oy := qrat_ok hy hu
+    show Pr G Ax (.imp _ (.neg (.conj (rat y (rshift p)) (.neg (rat y w)))))
+    rw [ratShift]
+    exact line [d y hy, .inst hy hu pb]
+  have l2 := ex_dual (Ax := Ax) rich cc pb tk -- ∗10·01
+  have l3 := cite10_35 (Ax := Ax) rich cc pb (u := .neg w) hp hw -- ∗10·35
+  have l4 := ex_dual (Ax := Ax) rich cc pb (u := .neg w) hw -- ∗10·01
+  have l5 : Pr G Ax (.imp (.all b (.neg (.neg w))) (.all b w)) := genC rich pb (by typ2) hw fun y hy => by -- ∗10·11·27
+    have i : Pr G Ax (.imp _ (.neg (.neg (rat y w)))) := QTrace.inst (Ax := Ax) hy (u := .neg (.neg w)) hw pb
+    exact line [i]
+  exact line [l1, l2, l3, l4, l5]
+end Dual
+/-- **Line (3) of ∗30·41** [∗30·36 . ∗10·11·27·35], with ∗10·35 as printed: (y) . E! Rʻy : R = S :⊃. (y) . Rʻy = Sʻy. -/
+theorem line3_by_35 [P0 : PrA (A2 a b)] [E : Cal G Ax (A2 a b)] (R S : Rl G a b) [RdC Ax R] [RdC Ax S] (sa : HSymm G Ax a) :
+    Pr G Ax (elim (.imp (.conj (allE R) (.base (R ≐ S))) (allDD R S))) :=
+  by_10_35 E.rich E.cc P0.pa.2.1 (okE R S) (ty_allE R) (ty_allDD R S) fun y hy => by
+    rw [allE_at, allDD_at]; exact p30_36 (Ax := Ax) R S hy sa
 end M3
 
 #print axioms M3.subs_x_strict
@@ -213,3 +257,9 @@ end M3
 #print axioms M3.f30_41
 #print axioms M3.f30_42
 #print axioms M3.p30_41_strict
+#print axioms M3.dis30_1
+#print axioms M3.dis30_2
+#print axioms M3.dis30_5
+#print axioms M3.ex_dual
+#print axioms M3.by_10_35
+#print axioms M3.line3_by_35
