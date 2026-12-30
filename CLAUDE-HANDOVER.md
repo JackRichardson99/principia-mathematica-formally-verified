@@ -509,6 +509,57 @@ Files in `handover/cc-116/`; start with `ROUTES.md`. The 25 printed demonstratio
 ∗21 that were missing are followed, 16 exactly and 9 in part; none is obstructed.
 `scripts/check_cc012.py` now covers 2475 declarations.
 
+## CC-126 to CC-128 (25 Dec)
+
+All provisional, pending review by Codex; draft only, on `claude/route-fidelity-cc126`, stacked on PR #189. Files in
+`handover/cc-126/`; start with `AUDIT.md`. Six classes of historical fidelity are defined. Of the sixteen
+routes called exact in PR #189, 4 are EXACT, 5 EXACT-ANALOGUE and 7 RECONSTRUCTED. Six editorial
+corrections are listed. `scripts/check_cc012.py` now covers 2497 declarations.
+
+## Audit of PR #186 (26 Dec)
+
+All provisional, pending review by Codex and Jack; draft only, on `claude/route-fidelity-pr186`, stacked on PR #193. Files in
+`handover/audit-186/`; start with `AUDIT.md`. Of the 102 routes of ∗14, ∗20 and ∗21 called exact in PR #186,
+74 are EXACT, 9 EXACT-ANALOGUE, 7 RECONSTRUCTED and 12 PARTIAL. 44 of these turn on whether uncited steps of ∗10
+are tacit, and are marked. `scripts/check_cc012.py` now covers 2599 declarations.
+
+## CC-126 approved with amendments, and the audit under it (26 Dec)
+
+Jack approved CC-126 with amendments after Codex's review of PR #193, and later added T4.1. The standard is `handover/fidelity-standard/STANDARD.md`, version 2.1.
+The classes given under it are provisional, pending review; draft only, on `claude/route-standard-v2`, stacked on PR #200. Start with `AUDIT.md` there.
+127 routes of ∗14, ∗20 and ∗21: 78 EXACT, 14 EXACT-ANALOGUE, 14 RECONSTRUCTED, 21 PARTIAL, as before. Each uncited quantifier step (83) is listed with its
+rule and Lean lemma. 41 of the 78 rest on nothing weaker among the audited routes. `scripts/check_fidelity_tables.py` checks the tables.
+
+## Version 2.2 of the standard, and ∗20·13 and ∗20·14 (26 Dec)
+
+T3.1, by Jack, relaying Codex, is in `handover/fidelity-standard/STANDARD.md` §4.3, now version 2.2; the 27 routes that turned on it keep their classes.
+`STAR20-13-14.md` there reconstructs ∗20·13 and ∗20·14 line by line (`Research/M3/Star20Thirteen.lean`). Both stay PARTIAL, on two grounds: ∗11·55 and ∗13·16 are not cited. The
+second had not been in the table. No class changes. Provisional; draft only, on `claude/star20-13-14-v22`, stacked on PR #202, which stays as it was.
+
+## CC-147 to CC-149: two omitted references (26 Dec)
+
+Jack decided that an uncited ∗13·16 and an uncited ∗11·55 stay substantive, and that ∗20·13, ∗20·14, ∗21·13 and ∗21·14 stay PARTIAL (`handover/fidelity-standard/STANDARD.md` §4.4; the version stays 2.2).
+`handover/omissions/` lists where PM cite these references and where they leave them out, ∗13 to ∗97; start with `REPORT.md`. Turning an equation round: 28 places with the reference, all by p. 390, and 71 without (corrected, `REPORT.md` §6).
+∗11·55: 16 with, 17 without. No passage announces either omission. No class changes. `scripts/check_omission_tables.py` checks the tables. Provisional; draft only, on `claude/omission-registers`, stacked on PR #206, which stays as it was.
+
+## ∗14·111 and ∗20·6 audited (26 Dec)
+
+`handover/fidelity-standard/AUDIT.md` §8. ∗14·111 is PARTIAL, since ∗11·23 is not cited; ∗14·112, ∗14·113 and ∗14·145 now inherit PARTIAL. ∗20·6 is EXACT if ∗10·01, a definition in PM, may be a proved equivalence in Lean: a question for the reviewer.
+∗21·633 inherits RECONSTRUCTED, a correction. 129 routes now. Provisional; draft only, on `claude/audit-14-111-20-6`, stacked on PR #210.
+
+## The last 21 numbers of ∗14, ∗20 and ∗21 audited (27 Dec)
+
+`handover/fidelity-standard/AUDIT.md` §9. 10 EXACT (7 of them inherit PARTIAL), 2 EXACT-ANALOGUE, 2 RECONSTRUCTED, 6 PARTIAL, and ∗14·3 UNRESOLVED. No class given before changes. 150 routes now, and none of them rests on an unaudited number of those chapters.
+New emendations E10 to E12. New Lean: `Research/M3/Star14AuditedB.lean`, `Star20AuditedC.lean`. The omission register has a row more, ∗20·19 (∗11·54). Provisional; draft only, on `claude/audit-remaining-21`, stacked on PR #213.
+
+## Decisions of 28 December, and PM's notices about omitted references (CC-172 to 176, 179, 188)
+
+Jack relayed Codex's directions. They are in `handover/fidelity-standard/STANDARD.md` §§4.5 and 5.1; the version stayed 2.2 that day, and is 2.3 since 29 December. **No class of the 150 routes changes** (`AUDIT.md` §10): ∗14·3 stays UNRESOLVED, with its restricted reconstruction in `STAR14-3.md`; the restricted readings of
+∗20·53 ·54 and ∗21·53 ·54 are accepted, the others kept in `ALTERNATIVE-READINGS.csv`; ∗10·01 may be a proved equivalence (`DEFINITIONS-BY-EQUIVALENCE.csv`, `Research/M3/DecidedReadings.lean`). ∗21·13 and ∗21·14, PARTIAL already, have a third ground.
+`handover/omissions/CONVENTIONS.md` lists 35 notices (30 until 29 December) by which PM announce omissions, pp. 101 to 602. They are separate and each names its object; there is no general convention. Pages 257 and 272 add to p. 221 and none withdraws it; since 30 December p. 257 is in force from ∗32·14 for ∗20·57 only, p. 272 from ∗34·3 under five limits, and p. 291 inside ∗36 for ∗36·11 (`STANDARD.md` §4.8, provisional; reviewed by Codex). §4.9, on a remark of p. 308 for ∗37, is not reviewed by Codex yet. None names the commutative and associative laws.
+**Decided on 29 December 2026** by Jack, relaying Codex: p. 161, with a passage that directs the analogy, authorizes an unstated two-variable form of a proposition of ∗10, on five conditions. That is T5, version 2.3 of the standard (`STANDARD.md` §4.6, `UNNUMBERED-ANALOGUES.csv`, `Research/M3/Analogues21.lean`).
+The third ground just named for ∗21·13 and ∗21·14 falls, and they stay PARTIAL on the other two (`AUDIT.md` §11). Provisional choices of the same day, for Codex to check: E1 at ∗14·111 is kept against the authors' own errata (`AUDIT.md` §12), and a correction by the authors does not of itself lower a class (`STANDARD.md` §4.7). Codex concurs in both, which does not adopt them: the coordinator decided them under the authority that Jack delegated, and Jack has not adopted them in his own words (`AUDIT.md` §14). Its review (`AUDIT.md` §13) also led to a clarification of T5 (3) and to corrected citations at ∗20·631, ∗20·632 and ∗14·27. No class changes. The records of ∗23 and ∗24 are amended on `claude/star23-24-decisions-cc178`.
+Provisional. Written on `claude/standard-decisions-cc172` (PR #222), on top of PR #216.
 ## CC-140 to CC-142 (25 Dec)
 
 All provisional, pending review by Codex; draft only, on `claude/project-thread-7wx1sf`, stacked on PR #189.

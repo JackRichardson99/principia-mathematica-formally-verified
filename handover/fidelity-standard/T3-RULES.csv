@@ -1,0 +1,11 @@
+rule,list_version,pm_rule,pm_rule_two_variables,transformation,lean_lemmas,side_conditions,holds_in_empty_domain,further_premiss,lean_empty_domain
+T3-01,T3-1.0,∗10·11,∗11·11,"from ⊢ φy, y being a real variable, to ⊢ (x) . φx",gen0 necN,typing and freshness are hypotheses of the lemma; Rich supplies real variables,yes,none,T3_01
+T3-02,T3-1.0,∗10·11·21,∗11·11·3,"from ⊢: p .⊃. φy, p being without y, to ⊢: p .⊃. (x) . φx",genC genC2,typing and freshness are hypotheses of the lemma; Rich supplies real variables,yes,none,T3_02
+T3-03,T3-1.0,∗10·1,∗11·1,"from (x) . φx to φy, y being a letter that the printed lines already have",QTrace.inst at_two at_isN,typing is a hypothesis of the lemma; the letter must have the type of the variable,yes,none,T3_03
+T3-04,T3-1.0,∗10·11·23,∗11·11·35,"from ⊢: φy .⊃. p, p being without y, to ⊢: (∃x) . φx .⊃. p",exE exE2,typing and freshness are hypotheses of the lemma; Rich supplies real variables,yes,none,T3_04
+T3-05,T3-1.0,∗10·24,∗11·36,"from φy to (∃x) . φx, y being a letter that the printed lines already have",QTrace.exI ex_two,typing is a hypothesis of the lemma; the letter must have the type of the variable,yes,none,T3_05
+T3-06,T3-1.0,∗10·11·27,∗11·11·32,from ⊢: φy .⊃. ψy to ⊢: (x) . φx .⊃. (x) . ψx,under1 under2 kN,typing and freshness are hypotheses of the lemma; Rich supplies real variables,yes,none,T3_06
+T3-07,T3-1.0,∗10·11·271,∗11·11·33,from ⊢: φy .≡. ψy to ⊢: (x) . φx .≡. (x) . ψx,all_iff all_iffC all_iffN,typing and freshness are hypotheses of the lemma; Rich supplies real variables,yes,none,T3_07
+T3-08,T3-1.0,∗10·11·28,∗11·11·34,from ⊢: φy .⊃. ψy to ⊢: (∃x) . φx .⊃. (∃x) . ψx,ex_imp ex_impC,typing and freshness are hypotheses of the lemma; Rich supplies real variables,yes,none,T3_08
+T3-09,T3-1.0,∗10·11·281,∗11·11·341,from ⊢: φy .≡. ψy to ⊢: (∃x) . φx .≡. (∃x) . ψx,ex_iff ex_iffC,typing and freshness are hypotheses of the lemma; Rich supplies real variables,yes,none,T3_09
+T3-10,T3-1.0,∗10·32,∗11·33 with ∗4·21,from φx .≡ₓ. ψx to ψx .≡ₓ. φx,sm_symm,typing and freshness are hypotheses of the lemma; Rich supplies real variables,yes,none,T3_10

@@ -2086,8 +2086,12 @@ jobs:
         run: python3 scripts/reducibility_dependencies.py --check
       - name: Check the regression controls of the ramified calculus (CC-043, CC-065, CC-090, CC-120, CC-167)
         run: python3 scripts/ramified_regression.py
-      - name: Check the Lean names cited in the handovers (CC-065, CC-090, CC-120, CC-116, CC-142, CC-167, ∗24, ∗25, ∗30, ∗31, ∗32, ∗33, ∗34, ∗35, ∗36, ∗37)
+      - name: Check the Lean names cited in the handovers (CC-065, CC-090, CC-120, CC-116, CC-142, CC-167, ∗24, ∗25, ∗30, ∗31, ∗32, ∗33, ∗34, ∗35, ∗36, ∗37, CC-126, audit of PR 186, fidelity standard)
         run: python3 scripts/check_handover_names.py
+      - name: Check the tables of the fidelity standard
+        run: python3 scripts/check_fidelity_tables.py
+      - name: Check the registers of omitted references (CC-148, CC-149)
+        run: python3 scripts/check_omission_tables.py
       - name: Check the handover file hashes
         run: |
-          for d in cc-012 cc-027 cc-044 cc-065 cc-090 cc-120 cc-116 cc-142 cc-142-rest cc-142-audit cc-167 star24 star25 star30 star31 star32 star33 star34 star35 star36 star37; do (cd "handover/$d" && sha256sum --quiet -c SHA256SUMS); done
+          for d in cc-012 cc-027 cc-044 cc-065 cc-090 cc-120 cc-116 cc-142 cc-142-rest cc-142-audit cc-167 star24 star25 star30 star31 star32 star33 star34 star35 star36 star37 cc-126 audit-186 fidelity-standard omissions; do (cd "handover/$d" && sha256sum --quiet -c SHA256SUMS); done
