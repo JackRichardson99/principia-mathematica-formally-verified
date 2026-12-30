@@ -16,7 +16,7 @@ Five layers are kept apart. None is inferred from another.
 The rules are explained in README.md. The program stops, and guesses nothing, when a name in
 a table has no declaration, when a calculus is not classified below, when a declaration is an
 axiom, or when an axiom report differs from the record.
-AI-drafted research tooling, pending review.
+AI-drafted research tooling. What Codex has reviewed: README.md.
 """
 import argparse, csv, glob, io, re, sys
 from collections import Counter, defaultdict, deque
@@ -27,7 +27,7 @@ from inherited import EVIDENCE, OTHER_GROUND, REVIEWED_291, REVIEWED_ENDINGS, ev
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32, 33, 34, 35, 36]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32, 33, 34, 35, 36, 37]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -603,25 +603,26 @@ def readings(root, dirs=None):
                     sys.exit(f"{r['number']}, analogue of {r['analogue_of']}: {bad} not met")
                 yield ("reading", r["number"], r["analogue_of"], d.split("/")[1], "", r["lean_lemma"], UNNUMBERED,
                        f"for ({r['variables']}): not {r['analogue_of']} itself, and not printed in PM | {r['authority']} | {r['statement_for_two']}")
-        if (root / d / "EXCHANGES.csv").exists():
-            rows = table(root, f"{d}/EXCHANGES.csv")
+        rows = table(root, f"{d}/EXCHANGES.csv") if (root / d / "EXCHANGES.csv").exists() else []
+        if any("uncited_other" in r for r in table(root, f"{d}/ROUTE-CLASSES.csv")):              # from ∗35 on: every gap has its occurrence, and no table is no excuse
+            told = {(r["number"], num(r["exchanged_by"])) for r in rows if r["authority"] == "none"}
+            if lost := {(r["number"], k) for r in table(root, f"{d}/ROUTE-CLASSES.csv") for k in uncited_in(r)[0] if k in PERMUTATIONS} - told:
+                sys.exit(f"{d}: an exchange is among the uncited steps and has no row in EXCHANGES.csv: {sorted(lost)}")
+        if rows:
             if len(set(named := [(r["number"], r["occurrence"]) for r in rows if "occurrence" in r])) != len(named):
                 sys.exit(f"{d}/EXCHANGES.csv: an occurrence is given twice")
-            if any("uncited_other" in r for r in table(root, f"{d}/ROUTE-CLASSES.csv")):          # from ∗35 on: every gap has its occurrence
-                told = {(r["number"], num(r["exchanged_by"])) for r in rows if r["authority"] == "none"}
-                if lost := {(r["number"], k) for r in table(root, f"{d}/ROUTE-CLASSES.csv") for k in uncited_in(r)[0] if k in PERMUTATIONS} - told:
-                    sys.exit(f"{d}: an exchange is among the uncited steps and has no row in EXCHANGES.csv: {sorted(lost)}")
             for r in rows:
                 kind, by = exchange(r, gaps, printed, rows, like)
                 if not kind:
                     continue
                 yield ("reading", r["number"], by, d.split("/")[1], "", r["lean"], kind,
-                       f"p. {r['page']}: {r['direction_in_pm']} | {r['order_before']} to {r['order_after']}: {r['why_forced']}")
+                       f"p. {r['page']}: {r['direction_in_pm']} | {r['order_before']} to {r['order_after']}: {r['why_forced']}" + (f" | occurrence {r['occurrence']}" if "occurrence" in r else ""))
     yield from (e for e in older_readings(root) if e[1] not in done)
 
 
 # What PM have for changing the order of quantifiers. A number of these that an audit gives as uncited is an exchange left without its reference.
 PERMUTATIONS = {"11.2", "11.21", "11.22", "11.23", "11.24", "11.6"}
+UNIVERSAL = {"11.2", "11.21"}           # these exchange (x) and (y), the others (∃x) and (∃y)
 # The words of the older tables, ∗20 to ∗34, where PM direct to a model. Anything else stops the build: an empty field had passed as "forced" (Codex, review of ∗35, 6.4).
 DIRECTED = r'"?(Similar proof|Proof as in|The proof proceeds as in)\b.*|the same'
 
@@ -633,7 +634,8 @@ def exchange(r, gaps, printed, rows=(), like=()):
       "cited in the model ∗n"     ∗n is the model of the route, and the number is among the printed citations of ∗n;
       "directed analogy to ∗n"    ∗n is the model of the route. If the number is among the uncited ones too, another occurrence must be the gap;
       "none"                      a gap: the number is among the uncited ones.
-    ∗n is the model if the route is classed "as in" and names ∗n among its printed citations. Before, a route with no model passed as "directed", and any number that cites the exchange as a
+    ∗n is the model if the route is classed "as in" and names ∗n among its printed citations. Where it names more than one, this can't tell which of them gives the direction: that is for the audit.
+    Before, a route with no model passed as "directed", and any number that cites the exchange as a
     model (Codex, review of ∗36, 6.5). `gaps`: (number, permutation) for each that the audit gives as uncited. `printed`: number -> its printed citations.
     `rows`: all rows of the table. `like`: the routes that are classed "as in".
     The older tables have neither column. There the exchange is ∗11·2, unless it is cited; and since a gap is known for the route only, a route with a gap may have one row and no more."""
@@ -643,6 +645,8 @@ def exchange(r, gaps, printed, rows=(), like=()):
         by, what = r["exchanged_by"], r["authority"]
         if num(by) not in PERMUTATIONS or not r["occurrence"].isdigit():
             sys.exit(f"{n}: an exchange by {by!r}, which exchanges nothing, or without its occurrence")
+        if ("∃" in r.get("order_before", "")) != (num(by) not in UNIVERSAL) and "order_before" in r:
+            sys.exit(f"{n}: {by} doesn't exchange the quantifiers of {r['order_before']}")
         m = re.fullmatch(r"(cited in the model|directed analogy to) (∗\d+·\d+)", what)
         model = m and n in like and m[2] in printed.get(n, ())
         listed = (n, num(by)) in gaps
@@ -694,11 +698,11 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36", "handover/star37"]
 STAR23 = "handover/cc-167"
 STAR24 = "handover/star24"
 STAR25 = "handover/star25"
-OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36"]
+OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36", "handover/star37"]
 # Where PM print no reference at all: the page that sends the reader to another number, and its words.
 ANALOGY = {"23": ("226", "precisely analogous", "22"), "25": ("241", "precisely as in", "24")}
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
@@ -787,11 +791,39 @@ def inheritance(rows, local, more=()):
     return out
 
 
+# PM's citation of ∗32·12 and ∗32·121 in running text, for the hypothesis E!! of ∗37·6 ff. at the propositions that follow and print neither: "It will be observed that the hypothesis
+# E!! R⃗“β or E!! R⃖“β is always verified, in virtue of ∗32·12·121. Hence the following applications of ∗37·6 ff.:" (p. 308, before ∗37·7). The coordinator's provisional reading (standard §4.9), which Codex supports.
+# The index has the sentence as the end of ∗37·69. Which of the two each needs is the audit's (`P308-CITATIONS.csv`), and is compared with it. ·7 ·701 ·704 ·705 ·79 ·791 print theirs.
+IN_THE_TEXT = ({"32.12": ["37.702", "37.706", "37.708", "37.71", "37.712"], "32.121": ["37.703", "37.707", "37.709", "37.711", "37.713"]}, "308")
+BY_TEXT = "running text, before the entry"
+REVIEWED_TEXT = {n: ("accepted", "Codex, review of ∗37, 3") for ns in IN_THE_TEXT[0].values() for n in ns}            # or "refused"; a number that is not here waits
+
+
+def text_citations(root, judged, d="handover/star37"):
+    """[number, reference, local class, class without the text, whether the class rests on it, verdict] for each citation of `IN_THE_TEXT`; the audit's own table must agree."""
+    said = {num(r["number"]): r for r in table(root, d + "/P308-CITATIONS.csv")}
+    mine = {n: c for c, ns in IN_THE_TEXT[0].items() for n in ns}
+    if said.keys() != mine.keys():
+        sys.exit(f"{d}/P308-CITATIONS.csv and IN_THE_TEXT have different routes: {sorted(said.keys() ^ mine.keys())}")
+    rows = []
+    for n in sorted(mine, key=order):
+        r, local = said[n], judged[n]["local"]
+        rests = local != r["class_without_it"]
+        verdict, where = REVIEWED_TEXT.get(n, ("", ""))
+        if num(cited_numbers(r["what_the_sentence_gives"])[0]) != mine[n] or r["class_with_the_sentence"] != local or (r["class_rests_on_it"] == "yes") != rests:
+            sys.exit(f"{star(n)}: P308-CITATIONS.csv has another reference or class than the graph")
+        if verdict not in ("", "accepted", "refused") or verdict == "refused" and rests:
+            sys.exit(f"{star(n)}: its class rests on the text of p. {IN_THE_TEXT[1]}, and that was {verdict or 'not judged'}")
+        rows.append([star(n), IN_THE_TEXT[1], star(mine[n]), local, r["class_without_it"], "yes" if rests else "no", f"{verdict}: {where}" if verdict else "not reviewed yet"])
+    return rows
+
+
 def as_printed(rows):
     """The citations of the transcription with its known slips put right from the page, and without a number that PM themselves replaced."""
     page = {r["entry"]: r["page"] for r in rows}
     return [r for r in rows if (r["entry"], r["citation"]) not in SLIPS | SUPERSEDED] + \
-        [dict(entry=n, page=page[n], citation=c, family="", place="demonstration") for n, c in ON_THE_PAGE if n in page]
+        [dict(entry=n, page=page[n], citation=c, family="", place="demonstration") for n, c in ON_THE_PAGE if n in page] + \
+        [dict(entry=n, page=IN_THE_TEXT[1], citation=c, family="", place=BY_TEXT) for c, ns in IN_THE_TEXT[0].items() for n in ns if n in page]
 
 
 # The four readings of "inherited" that the audits have, and a fifth that only the graph has. They are kept apart by name.
@@ -878,7 +910,9 @@ def reached(L, results):
 
 def whole_proofs(L, names):
     """Of the results listed for one number, those that no other of them uses. A table lists the steps of a proof beside the proof, and that a step does without a reference says nothing of the whole:
-    ∗36·33 would seem to need none of what is behind it, since the lemma that joins its two equations doesn't."""
+    ∗36·33 would seem to need none of what is behind it, since the lemma that joins its two equations doesn't.
+    This goes by use alone. A complete proof that another complete proof uses is left out as well, so that "every Lean proof uses it" may be said too often; and a helper that no listed result uses is
+    kept. The tables would have to name the complete proofs to settle it (Codex, second look at ∗36, 2.3)."""
     if len(names) < 2:
         return names
     used = lambda d: {k[0] for k in reached(L, {i for k in L.info if k[0] == d for i in L.info[k]["val"]})}
@@ -984,7 +1018,7 @@ def cited_by(rows):
     """Second demonstrations are left out: in ∗10 they belong to the alternative method. So are names such as *Syll*."""
     g = defaultdict(set)
     for r in rows:
-        if r["place"] in ("demonstration", "definition") and "." in r["citation"]:
+        if r["place"] in ("demonstration", "definition", BY_TEXT) and "." in r["citation"]:
             g[r["entry"]].add(r["citation"])
     return g
 
@@ -1269,7 +1303,7 @@ def build(root, raw):
     for e in edges:
         if e[0] == "reading" and e[2].startswith("∗") and not e[6].startswith(("left out", "in Lean only", "conjectured")):
             read[num(e[1])].add(num(e[2]))
-    figures = inherited_page(judged, follow, omitted, read, order, star, rows, inherits, {num(r[1]) for r in notice_routes(edges, judged) if r[5] == "not reviewed yet"})
+    figures = inherited_page(judged, follow, omitted, read, order, star, rows, inherits, {num(r[1]) for r in notice_routes(edges, judged) if r[5] == "not reviewed yet"} | {num(r[0]) for r in text_citations(root, judged) if r[5:] == ["yes", "not reviewed yet"]})
     owned, uses = defaultdict(list), defaultdict(set)      # the Lean proofs of each number, and what each uses
     for x in decls:
         if x[4] == "theorem":
@@ -1287,7 +1321,7 @@ def build(root, raw):
                  " ".join(star(m) for m in sorted(kin[n][1], key=order)) if kin[n][0] not in ("none", "EXACT") else "",
                  " ".join(star(m) for m in prop(kin[n][2]) if order(m)[0] >= 14), sum(order(m)[0] < 14 for m in prop(kin[n][2]))]
                 for n, c in sorted(judged.items(), key=lambda x: order(x[0]))]
-    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for, text_refs, notice_routes(edges, judged)
+    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for, text_refs, notice_routes(edges, judged), text_citations(root, judged)
 
 
 # ---------------------------------------------------------------- checks
@@ -1355,13 +1389,15 @@ KNOWN_DIFFERENCES = {
                                              ("61", "6"), ("62", "6"), ("182", "181"), ("21", "2"), ("251", "25"), ("252", "25"), ("261", "26"), ("264", "263"), ("271", "27"), ("41", "4"))},
     **{f"34.{a}": (f"34.{b}", "") for a, b in (("203", "202"), ("24", "23"), ("26", "25"), ("28", "27"), ("703", "702"))},      # "similar proof" and "proof as in"
     **{f"35.{a}": (f"35.{b}", "") for a, b in (("452", "451"), ("453", "451"), ("454", "451"), ("461", "46"), ("462", "46"), ("481", "48"), ("672", "671"), ("86", "85"), ("882", "881"))},
+    # ∗37: "Similar proof" with no number. That the model is the demonstration next before is the audit's reading of the page
+    **{f"37.{a}": (f"37.{b}", "") for a, b in (("201", "2"), ("211", "21"), ("221", "22"), ("301", "3"), ("311", "31"), ("401", "4"), ("502", "501"), ("52", "51"))},
     **{f"32.3{i}": ("32.3", "") for i in range(1, 6)}}  # the note below them, as PM corrected it: see IN_A_NOTE
 
 # Names that PM print and the list by lines of ∗24 (#218) leaves out. They are propositional and stand there under T1. No class turns on them.
 NAMES_NOT_LISTED = {"24.52": {"Transp"}, "24.54": {"Transp"}, "24.55": {"Transp"}, "24.57": {"Transp", "Exp"}, "24.571": {"Imp"}}
 
-# Names that PM print and "citations_as_printed" of ∗30 (#229) leaves out. The list by lines there has them.
-NAMES_NOT_IN_FULL = {"30.341": {"Comm"}, "30.36": {"Imp"}, "30.37": {"Ass"}}
+# Names that PM print and "citations_as_printed" of an audit leaves out. None now: ∗30 lacked three, at ∗30·341 ·36 ·37, until 30 December 2026.
+NAMES_NOT_IN_FULL = {}
 
 # Where PM name the model in a note below and not at the proposition. "The proofs of the above propositions are similar to that of ∗32·2" (p. 259, page image)
 # stands after ∗32·35, and PM's errata of 1912 have ∗32·3. The index has the note as running text at ∗32·35; the audit's full list has the printed number.
@@ -1372,6 +1408,7 @@ IN_A_NOTE = {f"32.3{i}": {"32.2"} for i in range(1, 6)}
 REMARKS = {
     ("14.112", "14.03"): "p. 184, transcription: \"we assume the convention explained on p. 182, after the statement of ∗14·03\"; the model is ∗14·111, which is cited",
     ("34.26", "34.21"): "p. 271, page image: \"The above two forms of the distributive law, and the associative law (∗34·21), are the only ones\"; the model is ∗34·25",
+    **{("37.52", k): "p. 305, after the proof, on the use of (∗37·05) up to ∗37·7; the model is ∗37·51" for k in ("37.05", "37.7")},
 }
 
 
@@ -1480,7 +1517,7 @@ def audited_citations(root, rows, dirs=None):
                 named = lambda text: {w for w in names if re.search(rf"\b{w}\b", text)}
                 said = {k for x in here[n] for k in {num(k) for k in cited_numbers(x)} | named(x)} - {n}
                 # "Proof as in ∗33·3" is printed at the route and at no line of it: the lines are ours. The model is compared above, in `citations_as_printed`
-                page = set() if r.get("basis") == "as in" else {CORRECTED.get((n, c), c) for c in index[n]} - {n}
+                page = set() if r.get("basis") == "as in" else {CORRECTED.get((n, c), c) for c in index[n]} - {n} - {c for c, ns in IN_THE_TEXT[0].items() if n in ns}
                 if said != page or any(x.strip() == "" for x in here[n]):
                     out.append((n, d + "/CONCORDANCE.csv, printed_here", said - page, page - said))
             elif lines[n].strip():
@@ -1492,13 +1529,13 @@ def audited_citations(root, rows, dirs=None):
     return out
 
 
-def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, fidelity, text_refs, noticed):
+def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, fidelity, text_refs, noticed, in_text):
     """GRAPH.md. Every figure is counted from the tables."""
     secs = [str(x) for x in SECTIONS if any(r[1] == str(x) for r in nodes)]
     sec = lambda n: n[1:].split("·")[0]
     row = lambda xs: "| " + " | ".join(str(x) for x in xs) + " |"
     out = ["# Dependency graph, in figures", "",
-           "Generated by `build_graph.py`; do not edit. Provisional, pending review by Codex. Nothing here has been",
+           "Generated by `build_graph.py`; do not edit. Provisional. Codex has reviewed it section by section (`README.md` says up to where); that is a review, and nothing here has been",
            "independently verified. Read `README.md` first: it says what each layer means and what it cannot show.", "",
            "## Sources", ""]
     out += [f"- {l}" for l in (root / "SOURCES.txt").read_text(encoding="utf8").splitlines()]
@@ -1514,7 +1551,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
     out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
-            "One count for each citation of an entry through ∗36, by place in the text. \"Demonstration\" takes in second",
+            "One count for each citation of an entry through ∗37, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
             row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
     c = Counter((r[3], r[2] == "prose") for r in status)
@@ -1539,7 +1576,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     behind = [*PRECEDENCE[::-1], "none"]
     out += ["## Classes of CC-126", "",
             f"{len(fidelity)} routes are classed, each by an audit of its own under the approved standard (CC-126, approved with amendments;",
-            f"`handover/fidelity-standard/STANDARD.md`): {'; '.join(f'{k} {v}' for k, v in fid.most_common())}. All are provisional, pending review.",
+            f"`handover/fidelity-standard/STANDARD.md`): {'; '.join(f'{k} {v}' for k, v in fid.most_common())}. All are provisional.",
             f"Of the {fid['EXACT']} called EXACT, {refs} rest on references alone: PM print no lines to compare.",
             f"{sum(1 for r in nodes if r[4] and not r[5])} routes are not audited. They keep the older word, \"partial\" or \"in part\", which is not a class.", "",
             "**A class is about the route's own demonstration.** What it inherits is the weakest class among the numbers that its printed citations go back",
@@ -1635,6 +1672,10 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
         use = [r for r in noticed if r[0] == p]
         rest = [r[1] for r in use if r[4] == "yes"]
         out.append(row([p, " ".join(r[1] for r in use) or "none", " ".join(rest) or "none", " ".join(r[1] for r in use if r[5] == "not reviewed yet") or "none" if i in REVIEWED else "–"]))
+    out += ["", "## Citations in PM's running text, before the entry", "",
+            f"P. {IN_THE_TEXT[1]}, before ∗37·7, cites ∗32·12 and ∗32·121 for the propositions that follow. They are followed as printed citations at the routes that need one and print neither. This is the coordinator's provisional reading (standard §4.9), and Codex supports it at each of the ten; `text-citations.csv`.", "",
+            row(["Route", "Reference", "Class", "Without the text", "Class rests on it", "Codex"]), "|---" * 6 + "|"]
+    out += [row([r[0], *r[2:]]) for r in in_text]
     kinds = Counter(r[4].split(",")[0] for r in text_refs)
     out += ["", "## Numbers in running text at audited routes", "",
             "What each is taken for (`prose-references.csv`). Where the text could name the model of a proof, a number that is not classified stops the build.", ""]
@@ -1661,7 +1702,7 @@ def main():
     p.add_argument("--out", type=Path, default=HERE)
     p.add_argument("--check", action="store_true")
     a = p.parse_args()
-    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for, text_refs, noticed = build(a.root, a.raw)
+    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for, text_refs, noticed, in_text = build(a.root, a.raw)
     checked = check_axioms(a.root, L, ax)
     files = {
         "nodes.csv": text(["number", "section", "kind", "page", "route_older_wording", "class_cc126", "lean_results", "printed_route_results", "calculi", "calculus_classes"], nodes),
@@ -1684,7 +1725,8 @@ def main():
     files["audit-steps.csv"] = text(["number", "rests_on", "rule", "whose_step", "lean_lemma", "times"], asked_for)
     files["prose-references.csv"] = text(["number", "page", "reference", "basis", "taken_for"], text_refs)
     files["notice-routes.csv"] = text(["notice_page", "number", "left_out", "local_class", "class_rests_on_it", "reviewed_by_codex", "another_ground"], noticed)
-    files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached, fidelity, text_refs, noticed)
+    files["text-citations.csv"] = text(["number", "page", "reference", "local_class", "class_without_the_text", "class_rests_on_it", "reviewed_by_codex"], in_text)
+    files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached, fidelity, text_refs, noticed, in_text)
     print(f"{checked} axiom reports recomputed, all as recorded")
     print("calculi outside the classification (metatheory only):", " ".join(unknown))
     print("nodes", len(nodes), "| declarations", len(decls), "| edges", dict(Counter(e[0] for e in set(edges))))

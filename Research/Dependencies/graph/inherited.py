@@ -39,6 +39,7 @@ NOTICES = [
 # A route that is not here is listed as "not reviewed yet" in `notice-routes.csv` and GRAPH.md. All of this is provisional.
 REVIEWED_ENDINGS = {n: ("accepted", "Codex, review of ∗35, 3; provisional decision of the project's coordinator") for n in
                     "35.11 35.12 35.13 35.14 35.16 35.17 35.22 35.23 35.31 35.32 35.33 35.34 35.354 35.82 35.822 35.831".split()}
+REVIEWED_ENDINGS.update({n: ("accepted", "Codex, review of ∗37, 4") for n in ("37.8", "37.81")})
 
 # The twelve routes that use the notice of p. 291, the only ones that may. Codex accepts the nine EXACT ones by number and the other three within PARTIAL routes.
 REVIEWED_291 = {n: ("accepted", "Codex, review of ∗36, 3; provisional decision of the project's coordinator") for n in "36.2 36.203 36.21 36.23 36.24 36.241 36.26 36.27 36.28 36.29 36.34 36.4".split()}
@@ -302,18 +303,26 @@ def equality_ending(line, proposition):
 
 
 OPERATORS = "↿↾↑⥏"
+PLURAL = "“"                    # R“β, ∗37·01
 FRESH = "\ue000"               # the bound letters that `operand` puts in are signs from here on, which no text has, so that none can catch a free letter
 
 
 def canonical(text):
     """The text with the letters that its abstracts bind numbered in the order in which they come, so that two texts are alike if they differ in bound letters only.
     A free letter stays as it is: "(ŵ(wRu))↑β" is not "ûv̂(u∈ŵ(wRu).v∈β)", where "u" has been caught (Codex, review of ∗36, 6.1 B).
+    A letter under "(∃y)." is numbered too where the scope is plain: the quantifier begins what stands in the brackets, one dot follows it, and the rest is joined by single dots, so that
+    all of it is under the quantifier, as in ∗37·01. Elsewhere it stays, and must be the same letter in both.
     ValueError where a quantifier binds a letter that an abstract round it binds as well: then this cannot tell which is meant."""
     count = itertools.count()
     binder = re.compile(r"((?:[a-zα-ωϕ\ue000-\uf8ff]\u0302){1,2})([({])")
 
+    plain = re.compile(r"\((∃?)([a-zα-ωϕ\ue000-\uf8ff])\)\.(?![.:])")
+
     def walk(t, names):
         out, i = "", 0
+        if (q := plain.match(t)) and q[2] not in names and not re.search(r"\.\.|[:⊃≡∨]", outside(t[q.end():])):
+            names = {**names, q[2]: chr(0xf000 + next(count))}
+            out, i = f"({q[1]}{names[q[2]]}).", q.end()
         while i < len(t):
             if m := binder.match(t, i):
                 depth, j = 1, m.end()
@@ -334,8 +343,10 @@ def canonical(text):
 
 
 def operand(text, fresh=None):
-    """A term with "↿", "↾", "↑" and "⥏", written out by ∗35·01 to ·04 and ∗36·01: (what it becomes, its kind). Bound letters are fresh: see `canonical`.
-      α↿R = x̂ŷ(x∈α.xRy), R↾β = x̂ŷ(xRy.y∈β), α↿R↾β = x̂ŷ(x∈α.xRy.y∈β) by its own definition ∗35·03 and not as one limitation of another, α↑β = x̂ŷ(x∈α.y∈β), P⥏α = α↿P↾α.
+    """A term with "↿", "↾", "↑", "⥏" and "“", written out by ∗35·01 to ·04, ∗36·01 and ∗37·01: (what it becomes, its kind). Bound letters are fresh: see `canonical`.
+      α↿R = x̂ŷ(x∈α.xRy), R↾β = x̂ŷ(xRy.y∈β), α↿R↾β = x̂ŷ(x∈α.xRy.y∈β) by its own definition ∗35·03 and not as one limitation of another, α↑β = x̂ŷ(x∈α.y∈β), P⥏α = α↿P↾α,
+      R“β = x̂((∃y).y∈β.xRy), and P“Q“γ is P“(Q“γ), as in ∗37·33. "R̆“β" keeps "R̆", since ∗37·01 says nothing of converses: that xR̆y is yRx is ∗31·11.
+    "“" binds more closely than "∩" and "∪", as in R“α ∪ R“β, ∗37·22, and than an operator before it, as in α↑S̆“β, ∗37·8. Before an operator PM bracket it, (R“α)↑β, ∗37·81, and so must the audit.
     PM's rules for brackets beside "|" are definitions too, and are followed: α↿R|S = (α↿R)|S (∗35·24), S|R↾β = (S|R)↾β (∗35·25), α↿R|S↾β = (α↿R|S)↾β (∗35·27). That S|(R↾β) is the same
     relation is a theorem, ∗35·23, and no writing out (Codex, review of ∗36, 6.1 A). "R|α↿S" is R|(α↿S), as in the last line of ∗35·354. Beside "∩̇" and "⊍" the signs bind more closely, "R∩̇S↾β" being
     R∩̇(S↾β), as at ∗35·17: that is the audit's reading, which Codex accepts. "−" binds more closely than all of them. ValueError where PM have no rule and more than one grouping is possible."""
@@ -351,6 +362,8 @@ def operand(text, fresh=None):
     joints = list(re.finditer(r"[∩∪]\u0307?|[⊍|]", flat))
     signs = {m[0] for m in joints}
     whole = False
+    if any(c in OPERATORS for part in re.split(r"[∩∪⊍|]", flat) for c in part.partition(PLURAL)[2]):
+        raise ValueError(text)
     if at and "|" in signs:
         last = joints[-1].end()
         ops = ["".join(c for c in part if c in OPERATORS) for part in flat.split("|")]
@@ -365,8 +378,19 @@ def operand(text, fresh=None):
             raise ValueError(text)
         return "".join(x for p, m in zip(parts, [*joints, None]) for x in (alone(p[0]), m[0] if m else "")), parts[0][1]
     if text[0] == "∸":
+        if at:                                              # "∸S|R↾β" is (∸S|R)↾β and "∸S↾β" either: write the brackets (Codex, second look at ∗36, 2.1 A)
+            raise ValueError(text)
         inner, kind = operand(text[1:], fresh)
+        if kind != "relation":
+            raise ValueError(text)
         return "∸" + alone(inner), kind
+    if not at and PLURAL in flat:
+        i = flat.index(PLURAL)
+        (relation, one), (among, two) = operand(text[:i], fresh), operand(text[i + 1:], fresh)
+        if (one, two) != ("relation", "class") or re.fullmatch(r"_+|.[\u0300-\u036f\u20d0-\u20ff′]*", flat[:i]) is None or flat[i + 1] == "−":
+            raise ValueError(text)
+        w, y = (chr(ord(FRESH) + next(fresh)) for _ in "wy")
+        return f"{w}\u0302((∃{y}).{y}∈{among}.{w}{alone(relation)}{y})", "class"
     if not at:
         kind = term(text)
         if not kind:
@@ -388,11 +412,11 @@ def operand(text, fresh=None):
 def written_out(own, proposition):
     """Whether the normalized `proposition` is what PM's own form becomes when the signs of `OPERATORS` are written out by their definitions, bound letters apart. Two sides that are written
     out wrongly in the same way agree with each other, and nothing else would show it (Codex, review of ∗35, 4). PM's form is quoted in `ending_as_printed` after "Proposition:", or, where a similar
-    proof has no line of its own, after "turned by us to this proposition:". A hypothesis must be in both, and the same; for "Hp" it is read from the quoted proposition. One with a sign of
+    proof has no line of its own, after "turned by us to this proposition:". "“" counts with the signs of `OPERATORS`. A hypothesis must be in both, and the same; for "Hp" it is read from the quoted proposition. One with a sign of
     `OPERATORS` in it is refused.
     The reach of this is small. Where the quotation has none of the signs there is nothing to write out and the answer is true, so a quotation of other words lets anything through; and that the
     line which the audit has turned to a new proposition follows from the model it cannot see. Both are for the audit to certify in `ending_checked` (Codex, review of ∗36, 6.1 D)."""
-    if not any(c in OPERATORS for c in own):
+    if not any(c in OPERATORS + PLURAL for c in own):
         return True
     bare = lambda t: re.sub(r"^⊢[.:]*", "", re.sub(r"\s", "", unicodedata.normalize("NFD", t)))
 
@@ -405,15 +429,17 @@ def written_out(own, proposition):
     if not line or not goal:
         return False
     if turned:                                              # "x{…}y .≡. x{…}y", with letters or brackets between the argument letters
-        ends = [re.fullmatch(r"[a-z](.+)[a-z]", t) for t in line[1].split(".≡.")]
-        sides = [e[1] for e in ends] if len(ends) == 2 and all(ends) else None
+        ends = [re.fullmatch(r"([a-z])(.+)([a-z])", t) for t in line[1].split(".≡.")]
+        sides = [e[2] for e in ends] if len(ends) == 2 and all(ends) and len({(e[1], e[3]) for e in ends}) == 1 else None
     else:
         sides = sides_of(line[1])
     given = line[0]
+    source = split(bare(stated[1])) if turned and stated else None
+    if source and given not in ({"Hp", source[0]} if source[0] else {""}):          # the turned line and the proposition quoted beside it have one hypothesis
+        return False
     if given == "Hp":
-        source = split(bare(stated[1])) if turned and stated else None
         given = source[0] if source else ""
-    if bool(given) != bool(line[0]) or given != goal[0] or "Hp" in goal[0] or any(c in OPERATORS for c in given):
+    if bool(given) != bool(line[0]) or given != goal[0] or "Hp" in goal[0] or any(c in OPERATORS + PLURAL for c in given):
         return False
     try:
         fresh = itertools.count()
@@ -622,10 +648,10 @@ def page(judged, follow, omitted, read, order, star, rows, apart, waiting=()):
     say = lambda s: f"{len(s)} of {len(exact)}"
     few = [n for n in sorted(waiting, key=order) if n in exact]
     e2, a2, b2 = without(judged, follow, omitted, waiting)
-    settled = [f"**{len(few)} of the {len(exact)} are not settled.** Their class rests on a notice of PM about references they leave out, and Codex has not reviewed the use yet: {' '.join(star(n) for n in few)}. "
-               + (f"The same holds of {len(waiting) - len(few)} routes of another class. " if len(waiting) > len(few) else "") + f"See `notice-routes.csv`. If none of these uses is accepted, the routes are PARTIAL, and the figures are {a2} and {b2} of {e2}.", ""] if waiting else []
+    settled = [f"**{len(few)} of the {len(exact)} {'is' if len(few) == 1 else 'are'} not settled.** Their class rests on a notice of PM about references they leave out, or on a reference in PM's running text, and Codex has not reviewed that yet: {' '.join(star(n) for n in few)}. "
+               + (f"The same holds of {len(waiting) - len(few)} routes of another class. " if len(waiting) > len(few) else "") + f"See `notice-routes.csv` and `text-citations.csv`. If none of this is accepted, the routes are PARTIAL, and the figures are {a2} and {b2} of {e2}.", ""] if waiting else []
     out = ["# Inherited PARTIAL: the two figures and their scope", "",
-           "Generated by `build_graph.py` (`inherited.py`); do not edit. Provisional. **Nothing here has been independently verified.**", "",
+           "Generated by `build_graph.py` (`inherited.py`); do not edit. Provisional. **Nothing here has been independently verified;** `README.md` says what Codex has reviewed.", "",
            "Give both figures, each with its scope. (Decision of Jack and Codex, 28 December 2026, CC-171.)", "",
            row(["", "Printed citations", "Expanded graph"]), "|---|---|---|",
            row(["**EXACT routes that inherit PARTIAL**", f"**{say(a)}**", f"**{say(b)}**"]),
@@ -661,7 +687,7 @@ def page(judged, follow, omitted, read, order, star, rows, apart, waiting=()):
     out += [row([w, *(sum(judged[n]["basis"] == k for n in s) for s in (exact, a, b))]) for w, k in (("printed lines", "lines"), ("references alone", "references"))]
     old = {n for n in exact if order(n)[0] <= 25}
     if old != exact:
-        ends = [e for e in (25, 30, 31, 32, 33, 34, 35) if e < max(order(n)[0] for n in exact)]
+        ends = [e for e in (25, 30, 31, 32, 33, 34, 35, 36) if e < max(order(n)[0] for n in exact)]
         upto = [(e, {n for n in exact if order(n)[0] <= e}) for e in ends]
         out += ["", "Figures quoted earlier have a shorter range: " + "; ".join(f"through ∗{e}, {len(a & o)} and {len(b & o)} of {len(o)}" for e, o in upto) + ". Say which range is meant."]
     for s, name in ((a, "printed"), (b, "with_omitted")):

@@ -3177,3 +3177,1175 @@ number,local_class,basis,partial_route,relation,relation_combined,partial_routes
 ∗36·4,PARTIAL,lines,∗35·641,transitive,transitive,16,∗35·643,every Lean proof uses it,
 ∗36·4,PARTIAL,lines,∗35·643,direct,direct,16,,every Lean proof uses it,
 ∗36·4,PARTIAL,lines,∗36·11,only with the omitted references,direct,16,,a Lean proof does without it,M3.p36_4
+∗37·106,EXACT,lines,∗14·202,transitive,transitive,2,,a Lean proof does without it,M3.p37_106
+∗37·106,EXACT,lines,∗14·241,transitive,transitive,2,∗30·4,every Lean proof uses it,
+∗37·11,PARTIAL,references,∗14·202,transitive,transitive,1,∗30·3,a Lean proof does without it,M3.p37_11
+∗37·111,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,2,∗30·3 ∗37·11,a Lean proof does without it,M3.p37_111
+∗37·111,EXACT-ANALOGUE,references,∗37·11,direct,direct,2,,every Lean proof uses it,
+∗37·12,PARTIAL,references,∗14·142,transitive,transitive,8,∗30·41 ∗30·42,a Lean proof does without it,M3.p37_12
+∗37·12,PARTIAL,references,∗14·202,transitive,transitive,8,,a Lean proof does without it,M3.p37_12
+∗37·12,PARTIAL,references,∗14·241,transitive,transitive,8,∗30·4 ∗30·41 ∗30·42,a Lean proof does without it,M3.p37_12
+∗37·12,PARTIAL,references,∗20·14,transitive,transitive,8,∗21·14 ∗21·15 ∗21·43 ∗30·41 ∗30·42,every Lean proof uses it,
+∗37·12,PARTIAL,references,∗21·13,transitive,transitive,8,∗21·15 ∗21·43 ∗30·41 ∗30·42,a Lean proof does without it,M3.p37_12
+∗37·12,PARTIAL,references,∗21·14,transitive,transitive,8,∗21·15 ∗21·43 ∗30·41 ∗30·42,a Lean proof does without it,M3.p37_12
+∗37·12,PARTIAL,references,∗30·41,transitive,transitive,8,∗30·42,a Lean proof does without it,M3.p37_12
+∗37·12,PARTIAL,references,∗37·11,direct and transitive,direct and transitive,8,,every Lean proof uses it,
+∗37·13,EXACT,lines,∗20·13,only with the omitted references,transitive,3,,every Lean proof uses it,
+∗37·13,EXACT,lines,∗20·14,transitive,transitive,3,∗21·14 ∗21·15 ∗21·43,every Lean proof uses it,
+∗37·13,EXACT,lines,∗21·13,transitive,transitive,3,∗21·15 ∗21·43,every Lean proof uses it,
+∗37·13,EXACT,lines,∗21·14,transitive,transitive,3,∗21·15 ∗21·43,every Lean proof uses it,
+∗37·131,PARTIAL,lines,∗20·13,only with the omitted references,transitive,3,,every Lean proof uses it,
+∗37·131,PARTIAL,lines,∗20·14,transitive,transitive,3,∗21·14 ∗21·15 ∗21·43 ∗37·13,every Lean proof uses it,
+∗37·131,PARTIAL,lines,∗21·13,transitive,transitive,3,∗21·15 ∗21·43 ∗37·13,a Lean proof does without it,M3.p37_131
+∗37·131,PARTIAL,lines,∗21·14,transitive,transitive,3,∗21·15 ∗21·43 ∗37·13,a Lean proof does without it,M3.p37_131
+∗37·14,PARTIAL,lines,∗20·13,transitive,transitive,5,∗20·15,every Lean proof uses it,
+∗37·14,PARTIAL,lines,∗20·14,transitive,transitive,5,,every Lean proof uses it,
+∗37·14,PARTIAL,lines,∗21·13,transitive,transitive,5,∗21·15,a Lean proof does without it,M3.p37_14
+∗37·14,PARTIAL,lines,∗21·14,transitive,transitive,5,∗21·15,a Lean proof does without it,M3.p37_14
+∗37·14,PARTIAL,lines,∗37·131,direct,direct,5,,a Lean proof does without it,M3.p37_14
+∗37·15,EXACT,lines,∗14·202,transitive,transitive,8,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_15
+∗37·15,EXACT,lines,∗20·13,transitive,transitive,8,∗20·15 ∗20·54 ∗20·57 ∗33·13,every Lean proof uses it,
+∗37·15,EXACT,lines,∗20·14,transitive,transitive,8,∗20·15 ∗20·54 ∗20·57 ∗33·13,every Lean proof uses it,
+∗37·15,EXACT,lines,∗20·57,transitive,transitive,8,∗33·13,a Lean proof does without it,M3.p37_15
+∗37·15,EXACT,lines,∗20·59,transitive,transitive,8,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_15
+∗37·15,EXACT,lines,∗33·1,transitive,transitive,8,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·15,EXACT,lines,∗33·11,transitive,transitive,8,∗33·13,every Lean proof uses it,
+∗37·15,EXACT,lines,∗33·13,direct,direct,8,,every Lean proof uses it,
+∗37·16,PARTIAL,references,∗14·202,transitive,transitive,10,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_16
+∗37·16,PARTIAL,references,∗20·13,transitive,transitive,10,∗20·15,every Lean proof uses it,
+∗37·16,PARTIAL,references,∗20·14,transitive,transitive,10,∗20·15,every Lean proof uses it,
+∗37·16,PARTIAL,references,∗20·57,transitive,transitive,10,∗33·13,a Lean proof does without it,M3.p37_16
+∗37·16,PARTIAL,references,∗20·59,transitive,transitive,10,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_16
+∗37·16,PARTIAL,references,∗33·1,transitive,transitive,10,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·16,PARTIAL,references,∗33·11,transitive,transitive,10,∗33·13,every Lean proof uses it,
+∗37·16,PARTIAL,references,∗33·13,transitive,transitive,10,,every Lean proof uses it,
+∗37·16,PARTIAL,references,∗33·131,transitive,transitive,10,∗33·2,every Lean proof uses it,
+∗37·16,PARTIAL,references,∗33·2,direct,direct,10,,every Lean proof uses it,
+∗37·18,EXACT,lines,∗14·202,transitive,transitive,6,∗30·3 ∗32·11 ∗32·13 ∗32·18,a Lean proof does without it,M3.p37_18
+∗37·18,EXACT,lines,∗20·13,transitive,transitive,6,∗20·15 ∗20·31 ∗20·33 ∗32·18,every Lean proof uses it,
+∗37·18,EXACT,lines,∗20·14,transitive,transitive,6,∗20·15 ∗20·31 ∗20·33 ∗32·18,every Lean proof uses it,
+∗37·18,EXACT,lines,∗20·57,only with the omitted references,transitive,6,,a Lean proof does without it,M3.p37_18
+∗37·18,EXACT,lines,∗20·59,transitive,transitive,6,∗32·13 ∗32·18,a Lean proof does without it,M3.p37_18
+∗37·18,EXACT,lines,∗32·11,transitive,transitive,6,∗32·13 ∗32·18,a Lean proof does without it,M3.p37_18
+∗37·18,EXACT,lines,∗32·18,direct,direct,6,,every Lean proof uses it,
+∗37·181,EXACT-ANALOGUE,as in,∗14·202,transitive,transitive,6,∗30·3 ∗32·11 ∗32·13 ∗32·18 ∗37·18,a Lean proof does without it,M3.p37_181
+∗37·181,EXACT-ANALOGUE,as in,∗20·13,transitive,transitive,6,∗20·15 ∗20·31 ∗20·33 ∗32·18 ∗37·18,every Lean proof uses it,
+∗37·181,EXACT-ANALOGUE,as in,∗20·14,transitive,transitive,6,∗20·15 ∗20·31 ∗20·33 ∗32·18 ∗37·18,every Lean proof uses it,
+∗37·181,EXACT-ANALOGUE,as in,∗20·57,only with the omitted references,transitive,6,,a Lean proof does without it,M3.p37_181
+∗37·181,EXACT-ANALOGUE,as in,∗20·59,transitive,transitive,6,∗32·13 ∗32·18 ∗37·18,a Lean proof does without it,M3.p37_181
+∗37·181,EXACT-ANALOGUE,as in,∗32·11,transitive,transitive,6,∗32·13 ∗32·18 ∗37·18,a Lean proof does without it,M3.p37_181
+∗37·181,EXACT-ANALOGUE,as in,∗32·18,transitive,transitive,6,∗37·18,a Lean proof does without it,M3.p37_181
+∗37·21,EXACT,lines,∗20·13,transitive,transitive,2,∗20·15 ∗20·2 ∗22·2 ∗22·33,a Lean proof does without it,M3.p37_21
+∗37·21,EXACT,lines,∗20·14,transitive,transitive,2,∗20·15 ∗20·2 ∗22·2 ∗22·33,a Lean proof does without it,M3.p37_21
+∗37·211,EXACT-ANALOGUE,as in,∗20·13,transitive,transitive,2,∗20·15 ∗20·2 ∗22·2 ∗22·33 ∗37·21,a Lean proof does without it,M3.p37_211
+∗37·211,EXACT-ANALOGUE,as in,∗20·14,transitive,transitive,2,∗20·15 ∗20·2 ∗22·2 ∗22·33 ∗37·21,a Lean proof does without it,M3.p37_211
+∗37·212,PARTIAL,references,∗20·13,transitive,transitive,2,∗20·15 ∗20·2 ∗22·2 ∗22·33 ∗37·21,every Lean proof uses it,
+∗37·212,PARTIAL,references,∗20·14,transitive,transitive,2,∗20·15 ∗20·2 ∗22·2 ∗22·33 ∗37·21,every Lean proof uses it,
+∗37·22,EXACT,lines,∗20·13,transitive,transitive,2,∗20·15 ∗20·2 ∗22·3 ∗22·34,every Lean proof uses it,
+∗37·22,EXACT,lines,∗20·14,transitive,transitive,2,∗20·15 ∗20·2 ∗22·3 ∗22·34,every Lean proof uses it,
+∗37·221,EXACT-ANALOGUE,as in,∗20·13,transitive,transitive,2,∗20·15 ∗20·2 ∗22·3 ∗22·34 ∗37·22,every Lean proof uses it,
+∗37·221,EXACT-ANALOGUE,as in,∗20·14,transitive,transitive,2,∗20·15 ∗20·2 ∗22·3 ∗22·34 ∗37·22,every Lean proof uses it,
+∗37·222,PARTIAL,references,∗20·13,transitive,transitive,2,∗20·15 ∗20·2 ∗22·3 ∗22·34 ∗37·22,every Lean proof uses it,
+∗37·222,PARTIAL,references,∗20·14,transitive,transitive,2,∗20·15 ∗20·2 ∗22·3 ∗22·34 ∗37·22,every Lean proof uses it,
+∗37·23,PARTIAL,references,∗14·202,transitive,transitive,4,∗30·3 ∗33·11,a Lean proof does without it,M3.p37_23
+∗37·23,PARTIAL,references,∗20·59,transitive,transitive,4,∗33·11,a Lean proof does without it,M3.p37_23
+∗37·23,PARTIAL,references,∗33·1,transitive,transitive,4,∗33·11,a Lean proof does without it,M3.p37_23
+∗37·23,PARTIAL,references,∗33·11,direct,direct,4,,a Lean proof does without it,M3.p37_23
+∗37·231,PARTIAL,lines,∗14·202,transitive,transitive,10,∗30·3 ∗33·11 ∗33·13 ∗33·131,a Lean proof does without it,M3.p37_231
+∗37·231,PARTIAL,lines,∗20·13,transitive,transitive,10,∗20·15,every Lean proof uses it,
+∗37·231,PARTIAL,lines,∗20·14,transitive,transitive,10,∗20·15,every Lean proof uses it,
+∗37·231,PARTIAL,lines,∗20·4,transitive,transitive,10,∗20·41,every Lean proof uses it,
+∗37·231,PARTIAL,lines,∗20·57,transitive,transitive,10,∗33·13 ∗33·131,a Lean proof does without it,M3.p37_231
+∗37·231,PARTIAL,lines,∗20·59,transitive,transitive,10,∗33·11 ∗33·13 ∗33·131,a Lean proof does without it,M3.p37_231
+∗37·231,PARTIAL,lines,∗33·1,transitive,transitive,10,∗33·11 ∗33·13 ∗33·131,a Lean proof does without it,M3.p37_231
+∗37·231,PARTIAL,lines,∗33·11,transitive,transitive,10,∗33·13 ∗33·131,a Lean proof does without it,M3.p37_231
+∗37·231,PARTIAL,lines,∗33·13,transitive,transitive,10,∗33·131,a Lean proof does without it,M3.p37_231
+∗37·231,PARTIAL,lines,∗33·131,direct,direct,10,,a Lean proof does without it,M3.p37_231
+∗37·24,EXACT-ANALOGUE,lines,∗14·202,transitive,transitive,8,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_24
+∗37·24,EXACT-ANALOGUE,lines,∗20·13,transitive,transitive,8,∗20·15,every Lean proof uses it,
+∗37·24,EXACT-ANALOGUE,lines,∗20·14,transitive,transitive,8,∗20·15,every Lean proof uses it,
+∗37·24,EXACT-ANALOGUE,lines,∗20·57,transitive,transitive,8,∗33·13,a Lean proof does without it,M3.p37_24
+∗37·24,EXACT-ANALOGUE,lines,∗20·59,transitive,transitive,8,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_24
+∗37·24,EXACT-ANALOGUE,lines,∗33·1,transitive,transitive,8,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·24,EXACT-ANALOGUE,lines,∗33·11,transitive,transitive,8,∗33·13,every Lean proof uses it,
+∗37·24,EXACT-ANALOGUE,lines,∗33·13,direct,direct,8,,every Lean proof uses it,
+∗37·25,PARTIAL,lines,∗14·202,transitive,transitive,9,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_25
+∗37·25,PARTIAL,lines,∗20·13,transitive,transitive,9,∗20·15 ∗20·54 ∗20·57 ∗33·13,every Lean proof uses it,
+∗37·25,PARTIAL,lines,∗20·14,transitive,transitive,9,∗20·15 ∗20·54 ∗20·57 ∗33·13,every Lean proof uses it,
+∗37·25,PARTIAL,lines,∗20·57,transitive,transitive,9,∗33·13,a Lean proof does without it,M3.p37_25
+∗37·25,PARTIAL,lines,∗20·59,transitive,transitive,9,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_25
+∗37·25,PARTIAL,lines,∗33·1,transitive,transitive,9,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·25,PARTIAL,lines,∗33·11,transitive,transitive,9,∗33·13,every Lean proof uses it,
+∗37·25,PARTIAL,lines,∗33·13,direct and transitive,direct and transitive,9,,every Lean proof uses it,
+∗37·25,PARTIAL,lines,∗33·131,direct and transitive,direct and transitive,9,,every Lean proof uses it,
+∗37·26,EXACT,lines,∗14·202,transitive,transitive,9,∗30·3 ∗33·11 ∗33·13 ∗33·14,a Lean proof does without it,M3.p37_26
+∗37·26,EXACT,lines,∗20·13,transitive,transitive,9,∗20·15,every Lean proof uses it,
+∗37·26,EXACT,lines,∗20·14,transitive,transitive,9,∗20·15,every Lean proof uses it,
+∗37·26,EXACT,lines,∗20·57,transitive,transitive,9,∗33·13 ∗33·14,a Lean proof does without it,M3.p37_26
+∗37·26,EXACT,lines,∗20·59,transitive,transitive,9,∗33·11 ∗33·13 ∗33·14,a Lean proof does without it,M3.p37_26
+∗37·26,EXACT,lines,∗33·1,transitive,transitive,9,∗33·11 ∗33·13 ∗33·14,every Lean proof uses it,
+∗37·26,EXACT,lines,∗33·11,transitive,transitive,9,∗33·13 ∗33·14,every Lean proof uses it,
+∗37·26,EXACT,lines,∗33·13,transitive,transitive,9,∗33·14,every Lean proof uses it,
+∗37·26,EXACT,lines,∗33·131,transitive,transitive,9,∗33·14,every Lean proof uses it,
+∗37·261,PARTIAL,references,∗14·202,transitive,transitive,11,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_261
+∗37·261,PARTIAL,references,∗20·13,transitive,transitive,11,∗20·15,every Lean proof uses it,
+∗37·261,PARTIAL,references,∗20·14,transitive,transitive,11,∗20·15,every Lean proof uses it,
+∗37·261,PARTIAL,references,∗20·57,transitive,transitive,11,∗33·13,a Lean proof does without it,M3.p37_261
+∗37·261,PARTIAL,references,∗20·59,transitive,transitive,11,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_261
+∗37·261,PARTIAL,references,∗33·1,transitive,transitive,11,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·261,PARTIAL,references,∗33·11,transitive,transitive,11,∗33·13,every Lean proof uses it,
+∗37·261,PARTIAL,references,∗33·13,transitive,transitive,11,,every Lean proof uses it,
+∗37·261,PARTIAL,references,∗33·131,transitive,transitive,11,,every Lean proof uses it,
+∗37·261,PARTIAL,references,∗33·2,transitive,transitive,11,∗33·21,a Lean proof does without it,M3.p37_261
+∗37·261,PARTIAL,references,∗33·21,direct,direct,11,,every Lean proof uses it,
+∗37·262,PARTIAL,references,∗14·202,transitive,transitive,9,∗30·3 ∗33·11 ∗33·13 ∗33·14 ∗37·26,a Lean proof does without it,M3.p37_262
+∗37·262,PARTIAL,references,∗20·13,transitive,transitive,9,∗20·15 ∗37·26,every Lean proof uses it,
+∗37·262,PARTIAL,references,∗20·14,transitive,transitive,9,∗20·15 ∗37·26,every Lean proof uses it,
+∗37·262,PARTIAL,references,∗20·57,transitive,transitive,9,∗33·13 ∗33·14 ∗37·26,a Lean proof does without it,M3.p37_262
+∗37·262,PARTIAL,references,∗20·59,transitive,transitive,9,∗33·11 ∗33·13 ∗33·14 ∗37·26,a Lean proof does without it,M3.p37_262
+∗37·262,PARTIAL,references,∗33·1,transitive,transitive,9,∗33·11 ∗33·13 ∗33·14 ∗37·26,every Lean proof uses it,
+∗37·262,PARTIAL,references,∗33·11,transitive,transitive,9,∗33·13 ∗33·14 ∗37·26,every Lean proof uses it,
+∗37·262,PARTIAL,references,∗33·13,transitive,transitive,9,∗33·14 ∗37·26,every Lean proof uses it,
+∗37·262,PARTIAL,references,∗33·131,transitive,transitive,9,∗33·14 ∗37·26,every Lean proof uses it,
+∗37·263,PARTIAL,references,∗14·202,transitive,transitive,12,∗30·3 ∗33·11 ∗33·13 ∗37·261,a Lean proof does without it,M3.p37_263
+∗37·263,PARTIAL,references,∗20·13,transitive,transitive,12,∗20·15 ∗37·261,every Lean proof uses it,
+∗37·263,PARTIAL,references,∗20·14,transitive,transitive,12,∗20·15 ∗37·261,every Lean proof uses it,
+∗37·263,PARTIAL,references,∗20·57,transitive,transitive,12,∗33·13 ∗37·261,a Lean proof does without it,M3.p37_263
+∗37·263,PARTIAL,references,∗20·59,transitive,transitive,12,∗33·11 ∗33·13 ∗37·261,a Lean proof does without it,M3.p37_263
+∗37·263,PARTIAL,references,∗33·1,transitive,transitive,12,∗33·11 ∗33·13 ∗37·261,every Lean proof uses it,
+∗37·263,PARTIAL,references,∗33·11,transitive,transitive,12,∗33·13 ∗37·261,every Lean proof uses it,
+∗37·263,PARTIAL,references,∗33·13,transitive,transitive,12,∗37·261,every Lean proof uses it,
+∗37·263,PARTIAL,references,∗33·131,transitive,transitive,12,∗37·261,every Lean proof uses it,
+∗37·263,PARTIAL,references,∗33·2,transitive,transitive,12,∗33·21 ∗37·261,a Lean proof does without it,M3.p37_263
+∗37·263,PARTIAL,references,∗33·21,transitive,transitive,12,∗37·261,every Lean proof uses it,
+∗37·263,PARTIAL,references,∗37·261,direct,direct,12,,every Lean proof uses it,
+∗37·264,EXACT,lines,∗20·13,transitive,transitive,2,∗20·15 ∗20·2 ∗22·2 ∗22·33,a Lean proof does without it,M3.p37_264
+∗37·264,EXACT,lines,∗20·14,transitive,transitive,2,∗20·15 ∗20·2 ∗22·2 ∗22·33,a Lean proof does without it,M3.p37_264
+∗37·265,PARTIAL,lines,∗14·202,transitive,transitive,17,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_265
+∗37·265,PARTIAL,lines,∗20·13,transitive,transitive,17,∗20·15,every Lean proof uses it,
+∗37·265,PARTIAL,lines,∗20·14,transitive,transitive,17,∗20·15,every Lean proof uses it,
+∗37·265,PARTIAL,lines,∗20·57,transitive,transitive,17,∗33·13,a Lean proof does without it,M3.p37_265
+∗37·265,PARTIAL,lines,∗20·59,transitive,transitive,17,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_265
+∗37·265,PARTIAL,lines,∗22·48,transitive,transitive,17,∗22·481,a Lean proof does without it,M3.p37_265
+∗37·265,PARTIAL,lines,∗33·1,transitive,transitive,17,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·265,PARTIAL,lines,∗33·11,transitive,transitive,17,∗33·13,every Lean proof uses it,
+∗37·265,PARTIAL,lines,∗33·13,transitive,transitive,17,,every Lean proof uses it,
+∗37·265,PARTIAL,lines,∗33·131,transitive,transitive,17,,every Lean proof uses it,
+∗37·265,PARTIAL,lines,∗33·132,transitive,transitive,17,∗33·16,every Lean proof uses it,
+∗37·265,PARTIAL,lines,∗33·16,transitive,transitive,17,,every Lean proof uses it,
+∗37·265,PARTIAL,lines,∗33·161,direct,direct,17,,every Lean proof uses it,
+∗37·265,PARTIAL,lines,∗33·2,transitive,transitive,17,∗33·22,every Lean proof uses it,
+∗37·265,PARTIAL,lines,∗33·21,transitive,transitive,17,∗33·22,every Lean proof uses it,
+∗37·265,PARTIAL,lines,∗33·22,direct,direct,17,,every Lean proof uses it,
+∗37·265,PARTIAL,lines,∗37·262,direct,direct,17,,every Lean proof uses it,
+∗37·27,PARTIAL,references,∗14·202,transitive,transitive,10,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_27
+∗37·27,PARTIAL,references,∗20·13,transitive,transitive,10,∗20·15,every Lean proof uses it,
+∗37·27,PARTIAL,references,∗20·14,transitive,transitive,10,∗20·15,every Lean proof uses it,
+∗37·27,PARTIAL,references,∗20·57,transitive,transitive,10,∗33·13,a Lean proof does without it,M3.p37_27
+∗37·27,PARTIAL,references,∗20·59,transitive,transitive,10,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_27
+∗37·27,PARTIAL,references,∗33·1,transitive,transitive,10,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·27,PARTIAL,references,∗33·11,transitive,transitive,10,∗33·13,every Lean proof uses it,
+∗37·27,PARTIAL,references,∗33·13,transitive,transitive,10,,every Lean proof uses it,
+∗37·27,PARTIAL,references,∗33·131,transitive,transitive,10,,every Lean proof uses it,
+∗37·27,PARTIAL,references,∗37·25,direct,direct,10,,every Lean proof uses it,
+∗37·271,PARTIAL,references,∗14·202,transitive,transitive,13,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_271
+∗37·271,PARTIAL,references,∗20·13,transitive,transitive,13,∗20·15,every Lean proof uses it,
+∗37·271,PARTIAL,references,∗20·14,transitive,transitive,13,∗20·15,every Lean proof uses it,
+∗37·271,PARTIAL,references,∗20·57,transitive,transitive,13,∗33·13,a Lean proof does without it,M3.p37_271
+∗37·271,PARTIAL,references,∗20·59,transitive,transitive,13,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_271
+∗37·271,PARTIAL,references,∗33·1,transitive,transitive,13,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·271,PARTIAL,references,∗33·11,transitive,transitive,13,∗33·13,every Lean proof uses it,
+∗37·271,PARTIAL,references,∗33·13,transitive,transitive,13,,every Lean proof uses it,
+∗37·271,PARTIAL,references,∗33·131,transitive,transitive,13,,every Lean proof uses it,
+∗37·271,PARTIAL,references,∗33·2,transitive,transitive,13,∗33·21 ∗37·261,a Lean proof does without it,M3.p37_271
+∗37·271,PARTIAL,references,∗33·21,transitive,transitive,13,∗37·261,every Lean proof uses it,
+∗37·271,PARTIAL,references,∗37·25,direct,direct,13,,every Lean proof uses it,
+∗37·271,PARTIAL,references,∗37·261,direct,direct,13,,every Lean proof uses it,
+∗37·28,PARTIAL,references,∗14·202,transitive,transitive,15,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_28
+∗37·28,PARTIAL,references,∗20·13,transitive,transitive,15,∗20·15,every Lean proof uses it,
+∗37·28,PARTIAL,references,∗20·14,transitive,transitive,15,∗20·15,every Lean proof uses it,
+∗37·28,PARTIAL,references,∗20·57,transitive,transitive,15,∗33·13,a Lean proof does without it,M3.p37_28
+∗37·28,PARTIAL,references,∗20·59,transitive,transitive,15,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_28
+∗37·28,PARTIAL,references,∗33·1,transitive,transitive,15,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·28,PARTIAL,references,∗33·11,transitive,transitive,15,∗33·13,every Lean proof uses it,
+∗37·28,PARTIAL,references,∗33·13,transitive,transitive,15,,every Lean proof uses it,
+∗37·28,PARTIAL,references,∗33·131,transitive,transitive,15,,every Lean proof uses it,
+∗37·28,PARTIAL,references,∗33·2,transitive,transitive,15,∗33·21 ∗37·261 ∗37·271,a Lean proof does without it,M3.p37_28
+∗37·28,PARTIAL,references,∗33·21,transitive,transitive,15,∗37·261 ∗37·271,every Lean proof uses it,
+∗37·28,PARTIAL,references,∗37·25,transitive,transitive,15,,every Lean proof uses it,
+∗37·28,PARTIAL,references,∗37·261,transitive,transitive,15,∗37·271,every Lean proof uses it,
+∗37·28,PARTIAL,references,∗37·27,direct,direct,15,,every Lean proof uses it,
+∗37·28,PARTIAL,references,∗37·271,direct,direct,15,,every Lean proof uses it,
+∗37·29,EXACT,lines,∗20·13,transitive,transitive,2,∗20·15,every Lean proof uses it,
+∗37·29,EXACT,lines,∗20·14,transitive,transitive,2,∗20·15,every Lean proof uses it,
+∗37·3,PARTIAL,lines,∗14·202,transitive,transitive,11,∗30·3,a Lean proof does without it,M3.p37_3
+∗37·3,PARTIAL,lines,∗20·13,transitive,transitive,11,∗20·15 ∗20·31 ∗20·33 ∗32·18,every Lean proof uses it,
+∗37·3,PARTIAL,lines,∗20·14,transitive,transitive,11,,every Lean proof uses it,
+∗37·3,PARTIAL,lines,∗20·57,only with the omitted references,transitive,11,,a Lean proof does without it,M3.p37_3
+∗37·3,PARTIAL,lines,∗20·59,transitive,transitive,11,∗32·13,a Lean proof does without it,M3.p37_3
+∗37·3,PARTIAL,lines,∗21·13,transitive,transitive,11,∗21·15 ∗32·23,every Lean proof uses it,
+∗37·3,PARTIAL,lines,∗21·14,transitive,transitive,11,∗21·15 ∗32·23,every Lean proof uses it,
+∗37·3,PARTIAL,lines,∗21·57,transitive,transitive,11,∗32·23,a Lean proof does without it,M3.p37_3
+∗37·3,PARTIAL,lines,∗32·11,transitive,transitive,11,∗32·13,a Lean proof does without it,M3.p37_3
+∗37·3,PARTIAL,lines,∗32·18,direct,direct,11,,every Lean proof uses it,
+∗37·3,PARTIAL,lines,∗32·2,transitive,transitive,11,∗32·21 ∗32·23,a Lean proof does without it,M3.p37_3
+∗37·3,PARTIAL,lines,∗32·21,transitive,transitive,11,∗32·23,a Lean proof does without it,M3.p37_3
+∗37·301,PARTIAL,as in,∗14·202,transitive,transitive,12,∗30·3 ∗37·3,a Lean proof does without it,M3.p37_301
+∗37·301,PARTIAL,as in,∗20·13,transitive,transitive,12,∗20·15 ∗20·31 ∗20·33 ∗32·18 ∗37·3,every Lean proof uses it,
+∗37·301,PARTIAL,as in,∗20·14,transitive,transitive,12,∗37·3,every Lean proof uses it,
+∗37·301,PARTIAL,as in,∗20·57,only with the omitted references,transitive,12,,a Lean proof does without it,M3.p37_301
+∗37·301,PARTIAL,as in,∗20·59,transitive,transitive,12,∗32·13 ∗37·3,a Lean proof does without it,M3.p37_301
+∗37·301,PARTIAL,as in,∗21·13,transitive,transitive,12,∗21·15 ∗32·23 ∗37·3,every Lean proof uses it,
+∗37·301,PARTIAL,as in,∗21·14,transitive,transitive,12,∗21·15 ∗32·23 ∗37·3,every Lean proof uses it,
+∗37·301,PARTIAL,as in,∗21·57,transitive,transitive,12,∗32·23 ∗37·3,a Lean proof does without it,M3.p37_301
+∗37·301,PARTIAL,as in,∗32·11,transitive,transitive,12,∗32·13 ∗37·3,a Lean proof does without it,M3.p37_301
+∗37·301,PARTIAL,as in,∗32·18,transitive,transitive,12,∗37·3,a Lean proof does without it,M3.p37_301
+∗37·301,PARTIAL,as in,∗32·2,transitive,transitive,12,∗32·21 ∗32·23 ∗37·3,a Lean proof does without it,M3.p37_301
+∗37·301,PARTIAL,as in,∗32·21,transitive,transitive,12,∗32·23 ∗37·3,a Lean proof does without it,M3.p37_301
+∗37·301,PARTIAL,as in,∗37·3,direct,direct,12,,a Lean proof does without it,M3.p37_301
+∗37·302,PARTIAL,references,∗14·202,transitive,transitive,16,∗30·3,a Lean proof does without it,M3.p37_302
+∗37·302,PARTIAL,references,∗20·13,transitive,transitive,16,∗20·15,every Lean proof uses it,
+∗37·302,PARTIAL,references,∗20·14,transitive,transitive,16,,every Lean proof uses it,
+∗37·302,PARTIAL,references,∗20·25,transitive,transitive,16,∗32·14 ∗32·16,every Lean proof uses it,
+∗37·302,PARTIAL,references,∗20·57,only with the omitted references,transitive,16,,a Lean proof does without it,M3.p37_302
+∗37·302,PARTIAL,references,∗20·59,transitive,transitive,16,∗32·13 ∗37·3,a Lean proof does without it,M3.p37_302
+∗37·302,PARTIAL,references,∗21·13,transitive,transitive,16,∗21·15,every Lean proof uses it,
+∗37·302,PARTIAL,references,∗21·14,transitive,transitive,16,∗21·15,every Lean proof uses it,
+∗37·302,PARTIAL,references,∗21·57,transitive,transitive,16,,a Lean proof does without it,M3.p37_302
+∗37·302,PARTIAL,references,∗32·11,transitive,transitive,16,∗32·13 ∗37·3,a Lean proof does without it,M3.p37_302
+∗37·302,PARTIAL,references,∗32·18,transitive,transitive,16,∗37·3,every Lean proof uses it,
+∗37·302,PARTIAL,references,∗32·2,transitive,transitive,16,∗32·21 ∗32·23,a Lean proof does without it,M3.p37_302
+∗37·302,PARTIAL,references,∗32·201,transitive,transitive,16,∗32·211 ∗32·231,a Lean proof does without it,M3.p37_302
+∗37·302,PARTIAL,references,∗32·21,transitive,transitive,16,∗32·23,a Lean proof does without it,M3.p37_302
+∗37·302,PARTIAL,references,∗32·211,transitive,transitive,16,∗32·231,a Lean proof does without it,M3.p37_302
+∗37·302,PARTIAL,references,∗37·3,direct and transitive,direct and transitive,16,,every Lean proof uses it,
+∗37·302,PARTIAL,references,∗37·301,direct,direct,16,,every Lean proof uses it,
+∗37·31,PARTIAL,lines,∗14·111,transitive,transitive,22,∗14·145 ∗34·41 ∗34·42,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗14·142,transitive,transitive,22,∗30·41 ∗30·42 ∗34·42,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗14·145,transitive,transitive,22,∗34·41 ∗34·42,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗14·202,transitive,transitive,22,,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗14·241,transitive,transitive,22,∗30·4 ∗30·41 ∗30·42 ∗34·42,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗20·13,transitive,transitive,22,∗20·15 ∗20·31 ∗20·33 ∗32·18 ∗37·3,every Lean proof uses it,
+∗37·31,PARTIAL,lines,∗20·14,transitive,transitive,22,,every Lean proof uses it,
+∗37·31,PARTIAL,lines,∗20·57,only with the omitted references,transitive,22,,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗20·59,transitive,transitive,22,∗32·13 ∗37·3,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗21·13,transitive,transitive,22,∗21·15,every Lean proof uses it,
+∗37·31,PARTIAL,lines,∗21·14,transitive,transitive,22,∗21·15,every Lean proof uses it,
+∗37·31,PARTIAL,lines,∗21·57,transitive,transitive,22,∗32·23 ∗37·3,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗30·41,transitive,transitive,22,∗30·42 ∗34·42,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗30·501,transitive,transitive,22,∗30·51 ∗34·41 ∗34·42,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗30·51,transitive,transitive,22,∗34·41 ∗34·42,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗30·52,transitive,transitive,22,∗34·41 ∗34·42,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗32·11,transitive,transitive,22,∗32·13 ∗37·3,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗32·18,transitive,transitive,22,∗37·3,every Lean proof uses it,
+∗37·31,PARTIAL,lines,∗32·2,transitive,transitive,22,∗32·21 ∗32·23 ∗37·3,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗32·21,transitive,transitive,22,∗32·23 ∗37·3,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗34·42,direct,direct,22,,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗37·11,direct,direct,22,,a Lean proof does without it,M3.p37_31
+∗37·31,PARTIAL,lines,∗37·3,direct,direct,22,,every Lean proof uses it,
+∗37·311,PARTIAL,as in,∗14·111,transitive,transitive,23,∗14·145 ∗34·41 ∗34·42 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗14·142,transitive,transitive,23,∗30·41 ∗30·42 ∗34·42 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗14·145,transitive,transitive,23,∗34·41 ∗34·42 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗14·202,transitive,transitive,23,∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗14·241,transitive,transitive,23,∗30·4 ∗30·41 ∗30·42 ∗34·42 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗20·13,transitive,transitive,23,∗20·15 ∗20·31 ∗20·33 ∗32·18 ∗37·3 ∗37·31,every Lean proof uses it,
+∗37·311,PARTIAL,as in,∗20·14,transitive,transitive,23,∗37·31,every Lean proof uses it,
+∗37·311,PARTIAL,as in,∗20·57,only with the omitted references,transitive,23,,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗20·59,transitive,transitive,23,∗32·13 ∗37·3 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗21·13,transitive,transitive,23,∗21·15 ∗37·31,every Lean proof uses it,
+∗37·311,PARTIAL,as in,∗21·14,transitive,transitive,23,∗21·15 ∗37·31,every Lean proof uses it,
+∗37·311,PARTIAL,as in,∗21·57,transitive,transitive,23,∗32·23 ∗37·3 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗30·41,transitive,transitive,23,∗30·42 ∗34·42 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗30·501,transitive,transitive,23,∗30·51 ∗34·41 ∗34·42 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗30·51,transitive,transitive,23,∗34·41 ∗34·42 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗30·52,transitive,transitive,23,∗34·41 ∗34·42 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗32·11,transitive,transitive,23,∗32·13 ∗37·3 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗32·18,transitive,transitive,23,∗37·3 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗32·2,transitive,transitive,23,∗32·21 ∗32·23 ∗37·3 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗32·21,transitive,transitive,23,∗32·23 ∗37·3 ∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗34·42,transitive,transitive,23,∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗37·11,transitive,transitive,23,∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗37·3,transitive,transitive,23,∗37·31,a Lean proof does without it,M3.p37_311
+∗37·311,PARTIAL,as in,∗37·31,direct,direct,23,,a Lean proof does without it,M3.p37_311
+∗37·32,PARTIAL,lines,∗14·202,transitive,transitive,16,∗30·3,a Lean proof does without it,M3.p37_32
+∗37·32,PARTIAL,lines,∗20·13,transitive,transitive,16,∗20·15,every Lean proof uses it,
+∗37·32,PARTIAL,lines,∗20·14,transitive,transitive,16,,every Lean proof uses it,
+∗37·32,PARTIAL,lines,∗20·57,transitive,transitive,16,∗33·13,every Lean proof uses it,
+∗37·32,PARTIAL,lines,∗20·59,transitive,transitive,16,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_32
+∗37·32,PARTIAL,lines,∗21·13,transitive,transitive,16,∗21·15 ∗21·43 ∗34·2,every Lean proof uses it,
+∗37·32,PARTIAL,lines,∗21·14,transitive,transitive,16,∗21·15 ∗21·43 ∗34·2,every Lean proof uses it,
+∗37·32,PARTIAL,lines,∗31·1,transitive,transitive,16,∗31·12 ∗31·131 ∗34·2,every Lean proof uses it,
+∗37·32,PARTIAL,lines,∗31·12,transitive,transitive,16,∗31·131 ∗34·2,every Lean proof uses it,
+∗37·32,PARTIAL,lines,∗31·131,transitive,transitive,16,∗34·2,every Lean proof uses it,
+∗37·32,PARTIAL,lines,∗33·1,transitive,transitive,16,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·32,PARTIAL,lines,∗33·11,transitive,transitive,16,∗33·13,every Lean proof uses it,
+∗37·32,PARTIAL,lines,∗33·13,direct and transitive,direct and transitive,16,,every Lean proof uses it,
+∗37·32,PARTIAL,lines,∗33·131,transitive,transitive,16,∗33·2,every Lean proof uses it,
+∗37·32,PARTIAL,lines,∗33·2,direct,direct,16,,every Lean proof uses it,
+∗37·32,PARTIAL,lines,∗34·2,direct,direct,16,,every Lean proof uses it,
+∗37·321,PARTIAL,references,∗14·202,transitive,transitive,19,∗30·3,a Lean proof does without it,M3.p37_321
+∗37·321,PARTIAL,references,∗20·13,transitive,transitive,19,∗20·15,every Lean proof uses it,
+∗37·321,PARTIAL,references,∗20·14,transitive,transitive,19,,every Lean proof uses it,
+∗37·321,PARTIAL,references,∗20·57,transitive,transitive,19,∗33·13,a Lean proof does without it,M3.p37_321
+∗37·321,PARTIAL,references,∗20·59,transitive,transitive,19,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_321
+∗37·321,PARTIAL,references,∗21·13,transitive,transitive,19,∗21·15 ∗21·43 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·321,PARTIAL,references,∗21·14,transitive,transitive,19,∗21·15 ∗21·43 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·321,PARTIAL,references,∗31·1,transitive,transitive,19,∗31·12 ∗31·131 ∗34·2 ∗37·32,a Lean proof does without it,M3.p37_321
+∗37·321,PARTIAL,references,∗31·12,transitive,transitive,19,∗31·131 ∗34·2 ∗37·32,a Lean proof does without it,M3.p37_321
+∗37·321,PARTIAL,references,∗31·131,transitive,transitive,19,∗34·2 ∗37·32,a Lean proof does without it,M3.p37_321
+∗37·321,PARTIAL,references,∗33·1,transitive,transitive,19,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·321,PARTIAL,references,∗33·11,transitive,transitive,19,∗33·13,every Lean proof uses it,
+∗37·321,PARTIAL,references,∗33·13,transitive,transitive,19,,every Lean proof uses it,
+∗37·321,PARTIAL,references,∗33·131,transitive,transitive,19,,every Lean proof uses it,
+∗37·321,PARTIAL,references,∗33·2,transitive,transitive,19,∗37·32,a Lean proof does without it,M3.p37_321
+∗37·321,PARTIAL,references,∗34·2,transitive,transitive,19,∗37·32,a Lean proof does without it,M3.p37_321
+∗37·321,PARTIAL,references,∗37·25,transitive,transitive,19,∗37·27,every Lean proof uses it,
+∗37·321,PARTIAL,references,∗37·27,direct,direct,19,,every Lean proof uses it,
+∗37·321,PARTIAL,references,∗37·32,direct,direct,19,,a Lean proof does without it,M3.p37_321
+∗37·322,PARTIAL,references,∗14·202,transitive,transitive,21,∗30·3,a Lean proof does without it,M3.p37_322
+∗37·322,PARTIAL,references,∗20·13,transitive,transitive,21,∗20·15,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗20·14,transitive,transitive,21,,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗20·57,transitive,transitive,21,∗33·13,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗20·59,transitive,transitive,21,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_322
+∗37·322,PARTIAL,references,∗21·13,transitive,transitive,21,∗21·15 ∗21·43 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗21·14,transitive,transitive,21,∗21·15 ∗21·43 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗31·1,transitive,transitive,21,∗31·12 ∗31·131 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗31·12,transitive,transitive,21,∗31·131 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗31·131,transitive,transitive,21,∗34·2 ∗37·32,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗33·1,transitive,transitive,21,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗33·11,transitive,transitive,21,∗33·13,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗33·13,transitive,transitive,21,,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗33·131,transitive,transitive,21,,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗33·2,transitive,transitive,21,,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗33·21,transitive,transitive,21,∗37·261 ∗37·271,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗34·2,transitive,transitive,21,∗37·32,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗37·25,transitive,transitive,21,∗37·271,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗37·261,transitive,transitive,21,∗37·271,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗37·271,direct,direct,21,,every Lean proof uses it,
+∗37·322,PARTIAL,references,∗37·32,direct,direct,21,,a Lean proof does without it,M3.p37_322
+∗37·323,PARTIAL,references,∗14·202,transitive,transitive,24,∗30·3,a Lean proof does without it,M3.p37_323
+∗37·323,PARTIAL,references,∗20·13,transitive,transitive,24,∗20·15,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗20·14,transitive,transitive,24,,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗20·57,transitive,transitive,24,∗33·13,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗20·59,transitive,transitive,24,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_323
+∗37·323,PARTIAL,references,∗21·13,transitive,transitive,24,∗21·15 ∗21·43 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗21·14,transitive,transitive,24,∗21·15 ∗21·43 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗31·1,transitive,transitive,24,∗31·12 ∗31·131 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗31·12,transitive,transitive,24,∗31·131 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗31·131,transitive,transitive,24,∗34·2 ∗37·32,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗33·1,transitive,transitive,24,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗33·11,transitive,transitive,24,∗33·13,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗33·13,transitive,transitive,24,,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗33·131,transitive,transitive,24,,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗33·2,transitive,transitive,24,,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗33·21,transitive,transitive,24,∗37·261 ∗37·271 ∗37·322,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗34·2,transitive,transitive,24,∗37·32,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗37·25,transitive,transitive,24,,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗37·261,transitive,transitive,24,∗37·271 ∗37·322,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗37·27,transitive,transitive,24,∗37·321,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗37·271,transitive,transitive,24,∗37·322,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗37·32,transitive,transitive,24,,a Lean proof does without it,M3.p37_323
+∗37·323,PARTIAL,references,∗37·321,direct,direct,24,,every Lean proof uses it,
+∗37·323,PARTIAL,references,∗37·322,direct,direct,24,,every Lean proof uses it,
+∗37·33,EXACT,lines,∗20·13,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·33,EXACT,lines,∗20·14,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·34,PARTIAL,lines,∗14·111,transitive,transitive,14,∗14·145 ∗34·41 ∗34·42,a Lean proof does without it,M3.p37_34
+∗37·34,PARTIAL,lines,∗14·142,transitive,transitive,14,∗30·41 ∗30·42 ∗34·42,a Lean proof does without it,M3.p37_34
+∗37·34,PARTIAL,lines,∗14·145,transitive,transitive,14,∗34·41 ∗34·42,a Lean proof does without it,M3.p37_34
+∗37·34,PARTIAL,lines,∗14·202,transitive,transitive,14,,a Lean proof does without it,M3.p37_34
+∗37·34,PARTIAL,lines,∗14·241,transitive,transitive,14,∗30·4 ∗30·41 ∗30·42 ∗34·42,a Lean proof does without it,M3.p37_34
+∗37·34,PARTIAL,lines,∗20·13,only with the omitted references,transitive,14,,every Lean proof uses it,
+∗37·34,PARTIAL,lines,∗20·14,transitive,transitive,14,∗21·14 ∗21·15 ∗21·43 ∗30·41 ∗30·42 ∗34·42,every Lean proof uses it,
+∗37·34,PARTIAL,lines,∗21·13,transitive,transitive,14,∗21·15 ∗21·43 ∗30·41 ∗30·42 ∗34·42,a Lean proof does without it,M3.p37_34
+∗37·34,PARTIAL,lines,∗21·14,transitive,transitive,14,∗21·15 ∗21·43 ∗30·41 ∗30·42 ∗34·42,a Lean proof does without it,M3.p37_34
+∗37·34,PARTIAL,lines,∗30·41,transitive,transitive,14,∗30·42 ∗34·42,a Lean proof does without it,M3.p37_34
+∗37·34,PARTIAL,lines,∗30·501,transitive,transitive,14,∗30·51 ∗34·41 ∗34·42,a Lean proof does without it,M3.p37_34
+∗37·34,PARTIAL,lines,∗30·51,transitive,transitive,14,∗34·41 ∗34·42,a Lean proof does without it,M3.p37_34
+∗37·34,PARTIAL,lines,∗30·52,transitive,transitive,14,∗34·41 ∗34·42,a Lean proof does without it,M3.p37_34
+∗37·34,PARTIAL,lines,∗34·42,direct,direct,14,,a Lean proof does without it,M3.p37_34
+∗37·34,PARTIAL,lines,∗37·11,direct,direct,14,,a Lean proof does without it,M3.p37_34
+∗37·341,PARTIAL,references,∗14·111,transitive,transitive,19,∗14·145 ∗34·41 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_341
+∗37·341,PARTIAL,references,∗14·142,transitive,transitive,19,∗30·41 ∗30·42 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_341
+∗37·341,PARTIAL,references,∗14·145,transitive,transitive,19,∗34·41 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_341
+∗37·341,PARTIAL,references,∗14·202,transitive,transitive,19,,a Lean proof does without it,M3.p37_341
+∗37·341,PARTIAL,references,∗14·241,transitive,transitive,19,∗30·4 ∗30·41 ∗30·42 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_341
+∗37·341,PARTIAL,references,∗20·13,only with the omitted references,transitive,19,,every Lean proof uses it,
+∗37·341,PARTIAL,references,∗20·14,transitive,transitive,19,∗21·14 ∗21·15 ∗21·43,every Lean proof uses it,
+∗37·341,PARTIAL,references,∗21·13,transitive,transitive,19,∗21·15 ∗21·43,every Lean proof uses it,
+∗37·341,PARTIAL,references,∗21·14,transitive,transitive,19,∗21·15 ∗21·43,every Lean proof uses it,
+∗37·341,PARTIAL,references,∗30·41,transitive,transitive,19,∗30·42 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_341
+∗37·341,PARTIAL,references,∗30·501,transitive,transitive,19,∗30·51 ∗34·41 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_341
+∗37·341,PARTIAL,references,∗30·51,transitive,transitive,19,∗34·41 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_341
+∗37·341,PARTIAL,references,∗30·52,transitive,transitive,19,∗34·41 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_341
+∗37·341,PARTIAL,references,∗31·1,transitive,transitive,19,∗31·12 ∗31·131 ∗34·2,every Lean proof uses it,
+∗37·341,PARTIAL,references,∗31·12,transitive,transitive,19,∗31·131 ∗34·2,every Lean proof uses it,
+∗37·341,PARTIAL,references,∗31·131,transitive,transitive,19,∗34·2,every Lean proof uses it,
+∗37·341,PARTIAL,references,∗34·2,direct,direct,19,,every Lean proof uses it,
+∗37·341,PARTIAL,references,∗34·42,transitive,transitive,19,∗37·34,a Lean proof does without it,M3.p37_341
+∗37·341,PARTIAL,references,∗37·11,transitive,transitive,19,∗37·34,a Lean proof does without it,M3.p37_341
+∗37·341,PARTIAL,references,∗37·34,direct,direct,19,,every Lean proof uses it,
+∗37·35,EXACT,lines,∗14·111,transitive,transitive,13,∗14·145 ∗34·41 ∗34·42,a Lean proof does without it,M3.p37_35
+∗37·35,EXACT,lines,∗14·142,transitive,transitive,13,∗30·41 ∗30·42 ∗34·42,a Lean proof does without it,M3.p37_35
+∗37·35,EXACT,lines,∗14·145,transitive,transitive,13,∗34·41 ∗34·42,a Lean proof does without it,M3.p37_35
+∗37·35,EXACT,lines,∗14·202,transitive,transitive,13,∗34·42,a Lean proof does without it,M3.p37_35
+∗37·35,EXACT,lines,∗14·241,transitive,transitive,13,∗30·4 ∗30·41 ∗30·42 ∗34·42,a Lean proof does without it,M3.p37_35
+∗37·35,EXACT,lines,∗20·13,only with the omitted references,transitive,13,,every Lean proof uses it,
+∗37·35,EXACT,lines,∗20·14,transitive,transitive,13,∗21·14 ∗21·15 ∗21·43,every Lean proof uses it,
+∗37·35,EXACT,lines,∗21·13,transitive,transitive,13,∗21·15 ∗21·43,a Lean proof does without it,M3.p37_35
+∗37·35,EXACT,lines,∗21·14,transitive,transitive,13,∗21·15 ∗21·43,a Lean proof does without it,M3.p37_35
+∗37·35,EXACT,lines,∗30·41,transitive,transitive,13,∗30·42 ∗34·42,a Lean proof does without it,M3.p37_35
+∗37·35,EXACT,lines,∗30·501,transitive,transitive,13,∗30·51 ∗34·41 ∗34·42,a Lean proof does without it,M3.p37_35
+∗37·35,EXACT,lines,∗30·51,transitive,transitive,13,∗34·41 ∗34·42,a Lean proof does without it,M3.p37_35
+∗37·35,EXACT,lines,∗30·52,transitive,transitive,13,∗34·41 ∗34·42,a Lean proof does without it,M3.p37_35
+∗37·35,EXACT,lines,∗34·42,direct,direct,13,,a Lean proof does without it,M3.p37_35
+∗37·351,PARTIAL,references,∗14·111,transitive,transitive,14,∗14·145 ∗34·41 ∗34·42 ∗37·35,a Lean proof does without it,M3.p37_351
+∗37·351,PARTIAL,references,∗14·142,transitive,transitive,14,∗30·41 ∗30·42 ∗34·42 ∗37·35,a Lean proof does without it,M3.p37_351
+∗37·351,PARTIAL,references,∗14·145,transitive,transitive,14,∗34·41 ∗34·42 ∗37·35,a Lean proof does without it,M3.p37_351
+∗37·351,PARTIAL,references,∗14·202,transitive,transitive,14,,a Lean proof does without it,M3.p37_351
+∗37·351,PARTIAL,references,∗14·241,transitive,transitive,14,∗30·4 ∗30·41 ∗30·42 ∗34·42 ∗37·35,a Lean proof does without it,M3.p37_351
+∗37·351,PARTIAL,references,∗20·13,only with the omitted references,transitive,14,,every Lean proof uses it,
+∗37·351,PARTIAL,references,∗20·14,transitive,transitive,14,∗21·14 ∗21·15 ∗21·43 ∗37·35,every Lean proof uses it,
+∗37·351,PARTIAL,references,∗21·13,transitive,transitive,14,∗21·15 ∗21·43 ∗37·35,a Lean proof does without it,M3.p37_351
+∗37·351,PARTIAL,references,∗21·14,transitive,transitive,14,∗21·15 ∗21·43 ∗37·35,a Lean proof does without it,M3.p37_351
+∗37·351,PARTIAL,references,∗30·41,transitive,transitive,14,∗30·42 ∗34·42 ∗37·35,a Lean proof does without it,M3.p37_351
+∗37·351,PARTIAL,references,∗30·501,transitive,transitive,14,∗30·51 ∗34·41 ∗34·42 ∗37·35,a Lean proof does without it,M3.p37_351
+∗37·351,PARTIAL,references,∗30·51,transitive,transitive,14,∗34·41 ∗34·42 ∗37·35,a Lean proof does without it,M3.p37_351
+∗37·351,PARTIAL,references,∗30·52,transitive,transitive,14,∗34·41 ∗34·42 ∗37·35,a Lean proof does without it,M3.p37_351
+∗37·351,PARTIAL,references,∗34·42,transitive,transitive,14,∗37·35,a Lean proof does without it,M3.p37_351
+∗37·351,PARTIAL,references,∗37·11,direct,direct,14,,a Lean proof does without it,M3.p37_351
+∗37·352,PARTIAL,references,∗14·111,transitive,transitive,15,∗14·145 ∗34·41 ∗34·42 ∗37·35 ∗37·351,a Lean proof does without it,M3.p37_352
+∗37·352,PARTIAL,references,∗14·142,transitive,transitive,15,∗30·41 ∗30·42 ∗34·42 ∗37·35 ∗37·351,a Lean proof does without it,M3.p37_352
+∗37·352,PARTIAL,references,∗14·145,transitive,transitive,15,∗34·41 ∗34·42 ∗37·35 ∗37·351,a Lean proof does without it,M3.p37_352
+∗37·352,PARTIAL,references,∗14·202,transitive,transitive,15,,a Lean proof does without it,M3.p37_352
+∗37·352,PARTIAL,references,∗14·241,transitive,transitive,15,∗30·4 ∗30·41 ∗30·42 ∗34·42 ∗37·35 ∗37·351,a Lean proof does without it,M3.p37_352
+∗37·352,PARTIAL,references,∗20·13,only with the omitted references,transitive,15,,every Lean proof uses it,
+∗37·352,PARTIAL,references,∗20·14,transitive,transitive,15,∗21·14 ∗21·15 ∗21·43 ∗37·35 ∗37·351,every Lean proof uses it,
+∗37·352,PARTIAL,references,∗21·13,transitive,transitive,15,∗21·15 ∗21·43 ∗37·35 ∗37·351,a Lean proof does without it,M3.p37_352
+∗37·352,PARTIAL,references,∗21·14,transitive,transitive,15,∗21·15 ∗21·43 ∗37·35 ∗37·351,a Lean proof does without it,M3.p37_352
+∗37·352,PARTIAL,references,∗30·41,transitive,transitive,15,∗30·42 ∗34·42 ∗37·35 ∗37·351,a Lean proof does without it,M3.p37_352
+∗37·352,PARTIAL,references,∗30·501,transitive,transitive,15,∗30·51 ∗34·41 ∗34·42 ∗37·35 ∗37·351,a Lean proof does without it,M3.p37_352
+∗37·352,PARTIAL,references,∗30·51,transitive,transitive,15,∗34·41 ∗34·42 ∗37·35 ∗37·351,a Lean proof does without it,M3.p37_352
+∗37·352,PARTIAL,references,∗30·52,transitive,transitive,15,∗34·41 ∗34·42 ∗37·35 ∗37·351,a Lean proof does without it,M3.p37_352
+∗37·352,PARTIAL,references,∗34·42,transitive,transitive,15,∗37·35 ∗37·351,a Lean proof does without it,M3.p37_352
+∗37·352,PARTIAL,references,∗37·11,direct and transitive,direct and transitive,15,,a Lean proof does without it,M3.p37_352
+∗37·352,PARTIAL,references,∗37·351,direct,direct,15,,a Lean proof does without it,M3.p37_352
+∗37·353,EXACT,lines,∗14·111,transitive,transitive,14,,a Lean proof does without it,M3.p37_353
+∗37·353,EXACT,lines,∗14·142,transitive,transitive,14,∗30·41 ∗30·42 ∗34·42 ∗37·35,a Lean proof does without it,M3.p37_353
+∗37·353,EXACT,lines,∗14·144,direct,direct,14,,a Lean proof does without it,M3.p37_353
+∗37·353,EXACT,lines,∗14·145,transitive,transitive,14,∗34·41,a Lean proof does without it,M3.p37_353
+∗37·353,EXACT,lines,∗14·202,transitive,transitive,14,,a Lean proof does without it,M3.p37_353
+∗37·353,EXACT,lines,∗14·241,transitive,transitive,14,∗30·4 ∗30·41 ∗30·42 ∗34·42 ∗37·35,a Lean proof does without it,M3.p37_353
+∗37·353,EXACT,lines,∗20·13,only with the omitted references,transitive,14,,every Lean proof uses it,
+∗37·353,EXACT,lines,∗20·14,transitive,transitive,14,∗21·14 ∗21·15 ∗21·43 ∗37·35,every Lean proof uses it,
+∗37·353,EXACT,lines,∗21·13,transitive,transitive,14,∗21·15 ∗21·43 ∗37·35,a Lean proof does without it,M3.p37_353
+∗37·353,EXACT,lines,∗21·14,transitive,transitive,14,∗21·15 ∗21·43 ∗37·35,a Lean proof does without it,M3.p37_353
+∗37·353,EXACT,lines,∗30·41,transitive,transitive,14,∗30·42 ∗34·42 ∗37·35,a Lean proof does without it,M3.p37_353
+∗37·353,EXACT,lines,∗30·501,transitive,transitive,14,∗30·51 ∗34·41,a Lean proof does without it,M3.p37_353
+∗37·353,EXACT,lines,∗30·51,transitive,transitive,14,∗34·41,a Lean proof does without it,M3.p37_353
+∗37·353,EXACT,lines,∗30·52,transitive,transitive,14,∗34·41,a Lean proof does without it,M3.p37_353
+∗37·353,EXACT,lines,∗34·42,transitive,transitive,14,∗37·35,a Lean proof does without it,M3.p37_353
+∗37·354,PARTIAL,references,∗14·111,transitive,transitive,14,∗37·353,a Lean proof does without it,M3.p37_354
+∗37·354,PARTIAL,references,∗14·142,transitive,transitive,14,∗30·41 ∗30·42 ∗34·42 ∗37·35 ∗37·353,a Lean proof does without it,M3.p37_354
+∗37·354,PARTIAL,references,∗14·144,transitive,transitive,14,∗37·353,a Lean proof does without it,M3.p37_354
+∗37·354,PARTIAL,references,∗14·145,transitive,transitive,14,∗34·41 ∗37·353,a Lean proof does without it,M3.p37_354
+∗37·354,PARTIAL,references,∗14·202,transitive,transitive,14,∗37·353,a Lean proof does without it,M3.p37_354
+∗37·354,PARTIAL,references,∗14·241,transitive,transitive,14,∗30·4 ∗30·41 ∗30·42 ∗34·42 ∗37·35 ∗37·353,a Lean proof does without it,M3.p37_354
+∗37·354,PARTIAL,references,∗20·13,only with the omitted references,transitive,14,,every Lean proof uses it,
+∗37·354,PARTIAL,references,∗20·14,transitive,transitive,14,∗21·14 ∗21·15 ∗21·43 ∗37·35 ∗37·353,every Lean proof uses it,
+∗37·354,PARTIAL,references,∗21·13,transitive,transitive,14,∗21·15 ∗21·43 ∗37·35 ∗37·353,a Lean proof does without it,M3.p37_354
+∗37·354,PARTIAL,references,∗21·14,transitive,transitive,14,∗21·15 ∗21·43 ∗37·35 ∗37·353,a Lean proof does without it,M3.p37_354
+∗37·354,PARTIAL,references,∗30·41,transitive,transitive,14,∗30·42 ∗34·42 ∗37·35 ∗37·353,a Lean proof does without it,M3.p37_354
+∗37·354,PARTIAL,references,∗30·501,transitive,transitive,14,∗30·51 ∗34·41 ∗37·353,a Lean proof does without it,M3.p37_354
+∗37·354,PARTIAL,references,∗30·51,transitive,transitive,14,∗34·41 ∗37·353,a Lean proof does without it,M3.p37_354
+∗37·354,PARTIAL,references,∗30·52,transitive,transitive,14,∗34·41 ∗37·353,a Lean proof does without it,M3.p37_354
+∗37·354,PARTIAL,references,∗34·42,transitive,transitive,14,∗37·35 ∗37·353,a Lean proof does without it,M3.p37_354
+∗37·355,PARTIAL,references,∗14·111,transitive,transitive,14,∗37·353,a Lean proof does without it,M3.p37_355
+∗37·355,PARTIAL,references,∗14·142,transitive,transitive,14,∗30·41 ∗30·42 ∗34·42 ∗37·35 ∗37·353,a Lean proof does without it,M3.p37_355
+∗37·355,PARTIAL,references,∗14·144,transitive,transitive,14,∗37·353,a Lean proof does without it,M3.p37_355
+∗37·355,PARTIAL,references,∗14·145,transitive,transitive,14,∗34·41 ∗37·353,a Lean proof does without it,M3.p37_355
+∗37·355,PARTIAL,references,∗14·202,transitive,transitive,14,∗37·353,a Lean proof does without it,M3.p37_355
+∗37·355,PARTIAL,references,∗14·241,transitive,transitive,14,∗30·4 ∗30·41 ∗30·42 ∗34·42 ∗37·35 ∗37·353,a Lean proof does without it,M3.p37_355
+∗37·355,PARTIAL,references,∗20·13,only with the omitted references,transitive,14,,every Lean proof uses it,
+∗37·355,PARTIAL,references,∗20·14,transitive,transitive,14,∗21·14 ∗21·15 ∗21·43 ∗37·35 ∗37·353,every Lean proof uses it,
+∗37·355,PARTIAL,references,∗21·13,transitive,transitive,14,∗21·15 ∗21·43 ∗37·35 ∗37·353,a Lean proof does without it,M3.p37_355
+∗37·355,PARTIAL,references,∗21·14,transitive,transitive,14,∗21·15 ∗21·43 ∗37·35 ∗37·353,a Lean proof does without it,M3.p37_355
+∗37·355,PARTIAL,references,∗30·41,transitive,transitive,14,∗30·42 ∗34·42 ∗37·35 ∗37·353,a Lean proof does without it,M3.p37_355
+∗37·355,PARTIAL,references,∗30·501,transitive,transitive,14,∗30·51 ∗34·41 ∗37·353,a Lean proof does without it,M3.p37_355
+∗37·355,PARTIAL,references,∗30·51,transitive,transitive,14,∗34·41 ∗37·353,a Lean proof does without it,M3.p37_355
+∗37·355,PARTIAL,references,∗30·52,transitive,transitive,14,∗34·41 ∗37·353,a Lean proof does without it,M3.p37_355
+∗37·355,PARTIAL,references,∗34·42,transitive,transitive,14,∗37·35 ∗37·353,a Lean proof does without it,M3.p37_355
+∗37·36,EXACT,references,∗14·202,transitive,transitive,17,∗30·3 ∗37·32,a Lean proof does without it,M3.p37_36
+∗37·36,EXACT,references,∗20·13,transitive,transitive,17,∗20·15 ∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗20·14,transitive,transitive,17,∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗20·57,transitive,transitive,17,∗33·13 ∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗20·59,transitive,transitive,17,∗33·11 ∗33·13 ∗37·32,a Lean proof does without it,M3.p37_36
+∗37·36,EXACT,references,∗21·13,transitive,transitive,17,∗21·15 ∗21·43 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗21·14,transitive,transitive,17,∗21·15 ∗21·43 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗31·1,transitive,transitive,17,∗31·12 ∗31·131 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗31·12,transitive,transitive,17,∗31·131 ∗34·2 ∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗31·131,transitive,transitive,17,∗34·2 ∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗33·1,transitive,transitive,17,∗33·11 ∗33·13 ∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗33·11,transitive,transitive,17,∗33·13 ∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗33·13,transitive,transitive,17,∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗33·131,transitive,transitive,17,∗33·2 ∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗33·2,transitive,transitive,17,∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗34·2,transitive,transitive,17,∗37·32,every Lean proof uses it,
+∗37·36,EXACT,references,∗37·32,direct,direct,17,,every Lean proof uses it,
+∗37·37,EXACT,references,∗14·111,transitive,transitive,15,∗14·145 ∗34·41 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_37
+∗37·37,EXACT,references,∗14·142,transitive,transitive,15,∗30·41 ∗30·42 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_37
+∗37·37,EXACT,references,∗14·145,transitive,transitive,15,∗34·41 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_37
+∗37·37,EXACT,references,∗14·202,transitive,transitive,15,∗37·34,a Lean proof does without it,M3.p37_37
+∗37·37,EXACT,references,∗14·241,transitive,transitive,15,∗30·4 ∗30·41 ∗30·42 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_37
+∗37·37,EXACT,references,∗20·13,only with the omitted references,transitive,15,,every Lean proof uses it,
+∗37·37,EXACT,references,∗20·14,transitive,transitive,15,∗21·14 ∗21·15 ∗21·43 ∗30·41 ∗30·42 ∗34·42 ∗37·34,every Lean proof uses it,
+∗37·37,EXACT,references,∗21·13,transitive,transitive,15,∗21·15 ∗21·43 ∗30·41 ∗30·42 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_37
+∗37·37,EXACT,references,∗21·14,transitive,transitive,15,∗21·15 ∗21·43 ∗30·41 ∗30·42 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_37
+∗37·37,EXACT,references,∗30·41,transitive,transitive,15,∗30·42 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_37
+∗37·37,EXACT,references,∗30·501,transitive,transitive,15,∗30·51 ∗34·41 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_37
+∗37·37,EXACT,references,∗30·51,transitive,transitive,15,∗34·41 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_37
+∗37·37,EXACT,references,∗30·52,transitive,transitive,15,∗34·41 ∗34·42 ∗37·34,a Lean proof does without it,M3.p37_37
+∗37·37,EXACT,references,∗34·42,transitive,transitive,15,∗37·34,a Lean proof does without it,M3.p37_37
+∗37·37,EXACT,references,∗37·11,transitive,transitive,15,∗37·34,a Lean proof does without it,M3.p37_37
+∗37·37,EXACT,references,∗37·34,direct,direct,15,,every Lean proof uses it,
+∗37·38,PARTIAL,references,∗14·202,transitive,transitive,12,∗30·3 ∗37·3,a Lean proof does without it,M3.p37_38
+∗37·38,PARTIAL,references,∗20·13,transitive,transitive,12,∗20·15 ∗20·31 ∗20·33 ∗32·18 ∗37·3,every Lean proof uses it,
+∗37·38,PARTIAL,references,∗20·14,transitive,transitive,12,∗37·3,every Lean proof uses it,
+∗37·38,PARTIAL,references,∗20·57,only with the omitted references,transitive,12,,a Lean proof does without it,M3.p37_38
+∗37·38,PARTIAL,references,∗20·59,transitive,transitive,12,∗32·13 ∗37·3,a Lean proof does without it,M3.p37_38
+∗37·38,PARTIAL,references,∗21·13,transitive,transitive,12,∗21·15 ∗32·23 ∗37·3,every Lean proof uses it,
+∗37·38,PARTIAL,references,∗21·14,transitive,transitive,12,∗21·15 ∗32·23 ∗37·3,every Lean proof uses it,
+∗37·38,PARTIAL,references,∗21·57,transitive,transitive,12,∗32·23 ∗37·3,a Lean proof does without it,M3.p37_38
+∗37·38,PARTIAL,references,∗32·11,transitive,transitive,12,∗32·13 ∗37·3,a Lean proof does without it,M3.p37_38
+∗37·38,PARTIAL,references,∗32·18,transitive,transitive,12,∗37·3,every Lean proof uses it,
+∗37·38,PARTIAL,references,∗32·2,transitive,transitive,12,∗32·21 ∗32·23 ∗37·3,a Lean proof does without it,M3.p37_38
+∗37·38,PARTIAL,references,∗32·21,transitive,transitive,12,∗32·23 ∗37·3,a Lean proof does without it,M3.p37_38
+∗37·38,PARTIAL,references,∗37·3,direct,direct,12,,every Lean proof uses it,
+∗37·39,EXACT,references,∗20·13,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·39,EXACT,references,∗20·14,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·4,PARTIAL,lines,∗14·202,transitive,transitive,9,∗30·3 ∗33·11 ∗33·13 ∗33·131,a Lean proof does without it,M3.p37_4
+∗37·4,PARTIAL,lines,∗20·13,transitive,transitive,9,∗20·15 ∗20·54 ∗20·57 ∗33·13 ∗33·131,every Lean proof uses it,
+∗37·4,PARTIAL,lines,∗20·14,transitive,transitive,9,∗20·15 ∗20·54 ∗20·57 ∗33·13 ∗33·131,every Lean proof uses it,
+∗37·4,PARTIAL,lines,∗20·57,transitive,transitive,9,∗33·13 ∗33·131,a Lean proof does without it,M3.p37_4
+∗37·4,PARTIAL,lines,∗20·59,transitive,transitive,9,∗33·11 ∗33·13 ∗33·131,a Lean proof does without it,M3.p37_4
+∗37·4,PARTIAL,lines,∗33·1,transitive,transitive,9,∗33·11 ∗33·13 ∗33·131,every Lean proof uses it,
+∗37·4,PARTIAL,lines,∗33·11,transitive,transitive,9,∗33·13 ∗33·131,every Lean proof uses it,
+∗37·4,PARTIAL,lines,∗33·13,transitive,transitive,9,∗33·131,every Lean proof uses it,
+∗37·4,PARTIAL,lines,∗33·131,direct,direct,9,,every Lean proof uses it,
+∗37·401,PARTIAL,as in,∗14·202,transitive,transitive,10,∗30·3 ∗33·11 ∗33·13 ∗33·131 ∗37·4,a Lean proof does without it,M3.p37_401
+∗37·401,PARTIAL,as in,∗20·13,transitive,transitive,10,∗20·15 ∗20·54 ∗20·57 ∗33·13 ∗33·131 ∗37·4,every Lean proof uses it,
+∗37·401,PARTIAL,as in,∗20·14,transitive,transitive,10,∗20·15 ∗20·54 ∗20·57 ∗33·13 ∗33·131 ∗37·4,every Lean proof uses it,
+∗37·401,PARTIAL,as in,∗20·57,transitive,transitive,10,∗33·13 ∗33·131 ∗37·4,a Lean proof does without it,M3.p37_401
+∗37·401,PARTIAL,as in,∗20·59,transitive,transitive,10,∗33·11 ∗33·13 ∗33·131 ∗37·4,a Lean proof does without it,M3.p37_401
+∗37·401,PARTIAL,as in,∗33·1,transitive,transitive,10,∗33·11 ∗33·13 ∗33·131 ∗37·4,every Lean proof uses it,
+∗37·401,PARTIAL,as in,∗33·11,transitive,transitive,10,∗33·13 ∗33·131 ∗37·4,every Lean proof uses it,
+∗37·401,PARTIAL,as in,∗33·13,transitive,transitive,10,∗33·131 ∗37·4,every Lean proof uses it,
+∗37·401,PARTIAL,as in,∗33·131,transitive,transitive,10,∗37·4,every Lean proof uses it,
+∗37·401,PARTIAL,as in,∗37·4,direct,direct,10,,a Lean proof does without it,M3.p37_401
+∗37·402,PARTIAL,lines,∗14·202,transitive,transitive,8,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_402
+∗37·402,PARTIAL,lines,∗20·13,transitive,transitive,8,∗20·15,every Lean proof uses it,
+∗37·402,PARTIAL,lines,∗20·14,transitive,transitive,8,∗20·15,every Lean proof uses it,
+∗37·402,PARTIAL,lines,∗20·57,transitive,transitive,8,∗33·13,a Lean proof does without it,M3.p37_402
+∗37·402,PARTIAL,lines,∗20·59,transitive,transitive,8,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_402
+∗37·402,PARTIAL,lines,∗33·1,transitive,transitive,8,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·402,PARTIAL,lines,∗33·11,transitive,transitive,8,∗33·13,every Lean proof uses it,
+∗37·402,PARTIAL,lines,∗33·13,direct,direct,8,,every Lean proof uses it,
+∗37·41,EXACT,references,∗14·202,transitive,transitive,10,∗30·3 ∗33·11 ∗33·13 ∗37·402,a Lean proof does without it,M3.p37_41
+∗37·41,EXACT,references,∗20·13,transitive,transitive,10,∗20·15 ∗37·402,every Lean proof uses it,
+∗37·41,EXACT,references,∗20·14,transitive,transitive,10,∗20·15 ∗37·402,every Lean proof uses it,
+∗37·41,EXACT,references,∗20·57,transitive,transitive,10,∗33·13 ∗37·402,a Lean proof does without it,M3.p37_41
+∗37·41,EXACT,references,∗20·59,transitive,transitive,10,∗33·11 ∗33·13 ∗37·402,a Lean proof does without it,M3.p37_41
+∗37·41,EXACT,references,∗33·1,transitive,transitive,10,∗33·11 ∗33·13 ∗37·402,every Lean proof uses it,
+∗37·41,EXACT,references,∗33·11,transitive,transitive,10,∗33·13 ∗37·402,every Lean proof uses it,
+∗37·41,EXACT,references,∗33·13,transitive,transitive,10,∗37·402,every Lean proof uses it,
+∗37·41,EXACT,references,∗36·11,direct,direct,10,,a Lean proof does without it,M3.p37_41
+∗37·41,EXACT,references,∗37·402,direct,direct,10,,every Lean proof uses it,
+∗37·411,PARTIAL,lines,∗14·202,transitive,transitive,13,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_411
+∗37·411,PARTIAL,lines,∗20·13,transitive,transitive,13,∗20·15,every Lean proof uses it,
+∗37·411,PARTIAL,lines,∗20·14,transitive,transitive,13,∗20·15,every Lean proof uses it,
+∗37·411,PARTIAL,lines,∗20·57,transitive,transitive,13,∗33·13,a Lean proof does without it,M3.p37_411
+∗37·411,PARTIAL,lines,∗20·59,transitive,transitive,13,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_411
+∗37·411,PARTIAL,lines,∗33·1,transitive,transitive,13,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·411,PARTIAL,lines,∗33·11,transitive,transitive,13,∗33·13,every Lean proof uses it,
+∗37·411,PARTIAL,lines,∗33·13,transitive,transitive,13,,every Lean proof uses it,
+∗37·411,PARTIAL,lines,∗33·131,transitive,transitive,13,∗37·4 ∗37·401,every Lean proof uses it,
+∗37·411,PARTIAL,lines,∗35·21,direct,direct,13,,every Lean proof uses it,
+∗37·411,PARTIAL,lines,∗37·4,transitive,transitive,13,∗37·401,a Lean proof does without it,M3.p37_411
+∗37·411,PARTIAL,lines,∗37·401,direct,direct,13,,every Lean proof uses it,
+∗37·411,PARTIAL,lines,∗37·402,direct,direct,13,,every Lean proof uses it,
+∗37·412,PARTIAL,lines,∗14·202,transitive,transitive,11,∗30·3 ∗33·11 ∗33·13 ∗33·131 ∗37·4 ∗37·401,a Lean proof does without it,M3.p37_412
+∗37·412,PARTIAL,lines,∗20·13,transitive,transitive,11,∗20·15,every Lean proof uses it,
+∗37·412,PARTIAL,lines,∗20·14,transitive,transitive,11,∗20·15,every Lean proof uses it,
+∗37·412,PARTIAL,lines,∗20·57,transitive,transitive,11,∗33·13 ∗33·131 ∗37·4 ∗37·401,a Lean proof does without it,M3.p37_412
+∗37·412,PARTIAL,lines,∗20·59,transitive,transitive,11,∗33·11 ∗33·13 ∗33·131 ∗37·4 ∗37·401,a Lean proof does without it,M3.p37_412
+∗37·412,PARTIAL,lines,∗21·13,only with the omitted references,transitive,11,,every Lean proof uses it,
+∗37·412,PARTIAL,lines,∗21·14,only with the omitted references,transitive,11,,every Lean proof uses it,
+∗37·412,PARTIAL,lines,∗33·1,transitive,transitive,11,∗33·11 ∗33·13 ∗33·131 ∗37·4 ∗37·401,every Lean proof uses it,
+∗37·412,PARTIAL,lines,∗33·11,transitive,transitive,11,∗33·13 ∗33·131 ∗37·4 ∗37·401,every Lean proof uses it,
+∗37·412,PARTIAL,lines,∗33·13,transitive,transitive,11,∗33·131 ∗37·4 ∗37·401,every Lean proof uses it,
+∗37·412,PARTIAL,lines,∗33·131,transitive,transitive,11,∗37·4 ∗37·401,every Lean proof uses it,
+∗37·412,PARTIAL,lines,∗37·4,transitive,transitive,11,∗37·401,a Lean proof does without it,M3.p37_412
+∗37·412,PARTIAL,lines,∗37·401,direct,direct,11,,every Lean proof uses it,
+∗37·413,PARTIAL,lines,∗14·202,transitive,transitive,15,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_413
+∗37·413,PARTIAL,lines,∗20·13,transitive,transitive,15,∗20·15,every Lean proof uses it,
+∗37·413,PARTIAL,lines,∗20·14,transitive,transitive,15,∗20·15,every Lean proof uses it,
+∗37·413,PARTIAL,lines,∗20·57,transitive,transitive,15,∗33·13,a Lean proof does without it,M3.p37_413
+∗37·413,PARTIAL,lines,∗20·59,transitive,transitive,15,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_413
+∗37·413,PARTIAL,lines,∗21·13,only with the omitted references,transitive,15,,every Lean proof uses it,
+∗37·413,PARTIAL,lines,∗21·14,only with the omitted references,transitive,15,,every Lean proof uses it,
+∗37·413,PARTIAL,lines,∗33·1,transitive,transitive,15,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·413,PARTIAL,lines,∗33·11,transitive,transitive,15,∗33·13,every Lean proof uses it,
+∗37·413,PARTIAL,lines,∗33·13,transitive,transitive,15,,every Lean proof uses it,
+∗37·413,PARTIAL,lines,∗33·131,transitive,transitive,15,∗37·4 ∗37·401,every Lean proof uses it,
+∗37·413,PARTIAL,lines,∗35·21,direct and transitive,direct and transitive,15,,every Lean proof uses it,
+∗37·413,PARTIAL,lines,∗37·4,transitive,transitive,15,∗37·401,a Lean proof does without it,M3.p37_413
+∗37·413,PARTIAL,lines,∗37·401,transitive,transitive,15,,every Lean proof uses it,
+∗37·413,PARTIAL,lines,∗37·402,transitive,transitive,15,∗37·411,every Lean proof uses it,
+∗37·413,PARTIAL,lines,∗37·411,direct,direct,15,,every Lean proof uses it,
+∗37·413,PARTIAL,lines,∗37·412,direct,direct,15,,every Lean proof uses it,
+∗37·42,PARTIAL,references,∗14·202,transitive,transitive,14,∗30·3 ∗33·11 ∗33·13 ∗37·411,a Lean proof does without it,M3.p37_42
+∗37·42,PARTIAL,references,∗20·13,transitive,transitive,14,∗20·15,every Lean proof uses it,
+∗37·42,PARTIAL,references,∗20·14,transitive,transitive,14,∗20·15,every Lean proof uses it,
+∗37·42,PARTIAL,references,∗20·57,transitive,transitive,14,∗33·13 ∗37·411,a Lean proof does without it,M3.p37_42
+∗37·42,PARTIAL,references,∗20·59,transitive,transitive,14,∗33·11 ∗33·13 ∗37·411,a Lean proof does without it,M3.p37_42
+∗37·42,PARTIAL,references,∗33·1,transitive,transitive,14,∗33·11 ∗33·13 ∗37·411,every Lean proof uses it,
+∗37·42,PARTIAL,references,∗33·11,transitive,transitive,14,∗33·13 ∗37·411,every Lean proof uses it,
+∗37·42,PARTIAL,references,∗33·13,transitive,transitive,14,∗37·411,every Lean proof uses it,
+∗37·42,PARTIAL,references,∗33·131,transitive,transitive,14,∗37·4 ∗37·401 ∗37·411,every Lean proof uses it,
+∗37·42,PARTIAL,references,∗35·21,transitive,transitive,14,∗37·411,every Lean proof uses it,
+∗37·42,PARTIAL,references,∗37·4,transitive,transitive,14,∗37·401 ∗37·411,a Lean proof does without it,M3.p37_42
+∗37·42,PARTIAL,references,∗37·401,transitive,transitive,14,∗37·411,every Lean proof uses it,
+∗37·42,PARTIAL,references,∗37·402,transitive,transitive,14,∗37·411,every Lean proof uses it,
+∗37·42,PARTIAL,references,∗37·411,direct,direct,14,,every Lean proof uses it,
+∗37·421,PARTIAL,references,∗14·202,transitive,transitive,12,∗30·3 ∗33·11 ∗33·13 ∗33·131 ∗37·4 ∗37·401 ∗37·412,a Lean proof does without it,M3.p37_421
+∗37·421,PARTIAL,references,∗20·13,transitive,transitive,12,∗20·15,every Lean proof uses it,
+∗37·421,PARTIAL,references,∗20·14,transitive,transitive,12,∗20·15,every Lean proof uses it,
+∗37·421,PARTIAL,references,∗20·57,transitive,transitive,12,∗33·13 ∗33·131 ∗37·4 ∗37·401 ∗37·412,a Lean proof does without it,M3.p37_421
+∗37·421,PARTIAL,references,∗20·59,transitive,transitive,12,∗33·11 ∗33·13 ∗33·131 ∗37·4 ∗37·401 ∗37·412,a Lean proof does without it,M3.p37_421
+∗37·421,PARTIAL,references,∗21·13,only with the omitted references,transitive,12,,every Lean proof uses it,
+∗37·421,PARTIAL,references,∗21·14,only with the omitted references,transitive,12,,every Lean proof uses it,
+∗37·421,PARTIAL,references,∗33·1,transitive,transitive,12,∗33·11 ∗33·13 ∗33·131 ∗37·4 ∗37·401 ∗37·412,every Lean proof uses it,
+∗37·421,PARTIAL,references,∗33·11,transitive,transitive,12,∗33·13 ∗33·131 ∗37·4 ∗37·401 ∗37·412,every Lean proof uses it,
+∗37·421,PARTIAL,references,∗33·13,transitive,transitive,12,∗33·131 ∗37·4 ∗37·401 ∗37·412,every Lean proof uses it,
+∗37·421,PARTIAL,references,∗33·131,transitive,transitive,12,∗37·4 ∗37·401 ∗37·412,every Lean proof uses it,
+∗37·421,PARTIAL,references,∗37·4,transitive,transitive,12,∗37·401 ∗37·412,a Lean proof does without it,M3.p37_421
+∗37·421,PARTIAL,references,∗37·401,transitive,transitive,12,∗37·412,every Lean proof uses it,
+∗37·421,PARTIAL,references,∗37·412,direct,direct,12,,every Lean proof uses it,
+∗37·43,PARTIAL,lines,∗14·202,transitive,transitive,15,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_43
+∗37·43,PARTIAL,lines,∗20·13,transitive,transitive,15,∗20·15,every Lean proof uses it,
+∗37·43,PARTIAL,lines,∗20·14,transitive,transitive,15,∗20·15,every Lean proof uses it,
+∗37·43,PARTIAL,lines,∗20·57,transitive,direct and transitive,15,∗33·13,a Lean proof does without it,M3.p37_43
+∗37·43,PARTIAL,lines,∗20·59,transitive,transitive,15,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_43
+∗37·43,PARTIAL,lines,∗33·1,transitive,transitive,15,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·43,PARTIAL,lines,∗33·11,transitive,transitive,15,∗33·13,every Lean proof uses it,
+∗37·43,PARTIAL,lines,∗33·13,transitive,transitive,15,,every Lean proof uses it,
+∗37·43,PARTIAL,lines,∗33·131,transitive,transitive,15,,every Lean proof uses it,
+∗37·43,PARTIAL,lines,∗33·132,transitive,transitive,15,∗33·24,every Lean proof uses it,
+∗37·43,PARTIAL,lines,∗35·61,transitive,transitive,15,∗35·64 ∗35·65,a Lean proof does without it,M3.p37_43
+∗37·43,PARTIAL,lines,∗35·64,transitive,transitive,15,∗35·65,every Lean proof uses it,
+∗37·43,PARTIAL,lines,∗35·65,direct,direct,15,,every Lean proof uses it,
+∗37·43,PARTIAL,lines,∗37·4,transitive,transitive,15,∗37·401,a Lean proof does without it,M3.p37_43
+∗37·43,PARTIAL,lines,∗37·401,direct,direct,15,,every Lean proof uses it,
+∗37·431,PARTIAL,as in,∗14·202,transitive,transitive,16,∗30·3 ∗33·11 ∗33·13 ∗37·43,a Lean proof does without it,M3.p37_431
+∗37·431,PARTIAL,as in,∗20·13,transitive,transitive,16,∗20·15 ∗37·43,every Lean proof uses it,
+∗37·431,PARTIAL,as in,∗20·14,transitive,transitive,16,∗20·15 ∗37·43,every Lean proof uses it,
+∗37·431,PARTIAL,as in,∗20·57,transitive,direct and transitive,16,∗33·13 ∗37·43,a Lean proof does without it,M3.p37_431
+∗37·431,PARTIAL,as in,∗20·59,transitive,transitive,16,∗33·11 ∗33·13 ∗37·43,a Lean proof does without it,M3.p37_431
+∗37·431,PARTIAL,as in,∗33·1,transitive,transitive,16,∗33·11 ∗33·13 ∗37·43,every Lean proof uses it,
+∗37·431,PARTIAL,as in,∗33·11,transitive,transitive,16,∗33·13 ∗37·43,every Lean proof uses it,
+∗37·431,PARTIAL,as in,∗33·13,transitive,transitive,16,∗37·43,every Lean proof uses it,
+∗37·431,PARTIAL,as in,∗33·131,transitive,transitive,16,∗37·43,every Lean proof uses it,
+∗37·431,PARTIAL,as in,∗33·132,transitive,transitive,16,∗33·24 ∗37·43,every Lean proof uses it,
+∗37·431,PARTIAL,as in,∗35·61,transitive,transitive,16,∗35·64 ∗35·65 ∗37·43,every Lean proof uses it,
+∗37·431,PARTIAL,as in,∗35·64,transitive,transitive,16,∗35·65 ∗37·43,a Lean proof does without it,M3.p37_431
+∗37·431,PARTIAL,as in,∗35·65,transitive,transitive,16,∗37·43,a Lean proof does without it,M3.p37_431
+∗37·431,PARTIAL,as in,∗37·4,transitive,transitive,16,∗37·401 ∗37·43,every Lean proof uses it,
+∗37·431,PARTIAL,as in,∗37·401,transitive,transitive,16,∗37·43,a Lean proof does without it,M3.p37_431
+∗37·431,PARTIAL,as in,∗37·43,direct,direct,16,,a Lean proof does without it,M3.p37_431
+∗37·44,PARTIAL,references,∗14·202,transitive,transitive,16,∗30·3 ∗33·11 ∗33·13 ∗37·43,a Lean proof does without it,M3.p37_44
+∗37·44,PARTIAL,references,∗20·13,transitive,transitive,16,∗20·15 ∗37·43,every Lean proof uses it,
+∗37·44,PARTIAL,references,∗20·14,transitive,transitive,16,∗20·15 ∗37·43,every Lean proof uses it,
+∗37·44,PARTIAL,references,∗20·57,transitive,transitive,16,∗33·13 ∗37·43,a Lean proof does without it,M3.p37_44
+∗37·44,PARTIAL,references,∗20·59,transitive,transitive,16,∗33·11 ∗33·13 ∗37·43,a Lean proof does without it,M3.p37_44
+∗37·44,PARTIAL,references,∗33·1,transitive,transitive,16,∗33·11 ∗33·13 ∗37·43,every Lean proof uses it,
+∗37·44,PARTIAL,references,∗33·11,transitive,transitive,16,∗33·13 ∗37·43,every Lean proof uses it,
+∗37·44,PARTIAL,references,∗33·13,transitive,transitive,16,∗37·43,every Lean proof uses it,
+∗37·44,PARTIAL,references,∗33·131,transitive,transitive,16,∗37·43,every Lean proof uses it,
+∗37·44,PARTIAL,references,∗33·132,transitive,transitive,16,∗33·24 ∗37·43,every Lean proof uses it,
+∗37·44,PARTIAL,references,∗35·61,transitive,transitive,16,∗35·64 ∗35·65 ∗37·43,a Lean proof does without it,M3.p37_44
+∗37·44,PARTIAL,references,∗35·64,transitive,transitive,16,∗35·65 ∗37·43,every Lean proof uses it,
+∗37·44,PARTIAL,references,∗35·65,transitive,transitive,16,∗37·43,every Lean proof uses it,
+∗37·44,PARTIAL,references,∗37·4,transitive,transitive,16,∗37·401 ∗37·43,a Lean proof does without it,M3.p37_44
+∗37·44,PARTIAL,references,∗37·401,transitive,transitive,16,∗37·43,every Lean proof uses it,
+∗37·44,PARTIAL,references,∗37·43,direct,direct,16,,every Lean proof uses it,
+∗37·441,PARTIAL,as in,∗14·202,transitive,transitive,17,∗30·3 ∗33·11 ∗33·13 ∗37·43 ∗37·44,a Lean proof does without it,M3.p37_441
+∗37·441,PARTIAL,as in,∗20·13,transitive,transitive,17,∗20·15 ∗37·43 ∗37·44,every Lean proof uses it,
+∗37·441,PARTIAL,as in,∗20·14,transitive,transitive,17,∗20·15 ∗37·43 ∗37·44,every Lean proof uses it,
+∗37·441,PARTIAL,as in,∗20·57,transitive,transitive,17,∗33·13 ∗37·43 ∗37·44,a Lean proof does without it,M3.p37_441
+∗37·441,PARTIAL,as in,∗20·59,transitive,transitive,17,∗33·11 ∗33·13 ∗37·43 ∗37·44,a Lean proof does without it,M3.p37_441
+∗37·441,PARTIAL,as in,∗33·1,transitive,transitive,17,∗33·11 ∗33·13 ∗37·43 ∗37·44,every Lean proof uses it,
+∗37·441,PARTIAL,as in,∗33·11,transitive,transitive,17,∗33·13 ∗37·43 ∗37·44,every Lean proof uses it,
+∗37·441,PARTIAL,as in,∗33·13,transitive,transitive,17,∗37·43 ∗37·44,every Lean proof uses it,
+∗37·441,PARTIAL,as in,∗33·131,transitive,transitive,17,∗37·43 ∗37·44,every Lean proof uses it,
+∗37·441,PARTIAL,as in,∗33·132,transitive,transitive,17,∗33·24 ∗37·43 ∗37·44,every Lean proof uses it,
+∗37·441,PARTIAL,as in,∗35·61,transitive,transitive,17,∗35·64 ∗35·65 ∗37·43 ∗37·44,every Lean proof uses it,
+∗37·441,PARTIAL,as in,∗35·64,transitive,transitive,17,∗35·65 ∗37·43 ∗37·44,a Lean proof does without it,M3.p37_441
+∗37·441,PARTIAL,as in,∗35·65,transitive,transitive,17,∗37·43 ∗37·44,a Lean proof does without it,M3.p37_441
+∗37·441,PARTIAL,as in,∗37·4,transitive,transitive,17,∗37·401 ∗37·43 ∗37·44,every Lean proof uses it,
+∗37·441,PARTIAL,as in,∗37·401,transitive,transitive,17,∗37·43 ∗37·44,a Lean proof does without it,M3.p37_441
+∗37·441,PARTIAL,as in,∗37·43,transitive,transitive,17,∗37·44,a Lean proof does without it,M3.p37_441
+∗37·441,PARTIAL,as in,∗37·44,direct,direct,17,,a Lean proof does without it,M3.p37_441
+∗37·45,EXACT,references,∗14·202,transitive,transitive,17,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_45
+∗37·45,EXACT,references,∗20·13,transitive,transitive,17,∗20·15,every Lean proof uses it,
+∗37·45,EXACT,references,∗20·14,transitive,transitive,17,∗20·15,every Lean proof uses it,
+∗37·45,EXACT,references,∗20·57,transitive,transitive,17,∗33·13,a Lean proof does without it,M3.p37_45
+∗37·45,EXACT,references,∗20·59,transitive,transitive,17,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_45
+∗37·45,EXACT,references,∗33·1,transitive,transitive,17,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·45,EXACT,references,∗33·11,transitive,transitive,17,∗33·13,every Lean proof uses it,
+∗37·45,EXACT,references,∗33·13,transitive,transitive,17,,every Lean proof uses it,
+∗37·45,EXACT,references,∗33·131,transitive,transitive,17,,every Lean proof uses it,
+∗37·45,EXACT,references,∗33·132,transitive,transitive,17,∗33·24 ∗37·43,every Lean proof uses it,
+∗37·45,EXACT,references,∗33·43,transitive,transitive,17,∗33·431,every Lean proof uses it,
+∗37·45,EXACT,references,∗35·61,transitive,transitive,17,∗35·64 ∗35·65 ∗37·43,a Lean proof does without it,M3.p37_45
+∗37·45,EXACT,references,∗35·64,transitive,transitive,17,∗35·65 ∗37·43,every Lean proof uses it,
+∗37·45,EXACT,references,∗35·65,transitive,transitive,17,∗37·43,every Lean proof uses it,
+∗37·45,EXACT,references,∗37·4,transitive,transitive,17,∗37·401 ∗37·43,a Lean proof does without it,M3.p37_45
+∗37·45,EXACT,references,∗37·401,transitive,transitive,17,∗37·43,every Lean proof uses it,
+∗37·45,EXACT,references,∗37·43,direct,direct,17,,every Lean proof uses it,
+∗37·451,EXACT-ANALOGUE,as in,∗14·202,transitive,transitive,17,∗30·3 ∗33·11 ∗33·13 ∗37·45,a Lean proof does without it,M3.p37_451
+∗37·451,EXACT-ANALOGUE,as in,∗20·13,transitive,transitive,17,∗20·15 ∗37·45,every Lean proof uses it,
+∗37·451,EXACT-ANALOGUE,as in,∗20·14,transitive,transitive,17,∗20·15 ∗37·45,every Lean proof uses it,
+∗37·451,EXACT-ANALOGUE,as in,∗20·57,transitive,transitive,17,∗33·13 ∗37·45,a Lean proof does without it,M3.p37_451
+∗37·451,EXACT-ANALOGUE,as in,∗20·59,transitive,transitive,17,∗33·11 ∗33·13 ∗37·45,a Lean proof does without it,M3.p37_451
+∗37·451,EXACT-ANALOGUE,as in,∗33·1,transitive,transitive,17,∗33·11 ∗33·13 ∗37·45,every Lean proof uses it,
+∗37·451,EXACT-ANALOGUE,as in,∗33·11,transitive,transitive,17,∗33·13 ∗37·45,every Lean proof uses it,
+∗37·451,EXACT-ANALOGUE,as in,∗33·13,transitive,transitive,17,∗37·45,every Lean proof uses it,
+∗37·451,EXACT-ANALOGUE,as in,∗33·131,transitive,transitive,17,∗37·45,every Lean proof uses it,
+∗37·451,EXACT-ANALOGUE,as in,∗33·132,transitive,transitive,17,∗33·24 ∗37·43 ∗37·45,every Lean proof uses it,
+∗37·451,EXACT-ANALOGUE,as in,∗33·43,transitive,transitive,17,∗33·431 ∗37·45,every Lean proof uses it,
+∗37·451,EXACT-ANALOGUE,as in,∗35·61,transitive,transitive,17,∗35·64 ∗35·65 ∗37·43 ∗37·45,a Lean proof does without it,M3.p37_451
+∗37·451,EXACT-ANALOGUE,as in,∗35·64,transitive,transitive,17,∗35·65 ∗37·43 ∗37·45,every Lean proof uses it,
+∗37·451,EXACT-ANALOGUE,as in,∗35·65,transitive,transitive,17,∗37·43 ∗37·45,every Lean proof uses it,
+∗37·451,EXACT-ANALOGUE,as in,∗37·4,transitive,transitive,17,∗37·401 ∗37·43 ∗37·45,a Lean proof does without it,M3.p37_451
+∗37·451,EXACT-ANALOGUE,as in,∗37·401,transitive,transitive,17,∗37·43 ∗37·45,every Lean proof uses it,
+∗37·451,EXACT-ANALOGUE,as in,∗37·43,transitive,transitive,17,∗37·45,every Lean proof uses it,
+∗37·46,EXACT,references,∗14·202,transitive,transitive,6,∗30·3 ∗32·111 ∗32·131 ∗32·181,a Lean proof does without it,M3.p37_46
+∗37·46,EXACT,references,∗20·13,transitive,transitive,6,∗20·15 ∗20·31 ∗20·33 ∗32·181,every Lean proof uses it,
+∗37·46,EXACT,references,∗20·14,transitive,transitive,6,∗20·15 ∗20·31 ∗20·33 ∗32·181,every Lean proof uses it,
+∗37·46,EXACT,references,∗20·57,only with the omitted references,transitive,6,,a Lean proof does without it,M3.p37_46
+∗37·46,EXACT,references,∗20·59,transitive,transitive,6,∗32·131 ∗32·181,a Lean proof does without it,M3.p37_46
+∗37·46,EXACT,references,∗32·111,transitive,transitive,6,∗32·131 ∗32·181,a Lean proof does without it,M3.p37_46
+∗37·46,EXACT,references,∗32·181,direct,direct,6,,every Lean proof uses it,
+∗37·461,PARTIAL,references,∗14·202,transitive,transitive,6,∗30·3 ∗32·111 ∗32·131 ∗32·181 ∗37·46,a Lean proof does without it,M3.p37_461
+∗37·461,PARTIAL,references,∗20·13,transitive,transitive,6,∗20·15,every Lean proof uses it,
+∗37·461,PARTIAL,references,∗20·14,transitive,transitive,6,∗20·15,every Lean proof uses it,
+∗37·461,PARTIAL,references,∗20·57,only with the omitted references,transitive,6,,a Lean proof does without it,M3.p37_461
+∗37·461,PARTIAL,references,∗20·59,transitive,transitive,6,∗32·131 ∗32·181 ∗37·46,a Lean proof does without it,M3.p37_461
+∗37·461,PARTIAL,references,∗32·111,transitive,transitive,6,∗32·131 ∗32·181 ∗37·46,a Lean proof does without it,M3.p37_461
+∗37·461,PARTIAL,references,∗32·181,transitive,transitive,6,∗37·46,every Lean proof uses it,
+∗37·462,PARTIAL,references,∗14·202,transitive,transitive,16,∗30·3,a Lean proof does without it,M3.p37_462
+∗37·462,PARTIAL,references,∗20·13,transitive,transitive,16,∗20·15,every Lean proof uses it,
+∗37·462,PARTIAL,references,∗20·14,transitive,transitive,16,,every Lean proof uses it,
+∗37·462,PARTIAL,references,∗20·57,only with the omitted references,transitive,16,,a Lean proof does without it,M3.p37_462
+∗37·462,PARTIAL,references,∗20·59,transitive,transitive,16,∗32·131 ∗32·181 ∗37·46 ∗37·461,a Lean proof does without it,M3.p37_462
+∗37·462,PARTIAL,references,∗21·13,transitive,transitive,16,∗21·15 ∗32·24 ∗32·241,every Lean proof uses it,
+∗37·462,PARTIAL,references,∗21·14,transitive,transitive,16,∗21·15 ∗32·24 ∗32·241,every Lean proof uses it,
+∗37·462,PARTIAL,references,∗21·57,transitive,transitive,16,∗32·23 ∗32·24 ∗32·241,a Lean proof does without it,M3.p37_462
+∗37·462,PARTIAL,references,∗32·111,transitive,transitive,16,∗32·131 ∗32·181 ∗37·46 ∗37·461,a Lean proof does without it,M3.p37_462
+∗37·462,PARTIAL,references,∗32·181,transitive,transitive,16,∗37·46 ∗37·461,every Lean proof uses it,
+∗37·462,PARTIAL,references,∗32·2,transitive,transitive,16,∗32·21 ∗32·23 ∗32·24 ∗32·241,a Lean proof does without it,M3.p37_462
+∗37·462,PARTIAL,references,∗32·201,transitive,transitive,16,∗32·211 ∗32·24 ∗32·241,a Lean proof does without it,M3.p37_462
+∗37·462,PARTIAL,references,∗32·21,transitive,transitive,16,∗32·23 ∗32·24 ∗32·241,a Lean proof does without it,M3.p37_462
+∗37·462,PARTIAL,references,∗32·211,transitive,transitive,16,∗32·24 ∗32·241,a Lean proof does without it,M3.p37_462
+∗37·462,PARTIAL,references,∗32·24,transitive,transitive,16,∗32·241,a Lean proof does without it,M3.p37_462
+∗37·462,PARTIAL,references,∗32·241,direct,direct,16,,every Lean proof uses it,
+∗37·462,PARTIAL,references,∗37·461,direct,direct,16,,every Lean proof uses it,
+∗37·47,EXACT-ANALOGUE,lines,∗14·202,transitive,transitive,18,∗30·3,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗20·13,transitive,transitive,18,∗20·15 ∗37·45,every Lean proof uses it,
+∗37·47,EXACT-ANALOGUE,lines,∗20·14,transitive,transitive,18,∗20·15 ∗37·45,every Lean proof uses it,
+∗37·47,EXACT-ANALOGUE,lines,∗20·57,transitive,transitive,18,∗33·13 ∗37·45,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗20·59,transitive,transitive,18,∗33·11 ∗33·13 ∗37·45,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗33·1,transitive,transitive,18,∗33·11 ∗33·13 ∗37·45,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗33·11,transitive,transitive,18,∗33·13 ∗37·45,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗33·13,transitive,transitive,18,∗37·45,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗33·131,transitive,transitive,18,∗37·45,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗33·132,transitive,transitive,18,∗33·24 ∗37·43 ∗37·45,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗33·43,transitive,transitive,18,∗33·431 ∗37·45,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗35·61,transitive,transitive,18,∗35·64 ∗35·65 ∗37·43 ∗37·45,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗35·64,transitive,transitive,18,∗35·65 ∗37·43 ∗37·45,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗35·65,transitive,transitive,18,∗37·43 ∗37·45,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗37·11,transitive,transitive,18,∗37·111,every Lean proof uses it,
+∗37·47,EXACT-ANALOGUE,lines,∗37·4,transitive,transitive,18,∗37·401 ∗37·43 ∗37·45,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗37·401,transitive,transitive,18,∗37·43 ∗37·45,a Lean proof does without it,M3.p37_47
+∗37·47,EXACT-ANALOGUE,lines,∗37·43,transitive,transitive,18,∗37·45,a Lean proof does without it,M3.p37_47
+∗37·5,EXACT-ANALOGUE,lines,∗14·142,transitive,transitive,9,∗30·41 ∗30·42 ∗37·12,a Lean proof does without it,M3.p37_5
+∗37·5,EXACT-ANALOGUE,lines,∗14·202,transitive,transitive,9,∗37·12,a Lean proof does without it,M3.p37_5
+∗37·5,EXACT-ANALOGUE,lines,∗14·241,transitive,transitive,9,∗30·4 ∗30·41 ∗30·42 ∗37·12,a Lean proof does without it,M3.p37_5
+∗37·5,EXACT-ANALOGUE,lines,∗20·13,only with the omitted references,transitive,9,,every Lean proof uses it,
+∗37·5,EXACT-ANALOGUE,lines,∗20·14,transitive,transitive,9,∗21·14 ∗21·15 ∗21·43,every Lean proof uses it,
+∗37·5,EXACT-ANALOGUE,lines,∗21·13,transitive,transitive,9,∗21·15 ∗21·43,a Lean proof does without it,M3.p37_5
+∗37·5,EXACT-ANALOGUE,lines,∗21·14,transitive,transitive,9,∗21·15 ∗21·43,a Lean proof does without it,M3.p37_5
+∗37·5,EXACT-ANALOGUE,lines,∗30·41,transitive,transitive,9,∗30·42 ∗37·12,a Lean proof does without it,M3.p37_5
+∗37·5,EXACT-ANALOGUE,lines,∗37·11,transitive,transitive,9,∗37·12,every Lean proof uses it,
+∗37·5,EXACT-ANALOGUE,lines,∗37·12,direct,direct,9,,every Lean proof uses it,
+∗37·501,EXACT,lines,∗14·202,transitive,transitive,9,∗30·3 ∗33·11 ∗33·13 ∗33·131,a Lean proof does without it,M3.p37_501
+∗37·501,EXACT,lines,∗20·13,transitive,transitive,9,∗20·15,every Lean proof uses it,
+∗37·501,EXACT,lines,∗20·14,transitive,transitive,9,∗20·15,every Lean proof uses it,
+∗37·501,EXACT,lines,∗20·57,transitive,transitive,9,∗33·13 ∗33·131,a Lean proof does without it,M3.p37_501
+∗37·501,EXACT,lines,∗20·59,transitive,transitive,9,∗33·11 ∗33·13 ∗33·131,a Lean proof does without it,M3.p37_501
+∗37·501,EXACT,lines,∗33·1,transitive,transitive,9,∗33·11 ∗33·13 ∗33·131,every Lean proof uses it,
+∗37·501,EXACT,lines,∗33·11,transitive,transitive,9,∗33·13 ∗33·131,every Lean proof uses it,
+∗37·501,EXACT,lines,∗33·13,transitive,transitive,9,∗33·131,every Lean proof uses it,
+∗37·501,EXACT,lines,∗33·131,direct,direct,9,,every Lean proof uses it,
+∗37·502,EXACT-ANALOGUE,as in,∗14·202,transitive,transitive,9,∗30·3 ∗33·11 ∗33·13 ∗33·131 ∗37·501,a Lean proof does without it,M3.p37_502
+∗37·502,EXACT-ANALOGUE,as in,∗20·13,transitive,transitive,9,∗20·15 ∗37·501,every Lean proof uses it,
+∗37·502,EXACT-ANALOGUE,as in,∗20·14,transitive,transitive,9,∗20·15 ∗37·501,every Lean proof uses it,
+∗37·502,EXACT-ANALOGUE,as in,∗20·57,transitive,transitive,9,∗33·13 ∗33·131 ∗37·501,a Lean proof does without it,M3.p37_502
+∗37·502,EXACT-ANALOGUE,as in,∗20·59,transitive,transitive,9,∗33·11 ∗33·13 ∗33·131 ∗37·501,a Lean proof does without it,M3.p37_502
+∗37·502,EXACT-ANALOGUE,as in,∗33·1,transitive,transitive,9,∗33·11 ∗33·13 ∗33·131 ∗37·501,every Lean proof uses it,
+∗37·502,EXACT-ANALOGUE,as in,∗33·11,transitive,transitive,9,∗33·13 ∗33·131 ∗37·501,every Lean proof uses it,
+∗37·502,EXACT-ANALOGUE,as in,∗33·13,transitive,transitive,9,∗33·131 ∗37·501,every Lean proof uses it,
+∗37·502,EXACT-ANALOGUE,as in,∗33·131,transitive,transitive,9,∗37·501,every Lean proof uses it,
+∗37·51,PARTIAL,lines,∗14·202,transitive,transitive,11,∗30·3 ∗33·11 ∗33·13,a Lean proof does without it,M3.p37_51
+∗37·51,PARTIAL,lines,∗20·13,transitive,transitive,11,∗20·15,every Lean proof uses it,
+∗37·51,PARTIAL,lines,∗20·14,transitive,transitive,11,∗20·15,every Lean proof uses it,
+∗37·51,PARTIAL,lines,∗20·57,transitive,transitive,11,∗33·13,a Lean proof does without it,M3.p37_51
+∗37·51,PARTIAL,lines,∗20·59,transitive,transitive,11,∗33·11 ∗33·13,a Lean proof does without it,M3.p37_51
+∗37·51,PARTIAL,lines,∗33·1,transitive,transitive,11,∗33·11 ∗33·13,every Lean proof uses it,
+∗37·51,PARTIAL,lines,∗33·11,transitive,transitive,11,∗33·13,every Lean proof uses it,
+∗37·51,PARTIAL,lines,∗33·13,transitive,transitive,11,,every Lean proof uses it,
+∗37·51,PARTIAL,lines,∗33·131,transitive,transitive,11,,every Lean proof uses it,
+∗37·51,PARTIAL,lines,∗33·2,transitive,transitive,11,∗37·16,every Lean proof uses it,
+∗37·51,PARTIAL,lines,∗37·16,direct,direct,11,,every Lean proof uses it,
+∗37·52,PARTIAL,as in,∗14·202,transitive,transitive,12,∗30·3 ∗33·11 ∗33·13 ∗37·51,a Lean proof does without it,M3.p37_52
+∗37·52,PARTIAL,as in,∗20·13,transitive,transitive,12,∗20·15 ∗37·51,every Lean proof uses it,
+∗37·52,PARTIAL,as in,∗20·14,transitive,transitive,12,∗20·15 ∗37·51,every Lean proof uses it,
+∗37·52,PARTIAL,as in,∗20·57,transitive,transitive,12,∗33·13 ∗37·51,a Lean proof does without it,M3.p37_52
+∗37·52,PARTIAL,as in,∗20·59,transitive,transitive,12,∗33·11 ∗33·13 ∗37·51,a Lean proof does without it,M3.p37_52
+∗37·52,PARTIAL,as in,∗33·1,transitive,transitive,12,∗33·11 ∗33·13 ∗37·51,every Lean proof uses it,
+∗37·52,PARTIAL,as in,∗33·11,transitive,transitive,12,∗33·13 ∗37·51,every Lean proof uses it,
+∗37·52,PARTIAL,as in,∗33·13,transitive,transitive,12,∗37·51,every Lean proof uses it,
+∗37·52,PARTIAL,as in,∗33·131,transitive,transitive,12,∗37·51,every Lean proof uses it,
+∗37·52,PARTIAL,as in,∗33·2,transitive,transitive,12,∗37·16 ∗37·51,a Lean proof does without it,M3.p37_52
+∗37·52,PARTIAL,as in,∗37·16,transitive,transitive,12,∗37·51,a Lean proof does without it,M3.p37_52
+∗37·52,PARTIAL,as in,∗37·51,direct,direct,12,,a Lean proof does without it,M3.p37_52
+∗37·6,EXACT,lines,∗14·202,transitive,transitive,4,∗14·241 ∗30·4,a Lean proof does without it,M3.p37_6
+∗37·6,EXACT,lines,∗14·241,transitive,transitive,4,∗30·4,a Lean proof does without it,M3.p37_6
+∗37·6,EXACT,lines,∗20·13,transitive,transitive,4,∗20·15 ∗20·31 ∗20·33,every Lean proof uses it,
+∗37·6,EXACT,lines,∗20·14,transitive,transitive,4,∗20·15 ∗20·31 ∗20·33,every Lean proof uses it,
+∗37·601,EXACT,lines,∗14·202,transitive,transitive,4,∗14·241 ∗30·4 ∗37·6,a Lean proof does without it,M3.p37_601
+∗37·601,EXACT,lines,∗14·241,transitive,transitive,4,∗30·4 ∗37·6,a Lean proof does without it,M3.p37_601
+∗37·601,EXACT,lines,∗20·13,transitive,transitive,4,∗20·15,every Lean proof uses it,
+∗37·601,EXACT,lines,∗20·14,transitive,transitive,4,∗20·15,every Lean proof uses it,
+∗37·61,EXACT,lines,∗14·202,transitive,transitive,1,∗14·242 ∗14·26 ∗30·33,a Lean proof does without it,M3.p37_61
+∗37·62,EXACT,lines,∗14·202,transitive,transitive,1,∗14·242 ∗14·26 ∗30·33,a Lean proof does without it,M3.p37_62
+∗37·63,EXACT,lines,∗14·202,transitive,transitive,1,∗14·242 ∗14·26 ∗30·33,a Lean proof does without it,M3.p37_63
+∗37·64,EXACT,lines,∗14·202,transitive,transitive,1,∗14·242 ∗14·26 ∗30·33,a Lean proof does without it,M3.p37_64
+∗37·65,EXACT,lines,∗20·13,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·65,EXACT,lines,∗20·14,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·66,PARTIAL,lines,∗20·13,only with the omitted references,transitive,1,,every Lean proof uses it,
+∗37·66,PARTIAL,lines,∗20·14,only with the omitted references,transitive,1,,every Lean proof uses it,
+∗37·66,PARTIAL,lines,∗22·43,direct,direct,1,,a Lean proof does without it,M3.p37_66
+∗37·67,PARTIAL,lines,∗14·111,transitive,transitive,9,∗14·145 ∗34·41,a Lean proof does without it,M3.p37_67
+∗37·67,PARTIAL,lines,∗14·145,transitive,transitive,9,∗34·41,a Lean proof does without it,M3.p37_67
+∗37·67,PARTIAL,lines,∗14·202,transitive,transitive,9,,a Lean proof does without it,M3.p37_67
+∗37·67,PARTIAL,lines,∗14·241,transitive,transitive,9,∗30·4 ∗37·6,a Lean proof does without it,M3.p37_67
+∗37·67,PARTIAL,lines,∗20·13,transitive,transitive,9,∗20·15 ∗20·31 ∗20·33 ∗37·6,every Lean proof uses it,
+∗37·67,PARTIAL,lines,∗20·14,transitive,transitive,9,∗20·15 ∗20·31 ∗20·33 ∗37·6,every Lean proof uses it,
+∗37·67,PARTIAL,lines,∗30·501,transitive,transitive,9,∗30·51 ∗34·41,a Lean proof does without it,M3.p37_67
+∗37·67,PARTIAL,lines,∗30·51,transitive,transitive,9,∗34·41,a Lean proof does without it,M3.p37_67
+∗37·67,PARTIAL,lines,∗30·52,transitive,transitive,9,∗34·41,a Lean proof does without it,M3.p37_67
+∗37·68,PARTIAL,lines,∗14·111,transitive,transitive,10,,a Lean proof does without it,M3.p37_68
+∗37·68,PARTIAL,lines,∗14·144,direct,direct,10,,a Lean proof does without it,M3.p37_68
+∗37·68,PARTIAL,lines,∗14·145,transitive,transitive,10,∗34·41,a Lean proof does without it,M3.p37_68
+∗37·68,PARTIAL,lines,∗14·202,transitive,transitive,10,,a Lean proof does without it,M3.p37_68
+∗37·68,PARTIAL,lines,∗14·241,transitive,transitive,10,∗30·4 ∗37·6,a Lean proof does without it,M3.p37_68
+∗37·68,PARTIAL,lines,∗20·13,transitive,transitive,10,∗20·15 ∗20·31 ∗20·33 ∗37·6,every Lean proof uses it,
+∗37·68,PARTIAL,lines,∗20·14,transitive,transitive,10,∗20·15 ∗20·31 ∗20·33 ∗37·6,every Lean proof uses it,
+∗37·68,PARTIAL,lines,∗30·501,transitive,transitive,10,∗30·51 ∗34·41,a Lean proof does without it,M3.p37_68
+∗37·68,PARTIAL,lines,∗30·51,transitive,transitive,10,∗34·41,a Lean proof does without it,M3.p37_68
+∗37·68,PARTIAL,lines,∗30·52,transitive,transitive,10,∗34·41,a Lean proof does without it,M3.p37_68
+∗37·69,PARTIAL,lines,∗14·142,direct,direct,3,,a Lean proof does without it,M3.p37_69
+∗37·69,PARTIAL,lines,∗14·202,transitive,transitive,3,∗14·241 ∗30·4,a Lean proof does without it,M3.p37_69
+∗37·69,PARTIAL,lines,∗14·241,transitive,transitive,3,∗30·4,a Lean proof does without it,M3.p37_69
+∗37·69,PARTIAL,lines,∗20·13,only with the omitted references,transitive,3,,every Lean proof uses it,
+∗37·69,PARTIAL,lines,∗20·14,only with the omitted references,transitive,3,,every Lean proof uses it,
+∗37·7,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,5,,a Lean proof does without it,M3.p37_7
+∗37·7,EXACT-ANALOGUE,references,∗14·241,transitive,transitive,5,∗30·4 ∗37·6,a Lean proof does without it,M3.p37_7
+∗37·7,EXACT-ANALOGUE,references,∗20·13,transitive,transitive,5,∗20·15 ∗20·31 ∗20·33 ∗37·6,every Lean proof uses it,
+∗37·7,EXACT-ANALOGUE,references,∗20·14,transitive,transitive,5,∗20·15 ∗20·31 ∗20·33 ∗37·6,every Lean proof uses it,
+∗37·7,EXACT-ANALOGUE,references,∗32·11,transitive,transitive,5,∗32·12,a Lean proof does without it,M3.p37_7
+∗37·701,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,5,,a Lean proof does without it,M3.p37_701
+∗37·701,EXACT-ANALOGUE,references,∗14·241,transitive,transitive,5,∗30·4 ∗37·6,a Lean proof does without it,M3.p37_701
+∗37·701,EXACT-ANALOGUE,references,∗20·13,transitive,transitive,5,∗20·15 ∗20·31 ∗20·33 ∗37·6,every Lean proof uses it,
+∗37·701,EXACT-ANALOGUE,references,∗20·14,transitive,transitive,5,∗20·15 ∗20·31 ∗20·33 ∗37·6,every Lean proof uses it,
+∗37·701,EXACT-ANALOGUE,references,∗32·111,transitive,transitive,5,∗32·121,a Lean proof does without it,M3.p37_701
+∗37·702,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,2,,a Lean proof does without it,M3.p37_702
+∗37·702,EXACT-ANALOGUE,references,∗32·11,transitive,transitive,2,∗32·12,a Lean proof does without it,M3.p37_702
+∗37·703,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,2,,a Lean proof does without it,M3.p37_703
+∗37·703,EXACT-ANALOGUE,references,∗32·111,transitive,transitive,2,∗32·121,a Lean proof does without it,M3.p37_703
+∗37·704,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,2,,a Lean proof does without it,M3.p37_704
+∗37·704,EXACT-ANALOGUE,references,∗32·11,transitive,transitive,2,∗32·12,a Lean proof does without it,M3.p37_704
+∗37·705,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,2,,a Lean proof does without it,M3.p37_705
+∗37·705,EXACT-ANALOGUE,references,∗32·111,transitive,transitive,2,∗32·121,a Lean proof does without it,M3.p37_705
+∗37·706,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,2,,a Lean proof does without it,M3.p37_706
+∗37·706,EXACT-ANALOGUE,references,∗32·11,transitive,transitive,2,∗32·12,a Lean proof does without it,M3.p37_706
+∗37·707,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,2,,a Lean proof does without it,M3.p37_707
+∗37·707,EXACT-ANALOGUE,references,∗32·111,transitive,transitive,2,∗32·121,a Lean proof does without it,M3.p37_707
+∗37·708,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,2,,a Lean proof does without it,M3.p37_708
+∗37·708,EXACT-ANALOGUE,references,∗32·11,transitive,transitive,2,∗32·12,a Lean proof does without it,M3.p37_708
+∗37·709,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,2,,a Lean proof does without it,M3.p37_709
+∗37·709,EXACT-ANALOGUE,references,∗32·111,transitive,transitive,2,∗32·121,a Lean proof does without it,M3.p37_709
+∗37·71,PARTIAL,references,∗14·202,transitive,transitive,2,∗30·3 ∗32·11 ∗32·12,a Lean proof does without it,M3.p37_71
+∗37·71,PARTIAL,references,∗20·13,only with the omitted references,transitive,2,,every Lean proof uses it,
+∗37·71,PARTIAL,references,∗20·14,only with the omitted references,transitive,2,,every Lean proof uses it,
+∗37·71,PARTIAL,references,∗32·11,transitive,transitive,2,∗32·12,a Lean proof does without it,M3.p37_71
+∗37·711,PARTIAL,references,∗14·202,transitive,transitive,2,∗30·3 ∗32·111 ∗32·121,a Lean proof does without it,M3.p37_711
+∗37·711,PARTIAL,references,∗20·13,only with the omitted references,transitive,2,,every Lean proof uses it,
+∗37·711,PARTIAL,references,∗20·14,only with the omitted references,transitive,2,,every Lean proof uses it,
+∗37·711,PARTIAL,references,∗32·111,transitive,transitive,2,∗32·121,a Lean proof does without it,M3.p37_711
+∗37·712,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,4,∗30·3 ∗32·11 ∗32·12,a Lean proof does without it,M3.p37_712
+∗37·712,EXACT-ANALOGUE,references,∗20·13,only with the omitted references,transitive,4,,every Lean proof uses it,
+∗37·712,EXACT-ANALOGUE,references,∗20·14,only with the omitted references,transitive,4,,every Lean proof uses it,
+∗37·712,EXACT-ANALOGUE,references,∗22·43,transitive,transitive,4,∗37·66,a Lean proof does without it,M3.p37_712
+∗37·712,EXACT-ANALOGUE,references,∗32·11,transitive,transitive,4,∗32·12,a Lean proof does without it,M3.p37_712
+∗37·712,EXACT-ANALOGUE,references,∗37·66,direct,direct,4,,every Lean proof uses it,
+∗37·713,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,4,∗30·3 ∗32·111 ∗32·121,a Lean proof does without it,M3.p37_713
+∗37·713,EXACT-ANALOGUE,references,∗20·13,only with the omitted references,transitive,4,,every Lean proof uses it,
+∗37·713,EXACT-ANALOGUE,references,∗20·14,only with the omitted references,transitive,4,,every Lean proof uses it,
+∗37·713,EXACT-ANALOGUE,references,∗22·43,transitive,transitive,4,∗37·66,a Lean proof does without it,M3.p37_713
+∗37·713,EXACT-ANALOGUE,references,∗32·111,transitive,transitive,4,∗32·121,a Lean proof does without it,M3.p37_713
+∗37·713,EXACT-ANALOGUE,references,∗37·66,direct,direct,4,,every Lean proof uses it,
+∗37·72,PARTIAL,lines,∗14·111,transitive,transitive,26,∗37·68,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗14·144,transitive,transitive,26,∗37·68,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗14·145,transitive,transitive,26,∗34·41 ∗37·68,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗14·202,transitive,transitive,26,,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗14·241,transitive,transitive,26,∗30·4 ∗37·6 ∗37·68,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗20·13,transitive,transitive,26,∗20·15,every Lean proof uses it,
+∗37·72,PARTIAL,lines,∗20·14,transitive,transitive,26,,every Lean proof uses it,
+∗37·72,PARTIAL,lines,∗20·25,transitive,transitive,26,∗32·14 ∗32·16 ∗37·302,every Lean proof uses it,
+∗37·72,PARTIAL,lines,∗20·57,only with the omitted references,transitive,26,,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗20·59,transitive,transitive,26,∗32·13 ∗37·3 ∗37·302,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗21·13,transitive,transitive,26,∗21·15 ∗37·302,every Lean proof uses it,
+∗37·72,PARTIAL,lines,∗21·14,transitive,transitive,26,∗21·15 ∗37·302,every Lean proof uses it,
+∗37·72,PARTIAL,lines,∗21·57,transitive,transitive,26,∗37·302,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗30·501,transitive,transitive,26,∗30·51 ∗34·41 ∗37·68,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗30·51,transitive,transitive,26,∗34·41 ∗37·68,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗30·52,transitive,transitive,26,∗34·41 ∗37·68,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗32·11,transitive,transitive,26,∗32·13 ∗37·3 ∗37·302,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗32·18,transitive,transitive,26,∗37·3 ∗37·302,every Lean proof uses it,
+∗37·72,PARTIAL,lines,∗32·2,transitive,transitive,26,∗32·21 ∗32·23 ∗37·302,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗32·201,transitive,transitive,26,∗32·211 ∗32·231 ∗37·302,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗32·21,transitive,transitive,26,∗32·23 ∗37·302,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗32·211,transitive,transitive,26,∗32·231 ∗37·302,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗37·11,direct,direct,26,,a Lean proof does without it,M3.p37_72
+∗37·72,PARTIAL,lines,∗37·3,transitive,transitive,26,∗37·302,every Lean proof uses it,
+∗37·72,PARTIAL,lines,∗37·301,transitive,transitive,26,∗37·302,every Lean proof uses it,
+∗37·72,PARTIAL,lines,∗37·302,direct,direct,26,,every Lean proof uses it,
+∗37·72,PARTIAL,lines,∗37·68,direct,direct,26,,a Lean proof does without it,M3.p37_72
+∗37·721,PARTIAL,as in,∗14·111,transitive,transitive,27,∗37·68 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗14·144,transitive,transitive,27,∗37·68 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗14·145,transitive,transitive,27,∗34·41 ∗37·68 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗14·202,transitive,transitive,27,∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗14·241,transitive,transitive,27,∗30·4 ∗37·6 ∗37·68 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗20·13,transitive,transitive,27,∗20·15 ∗37·72,every Lean proof uses it,
+∗37·721,PARTIAL,as in,∗20·14,transitive,transitive,27,∗37·72,every Lean proof uses it,
+∗37·721,PARTIAL,as in,∗20·25,transitive,transitive,27,∗32·14 ∗32·16 ∗37·302 ∗37·72,every Lean proof uses it,
+∗37·721,PARTIAL,as in,∗20·57,only with the omitted references,transitive,27,,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗20·59,transitive,transitive,27,∗32·13 ∗37·3 ∗37·302 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗21·13,transitive,transitive,27,∗21·15 ∗37·302 ∗37·72,every Lean proof uses it,
+∗37·721,PARTIAL,as in,∗21·14,transitive,transitive,27,∗21·15 ∗37·302 ∗37·72,every Lean proof uses it,
+∗37·721,PARTIAL,as in,∗21·57,transitive,transitive,27,∗37·302 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗30·501,transitive,transitive,27,∗30·51 ∗34·41 ∗37·68 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗30·51,transitive,transitive,27,∗34·41 ∗37·68 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗30·52,transitive,transitive,27,∗34·41 ∗37·68 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗32·11,transitive,transitive,27,∗32·13 ∗37·3 ∗37·302 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗32·18,transitive,transitive,27,∗37·3 ∗37·302 ∗37·72,every Lean proof uses it,
+∗37·721,PARTIAL,as in,∗32·2,transitive,transitive,27,∗32·21 ∗32·23 ∗37·302 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗32·201,transitive,transitive,27,∗32·211 ∗32·231 ∗37·302 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗32·21,transitive,transitive,27,∗32·23 ∗37·302 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗32·211,transitive,transitive,27,∗32·231 ∗37·302 ∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗37·11,transitive,transitive,27,∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗37·3,transitive,transitive,27,∗37·302 ∗37·72,every Lean proof uses it,
+∗37·721,PARTIAL,as in,∗37·301,transitive,transitive,27,∗37·302 ∗37·72,every Lean proof uses it,
+∗37·721,PARTIAL,as in,∗37·302,transitive,transitive,27,∗37·72,every Lean proof uses it,
+∗37·721,PARTIAL,as in,∗37·68,transitive,transitive,27,∗37·72,a Lean proof does without it,M3.p37_721
+∗37·721,PARTIAL,as in,∗37·72,direct,direct,27,,a Lean proof does without it,M3.p37_721
+∗37·73,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,19,∗30·3,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗20·13,transitive,transitive,19,∗20·15 ∗37·45,every Lean proof uses it,
+∗37·73,EXACT-ANALOGUE,references,∗20·14,transitive,transitive,19,∗20·15 ∗37·45,every Lean proof uses it,
+∗37·73,EXACT-ANALOGUE,references,∗20·57,transitive,transitive,19,∗33·13 ∗37·45,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗20·59,transitive,transitive,19,∗33·11 ∗33·13 ∗37·45,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗32·11,transitive,transitive,19,∗32·12,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗32·111,transitive,transitive,19,∗32·121,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗33·1,transitive,transitive,19,∗33·11 ∗33·13 ∗37·45,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗33·11,transitive,transitive,19,∗33·13 ∗37·45,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗33·13,transitive,transitive,19,∗37·45,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗33·131,transitive,transitive,19,∗37·45,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗33·132,transitive,transitive,19,∗33·24 ∗37·43 ∗37·45,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗33·43,transitive,transitive,19,∗33·431 ∗37·45,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗35·61,transitive,transitive,19,∗35·64 ∗35·65 ∗37·43 ∗37·45,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗35·64,transitive,transitive,19,∗35·65 ∗37·43 ∗37·45,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗35·65,transitive,transitive,19,∗37·43 ∗37·45,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗37·4,transitive,transitive,19,∗37·401 ∗37·43 ∗37·45,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗37·401,transitive,transitive,19,∗37·43 ∗37·45,a Lean proof does without it,M3.p37_73
+∗37·73,EXACT-ANALOGUE,references,∗37·43,transitive,transitive,19,∗37·45,a Lean proof does without it,M3.p37_73
+∗37·731,PARTIAL,references,∗14·202,transitive,transitive,19,∗30·3 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗20·13,transitive,transitive,19,∗20·15 ∗37·45 ∗37·73,every Lean proof uses it,
+∗37·731,PARTIAL,references,∗20·14,transitive,transitive,19,∗20·15 ∗37·45 ∗37·73,every Lean proof uses it,
+∗37·731,PARTIAL,references,∗20·57,transitive,transitive,19,∗33·13 ∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗20·59,transitive,transitive,19,∗33·11 ∗33·13 ∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗32·11,transitive,transitive,19,∗32·12 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗32·111,transitive,transitive,19,∗32·121 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗33·1,transitive,transitive,19,∗33·11 ∗33·13 ∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗33·11,transitive,transitive,19,∗33·13 ∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗33·13,transitive,transitive,19,∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗33·131,transitive,transitive,19,∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗33·132,transitive,transitive,19,∗33·24 ∗37·43 ∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗33·43,transitive,transitive,19,∗33·431 ∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗35·61,transitive,transitive,19,∗35·64 ∗35·65 ∗37·43 ∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗35·64,transitive,transitive,19,∗35·65 ∗37·43 ∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗35·65,transitive,transitive,19,∗37·43 ∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗37·4,transitive,transitive,19,∗37·401 ∗37·43 ∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗37·401,transitive,transitive,19,∗37·43 ∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·731,PARTIAL,references,∗37·43,transitive,transitive,19,∗37·45 ∗37·73,a Lean proof does without it,M3.p37_731
+∗37·74,PARTIAL,lines,∗14·202,transitive,transitive,11,,a Lean proof does without it,M3.p37_74
+∗37·74,PARTIAL,lines,∗20·13,transitive,transitive,11,∗20·15 ∗33·3 ∗33·31,every Lean proof uses it,
+∗37·74,PARTIAL,lines,∗20·14,transitive,transitive,11,∗20·15 ∗33·3 ∗33·31,every Lean proof uses it,
+∗37·74,PARTIAL,lines,∗20·57,transitive,transitive,11,∗33·13 ∗33·3 ∗33·31,a Lean proof does without it,M3.p37_74
+∗37·74,PARTIAL,lines,∗20·59,transitive,transitive,11,∗33·3 ∗33·31,a Lean proof does without it,M3.p37_74
+∗37·74,PARTIAL,lines,∗32·11,transitive,transitive,11,∗32·12 ∗37·706,a Lean proof does without it,M3.p37_74
+∗37·74,PARTIAL,lines,∗32·111,transitive,transitive,11,∗32·131 ∗32·181 ∗33·3 ∗33·31,a Lean proof does without it,M3.p37_74
+∗37·74,PARTIAL,lines,∗32·181,transitive,transitive,11,∗33·3 ∗33·31,a Lean proof does without it,M3.p37_74
+∗37·74,PARTIAL,lines,∗33·1,transitive,transitive,11,∗33·11 ∗33·13 ∗33·3 ∗33·31,every Lean proof uses it,
+∗37·74,PARTIAL,lines,∗33·11,transitive,transitive,11,∗33·13 ∗33·3 ∗33·31,every Lean proof uses it,
+∗37·74,PARTIAL,lines,∗33·13,transitive,transitive,11,∗33·3 ∗33·31,every Lean proof uses it,
+∗37·75,PARTIAL,as in,∗14·202,transitive,transitive,12,∗37·74,a Lean proof does without it,M3.p37_75
+∗37·75,PARTIAL,as in,∗20·13,transitive,transitive,12,∗20·15 ∗33·3 ∗33·31 ∗37·74,every Lean proof uses it,
+∗37·75,PARTIAL,as in,∗20·14,transitive,transitive,12,∗20·15 ∗33·3 ∗33·31 ∗37·74,every Lean proof uses it,
+∗37·75,PARTIAL,as in,∗20·57,transitive,transitive,12,∗33·13 ∗33·3 ∗33·31 ∗37·74,a Lean proof does without it,M3.p37_75
+∗37·75,PARTIAL,as in,∗20·59,transitive,transitive,12,∗33·3 ∗33·31 ∗37·74,a Lean proof does without it,M3.p37_75
+∗37·75,PARTIAL,as in,∗32·11,transitive,transitive,12,∗32·12 ∗37·706 ∗37·74,a Lean proof does without it,M3.p37_75
+∗37·75,PARTIAL,as in,∗32·111,transitive,transitive,12,∗32·131 ∗32·181 ∗33·3 ∗33·31 ∗37·74,a Lean proof does without it,M3.p37_75
+∗37·75,PARTIAL,as in,∗32·181,transitive,transitive,12,∗33·3 ∗33·31 ∗37·74,a Lean proof does without it,M3.p37_75
+∗37·75,PARTIAL,as in,∗33·1,transitive,transitive,12,∗33·11 ∗33·13 ∗33·3 ∗33·31 ∗37·74,every Lean proof uses it,
+∗37·75,PARTIAL,as in,∗33·11,transitive,transitive,12,∗33·13 ∗33·3 ∗33·31 ∗37·74,every Lean proof uses it,
+∗37·75,PARTIAL,as in,∗33·13,transitive,transitive,12,∗33·3 ∗33·31 ∗37·74,every Lean proof uses it,
+∗37·75,PARTIAL,as in,∗37·74,direct,direct,12,,a Lean proof does without it,M3.p37_75
+∗37·76,PARTIAL,lines,∗14·202,transitive,transitive,7,,a Lean proof does without it,M3.p37_76
+∗37·76,PARTIAL,lines,∗14·241,transitive,transitive,7,∗30·4 ∗37·6 ∗37·7,a Lean proof does without it,M3.p37_76
+∗37·76,PARTIAL,lines,∗20·13,transitive,transitive,7,∗20·15 ∗20·31 ∗20·33 ∗37·6 ∗37·7,every Lean proof uses it,
+∗37·76,PARTIAL,lines,∗20·14,transitive,transitive,7,∗20·15 ∗20·31 ∗20·33 ∗37·6 ∗37·7,every Lean proof uses it,
+∗37·76,PARTIAL,lines,∗20·4,direct,direct,7,,every Lean proof uses it,
+∗37·76,PARTIAL,lines,∗20·59,transitive,transitive,7,∗32·13,a Lean proof does without it,M3.p37_76
+∗37·76,PARTIAL,lines,∗32·11,transitive,transitive,7,,a Lean proof does without it,M3.p37_76
+∗37·761,PARTIAL,as in,∗14·202,transitive,transitive,8,∗37·76,a Lean proof does without it,M3.p37_761
+∗37·761,PARTIAL,as in,∗14·241,transitive,transitive,8,∗30·4 ∗37·6 ∗37·7 ∗37·76,a Lean proof does without it,M3.p37_761
+∗37·761,PARTIAL,as in,∗20·13,transitive,transitive,8,∗20·15 ∗20·31 ∗20·33 ∗37·6 ∗37·7 ∗37·76,every Lean proof uses it,
+∗37·761,PARTIAL,as in,∗20·14,transitive,transitive,8,∗20·15 ∗20·31 ∗20·33 ∗37·6 ∗37·7 ∗37·76,every Lean proof uses it,
+∗37·761,PARTIAL,as in,∗20·4,transitive,transitive,8,∗37·76,every Lean proof uses it,
+∗37·761,PARTIAL,as in,∗20·59,transitive,transitive,8,∗32·13 ∗37·76,a Lean proof does without it,M3.p37_761
+∗37·761,PARTIAL,as in,∗32·11,transitive,transitive,8,∗37·76,a Lean proof does without it,M3.p37_761
+∗37·761,PARTIAL,as in,∗37·76,direct,direct,8,,a Lean proof does without it,M3.p37_761
+∗37·77,PARTIAL,references,∗14·202,transitive,transitive,12,∗37·74,a Lean proof does without it,M3.p37_77
+∗37·77,PARTIAL,references,∗20·13,transitive,transitive,12,∗20·15 ∗33·3 ∗33·31 ∗37·74,every Lean proof uses it,
+∗37·77,PARTIAL,references,∗20·14,transitive,transitive,12,∗20·15 ∗33·3 ∗33·31 ∗37·74,every Lean proof uses it,
+∗37·77,PARTIAL,references,∗20·57,transitive,transitive,12,∗33·13 ∗33·3 ∗33·31 ∗37·74,a Lean proof does without it,M3.p37_77
+∗37·77,PARTIAL,references,∗20·59,transitive,transitive,12,∗33·3 ∗33·31 ∗37·74,a Lean proof does without it,M3.p37_77
+∗37·77,PARTIAL,references,∗32·11,transitive,transitive,12,∗32·12 ∗37·706 ∗37·74,a Lean proof does without it,M3.p37_77
+∗37·77,PARTIAL,references,∗32·111,transitive,transitive,12,∗32·131 ∗32·181 ∗33·3 ∗33·31 ∗37·74,a Lean proof does without it,M3.p37_77
+∗37·77,PARTIAL,references,∗32·181,transitive,transitive,12,∗33·3 ∗33·31 ∗37·74,a Lean proof does without it,M3.p37_77
+∗37·77,PARTIAL,references,∗33·1,transitive,transitive,12,∗33·11 ∗33·13 ∗33·3 ∗33·31 ∗37·74,every Lean proof uses it,
+∗37·77,PARTIAL,references,∗33·11,transitive,transitive,12,∗33·13 ∗33·3 ∗33·31 ∗37·74,every Lean proof uses it,
+∗37·77,PARTIAL,references,∗33·13,transitive,transitive,12,∗33·3 ∗33·31 ∗37·74,every Lean proof uses it,
+∗37·77,PARTIAL,references,∗37·74,direct,direct,12,,every Lean proof uses it,
+∗37·771,PARTIAL,as in,∗14·202,transitive,transitive,13,∗37·74 ∗37·77,a Lean proof does without it,M3.p37_771
+∗37·771,PARTIAL,as in,∗20·13,transitive,transitive,13,∗20·15 ∗33·3 ∗33·31 ∗37·74 ∗37·77,every Lean proof uses it,
+∗37·771,PARTIAL,as in,∗20·14,transitive,transitive,13,∗20·15 ∗33·3 ∗33·31 ∗37·74 ∗37·77,every Lean proof uses it,
+∗37·771,PARTIAL,as in,∗20·57,transitive,transitive,13,∗33·13 ∗33·3 ∗33·31 ∗37·74 ∗37·77,a Lean proof does without it,M3.p37_771
+∗37·771,PARTIAL,as in,∗20·59,transitive,transitive,13,∗33·3 ∗33·31 ∗37·74 ∗37·77,a Lean proof does without it,M3.p37_771
+∗37·771,PARTIAL,as in,∗32·11,transitive,transitive,13,∗32·12 ∗37·706 ∗37·74 ∗37·77,a Lean proof does without it,M3.p37_771
+∗37·771,PARTIAL,as in,∗32·111,transitive,transitive,13,∗32·131 ∗32·181 ∗33·3 ∗33·31 ∗37·74 ∗37·77,a Lean proof does without it,M3.p37_771
+∗37·771,PARTIAL,as in,∗32·181,transitive,transitive,13,∗33·3 ∗33·31 ∗37·74 ∗37·77,a Lean proof does without it,M3.p37_771
+∗37·771,PARTIAL,as in,∗33·1,transitive,transitive,13,∗33·11 ∗33·13 ∗33·3 ∗33·31 ∗37·74 ∗37·77,every Lean proof uses it,
+∗37·771,PARTIAL,as in,∗33·11,transitive,transitive,13,∗33·13 ∗33·3 ∗33·31 ∗37·74 ∗37·77,every Lean proof uses it,
+∗37·771,PARTIAL,as in,∗33·13,transitive,transitive,13,∗33·3 ∗33·31 ∗37·74 ∗37·77,every Lean proof uses it,
+∗37·771,PARTIAL,as in,∗37·74,transitive,transitive,13,∗37·77,a Lean proof does without it,M3.p37_771
+∗37·771,PARTIAL,as in,∗37·77,direct,direct,13,,a Lean proof does without it,M3.p37_771
+∗37·772,EXACT,references,∗14·202,transitive,transitive,13,∗37·74 ∗37·77,a Lean proof does without it,M3.p37_772
+∗37·772,EXACT,references,∗20·13,transitive,transitive,13,∗20·15,every Lean proof uses it,
+∗37·772,EXACT,references,∗20·14,transitive,transitive,13,∗20·15,every Lean proof uses it,
+∗37·772,EXACT,references,∗20·57,transitive,transitive,13,∗33·13 ∗33·3 ∗33·31 ∗37·74 ∗37·77,a Lean proof does without it,M3.p37_772
+∗37·772,EXACT,references,∗20·59,transitive,transitive,13,∗33·3 ∗33·31 ∗37·74 ∗37·77,a Lean proof does without it,M3.p37_772
+∗37·772,EXACT,references,∗32·11,transitive,transitive,13,∗32·12 ∗37·706 ∗37·74 ∗37·77,a Lean proof does without it,M3.p37_772
+∗37·772,EXACT,references,∗32·111,transitive,transitive,13,∗32·131 ∗32·181 ∗33·3 ∗33·31 ∗37·74 ∗37·77,a Lean proof does without it,M3.p37_772
+∗37·772,EXACT,references,∗32·181,transitive,transitive,13,∗33·3 ∗33·31 ∗37·74 ∗37·77,a Lean proof does without it,M3.p37_772
+∗37·772,EXACT,references,∗33·1,transitive,transitive,13,∗33·11 ∗33·13 ∗33·3 ∗33·31 ∗37·74 ∗37·77,every Lean proof uses it,
+∗37·772,EXACT,references,∗33·11,transitive,transitive,13,∗33·13 ∗33·3 ∗33·31 ∗37·74 ∗37·77,every Lean proof uses it,
+∗37·772,EXACT,references,∗33·13,transitive,transitive,13,∗33·3 ∗33·31 ∗37·74 ∗37·77,every Lean proof uses it,
+∗37·772,EXACT,references,∗37·74,transitive,transitive,13,∗37·77,every Lean proof uses it,
+∗37·772,EXACT,references,∗37·77,direct,direct,13,,every Lean proof uses it,
+∗37·773,EXACT,references,∗14·202,transitive,transitive,14,∗37·74 ∗37·77 ∗37·771,a Lean proof does without it,M3.p37_773
+∗37·773,EXACT,references,∗20·13,transitive,transitive,14,∗20·15,every Lean proof uses it,
+∗37·773,EXACT,references,∗20·14,transitive,transitive,14,∗20·15,every Lean proof uses it,
+∗37·773,EXACT,references,∗20·57,transitive,transitive,14,∗33·13 ∗33·3 ∗33·31 ∗37·74 ∗37·77 ∗37·771,a Lean proof does without it,M3.p37_773
+∗37·773,EXACT,references,∗20·59,transitive,transitive,14,∗33·3 ∗33·31 ∗37·74 ∗37·77 ∗37·771,a Lean proof does without it,M3.p37_773
+∗37·773,EXACT,references,∗32·11,transitive,transitive,14,∗32·12 ∗37·706 ∗37·74 ∗37·77 ∗37·771,a Lean proof does without it,M3.p37_773
+∗37·773,EXACT,references,∗32·111,transitive,transitive,14,∗32·131 ∗32·181 ∗33·3 ∗33·31 ∗37·74 ∗37·77 ∗37·771,a Lean proof does without it,M3.p37_773
+∗37·773,EXACT,references,∗32·181,transitive,transitive,14,∗33·3 ∗33·31 ∗37·74 ∗37·77 ∗37·771,a Lean proof does without it,M3.p37_773
+∗37·773,EXACT,references,∗33·1,transitive,transitive,14,∗33·11 ∗33·13 ∗33·3 ∗33·31 ∗37·74 ∗37·77 ∗37·771,every Lean proof uses it,
+∗37·773,EXACT,references,∗33·11,transitive,transitive,14,∗33·13 ∗33·3 ∗33·31 ∗37·74 ∗37·77 ∗37·771,every Lean proof uses it,
+∗37·773,EXACT,references,∗33·13,transitive,transitive,14,∗33·3 ∗33·31 ∗37·74 ∗37·77 ∗37·771,every Lean proof uses it,
+∗37·773,EXACT,references,∗37·74,transitive,transitive,14,∗37·77 ∗37·771,a Lean proof does without it,M3.p37_773
+∗37·773,EXACT,references,∗37·77,transitive,transitive,14,∗37·771,a Lean proof does without it,M3.p37_773
+∗37·773,EXACT,references,∗37·771,direct,direct,14,,every Lean proof uses it,
+∗37·78,PARTIAL,references,∗14·202,transitive,transitive,16,∗30·3 ∗33·11 ∗33·13 ∗37·28,a Lean proof does without it,M3.p37_78
+∗37·78,PARTIAL,references,∗20·13,transitive,transitive,16,∗20·15 ∗37·28,every Lean proof uses it,
+∗37·78,PARTIAL,references,∗20·14,transitive,transitive,16,∗20·15 ∗37·28,every Lean proof uses it,
+∗37·78,PARTIAL,references,∗20·57,transitive,transitive,16,∗33·13 ∗37·28,a Lean proof does without it,M3.p37_78
+∗37·78,PARTIAL,references,∗20·59,transitive,transitive,16,∗33·11 ∗33·13 ∗37·28,a Lean proof does without it,M3.p37_78
+∗37·78,PARTIAL,references,∗33·1,transitive,transitive,16,∗33·11 ∗33·13 ∗37·28,a Lean proof does without it,M3.p37_78
+∗37·78,PARTIAL,references,∗33·11,transitive,transitive,16,∗33·13 ∗37·28,a Lean proof does without it,M3.p37_78
+∗37·78,PARTIAL,references,∗33·13,transitive,transitive,16,∗37·28,a Lean proof does without it,M3.p37_78
+∗37·78,PARTIAL,references,∗33·131,transitive,transitive,16,∗37·28,a Lean proof does without it,M3.p37_78
+∗37·78,PARTIAL,references,∗33·2,transitive,transitive,16,∗33·21 ∗37·261 ∗37·271 ∗37·28,a Lean proof does without it,M3.p37_78
+∗37·78,PARTIAL,references,∗33·21,transitive,transitive,16,∗37·261 ∗37·271 ∗37·28,a Lean proof does without it,M3.p37_78
+∗37·78,PARTIAL,references,∗37·25,transitive,transitive,16,∗37·28,a Lean proof does without it,M3.p37_78
+∗37·78,PARTIAL,references,∗37·261,transitive,transitive,16,∗37·271 ∗37·28,a Lean proof does without it,M3.p37_78
+∗37·78,PARTIAL,references,∗37·27,transitive,transitive,16,∗37·28,a Lean proof does without it,M3.p37_78
+∗37·78,PARTIAL,references,∗37·271,transitive,transitive,16,∗37·28,a Lean proof does without it,M3.p37_78
+∗37·78,PARTIAL,references,∗37·28,direct,direct,16,,a Lean proof does without it,M3.p37_78
+∗37·781,PARTIAL,references,∗14·202,transitive,transitive,16,∗30·3 ∗33·11 ∗33·13 ∗37·28,a Lean proof does without it,M3.p37_781
+∗37·781,PARTIAL,references,∗20·13,transitive,transitive,16,∗20·15 ∗37·28,every Lean proof uses it,
+∗37·781,PARTIAL,references,∗20·14,transitive,transitive,16,∗20·15 ∗37·28,every Lean proof uses it,
+∗37·781,PARTIAL,references,∗20·57,transitive,transitive,16,∗33·13 ∗37·28,a Lean proof does without it,M3.p37_781
+∗37·781,PARTIAL,references,∗20·59,transitive,transitive,16,∗33·11 ∗33·13 ∗37·28,a Lean proof does without it,M3.p37_781
+∗37·781,PARTIAL,references,∗33·1,transitive,transitive,16,∗33·11 ∗33·13 ∗37·28,a Lean proof does without it,M3.p37_781
+∗37·781,PARTIAL,references,∗33·11,transitive,transitive,16,∗33·13 ∗37·28,a Lean proof does without it,M3.p37_781
+∗37·781,PARTIAL,references,∗33·13,transitive,transitive,16,∗37·28,a Lean proof does without it,M3.p37_781
+∗37·781,PARTIAL,references,∗33·131,transitive,transitive,16,∗37·28,a Lean proof does without it,M3.p37_781
+∗37·781,PARTIAL,references,∗33·2,transitive,transitive,16,∗33·21 ∗37·261 ∗37·271 ∗37·28,a Lean proof does without it,M3.p37_781
+∗37·781,PARTIAL,references,∗33·21,transitive,transitive,16,∗37·261 ∗37·271 ∗37·28,a Lean proof does without it,M3.p37_781
+∗37·781,PARTIAL,references,∗37·25,transitive,transitive,16,∗37·28,a Lean proof does without it,M3.p37_781
+∗37·781,PARTIAL,references,∗37·261,transitive,transitive,16,∗37·271 ∗37·28,a Lean proof does without it,M3.p37_781
+∗37·781,PARTIAL,references,∗37·27,transitive,transitive,16,∗37·28,a Lean proof does without it,M3.p37_781
+∗37·781,PARTIAL,references,∗37·271,transitive,transitive,16,∗37·28,a Lean proof does without it,M3.p37_781
+∗37·781,PARTIAL,references,∗37·28,direct,direct,16,,a Lean proof does without it,M3.p37_781
+∗37·79,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,5,,a Lean proof does without it,M3.p37_79
+∗37·79,EXACT-ANALOGUE,references,∗14·241,transitive,transitive,5,∗30·4 ∗37·6 ∗37·601,a Lean proof does without it,M3.p37_79
+∗37·79,EXACT-ANALOGUE,references,∗20·13,transitive,transitive,5,∗20·15 ∗37·601,every Lean proof uses it,
+∗37·79,EXACT-ANALOGUE,references,∗20·14,transitive,transitive,5,∗20·15 ∗37·601,every Lean proof uses it,
+∗37·79,EXACT-ANALOGUE,references,∗32·11,transitive,transitive,5,∗32·12,a Lean proof does without it,M3.p37_79
+∗37·791,EXACT-ANALOGUE,references,∗14·202,transitive,transitive,5,,a Lean proof does without it,M3.p37_791
+∗37·791,EXACT-ANALOGUE,references,∗14·241,transitive,transitive,5,∗30·4 ∗37·6 ∗37·601,a Lean proof does without it,M3.p37_791
+∗37·791,EXACT-ANALOGUE,references,∗20·13,transitive,transitive,5,∗20·15 ∗37·601,every Lean proof uses it,
+∗37·791,EXACT-ANALOGUE,references,∗20·14,transitive,transitive,5,∗20·15 ∗37·601,every Lean proof uses it,
+∗37·791,EXACT-ANALOGUE,references,∗32·111,transitive,transitive,5,∗32·121,a Lean proof does without it,M3.p37_791
+∗37·8,EXACT,lines,∗20·14,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·8,EXACT,lines,∗21·13,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·8,EXACT,lines,∗21·14,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·81,EXACT-ANALOGUE,as in,∗20·14,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·81,EXACT-ANALOGUE,as in,∗21·13,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·81,EXACT-ANALOGUE,as in,∗21·14,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·82,PARTIAL,references,∗20·14,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·82,PARTIAL,references,∗21·13,only with the omitted references,transitive,0,,every Lean proof uses it,
+∗37·82,PARTIAL,references,∗21·14,only with the omitted references,transitive,0,,every Lean proof uses it,

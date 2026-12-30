@@ -547,7 +547,7 @@ class Notices(unittest.TestCase):
                           ("P∩̇α↑α", "P∩̇(ûv̂(u∈α.v∈α))"), ("α↿(β↿(γ↿R))", "ûv̂(u∈α.u(ûv̂(u∈β.u(ûv̂(u∈γ.uRv))v))v)"),
                           # PM's brackets beside "|", ∗35·24 ·25 ·27. Codex, review of ∗36, 6.1 A: the second and the third had come out as S|(R↾β) and (α↿R)|(S↾β), the same relations by a theorem
                           ("α↿R|S", "(ûv̂(u∈α.uRv))|S"), ("S|R↾β", "ûv̂(u(S|R)v.v∈β)"), ("α↿R|S↾β", "ûv̂(u((ŵẑ(w∈α.wRz))|S)v.v∈β)"), ("R↾β|S", "(ûv̂(uRv.v∈β))|S"), ("P|S|R↾β", "ûv̂(u(P|S|R)v.v∈β)"),
-                          ("S|(R↾β)", "S|(ûv̂(uRv.v∈β))"), ("S|R↾β∩̇T", None),
+                          ("S|(R↾β)", "S|(ûv̂(uRv.v∈β))"), ("S|R↾β∩̇T", None), ("∸S|R↾β", None), ("∸S↾β", None), ("(∸S)|R↾β", "ûv̂(u((∸S)|R)v.v∈β)"), ("∸(S|R↾β)", "∸(ûv̂(u(S|R)v.v∈β))"),
                           # a free letter is not caught (6.1 B)
                           ("(ŵ(wRu))↑β", "x̂v̂(x∈ŵ(wRu).v∈β)"), ("α↿(ŵẑ(wRu.uSz))", "x̂ŷ(x∈α.x(ŵẑ(wRu.uSz))y)")):
             if out:
@@ -571,13 +571,71 @@ class Notices(unittest.TestCase):
         self.assertEqual(ih.permits("35.354", "21.43", ih.with_evidence("p. 272: words", {**wrong, "ending_as_printed": "words without the signs"})), ["N24"])      # what passed before
         self.assertEqual(ih.permits("35.354", "21.43", ih.with_evidence("p. 272: words", {**wrong, "ending_as_printed": said})), [])
 
+    def test_the_plural_is_written_out_by_its_definition(self):
+        """∗37·01: R“β = x̂((∃y).y∈β.xRy). The two endings are those of ∗37·8 and ·81, each through T4-STEPS.csv, the record and `permits`. Codex has not reviewed this rule."""
+        for text, out in (("R“β", "x̂((∃y).y∈β.xRy)"), ("P“Q“γ", "x̂((∃y).y∈ẑ((∃w).w∈γ.zQw).xPy)"), ("(R|S)“γ", "x̂((∃y).y∈γ.x(R|S)y)"), ("R“DʻS", None),
+                          ("R“α∩R“β", "(x̂((∃y).y∈α.xRy))∩(ẑ((∃w).w∈β.zRw))"), ("R“(α∩β)", "x̂((∃y).y∈α∩β.xRy)"), ("α↑S̆“β", "ûv̂(u∈α.v∈ŵ((∃y).y∈β.wS̆y))"), ("(R“α)↑β", "ûv̂(u∈ŵ((∃y).y∈α.wRy).v∈β)"),
+                          ("R“α↑β", None), ("P|R“α↑β", None), ("α“β", None), ("R“S", None), ("R“", None), ("“β", None), ("∸R“β", None), ("DʻR“β", None), ("CnvʻR“β", None), ("R“−α", None), ("R|S“β", None)):
+            if out:
+                self.assertEqual(ih.canonical(ih.operand(text)[0]), ih.canonical(out), text)
+            else:
+                with self.assertRaises(ValueError, msg=text):
+                    ih.operand(text)
+        for one, two, same in (("x̂((∃y).y∈β.xRy)", "ẑ((∃w).w∈β.zRw)", True), ("x̂((∃y).y∈β.xRy)", "x̂((∃y).y∈β.yRx)", False), ("x̂((∃y).y∈β.xRy)", "x̂((∃y).y∈β.xRz)", False), ("x̂((∃y).y∈β.xRy)", "x̂((y).y∈β.xRy)", False),
+                               ("x̂((∃y).xRy)", "x̂((∃z).xRz)", True), ("x̂((∃y).xRy.⊃.xSy)", "x̂((∃z).xRz.⊃.xSz)", False), ("x̂((∃y):xRy)", "x̂((∃z):xRz)", False), ("x̂(xRa.(∃y).xRy)", "x̂(xRa.(∃z).xRz)", False)):      # where the scope is not plain the letters must be the same
+            self.assertEqual(ih.canonical(one) == ih.canonical(two), same, (one, two))
+        eight, one = 'Last line: "≡. x(α↑S̆“β)z :⊃⊢. Prop" Proposition: "⊢ . (α↑β) | S = α↑S̆“β"', 'turned by us to this proposition: "x{R | (α↑β)}z .≡. x{(R“α)↑β}z" Proposition: "⊢ . R | (α↑β) = (R“α)↑β"'
+        for own, left, right, holds in ((eight, "(ûv̂(u∈α.v∈β))|S", "ûv̂(u∈α.v∈ŵ((∃y).y∈β.wS̆y))", True), (eight, "(ûv̂(u∈α.v∈β))|S", "ûv̂(u∈α.v∈ŵ((∃t).t∈β.wS̆t))", True), (eight, "(ûv̂(u∈α.v∈β))|S", "ûv̂(u∈α.v∈ŵ((∃y).y∈β.ySw))", False),       # by ∗31·11 besides
+                                        (eight, "(ûv̂(u∈α.v∈β))|S", "ûv̂(u∈α.v∈ŵ((∃y).y∈β.wSy))", False), (eight, "(ûv̂(u∈α.v∈β))|S", "ûv̂(u∈α.v∈ŵ((y).y∈β.wS̆y))", False), (eight, "(ûv̂(u∈α.v∈β))|S", "ûv̂(u∈α.v∈ŵ((∃y).y∈α.wS̆y))", False),
+                                        (one, "R|(ûv̂(u∈α.v∈β))", "ûv̂(u∈ŵ((∃y).y∈α.wRy).v∈β)", True), (one, "R|(ûv̂(u∈α.v∈β))", "ûv̂(u∈ŵ((∃y).y∈α.yRw).v∈β)", False), (one.replace("(R“α)↑β", "R“α↑β"), "R|(ûv̂(u∈α.v∈β))", "ûv̂(u∈ŵ((∃y).y∈α.wRy).v∈β)", False)):
+            record = self.through(last_line=f"x{{{left}}}z.≡.x{{{right}}}z", proposition=f"{left}={right}", ending_checked="yes", ending_obligations="none", ending_form="normalized", ending_as_printed=own)
+            for k in ("11.11", "21.43"):
+                self.assertEqual("N24" in ih.permits("37.8", k, record), holds, (own, right, k))
+
+    def test_a_citation_in_the_running_text_before_the_entry(self):
+        """P. 308 cites ∗32·12 ·121 for the propositions after it. The graph follows them, and the audit's table must agree; Codex accepts each use (review of ∗37, 3)."""
+        self.assertEqual({v[0] for v in bg.REVIEWED_TEXT.values()}, {"accepted"})
+        was = dict(bg.REVIEWED_TEXT)
+        bg.REVIEWED_TEXT.clear()
+        self.addCleanup(bg.REVIEWED_TEXT.update, was)
+        rows = bg.as_printed([dict(entry=n, page="309", citation="37.61", family="", place="demonstration") for n in ("37.702", "37.703", "37.704")])
+        follows = bg.cited_by(rows)
+        self.assertEqual([follows[n] for n in ("37.702", "37.703", "37.704")], [{"37.61", "32.12"}, {"37.61", "32.121"}, {"37.61"}])
+        head = "number,what_the_sentence_gives,class_with_the_sentence,class_without_it,class_rests_on_it\n"
+        good = {n: [bg.star(n), bg.star(c) + ", which gives E!", "EXACT-ANALOGUE", "PARTIAL", "yes"] for c, ns in bg.IN_THE_TEXT[0].items() for n in ns}
+        judged = {n: {"local": "EXACT-ANALOGUE"} for n in good}
+
+        def run(change=None, drop=None):
+            with tempfile.TemporaryDirectory() as t:
+                d = Path(t) / "h"
+                d.mkdir()
+                table = {n: list(r) for n, r in good.items() if n != drop}
+                if change:
+                    table["37.702"][change[0]] = change[1]
+                (d / "P308-CITATIONS.csv").write_text(head + "".join(",".join(f'"{x}"' for x in r) + "\n" for r in table.values()), encoding="utf8")
+                return bg.text_citations(Path(t), judged, "h")
+        self.assertEqual({tuple(r[5:]) for r in run()}, {("yes", "not reviewed yet")})
+        for change in ((1, "∗32·121, which"), (2, "PARTIAL"), (4, "no"), (3, "EXACT-ANALOGUE")):
+            with self.assertRaises(SystemExit, msg=change):
+                run(change)
+        with self.assertRaises(SystemExit):
+            run(drop="37.713")
+        bg.REVIEWED_TEXT["37.702"] = ("refused", "words")
+        try:
+            with self.assertRaises(SystemExit):
+                run()
+            bg.REVIEWED_TEXT["37.702"] = ("accepted", "words")
+            self.assertEqual(run()[0][5:], ["yes", "accepted: words"])
+        finally:
+            bg.REVIEWED_TEXT.clear()
+
     def test_the_writing_out_goes_all_the_way_from_the_table(self):
         """Codex, review of ∗36, 6.1 A to C, each through T4-STEPS.csv, the record and `permits`."""
         two = lambda a, b: (f"x{{{a}}}y .≡. x{{{b}}}y", f"{a} = {b}")
         right, wrong = "ûv̂(u(S|R)v.v∈β)", "S|(ûv̂(uRv.v∈β))"
         both, apart = "ûv̂(u((ŵẑ(w∈α.wRz))|S)v.v∈β)", "(ûv̂(u∈α.uRv))|(ûv̂(uSv.v∈β))"
         free, caught = "x̂v̂(x∈ŵ(wRu).v∈β)", "ûv̂(u∈ŵ(wRu).v∈β)"
-        for own, side, holds in (("S | R↾β = T", right, True), ("S | R↾β = T", wrong, False), ("S | (R↾β) = T", wrong, True), ("S | (R↾β) = T", right, False),
+        for own, side, holds in (("∸S | R↾β = T", "∸(ûv̂(u(S|R)v.v∈β))", False), ("∸S | R↾β = T", "ûv̂(u((∸S)|R)v.v∈β)", False), ("(∸S) | R↾β = T", "ûv̂(u((∸S)|R)v.v∈β)", True), ("S | R↾β = T", right, True), ("S | R↾β = T", wrong, False), ("S | (R↾β) = T", wrong, True), ("S | (R↾β) = T", right, False),
                                  ("α↿R | S↾β = T", both, True), ("α↿R | S↾β = T", apart, False), ("(ŵ(wRu))↑β = T", free, True), ("(ŵ(wRu))↑β = T", caught, False), ("(ŵ(wRu))↑β = T", free.replace("x", "z"), True),
                                  ("α↿(ŵẑ(wRu.uSz)) = T", "x̂ŷ(x∈α.x{ŵẑ(wRu.uSz)}y)", False), ("α↿(ŵẑ(wRu.uSz)) = T", "ûŷ(u∈α.u{ŵẑ(wRu.uSz)}y)", False)):
             line, prop = two(side, "T")
@@ -590,6 +648,8 @@ class Notices(unittest.TestCase):
         turned = 'proposition: "⊢ : γ ⊂ α .⊃. α↿R = S", with "[Similar proof]". The last line of the model, turned by us to this proposition: "Hp .⊃: x(α↿R)y .≡. xSy"'
         for own, prop, holds in (('Proposition: "⊢ : γ ⊂ α .⊃. α↿R = S"', f"γ ⊂ α .⊃. {wide} = S", True), ('Proposition: "⊢ : γ ⊂ α .⊃. α↿R = S"', f"α ⊂ γ .⊃. {wide} = S", False),
                                  ('Proposition: "⊢ . α↿R = S"', f"γ ⊂ α .⊃. {wide} = S", False), (turned, f"γ ⊂ α .⊃. {wide} = S", True), (turned, f"γ = α .⊃. {wide} = S", False),
+                                 (turned.replace('"Hp .⊃:', '"γ = α .⊃:'), f"γ = α .⊃. {wide} = S", False), (turned.replace('"Hp .⊃: x(α↿R)y', '"x(α↿R)y'), f"{wide} = S", False), (turned.replace("xSy", "ySx"), f"γ ⊂ α .⊃. {wide} = S", False),
+                                 (turned.replace('"Hp .⊃:', '"γ ⊂ α .⊃:'), f"γ ⊂ α .⊃. {wide} = S", True),
                                  (turned.replace("γ ⊂ α .⊃. ", ""), f"γ ⊂ α .⊃. {wide} = S", False), ('Proposition: "⊢ : γ ⊂ α .⊃. α↿R = S"', "γ ⊂ α .⊃. ûv̂(uRv.v∈α) = S", False),
                                  ('Proposition: "⊢ : γ↿R = T .⊃. α↿R = S"', f"ûv̂(u∈γ.uRv) = T .⊃. {wide} = S", False), ('Proposition: "⊢ : DʻR ⊂ α .⊃. α↿R = S"', f"DʻR ⊂ α .⊃. {wide} = S", False)):
             record = self.through(last_line=f"Hp .⊃: x{{{wide}}}y .≡. xSy" if "v̂(u∈α" in prop else "Hp .⊃: x{ûv̂(uRv.v∈α)}y .≡. xSy", proposition=prop, ending_checked="yes", ending_obligations="none",
@@ -809,7 +869,7 @@ class PrintedCitations(unittest.TestCase):
                 self.assertEqual(len(bg.audited_citations(Path(t), index, ["h/star32"])), wrong, (follows, full))
 
     def test_the_later_sections_are_covered(self):
-        self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36"}, set(bg.AUDITED))
+        self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36", "handover/star37"}, set(bg.AUDITED))
 
     def test_the_figures_without_the_uses_that_wait_for_review(self):
         j = lambda **k: {n: {"local": c} for n, c in k.items()}
@@ -841,6 +901,7 @@ class PrintedCitations(unittest.TestCase):
         # Codex, review of ∗36, 6.5 B: a route with no model, a wrong model that happens to cite the exchange, and a proposition that exchanges nothing had passed
         for r in (row("∗37·3", "∗11·2", "directed analogy to ∗35·671"), row("∗37·3", "∗11·23", "cited in the model ∗35·671"), row("∗37·2", "∗11·23", "cited in the model ∗35·671"), row("∗37·2", "∗36·11", "directed analogy to ∗35·66"),
                   row("∗37·2", "∗11·2", "directed analogy"), row("∗37·2", "∗11·2", "directed analogy to ∗35·671"), two[1], row("∗35·672", "∗11·23", "cited"), row("∗35·671", "∗11·2", "cited"),
+                  row("∗35·671", "∗11·23", "cited") | {"order_before": "(y,z)"}, row("∗37·2", "∗11·2", "directed analogy to ∗35·66") | {"order_before": "(∃y,z)"},
                   row("∗37·1", "∗11·2", "none"), row("∗35·671", "∗11·23", ""), row("∗35·671", "∗11·23", "forced"), row("∗35·671", "", "cited"), row("∗35·671", "∗11·23", "cited", "")):
             with self.assertRaises(SystemExit, msg=r):
                 bg.exchange(r, gaps, printed, [r], like)
