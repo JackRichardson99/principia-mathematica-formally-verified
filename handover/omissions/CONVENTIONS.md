@@ -89,7 +89,7 @@ The definition ∗22·53 of α ∩ β ∩ γ "serves merely for the avoidance of
 ## 5. What this means for the standard
 
 1. T4 stays a list of names. A notice allows what it names, from where it stands, as far as it says.
-2. Two notices will be needed from ∗32 on, p. 257 and p. 272. The second has a condition, that the equivalence itself is printed. How they apply was decided provisionally on 30 December 2026 (`../fidelity-standard/STANDARD.md` §4.8): p. 257 from ∗32·14, for ∗20·57 only; p. 272 from ∗34·3, but not in force until its check in the dependency graph is corrected and reviewed.
+2. Two notices will be needed from ∗32 on, p. 257 and p. 272. The second has a condition, that the equivalence itself is printed. How they apply was decided provisionally on 30 December 2026 (`../fidelity-standard/STANDARD.md` §4.8): p. 257 from ∗32·14, for ∗20·57 only; p. 272 from ∗34·3, in force since Codex reviewed its check in the dependency graph, under five limits and never for descriptions.
 3. PM have a form of words for assuming a proposition that they do not state: at p. 426, for t³ and so on, "We shall not prove these analogues, but if occasion arises we shall assume them, referring to the corresponding propositions for t² and t₂." On p. 161 they say of ∗10 only that such analogues hold, and that
    the more important are proved. That difference bore on a question that Jack and Codex have since decided (29 December 2026): p. 161 is enough, on five conditions and where PM direct the analogy (`../fidelity-standard/STANDARD.md` §4.6).
 4. ∗25 comes before both. Nothing in this study bears on its classes except p. 241.

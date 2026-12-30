@@ -153,7 +153,7 @@ Jack relayed Codex's directions on the questions that had been open. The words i
 - T4 and T4.1 hold in ∗24 and after it for ∗22·33, ∗22·34, ∗22·35 and ∗20·43, and for nothing else on the strength of that page. The title of §4.2 speaks of ∗22 because it was written for ∗22.
 - The notice does not name ∗21·43 or ∗23·33 ·34 ·35. In ∗23 and ∗25 they may be left out where the model in ∗22 or ∗24 leaves out ∗20·43 or ∗22·33 ·34 ·35, because PM say that the proofs are as those (pp. 226, 241). That is the authority there, and not p. 221.
 - The notice of p. 223, on ∗10·11 "and such further propositions of ∗10 as may be required", is for "later propositions in this number", which is ∗22.
-- Later notices: p. 257 on ∗20·57 and p. 272 on ∗11·11·3 with ∗21·43 at the end of a proof of equality. They add to p. 221 and do not withdraw it. Each holds from where it stands. How they apply was decided on 30 December 2026 (§4.8): p. 257 is in force from ∗32·14, and p. 272 is not in force yet. `../omissions/CONVENTIONS.md` §2 has them all.
+- Later notices: p. 257 on ∗20·57 and p. 272 on ∗11·11·3 with ∗21·43 at the end of a proof of equality. They add to p. 221 and do not withdraw it. Each holds from where it stands. How they apply was decided on 30 December 2026 (§4.8): p. 257 is in force from ∗32·14, and p. 272 from ∗34·3, on conditions. `../omissions/CONVENTIONS.md` §2 has them all.
 
 **(2) Commutative and associative laws.** "Do not admit uncited commutativity and associativity as tacit steps without further textual authorization." An uncited ∗22·51, ·52, ·57 or ·7, or ∗23·51, ·52, ·57 or ·7, makes a route PARTIAL. No passage that authorizes it has been found (`../omissions/CONVENTIONS.md` §4).
 The laws of ∗4 for ∨ and for the product of propositions are T1, as before.
@@ -216,7 +216,7 @@ The rule:
 Status, three things kept apart:
 
 - **Decided** on 30 December 2026 by the project's coordinator, another Claude, under the authority that Jack delegated on 29 December for the open decisions.
-- **Codex advised both**, in its reviews of ∗30 (§3), ∗31 (§§4 and 7), ∗32 (§§3, 4 and 8) and ∗33 (§§3 and 7). It read the notices in a transcription; we read them on the page images (Michigan copy, one reader). Its advice does not adopt the rule.
+- **Codex advised both**, in its reviews of ∗30 (§3), ∗31 (§§4 and 7), ∗32 (§§3, 4 and 8), ∗33 (§§3 and 7) and ∗34 (§§1 and 4). It read the notices in a transcription; we read them on the page images (Michigan copy, one reader). Its advice does not adopt the rule.
 - **Not adopted by Jack in his own words.** Until he does, the rule is provisional.
 
 **(1) P. 257 (N22) is in force from ∗32·14 on, for ∗20·57 and nothing else.** After ∗32·133 PM say: "The use of ∗20·57 will in general be tacit. It happens constantly that we have propositions such as ∗32·13, in which a descriptive expression is shown to be identical with a class. In such cases, whenever the properties of the class are asserted of the descriptive expression, ∗20·57 is relevant."
@@ -240,12 +240,18 @@ Status, three things kept apart:
   - Limits: none have been worked out. Codex does not yet find in it "a sufficiently determinate permission".
   - Effect: in ∗33, with the first, 19 EXACT, 13 EXACT-ANALOGUE, 7 RECONSTRUCTED, 30 PARTIAL. ∗33·28 stays PARTIAL even so, because its proof exchanges two quantifiers. For ∗32 it has not been worked out.
 
-  The figures for ∗33 are Codex's, on the classes first submitted (PR #237, commit 7ddb14a), and have to be made again if a class of ∗33 changes.
+  The figures for ∗33 above are Codex's, on the classes first submitted (PR #237, commit 7ddb14a). ∗33·103 has since become UNRESOLVED, and the figures were made again in PR #237, commit 24b063e (`ROUTES.md` of ∗33, "The notice of p. 257"). One route goes from PARTIAL to UNRESOLVED in each:
+
+  | ∗33, 69 propositions | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | UNRESOLVED |
+  |---|---|---|---|---|---|
+  | as the rule stands | 7 | 7 | 6 | 48 | 1 |
+  | with the first extension | 8 | 9 | 6 | 45 | 1 |
+  | with both | 19 | 13 | 7 | 29 | 1 |
 - **Each use is recorded** in `T4-STEPS.csv` of its section, with the page, and in columns of these names: "identity", the identity as the route has it; "property_transferred"; "lean_lemma", the lemma that makes the transfer; "identity_between", which says "classes". As for every notice, "derivation" has the references that PM leave out, so here ∗20·57 alone; "what_is_done" names the proposition that proves the identity and the one that PM cite. The auditor has to see that the identity is proved in Lean and that both its sides are of a type of classes, and only then writes "classes".
   The dependency graph checks only what the fields say. It cannot tell a class from a relation.
 - **Inheritance.** With omitted references followed, the route has ∗20·57 behind it. ∗20·57 is PARTIAL, so such a route inherits PARTIAL in that reading, also if it is EXACT itself.
 
-**(2) P. 272 (N24) will hold from ∗34·3 on, ∗34·3 included, and is not in force yet.** Before ∗34·3 PM say how a proof that two relations are equal ends, and: "We shall in future omit these steps, and write "⊃⊢.Prop" after we have established xRy .≡. xSy or Hp .⊃: xRy .≡. xSy. A similar ellipsis will be made in proving the equality of classes."
+**(2) P. 272 (N24) is in force from ∗34·3 on, ∗34·3 included, under the five limits below.** Before ∗34·3 PM say how a proof that two relations are equal ends, and: "We shall in future omit these steps, and write "⊃⊢.Prop" after we have established xRy .≡. xSy or Hp .⊃: xRy .≡. xSy. A similar ellipsis will be made in proving the equality of classes."
 
 | Last line established | Proposition | May be left out |
 |---|---|---|
@@ -258,11 +264,24 @@ PM name the numbers for relations only. Those for classes are ours, as the like 
 
 - **Conditions.** The equivalence is the last line before "Prop". Its sides are the sides of the equation, in the same order. x and y are real variables, different from each other, and free neither in the hypothesis nor in what is equated. The hypothesis and its scope do not change: "p .⊃. xRy :≡: xSy" is another formula and does not count. The types are right. Where a side is a description, as Rʻu, it must also be proved that it exists and that its scope is right: two descriptions that describe nothing make "x ∈ Rʻu .≡. x ∈ Sʻv" true and "Rʻu = Sʻv" false. The notice supplies neither.
 - **Not covered:** an implication one way, an inclusion, an equation turned round, extensionality in the middle of a proof, or any further step.
-- **Switched off.** The check of such endings in the dependency graph is not sound yet. Codex's review of ∗31 (§4.2) found that it accepted malformed evidence; its review of ∗32 (§8) found those mended, and a relative product "S | T" cut short on the way to the check; its review of ∗33 (§7) found that mended too, and others open, first that a description written with "ι" passed where one written with "℩" was refused. **Until it is corrected and Codex has reviewed it, no route may rely on p. 272,** and one that leaves out ∗21·43 there is not to be classed EXACT on the strength of this page. No route has reached ∗34 yet.
-- **When it is in force,** each use is recorded in these fields:
+- **How it came into force.** It was switched off at first, because the check of such endings in the dependency graph was not sound. Codex's reviews of ∗31 (§4.2), ∗32 (§8) and ∗33 (§7) each found faults there, and those were mended. Its review of ∗34 (§4) finds the check "suitable for restricted prospective use with individual human review". The coordinator then put the notice in force, provisionally, on 30 December 2026. The five limits are Codex's (§4.4):
+  1. **Complete evidence for each ending, audited one by one:** the last line that PM print, the type of each expression, the letters for the arguments, their freshness, the scope, and whatever has to be proved to exist.
+  2. **Descriptive expressions stay refused,** in the last line or in the proposition, on either side or inside one, until there is a separate decision. They are written with "℩" or "ʻ" and in no other way.
+  3. **The first uses that change a class are reviewed one by one by Codex,** with the original and the normalized text side by side. Until then the class is given as awaiting that review and does not count as settled.
+  4. The faults that Codex found in its last review are kept as tests of the check.
+  5. This section and the register of notices (`../omissions/NOTICES.csv`, N24) are changed together.
+- **It lets go references and nothing else.** It supplies no substitution of equals, no existence of a description and no change of scope. A route that needs one of these, uncited, stays PARTIAL for it.
+- **Before ∗34·3 it excuses nothing.** An ending like this at ∗34·29 or earlier has nothing from this page.
+- **Each use is recorded** in these fields:
   - "last_line" and "proposition": the form that is checked. "ending_form": exactly "as printed" or "normalized". With "normalized", as after renaming a bound variable, "ending_as_printed" has PM's own wording; with "as printed" it is empty.
-  - "ending_obligations": "none", once whatever the descriptions and their scopes require has been proved. "ending_checked": "yes", once the auditor has seen that the line is PM's last, that each letter is of the kind it is taken for, that x and y have the right types and are not free in the hypothesis, and that a normalized form says what the print says.
-  - The dependency graph reads these fields and nothing in prose. In them a description is written with "℩" or "ʻ" and in no other way. For now it refuses every description, on either side or inside one, until there is a separate decision; and a formula where a term is needed. **The first proposed uses are reviewed one by one before a class rests on them.**
+  - "ending_obligations": "none", once whatever the scopes require has been proved. If something is open, the field names it and the use is refused. "ending_checked": "yes", once the auditor has seen that the line is PM's last, that each expression is well formed and of the kind and type it is taken for, that x and y are different and not free in the hypothesis or in what is equated, that the scope has not changed, and that a normalized form is equivalent to what the print says.
+  - The references left out stay on record as for every notice, in "derivation".
+- **What the check can and cannot show.** It reads these fields and nothing in prose. It sees signs, brackets, dots and kinds of expression, and never the meaning. **So passing it is necessary and never sufficient:**
+  - At commit 33bdfef of PR #240 Codex found that it passed an abstract "ẑ(12)", whose body is no proposition. That is to be refused from the next version on, but the limit is one of principle.
+  - It asks that "ending_as_printed" be filled, and cannot tell whether that is what PM print, nor whether the normalized form is equivalent to it.
+  - It refuses some that are sound: an abstract with brackets inside it, as x(ẑŵ(zRw))y, where x{ẑŵ(zRw)}y passes; anything with a digit, as powers written with raised numerals; a bound variable with the same letter as an argument. An equivalent form may then be entered as "normalized", with PM's own text beside it.
+- **Inheritance.** With omitted references followed, the route has the propositions left out behind it. ∗21·43 and ∗20·43 are EXACT and inherit PARTIAL, so such a route inherits PARTIAL in that reading, also if it is EXACT itself.
+- **∗34 has no use of it.** The one ending of this kind there is ∗34·63. Its left side is a description, Cnvʻ(R²), and it needs ∗21·57, which is not cited. So it is refused, and is PARTIAL in any case. No class of ∗34 depends on the notice.
 - ∗20·43 is covered by p. 221 as well, on its own terms (§4.5 (1)). One occurrence is recorded once.
 
 **No class of ∗14 to ∗31 changes.** No route there uses either notice. The first uses of p. 257 are in ∗32.
@@ -331,7 +350,7 @@ From ∗33 on there are two columns more, for the dependency graph: "uncited_num
 
 **Under 2.3, without a new version:** 29 December 2026, a correction by the authors themselves (§4.7), provisional: decided by the coordinator, Codex concurs, not adopted by Jack in his own words; and the clarification of T5 (3), that the instantiation is checked at each use (§4.6).
 
-30 December 2026, how the notices of pp. 257 and 272 apply (§4.8), provisional in the same way: p. 257 from ∗32·14, p. 272 from ∗34·3 and not in force yet.
+30 December 2026, how the notices of pp. 257 and 272 apply (§4.8), provisional in the same way: p. 257 from ∗32·14, p. 272 from ∗34·3 and not in force yet. Later that day, after Codex's review of ∗34, p. 272 was put in force from ∗34·3, under five limits.
 
 **Decisions under 2.2, without a new version:** 26 December 2026, ∗13·16 and ∗11·55 stay substantive (§4.4).
 28 December 2026, by Jack, relaying Codex: the reach of p. 221, commutative and associative laws, transfer by analogy, ∗14·3, the readings of ∗20·53 ·54 and ∗21·53 ·54 (§4.5), and definitions by proved equivalence (§5.1).
