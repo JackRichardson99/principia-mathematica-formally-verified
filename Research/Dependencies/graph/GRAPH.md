@@ -13,7 +13,7 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `798a3e9`: PR #202 on #200, the approved standard of CC-126, version 2.1, and the routes of ∗14, ∗20 and ∗21 under it
 - `99a9534`: PR #206 on #202, version 2.2 of the standard (T3.1) and the reconstruction of ∗20·13 and ∗20·14
 - `21f1a18`: PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)
-- `5c5f77d`: PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)
+- `2ee7eaa`: PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)
 - `a74fe86`: PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)
 - `da0372d`: PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)
 - `0bbd9a5`: PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)
@@ -26,7 +26,7 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `5a57990`: PR #223 on #218 on #211: ∗24, the universal class, the null-class and the existence of classes; ∗23 and ∗24 after the decisions of 28 and 29 December 2026 (CC-178, CC-179)
 - `ee3bb33`: PR #224 on #223, ∗25, the universal relation, the null relation and the existence of relations (CC-181 to CC-184)
 - `429f64f`: PR #229 on #224, ∗30, descriptive functions
-- `de57673`: PR #232 on #229, ∗31, converses of relations
+- `2923254`: PR #232 on #229, ∗31, converses of relations
 
 5058 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
@@ -157,9 +157,9 @@ One count for each number used in a step, by the reading of the audits. Authorit
 
 | How it stands | Numbers | Routes |
 |---|---|---|
-| tacit (T3) | 362 | 131 |
+| tacit (T3) | 363 | 133 |
 | left out, as PM announce (T4.1) | 305 | 87 |
-| used, not cited | 173 | 105 |
+| used, not cited | 175 | 105 |
 | left out, as PM announce (T4) | 148 | 48 |
 | in Lean only, not a step of PM | 45 | 23 |
 | textually authorized, unnumbered analogue | 7 | 7 |
