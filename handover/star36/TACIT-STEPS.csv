@@ -1,0 +1,13 @@
+number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
+∗36·201,in Lean,P = Q .⊃: x(P⥏α)y .≡. x(Q⥏α)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,eqAtC,"ours: that equals may be put within ⥏ has no proposition in PM, and is proved so"
+∗36·202,in Lean,α = β .⊃: x(P⥏α)y .≡. x(P⥏β)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,eqAtC,"ours: that equals may be put within ⥏ has no proposition in PM, and is proved so"
+∗36·21,in Lean,"P = Q .⊃: x(α↿P)y .≡. x(α↿Q)y, and the like","the same with (x,y), below the hypothesis",T3-02,∗11·11·3,eqAtC,"ours: that equals may be put within ↿ and ↾ has no proposition in PM, and is proved so"
+∗36·22,first line,"x(P⥏α)y .≡. x, y ∈ α . xPy : y(Q⥏α)z .≡. y, z ∈ α . yQz","(∃y) . x(P⥏α)y . y(Q⥏α)z .≡. (∃y) . x, y, z ∈ α . xPy . yQz",T3-09,∗10·11·281,ex_iff,PM
+∗36·22,at the end,x{(P⥏α) | (Q⥏α)}z .⊃. x{(P | Q)⥏α}z,"the same with (x,z)",T3-01,∗11·11,leAt,PM
+∗36·25,first line,"x(P⥏α)y .≡. xPy :≡: xPy .⊃. x, y ∈ α","the same with (x,y) on each side of the second ""≡""",T3-07,∗11·11·33,lnE,PM
+∗36·26,in Lean,x ∈ ᗡʻP .⊃ₓ. x ∈ CʻP,x ∈ ᗡʻP ∩ α .⊃ₓ. x ∈ CʻP ∩ α,T3-06,∗10·11·27,lnI,"ours: ∗22·48 is taken at the members, where PM would have ∗22·48 with ∗20·57"
+∗36·3,at the end,x(P⥏α)y .≡. x{P⥏(α ∩ CʻP)}y,"the same with (x,y)",T3-01,∗11·11,eqAt,PM
+∗36·31,in Lean,α = β .⊃: x(P⥏α)y .≡. x(P⥏β)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,eqAtC,"ours: that equals may be put within ⥏ has no proposition in PM, and is proved so"
+∗36·32,in Lean,α = β .⊃: x(P⥏α)y .≡. x(P⥏β)y,"the same with (x,y), below the hypothesis",T3-02,∗11·11·3,eqAtC,"ours: that equals may be put within ⥏ has no proposition in PM, and is proved so"
+∗36·33,in Lean,"x(P⥏CʻP)y .≡. x(P⥏κ)y, κ being the class that CʻP is","the same with (x,y)",T3-01,∗11·11,eqAt,"ours: CʻP is replaced by its class at the members, where PM would have ∗20·57"
+∗36·4,in Lean,"P = Q .⊃: x(α↿P)y .≡. x(α↿Q)y, and the like","the same with (x,y), below the hypothesis",T3-02,∗11·11·3,eqAtC,"ours: that equals may be put within ↿ and ↾ has no proposition in PM, and is proved so"
