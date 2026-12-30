@@ -1,7 +1,7 @@
 import Research.M3.Star32
 /-
 ∗33 · Tools: classes that are given by a description, and relations of which only the second argument is a relation.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗33, without running Lean; nothing here is independently verified.
 
 D‘R, ᗡ‘R, C‘R, R⃗‘y and R⃖‘x are descriptions (ια)(uα), and each is shown to be a class q. `Is Ax u q` says so, and §1 gives for it what PM quote at such
 a description: ∗20·33, ∗20·43, ∗22·34 (·33), ∗24·14, ∗24·51. The step from q to the description is ∗20·57 each time, taken only inside these lemmas; but

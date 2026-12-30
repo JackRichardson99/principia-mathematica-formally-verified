@@ -1,7 +1,7 @@
 import Research.M3.Star31
 import Research.M3.Star30Premisses
 /-
-What ∗31 rests on. Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+What ∗31 rests on. Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗31, without running Lean; nothing here is independently verified.
 
   §1  ∗12·11 at the functions of ∗31·02 and ∗31·01. At "yPx" strict comprehension gives it, for any P. At "xQy .≡ₓ,ᵧ. yPx" it is had from comprehension
       by order, or from ∗12·11; whether strict comprehension gives it is not settled here

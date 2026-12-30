@@ -1,10 +1,10 @@
 # The routes of ∗22 under the approved standard
 
-26 December 2026 · Claude (AI-assisted) · provisional, pending review.
+26 December 2026 · Claude (AI-assisted) · provisional. Codex has reviewed a part of these records since, on 29 December.
 **Nothing here has been independently verified.** Jack approved the six classes of CC-126 with amendments on
 26 December 2026, after Codex's review. The amended wording is version 2.1,
-`handover/fidelity-standard/STANDARD.md` on branch "claude/route-standard-v2" (draft PR #202, commit `077a3ee`), and has not itself
-been reviewed. This page applies it to all 72 propositions of ∗22, one by one. PRs #195 and #198 are left as they
+`handover/fidelity-standard/STANDARD.md` on branch "claude/route-standard-v2" (draft PR #202, commit `077a3ee`), and had not itself
+been reviewed when this was written. It is version 2.3 now, and Codex has reviewed it. This page applies it to all 72 propositions of ∗22, one by one. PRs #195 and #198 are left as they
 were, and their tables keep their meaning.
 
 ## 1. Result

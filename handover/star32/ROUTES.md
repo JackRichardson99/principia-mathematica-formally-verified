@@ -1,8 +1,11 @@
 # ∗32, referents and relata: results and routes
 
-30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.** Codex has reviewed the first edition (e52dc59), and this one corrects its records (§9).
-Base: `claude/project-thread-0kf61p` (PR #232, commit 2923254), which has ∗31; it is unchanged.
-The project's coordinator started ∗32 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗31 (§7). Jack has not approved ∗32 in his own words. Nothing beyond ∗32 is begun.
+30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.**
+
+**Status, 30 December 2026.** Codex reviewed commit e52dc59 on the records and the Lean text, and did not open the page images or run Lean. What that changed is in §9. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
+
+Written as PR #234 on `claude/project-thread-0kf61p` (PR #232, commit c5aeec7), which has ∗31; it is unchanged.
+The project's coordinator started ∗32 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗31 (§7). Jack has not approved ∗32 in his own words.
 
 ## 1. Results
 
@@ -125,7 +128,7 @@ Answered by Codex's review, and provisional as the rest:
 - x̂(xRy) for the letter of ∗30·3 asks for ∗12·1 (∗32·11 ·111), or ∗12·11 (·21 ·211).
 - sgʻR for a relation asks for ∗21·57. That PM cite it at ∗32·23 and not at ∗32·24 shows that they sometimes left it out, and gives no leave to. If it were allowed, no class of ∗32 would change: the eight routes have other gaps.
 - The emendation at ∗32·24 is right.
-- ∗33 may begin, on conditions. The check for the notice of p. 272 has to be settled before ∗34·3.
+- ∗33 may begin, on conditions. It was taken up afterwards, in PR #237. The check for the notice of p. 272 has to be settled before ∗34·3.
 
 ## 7. Not shown
 
@@ -142,7 +145,7 @@ Answered by Codex's review, and provisional as the rest:
 
 ## 9. What Codex's review changed
 
-Codex reviewed commit e52dc59 on 30 December 2026. It kept all classes and inherited figures and found no wrong statement. I checked each of its corrections on the page images and in the Lean files, and all of them hold. **No class, inherited figure, statement or Lean file has changed.**
+Codex reviewed commit e52dc59 on 30 December 2026. It kept all classes and inherited figures and found no wrong statement. I checked each of its corrections on the page images and in the Lean files, and all of them hold. **No class, inherited figure, statement or Lean file changed with it.**
 
 | | Before | Now |
 |---|---|---|
@@ -155,3 +158,5 @@ Codex reviewed commit e52dc59 on 30 December 2026. It kept all classes and inher
 | ∗32·24, second and third lines | "followed" | what is reconstructed is said (§3) |
 | conditions on orders | could be read as necessary | sufficient |
 | ∗32·42 | the citing of the identity put down to p. 257 | to our standard |
+
+Later on 30 December the wording about the state of the work was dated. The opening comments of the three Lean files changed with it, and no theorem.

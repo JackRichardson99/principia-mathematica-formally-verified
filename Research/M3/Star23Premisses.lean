@@ -2,7 +2,7 @@ import Research.M3.Star23
 import Research.M3.Star22RestPremisses
 /-
 CC-166 · What ∗23 needs: ∗12·1, ∗12·11, comprehension, descriptions and identity.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
   `star23`             all 72 from ∗12·1 and ∗12·11 for expressions, with no comprehension
   `star23_binary`      all 72 from strict comprehension and ∗12·11, without ∗12·1

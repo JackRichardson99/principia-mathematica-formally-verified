@@ -1,7 +1,7 @@
 import Research.M3.Star24
 import Research.M3.Star23Premisses
 /-
-Assignment "∗24" · What ∗24 rests on. Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Assignment "∗24" · What ∗24 rests on. Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
   §1  `Cal`, the premisses of `Star24`, from ∗12·1 (`cal_1`, `cal_2`) or from strict comprehension without it (`cal_1_strict`, `cal_2_strict`)
   §2  a structure in which the propositions are read; what holds in every one is derivable (`by_read`)

@@ -1,6 +1,6 @@
 # ∗23, the calculus of relations: inventory (CC-159)
 
-26 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
+26 December 2026 · Claude (AI-assisted) · provisional.
 **Nothing here has been independently verified.** Start with `ROUTES.md` for the results. The full table is
 `STAR-23-INVENTORY.csv`.
 

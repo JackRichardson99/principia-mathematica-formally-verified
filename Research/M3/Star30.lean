@@ -4,7 +4,7 @@ import Research.M3.Star14PrintedPairs
 import Research.M3.Star14PrintedScope
 /-
 ∗30, descriptive functions (pp. 245–250), in printed order.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of 29 and 30 December 2026 read this file and the records of ∗30, without running Lean; nothing here is independently verified.
 
 PM print the demonstrations of ∗30: lines at ·341 ·37 ·41 ·5 ·501, references at the other 26. Each `p30_N` follows its own
 demonstration, and nothing is taken over from ∗22 to ∗25 by analogy. What the print leaves out is marked "uncited".

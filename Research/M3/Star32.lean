@@ -1,7 +1,7 @@
 import Research.M3.Star32Kit
 /-
 ∗32, referents and relata of a given term with respect to a given relation (pp. 255–259), in printed order from §5 on.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗32, without running Lean; nothing here is independently verified.
 
 PM print demonstrations at ·14 ·19 ·24 ·3 ·41, "Similar proof" at ·15 ·241 and for ·31 to ·35, and references only at the other 26. What the print leaves
 out is marked "uncited".
