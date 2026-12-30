@@ -27,7 +27,7 @@ from inherited import EVIDENCE, evidence, not_carried, page as inherited_page, p
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32, 33]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32, 33, 34]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -459,7 +459,7 @@ class Entries:
                     self.add(n, "M3." + t, "definition", "Research.M3")
 
     def own_proofs(self, root):
-        """∗30 (PR #229), ∗31 (PR #232), ∗32 (PR #234) and ∗33 (PR #237). PM print a demonstration or references for each proposition, so there is no model. The proofs come with the audits."""
+        """∗30 (PR #229), ∗31 (PR #232), ∗32 (PR #234), ∗33 (PR #237) and ∗34 (PR #239). PM print a demonstration or references for each proposition, so there is no model. The proofs come with the audits."""
         for d in OWN_PROOFS:
             for r in table(root, d + "/STATEMENT-FIDELITY.csv"):
                 n = num(r["number"])
@@ -626,11 +626,11 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32", "handover/star33"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34"]
 STAR23 = "handover/cc-167"
 STAR24 = "handover/star24"
 STAR25 = "handover/star25"
-OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32", "handover/star33"]
+OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34"]
 # Where PM print no reference at all: the page that sends the reader to another number, and its words.
 ANALOGY = {"23": ("226", "precisely analogous", "22"), "25": ("241", "precisely as in", "24")}
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
@@ -668,7 +668,8 @@ def second_table(root, L):
 # Slips of the transcription, by the page notes of PR #195 and #218: what the page of 1910 has, and what stands in its place there.
 # The slip stays in printed-citations.csv and in the graph, under its own name. Nothing is reckoned from it: see `as_printed`.
 ON_THE_PAGE = {("22.59", "10.22"): "", ("22.61", "22.44"): "44.58", ("22.61", "22.58"): "44.58", ("24.42", "24.41"): "24.411",
-               ("33.263", "10.28"): "", ("33.263", "10.27"): ""}      # p. 265 has "∗10·28·27"; the transcription "∗10∗28∗27"
+               ("33.263", "10.28"): "", ("33.263", "10.27"): "",      # p. 265 has "∗10·28·27"; the transcription "∗10∗28∗27"
+               ("34.2", "31.11"): "34.11"}                               # p. 270, third line
 SLIPS = {(n, wrong) for (n, _), wrong in ON_THE_PAGE.items() if wrong}
 SLIP = "in the transcription only, not in PM"
 # Citations that PM corrected themselves in the errata of 1912 (Vol. II, "Additional errata to Volume I"; PR #225 has the list):
@@ -1151,8 +1152,7 @@ def build(root, raw):
         nodes.append([star(n), n.split(".")[0], E.kind[n], E.page.get(n, ""), E.route.get(n, ""), E.fidelity.get(n, ""), len(ds),
                       sum(v == "printed route" for v in ds.values()), " ".join(sorted(calc)), " ".join(sorted(classes))])
     local = {n: c["local"] for n, c in judged.items()}
-    # "Proof as in ∗n" is running text in the index
-    also = [(r["entry"], r["citation"]) for r in cites if r["place"] == "prose" and judged.get(r["entry"], {}).get("basis") == "as in"]
+    also = models_in_the_text(cites, judged, {num(r["number"]): {num(k) for k in cited_numbers(r["printed_citations"])} for d in AUDITED for r in table(root, d + "/ROUTE-CLASSES.csv")})
     edges += [("printed", star(n), star(m), "general analogy", "", "", "p. " + ANALOGY[n.split(".")[0]][0],
                'PM print no reference: the proofs are "{1}" {2}∗{3}'.format(*ANALOGY[n.split(".")[0]][:2], "to those of " if n.startswith("23.") else "", ANALOGY[n.split(".")[0]][2])) for n, m in E.model.items()]
     also += list(E.model.items())                # ∗23 and ∗25 have no reference of their own (pp. 226, 241)
@@ -1264,6 +1264,7 @@ KNOWN_DIFFERENCES = {
     "33.101": ("33.1 33.02", ""), "33.102": ("33.1 33.03", ""),
     **{f"33.{a}": (f"33.{b}", "") for a, b in (("111", "11"), ("112", "11"), ("121", "12"), ("122", "12"), ("131", "13"), ("132", "13"), ("151", "15"), ("152", "15"),
                                              ("61", "6"), ("62", "6"), ("182", "181"), ("21", "2"), ("251", "25"), ("252", "25"), ("261", "26"), ("264", "263"), ("271", "27"), ("41", "4"))},
+    **{f"34.{a}": (f"34.{b}", "") for a, b in (("203", "202"), ("24", "23"), ("26", "25"), ("28", "27"), ("703", "702"))},      # "similar proof" and "proof as in"
     **{f"32.3{i}": ("32.3", "") for i in range(1, 6)}}  # the note below them, as PM corrected it: see IN_A_NOTE
 
 # Names that PM print and the list by lines of ∗24 (#218) leaves out. They are propositional and stand there under T1. No class turns on them.
@@ -1275,6 +1276,12 @@ NAMES_NOT_IN_FULL = {"30.341": {"Comm"}, "30.36": {"Imp"}, "30.37": {"Ass"}}
 # Where PM name the model in a note below and not at the proposition. "The proofs of the above propositions are similar to that of ∗32·2" (p. 259, page image)
 # stands after ∗32·35, and PM's errata of 1912 have ∗32·3. The index has the note as running text at ∗32·35; the audit's full list has the printed number.
 IN_A_NOTE = {f"32.3{i}": {"32.2"} for i in range(1, 6)}
+
+
+def models_in_the_text(cites, judged, named):
+    """[(number, model)]: "Proof as in ∗n" is running text in the index, and so is any remark that follows. It is the model only where the audit names it too.
+    Until ∗34 every number in the text of an "as in" route was followed; at ∗34·26 "the associative law (∗34·21)" (p. 271, page image) is a remark, and so is ∗14·03 at ∗14·112."""
+    return [(r["entry"], r["citation"]) for r in cites if r["place"] == "prose" and judged.get(r["entry"], {}).get("basis") == "as in" and r["citation"] in named[r["entry"]]]
 
 
 def cites_in_proof(rows):
@@ -1353,7 +1360,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
     out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
-            "One count for each citation of an entry through ∗33, by place in the text. \"Demonstration\" takes in second",
+            "One count for each citation of an entry through ∗34, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
             row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
     c = Counter((r[3], r[2] == "prose") for r in status)

@@ -46,22 +46,23 @@ def shares(need, count):
 
 
 def best_sets(need, count, most):
-    """For k = 1 … most: the largest number of routes that k repairs can free, and every set that does it."""
+    """For k = 1 … most: the largest number of routes that k repairs can free, and every set that does it.
+    What a set frees is decided by its core, the union of the needs that lie in it. So the cores are tried, and not every set: that gives the same answer
+    (a test compares the two), and does not grow with the number of ways to choose k out of all."""
     groups = Counter(need[n] for n in count if n in need)
     names = sorted({m for s in groups for m in s})
-    bit = {m: 1 << i for i, m in enumerate(names)}
-    masks = [(sum(bit[m] for m in s), c) for s, c in groups.items()]
+    most = min(most, len(names))
+    cores = {frozenset()}
+    for s in groups:
+        if len(s) <= most:
+            cores |= {c | s for c in cores if len(c | s) <= most}
+    worth = {c: sum(v for s, v in groups.items() if s <= c) for c in cores}
     out = []
-    for k in range(1, min(most, len(names)) + 1):
-        top, sets = 0, []
-        for pick in combinations(names, k):
-            have = sum(bit[m] for m in pick)
-            v = sum(c for m, c in masks if m & have == m)
-            if v > top:
-                top, sets = v, []
-            if v == top:
-                sets.append(pick)
-        out.append((k, top, sets))
+    for k in range(1, most + 1):
+        top = max(v for c, v in worth.items() if len(c) <= k)
+        sets = [tuple(sorted([*c, *more])) for c, v in worth.items() if v == top and len(c) <= k
+                for more in combinations([m for m in names if m not in c], k - len(c))]
+        out.append((k, top, sorted(sets)))
     return out
 
 
@@ -147,7 +148,7 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
     out += [row(["", "**all**", "", sum(n in need for n in exact), sum(n in need for n in lines), sum(n in need for n in refs), len(need), "", "", num(sum(share.values())), sum(n in need2 for n in exact), "", num(sum(share2.values()))]), "",
             f"Nothing that has a class goes back to the other {len(idle)}: {', '.join(idle)}. Repairing one of them changes that route alone.", "",
             "## The best repairs together", "",
-            "For each number of repairs, the most EXACT routes that can be freed, found by trying every set. The last column but one leaves out those with an unaudited number of ∗14 or later behind them.", ""]
+            "For each number of repairs, the most EXACT routes that can be freed, found by an exact search. The last column but one leaves out those with an unaudited number of ∗14 or later behind them.", ""]
     for title, nd, bl in (("Printed", need, blind), ("Combined", need2, blind2)):
         out += [row([title, "Repair", "EXACT routes freed", "… on lines", "… on references", "… with nothing unaudited behind", f"Freed among all {len(nd)} that go back to PARTIAL"]), "|---" * 7 + "|"]
         for k, top, sets in best_sets(nd, exact, 6):
@@ -187,7 +188,7 @@ def assessment(judged, g, more, kinds, pages, why, uncited, older, order, star):
         rest = [r[0] for r in unaudited if not (r[2] or r[5])]
         out += ["", "No EXACT route goes back to: " + (", ".join(rest) or "none") + ".", ""]
     else:
-        out += ["Every proposition of ∗14, ∗20 to ∗25 and ∗30 to ∗33 that has a Lean route, or stands behind one, has been audited. ∗1 to ∗13 have not been, and nothing here clears them.", ""]
+        out += ["Every proposition of ∗14, ∗20 to ∗25 and ∗30 to ∗34 that has a Lean route, or stands behind one, has been audited. ∗1 to ∗13 have not been, and nothing here clears them.", ""]
     if unsettled:
         out += [f"UNRESOLVED: {', '.join(star(m) for m in sorted(unsettled, key=order))}. The text does not settle the class, so it counts neither as PARTIAL nor as cleared.",
                 "Routes that go back to one: " + ("; ".join(f"{star(n)} ({local[n]}) to {names(open2[n])}" for n in sorted(open2, key=order)) or "none") + ". Such a route inherits UNRESOLVED, even if a PARTIAL one stands behind it too.", ""]

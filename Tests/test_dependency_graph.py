@@ -1,5 +1,5 @@
 """Controls for the cross-section dependency graph (CC-143). No Lean needed."""
-import sys, tempfile, unittest
+import itertools, random, sys, tempfile, unittest
 from collections import defaultdict
 from pathlib import Path
 
@@ -184,6 +184,20 @@ class Impact(unittest.TestCase):
         self.assertEqual(im.freed(need, {"p", "q"}), {"a", "b", "d"})
         self.assertEqual(sum(im.shares(need, "abcd").values()), 3)
         self.assertEqual(im.best_sets(need, "abcd", 5), [(1, 1, [("p",), ("q",)]), (2, 3, [("p", "q")])])
+
+    def test_the_best_sets_are_those_found_by_trying_every_set(self):
+        """Trying every set took minutes once ∗34 was in. The faster search must give the same sets in the same order."""
+        rng = random.Random(34)
+        for _ in range(150):
+            need = {n: frozenset(rng.sample("pqrstuv", rng.randint(1, 5))) for n in range(rng.randint(1, 12))}
+            count = rng.sample(range(14), 10)
+            names = sorted({m for n in count if n in need for m in need[n]})
+            want = []
+            for k in range(1, min(6, len(names)) + 1):
+                frees = {p: sum(need[n] <= set(p) for n in count if n in need) for p in itertools.combinations(names, k)}
+                top = max(frees.values())
+                want.append((k, top, [p for p in frees if frees[p] == top]))
+            self.assertEqual(im.best_sets(need, count, 6), want)
 
     def test_an_unresolved_dependency_is_named(self):
         self.assertEqual(im.unresolved({"a": {"b"}, "u": {"b"}}, {"a": "EXACT", "b": "EXACT", "u": "UNRESOLVED"}), ({"u"}, {}))
@@ -637,7 +651,13 @@ class PrintedCitations(unittest.TestCase):
                 self.assertEqual(len(bg.audited_citations(Path(t), index, ["h/star32"])), wrong, (follows, full))
 
     def test_the_later_sections_are_covered(self):
-        self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32", "handover/star33"}, set(bg.AUDITED))
+        self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34"}, set(bg.AUDITED))
+
+    def test_a_remark_after_a_similar_proof_is_no_model(self):
+        """P. 271: "[Similar proof] The above two forms of the distributive law, and the associative law (∗34·21), are the only ones"."""
+        cites = [dict(entry="34.26", citation="34.21", place="prose"), dict(entry="32.35", citation="32.3", place="prose"), dict(entry="32.36", citation="32.3", place="prose")]
+        judged = {"34.26": {"basis": "as in"}, "32.35": {"basis": "as in"}, "32.36": {"basis": "lines"}}
+        self.assertEqual(bg.models_in_the_text(cites, judged, {"34.26": ["34.25"], "32.35": ["32.3"], "32.36": ["32.3"]}), [("32.35", "32.3")])
 
     def test_what_the_page_has_is_read_from_a_column_of_its_own(self):
         """Codex, review of ∗33, 6.1: ∗33·34 has "uncited: ∗22·44, by Syll" in the prose of its list by lines, and ∗33·32 prints Transp. What is said to be printed must
@@ -725,7 +745,7 @@ class Committed(unittest.TestCase):
             if r["with_omitted_partial"] != r["combined_partial"]:
                 more.add(f["number"])
         # Outside ∗23 and ∗25 only what goes back to them can differ, and only in the sources.
-        self.assertEqual({n for n in more if n[:3] not in ("∗23", "∗25")}, {"∗31·23", "∗31·24", "∗31·5", "∗33·32", "∗33·33", "∗33·34"})     # they go back to ∗23 or ∗25
+        self.assertEqual({n for n in more if n[:3] not in ("∗23", "∗25")}, {"∗31·23", "∗31·24", "∗31·5", "∗33·32", "∗33·33", "∗33·34", "∗34·73"})     # they go back to ∗23 or ∗25
         for n in more:
             self.assertEqual(mine[n]["with_omitted_class"], mine[n]["combined_class"], n)
 

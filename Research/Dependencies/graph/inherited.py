@@ -422,7 +422,7 @@ def page(judged, follow, omitted, read, order, star, rows, apart):
     out += [row([w, *(sum(judged[n]["basis"] == k for n in s) for s in (exact, a, b))]) for w, k in (("printed lines", "lines"), ("references alone", "references"))]
     old = {n for n in exact if order(n)[0] <= 25}
     if old != exact:
-        ends = [e for e in (25, 30, 31, 32) if e < max(order(n)[0] for n in exact)]
+        ends = [e for e in (25, 30, 31, 32, 33) if e < max(order(n)[0] for n in exact)]
         upto = [(e, {n for n in exact if order(n)[0] <= e}) for e in ends]
         out += ["", "Figures quoted earlier have a shorter range: " + "; ".join(f"through ∗{e}, {len(a & o)} and {len(b & o)} of {len(o)}" for e, o in upto) + ". Say which range is meant."]
     for s, name in ((a, "printed"), (b, "with_omitted")):
