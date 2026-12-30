@@ -87,6 +87,10 @@
     {
       "commit": "29232542c516297adc27ed71eb23dd37272bb820",
       "what": "PR #232 on #229, ∗31, converses of relations"
+    },
+    {
+      "commit": "e52dc595fcf4ee5709d50eb7ea0a32421bc2504b",
+      "what": "PR #234 on #232, ∗32, referents and relata of a given term"
     }
   ]
 }

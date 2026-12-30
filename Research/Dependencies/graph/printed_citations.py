@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Index the citations printed in PM ∗1-∗25, ∗30 and ∗31 from the transcription (CC-143).
+"""Index the citations printed in PM ∗1-∗25 and ∗30-∗32 from the transcription (CC-143).
 
     printed_citations.py <pg78050.html>        write printed-citations.csv beside this file
 
@@ -18,7 +18,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "printed-citations.csv"
-SECTIONS = {str(n) for n in (1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31)}
+SECTIONS = {str(n) for n in (1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32)}
 # PM's names for propositions. Several name a family: PM do not say which member is meant.
 NAMES = {
     "Taut": "1.2", "Add": "1.3", "Perm": "1.4", "Assoc": "1.5", "Sum": "1.6", "Abs": "2.01",

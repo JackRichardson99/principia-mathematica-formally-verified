@@ -27,7 +27,7 @@ from inherited import EVIDENCE, evidence, not_carried, page as inherited_page, p
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -459,7 +459,7 @@ class Entries:
                     self.add(n, "M3." + t, "definition", "Research.M3")
 
     def own_proofs(self, root):
-        """∗30 (PR #229) and ∗31 (PR #232). PM print a demonstration or references for each proposition, so there is no model. The proofs come with the audits."""
+        """∗30 (PR #229), ∗31 (PR #232) and ∗32 (PR #234). PM print a demonstration or references for each proposition, so there is no model. The proofs come with the audits."""
         for d in OWN_PROOFS:
             for r in table(root, d + "/STATEMENT-FIDELITY.csv"):
                 n = num(r["number"])
@@ -577,11 +577,11 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32"]
 STAR23 = "handover/cc-167"
 STAR24 = "handover/star24"
 STAR25 = "handover/star25"
-OWN_PROOFS = ["handover/star30", "handover/star31"]
+OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32"]
 # Where PM print no reference at all: the page that sends the reader to another number, and its words.
 ANALOGY = {"23": ("226", "precisely analogous", "22"), "25": ("241", "precisely as in", "24")}
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
@@ -623,7 +623,7 @@ SLIPS = {(n, wrong) for (n, _), wrong in ON_THE_PAGE.items() if wrong}
 SLIP = "in the transcription only, not in PM"
 # Citations that PM corrected themselves in the errata of 1912 (Vol. II, "Additional errata to Volume I"; PR #225 has the list):
 # (number, as corrected) -> as printed in 1910. The transcription's note says that the errata of all three volumes are worked in.
-CORRECTED = {("5.11", "2.5"): "2.51", ("5.12", "2.51"): "2.52", ("31.16", "23.35"): "21.35"}
+CORRECTED = {("5.11", "2.5"): "2.51", ("5.12", "2.51"): "2.52", ("31.16", "23.35"): "21.35", ("32.35", "32.3"): "32.2"}
 # Where it has worked in only a part: ∗31·16 has ∗21·35 in the 2nd and 4th lines (p. 253, page image), PM correct both, and the
 # transcription only the 2nd. The printed number stays in the index and in the graph under its own name, and nothing is reckoned from it.
 SUPERSEDED = {("31.16", "21.35")}
@@ -1200,13 +1200,19 @@ KNOWN_DIFFERENCES = {
     "22.391": ("22.39", ""), "22.392": ("22.39", ""),  # "similar proof"
     "22.621": ("22.62", ""), "22.69": ("22.68", ""),   # the proof is "as in" that number
     "31.14": ("23.02", ""), "31.16": ("23.04", ""),    # a definition that the audit names and PM do not
-    "31.15": ("31.14 23.03", ""), "31.22": ("31.21", ""), "31.24": ("31.23", "")}      # "similar proof": the one before it
+    "31.15": ("31.14 23.03", ""), "31.22": ("31.21", ""), "31.24": ("31.23", ""),      # "similar proof": the one before it
+    "32.15": ("32.14", ""), "32.241": ("32.24", ""),   # the same
+    **{f"32.3{i}": ("32.3", "") for i in range(1, 6)}}  # the note below them, as PM corrected it: see IN_A_NOTE
 
 # Names that PM print and the list by lines of ∗24 (#218) leaves out. They are propositional and stand there under T1. No class turns on them.
 NAMES_NOT_LISTED = {"24.52": {"Transp"}, "24.54": {"Transp"}, "24.55": {"Transp"}, "24.57": {"Transp", "Exp"}, "24.571": {"Imp"}}
 
 # Names that PM print and "citations_as_printed" of ∗30 (#229) leaves out. The list by lines there has them.
 NAMES_NOT_IN_FULL = {"30.341": {"Comm"}, "30.36": {"Imp"}, "30.37": {"Ass"}}
+
+# Where PM name the model in a note below and not at the proposition. "The proofs of the above propositions are similar to that of ∗32·2" (p. 259, page image)
+# stands after ∗32·35, and PM's errata of 1912 have ∗32·3. The index has the note as running text at ∗32·35; the audit's full list has the printed number.
+IN_A_NOTE = {f"32.3{i}": {"32.2"} for i in range(1, 6)}
 
 
 def cites_in_proof(rows):
@@ -1241,7 +1247,7 @@ def audited_citations(root, rows, dirs=None):
                 full = r["citations_as_printed"]
                 named = lambda text: {w for w in names if re.search(rf"\b{w}\b", text)}
                 whole = ({num(k) for k in cited_numbers(full)} | named(full)) - {n}
-                page = {CORRECTED.get((n, c), c) for c in index[n]} - {n}
+                page = ({CORRECTED.get((n, c), c) for c in index[n]} | IN_A_NOTE.get(n, set())) - {n}
                 other = named(full) ^ named(r["printed_citations"] + " " + r["discharged_by_definition"])
                 if whole - page or page - whole != NAMES_NOT_IN_FULL.get(n, set()) or other:
                     out.append((n, d + ", citations_as_printed", whole - page, page - whole | other))
@@ -1276,7 +1282,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
     out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
-            "One count for each citation of an entry through ∗31, by place in the text. \"Demonstration\" takes in second",
+            "One count for each citation of an entry through ∗32, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
             row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
     c = Counter((r[3], r[2] == "prose") for r in status)

@@ -512,8 +512,18 @@ class PrintedCitations(unittest.TestCase):
                 (d / "ROUTE-CLASSES.csv").write_text(f"number,printed_citations,discharged_by_definition,citations_as_printed\n∗31·16,{follows},(∗23·04): dis,{full}\n", encoding="utf8")
                 self.assertEqual(len(bg.audited_citations(Path(t), index, ["h/star31"])), wrong, (follows, full))
 
+    def test_a_model_that_pm_name_in_a_note(self):
+        """∗32·31 to ·35: the note after ∗32·35 prints ∗32·2, and PM's errata of 1912 have ∗32·3."""
+        index = [dict(entry="32.31", page="259", citation="", family="", place="none")]
+        for follows, full, wrong in (("∗32·3 (similar proof)", "∗32·2, in the note below", 0), ("∗32·2", "∗32·2", 1), ("∗32·3", "∗32·3", 1), ("∗32·3", "", 1)):
+            with tempfile.TemporaryDirectory() as t:
+                d = Path(t) / "h/star32"
+                d.mkdir(parents=True)
+                (d / "ROUTE-CLASSES.csv").write_text(f'number,printed_citations,discharged_by_definition,citations_as_printed\n∗32·31,{follows},,"{full}"\n', encoding="utf8")
+                self.assertEqual(len(bg.audited_citations(Path(t), index, ["h/star32"])), wrong, (follows, full))
+
     def test_the_later_sections_are_covered(self):
-        self.assertLessEqual({"handover/star30", "handover/star31"}, set(bg.AUDITED))
+        self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32"}, set(bg.AUDITED))
 
 
 class Committed(unittest.TestCase):
