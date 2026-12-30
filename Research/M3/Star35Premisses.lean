@@ -1,7 +1,7 @@
 import Research.M3.Star35
 import Research.M3.Star34Premisses
 /-
-What ∗35 rests on. Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+What ∗35 rests on. Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗35, without running Lean; nothing here is independently verified. No existing file is changed.
 
   §1  ∗12·11 at "x ∈ α" and at "y ∈ β", each as a function of x and y (`Cyl11`). It holds for every α and β, both from ∗12·11 for expressions and from comprehension by order,
       with no condition on the orders of x and y

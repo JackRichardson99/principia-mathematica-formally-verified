@@ -1,7 +1,7 @@
 import Research.M3.Star35Kit
 /-
 ∗35, relations with limited domains and converse domains (pp. 278–290), in printed order within each section.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗35, without running Lean; nothing here is independently verified. No existing file is changed.
 
 `CONCORDANCE.csv` in `handover/star35` has the printed lines one by one. What the print leaves out is marked "uncited".
 

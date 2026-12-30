@@ -1,7 +1,7 @@
 # ∗37, plural descriptive functions: results and routes
 
 30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified,** and Codex has not seen it.
-Written on `claude/project-thread-z134r9` (PR #243, commit 25775e1), which has ∗36, with PR #232 at c5aeec7 merged in. The commits and PRs named below are those that the work was done with, and say nothing of where it has been merged since.
+Written on `claude/project-thread-z134r9` (PR #243, commit 3a49ed6), which has ∗36. The commits and PRs named below are those that the work was done with, and say nothing of where it has been merged since.
 The project's coordinator started ∗37 on 30 December under the authority that Jack delegated. Jack has not approved ∗37 in their own words. ∗38 is not begun.
 
 ## 1. Results

@@ -1,7 +1,7 @@
 import Research.M3.Star34Kit
 /-
 ∗34, the relative product of two relations (pp. 269–277), in printed order within each section.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗34, without running Lean; nothing here is independently verified. No existing file is changed.
 
 `CONCORDANCE.csv` in `handover/star34` has the printed lines one by one. What the print leaves out is marked "uncited".
 
