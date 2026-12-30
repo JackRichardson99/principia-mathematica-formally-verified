@@ -49,7 +49,7 @@ The estimates date from 18 December, before the ∗3–∗5 proofs were finished
 
 ### M2 in draft — 29 December 2026
 
-Draft pull requests now reach every chapter of M2, ∗9–∗14 and ∗20–∗25; ∗9·6 to ∗9·63 are only partly formalized. They are provisional, not merged and not independently verified. The [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/bf186b611fb15d7a44918677f91c4993d99d7dc1/handover/cc-190/CC-190-REVIEW-PACKAGE.md) ([#227](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/227)) is the place to start, and the [tracker](VOLUME-I-TRACKER.md#where-each-part-stands) lists the pull requests by chapter. Before M2 can close:
+Draft pull requests now reach every chapter of M2, ∗9–∗14 and ∗20–∗25; ∗9·6 to ∗9·63 are only partly formalized. They are provisional, not merged and not independently verified. The [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/f5d346f53531c7c063fa09ac9b79fe121ff1aaee/handover/cc-190/CC-190-REVIEW-PACKAGE.md) ([#227](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/227)) is the place to start, and the [tracker](VOLUME-I-TRACKER.md#where-each-part-stands) lists the pull requests by chapter. Before M2 can close:
 
 - the definitions of the calculi need review, since every result in the drafts depends on them;
 - the encoding is still to be settled. The reading of ∗9·1 used for now is a provisional working choice, and the alternatives are kept;
@@ -67,14 +67,15 @@ M3 has begun in draft, on the same provisional footing:
 | ∗33 | 69 | 7 | 7 | 6 | 48 | 1 | [#237](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/237) |
 | ∗34 | 53 | 15 | 2 | 4 | 32 | 0 | [#239](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/239) |
 | ∗35 | 97 | 20 | 13 | 0 | 58 | 6 | [#241](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/241) |
+| ∗36 | 23 | 12 | 0 | 0 | 11 | 0 | [#243](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/243) |
 
 The first-edition body remains the formalization base; log variants alongside propositions now, rather than delaying them until M9. Milestone ranges preserve gaps in the original numbering and are not a claim of complete coverage of any omitted matter. Each milestone begins with a census and ends with a reproducible release candidate and independent editorial review.
 
 ## Next steps
 
 1. Independent review of Section A, beginning with the 24 routes that differ from the printed ones.
-2. Review the drafts of ∗9–∗25 in the order given in §10 of the [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/bf186b611fb15d7a44918677f91c4993d99d7dc1/handover/cc-190/CC-190-REVIEW-PACKAGE.md), then ∗30 to ∗35.
+2. Review the drafts of ∗9–∗25 in the order given in §10 of the [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/f5d346f53531c7c063fa09ac9b79fe121ff1aaee/handover/cc-190/CC-190-REVIEW-PACKAGE.md), then ∗30 to ∗36.
 3. Decide which drafts to merge, and in what order.
-4. Inventory each chapter of ∗36–∗38 from the printed pages before its proofs are attempted.
+4. Inventory ∗37 and ∗38 from the printed pages before its proofs are attempted.
 
 [Research tracking and governance](Research/Methodology/README.md) specifies review states, working issue fields and release gates. AI assistance: ChatGPT drafted this roadmap under the project lead's direction. Claude brought it up to date on 29 and 30 December 2026.

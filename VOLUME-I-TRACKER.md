@@ -1,6 +1,6 @@
 # Volume I Formalization Tracker
 
-**Updated 30 December 2026.** `main` holds Section A only. Work on ∗9–∗25 and ∗30–∗35 is in draft pull requests: provisional, not merged and not independently verified.
+**Updated 30 December 2026.** `main` holds Section A only. Work on ∗9–∗25 and ∗30–∗36 is in draft pull requests: provisional, not merged and not independently verified.
 
 ## Where each part stands
 
@@ -19,11 +19,12 @@
 | ∗33 | – | 69 propositions, [#237](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/237) |
 | ∗34 | – | 53 propositions, [#239](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/239) |
 | ∗35 | – | 97 propositions, [#241](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/241) |
-| ∗36–∗97 | – | No results yet |
+| ∗36 | – | 23 propositions, [#243](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/243) |
+| ∗37–∗97 | – | No results yet |
 
-**Reading the drafts.** About 200 pull requests are open, and most are stacked checkpoints kept for the record. Start with the [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/bf186b611fb15d7a44918677f91c4993d99d7dc1/handover/cc-190/CC-190-REVIEW-PACKAGE.md) in [#227](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/227): it names the current head of each line of work, corrections to earlier drafts, open questions and the commands to reproduce the checks. The package ends at ∗25. [#242](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/242) holds the dependency graph through ∗35 and [#225](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/225) the readings of the printed pages.
+**Reading the drafts.** About 200 pull requests are open, and most are stacked checkpoints kept for the record. Start with the [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/f5d346f53531c7c063fa09ac9b79fe121ff1aaee/handover/cc-190/CC-190-REVIEW-PACKAGE.md) in [#227](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/227): it names the current head of each line of work, corrections to earlier drafts, open questions and the commands to reproduce the checks. The package ends at ∗25. [#244](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/244) holds the dependency graph through ∗36 and [#225](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/225) the readings of the printed pages.
 
-**Provisional fidelity classes** of the 747 routes of ∗14, ∗20–∗25 and ∗30–∗35: 275 EXACT, 163 EXACT-ANALOGUE, 30 RECONSTRUCTED, 271 PARTIAL, 8 UNRESOLVED. Of the 275 routes with local class EXACT, 161 inherit PARTIAL through the printed citations, and 185 through the expanded graph, which adds the references PM say they omit. Another 13, ∗33·51 and twelve in ∗35, inherit UNRESOLVED. In ∗35, 16 classes (9 EXACT, 7 EXACT-ANALOGUE) rest on a provisional reading of the authors' notice on p. 272 about omitted final steps; without it those routes would be PARTIAL. ∗1–∗13 have no classes under this standard. The [README](README.md#work-in-draft--9-to-35) explains the terms.
+**Provisional fidelity classes** of the 770 routes of ∗14, ∗20–∗25 and ∗30–∗36: 287 EXACT, 163 EXACT-ANALOGUE, 30 RECONSTRUCTED, 282 PARTIAL, 8 UNRESOLVED. Of the 287 routes with local class EXACT, 161 inherit PARTIAL through the printed citations, and 187 through the expanded graph, which adds the references PM say they omit. A proof “as in” another is followed to that model, and not to what the adapted proof uses in place of the model's citations. Another 23 routes, in ∗33, ∗35 and ∗36, inherit UNRESOLVED. In ∗35, 16 classes (9 EXACT, 7 EXACT-ANALOGUE) rest on a provisional reading of the authors' notice on p. 272 about omitted final steps; without it those routes would be PARTIAL. ∗1–∗13 have no classes under this standard. The [README](README.md#work-in-draft--9-to-36) explains the terms.
 
 ## Section A
 
