@@ -23,7 +23,7 @@ number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emenda
 ∗34·31,272,proposition,∃̇! (P | Q) .⊃. ∃̇! P . ∃̇! Q,∃̇! (P | Q) .⊃. ∃̇! P . ∃̇! Q,AS PRINTED,,,,p34_31
 ∗34·32,272,proposition,P = Λ .∨. Q = Λ̇ :⊃. P | Q = Λ,P = Λ̇ .∨. Q = Λ̇ :⊃. P | Q = Λ̇,EMENDED (dots),"our own, in the statement: Λ̇ for the first Λ and the last","P and P | Q are relations; the middle one is printed with its dot; ∗25·51, which is cited, is about Λ̇",,p34_32
 ∗34·33,273,proposition,x ∈ DʻR .≡. x(R | R̆)x,x ∈ DʻR .≡. x(R | R̆)x,AS PRINTED,,,,p34_33
-∗34·34,273,proposition,R ⋐ P . S ⋐ Q .⊃. R | S ⋐ P | Q,R ⋐ P . S ⋐ Q .⊃. R | S ⋐ P | Q,AS PRINTED,,,"also p. 269, in the summary",p34_34
+∗34·34,273,proposition,R ⋐ P . S ⋐ Q .⊃. R | S ⋐ P | Q,R ⋐ P . S ⋐ Q .⊃. R | S ⋐ P | Q,AS PRINTED,,,"also p. 269, in the summary. The transcription has P Q for P | Q here, and R S, P Q for R | S, P | Q in line (2); the page has the bars",p34_34
 ∗34·35,273,proposition,∃̇! R . ᗡʻR ⊂ DʻP .⊃. ∃̇! R | P,∃̇! R . ᗡʻR ⊂ DʻP .⊃. ∃̇! R | P,AS PRINTED,,,,p34_35
 ∗34·351,273,proposition,∃̇! R . DʻR ⊂ ᗡʻP .⊃. ∃̇! P | R,∃̇! R . DʻR ⊂ ᗡʻP .⊃. ∃̇! P | R,AS PRINTED,,,,p34_351
 ∗34·36,273,proposition,Dʻ(P | Q) ⊂ DʻP . ᗡʻ(P | Q) ⊂ ᗡʻQ,Dʻ(P | Q) ⊂ DʻP . ᗡʻ(P | Q) ⊂ ᗡʻQ,AS PRINTED,,,"also p. 269, in the summary. The page has ᗡʻP in line (2), and so has the transcription",p34_36

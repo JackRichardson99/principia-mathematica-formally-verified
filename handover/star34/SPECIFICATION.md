@@ -22,6 +22,7 @@
 |---|---|---|
 | ∗34·2, 3rd line | ∗31·11 | ∗34·11 |
 | ∗34·23, 1st line | ∗34·1 | the asterisk is left out |
+| ∗34·34, the statement and line (2) | P \| Q; R \| S, P \| Q | P Q; R S, P Q: the bars are lost |
 | ∗34·6, 4th line | (∃z) . xRz . zSy : (∃z) . xSz . zSy | (∃z) . xRz . zRy : …, PM's own correction, worked in without a mark |
 | ∗34·7 ·701 | Cnvʻ | the ʻ is left out |
 
@@ -75,6 +76,6 @@
 - **"α = β = γ"** in ∗34·8 is "α = β . β = γ", and "p ≡ q ≡ r" in the lines is "p ≡ q . q ≡ r".
 - **∗22·33 at descriptions** (·11 ·3) is ∗20·3 at the class itself, as was accepted for ∗33. That ∗12·1 may be had for it is shown by ∗20·57.
 - **∗34·1 and ∗21·43 at (CnvʻR̆) | S** (·202 ·203) are taken at the relation that ∗34·01 makes of it, and at no description, so that ∗21·57 is not asked for (`ROUTES.md` §3).
-- **∗11·2 at ∗34·51** is cited for an exchange of (∃w) and (∃z), where ∗11·23 has it for "∃". So it was read at ∗33·24.
+- **∗11·2 at ∗34·51** is cited for an exchange of (∃w) and (∃z), where ∗11·23 has it for "∃". It gives it through (∗11·03) and (∗10·01) (`ROUTES.md` §3). So it was read at ∗33·24.
 - **"R ⊍ S²"** and the like: ² binds closer than | and ⊍.
 - **"(1) . (2) . ⊃⊢. Prop"** and the like are ∗1 to ∗5.

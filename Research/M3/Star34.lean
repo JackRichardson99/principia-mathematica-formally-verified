@@ -222,7 +222,7 @@ theorem p34_27 : Pr G Ax (P ≐ P' ⊃ᶠ P.prod Q ≐ P'.prod Q) := by
   have o := ok2 (tyM Q) hy hz
   exact lin1 E0.cc (atEq (Ax := Ax) P P' hx hy) fun _ => lin0 (by sig) (by prop) -- ∗21·43, ∗11·401
 omit Pb in
-/-- **∗34·28**: R = R′ .⊃. P | R = P | R′. "Similar proof", with the same uncited exchange, of (x) and (y). -/
+/-- **∗34·28**: R = R′ .⊃. P | R = P | R′. "Similar proof": (y) has to come within (x) and (z), uncited (∗11·2) as in the model; `EXCHANGES.csv` has the steps. -/
 theorem p34_28 : Pr G Ax (Q ≐ Q' ⊃ᶠ P.prod Q ≐ P.prod Q') := by
   have oC := okE Q Q'
   refine s_impT E0.cc (genC2 E0.rich P2.pa.1 P2.pa.2.1 (u := (P.prod Q).f ≡ᶠ (P.prod Q').f) (tyI (P.prod Q).ty (P.prod Q').ty) oC fun x z hx hz => ?_) (s_iff1 E0.cc (k20_15 (P.prod Q) (P.prod Q')))
@@ -708,15 +708,20 @@ theorem p34_63 : Pr G Ax (CnvD R.sq (isRel (A2 a a) (cnvSq R))) := by
     rw [show rat2 x y (cnvM R.sq) = cnvAt R.sq x y from open_xDy (ty_cnvV _) x y]
     have l1 := p31_131 (Ax := Ax) R.sq hx hy -- ∗31·131
     have l2 := p34_5 (Ax := Ax) R hy hx -- ∗34·5
-    have l3 : Pr G Ax (Th a ∊R ∊R y x ≡ᶠ Th a (cnvM R) (cnvM R) x y) := by -- ∗31·131 . ∗10·281
-      refine ex_iff E0.rich E0.cc P0.pa.1 (ty_Th hy hx (tyM R) (tyM R)) (ty_Th hx hy (ty_cnvM R) (ty_cnvM R)) fun z hz => ?_
+    have l3 : Pr G Ax (Th a ∊R ∊R y x ≡ᶠ Th a ∊R.cnv ∊R.cnv x y) := by -- the printed line, with R̆: ∗31·131 . ∗10·281, and ∗31·11, uncited
+      refine ex_iff E0.rich E0.cc P0.pa.1 (ty_Th hy hx (tyM R) (tyM R)) (ty_Th hx hy (tyM R.cnv) (tyM R.cnv)) fun z hz => ?_
       rw [at_Th, at_Th]
       have m1 := p31_131 (Ax := Ax) R hx hz; have m2 := p31_131 (Ax := Ax) R hz hy
       rw [show cnvAt R x z = rat2 x z (cnvM R) from (open_xDy (ty_cnvV _) x z).symm] at m1
       rw [show cnvAt R z y = rat2 z y (cnvM R) from (open_xDy (ty_cnvV _) z y).symm] at m2
-      exact lin1 E0.cc m1 fun _ => lin1 E0.cc m2 fun _ => lin0 (by sig) (by prop)
+      have n1 : Pr G Ax (rat2 x z ∊R.cnv ≡ᶠ rat2 x z (cnvM R)) := Fa.at2 E0.cc (cnvF (Ax := Ax) R) hx hz; have n2 : Pr G Ax (rat2 z y ∊R.cnv ≡ᶠ rat2 z y (cnvM R)) := Fa.at2 E0.cc (cnvF (Ax := Ax) R) hz hy
+      exact lin1 E0.cc m1 fun _ => lin1 E0.cc m2 fun _ => lin1 E0.cc n1 fun _ => lin1 E0.cc n2 fun _ => lin0 (by sig) (by prop)
+    have l3' : Pr G Ax (Th a ∊R.cnv ∊R.cnv x y ≡ᶠ Th a (cnvM R) (cnvM R) x y) := -- from R̆ to Cnv‘R: ∗31·131, and ∗31·11, uncited
+      Th_iff hx hy (tyM R.cnv) (tyM R.cnv) (ty_cnvM R) (ty_cnvM R) E0.rich E0.cc fun z hz => by
+        have n1 : Pr G Ax (rat2 x z ∊R.cnv ≡ᶠ rat2 x z (cnvM R)) := Fa.at2 E0.cc (cnvF (Ax := Ax) R) hx hz; have n2 : Pr G Ax (rat2 z y ∊R.cnv ≡ᶠ rat2 z y (cnvM R)) := Fa.at2 E0.cc (cnvF (Ax := Ax) R) hz hy
+        exact lin1 E0.cc n1 fun _ => lin1 E0.cc n2 fun _ => lin0 (by sig) (by prop)
     have l4 := prK_at (Ax := Ax) (ty_cnvM R) (ty_cnvM R) hx hy -- ∗34·5, for (Cnv‘R)²
-    exact iff_syll E0.cc l1 (iff_syll E0.cc l2 (iff_syll E0.cc l3 (iff_comm' E0.cc l4)))
+    exact iff_syll E0.cc l1 (iff_syll E0.cc l2 (iff_syll E0.cc l3 (iff_syll E0.cc l3' (iff_comm' E0.cc l4))))
   exact by_iff E0.cc k.2 (put_43 (ty_cnvV R.sq) (isCnv R.sq) (cnvSq R))
 end Cnv63
 
@@ -915,7 +920,7 @@ theorem p34_82 {x : Nat} (hx : G x = some a) : Pr G Ax (Hs R ⊃ᶠ (DoD (mD (Ax
 /-- "R⃖‘x = R⃖‘y". -/
 abbrev eqL [PrA (A2 a a)] [PrA (A1 a)] (R : Rl G a a) (x y : Nat) : RF := IotaEq id (A1 a) (refV R.cnv x) (refV R.cnv y)
 omit Z0 F0 w1 k1 w2 k2 in
-/-- **∗34·83**: R = R̆ . R² ⋐ R . xRy .⊃. R⃖‘x = R⃖‘y. Uncited: ∗21·43, and ∗20·59 to turn ∗32·111 round. -/
+/-- **∗34·83**: R = R̆ . R² ⋐ R . xRy .⊃. R⃖‘x = R⃖‘y. Uncited: ∗21·43. ∗32·111 has the class first, as ∗20·57 wants it, and p. 257 lets ∗20·57 go. -/
 theorem p34_83 {x y : Nat} (hx : G x = some a) (hy : G y = some a) : Pr G Ax (Hs R ⋏ rat2 x y ∊R ⊃ᶠ eqL R x y) := by
   have cc := E0.cc
   have oH : OK G (Hs R ⋏ rat2 x y ∊R) := ⟨okHs R, ok2 (tyM R) hx hy⟩

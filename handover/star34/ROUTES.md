@@ -1,6 +1,6 @@
 # ∗34, the relative product of two relations: results and routes
 
-30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.** Codex has not reviewed it yet.
+30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.** Codex reviewed the first edition (commit 7ae853e); §9 says what changed.
 Base: `claude/project-thread-vw47f9` (PR #237, commit 24b063e), which has ∗33; it is unchanged.
 The project's coordinator started ∗34 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗33 (§8). Jack has not approved ∗34 in his own words. Nothing beyond ∗34 is begun.
 
@@ -9,7 +9,7 @@ The project's coordinator started ∗34 on 30 December under the authority that 
 - **∗34 is complete: 4 definitions and 53 propositions, all proved, in printed order.** 50 are proved as printed. In ∗34·12 a letter is wrong, and in ∗34·301 ·32 dots are missing over Λ; what is meant is plain from the propositions that PM cite.
 - **Provisional local classes: 15 EXACT, 2 EXACT-ANALOGUE, 4 RECONSTRUCTED, 32 PARTIAL, none UNRESOLVED.** PM print lines at 32 propositions, references only at 15, and send the reader to another proof at 6. There is something printed at every one.
 - **Of the 15 EXACT, 11 inherit PARTIAL and 4 inherit EXACT-ANALOGUE** (∗34·1 ·5 ·51 ·54). Both EXACT-ANALOGUE inherit PARTIAL. Quote the classes only with that (§4).
-- **No class turns on the notice of p. 272,** which is switched off. One route has an ending of the kind it speaks of, ∗34·63, and that is PARTIAL for another reason too (§3).
+- **No class turns on the notice of p. 272.** One route has an ending of the kind it speaks of, ∗34·63. The notice does not cover it, and it is PARTIAL for other reasons too (§3).
 - **The relative product exists whatever the orders, by ∗12·11.** By comprehension by order it exists if the middle term is of no higher order than the higher of the outer two. All 53 follow from ∗12·1 and ∗12·11, and all 53 from comprehension by order under conditions (§5).
 - **No new primitive** was needed.
 
@@ -27,7 +27,7 @@ The project's coordinator started ∗34 on 30 December under the authority that 
 | `TACIT-STEPS.csv` | uncited quantifier steps that the standard allows, and steps of the Lean proof only |
 | `T4-STEPS.csv` | references left out under a notice of PM: ∗20·43 (p. 221), and ∗20·57 (p. 257), each with its evidence |
 | `EXCHANGES.csv` | every exchange of quantifiers: five cited, three not |
-| `P272-ENDINGS.csv` | the route with an ending that the notice of p. 272 might cover |
+| `P272-ENDINGS.csv` | the route with an ending of the kind that the notice of p. 272 speaks of, refused |
 | `UNAUDITED-DEPENDENCIES.csv` | for each route, the numbers of ∗1 to ∗13 behind it, which have no class |
 | `ROUTE-CLASSES.csv` | the second to fourth records in one table, for the dependency graph |
 | `VERIFIED-DECLARATIONS.csv` | the 149 theorems with their axioms |
@@ -43,7 +43,7 @@ The Lean proofs work at names x, y, z, as PM do with real variables, and general
 
 ## 3. Local classes
 
-Standard: CC-126, version 2.3, with §§4.7 and 4.8 (PR #222, commit 6e788d8), themselves provisional.
+Standard: CC-126, version 2.3, with §§4.7 and 4.8 (PR #222, commit b70a543), themselves provisional.
 
 | Class | Routes | |
 |---|---|---|
@@ -72,7 +72,7 @@ A route can stand in more than one row.
 | ∗23·41 | ·81 |
 | ∗31·12, a converse of a converse | ·7 ·701 |
 | ∗14·131 ·144 | ·42 |
-| ∗20·59, to have ∗32·111 with the class first | ·83 |
+| ∗31·11, from the description CnvʻR to R̆ | ·63 |
 
 PM do cite several of these at other places of ∗34: ∗21·43 at ·2 ·202 ·21, ∗25·51 at ·32, ∗11·2 at ·34 ·51. So their omission is no rule of theirs.
 
@@ -83,11 +83,15 @@ PM do cite several of these at other places of ∗34: ∗21·43 at ·2 ·202 ·2
 | Cited | ∗11·24 at ·3; ∗11·6 at ·21, where the two middle variables change places; ∗11·2 at ·34 ·51; ∗11·23 at ·36 |
 | **Not cited** | **·27 and ·28,** where (y) must come within (x) and (z) before ∗10·281; **·55,** from (x,z) : (y) to (x,y,z) |
 
-At ·28 the model, ·27, leaves the same exchange uncited, so that "Similar proof" does not excuse it (standard §6). If uncited exchanges were let go, ·27 and ·55 would be EXACT and ·28 EXACT-ANALOGUE, and nothing else would change.
+At ·28 the model, ·27, leaves the same exchange uncited, so that "Similar proof" does not excuse it (standard §6). From y, z, x to x, z, y are three exchanges of neighbours: y, x, z, then x, y, z, then x, z, y. If (x) is put in front, by ∗10·11·21, only the last is left. The Lean proofs take the three at names and generalize in the new order; that hides the steps, and is not a way round them.
+
+**At ·51 the cited ∗11·2 is about "(x,y)" and is used for "∃".** By (∗11·03) and (∗10·01) (∃w,z) . φ is ∼{(w) : ∼∼(z) . ∼φ}. The double negation goes by ∗4·13 and T3-07, ∗11·2 exchanges (w) and (z) before ∼φ, and the same steps lead back. So what is exchanged is exchanged by the printed reference, and the route is EXACT. The Lean proof uses ∗11·23, which says it at once. The same account serves for ∗33·24, where ∗11·2 is cited so.
+
+If uncited exchanges were let go, ·27 and ·55 would be EXACT and ·28 EXACT-ANALOGUE, and nothing else would change.
 
 ### The notice of p. 272: listed apart
 
-"We shall in future omit these steps, and write '⊃⊢. Prop' after we have established xRy .≡. xSy or Hp .⊃: xRy .≡. xSy." It stands before ∗34·3 and is switched off (standard §4.8 (2)). An omission that it might cover counts here as uncited.
+"We shall in future omit these steps, and write '⊃⊢. Prop' after we have established xRy .≡. xSy or Hp .⊃: xRy .≡. xSy." It stands before ∗34·3, and is in force from there, provisionally, since Codex's review of ∗34 (standard §4.8 (2)). It refuses every description.
 
 | | |
 |---|---|
@@ -95,19 +99,20 @@ At ·28 the model, ·27, leaves the same exchange uncited, so that "Similar proo
 | Last line, as printed | x{Cnvʻ(R²)}y .≡: yR²x : ≡: (∃z) . yRz . zRx : ≡: (∃z) . xR̆z . zR̆y : ≡: x(CnvʻR)²y :⊃⊢. Prop |
 | Last line, normalized | x{Cnvʻ(R²)}y .≡. x(CnvʻR)²y |
 | Proposition | Cnvʻ(R²) = (CnvʻR)² |
-| Would be left out | ∗11·11 and ∗21·43 |
+| Left out by the notice | nothing: refused. For a letter it would be ∗11·11 and ∗21·43 |
 | Obligations | ∗21·57, for the description Cnvʻ(R²): uncited |
-| Class, with the notice off or on | **PARTIAL either way.** The notice supplies nothing for a description, and ∗21·57 is wanting whatever is decided |
+| Class | **PARTIAL in any case.** The notice supplies nothing for a description, and ∗21·57 and ∗31·11 are wanting whatever is decided |
 
 **So no class of ∗34 turns on p. 272.** These are not uses of it:
-- *∗34·25 ·26* end so, without ∗21·43, but stand before the notice, which says "in future".
+- *∗34·25 ·26* end so, without ∗21·43, but stand before the notice, which says "in future" and does not reach back.
 - *∗34·8 ·82 ·83 ·841* use ∗21·43 within the proof.
 - *∗34·702 ·703* end with an equation of classes; ∗10·11 is cited, and p. 221 lets ∗20·43 go.
 
 ### The notice of p. 257
 
 It is kept as narrow as the standard has it: ∗20·57 only, the identity cited at the place, and the class first.
-**One route uses it, ∗34·83, twice,** for R⃖ʻx and R⃖ʻy, with ∗32·111 cited. ∗32·111 has the description first, so that ∗20·59 is wanting; and ∗21·43 is wanting too. The route stays PARTIAL.
+**One route uses it, ∗34·83, twice,** for R⃖ʻx and R⃖ʻy, with ∗32·111 cited. ∗32·111 is ẑ(xRz) = R⃖ʻx, with the class first, as ∗20·57 has it; it is ∗32·131 that has the description first. So both uses are within the notice as it stands. The route is PARTIAL all the same, for ∗21·43 in its first line.
+In Lean both descriptions are put in at once, by what is a member of each, and one use of `Is.eq43` serves for the two; what that lemma rests on is the construction of `rIs`, and is no part of PM's route.
 
 | Reading | Leave PARTIAL | Result (EXACT, EXACT-ANALOGUE, RECONSTRUCTED, PARTIAL) |
 |---|---|---|
@@ -132,13 +137,15 @@ Nothing of this has been adopted. At the other nine routes with ∗20·57 someth
 | ∗34·12, in the statement | S⃗ʻx | S⃗ʻz | ours |
 | ∗34·301, in the statement | P \| Q = Λ | P \| Q = Λ̇ | ours |
 | ∗34·32, in the statement | P = Λ, P \| Q = Λ | P = Λ̇, P \| Q = Λ̇ | ours |
+| ∗34·302, 2nd line of the demonstration | P \| Q = Λ | P \| Q = Λ̇ | ours |
 | ∗34·34, 2nd line | ∗10·41 | ∗10·14 | ours |
 | ∗34·36, line (2) | z ∈ ᗡʻP | z ∈ ᗡʻQ | ours |
 | ∗34·37 | ∗33·161 | ∗33·16 | ours |
 
 - **∗34·12, ·32, ·34 and ·36 are RECONSTRUCTED for the emendation alone.** All else is as printed and cited.
-- **∗34·34 has another reading.** ∗10·41, (x) . φx .∨. (x) . ψx :⊃. (x) . φx ∨ ψx, has nothing to do where two general propositions are taken together at y. ∗10·14 does just that, with the same figures in another order. Or ∗10·41 is idle, and ∗10·1, which is cited beside it, is used twice; the Lean proof goes so. On that reading no emendation is needed and the route is EXACT.
+- **∗34·34: ∗10·14 is a conjecture of ours,** adopted after Codex's review. ∗10·41, (x) . φx .∨. (x) . ψx :⊃. (x) . φx ∨ ψx, has nothing to do where two general propositions are taken together at y. ∗10·14 does just that, with the same figures in another order. Or ∗10·41 is idle, and ∗10·1, which is cited beside it, is used twice; the Lean proof goes so. On that account no emendation is needed and the route would be EXACT. It shows that no other principle is wanted, and cannot show which number PM meant.
 - **∗34·36** has the slip in a line and not in the statement. "z ∈ ᗡʻ(P | Q) .⊃: z ∈ ᗡʻP" is not true in general, and the proposition has ᗡʻQ.
+- **In the demonstration of ∗34·302** the second line has "P | Q = Λ" for Λ̇. It is PARTIAL for other reasons.
 - **∗34·37:** ∗33·161, DʻR ⊂ CʻR . ᗡʻR ⊂ CʻR, cannot give an upper bound for Cʻ(P | Q). PM have it again in the next reference, where it is right.
 
 ## 4. Inherited classes
@@ -156,7 +163,7 @@ Nothing of this has been adopted. At the other nine routes with ∗20·57 someth
 **The four readings give the same class for every route.** They differ in the sources: with omitted references at ∗34·11 ·12 ·83, and with ∗23 and ∗25 taken by their counterparts at ·23 ·24 ·25 ·26 ·32 ·6 ·62 ·73.
 **∗33·103, which is UNRESOLVED, is behind no route of ∗34.** F does not come in.
 ∗34·34 and ·37 are followed by what is printed there, ∗10·41 and ∗33·161, and not by the numbers we read. Their inherited classes would be the same.
-The figures are worked out with `build_graph.py` of PR #238 (commit fe313c6) over the audits of ∗14 and ∗20 to ∗34, and its own checks find no difference.
+The figures are worked out with `build_graph.py` of PR #238 (commit fe313c6), and Codex got the same with that of PR #240 (commit 33bdfef), over the audits of ∗14 and ∗20 to ∗34, and its own checks find no difference.
 
 **∗1 to ∗13 have no classes, and count for nothing.** All 53 routes go back to some of them, 4 to 33 propositions each (`UNAUDITED-DEPENDENCIES.csv`, by the reading with omitted references).
 
@@ -173,20 +180,25 @@ The figures are worked out with `build_graph.py` of PR #238 (commit fe313c6) ove
 | … x and y of one order, and z of no higher | 3: ·4 ·41 ·42 (`star34_orderE`) |
 
 - **These conditions are sufficient. That they are necessary is not shown.** For the 16, "all of one order" is a convenience: DʻR and the arrows ask only for one order to be no higher than another, and I have not separated the cases.
-- **That the letters stand for predicative functions is a condition too,** and where it fails ∗12·11 at the letter is asked for.
-- **∗34·702 ·703 have instances that are not derivable without ∗12·11,** by any comprehension here, with ∗12·1 if wanted (`star34_not_free`): Cʻ(S | S̆) = DʻS says that there is DʻS, as at ∗33. For the others it is not settled.
+- **`star34_order` puts several products together** and so assumes a condition for each of the four. That one is enough for each of the 11 is read off the premisses of the single propositions (`p34_1` and so on), and is not what the joint theorem says.
+- **That each letter has a predicative function is a condition too** ("RdC"). A name of a predicative function has it. For any other function ∗12·11 at that letter is asked for.
+- **∗34·702 ·703 have instances that are not derivable without ∗12·11,** by any comprehension here, with ∗12·1 if wanted (`star34_not_free`): Cʻ(S | S̆) = DʻS says that there is DʻS, as at ∗33. The instance is a function of two individuals, of order 2 or more, in a well-formed context with no end of letters, and reducibility is given for one argument at most. It does not show that every premiss on the route is needed for every instance. For the others it is not settled.
 - **"Not derivable" means not derivable in general in the experimental calculi of `Research/M3`,** which are reconstructions. It is no theorem about PM's own system.
 - Existence, being non-empty, and equality are kept apart as at ∗33: ∃̇! (P | Q) is ∗34·3, and is never assumed.
 
 ## 6. Open questions, for Jack and Codex
 
-1. **∗34·202 ·203:** is (CnvʻR̆) | S to be taken as a relation, by ∗34·01? If not, both are PARTIAL (§3).
-2. **∗34·27 ·28 ·55:** does the order of the letters written below ⊃ or ≡ count as an order of quantifiers? I took it so, by ∗11·01, as at ∗33·28.
-3. **∗34·34:** RECONSTRUCTED with ∗10·14, or EXACT with ∗10·41 idle?
-4. **∗34·36:** does a slip in a line, which the proposition itself puts right, lower the class?
-5. **P. 272:** is it right that ∗34·63 is the only ending of that kind, and that no class turns on it? The first uses that could matter would then come after ∗34.
-6. **P. 257:** the widest reading would free four routes here (§3).
-7. **A second reader for pp. 269–277.** One reader, one copy.
+1. **P. 257:** the widest reading would free four routes here (§3). Kept narrow, as the coordinator decided on Codex's advice; the last word is Jack's.
+2. **∗21·57 at ∗34·2:** nothing lets it go for CnvʻP. If something did, ·2 would be EXACT.
+3. **A second reader for pp. 269–277, on the page images.** I read them on one copy, and Codex read the transcription.
+
+Answered by Codex's review, and provisional as the rest:
+- (CnvʻR̆) | S at ∗34·202 ·203 is a relation, by ∗34·01, and needs no ∗21·57.
+- The order of the letters below ⊃ or ≡ counts as an order of quantifiers: ∗34·27 ·28 ·55 are PARTIAL.
+- ∗34·34 is RECONSTRUCTED, with ∗10·14. The other account stays on record (§3).
+- ∗34·36 is RECONSTRUCTED: a slip in a line that we have to put right counts (§4.7).
+- No class of ∗34 turns on p. 272.
+- The other emendations are accepted. ∗35 may begin, on conditions.
 
 ## 7. Not shown
 
@@ -200,3 +212,21 @@ The figures are worked out with `build_graph.py` of PR #238 (commit fe313c6) ove
 
 149 theorems. Axioms: 19 none, 2 `propext`, 20 `propext` and `Quot.sound`, 108 `propext`, `Classical.choice` and `Quot.sound`. No `sorry`, `admit` or new axiom, and no earlier Lean file is changed.
 `check_cc012.py`, `check_handover_names.py` and the check of hashes in the workflow cover this directory too. No check was removed or relaxed.
+
+## 9. What Codex's review changed
+
+Codex reviewed commit 7ae853e on 30 December 2026 (`star34-review-reply.md` in the project's files). It found no statement to change, and got the same classes and inherited classes. I checked each correction against the page images of ∗34, the register of ∗32, the tables, the Lean files and the standard, and all of them hold. **No statement and no class has changed. One proof has, that of ∗34·63; it now goes through the printed third line.**
+
+| | Before | Now |
+|---|---|---|
+| ∗34·83 | ∗20·59 given as wanting, since ∗32·111 was taken to have the description first | removed: ∗32·111 has the class first. PARTIAL for ∗21·43 alone |
+| ∗34·63 | "every line as printed", with CnvʻR for the printed R̆ | the line has R̆, in Lean too, and ∗31·11 is recorded as wanting |
+| ∗34·4 | ∗10·24 at the second line not recorded | T3-05 |
+| ∗34·51 | ∗11·2 said to stand for ∗11·23 | how ∗11·2 gives it, with (∗11·03), (∗10·01) and T3-07 |
+| ∗34·28 | "an exchange of (x) and (y)" | the whole permutation |
+| ∗34·302 | the missing dot in the demonstration noted only | among the emendations |
+| ∗34·34 | an open question; the bars lost in the transcription not noted | RECONSTRUCTED with ∗10·14, the other account kept; noted (`SPECIFICATION.md` §1) |
+| p. 272 | switched off | in force from ∗34·3, and refused at ∗34·63 |
+| derivability | | what the joint theorem assumes, and what the negative result shows (§5) |
+
+∗31·11 at ·63 is a step further than the review, which left two ways open.
