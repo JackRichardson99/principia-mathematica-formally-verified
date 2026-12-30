@@ -54,11 +54,11 @@ ROUNDS = {"cc-145": [
     "cc-190": [
     (184, "838ead7e07cd17f0f067fa31135f29cc88d5083e", "a863a248", None, None),
     (185, "932faa5883868a4c4ce70a64ff3d83aa6ee4f7b9", "5f04b2aa", None, None),        # moved on 29 December, texts and comments
-    (220, "a07f556c97d086a610937402981327d5e886c699", "02d57f88", None, None),
+    (220, "d0ee22c7c989e936c864d0deb8848ace08afa495", "02d57f88", None, None),
     (221, "712434ce6881fb9857e06428dd14b47819405980", "5f7c0d7f", "cc-177", None),
-    (222, "5e9483e9bef1c965b5aa553f2222ab3e08403c4b", "b9bb758a", "fidelity-standard", "ROUTE-CLASSES.csv"),
-    (223, "5a57990390dc6cd92a85d88170b1300958117874", "82052fb2", "cc-167", "ROUTE-CLASSES.csv"),
-    (224, "ee3bb33cdbb2ac2485d9f9bad0d61bea8fd1ee60", "5a57990", "star25", "ROUTE-CLASSES.csv"),
+    (222, "bc89047cfb3bbabd31f75a9b584c3accac340641", "b9bb758a", "fidelity-standard", "ROUTE-CLASSES.csv"),
+    (223, "a7d79f2f1eb90d60b2a2c6e6023c538df05f8dfb", "82052fb2", "cc-167", "ROUTE-CLASSES.csv"),
+    (224, "87b637daa46f5f59d34ab3ab91163b394a35734c", "a7d79f2", "star25", "ROUTE-CLASSES.csv"),
     (225, "b52f9008c870b6f672f569f06923c4642a8db4ba", "0a7ae8af", None, None),
     (226, "c28a21d7998eee73a4b74bcdf0be04e2cd97ce92", "8242a2ad", "cc-189", None)]}       # below it: #209 and #221 joined
 # Pull requests that a checkpoint cites and that are not in its round or an earlier one: where they stood then.
