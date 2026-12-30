@@ -433,3 +433,34 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗25·61,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗24·24,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·24,,PARTIAL behind it
 ∗25·62,EXACT-ANALOGUE,as in,∗20·13 ∗20·14 ∗24·23,,PARTIAL behind it,∗20·13 ∗20·14 ∗21·13 ∗21·14 ∗24·23,,PARTIAL behind it
 ∗25·63,EXACT-ANALOGUE,as in,∗20·13 ∗20·14,,PARTIAL behind it,∗20·13 ∗20·14,,PARTIAL behind it
+∗30·1,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·11,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·12,EXACT,references,∗14·202,,PARTIAL behind it,∗14·202,,PARTIAL behind it
+∗30·13,EXACT,references,∗14·202 ∗14·32,,PARTIAL behind it,∗14·202 ∗14·32,,PARTIAL behind it
+∗30·14,EXACT,references,∗14·202,,PARTIAL behind it,∗14·202,,PARTIAL behind it
+∗30·141,EXACT,references,∗14·202,,PARTIAL behind it,∗14·202,,PARTIAL behind it
+∗30·142,EXACT,references,∗14·202,,PARTIAL behind it,∗14·202,,PARTIAL behind it
+∗30·15,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·16,EXACT,references,∗14·111,,PARTIAL behind it,∗14·111,,PARTIAL behind it
+∗30·17,EXACT,references,∗14·111,,PARTIAL behind it,∗14·111,,PARTIAL behind it
+∗30·18,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·19,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·2,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·21,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·22,PARTIAL,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·3,EXACT,references,∗14·202,,PARTIAL behind it,∗14·202,,PARTIAL behind it
+∗30·31,EXACT,references,∗14·202,,PARTIAL behind it,∗14·202,,PARTIAL behind it
+∗30·32,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·33,EXACT,references,∗14·202,,PARTIAL behind it,∗14·202,,PARTIAL behind it
+∗30·34,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·341,EXACT,lines,∗14·202,,PARTIAL behind it,∗14·202,,PARTIAL behind it
+∗30·35,EXACT,references,∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it,∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗30·36,EXACT,references,∗14·202 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it,∗14·202 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗30·37,PARTIAL,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·4,EXACT,references,∗14·202 ∗14·241,,PARTIAL behind it,∗14·202 ∗14·241,,PARTIAL behind it
+∗30·41,PARTIAL,lines,∗14·142 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it,∗14·142 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
+∗30·42,EXACT,references,∗14·142 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗30·41,,PARTIAL behind it,∗14·142 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗30·41,,PARTIAL behind it
+∗30·5,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·501,PARTIAL,lines,∗14·202,,PARTIAL behind it,∗14·202,,PARTIAL behind it
+∗30·51,PARTIAL,references,∗14·202 ∗30·501,,PARTIAL behind it,∗14·202 ∗30·501,,PARTIAL behind it
+∗30·52,PARTIAL,references,∗14·202 ∗30·501 ∗30·51,,PARTIAL behind it,∗14·202 ∗30·501 ∗30·51,,PARTIAL behind it

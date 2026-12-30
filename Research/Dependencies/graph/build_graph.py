@@ -27,7 +27,7 @@ from inherited import EVIDENCE, not_carried, page as inherited_page, permits
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -287,6 +287,7 @@ class Entries:
         self.star23(root)
         self.star24(root)
         self.star25(root)
+        self.star30(root)
         if self.missing:
             sys.exit("named in a table, not declared in Lean:\n  " + "\n  ".join(self.missing))
 
@@ -457,6 +458,15 @@ class Entries:
                 for t in r["lean"].split():
                     self.add(n, "M3." + t, "definition", "Research.M3")
 
+    def star30(self, root):
+        """∗30 (PR #229). PM print a demonstration or references for each proposition, so there is no model. The proofs come with the audit."""
+        for r in table(root, STAR30 + "/STATEMENT-FIDELITY.csv"):
+            n = num(r["number"])
+            self.entry(n, r["kind"], r["page"])
+            if r["kind"] == "definition":
+                for t in r["lean"].split():
+                    self.add(n, "M3." + t, "definition", "Research.M3")
+
     def star24(self, root):
         """∗24 (PR #218). The proofs come with the audit."""
         for r in table(root, STAR24 + "/STAR-24-INVENTORY.csv"):
@@ -566,10 +576,11 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30"]
 STAR23 = "handover/cc-167"
 STAR24 = "handover/star24"
 STAR25 = "handover/star25"
+STAR30 = "handover/star30"
 # Where PM print no reference at all: the page that sends the reader to another number, and its words.
 ANALOGY = {"23": ("226", "precisely analogous", "22"), "25": ("241", "precisely as in", "24")}
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
@@ -735,6 +746,8 @@ def check_columns(root, dirs=None):
         pairs = ["printed"] + ["with_omitted"] * (full or (root / d / "T4-STEPS.csv").exists()) + ["substituted", "substituted_with_omitted"] * full
         need = [c for p in pairs for c in READINGS[p]] + ["citations_substituted"] * model
         bad += [(d, "ROUTE-CLASSES.csv", c) for c in need if c not in rows[0]]
+        if any(int(num(r["number"]).split(".")[0]) >= 30 for r in rows) and "citations_as_printed" not in rows[0]:
+            bad.append((d, "ROUTE-CLASSES.csv", "citations_as_printed"))
         if own:
             bad += [(d, "INHERITED-FIDELITY.csv", c) for c in {**dict.fromkeys(need), **dict.fromkeys(rows[0])} if "inherit" in c and c not in own[0]]
     return bad
@@ -973,6 +986,8 @@ def build(root, raw):
         sys.exit(f"not in the transcription: {missing}")
     edges += [("printed", star(r["entry"]), star(r["citation"]), SLIP, "", "", f"p. {r['page']}", "the page has " + " ".join(star(c) for (n, c), w in ON_THE_PAGE.items() if (n, w) == (r["entry"], r["citation"])))
               for r in transcribed if (r["entry"], r["citation"]) in SLIPS]
+    if wrong := audited_citations(root, transcribed):
+        sys.exit("printed citations of an audit and of the index differ: " + "; ".join(f"{star(n)} in {d}, only there {sorted(a)}, only in the index {sorted(b)}" for n, d, a, b in wrong))
     cites = as_printed(transcribed)
     for r in cites:
         n, c = r["entry"], r["citation"]
@@ -1129,6 +1144,61 @@ def cross_check(root):
     return out
 
 
+# Where an audit and the index differ in the numbers that a printed proof cites, and why. (number: only in the audit, only in the index)
+KNOWN_DIFFERENCES = {
+    "14.111": ("", "14.03 14.04"),                     # definitions, which the audit has as T2
+    "20.631": ("20.01 10.121 20.151", ""), "20.632": ("20.01 10.122", ""), "20.633": ("11.07", ""),      # PM name them in the sentence
+    "20.701": ("", "12.1"),                            # "∗12·11 for ∗12·1": the one that is replaced
+    "22.391": ("22.39", ""), "22.392": ("22.39", ""),  # "similar proof"
+    "22.621": ("22.62", ""), "22.69": ("22.68", "")}   # the proof is "as in" that number
+
+# Names that PM print and the list by lines of ∗24 (#218) leaves out. They are propositional and stand there under T1. No class turns on them.
+NAMES_NOT_LISTED = {"24.52": {"Transp"}, "24.54": {"Transp"}, "24.55": {"Transp"}, "24.57": {"Transp", "Exp"}, "24.571": {"Imp"}}
+
+
+def cites_in_proof(rows):
+    """number -> what its first demonstration or its definition cites, names included, from the index put right from the page."""
+    out = defaultdict(set)
+    for r in as_printed(rows):
+        if r["citation"] and r["place"] not in ("prose", "second demonstration"):
+            out[r["entry"]].add(r["citation"])
+    return out
+
+
+def audited_citations(root, rows, dirs=None):
+    """The printed citations of the audits against the index: every audit whose routes have demonstrations of their own, so not ∗23 and ∗25.
+    Returns (number, table, only in the audit, only in the index), numbers alone, for each difference that is not a known one.
+    Names of propositions of ∗2 to ∗5 are compared where the audit has a list by lines (`CONCORDANCE.csv`) with what is printed."""
+    index, out = cites_in_proof(rows), []
+    names = {r["citation"] for r in rows if r["citation"] and "." not in r["citation"]}
+    for d in AUDITED if dirs is None else dirs:
+        routes = [r for r in table(root, d + "/ROUTE-CLASSES.csv") if num(r["number"]).split(".")[0] not in ANALOGY]
+        lines, column = defaultdict(str), "citation_as_printed_or_what_is_added"
+        if (root / d / "CONCORDANCE.csv").exists():
+            for r in table(root, d + "/CONCORDANCE.csv"):
+                lines[num(r["number"])] += " " + (r.get(column) or "")
+        for r in routes:
+            n = num(r["number"])
+            hand = {num(k) for k in cited_numbers(r["printed_citations"] + " " + r["discharged_by_definition"])} - {n}
+            seen = {c for c in index[n] if "." in c} - {n}
+            known = tuple(set(x.split()) for x in KNOWN_DIFFERENCES.get(n, ("", "")))
+            if (hand - seen, seen - hand) != known:
+                out.append((n, d, hand - seen, seen - hand))
+            if "citations_as_printed" in r:            # the audit's own full list: what the other two columns have between them
+                full = r["citations_as_printed"]
+                whole = {num(k) for k in cited_numbers(full)} - {n}
+                other = {w for w in names if re.search(rf"\b{w}\b", full)} ^ {w for w in names if re.search(rf"\b{w}\b", r["printed_citations"] + " " + r["discharged_by_definition"])}
+                if whole != hand or other:
+                    out.append((n, d + ", citations_as_printed", whole - hand, hand - whole | other))
+            if lines[n].strip():
+                text = lines[n] + " " + r["printed_citations"]
+                said = {w for w in names if re.search(rf"\b{w}\b", text)}
+                lost = index[n] - {num(k) for k in cited_numbers(text)} - said - {n}
+                if lost != NAMES_NOT_LISTED.get(n, set()) or said - index[n]:
+                    out.append((n, d + "/CONCORDANCE.csv", said - index[n], lost))
+    return out
+
+
 def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, fidelity):
     """GRAPH.md. Every figure is counted from the tables."""
     secs = [str(x) for x in SECTIONS if any(r[1] == str(x) for r in nodes)]
@@ -1151,7 +1221,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
     out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
-            "One count for each citation of an entry through ∗25, by place in the text. \"Demonstration\" takes in second",
+            "One count for each citation of an entry through ∗30, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
             row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
     c = Counter((r[3], r[2] == "prose") for r in status)

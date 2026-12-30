@@ -393,7 +393,8 @@ class Readings(unittest.TestCase):
             # ∗30 and later undertake all four, and so does an audit that has one of them (Codex's second review of ∗30)
             for row[0], drop, lost in (("∗30·1", bg.READINGS["substituted_with_omitted"], 2), ("∗24·1", ("inherits_substituted",), 1), ("∗24·1", [c for c in fields if "substituted" in c], 0)):
                 write("ROUTE-CLASSES.csv", [*drop, "citations_substituted"])
-                self.assertEqual(bg.check_columns(Path(t), ["h/b"]), [("h/b", "ROUTE-CLASSES.csv", c) for c in drop][:lost], row[0])
+                late = [("h/b", "ROUTE-CLASSES.csv", "citations_as_printed")] * row[0].startswith("∗30")
+                self.assertEqual(bg.check_columns(Path(t), ["h/b"]), [("h/b", "ROUTE-CLASSES.csv", c) for c in drop][:lost] + late, row[0])
             row[0] = "∗23·9"
             write("ROUTE-CLASSES.csv")
             for c in fields:
@@ -419,6 +420,40 @@ class Importing(unittest.TestCase):
         self.assertEqual(bg.derived_from({"number": "a", "derivation": "∗20·43; T3-07 (or T3-10); ∗20·43"}), ["∗20·43"])
         with self.assertRaises(SystemExit):
             bg.derived_from({"number": "b", "derivation": "turned round and joined, as above"})
+
+
+class PrintedCitations(unittest.TestCase):
+    """The citations of an audit against the index of the transcription (Codex's review of PR #230)."""
+    INDEX = [dict(entry="30.1", page="1", citation=c, family="", place=p) for c, p in (("14.1", "demonstration"), ("30.01", "definition"), ("Comm", "demonstration"), ("14.5", "prose"))] + \
+        [dict(entry="30.2", page="1", citation="Imp", family="", place="demonstration")]
+
+    def differences(self, cited, lines=None):
+        with tempfile.TemporaryDirectory() as t:
+            d = Path(t) / "h/star30"
+            d.mkdir(parents=True)
+            (d / "ROUTE-CLASSES.csv").write_text(f"number,printed_citations,discharged_by_definition\n∗30·1,{cited},\n", encoding="utf8")
+            if lines:
+                (d / "CONCORDANCE.csv").write_text(f"number,citation_as_printed_or_what_is_added\n∗30·1,{lines}\n", encoding="utf8")
+            return [(b, c) for _, _, b, c in bg.audited_citations(Path(t), self.INDEX, ["h/star30"])]
+
+    def test_a_lost_or_an_added_citation_is_found(self):
+        self.assertEqual(self.differences("∗14·1 ∗30·01", "∗14·1 . Comm . (∗30·01)"), [])
+        self.assertEqual(self.differences("∗14·1"), [(set(), {"30.01"})])
+        self.assertEqual(self.differences("∗14·1·5 ∗30·01"), [({"14.5"}, set())])
+        self.assertEqual(self.differences("∗14·1 ∗30·01", "∗14·1 . (∗30·01)"), [(set(), {"Comm"})])
+        self.assertEqual(self.differences("∗14·1 ∗30·01", "∗14·1 . Comm . Imp . (∗30·01)"), [({"Imp"}, set())])
+
+    def test_the_full_list_of_an_audit_is_compared(self):
+        """Codex's second review of ∗30, 1.5: a citation lost from `citations_as_printed` alone had passed."""
+        for full, gives in (("∗14·1 ∗30·01", []), ("∗14·1", [(set(), {"30.01"})]), ("", [(set(), {"14.1", "30.01"})]), ("∗14·1·5 ∗30·01", [({"14.5"}, set())])):
+            with tempfile.TemporaryDirectory() as t:
+                d = Path(t) / "h/star30"
+                d.mkdir(parents=True)
+                (d / "ROUTE-CLASSES.csv").write_text(f"number,printed_citations,discharged_by_definition,citations_as_printed\n∗30·1,∗14·1,∗30·01: dis,{full}\n", encoding="utf8")
+                self.assertEqual([(b, c) for _, _, b, c in bg.audited_citations(Path(t), self.INDEX, ["h/star30"])], gives, full)
+
+    def test_star_30_is_covered(self):
+        self.assertIn("handover/star30", bg.AUDITED)
 
 
 class Committed(unittest.TestCase):
