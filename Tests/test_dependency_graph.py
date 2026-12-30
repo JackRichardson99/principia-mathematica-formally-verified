@@ -595,7 +595,20 @@ class PrintedCitations(unittest.TestCase):
                 self.assertEqual(len(bg.audited_citations(Path(t), index, ["h/star32"])), wrong, (follows, full))
 
     def test_the_later_sections_are_covered(self):
-        self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32"}, set(bg.AUDITED))
+        self.assertLessEqual({"handover/star30", "handover/star31", "handover/star32", "handover/star33"}, set(bg.AUDITED))
+
+    def test_what_an_audit_adds_is_not_said_to_be_printed(self):
+        """∗33·34: a name after "uncited:" in the list by lines is the audit's own. It must not pass for a printed one either."""
+        index = [dict(entry="33.34", page="266", citation=c, family="2.05" if c == "Syll" else "", place="demonstration") for c in ("24.13", "Syll")]
+        for cell, printed, wrong in (("∗24·13; uncited: ∗22·44, by Syll", ("24.13",), 0), ("∗24·13; Syll", ("24.13",), 1),
+                                     ("∗24·13; uncited: ∗22·44, by Syll", ("24.13", "Syll"), 1), ("∗24·13; Syll", ("24.13", "Syll"), 0)):
+            rows = [r for r in index if r["citation"] in printed] + [dict(index[1], entry="1.1")]     # the name is known from elsewhere
+            with tempfile.TemporaryDirectory() as t:
+                d = Path(t) / "h/star33"
+                d.mkdir(parents=True)
+                (d / "ROUTE-CLASSES.csv").write_text("number,printed_citations,discharged_by_definition\n∗33·34,∗24·13,\n", encoding="utf8")
+                (d / "CONCORDANCE.csv").write_text(f'number,citation_as_printed_or_what_is_added\n∗33·34,"{cell}"\n', encoding="utf8")
+                self.assertEqual(len(bg.audited_citations(Path(t), rows, ["h/star33"])), wrong, (cell, printed))
 
 
 class Committed(unittest.TestCase):
@@ -664,7 +677,7 @@ class Committed(unittest.TestCase):
             if r["with_omitted_partial"] != r["combined_partial"]:
                 more.add(f["number"])
         # Outside ∗23 and ∗25 only what goes back to them can differ, and only in the sources.
-        self.assertEqual({n for n in more if n[:3] not in ("∗23", "∗25")}, {"∗31·23", "∗31·24", "∗31·5"})
+        self.assertEqual({n for n in more if n[:3] not in ("∗23", "∗25")}, {"∗31·23", "∗31·24", "∗31·5", "∗33·32", "∗33·33", "∗33·34"})     # they go back to ∗23 or ∗25
         for n in more:
             self.assertEqual(mine[n]["with_omitted_class"], mine[n]["combined_class"], n)
 

@@ -27,7 +27,7 @@ from inherited import EVIDENCE, evidence, not_carried, page as inherited_page, p
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32, 33]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -459,7 +459,7 @@ class Entries:
                     self.add(n, "M3." + t, "definition", "Research.M3")
 
     def own_proofs(self, root):
-        """∗30 (PR #229), ∗31 (PR #232) and ∗32 (PR #234). PM print a demonstration or references for each proposition, so there is no model. The proofs come with the audits."""
+        """∗30 (PR #229), ∗31 (PR #232), ∗32 (PR #234) and ∗33 (PR #237). PM print a demonstration or references for each proposition, so there is no model. The proofs come with the audits."""
         for d in OWN_PROOFS:
             for r in table(root, d + "/STATEMENT-FIDELITY.csv"):
                 n = num(r["number"])
@@ -578,11 +578,11 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32", "handover/star33"]
 STAR23 = "handover/cc-167"
 STAR24 = "handover/star24"
 STAR25 = "handover/star25"
-OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32"]
+OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32", "handover/star33"]
 # Where PM print no reference at all: the page that sends the reader to another number, and its words.
 ANALOGY = {"23": ("226", "precisely analogous", "22"), "25": ("241", "precisely as in", "24")}
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
@@ -619,16 +619,20 @@ def second_table(root, L):
 
 # Slips of the transcription, by the page notes of PR #195 and #218: what the page of 1910 has, and what stands in its place there.
 # The slip stays in printed-citations.csv and in the graph, under its own name. Nothing is reckoned from it: see `as_printed`.
-ON_THE_PAGE = {("22.59", "10.22"): "", ("22.61", "22.44"): "44.58", ("22.61", "22.58"): "44.58", ("24.42", "24.41"): "24.411"}
+ON_THE_PAGE = {("22.59", "10.22"): "", ("22.61", "22.44"): "44.58", ("22.61", "22.58"): "44.58", ("24.42", "24.41"): "24.411",
+               ("33.263", "10.28"): "", ("33.263", "10.27"): ""}      # p. 265 has "∗10·28·27"; the transcription "∗10∗28∗27"
 SLIPS = {(n, wrong) for (n, _), wrong in ON_THE_PAGE.items() if wrong}
 SLIP = "in the transcription only, not in PM"
 # Citations that PM corrected themselves in the errata of 1912 (Vol. II, "Additional errata to Volume I"; PR #225 has the list):
 # (number, as corrected) -> as printed in 1910. The transcription's note says that the errata of all three volumes are worked in.
-CORRECTED = {("5.11", "2.5"): "2.51", ("5.12", "2.51"): "2.52", ("31.16", "23.35"): "21.35", ("32.35", "32.3"): "32.2"}
+CORRECTED = {("5.11", "2.5"): "2.51", ("5.12", "2.51"): "2.52", ("31.16", "23.35"): "21.35", ("32.35", "32.3"): "32.2",
+             ("33.16", "22.34"): "20.34", ("33.26", "23.34"): "21.34"}
 # Where it has worked in only a part: ∗31·16 has ∗21·35 in the 2nd and 4th lines (p. 253, page image), PM correct both, and the
 # transcription only the 2nd. The printed number stays in the index and in the graph under its own name, and nothing is reckoned from it.
 SUPERSEDED = {("31.16", "21.35")}
 PUT_RIGHT = "as printed, corrected by PM in 1912"
+# A printed citation of a number that is not in PM, which their errata do not mention (p. 263, page image). The edge says so; no emendation is made here.
+NOT_IN_PM = {("33.125", "32.123")}
 # Weakest first: the precedence of CC-126, which Jack and Codex approved.
 PRECEDENCE = ["UNRESOLVED", "ALTERNATIVE", "PARTIAL", "RECONSTRUCTED", "EXACT-ANALOGUE", "EXACT"]
 
@@ -1040,7 +1044,7 @@ def build(root, raw):
         n, c = r["entry"], r["citation"]
         if not c or n not in E.kind:
             continue
-        edges.append(("printed", star(n), star(c) if "." in c else c, r["place"], "", "", f"p. {r['page']}", " ".join(star(x) for x in r["family"].split()) or (f"as corrected in PM's errata of 1912; {star(CORRECTED[n, c])} is printed" if (n, c) in CORRECTED else "") or ("read from the page; the transcription has " + (star(ON_THE_PAGE[n, c]) if ON_THE_PAGE[n, c] else "no such number") if (n, c) in ON_THE_PAGE else "")))
+        edges.append(("printed", star(n), star(c) if "." in c else c, r["place"], "", "", f"p. {r['page']}", " ".join(star(x) for x in r["family"].split()) or (f"as corrected in PM's errata of 1912; {star(CORRECTED[n, c])} is printed" if (n, c) in CORRECTED else "") or ("read from the page; the transcription has " + (star(ON_THE_PAGE[n, c]) if ON_THE_PAGE[n, c] else "no such number") if (n, c) in ON_THE_PAGE else "") or (f"as printed; PM have no {star(c)}, and their errata do not mention it" if (n, c) in NOT_IN_PM else "")))
         members = r["family"].split() or [c]
         got = set().union(*(reach[n][m] for m in members))
         roles = set(E.results[n].values())
@@ -1203,6 +1207,11 @@ KNOWN_DIFFERENCES = {
     "31.14": ("23.02", ""), "31.16": ("23.04", ""),    # a definition that the audit names and PM do not
     "31.15": ("31.14 23.03", ""), "31.22": ("31.21", ""), "31.24": ("31.23", ""),      # "similar proof": the one before it
     "32.15": ("32.14", ""), "32.241": ("32.24", ""),   # the same
+    # ∗33: nothing is printed at thirteen numbers (∗33·101 to ·152, ·61 and ·62), and the audit takes the model from the note of p. 262, which is about ᗡ and C
+    # (for ∗33·103, on F, by an analogy of its own); definitions of ᗡ, C and F that the audit names; "similar proof" and "proof as in" otherwise
+    "33.101": ("33.1 33.02", ""), "33.102": ("33.1 33.03", ""), "33.103": ("33.1 33.04", ""),
+    **{f"33.{a}": (f"33.{b}", "") for a, b in (("111", "11"), ("112", "11"), ("121", "12"), ("122", "12"), ("131", "13"), ("132", "13"), ("151", "15"), ("152", "15"),
+                                             ("61", "6"), ("62", "6"), ("182", "181"), ("21", "2"), ("251", "25"), ("252", "25"), ("261", "26"), ("264", "263"), ("271", "27"), ("41", "4"))},
     **{f"32.3{i}": ("32.3", "") for i in range(1, 6)}}  # the note below them, as PM corrected it: see IN_A_NOTE
 
 # Names that PM print and the list by lines of ∗24 (#218) leaves out. They are propositional and stand there under T1. No class turns on them.
@@ -1236,7 +1245,7 @@ def audited_citations(root, rows, dirs=None):
         lines, column = defaultdict(str), "citation_as_printed_or_what_is_added"
         if (root / d / "CONCORDANCE.csv").exists():
             for r in table(root, d + "/CONCORDANCE.csv"):
-                lines[num(r["number"])] += " " + (r.get(column) or "")
+                lines[num(r["number"])] += " | " + r[column] if r.get(column) else ""
         for r in routes:
             n = num(r["number"])
             hand = {num(k) for k in cited_numbers(r["printed_citations"] + " " + r["discharged_by_definition"])} - {n}
@@ -1253,8 +1262,8 @@ def audited_citations(root, rows, dirs=None):
                 if whole - page or page - whole != NAMES_NOT_IN_FULL.get(n, set()) or other:
                     out.append((n, d + ", citations_as_printed", whole - page, page - whole | other))
             if lines[n].strip():
-                text = lines[n] + " " + r["printed_citations"]
-                said = {w for w in names if re.search(rf"\b{w}\b", text)}
+                text = lines[n] + " | " + r["printed_citations"]
+                said = {w for w in names if re.search(rf"\b{w}\b", re.sub(r"uncited: [^|]*", "", text))}     # what the audit adds is not said to be printed
                 lost = index[n] - {num(k) for k in cited_numbers(text)} - said - {n}
                 if lost != NAMES_NOT_LISTED.get(n, set()) or said - index[n]:
                     out.append((n, d + "/CONCORDANCE.csv", said - index[n], lost))
@@ -1283,7 +1292,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
     out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
-            "One count for each citation of an entry through ∗32, by place in the text. \"Demonstration\" takes in second",
+            "One count for each citation of an entry through ∗33, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
             row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
     c = Counter((r[3], r[2] == "prose") for r in status)

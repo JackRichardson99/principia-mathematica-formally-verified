@@ -6,12 +6,12 @@ Give both figures, each with its scope. (Decision of Jack and Codex, 28 December
 
 |  | Printed citations | Expanded graph |
 |---|---|---|
-| **EXACT routes that inherit PARTIAL** | **142 of 233** | **165 of 233** |
+| **EXACT routes that inherit PARTIAL** | **149 of 240** | **172 of 240** |
 | What is followed | the numbers that PM cite in the first demonstration or the definition, all the way back; also "proof as in", and for ∗23 the proposition of ∗22 with the same number (p. 226), for ∗25 that of ∗24 (p. 241) | the same, and the references that PM announce they will leave out, where an audit found one left out |
 | What it says | a chain of references that PM print leads from the route to one that is PARTIAL | a chain of references that PM print, or that they announce they will omit, does so |
 | Column of `fidelity.csv` | `inherited_class` | `inherited_class_with_omitted` |
 
-**To quote:** "Of the 233 routes with local class EXACT, 142 inherit PARTIAL through the printed citations, and 165 through the expanded graph, which adds the references PM say they omit."
+**To quote:** "Of the 240 routes with local class EXACT, 149 inherit PARTIAL through the printed citations, and 172 through the expanded graph, which adds the references PM say they omit."
 
 ## What both have in common
 
@@ -35,21 +35,22 @@ Give both figures, each with its scope. (Decision of Jack and Codex, 28 December
 | ∗30 | 25 | 15 | 15 |  |
 | ∗31 | 9 | 7 | 7 |  |
 | ∗32 | 6 | 6 | 6 |  |
-| **all** | 233 | 142 | 165 | 23 |
+| ∗33 | 7 | 7 | 7 |  |
+| **all** | 240 | 149 | 172 | 23 |
 
 | Compared on | EXACT | Printed citations | Expanded graph |
 |---|---|---|---|
-| printed lines | 90 | 55 | 55 |
-| references alone | 143 | 87 | 110 |
+| printed lines | 95 | 60 | 60 |
+| references alone | 145 | 89 | 112 |
 
-Figures quoted earlier have a shorter range: through ∗25, 114 and 137 of 193; through ∗30, 129 and 152 of 218; through ∗31, 136 and 159 of 227. Say which range is meant.
+Figures quoted earlier have a shorter range: through ∗25, 114 and 137 of 193; through ∗30, 129 and 152 of 218; through ∗31, 136 and 159 of 227; through ∗32, 142 and 165 of 233. Say which range is meant.
 
 ## The 23 routes that make the difference
 
 ∗22·551 ∗22·56 ∗22·57 ∗22·58 ∗22·61 ∗22·63 ∗22·65 ∗22·66 ∗22·7 ∗22·72 ∗22·73 ∗22·8 ∗22·81 ∗22·811 ∗22·82 ∗22·83 ∗22·831 ∗22·86 ∗22·87 ∗22·88 ∗22·89 ∗22·9 ∗24·17
 
 The references that PM announce they will omit are of three kinds: the four that p. 221 names (∗22·33 ·34 ·35 and ∗20·43; for ∗23 and ∗25 their counterparts), propositions of ∗10 under the notices of ∗22, and from ∗32·14 on ∗20·57 under that of p. 257.
-The four alone give 165 of 233. The rest change nothing: ∗10 has no classes, and an EXACT route with ∗20·57 behind it has another PARTIAL route behind it by p. 221 or by its citations.
+The four alone give 172 of 240. The rest change nothing: ∗10 has no classes, and an EXACT route with ∗20·57 behind it has another PARTIAL route behind it by p. 221 or by its citations.
 
 ## What neither figure counts
 
@@ -87,6 +88,7 @@ Routes that inherit PARTIAL, of any local class:
 | ∗30 | 31 | 19 | 19 | 19 | 19 | 19 |  |
 | ∗31 | 25 | 21 | 21 | 21 | 21 | 21 | 3 |
 | ∗32 | 38 | 34 | 34 | 34 | 34 | 34 |  |
-| **all** | 528 | 355 | 406 | 351 | 403 | 406 | 60 |
+| ∗33 | 69 | 68 | 68 | 68 | 68 | 68 | 3 |
+| **all** | 597 | 423 | 474 | 419 | 471 | 474 | 63 |
 
 `with_omitted` and `combined` give the same class at every route, but not the same sources. Until 29 December 2026 the graph gave out the second under the name of the first; Codex found it.

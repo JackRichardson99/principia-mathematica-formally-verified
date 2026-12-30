@@ -91,6 +91,10 @@
     {
       "commit": "47b0ca865eb7586f922ede667795ff2ae9e0a3c6",
       "what": "PR #234 on #232, ∗32, referents and relata of a given term"
+    },
+    {
+      "commit": "7ddb14a6bc2d1dba58c02c887acc11f2b05e5620",
+      "what": "PR #237 on #234, ∗33, domains, converse domains and fields of relations"
     }
   ]
 }
