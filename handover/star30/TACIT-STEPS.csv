@@ -5,8 +5,8 @@ number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
 ∗30·41,"(2), first line",(y) . Rʻy = Sʻy,Rʻy = Sʻy,T3-03,∗10·1,p30_41,PM
 ∗30·41,"(2), second line",(y) . E! Rʻy,E! Rʻy,T3-03,∗10·1,p30_41,PM
 ∗30·41,"(2), first and second line",(y) . Rʻy = Sʻy .⊃: xRy .≡. xSy,"(y) . Rʻy = Sʻy .⊃: (x,y) : xRy .≡. xSy",T3-02,∗11·11·3,genC2,PM
-∗30·41,"(3), as in Lean; the print has ∗10·11·27·35",(y) . E! Rʻy,E! Rʻy,T3-03,∗10·1,p30_41,PM
-∗30·41,"(3), as in Lean; the print has ∗10·11·27·35",(y) . E! Rʻy : R = S :⊃. Rʻy = Sʻy,(y) . E! Rʻy : R = S :⊃. (y) . Rʻy = Sʻy,T3-02,∗10·11·21,genC,PM
+∗30·41,(3),(y) . E! Rʻy,E! Rʻy,T3-03,∗10·1,p30_41,"ours: PM cite ∗10·11·27·35 here, see line3_by_35"
+∗30·41,(3),(y) . E! Rʻy : R = S :⊃. Rʻy = Sʻy,(y) . E! Rʻy : R = S :⊃. (y) . Rʻy = Sʻy,T3-02,∗10·11·21,genC,"ours: PM cite ∗10·11·27·35 here, see line3_by_35"
 ∗30·5,second line,xP(Qʻz) .≡ₓ. x = b :⊃: bP(Qʻz) .≡. b = b,(∃b) : xP(Qʻz) .≡ₓ. x = b :⊃: (∃b) : bP(Qʻz) .≡. b = b,T3-08,∗10·11·28,ex_imp,PM
 ∗30·5,third line,bP(Qʻz) .≡. b = b :⊃. bP(Qʻz),(∃b) : bP(Qʻz) .≡. b = b :⊃: (∃b) . bP(Qʻz),T3-08,∗10·11·28,ex_imp,PM
 ∗30·5,fourth line,bP(Qʻz) .⊃. E! Qʻz,(∃b) . bP(Qʻz) .⊃. E! Qʻz,T3-04,∗10·11·23,exE,PM

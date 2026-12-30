@@ -1,6 +1,6 @@
 # ∗30, descriptive functions: results and routes
 
-29 December 2026, second edition · Claude (AI-assisted) · provisional. Codex has reviewed the first edition (commit fc10eb3); what that changed is in §9.
+29 December 2026, third edition · Claude (AI-assisted) · provisional. Codex has reviewed the first edition (commit fc10eb3); what that changed is in §9, and what its second look changed in §10.
 **Nothing here has been independently verified.** Base: `claude/project-thread-sygs6p` (PR #224, commit ee3bb33), which has ∗25; it is unchanged.
 The project's coordinator started ∗30 on 29 December under the authority that Jack delegated, on Codex's six conditions. Jack has not approved ∗30 in his own words. Nothing beyond ∗30 is begun.
 
@@ -26,7 +26,7 @@ The four questions are kept in four records, because a good answer to one says n
 |---|---|
 | `SPECIFICATION.md` | pages, definitions, scopes, types, premisses, readings that are ours |
 | `CONCORDANCE.csv` | the steps of each proof beside the printed references |
-| `TACIT-STEPS.csv` | the uncited steps that the standard allows: 17 rows in eight routes, which make 19 applications of a rule |
+| `TACIT-STEPS.csv` | the uncited quantifier steps: 15 rows for steps of PM that the standard allows, in eight routes, and 2 rows (∗30·41, line (3)) for steps of our proof only, marked "ours" |
 | `UNAUDITED-DEPENDENCIES.csv` | for each route, the numbers of ∗1 to ∗13 behind it, which have no class |
 | `T4-STEPS.csv` | empty: no reference is left out under a notice of PM |
 | `ROUTE-CLASSES.csv` | the second to fourth records in one table, for the dependency graph, and the citations as printed and those not used. The orders on which a proposition depends, and the Lean names with premisses put in, are in `DERIVABILITY.csv` only |
@@ -61,10 +61,10 @@ The second is true and proved, but by a further step: the second description is 
 - *Line (3)* cites "∗10·11·27·35", and takes R = S into (y). There are three ways to do it, and they should not be confused:
   1. by ∗10·33, which is the direct way, and is not cited;
   2. by the printed **∗10·35**, which is about (∃y): from the denial, with the duality of ∗10·01. Codex worked this out in its review, and it is now proved (`by_10_35`, `line3_by_35`);
-  3. as our `p30_41` does it: ∗30·36 at y, by ∗10·1, and generalized under the joint hypothesis, by ∗10·11·21 (tacit, T3-03 and T3-02).
+  3. as our `p30_41` does it: ∗30·36 at y, by ∗10·1, and generalized under the joint hypothesis, by ∗10·11·21. These are **steps of our proof and not tacit steps of PM**, who cite other rules here.
 
   So ∗10·35 is **not** to be called a misprint, as the first edition did. The second way shows that the reference can be used. It does not show that PM meant that. Our proof does not use it, and the table says so.
-- *PM's middle line*, (y) :. x = Rʻy .≡ₓ. x = Sʻy, is inside one step of ours and is not set out by itself.
+- *PM's middle line*, (x,y) : x = Rʻy .≡. x = Sʻy, is inside one step of ours and is not set out by itself.
 - "∗14·13·142" may be meant for "∗14·131·142". That is **our conjecture**: PM's lists of errata do not have it. The printed reference is kept, and the class does not rest on the conjecture.
 
 **∗30·501.** The first line has "bP(Qʻz) : xP(Qʻz) .⊃ₓ. x = b", where "Qʻz" stands twice, each time with the smallest scope. The second line comes "[∗14·205]" from a single Qʻz whose scope is the whole. That the two agree is true, but it is a **change of the scope of a description**, which the standard does not count as tacit, and it is not cited.
@@ -143,10 +143,22 @@ Codex reviewed commit fc10eb3 and found no reason to reject any of the 31 propos
 | ∗30·22 and ·37 use a form of ∗14·28 that PM do not prove | PARTIAL, from EXACT |
 | ∗10·35 at ∗30·41 is not an established misprint | record corrected. Codex's argument for it is now proved in Lean, which goes beyond the review |
 | ∗14·242 at ∗30·501 was not named | named in "uncited" |
-| tacit steps at ·41 ·501 ·51 incomplete or without their expressions | 17 rows for 14; ∗10·33 no longer named at ·41, since our proof does not use it |
+| tacit steps at ·41 ·501 ·51 incomplete or without their expressions | 17 rows for 14 (but see §10); ∗10·33 no longer named at ·41, since our proof does not use it |
 | nothing recorded as discharged by definition | seven routes have it |
 | the numbers without a class were not named | `UNAUDITED-DEPENDENCIES.csv` |
 | "It adds nothing", of the combined table | corrected, with two columns added |
 | comments on `subs_x_strict` and `subs_y_strict` | made clearer |
 
 No statement, no derivability result, and no inherited class or source has changed. The first edition stays in the history at fc10eb3.
+
+## 10. What the second look changed (30 December)
+
+Codex reviewed commit 1d09ece, kept 25 EXACT and 6 PARTIAL, and found `line3_by_35` to be the argument that it had given. Three points about the records remained. Each was checked here and holds.
+
+| Finding | Done |
+|---|---|
+| two rows of `TACIT-STEPS.csv` for ∗30·41, line (3), gave steps of our proof as PM's | marked "ours". The graph then has them as in Lean only |
+| PM's middle line in ∗30·41 has (x,y), and we had written y first | corrected. The image of p. 250 (Michigan copy) has "(x, y)" |
+| "class_before" was empty at ∗30·22 and ·37 | EXACT, at fc10eb3 |
+
+No class, no inherited class and no Lean file has changed.

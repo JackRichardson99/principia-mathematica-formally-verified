@@ -32,7 +32,7 @@ number,step,line,citation_as_printed_or_what_is_added,lean_theorem
 ∗30·37,Prop,E! Rʻy . y = z .⊃. Rʻy = Rʻz,(1) . (2) . Ass,p30_37
 ∗30·4,Prop,E! Rʻy .⊃: a = Rʻy .≡. aRy,∗14·241,p30_4
 ∗30·41,l1,(y) . Rʻy = Sʻy .⊃. (y) . E! Rʻy,(1) ∗14·21 . ∗10·11·27,p30_41
-∗30·41,l2a,"(y) . Rʻy = Sʻy .⊃: (x,y) : xRy .≡. xSy","∗14·142 . (1) . ∗30·4; uncited: ∗14·131, and ∗14·21 after it. PM's middle line ""x = Rʻy .≡. x = Sʻy"" is inside the step",p30_41
+∗30·41,l2a,"(y) . Rʻy = Sʻy .⊃: (x,y) : xRy .≡. xSy","∗14·142 . (1) . ∗30·4; uncited: ∗14·131, and ∗14·21 after it. PM's middle line ""(x,y) : x = Rʻy .≡. x = Sʻy"" is inside the step",p30_41
 ∗30·41,l2,(y) . Rʻy = Sʻy .⊃. R = S,(2) ∗21·43,p30_41
 ∗30·41,l3,(y) . E! Rʻy : R = S :⊃. (y) . Rʻy = Sʻy,(3) ∗30·36; ∗10·1 and ∗10·11·21 for the printed ∗10·11·27·35. `line3_by_35` has the line by ∗10·11·27·35 with ∗10·01,p30_41
 ∗30·42,Prop,(y) . E! Rʻy .⊃: (y) . Rʻy = Sʻy .≡. R = S,∗30·41,p30_42
