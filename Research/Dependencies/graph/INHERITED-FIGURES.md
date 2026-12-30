@@ -11,9 +11,7 @@ Give both figures, each with its scope. (Decision of Jack and Codex, 28 December
 | What it says | a chain of references that PM print leads from the route to one that is PARTIAL | a chain of references that PM print, or that they announce they will omit, does so |
 | Column of `fidelity.csv` | `inherited_class` | `inherited_class_with_omitted` |
 
-**To quote:** "Of the 287 routes with local class EXACT, 161 inherit PARTIAL through the printed citations, and 187 through the expanded graph, which adds the references PM say they omit."
-
-**9 of the 287 are not settled.** Their class rests on a notice of PM about references they leave out, and Codex has not reviewed the use yet: ∗36·2 ∗36·203 ∗36·23 ∗36·24 ∗36·241 ∗36·27 ∗36·28 ∗36·29 ∗36·34. See `notice-routes.csv`. If none of these uses is accepted, the routes are PARTIAL, and the figures are 161 and 185 of 278.
+**To quote:** "Of the 287 routes with local class EXACT, 161 inherit PARTIAL through the printed citations, and 187 through the expanded graph, which adds the references PM say they omit. A proof "as in" another is followed to that model, and not to what the adapted proof uses in place of the model's citations."
 
 ## What both have in common
 

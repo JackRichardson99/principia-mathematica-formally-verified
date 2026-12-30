@@ -13,7 +13,7 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `798a3e9`: PR #202 on #200, the approved standard of CC-126, version 2.1, and the routes of ∗14, ∗20 and ∗21 under it
 - `99a9534`: PR #206 on #202, version 2.2 of the standard (T3.1) and the reconstruction of ∗20·13 and ∗20·14
 - `21f1a18`: PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)
-- `ff0a033`: PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)
+- `5e9483e`: PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)
 - `a74fe86`: PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)
 - `da0372d`: PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)
 - `0bbd9a5`: PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)
@@ -31,7 +31,7 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `24b063e`: PR #237 on #234, ∗33, domains, converse domains and fields of relations
 - `28a7c3d`: PR #239 on #237, ∗34, the relative product of two relations
 - `b6dc437`: PR #241 on #239, ∗35, relations with limited domains and converse domains
-- `18ed741`: PR #243 on #241, ∗36, relations with limited fields
+- `09f0b5c`: PR #243 on #241, ∗36, relations with limited fields
 
 5947 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
@@ -140,7 +140,7 @@ and rules of the calculus left out. Rows depend on columns; an empty cell is 0.
 | **∗33** |  |  |  |  |  |  |  |  |  |  |  | 314 | 297 | 27 |  | 9 | 6 | 1 |  | 2 | 255 |  |  |  |
 | **∗34** |  |  |  |  |  |  |  |  |  |  | 4 | 155 | 151 | 25 |  | 7 | 8 | 4 | 16 | 1 | 58 | 67 |  |  |
 | **∗35** |  |  |  |  |  |  |  |  |  |  | 2 | 307 | 283 | 37 |  | 20 | 12 |  | 11 |  | 149 | 23 | 150 |  |
-| **∗36** |  |  |  |  |  |  |  |  |  |  |  | 36 | 36 | 5 |  | 1 |  |  |  |  | 18 | 1 | 22 | 18 |
+| **∗36** |  |  |  |  |  |  |  |  |  |  |  | 36 | 36 | 5 |  | 1 |  |  |  |  | 18 | 1 | 22 | 14 |
 
 ## Classes of CC-126
 
@@ -468,13 +468,13 @@ Where the printed proofs apply ∗9·1 or ∗9·11, itself or through a theorem 
 
 ## Routes that leave a reference out by p. 257, p. 272 or p. 291
 
-The class of a route rests on the notice if it is better than PARTIAL and nothing else lets the reference go. `notice-routes.csv`.
+The class of a route rests on the notice if it is better than PARTIAL and nothing else carries the step. Another ground, such as T2, the graph does not find by itself; it is entered after a review (`another_ground` in `notice-routes.csv`). At p. 291 it is T2, so that no class rests on that notice.
 
 | Page | Routes that use it | Class rests on it | Of these, not reviewed one by one |
 |---|---|---|---|
 | 257 | ∗32·18 ∗32·181 ∗32·3 ∗32·31 ∗32·32 ∗32·33 ∗32·34 ∗32·35 ∗33·28 ∗33·42 ∗33·47 ∗33·48 ∗34·83 | none | – |
 | 272 | ∗35·11 ∗35·12 ∗35·13 ∗35·14 ∗35·16 ∗35·17 ∗35·22 ∗35·23 ∗35·31 ∗35·32 ∗35·33 ∗35·34 ∗35·354 ∗35·82 ∗35·822 ∗35·831 ∗35·834 | ∗35·11 ∗35·12 ∗35·13 ∗35·14 ∗35·16 ∗35·17 ∗35·22 ∗35·23 ∗35·31 ∗35·32 ∗35·33 ∗35·34 ∗35·354 ∗35·82 ∗35·822 ∗35·831 | none |
-| 291 | ∗36·2 ∗36·203 ∗36·21 ∗36·23 ∗36·24 ∗36·241 ∗36·26 ∗36·27 ∗36·28 ∗36·29 ∗36·34 ∗36·4 | ∗36·2 ∗36·203 ∗36·23 ∗36·24 ∗36·241 ∗36·27 ∗36·28 ∗36·29 ∗36·34 | ∗36·2 ∗36·203 ∗36·23 ∗36·24 ∗36·241 ∗36·27 ∗36·28 ∗36·29 ∗36·34 |
+| 291 | ∗36·2 ∗36·203 ∗36·21 ∗36·23 ∗36·24 ∗36·241 ∗36·26 ∗36·27 ∗36·28 ∗36·29 ∗36·34 ∗36·4 | none | none |
 
 ## Numbers in running text at audited routes
 

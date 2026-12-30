@@ -36,11 +36,12 @@ def gates(g, n, targets):
     return {m for m in on_a_path if not without(g, n, {m}) & targets}
 
 
-def avoided(n, p, owned, uses):
+def avoided(n, p, owned, uses, whole=None):
     """(a Lean proof of n that never meets a result for p, how many proofs n has). The proofs are followed
     through every numbered result that they use. That a proof does not meet p shows only that this proof does
-    without the results listed for p; it may prove the same again in a lemma without a number."""
-    mine, theirs = owned.get(n, ()), set(owned.get(p, ()))
+    without the results listed for p; it may prove the same again in a lemma without a number.
+    `whole`: the proofs of each number that are no step of another. A step that does without p is no proof of n that does."""
+    mine, theirs = (whole or owned).get(n, ()), set(owned.get(p, ()))
     clear = [d for d in mine if d not in theirs and not behind(uses, d) & theirs]
     return (min(clear) if clear else "", len(mine))
 
@@ -73,7 +74,7 @@ def exposure(g, need, local, count):
     return out
 
 
-def tables(judged, g, more, kinds, owned, uses, order, star):
+def tables(judged, g, more, kinds, owned, uses, order, star, whole=None):
     local = {n: c["local"] for n, c in judged.items()}
     wide = {n: set(g.get(n, ())) | set(more.get(n, ())) for n in {*g, *more}}
     need, need2 = needs(g, local), needs(wide, local)
@@ -86,7 +87,7 @@ def tables(judged, g, more, kinds, owned, uses, order, star):
     for n in sorted({*need, *need2}, key=order):
         for p in sorted(need.get(n, frozenset()) | need2.get(n, frozenset()), key=order):
             r1, r2 = relation(g, n, p), relation(wide, n, p)
-            clear, many = avoided(n, p, owned, uses)
+            clear, many = avoided(n, p, owned, uses, whole)
             lean = "no Lean proof" if not many else "a Lean proof does without it" if clear else "every Lean proof uses it"
             pairs.append([star(n), local[n], judged[n]["basis"], star(p), r1 or "only with the omitted references", r2,
                           len(need.get(n, ())), names(gates(g, n, {p})) if r1 else "", lean, clear])

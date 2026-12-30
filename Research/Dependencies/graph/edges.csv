@@ -29578,12 +29578,16 @@ assumption,∗36·32,premiss: ∗12·1 at one class,printed route,M3.turn21,M3.R
 assumption,∗36·32,"premiss: ∗12·1 at x = x and at the functions of ∗22·02 to ∗22·04, with ∗13·101, ∗13·15 and ∗20·3 for classes",printed route,M3.fldKls,M3.Cal,in the statement,
 assumption,∗36·32,"premiss: ∗12·1 at x = x and at the functions of ∗22·02 to ∗22·04, with ∗13·101, ∗13·15 and ∗20·3 for classes",printed route,M3.p36_32,M3.Cal,in the statement,
 assumption,∗36·32,"premiss: ∗12·1 at x = x and at the functions of ∗22·02 to ∗22·04, with ∗13·101, ∗13·15 and ∗20·3 for classes",printed route,M3.turn21,M3.Cal,in the statement,
+assumption,∗36·33,A01,printed route,M3.join22,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗36·33,A01,printed route,M3.p36_33,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
 assumption,∗36·33,A01,printed route,M3.rdFldC,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
+assumption,∗36·33,A03,printed route,M3.join22,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗36·33,A03,printed route,M3.p36_33,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
 assumption,∗36·33,A03,printed route,M3.rdFldC,(x).φx and (∃x).φx as primitive ideas,in the statement,Explicitly printed primitive
+assumption,∗36·33,A07,printed route,M3.join22,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗36·33,A07,printed route,M3.p36_33,matrix or predicative function,in the statement,Explicitly printed primitive
 assumption,∗36·33,A07,printed route,M3.rdFldC,matrix or predicative function,in the statement,Explicitly printed primitive
+assumption,∗36·33,A08,printed route,M3.join22,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗36·33,A08,printed route,M3.p36_33,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗36·33,A08,printed route,M3.rdFldC,identity ∗13·01,in the statement,Explicitly printed definition
 assumption,∗36·33,A09,printed route,M3.p36_33,"descriptions ∗14·01, ∗14·02, ∗14·03, ∗14·04",in the statement,Explicitly printed definition
@@ -29592,28 +29596,38 @@ assumption,∗36·33,A10,printed route,M3.p36_33,classes ∗20·01 to ∗20·081
 assumption,∗36·33,A10,printed route,M3.rdFldC,classes ∗20·01 to ∗20·081,in the statement,Explicitly printed definition
 assumption,∗36·33,A11,printed route,M3.p36_33,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
 assumption,∗36·33,A11,printed route,M3.rdFldC,relations ∗21·01 to ∗21·083,in the statement,Explicitly printed definition
+assumption,∗36·33,A12,printed route,M3.join22,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗36·33,A12,printed route,M3.p36_33,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗36·33,A12,printed route,M3.rdFldC,the exclamation mark shows that a function is predicative,in the statement,Explicitly stated convention
 assumption,∗36·33,A16,printed route,M3.p36_33,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗36·33,A16,printed route,M3.rdFldC,scope of a description is the smallest proposition unless marked,in the statement,Explicitly stated convention
 assumption,∗36·33,A17,printed route,M3.p36_33,scope of class symbols likewise,in the statement,Explicitly stated convention
 assumption,∗36·33,A17,printed route,M3.rdFldC,scope of class symbols likewise,in the statement,Explicitly stated convention
+assumption,∗36·33,A18,printed route,M3.join22,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗36·33,A18,printed route,M3.p36_33,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
 assumption,∗36·33,A18,printed route,M3.rdFldC,a proved proposition may be used at an expression in place of a function letter,in the statement,Implicit historical practice
+assumption,∗36·33,A23,printed route,M3.join22,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗36·33,A23,printed route,M3.p36_33,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
 assumption,∗36·33,A23,printed route,M3.rdFldC,simultaneous capture-avoiding substitution,in the statement,Modern reconstruction assumption
+assumption,∗36·33,A24,printed route,M3.join22,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗36·33,A24,printed route,M3.p36_33,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
 assumption,∗36·33,A24,printed route,M3.rdFldC,orders are numbers; order of an expression computed from its variables,in the statement,Modern reconstruction assumption
+assumption,∗36·33,A25,printed route,M3.join22,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗36·33,A25,printed route,M3.p36_33,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
 assumption,∗36·33,A25,printed route,M3.rdFldC,the order of a function is part of its type; no cumulativity,in the statement,Modern reconstruction assumption
+assumption,∗36·33,A26,printed route,M3.join22,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗36·33,A26,printed route,M3.p36_33,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
 assumption,∗36·33,A26,printed route,M3.rdFldC,types of real variables fixed by a context,in the statement,Modern reconstruction assumption
+assumption,∗36·33,A28,printed route,M3.join22,hereditary predicativity,in the statement,Experimental extension
 assumption,∗36·33,A28,printed route,M3.p36_33,hereditary predicativity,in the statement,Experimental extension
 assumption,∗36·33,A28,printed route,M3.rdFldC,hereditary predicativity,in the statement,Experimental extension
+assumption,∗36·33,A36,printed route,M3.join22,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗36·33,A36,printed route,M3.p36_33,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
 assumption,∗36·33,A36,printed route,M3.rdFldC,classical logic and choice in Lean,"Classical.choice, Quot.sound, propext",Metatheoretical assumption
+assumption,∗36·33,premiss: ∗12·1 at one class,printed route,M3.join22,M3.RdC,in the statement,
 assumption,∗36·33,premiss: ∗12·1 at one class,printed route,M3.p36_33,M3.RdC,in the statement,
 assumption,∗36·33,premiss: ∗12·1 at one class,printed route,M3.rdFldC,M3.RdC,in the statement,
+assumption,∗36·33,"premiss: ∗12·1 at x = x and at the functions of ∗22·02 to ∗22·04, with ∗13·101, ∗13·15 and ∗20·3 for classes",printed route,M3.join22,M3.Cal,in the statement,
 assumption,∗36·33,"premiss: ∗12·1 at x = x and at the functions of ∗22·02 to ∗22·04, with ∗13·101, ∗13·15 and ∗20·3 for classes",printed route,M3.p36_33,M3.Cal,in the statement,
 assumption,∗36·33,"premiss: ∗12·1 at x = x and at the functions of ∗22·02 to ∗22·04, with ∗13·101, ∗13·15 and ∗20·3 for classes",printed route,M3.rdFldC,M3.Cal,in the statement,
 assumption,∗36·34,A01,printed route,M3.p36_34,∨ and ∼ (or generalized forms) as primitive,in the statement,Explicitly printed primitive
@@ -31650,6 +31664,7 @@ extension,∗36·31,A28,printed route,M3.p36_31,hereditary predicativity,in the 
 extension,∗36·32,A28,printed route,M3.fldKls,hereditary predicativity,in the statement,ext
 extension,∗36·32,A28,printed route,M3.p36_32,hereditary predicativity,in the statement,ext
 extension,∗36·32,A28,printed route,M3.turn21,hereditary predicativity,in the statement,ext
+extension,∗36·33,A28,printed route,M3.join22,hereditary predicativity,in the statement,ext
 extension,∗36·33,A28,printed route,M3.p36_33,hereditary predicativity,in the statement,ext
 extension,∗36·33,A28,printed route,M3.rdFldC,hereditary predicativity,in the statement,ext
 extension,∗36·34,A28,printed route,M3.p36_34,hereditary predicativity,in the statement,ext
@@ -69247,58 +69262,81 @@ lean,∗36·32,∗9·13,printed route,M3.p36_32,M3.QTrace.gen,through unnumbered
 lean,∗36·32,∗9·13,printed route,M3.turn21,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗36·33,∗10·01,printed route,M3.p36_33,M3.QTrace.exDef,through unnumbered lemmas,definition
 lean,∗36·33,∗10·01,printed route,M3.rdFldC,M3.QTrace.exDef,through unnumbered lemmas,definition
+lean,∗36·33,∗10·1,printed route,M3.join22,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗10·1,printed route,M3.p36_33,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗10·1,printed route,M3.rdFldC,M3.QTrace.inst,through unnumbered lemmas,rule of the calculus
+lean,∗36·33,∗10·11,printed route,M3.join22,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗36·33,∗10·11,printed route,M3.p36_33,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗36·33,∗10·11,printed route,M3.rdFldC,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗36·33,∗10·12,printed route,M3.join22,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗10·12,printed route,M3.p36_33,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗10·12,printed route,M3.rdFldC,M3.QTrace.dist,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗10·24,printed route,M3.p36_33,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗36·33,∗10·24,printed route,M3.rdFldC,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗36·33,∗13·01,printed route,M3.join22,M3.identT,through unnumbered lemmas,definition
 lean,∗36·33,∗13·01,printed route,M3.p36_33,M3.identT,through unnumbered lemmas,definition
 lean,∗36·33,∗13·01,printed route,M3.rdFldC,M3.identT,through unnumbered lemmas,definition
+lean,∗36·33,∗14·01,printed route,M3.join22,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗36·33,∗14·01,printed route,M3.p36_33,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗36·33,∗14·01,printed route,M3.rdFldC,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
+lean,∗36·33,∗14·02,printed route,M3.join22,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗36·33,∗14·02,printed route,M3.p36_33,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗36·33,∗14·02,printed route,M3.rdFldC,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
+lean,∗36·33,∗14·03,printed route,M3.join22,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗36·33,∗14·03,printed route,M3.p36_33,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗36·33,∗14·03,printed route,M3.rdFldC,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
+lean,∗36·33,∗14·04,printed route,M3.join22,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗36·33,∗14·04,printed route,M3.p36_33,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
 lean,∗36·33,∗14·04,printed route,M3.rdFldC,M3.elim,through unnumbered lemmas,one of 4 numbers for this result; definition
+lean,∗36·33,∗1·1,printed route,M3.join22,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗36·33,∗1·1,printed route,M3.p36_33,M3.QTrace.mp,direct,one of 3 numbers for this result; rule of the calculus
 lean,∗36·33,∗1·1,printed route,M3.rdFldC,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗36·33,∗1·11,printed route,M3.join22,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗36·33,∗1·11,printed route,M3.p36_33,M3.QTrace.mp,direct,one of 3 numbers for this result; rule of the calculus
 lean,∗36·33,∗1·11,printed route,M3.rdFldC,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗36·33,∗1·2,printed route,M3.join22,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗1·2,printed route,M3.p36_33,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗1·2,printed route,M3.rdFldC,M3.QTrace.taut,through unnumbered lemmas,rule of the calculus
+lean,∗36·33,∗1·3,printed route,M3.join22,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗1·3,printed route,M3.p36_33,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗1·3,printed route,M3.rdFldC,M3.QTrace.add,through unnumbered lemmas,rule of the calculus
+lean,∗36·33,∗1·4,printed route,M3.join22,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗1·4,printed route,M3.p36_33,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗1·4,printed route,M3.rdFldC,M3.QTrace.perm,through unnumbered lemmas,rule of the calculus
+lean,∗36·33,∗1·5,printed route,M3.join22,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗1·5,printed route,M3.p36_33,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗1·5,printed route,M3.rdFldC,M3.QTrace.assoc,through unnumbered lemmas,rule of the calculus
+lean,∗36·33,∗1·6,printed route,M3.join22,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗1·6,printed route,M3.p36_33,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
 lean,∗36·33,∗1·6,printed route,M3.rdFldC,M3.QTrace.sum,through unnumbered lemmas,rule of the calculus
+lean,∗36·33,∗20·01,printed route,M3.join22,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗36·33,∗20·01,printed route,M3.p36_33,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗36·33,∗20·01,printed route,M3.rdFldC,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗36·33,∗20·15,printed route,M3.p36_33,M3.p20_15,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗36·33,∗20·15,printed route,M3.rdFldC,M3.p20_15,through unnumbered lemmas,one of 3 numbers for this result
+lean,∗36·33,∗20·31,printed route,M3.join22,M3.p20_31,through unnumbered lemmas,one of 4 numbers for this result
 lean,∗36·33,∗20·31,printed route,M3.p36_33,M3.p20_31,through unnumbered lemmas,one of 4 numbers for this result
 lean,∗36·33,∗20·31,printed route,M3.rdFldC,M3.p20_31,through unnumbered lemmas,one of 4 numbers for this result
+lean,∗36·33,∗20·43,printed route,M3.join22,M3.p20_31,through unnumbered lemmas,one of 4 numbers for this result
 lean,∗36·33,∗20·43,printed route,M3.p36_33,M3.p20_31,through unnumbered lemmas,one of 4 numbers for this result
 lean,∗36·33,∗20·43,printed route,M3.rdFldC,M3.p20_31,through unnumbered lemmas,one of 4 numbers for this result
 lean,∗36·33,∗20·633,printed route,M3.p36_33,M3.cite11_07,through unnumbered lemmas,one of 2 numbers for this result
 lean,∗36·33,∗20·633,printed route,M3.rdFldC,M3.cite11_07,through unnumbered lemmas,one of 2 numbers for this result
+lean,∗36·33,∗21·01,printed route,M3.join22,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗36·33,∗21·01,printed route,M3.p36_33,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗36·33,∗21·01,printed route,M3.rdFldC,M3.cel,through unnumbered lemmas,one of 2 numbers for this result; definition
+lean,∗36·33,∗21·08,printed route,M3.join22,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗36·33,∗21·08,printed route,M3.p36_33,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗36·33,∗21·08,printed route,M3.rdFldC,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
+lean,∗36·33,∗21·081,printed route,M3.join22,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗36·33,∗21·081,printed route,M3.p36_33,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗36·33,∗21·081,printed route,M3.rdFldC,M3.CF.cls,through unnumbered lemmas,one of 2 numbers for this result; definition
 lean,∗36·33,∗21·15,printed route,M3.p36_33,M3.p20_15,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗36·33,∗21·15,printed route,M3.rdFldC,M3.p20_15,through unnumbered lemmas,one of 3 numbers for this result
+lean,∗36·33,∗21·31,printed route,M3.join22,M3.p20_31,through unnumbered lemmas,one of 4 numbers for this result
 lean,∗36·33,∗21·31,printed route,M3.p36_33,M3.p20_31,through unnumbered lemmas,one of 4 numbers for this result
 lean,∗36·33,∗21·31,printed route,M3.rdFldC,M3.p20_31,through unnumbered lemmas,one of 4 numbers for this result
+lean,∗36·33,∗21·43,printed route,M3.join22,M3.p20_31,through unnumbered lemmas,one of 4 numbers for this result
 lean,∗36·33,∗21·43,printed route,M3.p36_33,M3.p20_31,through unnumbered lemmas,one of 4 numbers for this result
 lean,∗36·33,∗21·43,printed route,M3.rdFldC,M3.p20_31,through unnumbered lemmas,one of 4 numbers for this result
 lean,∗36·33,∗21·633,printed route,M3.p36_33,M3.cite11_07,through unnumbered lemmas,one of 2 numbers for this result
@@ -69313,15 +69351,13 @@ lean,∗36·33,∗33·131,printed route,M3.rdFldC,M3.dIs,through unnumbered lemm
 lean,∗36·33,∗33·132,printed route,M3.p36_33,M3.dIs,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗36·33,∗33·132,printed route,M3.rdFldC,M3.dIs,through unnumbered lemmas,one of 3 numbers for this result
 lean,∗36·33,∗36·13,printed route,M3.p36_33,M3.p36_13,direct,
-lean,∗36·33,∗36·201,printed route,M3.p36_33,M3.join22,direct,one of 4 numbers for this result
-lean,∗36·33,∗36·202,printed route,M3.p36_33,M3.join22,direct,one of 4 numbers for this result
-lean,∗36·33,∗36·21,printed route,M3.p36_33,M3.join22,direct,one of 4 numbers for this result
 lean,∗36·33,∗36·25,printed route,M3.p36_33,M3.p36_25,direct,
-lean,∗36·33,∗36·4,printed route,M3.p36_33,M3.join22,direct,one of 4 numbers for this result; a later number
 lean,∗36·33,∗9·1,printed route,M3.p36_33,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗36·33,∗9·1,printed route,M3.rdFldC,M3.QTrace.exI,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
+lean,∗36·33,∗9·12,printed route,M3.join22,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
 lean,∗36·33,∗9·12,printed route,M3.p36_33,M3.QTrace.mp,direct,one of 3 numbers for this result; rule of the calculus
 lean,∗36·33,∗9·12,printed route,M3.rdFldC,M3.QTrace.mp,through unnumbered lemmas,one of 3 numbers for this result; rule of the calculus
+lean,∗36·33,∗9·13,printed route,M3.join22,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗36·33,∗9·13,printed route,M3.p36_33,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗36·33,∗9·13,printed route,M3.rdFldC,M3.QTrace.gen,through unnumbered lemmas,one of 2 numbers for this result; rule of the calculus
 lean,∗36·34,∗35·53,printed route,M3.p36_34,M3.p35_53,direct,
@@ -77024,7 +77060,7 @@ reading,∗35·942,∗10·271,star35,within (∃R),l94,tacit (T3),T3-07: [CʻR] 
 reading,∗35·942,∗14·32,star35,,,"used, not cited","as at ∗35·94: ∗14·32, a change of scope, and ∗33·122"
 reading,∗35·942,∗33·122,star35,,,"used, not cited","as at ∗35·94: ∗14·32, a change of scope, and ∗33·122"
 reading,∗36·11,∗21·2,star36,,,"used, not cited","∗21·2: a definition gives leave to write one side for the other, and to assert that they are equal is ∗21·2 at that relation"
-reading,∗36·2,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
+reading,∗36·2,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
 reading,∗36·201,∗11·11,star36,in Lean,eqAtC,"in Lean only, not a step of PM","T3-02: P = Q .⊃: x(P⥏α)y .≡. x(Q⥏α)y | the same with (x,y), below the hypothesis"
 reading,∗36·201,∗11·3,star36,in Lean,eqAtC,"in Lean only, not a step of PM","T3-02: P = Q .⊃: x(P⥏α)y .≡. x(Q⥏α)y | the same with (x,y), below the hypothesis"
 reading,∗36·201,∗21·22,star36,,,"used, not cited","∗23·5, P ∩̇ P = P; ∗21·22, to join; and that P = Q gives P⥏α = Q⥏α"
@@ -77033,19 +77069,19 @@ reading,∗36·202,∗11·11,star36,in Lean,eqAtC,"in Lean only, not a step of P
 reading,∗36·202,∗11·3,star36,in Lean,eqAtC,"in Lean only, not a step of PM","T3-02: α = β .⊃: x(P⥏α)y .≡. x(P⥏β)y | the same with (x,y), below the hypothesis"
 reading,∗36·202,∗21·22,star36,,,"used, not cited","∗22·5, α ∩ α = α; ∗21·22, to join; and that α = β gives P⥏α = P⥏β"
 reading,∗36·202,∗22·5,star36,,,"used, not cited","∗22·5, α ∩ α = α; ∗21·22, to join; and that α = β gives P⥏α = P⥏β"
-reading,∗36·203,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
+reading,∗36·203,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
 reading,∗36·21,∗11·11,star36,in Lean,eqAtC,"in Lean only, not a step of PM","T3-02: P = Q .⊃: x(α↿P)y .≡. x(α↿Q)y, and the like | the same with (x,y), below the hypothesis"
 reading,∗36·21,∗11·3,star36,in Lean,eqAtC,"in Lean only, not a step of PM","T3-02: P = Q .⊃: x(α↿P)y .≡. x(α↿Q)y, and the like | the same with (x,y), below the hypothesis"
 reading,∗36·21,∗21·22,star36,,,"used, not cited","∗35·21, to have (P⥏α)⥏β as β↿{(P⥏α)↾β}; ∗22·51, since ∗35·34 gives β ∩ α in one place; ∗21·22, to join; and that equals may be put within ↿ and ↾"
 reading,∗36·21,∗22·51,star36,,,"used, not cited","∗35·21, to have (P⥏α)⥏β as β↿{(P⥏α)↾β}; ∗22·51, since ∗35·34 gives β ∩ α in one place; ∗21·22, to join; and that equals may be put within ↿ and ↾"
 reading,∗36·21,∗35·21,star36,,,"used, not cited","∗35·21, to have (P⥏α)⥏β as β↿{(P⥏α)↾β}; ∗22·51, since ∗35·34 gives β ∩ α in one place; ∗21·22, to join; and that equals may be put within ↿ and ↾"
-reading,∗36·21,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
+reading,∗36·21,∗36·11,star36,"what is quoted from ∗35 is written with ⥏. The way from the one equation to the other, by ∗35·21·34, ∗22·51, ∗21·22 and equals put within ↿ and ↾, is no part of this step",dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use, for the conversion alone; the route is PARTIAL for other reasons. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
 reading,∗36·22,∗10·11,star36,first line,ex_iff,tacit (T3),"T3-09: x(P⥏α)y .≡. x, y ∈ α . xPy : y(Q⥏α)z .≡. y, z ∈ α . yQz | (∃y) . x(P⥏α)y . y(Q⥏α)z .≡. (∃y) . x, y, z ∈ α . xPy . yQz"
 reading,∗36·22,∗10·281,star36,first line,ex_iff,tacit (T3),"T3-09: x(P⥏α)y .≡. x, y ∈ α . xPy : y(Q⥏α)z .≡. y, z ∈ α . yQz | (∃y) . x(P⥏α)y . y(Q⥏α)z .≡. (∃y) . x, y, z ∈ α . xPy . yQz"
 reading,∗36·22,∗11·11,star36,at the end,leAt,tacit (T3),"T3-01: x{(P⥏α) | (Q⥏α)}z .⊃. x{(P | Q)⥏α}z | the same with (x,z)"
-reading,∗36·23,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
-reading,∗36·24,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
-reading,∗36·241,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
+reading,∗36·23,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
+reading,∗36·24,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
+reading,∗36·241,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
 reading,∗36·25,∗11·11,star36,first line,lnE,tacit (T3),"T3-07: x(P⥏α)y .≡. xPy :≡: xPy .⊃. x, y ∈ α | the same with (x,y) on each side of the second ""≡"""
 reading,∗36·25,∗11·33,star36,first line,lnE,tacit (T3),"T3-07: x(P⥏α)y .≡. xPy :≡: xPy .⊃. x, y ∈ α | the same with (x,y) on each side of the second ""≡"""
 reading,∗36·25,∗21·43,star36,,,"used, not cited","∗21·43, from P⥏α = P to x(P⥏α)y .≡. xPy, in the first line"
@@ -77056,11 +77092,11 @@ reading,∗36·26,∗22·48,star36,,,"used, not cited","∗33·161 and ∗22·48
 reading,∗36·26,∗22·55,star36,,,"used, not cited","∗33·161 and ∗22·48 with ∗20·57, from CʻP to ᗡʻP and DʻP within ""∩ α""; ∗22·55 and ∗24·13, that what is contained in Λ is Λ"
 reading,∗36·26,∗24·13,star36,,,"used, not cited","∗33·161 and ∗22·48 with ∗20·57, from CʻP to ᗡʻP and DʻP within ""∩ α""; ∗22·55 and ∗24·13, that what is contained in Λ is Λ"
 reading,∗36·26,∗33·161,star36,,,"used, not cited","∗33·161 and ∗22·48 with ∗20·57, from CʻP to ᗡʻP and DʻP within ""∩ α""; ∗22·55 and ∗24·13, that what is contained in Λ is Λ"
-reading,∗36·26,∗36·11,star36,"what is quoted from ∗35 is written with ⥏, by ∗35·473",dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
-reading,∗36·26,∗36·11,star36,"what is quoted from ∗35 is written with ⥏, by ∗35·474",dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
-reading,∗36·27,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
-reading,∗36·28,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
-reading,∗36·29,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
+reading,∗36·26,∗36·11,star36,"what is quoted from ∗35 is written with ⥏, by ∗35·473",dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use, for the conversion alone; the route is PARTIAL for other reasons. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
+reading,∗36·26,∗36·11,star36,"what is quoted from ∗35 is written with ⥏, by ∗35·474",dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use, for the conversion alone; the route is PARTIAL for other reasons. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
+reading,∗36·27,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
+reading,∗36·28,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
+reading,∗36·29,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
 reading,∗36·3,∗11·11,star36,at the end,eqAt,tacit (T3),"T3-01: x(P⥏α)y .≡. x{P⥏(α ∩ CʻP)}y | the same with (x,y)"
 reading,∗36·3,∗21·43,star36,,,"used, not cited","∗21·43 at the end. The notice of p. 272 does not cover it: α ∩ CʻP has a description in it, and the last line is ""(1) . ∗36·13"" and no equivalence between the two sides"
 reading,∗36·31,∗11·11,star36,in Lean,eqAtC,"in Lean only, not a step of PM","T3-02: α = β .⊃: x(P⥏α)y .≡. x(P⥏β)y | the same with (x,y), below the hypothesis"
@@ -77073,13 +77109,13 @@ reading,∗36·32,∗21·22,star36,,,"used, not cited","∗21·21 and ∗21·22,
 reading,∗36·33,∗11·11,star36,in Lean,eqAt,"in Lean only, not a step of PM","T3-01: x(P⥏CʻP)y .≡. x(P⥏κ)y, κ being the class that CʻP is | the same with (x,y)"
 reading,∗36·33,∗20·57,star36,,,"used, not cited","∗22·42, CʻP ⊂ CʻP; ∗20·57, to put CʻP, a description, for α in ∗36·25"
 reading,∗36·33,∗22·42,star36,,,"used, not cited","∗22·42, CʻP ⊂ CʻP; ∗20·57, to put CʻP, a description, for α in ∗36·25"
-reading,∗36·34,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
+reading,∗36·34,∗36·11,star36,what is quoted from ∗35 is written with ⥏,dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
 reading,∗36·4,∗11·11,star36,in Lean,eqAtC,"in Lean only, not a step of PM","T3-02: P = Q .⊃: x(α↿P)y .≡. x(α↿Q)y, and the like | the same with (x,y), below the hypothesis"
 reading,∗36·4,∗11·3,star36,in Lean,eqAtC,"in Lean only, not a step of PM","T3-02: P = Q .⊃: x(α↿P)y .≡. x(α↿Q)y, and the like | the same with (x,y), below the hypothesis"
 reading,∗36·4,∗21·21,star36,,,"used, not cited","∗21·21 and ∗21·22, to turn ∗35·21 round for S and to join; and that P = Q gives P↾β = Q↾β, and α↿P = α↿Q"
 reading,∗36·4,∗21·22,star36,,,"used, not cited","∗21·21 and ∗21·22, to turn ∗35·21 round for S and to join; and that P = Q gives P↾β = Q↾β, and α↿P = α↿Q"
-reading,∗36·4,∗36·11,star36,"line (1): what is quoted from ∗35 is written with ⥏, by ∗35·21",dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
-reading,∗36·4,∗36·11,star36,"line (2), ""Similarly"": what is quoted from ∗35 is written with ⥏, by ∗35·21",dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at ff0a033: the coordinator's decision of 30 December 2026, provisional, not yet seen by Codex)"
+reading,∗36·4,∗36·11,star36,"line (1): what is quoted from ∗35 is written with ⥏, by ∗35·21, as printed. Turning and joining these, by ∗21·21·22, and putting equals within ↾ are no part of this step",dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use, for the conversion alone; the route is PARTIAL for other reasons. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
+reading,∗36·4,∗36·11,star36,"line (2), ""Similarly"": what is quoted from ∗35 is written with ⥏, by ∗35·21, as printed. Turning and joining these, by ∗21·21·22, and putting equals within ↿ are no part of this step",dis36_01,"left out, as PM announce (T4)","p. 291: p. 291, after ∗36·13: ""The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again"" | scope: from ∗36·2 on, inside ∗36 only, for the reference to ∗36·11 and nothing else (standard §4.8 (3), PR #222 at 5e9483e: the coordinator's decision of 30 December 2026, provisional, not adopted by Jack). Codex accepts this use, for the conversion alone; the route is PARTIAL for other reasons. No class rests on it: the conversion is allowed as T2, by (∗36·01) (§5.2) | evidence: {""lemma"": ""dis36_01""}"
 strength,∗10·01,∗9·1 at further quantified matrices,elementary letters,M2.SectionB.Hist.t10_01,,not derivable in Hist: proved in Lean,
 strength,∗10·14,∗9·1 at (∃y).elementary,elementary letters,M2.SectionB.Hist.t10_14,,not derivable in Hist: proved in Lean,
 strength,∗10·2,∗9·1 at further quantified matrices,elementary letters,M2.SectionB.Hist.t10_2,,not derivable in Hist: proved in Lean,

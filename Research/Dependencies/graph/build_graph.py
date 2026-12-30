@@ -23,7 +23,7 @@ from collections import Counter, defaultdict, deque
 from pathlib import Path
 
 from impact import assessment
-from inherited import EVIDENCE, REVIEWED_291, REVIEWED_ENDINGS, evidence, not_carried, page as inherited_page, permits, with_evidence
+from inherited import EVIDENCE, OTHER_GROUND, REVIEWED_291, REVIEWED_ENDINGS, evidence, not_carried, page as inherited_page, permits, with_evidence
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
@@ -568,11 +568,13 @@ def readings(root, dirs=None):
     A number audited under the approved standard is read from its audit alone. For the others from
     ∗22·54 on, PR #198 has tested the forecasts of the inventory in Lean, and takes their place."""
     done, dirs, gaps, printed = set(), AUDITED if dirs is None else dirs, set(), {}
+    like = set()
     for d in dirs:
         for r in table(root, f"{d}/ROUTE-CLASSES.csv"):
             done.add(r["number"])
             gaps |= {(r["number"], k) for k in uncited_in(r)[0] if k in PERMUTATIONS}
             printed[r["number"]] = set(cited_numbers(r.get("printed_citations") or ""))
+            like |= {r["number"]} if r.get("basis") == "as in" else set()
             for k in uncited_in(r)[0]:
                 yield ("reading", r["number"], star(k), d.split("/")[1], "", "", "used, not cited", r["uncited"])
             for k in cited_numbers(r.get("conjectured_model") or ""):
@@ -589,7 +591,9 @@ def readings(root, dirs=None):
                     r["page"] = re.search(r"\(.*?p{1,2}\. (\d[\d–; ]*)", r["authority"])[1].strip() + ", " + ANALOGY[sec][0]
                     r["scope"] = f"∗{sec}, by the general analogy of p. {ANALOGY[sec][0]}"
                 shown = {c: r[c] for c in EVIDENCE if r.get(c)}
-                shown |= {"lemma": r["lean_lemma"]} if shown else {}
+                shown |= {"lemma": r["lean_lemma"]} if shown or r["page"] == "291" else {}
+                if r["page"] == "291" and r["derivation"] != "∗36·11":
+                    sys.exit(f"{r['number']}: the notice of p. 291 is about ∗36·11 and nothing else, and the record has {r['derivation']!r}")
                 for k in derived_from(r):
                     yield ("reading", r["number"], k, d.split("/")[1], r.get("what_is_done") or "", r["lean_lemma"], how, with_evidence(f"p. {r['page']}: {r['authority']} | scope: {r['scope']}", shown))
         if (root / d / "UNNUMBERED-ANALOGUES.csv").exists():
@@ -603,8 +607,12 @@ def readings(root, dirs=None):
             rows = table(root, f"{d}/EXCHANGES.csv")
             if len(set(named := [(r["number"], r["occurrence"]) for r in rows if "occurrence" in r])) != len(named):
                 sys.exit(f"{d}/EXCHANGES.csv: an occurrence is given twice")
+            if any("uncited_other" in r for r in table(root, f"{d}/ROUTE-CLASSES.csv")):          # from ∗35 on: every gap has its occurrence
+                told = {(r["number"], num(r["exchanged_by"])) for r in rows if r["authority"] == "none"}
+                if lost := {(r["number"], k) for r in table(root, f"{d}/ROUTE-CLASSES.csv") for k in uncited_in(r)[0] if k in PERMUTATIONS} - told:
+                    sys.exit(f"{d}: an exchange is among the uncited steps and has no row in EXCHANGES.csv: {sorted(lost)}")
             for r in rows:
-                kind, by = exchange(r, gaps, printed, sum(x["number"] == r["number"] for x in rows))
+                kind, by = exchange(r, gaps, printed, rows, like)
                 if not kind:
                     continue
                 yield ("reading", r["number"], by, d.split("/")[1], "", r["lean"], kind,
@@ -618,29 +626,37 @@ PERMUTATIONS = {"11.2", "11.21", "11.22", "11.23", "11.24", "11.6"}
 DIRECTED = r'"?(Similar proof|Proof as in|The proof proceeds as in)\b.*|the same'
 
 
-def exchange(r, gaps, printed, many=1):
+def exchange(r, gaps, printed, rows=(), like=()):
     """(what a row of EXCHANGES.csv is, the proposition that makes the exchange). Nothing for the first if PM cite the proposition, there or in the model: the citation is in the layer `printed`.
-    From ∗35 on each occurrence has a row, with `exchanged_by`, a number, and `authority`: "cited", "cited in the model ∗n", "directed analogy" or "none". Every one is checked against the
-    audit's own lists: what is cited must be among the printed citations (of the model), and what has no authority among the uncited numbers.
-    `gaps`: (number, permutation) for each that the audit gives as uncited. `printed`: number -> its printed citations. `many`: how many rows the number has.
+    From ∗35 on each occurrence has a row, with `exchanged_by`, a number of `PERMUTATIONS`, and `authority`, each checked against the audit's own lists:
+      "cited"                     the number is among the printed citations of the route;
+      "cited in the model ∗n"     ∗n is the model of the route, and the number is among the printed citations of ∗n;
+      "directed analogy to ∗n"    ∗n is the model of the route. If the number is among the uncited ones too, another occurrence must be the gap;
+      "none"                      a gap: the number is among the uncited ones.
+    ∗n is the model if the route is classed "as in" and names ∗n among its printed citations. Before, a route with no model passed as "directed", and any number that cites the exchange as a
+    model (Codex, review of ∗36, 6.5). `gaps`: (number, permutation) for each that the audit gives as uncited. `printed`: number -> its printed citations.
+    `rows`: all rows of the table. `like`: the routes that are classed "as in".
     The older tables have neither column. There the exchange is ∗11·2, unless it is cited; and since a gap is known for the route only, a route with a gap may have one row and no more."""
     n, forced, gap = r["number"], "exchange, forced by the analogy that PM direct to", "exchange, used and not cited: a gap"
+    mine = [x for x in rows if x["number"] == n] or [r]
     if "authority" in r:
         by, what = r["exchanged_by"], r["authority"]
-        model = re.fullmatch(r"cited in the model (∗\d+·\d+)", what)
-        if not re.fullmatch(r"∗\d+·\d+", by) or not r["occurrence"].isdigit():
-            sys.exit(f"{n}: an exchange without its number or its occurrence")
-        if what == "cited" and by in printed.get(n, ()) or model and by in printed.get(model[1], ()):
+        if num(by) not in PERMUTATIONS or not r["occurrence"].isdigit():
+            sys.exit(f"{n}: an exchange by {by!r}, which exchanges nothing, or without its occurrence")
+        m = re.fullmatch(r"(cited in the model|directed analogy to) (∗\d+·\d+)", what)
+        model = m and n in like and m[2] in printed.get(n, ())
+        listed = (n, num(by)) in gaps
+        if what == "cited" and by in printed.get(n, ()) or model and m[1] == "cited in the model" and by in printed.get(m[2], ()):
             return None, by
-        if what == "directed analogy" and (n, num(by)) not in gaps:
+        if model and m[1] == "directed analogy to" and (not listed or any(x["authority"] == "none" and x["exchanged_by"] == by for x in mine)):
             return forced, by
-        if what == "none" and (n, num(by)) in gaps:
+        if what == "none" and listed:
             return gap, by
         sys.exit(f"{n}: an exchange by {by} with the authority {what!r}, which the audit's lists do not bear out")
     if r["direction_in_pm"] == "a cited proposition":
         return None, ""
     here = {k for m, k in gaps if m == n}
-    if here and (many > 1 or here != {"11.2"}):
+    if here and (len(mine) > 1 or here != {"11.2"}):
         sys.exit(f"{n}: which exchange is the gap, and by which proposition, needs the columns `occurrence`, `exchanged_by` and `authority`")
     if here:
         return gap, "∗11·2"
@@ -845,6 +861,11 @@ def check_inherited(rows, out):
 
 def stands_behind(L, lemma, results):
     """Whether `lemma`, a name in M3, is a theorem that one of the results uses, itself or through others. It says nothing about what the lemma proves."""
+    return any(k[0] == "M3." + lemma and L.info[k]["kind"] == "theorem" for k in reached(L, results))
+
+
+def reached(L, results):
+    """The declarations of the graph that `results` use, themselves or through others, and `results`."""
     seen, todo = set(), list(results)
     while todo:
         k = todo.pop()
@@ -852,7 +873,16 @@ def stands_behind(L, lemma, results):
             continue
         seen.add(k)
         todo += L.info[k]["val"]
-    return any(k[0] == "M3." + lemma and L.info[k]["kind"] == "theorem" for k in seen)
+    return seen
+
+
+def whole_proofs(L, names):
+    """Of the results listed for one number, those that no other of them uses. A table lists the steps of a proof beside the proof, and that a step does without a reference says nothing of the whole:
+    ∗36·33 would seem to need none of what is behind it, since the lemma that joins its two equations doesn't."""
+    if len(names) < 2:
+        return names
+    used = lambda d: {k[0] for k in reached(L, {i for k in L.info if k[0] == d for i in L.info[k]["val"]})}
+    return [d for d in names if not any(d in used(e) for e in names if e != d)] or names
 
 
 def check_sources(rows, g, out):
@@ -1184,8 +1214,10 @@ def build(root, raw):
     for e in edges:
         if e[0] == "reading" and e[6].startswith("left out") and not permits(num(e[1]), num(e[2]), e[7]):
             sys.exit(f"{e[1]} leaves out {e[2]}, and no notice that is applied there permits it: {e[7]}")
-        if e[0] == "reading" and evidence(e[7]) and not stands_behind(L, evidence(e[7]).get("lemma", ""), E.results[num(e[1])]):
+        if e[0] == "reading" and evidence(e[7]).keys() - {"lemma"} and not stands_behind(L, evidence(e[7]).get("lemma", ""), E.results[num(e[1])]):
             sys.exit(f"{e[1]} leaves out {e[2]}: the lemma of the record is no theorem that a Lean proof of {e[1]} uses")
+        if e[0] == "reading" and evidence(e[7]).keys() == {"lemma"} and not any(k[0] == "M3." + evidence(e[7])["lemma"] and x["kind"] == "theorem" for k, x in L.info.items()):     # p. 291: a witness, which the proof itself has no need of
+            sys.exit(f"{e[1]} leaves out {e[2]}: no theorem has the name of the witness")
     if wrong := not_carried([(num(e[1]), num(e[2]), e[7]) for e in edges if e[0] == "reading" and e[6].startswith("left out")]):
         sys.exit("left out in ∗23 or ∗25 and not in the model: " + ", ".join(f"{star(n)} {star(k)}" for n, k in wrong))
     asks, has = steps(root), steps_in(set(edges))
@@ -1249,7 +1281,7 @@ def build(root, raw):
         inherits[n][name][0], " ".join(star(k) for k in sorted(inherits[n][name][1], key=order)) if inherits[n][name][0] not in ("none", "EXACT") else "",
         " ".join(star(k) for k in sorted(inherits[n][name][2], key=order)))] for n in sorted(rows, key=order)]
     asked_for = [[*k, c] for k, c in sorted(asks.items(), key=lambda x: (order(num(x[0][0])), order(num(x[0][1])), x[0][2:]))]
-    turns = sensitivity(judged, follow, omitted, E.kind, owned, uses, order, star)
+    turns = sensitivity(judged, follow, omitted, E.kind, owned, uses, order, star, {n: whole_proofs(L, ds) for n, ds in owned.items()})
     prop = lambda ms: [m for m in sorted(ms, key=order) if E.kind.get(m) == "proposition"]
     fidelity = [[star(n), c["local"], c["inherited"], c["omitted"], c["basis"], c["standard"], c["before"], c["discharge"], kin[n][0], left_out[n][0],
                  " ".join(star(m) for m in sorted(kin[n][1], key=order)) if kin[n][0] not in ("none", "EXACT") else "",
@@ -1376,8 +1408,10 @@ REVIEWED = {"N24": REVIEWED_ENDINGS, "N25": REVIEWED_291}          # those whose
 
 
 def notice_routes(edges, judged):
-    """Every route that leaves out a reference under p. 257, p. 272 or p. 291, and whether its class rests on that: it does if the class is better than PARTIAL and no other
-    notice lets the reference go. PARTIAL routes have another ground. Codex asks that the first uses of p. 272 on which a class rests be reviewed one by one."""
+    """Every route that leaves out a reference under p. 257, p. 272 or p. 291, and two facts apart: Codex's verdict on the use, and whether the class of the route
+    rests on it. It does if the class is better than PARTIAL, no other notice lets the reference go, and no other ground carries the step. A class can have another ground than a notice, such as T2,
+    the writing out of a definition, and THIS CANNOT FIND ONE BY ITSELF: "yes" says only that none is entered in `OTHER_GROUND` (Codex, review of ∗36, 6.7). A verdict is for the route, so where a
+    route has two uses, as ∗35·16 ·17, one accepted and one refused could not be told apart. PARTIAL routes fall for another reason. Codex asks that the first uses of p. 272 on which a class rests be reviewed one by one."""
     out = defaultdict(lambda: [set(), False])
     for e in edges:
         if e[0] == "reading" and e[6].startswith("left out"):
@@ -1388,12 +1422,13 @@ def notice_routes(edges, judged):
                     out[i, num(e[1])][1] |= len(ids) == 1
     rows = []
     for (i, n), (ks, alone) in sorted(out.items(), key=lambda x: (x[0][0], order(x[0][1]))):
-        rests = alone and judged[n]["local"] in ("EXACT", "EXACT-ANALOGUE", "RECONSTRUCTED")
+        other = OTHER_GROUND.get(i, "")
+        rests = alone and not other and judged[n]["local"] in ("EXACT", "EXACT-ANALOGUE", "RECONSTRUCTED")
         verdict, where = REVIEWED.get(i, {}).get(n, ("", ""))
         if verdict not in ("", "accepted", "refused") or verdict == "refused" and rests:
             sys.exit(f"{star(n)}: its class rests on p. {LISTED[i]}, and the use was {verdict or 'not judged'}")
         rows.append([LISTED[i], star(n), " ".join(star(k) for k in sorted(ks, key=order)), judged[n]["local"], "yes" if rests else "no",
-                     (f"{verdict}: {where}" if verdict else "not reviewed yet") if rests and i in REVIEWED else ""])
+                     f"{verdict}: {where}" if verdict else "not reviewed yet" if rests and i in REVIEWED else "", other])
     return rows
 
 
@@ -1594,7 +1629,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     out += [row([x, *[inst[s, x] for s in ("9", "10", "11")], sum(inst[s, x] for s in ("9", "10", "11"))]) for x in kinds9]
     out += [""]
     out += ["", "## Routes that leave a reference out by p. 257, p. 272 or p. 291", "",
-            "The class of a route rests on the notice if it is better than PARTIAL and nothing else lets the reference go. `notice-routes.csv`.", "",
+            "The class of a route rests on the notice if it is better than PARTIAL and nothing else carries the step. Another ground, such as T2, the graph does not find by itself; it is entered after a review (`another_ground` in `notice-routes.csv`). At p. 291 it is T2, so that no class rests on that notice.", "",
             row(["Page", "Routes that use it", "Class rests on it", "Of these, not reviewed one by one"]), "|---|---|---|---|"]
     for i, p in LISTED.items():
         use = [r for r in noticed if r[0] == p]
@@ -1648,7 +1683,7 @@ def main():
     files["inheritance-readings.csv"] = text(["number", "local_class"] + [f"{name}_{x}" for name in READINGS for x in ("class", "decided_by", "partial")], kept)
     files["audit-steps.csv"] = text(["number", "rests_on", "rule", "whose_step", "lean_lemma", "times"], asked_for)
     files["prose-references.csv"] = text(["number", "page", "reference", "basis", "taken_for"], text_refs)
-    files["notice-routes.csv"] = text(["notice_page", "number", "left_out", "local_class", "class_rests_on_it", "reviewed_by_codex"], noticed)
+    files["notice-routes.csv"] = text(["notice_page", "number", "left_out", "local_class", "class_rests_on_it", "reviewed_by_codex", "another_ground"], noticed)
     files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached, fidelity, text_refs, noticed)
     print(f"{checked} axiom reports recomputed, all as recorded")
     print("calculi outside the classification (metatheory only):", " ".join(unknown))

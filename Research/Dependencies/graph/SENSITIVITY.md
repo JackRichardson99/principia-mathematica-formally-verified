@@ -12,17 +12,17 @@ For the EXACT routes that go back to a PARTIAL one. The first count is what repa
 
 | PARTIAL route | Freed if repaired first | Freed if repaired last | Direct only | Direct and transitive | Transitive only | Some Lean proof does without it | Every Lean proof uses it |
 |---|---|---|---|---|---|---|---|
-| ∗20·14 | 0 | 148 | 1 | 0 | 147 | 64 | 84 |
-| ∗20·13 | 0 | 123 | 1 | 0 | 122 | 46 | 77 |
+| ∗20·14 | 0 | 148 | 1 | 0 | 147 | 63 | 85 |
+| ∗20·13 | 0 | 123 | 1 | 0 | 122 | 45 | 78 |
 | ∗14·202 | 18 | 46 | 4 | 1 | 41 | 34 | 12 |
 | ∗21·13 | 0 | 28 | 1 | 0 | 27 | 18 | 10 |
 | ∗21·14 | 0 | 28 | 1 | 0 | 27 | 18 | 10 |
 | ∗20·59 | 0 | 20 | 2 | 0 | 18 | 20 | 0 |
 | ∗20·57 | 0 | 14 | 0 | 0 | 14 | 14 | 0 |
-| ∗33·1 | 0 | 14 | 0 | 0 | 14 | 1 | 13 |
-| ∗33·11 | 0 | 14 | 0 | 0 | 14 | 1 | 13 |
-| ∗33·13 | 0 | 14 | 4 | 3 | 7 | 2 | 12 |
-| ∗33·131 | 0 | 9 | 3 | 0 | 6 | 1 | 8 |
+| ∗33·1 | 0 | 14 | 0 | 0 | 14 | 0 | 14 |
+| ∗33·11 | 0 | 14 | 0 | 0 | 14 | 0 | 14 |
+| ∗33·13 | 0 | 14 | 4 | 3 | 7 | 1 | 13 |
+| ∗33·131 | 0 | 9 | 3 | 0 | 6 | 0 | 9 |
 | ∗22·48 | 0 | 6 | 1 | 0 | 5 | 3 | 3 |
 | ∗32·11 | 0 | 6 | 1 | 0 | 5 | 6 | 0 |
 | ∗32·111 | 0 | 6 | 1 | 0 | 5 | 6 | 0 |
@@ -90,7 +90,7 @@ For the EXACT routes that go back to a PARTIAL one. The first count is what repa
 124 inherit only through others.
 
 The last two columns are about Lean and not about the print. Where some Lean proof does without the number, the *proposition* does not need it, though the printed route goes back to it. The proof is named in
-`sensitivity-pairs.csv`. For 76 of the 180 routes this is so for each PARTIAL number behind it, taken singly. It does not make the route less PARTIAL in what it inherits, and it does not show that the
+`sensitivity-pairs.csv`. For 75 of the 180 routes this is so for each PARTIAL number behind it, taken singly. It does not make the route less PARTIAL in what it inherits, and it does not show that the
 proof found proves nothing equivalent in a lemma without a number.
 
 ## Overlaps
