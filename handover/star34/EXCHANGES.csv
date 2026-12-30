@@ -1,0 +1,9 @@
+number,page,direction_in_pm,order_before,order_after,which,why_forced,lean
+∗34·3,272,a cited proposition,"(∃x,y,z)","(∃z,x,y)",1,cited: ∗11·24. Not forced and not a gap,n11_24
+∗34·21,270,a cited proposition,(∃z) : (∃y),(∃y) : (∃z),1,cited: ∗11·6. Not forced and not a gap,n11_6
+∗34·27,271,none,"(x,y) : (z)",(x) : (z) : (y),1,"NOT FORCED and not cited: a gap (∗11·2). The second line has z below ≡ under (x,y), and ∗10·281 wants (y) innermost. Lean takes (x,y) at names and generalizes in the other order, which is the same",Th_iffC
+∗34·28,271,"""Similar proof"", to ∗34·27","(y,z) : (x)",(x) : (z) : (y),1,NOT FORCED by the analogy: the model leaves the same exchange uncited. A gap (∗11·2),Th_iffC
+∗34·34,273,a cited proposition,"(y,z)","(z,y)",1,"cited: ∗11·2, so that ∗10·1 can take z and leave y. Not a gap. Lean takes both at names (`atLe`)",atLe
+∗34·36,273,a cited proposition,"(∃z,y)","(∃y,z)",1,"cited: ∗11·23. Not a gap. In the second half, ""Similarly"", the like for (∃x,y) and (∃y,x)",ex11_2
+∗34·51,275,a cited proposition,"(∃w,z)","(∃z,w)",1,"cited: ∗11·2, for ∗11·23. Not a gap",ex11_2
+∗34·55,275,none,(x) : (z) : (y),(x) : (y) : (z),1,"NOT FORCED and not cited: a gap (∗11·2). ∗23·01 gives (x,z) and ∗10·23 puts (y) within; the proposition has ⊃ with x, y, z below it",c11_2
