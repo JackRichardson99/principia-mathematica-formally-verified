@@ -23,7 +23,7 @@ from collections import Counter, defaultdict, deque
 from pathlib import Path
 
 from impact import assessment
-from inherited import EVIDENCE, evidence, not_carried, page as inherited_page, permits
+from inherited import EVIDENCE, evidence, not_carried, page as inherited_page, permits, with_evidence
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
@@ -517,7 +517,8 @@ def readings(root, dirs=None):
         for r in table(root, f"{d}/ROUTE-CLASSES.csv"):
             done.add(r["number"])
             if not re.match(r"citations? not used|as in ", r["uncited"]):
-                for k in cited_numbers(re.sub(r"for the printed \S+", "", r["uncited"])):
+                # in brackets: another way to take the step, which the route does not use. It stays in the note (Codex, review of ∗32, 1)
+                for k in cited_numbers(re.sub(r"for the printed \S+|\([^()]*\)", "", r["uncited"])):
                     yield ("reading", r["number"], k, d.split("/")[1], "", "", "used, not cited", r["uncited"])
         for r in table(root, f"{d}/TACIT-STEPS.csv"):
             how = asked(r)
@@ -530,10 +531,10 @@ def readings(root, dirs=None):
                     sec = num(r["number"]).split(".")[0]
                     r["page"] = re.search(r"\(.*?p{1,2}\. (\d[\d–; ]*)", r["authority"])[1].strip() + ", " + ANALOGY[sec][0]
                     r["scope"] = f"∗{sec}, by the general analogy of p. {ANALOGY[sec][0]}"
-                shown = "".join(f" | {c}: {r[c]}" for c in EVIDENCE if r.get(c))
-                shown += f" | lemma: {r['lean_lemma']}" if shown else ""
+                shown = {c: r[c] for c in EVIDENCE if r.get(c)}
+                shown |= {"lemma": r["lean_lemma"]} if shown else {}
                 for k in derived_from(r):
-                    yield ("reading", r["number"], k, d.split("/")[1], "", r["lean_lemma"], how, f"p. {r['page']}: {r['authority']} | scope: {r['scope']}" + shown)
+                    yield ("reading", r["number"], k, d.split("/")[1], r.get("what_is_done") or "", r["lean_lemma"], how, with_evidence(f"p. {r['page']}: {r['authority']} | scope: {r['scope']}", shown))
         if (root / d / "UNNUMBERED-ANALOGUES.csv").exists():
             for r in table(root, f"{d}/UNNUMBERED-ANALOGUES.csv"):
                 bad = [c for c in r if c.startswith("condition_") and not r[c].startswith("met")]

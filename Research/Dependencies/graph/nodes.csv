@@ -940,8 +940,8 @@ number,section,kind,page,route_older_wording,class_cc126,lean_results,printed_ro
 ∗31·5,31,proposition,254,,EXACT,2,1,M3.QTrace,recon
 ∗31·51,31,proposition,254,,PARTIAL,2,1,M3.QTrace,recon
 ∗31·52,31,proposition,254,,EXACT,2,1,M3.QTrace,recon
-∗32·01,32,definition,257,,,1,0,,
-∗32·02,32,definition,257,,,1,0,,
+∗32·01,32,definition,256,,,1,0,,
+∗32·02,32,definition,256,,,1,0,,
 ∗32·03,32,definition,257,,,1,0,M3.QTrace,recon
 ∗32·04,32,definition,257,,,1,0,M3.QTrace,recon
 ∗32·1,32,proposition,257,,EXACT-ANALOGUE,1,1,M3.QTrace,recon
