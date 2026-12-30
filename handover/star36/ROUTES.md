@@ -42,7 +42,7 @@ Where PM cite a chain of equations, as at ·203 ·27 ·28, the equation that is 
 
 ## 3. Local classes
 
-Standard: CC-126, version 2.3, with §§4.7 and 4.8 (PR #222, commit 86e61b6), themselves provisional, and the coordinator's decision of 30 December 2026 on p. 291, which is not in that commit yet.
+Standard: CC-126, version 2.3, with §§4.7 and 4.8 (PR #222, commit ff0a033), themselves provisional. §4.8 (3) is the coordinator's decision of 30 December 2026 on p. 291.
 
 | Class | Routes | |
 |---|---|---|
@@ -70,7 +70,7 @@ PM do cite such steps at other places: ∗21·43 at ∗34·2 ·202 ·21, ∗20·
 
 ### The notice of p. 291
 
-After ∗36·13: "The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again." I have checked the words on the image of the page.
+After ∗36·13: "The following propositions are obtained from those of ∗35 by means of ∗36·11, which, as it is used in each case, is not referred to again." Two Claudes have checked the words on the image of the page.
 **In force from ∗36·2, inside ∗36 only, for the reference to ∗36·11 and nothing else:** the coordinator's decision of 30 December 2026, provisional, not yet reviewed by Codex and not adopted by Jack in his own words.
 
 | | Routes |
@@ -149,7 +149,7 @@ The figures are worked out with `build_graph.py` of PR #242 (commit 22a8251) ove
 2. **∗36·11:** does the citation of a definition carry the equation, so that ∗21·2 is not wanting? ∗24·101 goes with it.
 3. **∗36·21:** is ∗35·21 wanting, or is it covered by "∗35·33·34", which PM may have meant loosely? I have kept it as wanting; the route is PARTIAL without it too.
 4. **∗35·101 ·102 ·103** again: 19 of the 23 inherit UNRESOLVED from them.
-5. **A second reader for pp. 291–292.** I have read both on images of one copy.
+5. **An independent reader for pp. 291–292.** Two Claudes have read them, on images of one copy. The second found no difference in statements, pages, references or lines, and three slips of wording in the records, now corrected; no class was touched.
 
 ## 7. Not shown
 

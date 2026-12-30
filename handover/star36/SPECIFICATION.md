@@ -4,7 +4,7 @@
 
 ## 1. The pages
 
-∗36 is on pp. 291–292 of the first edition (1910). I read both on the scan of the Michigan copy, beside the transcription at Project Gutenberg (no. 78050), and looked for entries in the errata of Volume I and in the "Additional errata to Volume I" in Vol. II (1912). There is none for these pages. No second reader has seen them for this record.
+∗36 is on pp. 291–292 of the first edition (1910). I read both on the scan of the Michigan copy, beside the transcription at Project Gutenberg (no. 78050), and looked for entries in the errata of Volume I and in the "Additional errata to Volume I" in Vol. II (1912). There is none for these pages. Another Claude read both again, on the same images, and corrected three points of wording in the records. So the two readings are not independent.
 
 | | |
 |---|---|
@@ -31,7 +31,7 @@
 |---|---|---|
 | ∗36·01 P⥏α = α↿P↾α | `P ⪽ α`, that is `Kls.fld P α` | `star36_01` |
 
-PM's sign is ↿ and ↾ on one stem; we write ⥏ in the records. **P⥏α is no description:** it is an abstract, by (∗35·03), for any P and α.
+PM's sign is one stem with two barbs, both on the right, one at the top and one at the foot; we write ⥏ in the records. **P⥏α is no description:** it is an abstract, by (∗35·03), for any P and α.
 
 ## 3. Scopes
 
