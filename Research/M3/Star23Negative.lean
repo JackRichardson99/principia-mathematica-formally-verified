@@ -2,7 +2,7 @@ import Research.M3.Star23Premisses
 import Research.M3.Star23Symbols
 /-
 CC-167 · What must not be derivable in the calculus of relations.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
 Every test holds whatever comprehension and reducibility are assumed, of those treated here (`Hist G c r ks`, for all c, r
 and ks). The structure is `Tagged`, in which every condition is the extension of a function of each order. So these forms fail

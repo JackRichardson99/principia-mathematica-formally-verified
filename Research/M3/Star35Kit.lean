@@ -1,7 +1,7 @@
 import Research.M3.Star34
 /-
 ∗35 · Tools: relations with limited domains and converse domains.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗35, without running Lean; nothing here is independently verified. No existing file is changed.
 
   `limK p r`     x̂ŷ{px . r(x,y)}            `α ↿ R`    α↿R, **∗35·01**: x̂ŷ(x ∈ α . xRy)
   `rimK r q`     x̂ŷ{r(x,y) . qy}            `R ↾ β`    R↾β, **∗35·02**: x̂ŷ(xRy . y ∈ β)

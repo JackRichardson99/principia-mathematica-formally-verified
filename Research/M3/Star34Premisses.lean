@@ -1,7 +1,7 @@
 import Research.M3.Star34
 import Research.M3.Star33Premisses
 /-
-What ∗34 rests on. Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+What ∗34 rests on. Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗34, without running Lean; nothing here is independently verified. No existing file is changed.
 
   §1  ∗12·11 at "(∃y) . xRy . ySz". Comprehension by order gives R | S for an R and an S that have predicative functions, if y is of no higher order than the higher of x and z
   §2  the premisses of ∗34 gathered: `RB` is ∗12·1 and ∗12·11 for expressions; `OB` comprehension by order without them; `Low a b` "b is of no higher order than a"; `Mid a b c` the condition of §1

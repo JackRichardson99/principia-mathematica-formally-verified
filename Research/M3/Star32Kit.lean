@@ -1,7 +1,7 @@
 import Research.M3.Star31
 /-
 ∗32 · Tools: relations of which one argument is itself a class or a relation, by ∗21·08·081.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗32, without running Lean; nothing here is independently verified.
 
 In "αR⃗y" the first argument is a class, and in "A sg R" the first is a relation of classes to terms and the second a relation. ∗21·08 defines
 

@@ -1,8 +1,11 @@
 # ∗35, relations with limited domains and converse domains: results and routes
 
-30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.** Codex reviewed commit c3a4752 the same day; §9 says what changed after it.
-Base: `claude/project-thread-hbp7ca` (PR #239, commit 28a7c3d), which has ∗34; it is unchanged.
-The project's coordinator started ∗35 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗34 (§7). Jack has not approved ∗35 in his own words. Nothing beyond ∗35 is begun.
+30 December 2026 · Claude (AI-assisted) · provisional. **Nothing here has been independently verified.**
+
+**Status, 30 December 2026.** Codex reviewed commit c3a4752 on the records and the Lean text, and did not open the page images or run Lean. What that changed is in §9. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
+
+Written as PR #241 on `claude/project-thread-hbp7ca` (PR #239, commit f9d19cc), which has ∗34; it is unchanged.
+The project's coordinator started ∗35 on 30 December under the authority that Jack delegated, on the six conditions of Codex's review of ∗34 (§7). Jack has not approved ∗35 in his own words.
 
 ## 1. Results
 
@@ -226,7 +229,7 @@ The graph's checks of the audit (columns, inherited classes, sources, notices, s
 
 ## 9. After Codex's review
 
-Codex reviewed commit c3a4752 on 30 December 2026. No proposition, proof or class changed. I checked each point against the page and the proof, and agree with all of them.
+Codex reviewed commit c3a4752 on 30 December 2026. No proposition, proof or class changed with it. I checked each point against the page and the proof, and agree with all of them.
 
 | Point | What was done |
 |---|---|
@@ -243,3 +246,5 @@ Codex reviewed commit c3a4752 on 30 December 2026. No proposition, proof or clas
 
 At the wish of the graph thread `ROUTE-CLASSES.csv` has one more column, for what is wanting and has no number (∗35·26 only), and `EXCHANGES.csv` says of each exchange which proposition makes it and on what authority.
 The faults that Codex found in the graph's programs are for that thread. One of them let ∗35·48 pass the check of p. 272; the records here refused it.
+
+Later on 30 December the wording about the state of the work was dated. The opening comments of the three Lean files changed with it, and no theorem.

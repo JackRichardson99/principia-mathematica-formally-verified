@@ -1,7 +1,7 @@
 import Research.M3.Star32
 import Research.M3.Star31Premisses
 /-
-What ∗32 rests on. Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+What ∗32 rests on. Experimental, AI-drafted, provisional. Codex's review of 30 December 2026 read this file and the records of ∗32, without running Lean; nothing here is independently verified.
 
   §1  ∗12·1 and ∗12·11 at the functions of the definitions. "α = x̂(xRy)" and "A = R⃗" are of too high an order for comprehension by order, because "=" is ∗13·01,
       but they are equivalent to expressions of a lower order without "=". So comprehension by order gives R⃗, R⃖, sg and gs, if at R⃗ y is of no higher order
