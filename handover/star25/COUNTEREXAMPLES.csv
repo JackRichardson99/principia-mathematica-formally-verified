@@ -1,0 +1,28 @@
+number,shown_needed_at,substitution,composite_letter,conjunct_of_star25_not_free
+∗25·13,R,R = w,,1
+∗25·15,R,R = w,,2
+∗25·24,R,R = w,,3
+∗25·26,R,R = w,,4
+∗25·313,R,R = w; S = any relation,,5
+∗25·32,R,R = w; S = Λ̇,,6
+∗25·32,S,R = Λ̇; S = w,,7
+∗25·35,S,R = V̇; S = w,,8
+∗25·36,S,R = Λ̇; S = w,,9
+∗25·4,P,P = w; Q = any relation,,10
+∗25·4,Q,P = any relation; Q = w,,11
+∗25·41,R,R = w; S = any relation,,12
+∗25·411,R,R = w; S = Λ̇,,13
+∗25·47,Q,P = any relation; Q = w; R = P ⊍ w,R,14
+∗25·47,R,P = Λ̇; Q = Λ̇; R = w,,15
+∗25·48,R,P = V̇; Q = Λ̇; R = w; R' = w; S = Λ̇; S' = Λ̇,,16
+∗25·481,Q,P = Λ̇; Q = w; R = w,,17
+∗25·482,P,P = w; Q = Λ̇; R = w; S = Λ̇,,18
+∗25·491,P,P = w; Q = V̇; R = Λ̇,,19
+∗25·492,Q,P = V̇; Q = w; R = V̇ ∸ w,R,20
+∗25·493,P,P = w; Q = Λ̇; R = Λ̇,,21
+∗25·494,R,P = V̇; Q = Λ̇; R = w; S = Λ̇,,22
+∗25·494,S,P = Λ̇; Q = V̇; R = Λ̇; S = w,,23
+∗25·51,R,R = w,,24
+∗25·54,R,R = w,,25
+∗25·6,R,R = w; S = w,,26
+∗25·61,R,R = w; S = Λ̇,,27

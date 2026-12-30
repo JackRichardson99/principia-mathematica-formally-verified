@@ -562,3 +562,10 @@ Provisional choices of the same day by the project's coordinator, at Jack's requ
 
 **Codex's review, 29 December 2026.** Codex concurs in the five routes under T5, which Jack decided, and in the provisional choices just named, which the coordinator made under the authority that Jack delegated. Jack has not adopted those in his own words (`handover/cc-167/ROUTES.md` §12). Its corrections are made and change no class or count: what each route puts into the unnumbered form is now recorded (`handover/cc-167/ROUTES.md` §11); T3-01 is recorded at ∗22·45 ·551 ·59 and ∗23·45 ·551 ·59; 14 rows of `handover/star24/T4-STEPS.csv` name ∗20·43; ∗22·95 no longer calls ∗20·6 unaudited.
 Codex read records and Lean text, and did not open the printed pages or run Lean.
+
+## ∗25, the universal relation, the null relation and existence of relations (CC-181 to CC-184, 28 Dec)
+
+All provisional. Codex read parts of it on 29 December, without the printed pages and without running Lean. When this was written it was a draft on `claude/project-thread-sygs6p`, stacked on `claude/star23-24-decisions-cc178` (PR #223). Files in `handover/star25/`; start with `ROUTES.md`. ∗25 is complete: 3 definitions, 70 propositions, all proved.
+∗25·37 and ∗25·412 are misprinted on p. 242 and refutable as printed; they are proved as PM correct them in Vol. II (1912), "Additional errata to Volume I". PM print no demonstration, so no route is EXACT: 47 EXACT-ANALOGUE, 23 PARTIAL.
+Of the 47, 42 inherit PARTIAL by the printed citations, and 43 with the omitted references. 46 propositions follow from strict comprehension without reducibility, and ∗25·37 when x and y are of the same order (otherwise open); the other 23 have instances, with a letter of order 2 or more on two individuals, that are not derivable without ∗12·11. Statement fidelity, local fidelity, inherited fidelity and derivability have
+separate tables. ∗25 is the last number before ∗30. `scripts/check_cc012.py` now covers 3175 declarations.
