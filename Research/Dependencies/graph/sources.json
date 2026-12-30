@@ -33,7 +33,7 @@
       "what": "PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)"
     },
     {
-      "commit": "b70a543df16944fa10f8b90843200bf8238e0087",
+      "commit": "86e61b6d2e85a9a099fb6a1506f6e9408b958e9f",
       "what": "PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)"
     },
     {
@@ -99,6 +99,10 @@
     {
       "commit": "28a7c3d4adec40dff8246cd7c647f4f56e185703",
       "what": "PR #239 on #237, ∗34, the relative product of two relations"
+    },
+    {
+      "commit": "b6dc43711d50ae4909b792504b616fbc498871d6",
+      "what": "PR #241 on #239, ∗35, relations with limited domains and converse domains"
     }
   ]
 }

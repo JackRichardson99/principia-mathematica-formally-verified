@@ -29,9 +29,11 @@ NOTICES = [
     ("N18 by p. 241", ("221", "241"), "25", "25.1", P221_REL.__contains__, True),
     ("N22", ("257",), None, "32.14", {"20.57"}.__contains__, True),
     ("N24", ("272",), None, "34.3", {"11.11", "11.3", "21.43", "10.11", "10.21", "20.43"}.__contains__, True)]
-# The routes whose class rests on p. 272 and that Codex has looked at one by one: number -> where. Codex asks for that at the first ones (review of ∗34, 4.4, 3).
-# A route that is not here is listed as "not reviewed yet" in `notice-routes.csv` and GRAPH.md.
-REVIEWED_ENDINGS = {}
+# The routes whose class rests on p. 272 and that Codex has looked at one by one: number -> (verdict, where). Codex asks for that at the first ones (review of ∗34, 4.4, 3).
+# The verdict is "accepted" or "refused", and with "refused" the class may not rest on the notice: the build stops (review of ∗35, 6.2).
+# A route that is not here is listed as "not reviewed yet" in `notice-routes.csv` and GRAPH.md. All of this is provisional.
+REVIEWED_ENDINGS = {n: ("accepted", "Codex, review of ∗35, 3; provisional decision of the project's coordinator") for n in
+                    "35.11 35.12 35.13 35.14 35.16 35.17 35.22 35.23 35.31 35.32 35.33 35.34 35.354 35.82 35.822 35.831".split()}
 
 
 def place(n):
@@ -87,7 +89,7 @@ def lists_only(text):
     for i, c in enumerate(text):
         if c == ",":
             a, b = text.rfind("(", 0, i), text.find(")", i)
-            if a < 0 or b < 0 or not re.fullmatch(r"∃?[a-z](,[a-z])+", text[a + 1:b]) or not (text[b + 1:b + 2] in (".", ":") and text[b + 1:b + 2] or a and text[a - 1] in "φψχθ!"):
+            if a < 0 or b < 0 or not re.fullmatch(r"∃?[a-z](,[a-z])+", text[a + 1:b]) or not (text[b + 1:b + 2] in (".", ":") and text[b + 1:b + 2] or a and text[a - 1] in "φϕψχθfg!"):
                 return False
     return True
 
@@ -102,9 +104,17 @@ def marked(c):
     return "\u0300" <= c <= "\u036f" or "\u20d0" <= c <= "\u20ff"
 
 
+def repeated_binder(text):
+    """Whether a letter is bound twice at one place: "ûû(uRu)", or "(x,x)" and "(∃x,x)" as a quantifier. "φ(x,x)" is a function of one letter taken twice, and good.
+    Codex, review of ∗35, 6.1 C: the first had passed."""
+    text = unicodedata.normalize("NFD", text)
+    return bool(re.search(r"([a-zα-ωϕ])\u0302\1\u0302", text)) or any(
+        len(set(letters := m[1].split(","))) < len(letters) for m in re.finditer(r"(?<![φϕψχθfg!])\(∃?([a-z](?:,[a-z])+)\)", text))
+
+
 def known_signs(text):
     """The letters of `LETTERS` with their marks, and the signs that this module has a rule for. "⊢" is no part of a formula, and neither is a digit: no form that is accepted has one."""
-    return all(c in LETTERS or marked(c) or c in CONNECTIVES + BETWEEN + BEFORE + "()[]{}.:,′" for c in unicodedata.normalize("NFD", text))
+    return not repeated_binder(text) and all(c in LETTERS or marked(c) or c in CONNECTIVES + BETWEEN + BEFORE + "()[]{}.:,′" for c in unicodedata.normalize("NFD", text))
 
 
 def formula(text):
@@ -244,7 +254,8 @@ def equality_ending(line, proposition):
     `line`: the last line that PM print, "xRy .≡. xSy" or "Hp .⊃: xRy .≡. xSy" (with x∈α .≡. x∈β for classes), with its dots and without a quantifier.
     `proposition`: what is proved, "R = S" or "H .⊃. R = S", of the same two and in the same order. H is written out there, so that it can be seen
     that the argument letters are not in it; the line may have "Hp" for it. ∗11·3 (∗10·21) is for the second form only.
-    A description on either side, or in it, is refused. That two descriptions hold of the same arguments does not show that they are equal, for they may describe nothing,
+    A description is refused wherever it stands: on either side, in one, or in the hypothesis alone, as at ∗35·48 ·481 (the coordinator's provisional decision after
+    Codex's review of ∗35, 6.1 A; Codex thinks that an unchanged hypothesis could safely have one, and that would be another rule). That two descriptions hold of the same arguments does not show that they are equal, for they may describe nothing,
     and p. 272 lets no proof of existence and no change of scope go. Such a case needs a record of its own and a decision.
     An abstract with round brackets inside is refused between argument letters, as in "x(ẑŵ(zRw))y", and taken as "x{ẑŵ(zRw)}y". Such a line, or one with "R²", is entered as normalized, with PM's own
     words beside it. To pass is necessary and never sufficient: this looks at signs, dots, brackets and kinds, and not at what a formula says.
@@ -259,7 +270,7 @@ def equality_ending(line, proposition):
     if not one or not two or bool(one[0]) != bool(two[0]) or one[0] not in ("Hp", two[0]) or "Hp" in two[0]:
         return set()
     cut, sides = main_connective(one[1]), sides_of(two[1])
-    if not cut or cut[1] != "≡" or not sides or any(c in CONNECTIVES + ".:" for t in (cut[0], cut[2], *sides) for c in outside(t)) or any(c in "ʻ℩" for t in sides for c in t):
+    if not cut or cut[1] != "≡" or not sides or any(c in CONNECTIVES + ".:" for t in (cut[0], cut[2], *sides) for c in outside(t)) or any(c in "ʻ℩" for c in line + proposition):
         return set()
     for form, plain, under in ((r"([a-z])∈(.+)()", {"10.11", "20.43"}, "10.21"), (r"([a-z])([A-ZΛᗡ][\u0300-\u036f\u20d0-\u20ff]*′*|\(.+\)|\{.+\})([a-z])", {"11.11", "21.43"}, "11.3")):
         m = [re.fullmatch(form, t) for t in (cut[0], cut[2])]
@@ -272,6 +283,66 @@ def equality_ending(line, proposition):
                 return plain | ({under} if two[0] else set())
             return set()
     return set()
+
+
+OPERATORS = "↿↾↑"
+
+
+def operand(text, bound="uv"):
+    """A term with "↿", "↾" and "↑", written out by ∗35·01 to ·04: (what it becomes, its kind). `bound`: the letters of the next abstract.
+      α↿R = x̂ŷ(x∈α.xRy), R↾β = x̂ŷ(xRy.y∈β), α↿R↾β = x̂ŷ(x∈α.xRy.y∈β) by its own definition ∗35·03 and not as one limitation of another, α↑β = x̂ŷ(x∈α.y∈β).
+    The operators bind more closely than "∩̇", "⊍" and "|", so that "R|α↿S" is R|(α↿S), and less closely than "−", so that "−α↑β" is (−α)↑β."""
+    text = re.sub(r"\s", "", unicodedata.normalize("NFD", text))
+    while text and text[0] in PAIRS.values() and text[-1] in PAIRS and len(in_brackets(text) or "ab") == 1:
+        text = text[1:-1]
+    if not text or in_brackets(text) is None:
+        raise ValueError(text)
+    flat = outside(text)
+    alone = lambda t: t if len(re.sub(r"[\u0300-\u036f\u20d0-\u20ff′]", "", t)) == 1 else f"({t})"
+    joints = list(re.finditer(r"[∩∪]\u0307?|[⊍|]", flat))
+    if joints:
+        cuts = [0, *(x for m in joints for x in m.span()), len(text)]
+        parts = [operand(text[a:b], bound) for a, b in zip(cuts[::2], cuts[1::2])]
+        if len({k for _, k in parts}) != 1:
+            raise ValueError(text)
+        return "".join(x for p, m in zip(parts, [*joints, None]) for x in (alone(p[0]), m[0] if m else "")), parts[0][1]
+    at = [i for i, c in enumerate(flat) if c in OPERATORS]
+    if text[0] == "∸":
+        inner, kind = operand(text[1:], bound)
+        return "∸" + alone(inner), kind
+    if not at:
+        return text, term(text)
+    (u, v), deeper = bound, {"uv": "wz"}.get(bound, "")
+    if not deeper and any(c in OPERATORS for c in "".join(in_brackets(text))):
+        raise ValueError(text)                             # deeper than two: no such ending so far
+    ops, parts = "".join(text[i] for i in at), [operand(text[a:b], deeper) for a, b in zip([0, *(i + 1 for i in at)], [*at, len(text)])]
+    kinds = {"↿": ("class", "relation"), "↾": ("relation", "class"), "↿↾": ("class", "relation", "class"), "↑": ("class", "class")}
+    if tuple(k for _, k in parts) != kinds.get(ops):
+        raise ValueError(text)
+    first = [f"{u}∈{parts[0][0]}"] if ops[0] in "↿↑" else []
+    last = [f"{v}∈{parts[-1][0]}"] if ops[-1] in "↾↑" else []
+    middle = [f"{u}{alone(parts[ops[0] == '↿'][0])}{v}"] if ops != "↑" else []
+    return f"{u}\u0302{v}\u0302({'.'.join(first + middle + last)})", "relation"
+
+
+def written_out(own, proposition):
+    """Whether the normalized `proposition` is what PM's own form becomes when "↿", "↾" and "↑" are written out by their definitions. Two sides that are written out wrongly
+    in the same way agree with each other, and nothing else would show it (Codex, review of ∗35, 4). PM's form is quoted in `ending_as_printed` after "Proposition:", or, where a similar
+    proof has no line of its own, after "turned by us to this proposition:". True where PM's words have none of the three signs."""
+    if not any(c in OPERATORS for c in own):
+        return True
+    m = re.search(r'turned by us to this proposition: "([^"]*)"', own) or re.search(r'\bProposition: "([^"]*)"', own)
+    text = re.sub(r"^⊢[.:]*", "", re.sub(r"\s", "", m[1])) if m else ""
+    if m and m[0].startswith("turned"):                  # "x{…}y .≡. x{…}y", with letters or brackets between the argument letters
+        ends = [re.fullmatch(r"[a-z](.+)[a-z]", t) for t in text.split(".≡.")]
+        sides = [e[1] for e in ends] if len(ends) == 2 and all(ends) else None
+    else:
+        sides = sides_of(text)
+    try:
+        made = [operand(t)[0] for t in sides or ()]
+    except ValueError:
+        return False
+    return len(made) == 2 and "=".join(made) == re.sub(r"\s", "", unicodedata.normalize("NFD", proposition))
 
 
 def class_transfer(identity, prop, lemma, between):
@@ -325,7 +396,7 @@ def permits(source, target, record=None, applied=True):
     Without a record N22 and N24 permit nothing, since they need theirs."""
     sec, (words, has) = source.split(".")[0], parted(record)
     shown = {"N22": lambda: class_transfer(has.get("identity", ""), has.get("property_transferred", ""), has.get("lemma", ""), has.get("identity_between", "")),
-             "N24": lambda: ending_vouched(has) and target in equality_ending(has.get("last_line", ""), has.get("proposition", ""))}
+             "N24": lambda: ending_vouched(has) and written_out(has.get("ending_as_printed", ""), has.get("proposition", "")) and target in equality_ending(has.get("last_line", ""), has.get("proposition", ""))}
     return [i for i, pages, only, first, what, now in NOTICES
             if (sec == only if only else sec not in ("23", "25")) and place(source) >= place(first) and what(target)
             and (now or not applied) and (record is None or set(pages) <= pages_named(words)) and (i not in shown or shown[i]())]
@@ -421,7 +492,40 @@ def apart_table(rows, inherits, row, star):
     return out
 
 
-def page(judged, follow, omitted, read, order, star, rows, apart):
+def without(judged, follow, omitted, waiting):
+    """(EXACT, inherit PARTIAL, the same with omissions) if the routes of `waiting` were PARTIAL: their class rests on a notice, and the use has not been reviewed."""
+    other = {n: {**j, "local": "PARTIAL"} if n in waiting else j for n, j in judged.items()}
+    return sum(j["local"] == "EXACT" for j in other.values()), len(inherits(other, follow)), len(inherits(other, follow, omitted))
+
+
+# What the three would cite if they had the proof of ∗35·1, "[∗21·3 . (∗35·01)]". PM print nothing there, so the classes stay UNRESOLVED and this is no reading of the graph.
+SUPPOSED = {"35.101": {"21.3"}, "35.102": {"21.3"}, "35.103": {"21.3"}}
+ALL_CLASSES = (*WEAKEST, "RECONSTRUCTED", "EXACT-ANALOGUE", "EXACT")
+
+
+def supposing(judged, follow, more, given):
+    """EXACT route -> its inherited class if the routes of `given` were EXACT and cited what it says. Both are needed: with the class alone, what stands behind the reference
+    is lost, and ∗35·87 seemed to inherit EXACT (Codex, review of ∗35, 5)."""
+    other = {n: {**j, "local": "EXACT"} if n in given else j for n, j in judged.items()}
+    behind = classes_behind(other, {**follow, **{n: set(follow.get(n, ())) | set(ks) for n, ks in given.items()}}, more)
+    return {n: next((c for c in ALL_CLASSES if c in classes), "none") for n, classes in behind.items()}
+
+
+def supposed_table(judged, follow, omitted, row):
+    """The section of the page on ∗35·101 ·102 ·103."""
+    cases = [Counter(c for n, c in supposing(judged, follow, more, SUPPOSED).items() if pick(n))
+             for pick in (lambda n: n.startswith("35.") and n not in SUPPOSED, lambda n: n not in SUPPOSED, lambda n: True) for more in (None, omitted)]
+    heads = ("∗35, its own EXACT routes", "all EXACT routes", "the same, with the three")
+    out = ["", "## If ∗35·101 ·102 ·103 had the proof of ∗35·1", "",
+           "PM print nothing there, and the classes stay UNRESOLVED (Codex, review of ∗35, 5). If a later ruling gave them the proof of ∗35·1, they would be EXACT and cite ∗21·3 with their definitions. "
+           "The EXACT routes would then inherit:", "",
+           row(["", "Citations", "Routes", *ALL_CLASSES[:-1], "EXACT", "nothing"]), "|---" * 10 + "|"]
+    for i, c in enumerate(cases):
+        out.append(row([heads[i // 2], ("printed", "expanded")[i % 2], sum(c.values()), *(c[k] or "" for k in ALL_CLASSES), c["none"] or ""]))
+    return out + ["", "This is a supposition and no figure to quote.", ""]
+
+
+def page(judged, follow, omitted, read, order, star, rows, apart, waiting=()):
     """`read`: number -> what our tables say a proof uses without citing it, where PM announce no omission."""
     exact = {n for n in judged if judged[n]["local"] == "EXACT"}
     row = lambda xs: "| " + " | ".join(str(x) for x in xs) + " |"
@@ -437,6 +541,10 @@ def page(judged, follow, omitted, read, order, star, rows, apart):
     if a != back - open_ or b != back2 - open2:
         raise SystemExit("the inherited class is not the weakest one behind the route")
     say = lambda s: f"{len(s)} of {len(exact)}"
+    few = [n for n in sorted(waiting, key=order) if n in exact]
+    e2, a2, b2 = without(judged, follow, omitted, waiting)
+    settled = [f"**{len(few)} of the {len(exact)} are not settled.** Their class rests on the notice of p. 272, and Codex has not reviewed the use yet: {' '.join(star(n) for n in few)}. "
+               f"The same holds of {len(waiting) - len(few)} routes of another class (`notice-routes.csv`). If none of these uses is accepted, the routes are PARTIAL, and the figures are {a2} and {b2} of {e2}.", ""] if waiting else []
     out = ["# Inherited PARTIAL: the two figures and their scope", "",
            "Generated by `build_graph.py` (`inherited.py`); do not edit. Provisional. **Nothing here has been independently verified.**", "",
            "Give both figures, each with its scope. (Decision of Jack and Codex, 28 December 2026, CC-171.)", "",
@@ -447,8 +555,10 @@ def page(judged, follow, omitted, read, order, star, rows, apart):
            row(["What it says", "a chain of references that PM print leads from the route to one that is PARTIAL", "a chain of references that PM print, or that they announce they will omit, does so"]),
            row(["Column of `fidelity.csv`", "`inherited_class`", "`inherited_class_with_omitted`"]), "",
            "**To quote:** " + f"\"Of the {len(exact)} routes with local class EXACT, {len(a)} inherit PARTIAL through the printed citations, and {len(b)} through the expanded graph, which adds the references PM say they omit.\"", "",
-           "## What both have in common", "",
+           *settled, "## What both have in common", "",
            "- They count routes whose *local* class is EXACT. Inheriting PARTIAL does not change that class.",
+           "- A route that PM prove \"as\" another is followed to that model and no further. What the adapted proof uses in place of a citation of the model does not count: "
+           "∗35·17 needs ∗35·101, which is UNRESOLVED, where its model ∗35·13 cites ∗35·1 (Codex, review of ∗35, 2.5).",
            "- They are about fidelity to the printed text, and not about derivability. Every proposition counted has a Lean proof, under the premisses that its statement gives.",
            "- The expanded graph is **not** the graph of what the Lean proofs use. That is the layer `lean`, and neither figure follows it.",
            f"- ∗1 to ∗13 have no classes and count for nothing. So the other {len(exact - a)} and {len(exact - b)} routes are not cleared: only nothing PARTIAL from ∗14 on is known behind them, or an UNRESOLVED route besides.",
@@ -472,7 +582,7 @@ def page(judged, follow, omitted, read, order, star, rows, apart):
     out += [row([w, *(sum(judged[n]["basis"] == k for n in s) for s in (exact, a, b))]) for w, k in (("printed lines", "lines"), ("references alone", "references"))]
     old = {n for n in exact if order(n)[0] <= 25}
     if old != exact:
-        ends = [e for e in (25, 30, 31, 32, 33) if e < max(order(n)[0] for n in exact)]
+        ends = [e for e in (25, 30, 31, 32, 33, 34) if e < max(order(n)[0] for n in exact)]
         upto = [(e, {n for n in exact if order(n)[0] <= e}) for e in ends]
         out += ["", "Figures quoted earlier have a shorter range: " + "; ".join(f"through ∗{e}, {len(a & o)} and {len(b & o)} of {len(o)}" for e, o in upto) + ". Say which range is meant."]
     for s, name in ((a, "printed"), (b, "with_omitted")):
@@ -484,5 +594,7 @@ def page(judged, follow, omitted, read, order, star, rows, apart):
             "## What neither figure counts", "",
             "Steps that PM neither cite nor announce as omitted: the tacit steps of the approved standard (T3), and references that an audit found missing. They are in the layer `reading`.",
             f"If they were followed as well, " + (f"the figure would be the same as for the expanded graph." if wide == b else f"{say(wide)} would inherit PARTIAL. This is a check on the scope and not a third figure to quote."), ""]
+    if set(SUPPOSED) <= set(judged):
+        out += supposed_table(judged, follow, omitted, row)
     out += apart_table(rows, apart, row, star)
     return "\n".join(out)
