@@ -153,7 +153,7 @@ Jack relayed Codex's directions on the questions that had been open. The words i
 - T4 and T4.1 hold in ∗24 and after it for ∗22·33, ∗22·34, ∗22·35 and ∗20·43, and for nothing else on the strength of that page. The title of §4.2 speaks of ∗22 because it was written for ∗22.
 - The notice does not name ∗21·43 or ∗23·33 ·34 ·35. In ∗23 and ∗25 they may be left out where the model in ∗22 or ∗24 leaves out ∗20·43 or ∗22·33 ·34 ·35, because PM say that the proofs are as those (pp. 226, 241). That is the authority there, and not p. 221.
 - The notice of p. 223, on ∗10·11 "and such further propositions of ∗10 as may be required", is for "later propositions in this number", which is ∗22.
-- Later notices: p. 257 on ∗20·57 and p. 272 on ∗11·11·3 with ∗21·43 at the end of a proof of equality. They add to p. 221 and do not withdraw it. Each will hold from where it stands, and neither has been applied yet. `../omissions/CONVENTIONS.md` §2 has them all.
+- Later notices: p. 257 on ∗20·57 and p. 272 on ∗11·11·3 with ∗21·43 at the end of a proof of equality. They add to p. 221 and do not withdraw it. Each holds from where it stands. How they apply was decided on 30 December 2026 (§4.8): p. 257 is in force from ∗32·14, and p. 272 is not in force yet. `../omissions/CONVENTIONS.md` §2 has them all.
 
 **(2) Commutative and associative laws.** "Do not admit uncited commutativity and associativity as tacit steps without further textual authorization." An uncited ∗22·51, ·52, ·57 or ·7, or ∗23·51, ·52, ·57 or ·7, makes a route PARTIAL. No passage that authorizes it has been found (`../omissions/CONVENTIONS.md` §4).
 The laws of ∗4 for ∨ and for the product of propositions are T1, as before.
@@ -206,11 +206,47 @@ Status, three things kept apart:
 
 The rule:
 
-
 - RECONSTRUCTED is for a route where something printed "had to be emended or supplied by us" (version 1, §2). **Where PM themselves correct a statement in a printed list of errata, that correction alone does not lower the class.** The route is marked "author-corrected" in the column "emendations", with the list, and classed on its other grounds.
 - Our own emendations still lower it, also where they are well supported. So ∗23·84 and ∗23·85 stay RECONSTRUCTED.
 - The printed form, and its refutation if there is one, stay on record.
 - It concerns ∗23·81, and ∗25·37 and ∗25·412, which are PARTIAL on other grounds. In the 150 routes of ∗14, ∗20 and ∗21 it changes nothing: there the 1912 list has only ∗14·111, where E1 departs from it (`AUDIT.md` §12).
+
+### 4.8 The notices of pp. 257 and 272 (provisional)
+
+Status, three things kept apart:
+
+- **Decided** on 30 December 2026 by the project's coordinator, another Claude, under the authority that Jack delegated on 29 December for the open decisions.
+- **Codex advised both**, in its reviews of ∗30 (§3) and ∗31 (§§4 and 7). It read the notices in a transcription; we read them on the page images (Michigan copy, one reader). Its advice does not adopt the rule.
+- **Not adopted by Jack in his own words.** Until he does, the rule is provisional.
+
+**(1) P. 257 (N22) is in force from ∗32·14 on, for ∗20·57 and nothing else.** After ∗32·133 PM say: "The use of ∗20·57 will in general be tacit. It happens constantly that we have propositions such as ∗32·13, in which a descriptive expression is shown to be identical with a class. In such cases, whenever the properties of the class are asserted of the descriptive expression, ∗20·57 is relevant."
+
+- **What may be left out:** the reference to ∗20·57, where a property passes between a class and a descriptive expression that has been shown identical with it. The step then falls under T4, and a route that is otherwise EXACT stays EXACT.
+- **Not before ∗32·14.** It does not reach back to ∗30, ∗31 or ∗32·1 to ·133.
+- **Not ∗21·57.** A descriptive expression for a relation, as CnvʻP, has nothing from this page. An expression for a class that a relation determines, as the class of referents of y in ∗32·13, is one for a class and is covered.
+- **It lets go a reference and nothing else.** The identity must itself be proved, and cited where the route uses it. An uncited change of scope, assumption of existence or turning round of an identity stays an uncited need.
+  ∗20·57 has the class first, "ẑ(φz) = (ια)(fα)". ∗32·11 has that order. ∗32·13 has the other, and ∗20·59, by which PM get it, is not named in the notice.
+- **Each use is recorded** in `T4-STEPS.csv` of its section, with the page, and in columns of these names: "identity", the identity as the route has it; "property_transferred"; "lean_lemma", the lemma that makes the transfer. "derivation" names the proposition that proves the identity. The auditor has to see that the identity is proved in Lean and that both its sides are of a type of classes.
+  The dependency graph checks only that the fields are there and have the right form. It cannot tell a class from a relation.
+- **Inheritance.** With omitted references followed, the route has ∗20·57 behind it. ∗20·57 is PARTIAL, so such a route inherits PARTIAL in that reading, also if it is EXACT itself.
+
+**(2) P. 272 (N24) will hold from ∗34·3 on, ∗34·3 included, and is not in force yet.** Before ∗34·3 PM say how a proof that two relations are equal ends, and: "We shall in future omit these steps, and write "⊃⊢.Prop" after we have established xRy .≡. xSy or Hp .⊃: xRy .≡. xSy. A similar ellipsis will be made in proving the equality of classes."
+
+| Last line established | Proposition | May be left out |
+|---|---|---|
+| xRy .≡. xSy | R = S | ∗11·11, ∗21·43 |
+| Hp .⊃: xRy .≡. xSy | Hp .⊃. R = S | ∗11·11, ∗11·3, ∗21·43 |
+| x ∈ α .≡. x ∈ β | α = β | ∗10·11, ∗20·43 |
+| Hp .⊃: x ∈ α .≡. x ∈ β | Hp .⊃. α = β | ∗10·11, ∗10·21, ∗20·43 |
+
+PM name the numbers for relations only. Those for classes are ours, as the like of them.
+
+- **Conditions.** The equivalence is the last line before "Prop". Its sides are the sides of the equation, in the same order. x and y are real variables, different from each other, and occur neither in the hypothesis nor in what is equated. The hypothesis and its scope do not change: "p .⊃. xRy :≡: xSy" is another formula and does not count. The types are right.
+- **Not covered:** an implication one way, an inclusion, an equation turned round, extensionality in the middle of a proof, or any further step.
+- **Switched off.** The check in the dependency graph (`equality_ending`) still accepts malformed evidence: brackets that do not match, an empty side, a missing hypothesis (Codex's review of ∗31, §4.2). **Until it is corrected and Codex has reviewed it, no route may rely on p. 272,** and one that leaves out ∗21·43 there is not to be classed EXACT on the strength of this page. No route has reached ∗34 yet.
+- ∗20·43 is covered by p. 221 as well, on its own terms (§4.5 (1)). One occurrence is recorded once.
+
+**Nothing changes in the classes given so far.** No route of ∗14 to ∗31 uses either notice.
 
 ## 5. Discharged by definition
 
@@ -273,6 +309,8 @@ tacit_steps, exchanges, discharged_by_definition, emendations, uncited, lean_rou
 | 2.3 | 29 December 2026 | T5 (§4.6), by Jack, relaying Codex, on five conditions. It amends §4.5 (3) and nothing else, so a class given under 2.2 stands under 2.3 unless it turned on a missing counterpart in ∗11 |
 
 **Under 2.3, without a new version:** 29 December 2026, a correction by the authors themselves (§4.7), provisional: decided by the coordinator, Codex concurs, not adopted by Jack in his own words; and the clarification of T5 (3), that the instantiation is checked at each use (§4.6).
+
+30 December 2026, how the notices of pp. 257 and 272 apply (§4.8), provisional in the same way: p. 257 from ∗32·14, p. 272 from ∗34·3 and not in force yet.
 
 **Decisions under 2.2, without a new version:** 26 December 2026, ∗13·16 and ∗11·55 stay substantive (§4.4).
 28 December 2026, by Jack, relaying Codex: the reach of p. 221, commutative and associative laws, transfer by analogy, ∗14·3, the readings of ∗20·53 ·54 and ∗21·53 ·54 (§4.5), and definitions by proved equivalence (§5.1).
