@@ -25,9 +25,9 @@ independently verified. Read `README.md` first: it says what each layer means an
 - `a9a6f42`: PR #211 on #201, ∗23, the calculus of relations (CC-159 to CC-167)
 - `5a57990`: PR #223 on #218 on #211: ∗24, the universal class, the null-class and the existence of classes; ∗23 and ∗24 after the decisions of 28 and 29 December 2026 (CC-178, CC-179)
 - `ee3bb33`: PR #224 on #223, ∗25, the universal relation, the null relation and the existence of relations (CC-181 to CC-184)
-- `fc10eb3`: PR #229 on #224, ∗30, descriptive functions
+- `1d09ece`: PR #229 on #224, ∗30, descriptive functions
 
-4904 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
+4910 recorded axiom reports were recomputed from the graph; all agree. No declaration is an axiom.
 
 ## By section
 
@@ -62,17 +62,17 @@ demonstrations and definitions cited in a proof; "comment" is the running text, 
 | Status | Demonstration | Comment |
 |---|---|---|
 | used in a proof | 732 | 25 |
-| used on the printed route | 506 | 30 |
-| not used under its number | 220 | 75 |
-| propositional step, not under its number | 262 | 31 |
+| used on the printed route | 503 | 29 |
+| not used under its number | 218 | 75 |
+| propositional step, not under its number | 260 | 31 |
 | cited entry formalized only in the other calculus | 151 | 11 |
-| discharged by definition (T2) | 66 | 2 |
-| definition: written out | 31 | 14 |
+| discharged by definition (T2) | 74 | 3 |
 | cited entry has no Lean result | 6 | 37 |
+| definition: written out | 27 | 13 |
 | nothing to prove: definition or primitive | 4 | 21 |
 | stated in the theorem, as a premiss | 18 | 7 |
 | one Lean theorem serves both | 21 | 3 |
-| discharged by definition (T2); a Lean proof names it all the same | 13 | 0 |
+| discharged by definition (T2); a Lean proof names it all the same | 16 | 1 |
 | no Lean proof | 1 | 7 |
 
 ## From section to section
@@ -121,8 +121,8 @@ and rules of the calculus left out. Rows depend on columns; an empty cell is 0.
 ## Classes of CC-126
 
 465 routes are classed, each by an audit of its own under the approved standard (CC-126, approved with amendments;
-`handover/fidelity-standard/STANDARD.md`): EXACT 220; EXACT-ANALOGUE 129; PARTIAL 95; RECONSTRUCTED 20; UNRESOLVED 1. All are provisional, pending review.
-Of the 220 called EXACT, 133 rest on references alone: PM print no lines to compare.
+`handover/fidelity-standard/STANDARD.md`): EXACT 218; EXACT-ANALOGUE 129; PARTIAL 97; RECONSTRUCTED 20; UNRESOLVED 1. All are provisional, pending review.
+Of the 218 called EXACT, 132 rest on references alone: PM print no lines to compare.
 0 routes are not audited. They keep the older word, "partial" or "in part", which is not a class.
 
 **A class is about the route's own demonstration.** What it inherits is the weakest class among the numbers that its printed citations go back
@@ -131,18 +131,18 @@ The two tables give two figures. `INHERITED-FIGURES.md` defines the scope of eac
 
 | Local class; inherits, by the printed citations | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | ALTERNATIVE | UNRESOLVED | none |
 |---|---|---|---|---|---|---|---|
-| EXACT | 53 |  | 2 | 129 |  |  | 36 |
+| EXACT | 51 |  | 2 | 129 |  |  | 36 |
 | EXACT-ANALOGUE | 39 | 2 |  | 88 |  |  |  |
 | RECONSTRUCTED | 4 | 1 | 9 | 2 |  |  | 4 |
-| PARTIAL | 10 |  |  | 80 |  |  | 5 |
+| PARTIAL | 12 |  |  | 80 |  |  | 5 |
 | UNRESOLVED |  |  |  | 1 |  |  |  |
 
 | Local class; inherits, with the references that PM say they leave out | EXACT | EXACT-ANALOGUE | RECONSTRUCTED | PARTIAL | ALTERNATIVE | UNRESOLVED | none |
 |---|---|---|---|---|---|---|---|
-| EXACT | 48 |  | 2 | 152 |  |  | 18 |
+| EXACT | 46 |  | 2 | 152 |  |  | 18 |
 | EXACT-ANALOGUE | 16 | 2 |  | 111 |  |  |  |
 | RECONSTRUCTED | 4 | 1 | 6 | 6 |  |  | 3 |
-| PARTIAL | 9 |  |  | 81 |  |  | 5 |
+| PARTIAL | 11 |  |  | 81 |  |  | 5 |
 | UNRESOLVED |  |  |  | 1 |  |  |  |
 
 The inherited classes of the audits were computed again from the index of the transcription. They differ at ∗20·631 (audit PARTIAL, index none); ∗22·391 (audit PARTIAL, index none); ∗22·392 (audit PARTIAL, index none); ∗23·391 (audit PARTIAL, index EXACT-ANALOGUE); ∗23·392 (audit PARTIAL, index EXACT-ANALOGUE). `README.md` §1 says why.
@@ -153,9 +153,9 @@ One count for each number used in a step, by the reading of the audits. Authorit
 
 | How it stands | Numbers | Routes |
 |---|---|---|
-| tacit (T3) | 341 | 121 |
+| tacit (T3) | 347 | 121 |
 | left out, as PM announce (T4.1) | 305 | 87 |
-| used, not cited | 152 | 90 |
+| used, not cited | 154 | 93 |
 | left out, as PM announce (T4) | 148 | 48 |
 | in Lean only, not a step of PM | 42 | 22 |
 | textually authorized, unnumbered analogue | 7 | 7 |
@@ -228,11 +228,11 @@ the Lean result for the number cited. This does not show that the route is wrong
 - ∗24·492 (PARTIAL): ∗22·481
 - ∗24·57 (EXACT): ∗22·481
 - ∗24·63 (EXACT-ANALOGUE): ∗13·191
-- ∗30·22 (EXACT): ∗14·28
-- ∗30·37 (EXACT): ∗14·28, ∗13·12
+- ∗30·22 (PARTIAL): ∗14·28
+- ∗30·37 (PARTIAL): ∗14·28, ∗13·12
 - ∗30·41 (PARTIAL): ∗14·13
-- ∗30·5 (EXACT): ∗30·2, ∗13·15
-- ∗30·501 (PARTIAL): ∗14·1, ∗14·202
+- ∗30·5 (EXACT): ∗13·15
+- ∗30·501 (PARTIAL): ∗14·202
 - ∗30·51 (PARTIAL): ∗13·195
 
 ## Premisses stated in the theorems

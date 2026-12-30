@@ -8,7 +8,7 @@ RECONSTRUCTED, and an unaudited number behind it stays unaudited.
 
 Two readings are kept apart. *Printed*: the citations that PM print. *Combined*: also the references that PM say they leave out, from ∗22·52 on. For a route of ∗23 or ∗25 that follows the printed model and the relation proof at once, and so names more sources than the audits do; it is not the inherited class of the route. `INHERITED-FIGURES.md` defines the readings. For EXACT routes, which are all that the tables below count unless they say otherwise, it is the same as `with_omitted`.
 
-## The 95 PARTIAL routes, ranked
+## The 97 PARTIAL routes, ranked
 
 "Behind" counts the routes that go back to it; these counts overlap. "Freed alone": by this one repair. "Share": each EXACT route that inherits PARTIAL is one point, divided equally among the
 PARTIAL routes behind it. So the shares do not overlap, and add up to the number of these routes. The ranking goes by the share.
@@ -40,10 +40,10 @@ PARTIAL routes behind it. So the shares do not overlap, and add up to the number
 | 23 | ∗24·431 | not cited: ∗22·51 ∗22·7 | 1 | 0 | 1 | 3 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
 | 24 | ∗24·432 | not cited: ∗22·51 ∗22·52 ∗22·7 ∗22·57 | 1 | 0 | 1 | 3 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
 | 25 | ∗14·142 | not cited: ∗13·16 | 1 | 0 | 1 | 2 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
-| 26 | ∗30·41 | not cited: ∗14·131 ∗10·33 | 1 | 0 | 1 | 1 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
+| 26 | ∗30·41 | not cited: ∗14·131 | 1 | 0 | 1 | 1 | 0 | 0 | 0.14 | 1 | 0 | 0.14 |
 | 27 | ∗24·4 | not cited: ∗22·51 ∗22·57 | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 28 | ∗24·411 | not cited: ∗22·51 | 0 | 0 | 0 | 3 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
-| 29 | ∗30·501 | not cited: a change of the scope of Qʻz | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
+| 29 | ∗30·501 | not cited: a change of the scope of Qʻz, by ∗14·242 | 0 | 0 | 0 | 2 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 30 | ∗20·55 | not cited: ∗20·21; a change of scope by ∗12·1 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 31 | ∗20·631 | citations not used: ∗20·151 ∗20·01 ∗10·121 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 | 32 | ∗20·632 | citation not used: ∗10·122 | 0 | 0 | 0 | 1 | 0 | 1 | 0.00 | 0 | 0 | 0.00 |
@@ -68,7 +68,7 @@ PARTIAL routes behind it. So the shares do not overlap, and add up to the number
 | 51 | ∗30·51 | not cited: ∗13·16 ∗10·35 | 0 | 0 | 0 | 1 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
 |  | **all** |  | 129 | 51 | 78 | 300 |  |  | 129.00 | 152 |  | 152.00 |
 
-Nothing that has a class goes back to the other 44: ∗14·14, ∗14·144, ∗14·145, ∗20·25, ∗20·57, ∗20·58, ∗20·59, ∗21·57, ∗21·58, ∗21·631, ∗21·632, ∗23·32, ∗23·43, ∗23·48, ∗23·49, ∗23·54, ∗23·55, ∗23·6, ∗23·74, ∗23·94, ∗25·101, ∗25·23, ∗25·24, ∗25·34, ∗25·35, ∗25·36, ∗25·37, ∗25·4, ∗25·401, ∗25·411, ∗25·412, ∗25·431, ∗25·432, ∗25·45, ∗25·47, ∗25·48, ∗25·481, ∗25·49, ∗25·491, ∗25·492, ∗25·493, ∗25·494, ∗25·495, ∗30·52. Repairing one of them changes that route alone.
+Nothing that has a class goes back to the other 46: ∗14·14, ∗14·144, ∗14·145, ∗20·25, ∗20·57, ∗20·58, ∗20·59, ∗21·57, ∗21·58, ∗21·631, ∗21·632, ∗23·32, ∗23·43, ∗23·48, ∗23·49, ∗23·54, ∗23·55, ∗23·6, ∗23·74, ∗23·94, ∗25·101, ∗25·23, ∗25·24, ∗25·34, ∗25·35, ∗25·36, ∗25·37, ∗25·4, ∗25·401, ∗25·411, ∗25·412, ∗25·431, ∗25·432, ∗25·45, ∗25·47, ∗25·48, ∗25·481, ∗25·49, ∗25·491, ∗25·492, ∗25·493, ∗25·494, ∗25·495, ∗30·22, ∗30·37, ∗30·52. Repairing one of them changes that route alone.
 
 ## The best repairs together
 
@@ -99,20 +99,19 @@ not a proposal: the approved standard allows none of these. The share is reckone
 
 | Not cited | PARTIAL routes that want it | … and nothing else | Behind EXACT | If it alone were allowed: EXACT freed | Share | Combined: behind EXACT | freed | share |
 |---|---|---|---|---|---|---|---|---|
-| ∗13·16 | 13 | ∗14·14 ∗14·142 ∗14·144 ∗14·145 ∗14·202 ∗14·241 ∗24·37 ∗25·37 | 125 | 17 | 66.22 | 148 | 17 | 77.72 |
-| ∗11·55 | 4 | none | 107 | 0 | 48.72 | 130 | 0 | 60.22 |
+| ∗13·16 | 13 | ∗14·14 ∗14·142 ∗14·144 ∗14·145 ∗14·202 ∗14·241 ∗24·37 ∗25·37 | 125 | 17 | 66.30 | 148 | 17 | 77.80 |
+| ∗11·55 | 4 | none | 107 | 0 | 48.80 | 130 | 0 | 60.30 |
 | ∗11·23 | 4 | ∗14·111 ∗20·4 ∗20·59 ∗21·4 | 8 | 3 | 4.67 | 8 | 3 | 4.67 |
 | ∗22·33 | 3 | ∗22·43 | 10 | 1 | 3.13 | 10 | 1 | 3.13 |
 | ∗10·413 | 4 | none | 7 | 0 | 1.47 | 7 | 0 | 1.47 |
 | ∗22·51 | 16 | ∗24·23 ∗24·34 ∗24·35 ∗24·411 ∗24·45 ∗24·47 ∗24·481 | 4 | 0 | 0.93 | 4 | 0 | 0.93 |
 | ∗11·54 | 2 | ∗20·19 | 3 | 0 | 0.92 | 3 | 0 | 0.92 |
 | ∗22·57 | 11 | ∗24·24 ∗24·36 ∗24·49 | 3 | 0 | 0.60 | 3 | 0 | 0.60 |
-| a change of scope | 16 | ∗20·25 ∗22·54 ∗22·55 ∗23·54 ∗23·55 ∗30·501 | 3 | 0 | 0.59 | 3 | 0 | 0.59 |
+| a change of scope | 18 | ∗20·25 ∗22·54 ∗22·55 ∗23·54 ∗23·55 ∗30·22 ∗30·37 ∗30·501 | 3 | 0 | 0.59 | 3 | 0 | 0.59 |
 | ∗14·21 | 1 | ∗14·32 | 1 | 0 | 0.50 | 1 | 0 | 0.50 |
+| ∗14·131 | 1 | ∗30·41 | 1 | 0 | 0.33 | 1 | 0 | 0.33 |
 | ∗20·17 | 2 | none | 1 | 0 | 0.25 | 1 | 0 | 0.25 |
-| ∗10·33 | 1 | none | 1 | 0 | 0.25 | 1 | 0 | 0.25 |
 | ∗12·11 | 1 | none | 1 | 0 | 0.25 | 1 | 0 | 0.25 |
-| ∗14·131 | 1 | none | 1 | 0 | 0.25 | 1 | 0 | 0.25 |
 | ∗22·52 | 4 | none | 1 | 0 | 0.12 | 1 | 0 | 0.12 |
 | ∗22·7 | 2 | none | 1 | 0 | 0.12 | 1 | 0 | 0.12 |
 | ∗23·51 | 16 | ∗25·23 ∗25·34 ∗25·35 ∗25·411 ∗25·45 ∗25·481 | 0 | 0 | 0.00 | 0 | 0 | 0.00 |
@@ -161,16 +160,16 @@ An unaudited number is never taken as cleared. ∗1 to ∗13 have no classes at 
 | PARTIAL behind it | 51 | 78 | 129 |
 | PARTIAL and unaudited behind it | 0 | 0 | 0 |
 | nothing PARTIAL known, unaudited behind it | 0 | 0 | 0 |
-| nothing PARTIAL and nothing unaudited from ∗14 on | 36 | 55 | 91 |
-| **all** | 87 | 133 | 220 |
+| nothing PARTIAL and nothing unaudited from ∗14 on | 35 | 54 | 89 |
+| **all** | 86 | 132 | 218 |
 
 | Combined | On lines | On references | All |
 |---|---|---|---|
 | PARTIAL behind it | 51 | 101 | 152 |
 | PARTIAL and unaudited behind it | 0 | 0 | 0 |
 | nothing PARTIAL known, unaudited behind it | 0 | 0 | 0 |
-| nothing PARTIAL and nothing unaudited from ∗14 on | 36 | 32 | 68 |
-| **all** | 87 | 133 | 220 |
+| nothing PARTIAL and nothing unaudited from ∗14 on | 35 | 31 | 66 |
+| **all** | 86 | 132 | 218 |
 
 ## Unaudited and unresolved numbers
 

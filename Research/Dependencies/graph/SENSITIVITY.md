@@ -155,14 +155,14 @@ If one printed citation had been misread, or were not needed for the route, how 
 
 ## If another route proved PARTIAL
 
-91 EXACT routes inherit nothing PARTIAL now. The classes are provisional, so this says how many of them would, if the number named were PARTIAL. These are the classes to review first. In the last column a route
+89 EXACT routes inherit nothing PARTIAL now. The classes are provisional, so this says how many of them would, if the number named were PARTIAL. These are the classes to review first. In the last column a route
 that inherits PARTIAL already by an omitted reference is not counted again.
 
 | Number | Class now | EXACT routes that would then inherit PARTIAL | Combined |
 |---|---|---|---|
-| ∗14·1 | EXACT | 25 | 25 |
-| ∗14·11 | EXACT | 15 | 15 |
+| ∗14·1 | EXACT | 23 | 23 |
 | ∗20·1 | EXACT | 14 | 14 |
+| ∗14·11 | EXACT | 13 | 13 |
 | ∗20·3 | EXACT | 6 | 6 |
 | ∗14·101 | EXACT | 5 | 5 |
 | ∗21·1 | EXACT | 5 | 5 |
@@ -173,8 +173,8 @@ that inherits PARTIAL already by an omitted reference is not counted again.
 | ∗14·17 | EXACT | 2 | 2 |
 | ∗14·21 | EXACT | 2 | 2 |
 | ∗14·22 | EXACT | 2 | 2 |
-| ∗14·28 | EXACT | 2 | 2 |
 | ∗20·111 | EXACT | 2 | 2 |
+| ∗20·12 | EXACT | 2 | 2 |
 
 ## What this cannot show
 

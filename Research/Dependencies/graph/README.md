@@ -80,7 +80,7 @@ citation is in `star25/SUBSTITUTIONS.csv` of PR #224. ∗25·37 and ∗25·412 a
 routes inherit from this graph and its own citations, and the graph computes it again.
 
 **∗30 has demonstrations of its own.** So it has no model and no edge of the kind "general analogy". Its audit (PR #229) gives the same printed citations as the transcription at each of its 31 propositions. None of them goes back to ∗23 or ∗25 and none leaves out a reference, so all
-five readings agree there. With ∗30 there are 220 EXACT routes and not 193: every figure about EXACT routes needs its range.
+five readings agree there. With ∗30 there are 218 EXACT routes and not 193 (220 before Codex's review, when ∗30·22 and ∗30·37 became PARTIAL): every figure about EXACT routes needs its range.
 
 **Second proofs.** Where PM add another proof to an entry, its references are "second demonstration" and do not count for what the route inherits. Until PR #214 those of ∗14·131 (p. 187, "may also be proved as follows") were
 counted with the first proof. It had no class then, so no figure was wrong; the first proof goes back to nothing PARTIAL.

@@ -896,7 +896,7 @@ number,section,kind,page,route_older_wording,class_cc126,lean_results,printed_ro
 ∗30·19,30,proposition,249,,EXACT,1,1,M3.HTrace M3.QTrace,recon
 ∗30·2,30,proposition,249,,EXACT,1,1,M3.QTrace,recon
 ∗30·21,30,proposition,249,,EXACT,1,1,M3.HTrace M3.QTrace,recon
-∗30·22,30,proposition,249,,EXACT,1,1,M3.QTrace,recon
+∗30·22,30,proposition,249,,PARTIAL,1,1,M3.QTrace,recon
 ∗30·3,30,proposition,249,,EXACT,1,1,M3.HTrace M3.QTrace,recon
 ∗30·31,30,proposition,249,,EXACT,1,1,M3.HTrace M3.QTrace,recon
 ∗30·32,30,proposition,249,,EXACT,1,1,M3.QTrace,recon
@@ -905,7 +905,7 @@ number,section,kind,page,route_older_wording,class_cc126,lean_results,printed_ro
 ∗30·341,30,proposition,249,,EXACT,1,1,M3.HTrace M3.QTrace,recon
 ∗30·35,30,proposition,249,,EXACT,2,1,M3.QTrace,recon
 ∗30·36,30,proposition,249,,EXACT,2,1,M3.HTrace M3.QTrace,recon
-∗30·37,30,proposition,249,,EXACT,1,1,M3.HTrace M3.QTrace,recon
+∗30·37,30,proposition,249,,PARTIAL,1,1,M3.HTrace M3.QTrace,recon
 ∗30·4,30,proposition,249,,EXACT,2,1,M3.HTrace M3.QTrace,recon
 ∗30·41,30,proposition,250,,PARTIAL,2,1,M3.HTrace M3.QTrace,recon
 ∗30·42,30,proposition,250,,EXACT,2,1,M3.HTrace M3.QTrace,recon

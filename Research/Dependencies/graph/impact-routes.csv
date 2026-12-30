@@ -447,7 +447,7 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗30·19,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗30·2,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗30·21,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
-∗30·22,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·22,PARTIAL,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗30·3,EXACT,references,∗14·202,,PARTIAL behind it,∗14·202,,PARTIAL behind it
 ∗30·31,EXACT,references,∗14·202,,PARTIAL behind it,∗14·202,,PARTIAL behind it
 ∗30·32,EXACT,references,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
@@ -456,7 +456,7 @@ number,local_class,basis,partial_behind_it,unaudited_behind_it,standing,partial_
 ∗30·341,EXACT,lines,∗14·202,,PARTIAL behind it,∗14·202,,PARTIAL behind it
 ∗30·35,EXACT,references,∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it,∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
 ∗30·36,EXACT,references,∗14·202 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it,∗14·202 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
-∗30·37,EXACT,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
+∗30·37,PARTIAL,lines,,,nothing PARTIAL and nothing unaudited from ∗14 on,,,nothing PARTIAL and nothing unaudited from ∗14 on
 ∗30·4,EXACT,references,∗14·202 ∗14·241,,PARTIAL behind it,∗14·202 ∗14·241,,PARTIAL behind it
 ∗30·41,PARTIAL,lines,∗14·142 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it,∗14·142 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14,,PARTIAL behind it
 ∗30·42,EXACT,references,∗14·142 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗30·41,,PARTIAL behind it,∗14·142 ∗14·202 ∗14·241 ∗20·14 ∗21·13 ∗21·14 ∗30·41,,PARTIAL behind it

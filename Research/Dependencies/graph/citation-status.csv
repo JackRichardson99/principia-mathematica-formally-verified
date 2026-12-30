@@ -2220,12 +2220,12 @@ number,citation,place,status
 ∗30·02,∗30·01,prose,nothing to prove: definition or primitive
 ∗30·02,∗14·01,prose,nothing to prove: definition or primitive
 ∗30·02,∗14·02,prose,nothing to prove: definition or primitive
-∗30·1,∗30·01,definition,definition: written out
-∗30·1,∗4·2,demonstration,"propositional step, not under its number"
-∗30·11,∗30·1,demonstration,used on the printed route
-∗30·11,∗14·1,demonstration,used on the printed route
+∗30·1,∗30·01,definition,discharged by definition (T2)
+∗30·1,∗4·2,demonstration,discharged by definition (T2)
+∗30·11,∗30·1,demonstration,discharged by definition (T2); a Lean proof names it all the same
+∗30·11,∗14·1,demonstration,discharged by definition (T2); a Lean proof names it all the same
 ∗30·11,∗14·31,prose,not used under its number
-∗30·11,∗30·1,prose,used on the printed route
+∗30·11,∗30·1,prose,discharged by definition (T2); a Lean proof names it all the same
 ∗30·12,∗14·31,demonstration,used on the printed route
 ∗30·13,∗14·32,demonstration,used on the printed route
 ∗30·14,∗14·33,demonstration,used on the printed route
@@ -2238,15 +2238,15 @@ number,citation,place,status
 ∗30·17,∗14·112,demonstration,used on the printed route
 ∗30·18,∗14·18,demonstration,used on the printed route
 ∗30·19,∗14·15,demonstration,used on the printed route
-∗30·2,∗30·01,definition,definition: written out
-∗30·2,∗4·2,demonstration,"propositional step, not under its number"
-∗30·2,∗14·11,demonstration,used on the printed route
-∗30·2,∗30·01,prose,definition: written out
+∗30·2,∗30·01,definition,discharged by definition (T2)
+∗30·2,∗4·2,demonstration,discharged by definition (T2)
+∗30·2,∗14·11,demonstration,discharged by definition (T2); a Lean proof names it all the same
+∗30·2,∗30·01,prose,discharged by definition (T2)
 ∗30·2,∗30·1,prose,not used under its number
 ∗30·2,∗14·01,prose,used on the printed route
-∗30·21,∗30·01,definition,definition: written out
+∗30·21,∗30·01,definition,discharged by definition (T2)
 ∗30·21,∗14·203,demonstration,used on the printed route
-∗30·22,∗30·01,definition,definition: written out
+∗30·22,∗30·01,definition,discharged by definition (T2)
 ∗30·22,∗14·28,demonstration,not used under its number
 ∗30·3,∗14·202,demonstration,used on the printed route
 ∗30·31,∗14·122,demonstration,used on the printed route
@@ -2276,12 +2276,12 @@ number,citation,place,status
 ∗30·41,∗30·36,demonstration,used on the printed route
 ∗30·41,∗10·35,demonstration,cited entry formalized only in the other calculus
 ∗30·42,∗30·41,demonstration,used on the printed route
-∗30·5,∗30·2,demonstration,not used under its number
+∗30·5,∗30·2,demonstration,discharged by definition (T2)
 ∗30·5,∗10·1,demonstration,used on the printed route
 ∗30·5,∗13·15,demonstration,not used under its number
 ∗30·5,∗14·21,demonstration,used on the printed route
 ∗30·501,∗30·02,prose,definition: written out
-∗30·501,∗14·1,demonstration,not used under its number
+∗30·501,∗14·1,demonstration,discharged by definition (T2)
 ∗30·501,∗14·122,demonstration,used on the printed route
 ∗30·501,∗14·205,demonstration,used on the printed route
 ∗30·501,∗14·202,demonstration,not used under its number
