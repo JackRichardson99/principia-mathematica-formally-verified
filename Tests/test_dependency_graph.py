@@ -260,13 +260,25 @@ class Notices(unittest.TestCase):
         self.assertEqual([bool(ih.permits(n, "23.33")) for n in ("23.5", "23.53", "24.1", "25.1", "30.1")], [False, True, False, True, False])
         self.assertEqual(ih.permits("25.1", "11.11"), [])
 
-    def test_a_later_notice_has_its_place_and_is_not_applied_yet(self):
-        end = ("xRy ≡ xSy", "R = S")
-        for k, before, after in (("20.57", "32.133", "32.14"), ("21.43", "34.29", "34.3")):
-            self.assertEqual(ih.permits(before, k, applied=False, ending=end), [])
-            self.assertTrue(ih.permits(after, k, applied=False, ending=end))
-            self.assertEqual(ih.permits(after, k, ending=end), [])
-        self.assertEqual(ih.permits("30.1", "20.57", applied=False), [])
+    END = "p. 272: words | last_line: xRy .≡. xSy | proposition: R = S"
+    MOVE = "p. 257: words | identity: Rʻy = x̂(xRy) | property_transferred: ∃! | lemma: move"
+
+    def test_page_272_has_its_place_and_is_not_applied_yet(self):
+        for n, holds in (("34.29", False), ("34.299991", False), ("34.3", True), ("34.301", True), ("35.1", True)):
+            self.assertEqual(ih.permits(n, "21.43", self.END, applied=False), ["N24"] if holds else [], n)
+            self.assertEqual(ih.permits(n, "21.43", self.END), [])
+        self.assertEqual(ih.permits("34.3", "21.43", applied=False), [])
+        # p. 221 goes on by itself, and the step is still one step
+        self.assertEqual(ih.permits("34.3", "20.43", "p. 221: words"), ["N18"])
+
+    def test_page_257(self):
+        for n, holds in (("30.1", False), ("32.133", False), ("32.14", True), ("34.3", True)):
+            self.assertEqual(ih.permits(n, "20.57", self.MOVE), ["N22"] if holds else [], n)
+        for k in ("21.57", "20.56", "20.59", "14.21", "13.16"):
+            self.assertEqual(ih.permits("32.14", k, self.MOVE), [], k)
+        for wrong in ("p. 257: words", self.MOVE.replace("257", "256"), self.MOVE.replace("lemma: move", "lemma: "), self.MOVE.replace("∃!", ""),
+                      self.MOVE.replace("Rʻy", "α"), self.MOVE.replace(" = ", " ⊂ "), self.MOVE.split(" | property")[0]):
+            self.assertEqual(ih.permits("32.14", "20.57", wrong), [], wrong)
 
     def test_the_record_must_name_the_pages(self):
         self.assertEqual(ih.permits("25.1", "21.43", "p. 221: words"), [])
@@ -287,15 +299,36 @@ class Notices(unittest.TestCase):
     def test_the_condition_of_page_272(self):
         rel, cls = {"11.11", "21.43"}, {"10.11", "20.43"}
         for line, prop, gives in (
-                ("⊢: xRy .≡. xSy", "⊢. R = S", rel), ("Hp .⊃: xRy .≡. xSy", "Hp .⊃. R = S", rel | {"11.3"}), ("x{P|(Q⊍R)}y ≡ x{P|Q⊍P|R}y", "P|(Q⊍R) = P|Q⊍P|R", rel),
-                ("x∈α ≡ x∈β", "α = β", cls), ("Hp ⊃: x∈α ≡ x∈β", "Hp ⊃ α = β", cls | {"10.21"}),
+                ("⊢: xRy .≡. xSy", "⊢. R = S", rel), ("Hp .⊃: xRy .≡. xSy", "P = Q .⊃. R = S", rel | {"11.3"}), ("⊢:. P = Q .⊃: xRy .≡. xSy", "⊢: P = Q .⊃. R = S", rel | {"11.3"}),
+                ("p . q .⊃: xRy .≡. xSy", "p . q .⊃. R = S", rel | {"11.3"}), ("p .⊃. q :⊃:. xRy .≡. xSy", "p .⊃. q :⊃. R = S", rel | {"11.3"}),
+                ("x{P|(Q⊍R)}y .≡. x{P|Q⊍P|R}y", "P|(Q⊍R) = P|Q⊍P|R", rel), ("x∈α ≡ x∈β", "α = β", cls), ("Hp .⊃: x∈α .≡. x∈β", "γ = δ .⊃. α = β", cls | {"10.21"}),
+                # the scope: Codex's case, and others where the dots make it another formula or do not settle it
+                ("p .⊃. xRy :≡: xSy", "p .⊃. R = S", set()), ("p .⊃. xRy .≡. xSy", "p .⊃. R = S", set()), ("p ⊃ xRy ≡ xSy", "p ⊃ R = S", set()),
+                ("p : q .⊃: xRy .≡. xSy", "p : q .⊃. R = S", set()), ("p .∨. q .⊃: xRy .≡. xSy", "p .∨. q .⊃. R = S", set()), ("p .⊃: q .⊃: xRy .≡. xSy", "p .⊃: q .⊃. R = S", set()),
+                ("xRy .≡. xSy . p", "R = S . p", set()), ("xRy .≡. xSy", "R = S . p", set()), ("(p .⊃. xRy) .≡. xSy", "p .⊃. R = S", set()),
+                # the wrong way, other things, a quantifier, a hypothesis lost, hidden or with an argument letter in it
                 ("xRy ≡ xSy", "S = R", set()), ("xRy ≡ xSy", "R = T", set()), ("xRy ≡ ySx", "R = S", set()), ("xRy ⊃ xSy", "R ⋐ S", set()), ("xRy ≡ₓ xSy", "R = S", set()),
-                ("(x,y): xRy ≡ xSy", "R = S", set()), ("Hp ⊃: xRy ≡ xSy", "R = S", set()), ("xRy ≡ xSy", "R = S ≡ S = R", set()), ("xRx ≡ xSx", "R = S", set()),
-                ("xTy ⊃: xRy ≡ xSy", "xTy ⊃ R = S", set()), ("R = S", "R = S", set())):
+                ("(x,y): xRy .≡. xSy", "R = S", set()), ("Hp .⊃: xRy .≡. xSy", "R = S", set()), ("xRy .≡. xSy", "P = Q .⊃. R = S", set()), ("xRy ≡ xSy", "R = S .≡. S = R", set()),
+                ("xRx ≡ xSx", "R = S", set()), ("Hp .⊃: xRy .≡. xSy", "xTy .⊃. R = S", set()), ("xTy .⊃: xRy .≡. xSy", "xTy .⊃. R = S", set()),
+                ("Hp .⊃: xRy .≡. xSy", "Hp .⊃. R = S", set()), ("p .⊃ₓ: xRy .≡. xSy", "p .⊃. R = S", set()), ("q .⊃: xRy .≡. xSy", "p .⊃. R = S", set()), ("R = S", "R = S", set()), ("", "", set())):
             self.assertEqual(ih.equality_ending(line, prop), gives, (line, prop))
             for k in rel | cls | {"11.3", "10.21"}:
-                self.assertEqual(bool(ih.permits("34.3", k, applied=False, ending=(line, prop))), k in gives or k in ih.P221, (line, prop, k))
-        self.assertEqual(ih.permits("34.3", "21.43", applied=False), [])
+                self.assertEqual(ih.permits("34.3", k, f"p. 272: words | last_line: {line} | proposition: {prop}", applied=False), ["N24"] if k in gives else [], (line, prop, k))
+
+    def test_the_evidence_goes_from_the_table_to_the_graph(self):
+        with tempfile.TemporaryDirectory() as t:
+            d = Path(t) / "h/star32"
+            d.mkdir(parents=True)
+            (d / "ROUTE-CLASSES.csv").write_text("number,uncited\n∗32·14,\n", encoding="utf8")
+            (d / "TACIT-STEPS.csv").write_text("number\n", encoding="utf8")
+            (d / "T4-STEPS.csv").write_text("number,derivation,lean_lemma,rule,page,authority,scope,identity,property_transferred\n∗32·14,∗20·57,move,T4,257,words,s,Rʻy = x̂(xRy),∃!\n", encoding="utf8")
+            was, bg.older_readings = bg.older_readings, lambda root: []
+            try:
+                (e,) = bg.readings(Path(t), ["h/star32"])
+            finally:
+                bg.older_readings = was
+            self.assertEqual(ih.permits("32.14", "20.57", e[7]), ["N22"])
+            self.assertEqual(ih.permits("32.14", "20.57", e[7].split(" | identity")[0]), [])
 
     def test_the_analogies_carry_only_what_the_model_leaves_out(self):
         good = [("22.64", "20.43", "p. 221"), ("23.64", "21.43", "the model ∗22·64 has it")]
@@ -356,6 +389,12 @@ class Readings(unittest.TestCase):
             for c in [*fields, "citations_substituted"]:
                 write("ROUTE-CLASSES.csv", [c])
                 self.assertEqual(bg.check_columns(Path(t), ["h/b"]), [("h/b", "ROUTE-CLASSES.csv", c)])
+            write("ROUTE-CLASSES.csv")
+            # ∗30 and later undertake all four, and so does an audit that has one of them (Codex's second review of ∗30)
+            for row[0], drop, lost in (("∗30·1", bg.READINGS["substituted_with_omitted"], 2), ("∗24·1", ("inherits_substituted",), 1), ("∗24·1", [c for c in fields if "substituted" in c], 0)):
+                write("ROUTE-CLASSES.csv", [*drop, "citations_substituted"])
+                self.assertEqual(bg.check_columns(Path(t), ["h/b"]), [("h/b", "ROUTE-CLASSES.csv", c) for c in drop][:lost], row[0])
+            row[0] = "∗23·9"
             write("ROUTE-CLASSES.csv")
             for c in fields:
                 write("INHERITED-FIDELITY.csv", [c])
