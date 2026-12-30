@@ -10,7 +10,7 @@
 |---|---|
 | Introduction | p. 269, with ·2 ·21 ·25 ·26 ·34 ·36 ·41 set out in advance |
 | Definitions | 4: ∗34·01 ·02 ·03 (p. 270), and ∗34·22 (p. 270), which has the number of a proposition |
-| Propositions | 53: ∗34·1 to ·21 (p. 270), ·23 to ·29 (p. 271), ·3 to ·32 (p. 272), ·33 to ·361 (p. 273), ·37 to ·42 (p. 274), ·5 to ·63 (p. 275), ·7 to ·8 (p. 276), ·81 to ·85 (p. 277) |
+| Propositions | 53: ∗34·1 to ·21 (p. 270), ·23 to ·29 (p. 271), ·3 to ·32 (p. 272), ·33 to ·361 (p. 273), ·37 to ·5 (p. 274), ·51 to ·63 (p. 275), ·7 to ·8 (p. 276), ·81 to ·85 (p. 277) |
 | Printed demonstrations | 32 |
 | "Similar proof", "Proof as in …" | 6: ∗34·203 ·24 ·26 ·28 ·351 ·703 |
 | References only | 15 |
@@ -22,13 +22,17 @@
 |---|---|---|
 | ∗34·2, 3rd line | ∗31·11 | ∗34·11 |
 | ∗34·23, 1st line | ∗34·1 | the asterisk is left out |
-| ∗34·34, the statement and line (2) | P \| Q; R \| S, P \| Q | P Q; R S, P Q: the bars are lost |
+| ∗34·34, the statement and line (2) | P \| Q; R \| S, P \| Q | P Q; R S, P Q: the bars are lost. On the page they are there, broken in the type |
 | ∗34·6, 4th line | (∃z) . xRz . zSy : (∃z) . xSz . zSy | (∃z) . xRz . zRy : …, PM's own correction, worked in without a mark |
 | ∗34·7 ·701 | Cnvʻ | the ʻ is left out |
 
 **The errata of 1912 have one entry for these pages:** p. 275, ∗34·6, "for first S read R". It changes a letter and no reference.
 
-**Slips that PM do not correct:** S⃗ʻx for S⃗ʻz in ∗34·12; Λ for Λ̇ in ∗34·301 and, twice, in ∗34·32, and in the second line of ∗34·302; ∗10·41 at ∗34·34; ᗡʻP for ᗡʻQ in line (2) of ∗34·36; ∗33·161 for ∗33·16 at ∗34·37. `ROUTES.md` §3 has what I read in their place. The page and the transcription agree in all of them.
+**The errata in Volume I itself (1910)** have none, but one bears on them: p. 218, "for 'Λ' read 'Λ̇' [owing to brittleness of the type, the same error is liable to occur elsewhere]". It supports the dots that we supply in ∗34·301 ·302 ·32, and names none of these places.
+
+**A second reading,** on the same images and by another Claude, was made before this record was opened. It agrees on all 57 statements, all printed references and all the slips below, and corrected the page of ∗34·5. A second copy of the volume has not been seen.
+
+**Slips that PM do not correct:** S⃗ʻx for S⃗ʻz in ∗34·12; Λ for Λ̇ in ∗34·301 and, twice, in ∗34·32, and in the second line of ∗34·302; ∗10·41 at ∗34·34; ᗡʻP for ᗡʻQ in line (2) of ∗34·36; ∗33·161 for ∗33·16 at ∗34·37. `ROUTES.md` §3 has what I read in their place. The page and the transcription agree in all of them. Two stops are irregular on the page, and nothing depends on them: "(2) . (3)⊃" in ∗34·4, and ":⊃⊢" at the end of ∗34·63.
 
 ## 2. Definitions
 

@@ -18,10 +18,10 @@ number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emenda
 ∗34·28,271,proposition,R = R′ .⊃. P | R = P | R′,R = R′ .⊃. P | R = P | R′,AS PRINTED,,,,p34_28
 ∗34·29,271,proposition,R = R′ .⊃. P | R | Q = P | R′ | Q,R = R′ .⊃. P | R | Q = P | R′ | Q,AS PRINTED,,,,p34_29
 ∗34·3,272,proposition,∃̇! (P | Q) .≡. ∃! (ᗡʻP ∩ DʻQ),∃̇! (P | Q) .≡. ∃! (ᗡʻP ∩ DʻQ),AS PRINTED,,,,p34_3
-∗34·301,272,proposition,ᗡʻP ∩ DʻQ = Λ .≡. P | Q = Λ,ᗡʻP ∩ DʻQ = Λ .≡. P | Q = Λ̇,EMENDED (dots),"our own, in the statement: Λ̇ for the Λ of P | Q = Λ","P | Q is a relation; ∗34·302, which rests on it, has Λ̇ in the same place, for Q | P",,p34_301
-∗34·302,272,proposition,CʻP ∩ CʻQ = Λ .⊃. P | Q = Λ̇ . Q | P = Λ̇,CʻP ∩ CʻQ = Λ .⊃. P | Q = Λ̇ . Q | P = Λ̇,AS PRINTED,,,"in the second line of the demonstration the page has ""P | Q = Λ"" without the dot over Λ",p34_302
+∗34·301,272,proposition,ᗡʻP ∩ DʻQ = Λ .≡. P | Q = Λ,ᗡʻP ∩ DʻQ = Λ .≡. P | Q = Λ̇,EMENDED (dots),"our own, in the statement: Λ̇ for the Λ of P | Q = Λ","P | Q is a relation; ∗34·302, which rests on it, has Λ̇ in the same place, for Q | P. The errata in Volume I itself correct Λ to Λ̇ on p. 218 and add: ""owing to brittleness of the type, the same error is liable to occur elsewhere""; they name no place in ∗34",,p34_301
+∗34·302,272,proposition,CʻP ∩ CʻQ = Λ .⊃. P | Q = Λ̇ . Q | P = Λ̇,CʻP ∩ CʻQ = Λ .⊃. P | Q = Λ̇ . Q | P = Λ̇,AS PRINTED,,,"in the second line of the demonstration the page has ""P | Q = Λ"" without the dot over Λ. The errata in Volume I itself correct Λ to Λ̇ on p. 218 and add: ""owing to brittleness of the type, the same error is liable to occur elsewhere""; they name no place in ∗34",p34_302
 ∗34·31,272,proposition,∃̇! (P | Q) .⊃. ∃̇! P . ∃̇! Q,∃̇! (P | Q) .⊃. ∃̇! P . ∃̇! Q,AS PRINTED,,,,p34_31
-∗34·32,272,proposition,P = Λ .∨. Q = Λ̇ :⊃. P | Q = Λ,P = Λ̇ .∨. Q = Λ̇ :⊃. P | Q = Λ̇,EMENDED (dots),"our own, in the statement: Λ̇ for the first Λ and the last","P and P | Q are relations; the middle one is printed with its dot; ∗25·51, which is cited, is about Λ̇",,p34_32
+∗34·32,272,proposition,P = Λ .∨. Q = Λ̇ :⊃. P | Q = Λ,P = Λ̇ .∨. Q = Λ̇ :⊃. P | Q = Λ̇,EMENDED (dots),"our own, in the statement: Λ̇ for the first Λ and the last","P and P | Q are relations; the middle one is printed with its dot; ∗25·51, which is cited, is about Λ̇. The errata in Volume I itself correct Λ to Λ̇ on p. 218 and add: ""owing to brittleness of the type, the same error is liable to occur elsewhere""; they name no place in ∗34",,p34_32
 ∗34·33,273,proposition,x ∈ DʻR .≡. x(R | R̆)x,x ∈ DʻR .≡. x(R | R̆)x,AS PRINTED,,,,p34_33
 ∗34·34,273,proposition,R ⋐ P . S ⋐ Q .⊃. R | S ⋐ P | Q,R ⋐ P . S ⋐ Q .⊃. R | S ⋐ P | Q,AS PRINTED,,,"also p. 269, in the summary. The transcription has P Q for P | Q here, and R S, P Q for R | S, P | Q in line (2); the page has the bars",p34_34
 ∗34·35,273,proposition,∃̇! R . ᗡʻR ⊂ DʻP .⊃. ∃̇! R | P,∃̇! R . ᗡʻR ⊂ DʻP .⊃. ∃̇! R | P,AS PRINTED,,,,p34_35
@@ -30,10 +30,10 @@ number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emenda
 ∗34·361,273,proposition,∃̇! R . DʻR ⊂ ᗡʻP . ᗡʻR ⊂ DʻQ .⊃. ∃̇! P | R | Q,∃̇! R . DʻR ⊂ ᗡʻP . ᗡʻR ⊂ DʻQ .⊃. ∃̇! P | R | Q,AS PRINTED,,,"""a lemma for ∗95·31""",p34_361
 ∗34·37,274,proposition,Cʻ(P | Q) ⊂ DʻP ∪ ᗡʻQ,Cʻ(P | Q) ⊂ DʻP ∪ ᗡʻQ,AS PRINTED,,,,p34_37
 ∗34·38,274,proposition,Cʻ(P | Q) ⊂ CʻP ∪ CʻQ,Cʻ(P | Q) ⊂ CʻP ∪ CʻQ,AS PRINTED,,,,p34_38
-∗34·4,274,proposition,b = Pʻc . c = Qʻz .⊃. b = (P | Q)ʻz,b = Pʻc . c = Qʻz .⊃. b = (P | Q)ʻz,AS PRINTED,,,,p34_4
+∗34·4,274,proposition,b = Pʻc . c = Qʻz .⊃. b = (P | Q)ʻz,b = Pʻc . c = Qʻz .⊃. b = (P | Q)ʻz,AS PRINTED,,,"in the seventh line the page has ""(2) . (3)⊃"", without the stop before ⊃",p34_4
 ∗34·41,274,proposition,E! PʻQʻz .⊃. PʻQʻz = (P | Q)ʻz,E! PʻQʻz .⊃. PʻQʻz = (P | Q)ʻz,AS PRINTED,,,"also p. 269, in the summary",p34_41
 ∗34·42,274,proposition,(z) . Rʻz = PʻQʻz .⊃. R = P | Q,(z) . Rʻz = PʻQʻz .⊃. R = P | Q,AS PRINTED,,,,p34_42
-∗34·5,275,proposition,xR²y .≡. (∃z) . xRz . zRy,xR²y .≡. (∃z) . xRz . zRy,AS PRINTED,,,,p34_5
+∗34·5,274,proposition,xR²y .≡. (∃z) . xRz . zRy,xR²y .≡. (∃z) . xRz . zRy,AS PRINTED,,,,p34_5
 ∗34·51,275,proposition,"xR³y .≡. (∃z,w) . xRz . zRw . wRy","xR³y .≡. (∃z,w) . xRz . zRw . wRy",AS PRINTED,,,,p34_51
 ∗34·52,275,proposition,R³ = R | R²,R³ = R | R²,AS PRINTED,,,,p34_52
 ∗34·53,275,proposition,∃̇! R² .≡. ∃! DʻR ∩ ᗡʻR,∃̇! R² .≡. ∃! DʻR ∩ ᗡʻR,AS PRINTED,,,,p34_53
@@ -43,7 +43,7 @@ number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emenda
 ∗34·56,275,proposition,DʻR² ⊂ DʻR . ᗡʻR² ⊂ ᗡʻR . CʻR² ⊂ CʻR,DʻR² ⊂ DʻR . ᗡʻR² ⊂ ᗡʻR . CʻR² ⊂ CʻR,AS PRINTED,,,,p34_56
 ∗34·6,275,proposition,(R ∩̇ S)² ⋐ R² ∩̇ S²,(R ∩̇ S)² ⋐ R² ∩̇ S²,AS PRINTED,,,"the fourth line of the demonstration has ""(∃z) . xRz . zSy : (∃z) . xSz . zSy"" on the page. PM, 1912: ""for first S read R"". The transcription has it corrected, without a mark",p34_6
 ∗34·62,275,proposition,(R ⊍ S)² = R² ⊍ R | S ⊍ S | R ⊍ S²,(R ⊍ S)² = R² ⊍ R | S ⊍ S | R ⊍ S²,AS PRINTED,,,"""a lemma for ∗160·51, as is also ∗34·73""",p34_62
-∗34·63,275,proposition,Cnvʻ(R²) = (CnvʻR)²,Cnvʻ(R²) = (CnvʻR)²,AS PRINTED,,,,p34_63
+∗34·63,275,proposition,Cnvʻ(R²) = (CnvʻR)²,Cnvʻ(R²) = (CnvʻR)²,AS PRINTED,,,"the last line ends "":⊃⊢"", where "":.⊃⊢"" would be regular",p34_63
 ∗34·7,276,proposition,Cnvʻ(S | S̆) = S | S̆,Cnvʻ(S | S̆) = S | S̆,AS PRINTED,,,the page has Cnvʻ with its ʻ; the transcription leaves it out,p34_7
 ∗34·701,276,proposition,Cnvʻ(S̆ | S) = S̆ | S,Cnvʻ(S̆ | S) = S̆ | S,AS PRINTED,,,the page has Cnvʻ with its ʻ; the transcription leaves it out,p34_701
 ∗34·702,276,proposition,Cʻ(S | S̆) = DʻS,Cʻ(S | S̆) = DʻS,AS PRINTED,,,,p34_702

@@ -143,6 +143,7 @@ Nothing of this has been adopted. At the other nine routes with ∗20·57 someth
 | ∗34·37 | ∗33·161 | ∗33·16 | ours |
 
 - **∗34·12, ·32, ·34 and ·36 are RECONSTRUCTED for the emendation alone.** All else is as printed and cited.
+- **The dots over Λ have PM's general support.** The errata in Volume I correct Λ to Λ̇ on p. 218, and add: "owing to brittleness of the type, the same error is liable to occur elsewhere". They name no place in ∗34, so that I count the dots as ours still, and ·32 as RECONSTRUCTED. If the remark were taken for a correction by the authors (§4.7), ·32 would be EXACT; ·301 and ·302 are PARTIAL for other reasons. This is open (§6).
 - **∗34·34: ∗10·14 is a conjecture of ours,** adopted after Codex's review. ∗10·41, (x) . φx .∨. (x) . ψx :⊃. (x) . φx ∨ ψx, has nothing to do where two general propositions are taken together at y. ∗10·14 does just that, with the same figures in another order. Or ∗10·41 is idle, and ∗10·1, which is cited beside it, is used twice; the Lean proof goes so. On that account no emendation is needed and the route would be EXACT. It shows that no other principle is wanted, and cannot show which number PM meant.
 - **∗34·36** has the slip in a line and not in the statement. "z ∈ ᗡʻ(P | Q) .⊃: z ∈ ᗡʻP" is not true in general, and the proposition has ᗡʻQ.
 - **In the demonstration of ∗34·302** the second line has "P | Q = Λ" for Λ̇. It is PARTIAL for other reasons.
@@ -190,7 +191,8 @@ The figures are worked out with `build_graph.py` of PR #238 (commit fe313c6), an
 
 1. **P. 257:** the widest reading would free four routes here (§3). Kept narrow, as the coordinator decided on Codex's advice; the last word is Jack's.
 2. **∗21·57 at ∗34·2:** nothing lets it go for CnvʻP. If something did, ·2 would be EXACT.
-3. **A second reader for pp. 269–277, on the page images.** I read them on one copy, and Codex read the transcription.
+3. **Does PM's remark on missing dots count as their own correction?** (§3) It would make ∗34·32 EXACT.
+4. **A second copy of Volume I.** Pp. 269–277 have been read twice on the images, by two Claudes, but of one copy. Codex read the transcription.
 
 Answered by Codex's review, and provisional as the rest:
 - (CnvʻR̆) | S at ∗34·202 ·203 is a relation, by ∗34·01, and needs no ∗21·57.
@@ -228,5 +230,7 @@ Codex reviewed commit 7ae853e on 30 December 2026 (`star34-review-reply.md` in t
 | ∗34·34 | an open question; the bars lost in the transcription not noted | RECONSTRUCTED with ∗10·14, the other account kept; noted (`SPECIFICATION.md` §1) |
 | p. 272 | switched off | in force from ∗34·3, and refused at ∗34·63 |
 | derivability | | what the joint theorem assumes, and what the negative result shows (§5) |
+
+**After the second reading of the pages,** the same day: ∗34·5 is on p. 274 and not on p. 275; PM's remark on the dots is added; and two irregular stops are noted. No class has changed.
 
 ∗31·11 at ·63 is a step further than the review, which left two ways open.
