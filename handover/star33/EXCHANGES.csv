@@ -1,0 +1,2 @@
+number,page,direction_in_pm,order_before,order_after,which,why_forced,lean
+∗33·351,266,"""Proof as in ∗33·35""",(y) : (x),(x) : (y),1,"∗33·131 gives (∃x) . xRy as a function of y, so that ∗10·23 leaves (y) outside (x). The proposition is printed with ⊃ₓ,ᵧ, which by ∗11·01 is (x) : (y). In ∗33·35 the two orders agree",c11_2

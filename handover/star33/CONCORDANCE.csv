@@ -1,0 +1,168 @@
+number,step,line,citation_as_printed_or_what_is_added,lean_theorem
+∗33·1,Prop,αDR .≡. α = x̂{(∃y) . xRy},"∗21·3 . (∗33·01), for a relation of classes to relations (`g21_3b`); uncited: the scope of R (`dom_scope`), by ∗12·11",d1
+∗33·101,Prop,βᗡR .≡. β = ŷ{(∃x) . xRy},"nothing printed; as ∗33·1, with (∗33·02)",d1
+∗33·102,Prop,γCR .≡. γ = x̂{(∃y) : xRy .∨. yRx},"nothing printed; as ∗33·1, with (∗33·03)",d1
+∗33·103,Prop,xFR .≡: (∃y) : xRy .∨. yRx,"nothing printed; ∗21·3 . (∗33·04), for a relation of terms to relations (`g21_3r`); the scope of R, by ∗12·11",p33_103
+∗33·11,l1,αDR .≡_α. α = x̂{(∃y) . xRy},∗33·1,d1_all
+∗33·11,l2,x̂{(∃y) . xRy} = DʻR,"∗30·3, for a description of a class (`g30_3`); uncited: the change of scope, by ∗12·1",d11
+∗33·11,Prop,DʻR = x̂{(∃y) . xRy},∗20·59 (`g20_59`),p33_11
+∗33·111,"l1, l2, Prop",as ∗33·11,"nothing printed; as ∗33·11, with ∗33·101",d11
+∗33·112,"l1, l2, Prop",as ∗33·11,"nothing printed; as ∗33·11, with ∗33·102",d11
+∗33·12,Prop,E! DʻR,"∗33·11 . ∗14·21, for a description of a class (`g14_21`)",d12
+∗33·121,Prop,E! ᗡʻR,"nothing printed; as ∗33·12, with ∗33·111",d12
+∗33·122,Prop,E! CʻR,"nothing printed; as ∗33·12, with ∗33·112",d12
+∗33·123,Prop,αDR .≡. α = DʻR,"∗33·12 . ∗30·4, for a description of a class (`g30_4`); uncited: the scope of α, by ∗12·1",d123
+∗33·124,Prop,βᗡR .≡. β = ᗡʻR,"∗33·121 . ∗30·4; uncited: the scope of β, by ∗12·1",d123
+∗33·125,Prop,γCR .≡. γ = CʻR,"∗33·122, for the printed ∗32·123 . ∗30·4; uncited: the scope of γ, by ∗12·1",d123
+∗33·13,l1,x̂{(∃y) . xRy} = DʻR,"∗33·11; uncited: ∗20·59, to turn it round",dIs
+∗33·13,Prop,x ∈ DʻR .≡. (∃y) . xRy,∗20·3 . ∗20·57,p33_13
+∗33·131,"l1, Prop",as ∗33·13,"nothing printed; as ∗33·13, with ∗33·111",dIs
+∗33·132,"l1, Prop",as ∗33·13,"nothing printed; as ∗33·13, with ∗33·112",dIs
+∗33·14,l1,Hp .⊃: (∃y) . xRy : (∃x) . xRy,∗10·24,QTrace.exI
+∗33·14,Prop,⊃: x ∈ DʻR . y ∈ ᗡʻR,∗33·13·131,p33_14
+∗33·15,l1,x ∈ R⃗ʻy .⊃ₓ. xRy,∗32·18,q18
+∗33·15,l2,⊃ₓ. (∃y) . xRy,∗10·24,ex24
+∗33·15,Prop,⊃ₓ. x ∈ DʻR,∗33·13,p33_15
+∗33·151,"l1, l2, Prop",as ∗33·15,nothing printed; ∗32·181 . ∗10·24 . ∗33·131,p33_151
+∗33·152,l1,z ∈ R⃗ʻx ∪ R⃖ʻx .≡: z ∈ R⃗ʻx .∨. z ∈ R⃖ʻx,nothing printed; ∗22·34,Is.cup34
+∗33·152,l2,≡: zRx .∨. xRz,nothing printed; ∗32·18·181,q18
+∗33·152,l3,⊃: (∃y) : zRy .∨. yRz,nothing printed; ∗10·24,ex24
+∗33·152,Prop,⊃: z ∈ CʻR,nothing printed; ∗33·132,p33_152
+∗33·16,l1,x ∈ CʻR .≡: (∃y) . xRy .∨. (∃y) . yRx,∗33·132 . ∗10·42,f132
+∗33·16,l2,≡: x ∈ DʻR .∨. x ∈ ᗡʻR,∗33·13·131,f13
+∗33·16,l3,≡: x ∈ DʻR ∪ ᗡʻR (1),∗22·34 (∗20·34 as printed; corrected by PM in 1912),Is.cup34
+∗33·16,Prop,CʻR = DʻR ∪ ᗡʻR,(1) . ∗10·11 . ∗20·43; uncited: ∗20·57,Is.ofF
+∗33·161,l1,DʻR ⊂ DʻR ∪ ᗡʻR . ᗡʻR ⊂ DʻR ∪ ᗡʻR,"∗22·58; uncited: ∗20·57. In Lean at the classes of ∗33·11 ·111, and then carried over (`Is.mem`, `Is.cupq`)",p22_58
+∗33·161,Prop,DʻR ⊂ CʻR . ᗡʻR ⊂ CʻR,∗33·16; left out by p. 221: ∗20·43,fC16
+∗33·17,l1,xRy .⊃. x ∈ DʻR . y ∈ ᗡʻR,∗33·14,p33_14
+∗33·17,Prop,"⊃. x, y ∈ CʻR",∗33·161,Is.le_at
+∗33·18,l1,DʻR = ᗡʻR .⊃. DʻR = DʻR ∪ ᗡʻR,∗22·56; left out by p. 221: ∗20·43; uncited: ∗20·57,p22_56
+∗33·18,Prop,= CʻR,∗33·16; left out: ∗20·43,carry16
+∗33·181,l1,ᗡʻR ⊂ DʻR .≡. DʻR = DʻR ∪ ᗡʻR,∗22·62; left out by p. 221: ∗20·43; uncited: ∗20·57 and ∗22·57 (`f57`),d62
+∗33·181,Prop,= CʻR,∗33·16; left out: ∗20·43,carry16
+∗33·182,"l1, Prop",as ∗33·181,∗22·62 . ∗33·16 (Similar proof); uncited: ∗20·57,d62
+∗33·2,l1,xRy .≡ₓ. yR̆x,∗31·11 . ∗10·11,f31_11
+∗33·2,l2,(∃x) . xRy .≡. (∃x) . yR̆x,∗10·281,ex281
+∗33·2,l3,y ∈ ᗡʻR .≡. y ∈ DʻR̆ (1),∗33·13·131,f131
+∗33·2,Prop,ᗡʻR = DʻR̆,(1) . ∗10·11 . ∗20·43; uncited: ∗20·57,Is.ofF2
+∗33·21,"l1, l2, l3, Prop",as ∗33·2,∗31·11 . ∗10·11 . ∗10·281 . ∗33·13·131 . ∗20·43 (Similar proof); uncited: ∗20·57,p33_21
+∗33·22,l1,CʻR = ᗡʻR̆ ∪ DʻR̆,∗33·16·2·21; left out by p. 221: ∗20·43; uncited: ∗20·57,Is.toF2
+∗33·22,Prop,= CʻR̆,"∗33·16; uncited: ∗22·57 (`f57`), ∗20·57",Is.ofF2
+∗33·24,l1,∃! DʻR .≡: (∃x) : (∃y) . xRy,∗33·13,l24_1
+∗33·24,l2,≡: ∃̇! R (1),∗25·5 . (∗11·03),p25_5
+∗33·24,l3,∃! ᗡʻR .≡: (∃y) : (∃x) . xRy,∗33·131,l24_2
+∗33·24,l4,"≡: (∃x,y) . xRy",∗11·2,ex11_2
+∗33·24,l5,≡: ∃̇! R (2),∗25·5,p25_5
+∗33·24,l6,∃! CʻR .≡: (∃x) : (∃y) : xRy .∨. yRx,∗33·132,l24_3
+∗33·24,l7,"≡: (∃x,y) . xRy",∗11·7,n11_7
+∗33·24,l8,≡: ∃̇! R (3),∗25·5,p25_5
+∗33·24,Prop,∃! DʻR .≡. ∃! ᗡʻR .≡. ∃! CʻR .≡. ∃̇! R,(1) . (2) . (3),p33_24
+∗33·241,l1,∼∃! DʻR .≡. ∼∃! ᗡʻR .≡. ∼∃! CʻR .≡. ∼∃̇! R,∗33·24 . Transp,l241
+∗33·241,Prop,DʻR = Λ .≡. ᗡʻR = Λ .≡. CʻR = Λ .≡. R = Λ̇,∗24·51 . ∗25·51; uncited: ∗20·57,Is.nul
+∗33·25,l1,x ∈ Dʻ(R ∩̇ S) .≡: (∃y) . x(R ∩̇ S)y,∗33·13,d13
+∗33·25,l2,≡: (∃y) . xRy . xSy,"∗23·33, for the printed ∗21·33 (emended) . ∗10·281",ex281
+∗33·25,l3,⊃: (∃y) . xRy : (∃y) . xSy,∗10·5,ex5
+∗33·25,l4,⊃: x ∈ DʻR . x ∈ DʻS,∗33·13,d13
+∗33·25,l5,⊃: x ∈ DʻR ∩ DʻS (1),"∗22·33, for the printed ∗21·33 (emended)",Is.cap33
+∗33·25,Prop,Dʻ(R ∩̇ S) ⊂ DʻR ∩ DʻS,(1) . ∗10·11,p33_25
+∗33·251,"l1 to l5, Prop",as ∗33·25,∗33·131 . ∗23·33 . ∗10·281 . ∗10·5 . ∗22·33 (Similar proof),p33_251
+∗33·252,l1,x ∈ Cʻ(R ∩̇ S) .≡: (∃y) : x(R ∩̇ S)y .∨. y(R ∩̇ S)x,∗33·132 (Similar proof),f132
+∗33·252,l2,⊃: (∃y) : xRy .∨. yRx : xSy .∨. ySx,"∗23·33 . ∗10·28, for the ∗10·281 of the model",ex28
+∗33·252,l3,⊃: (∃y) : xRy .∨. yRx :. (∃y) : xSy .∨. ySx,∗10·5,ex5
+∗33·252,"l4, l5, Prop",as ∗33·25,∗33·132 . ∗22·33 . ∗10·11,p33_252
+∗33·26,l1,x ∈ Dʻ(R ⊍ S) .≡: (∃y) . x(R ⊍ S)y,∗33·13,d13
+∗33·26,l2,≡: (∃y) : xRy .∨. xSy,∗23·34 (∗21·34 as printed; corrected by PM in 1912) . ∗10·281,ex281
+∗33·26,l3,≡: (∃y) . xRy :∨: (∃y) . xSy,∗10·42,ex42
+∗33·26,l4,≡: x ∈ DʻR .∨. x ∈ DʻS,∗33·13,d13
+∗33·26,l5,≡: x ∈ DʻR ∪ DʻS (1),∗22·34,Is.cup34
+∗33·26,Prop,Dʻ(R ⊍ S) = DʻR ∪ DʻS,(1) . ∗10·11 . ∗20·43; uncited: ∗20·57,d26
+∗33·261,"l1 to l5, Prop",as ∗33·26,∗33·131 . ∗23·34 . ∗10·281 . ∗10·42 . ∗22·34 . ∗20·43 (Similar proof); uncited: ∗20·57,p33_261
+∗33·262,l1,Cʻ(R ⊍ S) = (DʻR ∪ DʻS) ∪ (ᗡʻR ∪ ᗡʻS),∗33·16·26·261; left out by p. 221: ∗20·43; uncited: ∗20·57,Is.toF
+∗33·262,Prop,= CʻR ∪ CʻS,"∗33·16; uncited: ∗22·57·7, ∗20·57. In Lean by ∗22·34 and ∗4·31·33",p33_262
+∗33·263,l1,"Hp .⊃: xRy .⊃ₓ,ᵧ. xSy",∗23·1,okS
+∗33·263,l2,⊃: (x) : (∃y) . xRy .⊃. (∃y) . xSy,∗10·28·27,ex28
+∗33·263,l3,⊃: (x) : x ∈ DʻR .⊃. x ∈ DʻS,∗33·13,d263
+∗33·263,l4,⊃: DʻR ⊂ DʻS,"∗22·1, for the printed ∗23·1 (emended)",p33_263
+∗33·264,l1 to l4,as ∗33·263,∗23·1 . ∗10·28·27 . ∗33·131 (Similar proof); in Lean also ∗11·2,p33_264
+∗33·265,l1,Hp .⊃. DʻR ⊂ DʻS . ᗡʻR ⊂ ᗡʻS,∗33·263·264,p33_264
+∗33·265,l2,⊃. DʻR ∪ ᗡʻR ⊂ DʻS ∪ ᗡʻS,∗22·72; uncited: ∗20·57,p22_72
+∗33·265,Prop,⊃. CʻR ⊂ CʻS,∗33·16; left out by p. 221: ∗20·43,fC16
+∗33·27,l1,CʻR = DʻR ∪ DʻR̆,∗33·16·2; left out by p. 221: ∗20·43; uncited: ∗20·57,Is.toF2
+∗33·27,Prop,= Dʻ(R ⊍ R̆),∗33·26; left out: ∗20·43; uncited: ∗20·57,Is.ofF2
+∗33·271,l1,CʻR = ᗡʻR̆ ∪ ᗡʻR,∗33·16·21 (Similar proof); uncited: ∗20·57,Is.toF2
+∗33·271,Prop,= ᗡʻ(R ⊍ R̆),"∗33·261 (Similar proof); uncited: ∗22·57, ∗20·57",Is.ofF2
+∗33·272,l1,Dʻ(R ⊍ R̆) = CʻR . ᗡʻ(R ⊍ R̆) = CʻR,∗33·27·271; left out by p. 221: ∗20·43,Is.toF2
+∗33·272,l2,Cʻ(R ⊍ R̆) = CʻR ∪ CʻR,∗33·16; uncited: ∗20·57,fC16
+∗33·272,Prop,the four are equal,uncited: ∗22·56; left out: ∗20·43,p33_272
+∗33·28,l1,(x) : (∃y) . xV̇y :. (x) : (∃y) . yV̇x,∗10·25 . ∗25·104,ex25
+∗33·28,l2,(x) . x ∈ DʻV̇ : (x) . x ∈ ᗡʻV̇,∗33·13·131,f13
+∗33·28,l3,DʻV̇ = V . ᗡʻV̇ = V (1),∗24·14; uncited: ∗20·57,Is.uni
+∗33·28,l4,CʻV̇ = V ∪ V,∗33·16; left out by p. 257: ∗20·57; uncited: ∗20·59,Is.toF
+∗33·28,l5,= V (2),∗22·56; left out by p. 221: ∗20·43,p22_56
+∗33·28,Prop,DʻV̇ = ᗡʻV̇ = CʻV̇ = V,(1) . (2); left out: ∗20·43,p33_28
+∗33·29,l1,DʻΛ̇ = Λ . ᗡʻΛ̇ = Λ . CʻΛ̇ = Λ,∗33·241 . ∗21·2,k20_2
+∗33·29,Prop,DʻΛ̇ = ᗡʻΛ̇ = CʻΛ̇ = Λ,left out by p. 221: ∗20·43; uncited: ∗20·57,p33_29
+∗33·3,l1,x ∈ α .⊃ₓ. ∃! R⃖ʻx :≡: x ∈ α .⊃ₓ. (∃y) . xRy,∗32·181,f5l
+∗33·3,Prop,≡: x ∈ α .⊃ₓ. x ∈ DʻR,∗33·13,p33_3
+∗33·31,"l1, Prop",as ∗33·3,∗32·18 . ∗33·131 (Proof as in ∗33·3),p33_31
+∗33·32,l1,x(R ∩̇ S)y .⊃. xRy . xSy,∗23·33,r23_33
+∗33·32,l2,⊃. x ∈ DʻR ∩ DʻS,∗33·14 . ∗22·33,Is.cap_at
+∗33·32,l3,⊃. ∃! DʻR ∩ DʻS (1),∗10·24,QTrace.exI
+∗33·32,l4,DʻR ∩ DʻS = Λ .⊃. ∼{x(R ∩̇ S)y} (2),(1) . Transp; uncited: ∗24·51,p24_51
+∗33·32,l5,"Hp .⊃. (x,y) . ∼{x(R ∩̇ S)y}",(2) . ∗11·11·3,genC2
+∗33·32,Prop,⊃. R ∩̇ S = Λ̇,∗25·15,p25_15
+∗33·33,"l1 to l5, Prop",as ∗33·32,as in ∗33·32; uncited: ∗24·51,p33_33
+∗33·34,l1,DʻR ∩ DʻS ⊂ CʻR ∩ CʻS,∗33·161 . ∗22·49; uncited: ∗20·57,p22_49
+∗33·34,l2,CʻR ∩ CʻS = Λ .⊃. DʻR ∩ DʻS = Λ,"∗24·13; uncited: ∗22·44, in Lean by Syll under (x)",p24_13
+∗33·34,Prop,⊃. R ∩̇ S = Λ̇,∗33·32,p33_34
+∗33·35,l1,DʻR ⊂ α .≡: (∃y) . xRy .⊃ₓ. x ∈ α,∗33·13,p33_35
+∗33·35,Prop,"≡: xRy .⊃ₓ,ᵧ. x ∈ α",∗10·23,ex23
+∗33·351,l1,ᗡʻR ⊂ α .≡: (∃x) . xRy .⊃ᵧ. y ∈ α,∗33·131 (Proof as in ∗33·35),f131
+∗33·351,l2,≡: (y) : (x) : xRy .⊃. y ∈ α,∗10·23,ex23
+∗33·351,Prop,"≡: xRy .⊃ₓ,ᵧ. y ∈ α","∗11·2, forced by the analogy",c11_2
+∗33·352,l1,CʻR ⊂ α .≡: DʻR ⊂ α . ᗡʻR ⊂ α,∗33·16 . ∗22·59; left out by p. 221: ∗20·43; uncited: ∗20·57,k22_59
+∗33·352,l2,"≡: xRy .⊃ₓ,ᵧ. x ∈ α : xRy .⊃ₓ,ᵧ. y ∈ α",∗33·35·351,p33_351
+∗33·352,Prop,"≡: xRy .⊃ₓ,ᵧ. x, y ∈ α",∗11·391. In Lean by ∗10·22 for two variables (`n10_22`) and ∗4·76,p33_352
+∗33·4,l1,x ∈ DʻR .≡. (∃y) . xRy,∗33·13,f13
+∗33·4,l2,≡. (∃y) . y ∈ R⃖ʻx,∗32·181,f5l
+∗33·4,l3,≡. ∃! R⃖ʻx (1),∗24·5,fexR
+∗33·4,Prop,DʻR = x̂{∃! R⃖ʻx},(1) . ∗10·11 . ∗20·33; uncited: ∗20·57,Is.eq33
+∗33·41,"l1, l2, l3, Prop",as ∗33·4,∗33·131 . ∗32·18 . ∗24·5 . ∗10·11 . ∗20·33 (Similar proof); uncited: ∗20·57,p33_41
+∗33·42,l1,CʻR = x̂{∃! R⃗ʻx} ∪ x̂{∃! R⃖ʻx},"∗33·4·41·16; left out by p. 257: ∗20·57; uncited: ∗20·59, ∗22·57",fC16
+∗33·42,l2,= x̂{∃! R⃗ʻx .∨. ∃! R⃖ʻx},∗22·391. In Lean by ∗22·34 under the quantifier,p33_42
+∗33·42,Prop,= x̂{∃! (R⃗ʻx ∪ R⃖ʻx)},∗24·56 . ∗20·15. In Lean by ∗20·33,fexU
+∗33·43,l1,E! Rʻy .⊃. (Rʻy)Ry,∗30·32,p30_32
+∗33·43,Prop,⊃. y ∈ ᗡʻR . Rʻy ∈ DʻR,"∗33·14; uncited: ∗30·18. In Lean by ∗33·14 at a name x, and then under (∃x)",p33_43
+∗33·431,l1,Hp .⊃: y ∈ ᗡʻR,∗33·43,l43
+∗33·431,l2,⊃: y ∈ β .⊃. y ∈ ᗡʻR (1),Simp,l431
+∗33·431,l3,Hp .⊃. β ⊂ ᗡʻR (2),(1) . ∗10·11·21. In Lean y is generalized before Simp,l431
+∗33·431,Prop,(y) . E! Rʻy .⊃. (β) . β ⊂ ᗡʻR,"(2) . ∗10·11·21, for a class (`genC`)",p33_431
+∗33·432,l1,Hp .⊃. (y) . y ∈ ᗡʻR,∗33·43 . ∗10·11·27,l43
+∗33·432,Prop,⊃. ᗡʻR = V,∗24·14; uncited: ∗20·57,Is.uni
+∗33·44,l1,Hp .⊃. x ∈ ᗡʻR̆ . R̆ʻx ∈ DʻR̆,∗33·43 at R̆,p33_43
+∗33·44,Prop,⊃. x ∈ DʻR . R̆ʻx ∈ ᗡʻR,"∗33·2·21; left out by p. 221: ∗20·43; uncited: ∗20·57, ∗30·18",Is.toF2
+∗33·45,l1,Rʻy = Sʻy .≡:. (∃b) : xRy .≡ₓ. x = b : b = Sʻy,∗30·11,l45
+∗33·45,l2,≡:. (∃b) :. xRy .≡ₓ. x = b :. (∃c) : xSy .≡ₓ. x = c : b = c,∗30·11,Ez_at
+∗33·45,l3,≡:. (∃b) : xRy .≡ₓ. x = b : xSy .≡ₓ. x = b,∗13·195; uncited: ∗13·16,n13_195
+∗33·45,l4,⊃:. xRy .≡ₓ. xSy (1),∗10·322,l45
+∗33·45,l5,Hp .⊃:. y ∈ ᗡʻR ∪ ᗡʻS .⊃: xRy .≡. xSy,(1),l452
+∗33·45,l6,⊃:. y ∈ ᗡʻR ∪ ᗡʻS . xRy .≡. y ∈ ᗡʻR ∪ ᗡʻS . xSy,"∗5·32, in Lean with the next",l452
+∗33·45,l7,⊃:. xRy .≡. xSy (2),∗33·14 . ∗4·71; left out by p. 221: ∗22·34,p33_45
+∗33·45,l8,"Hp .⊃: (x,y) : xRy .≡. xSy",(2) . ∗11·11·3,genC2
+∗33·45,Prop,⊃: R = S,∗21·43,k20_43
+∗33·46,l1 to l8,"as ∗33·45, for R̆ and S̆","as in ∗33·45; uncited: ∗13·16, and ∗31·11",l452
+∗33·46,Prop,⊃: R = S,∗21·43; in Lean also ∗11·2,p33_46
+∗33·47,l1,y ∼∈ ᗡʻR ∪ ᗡʻS .⊃. R⃗ʻy = Λ . S⃗ʻy = Λ (1),"∗33·41 . Transp; left out by p. 221: ∗22·34; uncited: ∗24·51, ∗20·57",Is.nul
+∗33·47,l2,Hp .⊃. (y) . R⃗ʻy = S⃗ʻy,(1) . ∗13·172 . ∗4·83,l47
+∗33·47,l3,⊃. R⃗ = S⃗,"∗30·41, for relations whose values are classes",l3041
+∗33·47,Prop,⊃. R = S,∗32·14,p33_47
+∗33·48,"l1, l2, l3, Prop",as ∗33·47,"∗33·4 . ∗13·172 . ∗4·83 . ∗30·41 . ∗32·15 (as in ∗33·47); uncited: ∗24·51, ∗20·57",p33_48
+∗33·5,l1,αF⃗R .≡. α = x̂(xFR),∗32·1. In Lean at the defining function,p33_5
+∗33·5,l2,= x̂{(∃y) : xRy .∨. yRx},∗33·103; uncited: ∗20·15 and ∗20·25 (`extS`),extS
+∗33·5,l3,≡. αCR (1),∗33·102. In Lean at the defining function,p33_5
+∗33·5,Prop,C = F⃗,(1) . ∗11·11 . ∗21·43,eqS_co
+∗33·51,Prop,x ∈ CʻR .≡. xFR,∗33·132·103,p33_51
+∗33·6,l1,R ∈ D⃖ʻα .≡. αDR,"∗32·181, for a relation of classes to relations (`lam181`); uncited: the scopes of α and R",lam181
+∗33·6,Prop,≡. α = DʻR,∗33·123,p33_6
+∗33·61,"l1, Prop",as ∗33·6,nothing printed; ∗32·181 . ∗33·124,lam181
+∗33·62,"l1, Prop",as ∗33·6,nothing printed; ∗32·181 . ∗33·125,lam181
