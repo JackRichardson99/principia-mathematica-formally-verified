@@ -1,0 +1,12 @@
+number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
+∗31·111,before ∗31·1,xP̆y .≡. yPx,"xP̆y .≡ₓ,ᵧ. yPx",T3-01,∗11·11,f31_11,PM
+∗31·131,Prop,"x(CnvʻP)y .≡ₓ,ᵧ. yPx",x(CnvʻP)y .≡. yPx,T3-03,∗11·1,at_two,PM
+∗31·17,after ∗30·3,zP̆x .≡. xPz,zP̆x .≡_z. z = y :≡: xPz .≡_z. z = y,T3-07,∗10·11·271,isN_z,PM
+∗31·18,after ∗30·2,zP̆x .≡. xPz,zP̆x .≡_z. z = y :≡: xPz .≡_z. z = y,T3-07,∗10·11·271,isN_z,PM
+∗31·18,after that,zP̆x .≡_z. z = y :≡: xPz .≡_z. z = y,(∃y) : zP̆x .≡_z. z = y :≡: (∃y) : xPz .≡_z. z = y,T3-09,∗10·11·281,ex_iff,PM
+∗31·21,"(1), second line","(x,y) . ∼(xΛ̇y)",∼(yΛ̇x),T3-03,∗11·1,swapped,PM
+∗31·22,"(1), second line, as at ∗31·21","(x,y) . xV̇y",yV̇x,T3-03,∗11·1,swapped,"PM, in the model"
+∗31·23,second line,xP̆y .≡. yPx,"(x,y) . xP̆y .≡. (x,y) . yPx",T3-07,∗11·11·33,lnE,PM
+∗31·24,"second line, as at ∗31·23",xP̆y .≡. yPx,"(x,y) . ∼(xP̆y) .≡. (x,y) . ∼(yPx)",T3-07,∗11·11·33,lnE,"PM, in the model"
+∗31·32,second line,yP̆x .≡. xPy : yQ̆x .≡. xQy,"xPy .≡ₓ,ᵧ. xQy :≡: yP̆x .≡ₓ,ᵧ. yQ̆x",T3-07,∗11·11·33,lnE,PM
+∗31·4,Prop,yP̆x .≡. xPy : yQ̆x .≡. xQy,"xPy .⊃ₓ,ᵧ. xQy :≡: yP̆x .⊃ₓ,ᵧ. yQ̆x",T3-07,∗11·11·33,lnE,PM

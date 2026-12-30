@@ -1,0 +1,58 @@
+number,step,line,citation_as_printed_or_what_is_added,lean_theorem
+∗31·1,Prop,"Q Cnv P .≡: xQy .≡ₓ,ᵧ. yPx","∗21·3 . (∗31·01); uncited: the change of scope (`cnv_scope`), by ∗12·11",p31_1
+∗31·101,l1,"Hp .⊃: xQy .≡ₓ,ᵧ. yPx : xRy .≡ₓ,ᵧ. yPx",∗31·1,p31_101
+∗31·101,l2,"⊃: xQy .≡ₓ,ᵧ. xRy",∗11·371,p31_101
+∗31·101,l3,⊃: Q = R,∗21·43,p31_101
+∗31·11,Prop,xP̆y .≡. yPx,∗21·3 . (∗31·02),p31_11
+∗31·111,Prop,P̆ Cnv P,∗31·1·11,p31_111
+∗31·12,l1,Q Cnv P . P̆ Cnv P .⊃. Q = P̆,∗31·101,p31_12
+∗31·12,l2,Q Cnv P .⊃. Q = P̆,(1) ∗31·111,p31_12
+∗31·12,l3,P̆ Cnv P : Q Cnv P .⊃_Q. Q = P̆,(1) . ∗10·11 . ∗31·111,p31_12
+∗31·12,l4,P̆ = CnvʻP,"∗30·31, for a description of a relation (`r30_31`); uncited: the change of scope",p31_12
+∗31·13,Prop,E! CnvʻP,"∗14·21, for a description of a relation (`r14_21`) . ∗31·12",p31_13
+∗31·131,l1,"P̆ = CnvʻP .≡: xP̆y .≡ₓ,ᵧ. x(CnvʻP)y",∗21·43; uncited: ∗21·57 (`iota_put`),put_43'
+∗31·131,Prop,x(CnvʻP)y .≡. yPx,l1 . ∗31·12·11,p31_131
+∗31·132,first ≡,Q Cnv P .≡. Q = CnvʻP,"∗30·4, for a description of a relation (`r30_4`) . ∗31·13; uncited: the change of scope",p31_132
+∗31·132,second ≡,Q = CnvʻP .≡. Q = P̆,∗31·12; uncited: ∗21·57 (`put_eq'`),p31_132
+∗31·14,l1,x{Cnvʻ(P ∩̇ Q)}y .≡. y(P ∩̇ Q)x,∗31·131,p31_14
+∗31·14,l2,≡. yPx . yQx,"∗21·33, at P ∩̇ Q, by (∗23·02) and the uncited ∗21·2",p31_14
+∗31·14,l3,≡. x(CnvʻP)y . x(CnvʻQ)y,∗31·131,p31_14
+∗31·14,l4,≡. x{CnvʻP ∩̇ CnvʻQ}y,"(1) ∗21·33, as before",p31_14
+∗31·14,Prop,Cnvʻ(P ∩̇ Q) = CnvʻP ∩̇ CnvʻQ,(1) . ∗11·11 . ∗21·43; uncited: ∗21·57 (`put_43`),p31_14
+∗31·15,"l1–l4, Prop",as ∗31·14 with ⊍ and ∨,Similar proof,p31_15
+∗31·16,l1,x(Cnvʻ∸P)y .≡. y∸Px,∗31·131,p31_16
+∗31·16,l2,≡. ∼(yPx),"∗23·35 (printed: ∗21·35, corrected by PM in 1912)",p31_16
+∗31·16,l3,≡. ∼{x(CnvʻP)y},∗31·131,p31_16
+∗31·16,l4,≡. x∸(CnvʻP)y,"(1) ∗23·35 (printed: ∗21·35, corrected by PM in 1912)",p31_16
+∗31·16,Prop,Cnvʻ∸P = ∸(CnvʻP),(1) . ∗11·11 . ∗21·43; uncited: ∗21·57 (`put_43`),p31_16
+∗31·17,Prop,y = P̆ʻx .≡: xPz .≡_z. z = y,∗30·3 . ∗31·11,p31_17
+∗31·18,Prop,E! P̆ʻx .≡: (∃y) : xPz .≡_z. z = y,∗30·2 . ∗31·11,p31_18
+∗31·21,l1,x(CnvʻΛ̇)y .≡. yΛ̇x,∗31·131,p31_21
+∗31·21,l2,∼x(CnvʻΛ̇)y,(1) ∗25·105,p31_21
+∗31·21,Prop,CnvʻΛ̇ = Λ̇,(1) . ∗11·11 . ∗25·15; uncited: ∗21·57 (`put_15`),p31_21
+∗31·22,"l1, l2, Prop",as ∗31·21 with V̇,Similar proof: ∗25·104 ·14 for ∗25·105 ·15,p31_22
+∗31·23,l1,"P̆ = V̇ .≡. (x,y) . xP̆y",∗25·14,p31_23
+∗31·23,l2,"≡. (x,y) . yPx",∗31·11 . ∗11·33,p31_23
+∗31·23,l3,"≡. (y,x) . yPx",∗11·2,p31_23
+∗31·23,l4,≡. P = V̇,∗25·14,p31_23
+∗31·24,l1–l4,as ∗31·23 with Λ̇ and ∼,Similar proof: ∗25·15 for ∗25·14,p31_24
+∗31·32,l1,"P = Q .≡: xPy .≡ₓ,ᵧ. xQy",∗21·43,p31_32
+∗31·32,l2,"≡: yP̆x .≡ₓ,ᵧ. yQ̆x",∗4·86·21 . ∗31·11,p31_32
+∗31·32,l3,"≡: yP̆x .≡ᵧ,ₓ. yQ̆x",∗11·2,p31_32
+∗31·32,l4,≡: P̆ = Q̆,∗21·43,p31_32
+∗31·33,l1,x(CnvʻCnvʻP)y .≡. y(CnvʻP)x,"∗31·131, with CnvʻP for P; uncited: ∗21·57 (`isCnv2`)",p31_33
+∗31·33,l2,≡. xPy,(1) ∗31·131,p31_33
+∗31·33,Prop,CnvʻCnvʻP = P,(1) . ∗11·11 . ∗21·43; uncited: ∗21·57 (`put_43`),p31_33
+∗31·34,l1,P = Q̆ .≡. P̆ = CnvʻQ̆,∗31·32; uncited: ∗21·57 with ∗31·12,p31_34
+∗31·34,l2,= CnvʻCnvʻQ,∗31·12·32; uncited: ∗21·57,p31_34
+∗31·34,l3,= Q,∗31·33; then the uncited ∗21·21,p31_34
+∗31·4,Prop,P ⋐ Q .≡. P̆ ⋐ Q̆,∗31·11 . ∗11·33; uncited: ∗11·2,p31_4
+∗31·41,Prop,P ⋐ Q̆ .≡. P̆ ⋐ Q,∗31·4·33·12; uncited: ∗21·57 (`r31_33`) and ∗21·18,p31_41
+∗31·5,Prop,∃̇!P .≡. ∃̇!P̆,∗31·24 . Transp . ∗25·54,p31_5
+∗31·51,l1,(P) . fP .⊃. fP̆,∗10·1; uncited: ∗21·17 (`all_v`),p31_51
+∗31·51,l2,(P) . fP .⊃. (P) . fP̆,(1) ∗10·11·21,p31_51
+∗31·51,l3,(P) . fP̆ .⊃. f(CnvʻP̆),∗10·1 . ∗31·12; uncited: ∗21·17 (`all_w`) and ∗21·57,p31_51
+∗31·51,l4,⊃. fP,∗31·33·12; uncited: ∗21·18,p31_51
+∗31·51,l5,(P) . fP̆ .⊃. (P) . fP,(2) ∗10·11·21,p31_51
+∗31·51,Prop,(P) . fP̆ .≡. (P) . fP,(1) . (2),p31_51
+∗31·52,Prop,(∃P) . fP̆ .≡. (∃P) . fP,"∗31·51 . Transp, with ∗10·01",p31_52
