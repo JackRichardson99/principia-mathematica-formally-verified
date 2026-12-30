@@ -1,6 +1,6 @@
 # ∗23: specification, types, scope, elimination and premisses (CC-160, 161, 162, 166, 167)
 
-26 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex.
+26 December 2026 · Claude (AI-assisted) · provisional.
 **Nothing here has been independently verified.** Lean files are in `Research/M3`.
 
 ## 1. The calculus (CC-160)

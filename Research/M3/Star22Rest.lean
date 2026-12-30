@@ -1,7 +1,7 @@
 import Research.M3.Star22
 /-
 CC-142 (continued) · The rest of ∗22: the printed demonstrations of ∗22·54 to ·95, and ∗22·71.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
 Conventions are those of `Star22`: α, β, γ, δ are ẑ(ψz), ẑ(χz), ẑ(θz), ẑ(ηz), the real variable x is
 bound, `as` is any list of arguments, so that every theorem is also the demonstration of the

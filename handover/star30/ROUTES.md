@@ -1,8 +1,12 @@
 # ∗30, descriptive functions: results and routes
 
 29 December 2026, third edition · Claude (AI-assisted) · provisional. Codex has reviewed the first edition (commit fc10eb3); what that changed is in §9, and what its second look changed in §10.
-**Nothing here has been independently verified.** Base: `claude/project-thread-sygs6p` (PR #224, commit ee3bb33), which has ∗25; it is unchanged.
-The project's coordinator started ∗30 on 29 December under the authority that Jack delegated, on Codex's six conditions. Jack has not approved ∗30 in his own words. Nothing beyond ∗30 is begun.
+**Nothing here has been independently verified.**
+
+**Status, 30 December 2026.** Codex read the records and the Lean text, and did not open the page images or run Lean. What this page says of branches, drafts and pull requests holds for the day it was written. Whether it has been merged is seen in the repository's history, and being merged settles no class and adopts no provisional decision.
+
+Written as PR #229 on `claude/project-thread-sygs6p` (PR #224, commit 87b637d), which has ∗25; it is unchanged.
+The project's coordinator started ∗30 on 29 December under the authority that Jack delegated, on Codex's six conditions. Jack has not approved ∗30 in his own words.
 
 ## 1. Results
 
@@ -92,7 +96,7 @@ Tacit steps are used in eight routes: T3-02 and T3-03 (∗30·35 ·36 ·41, and 
 Of the six PARTIAL routes, ∗30·41 ·501 ·51 ·52 inherit PARTIAL as well, and ∗30·22 ·37 inherit EXACT. No later proposition of ∗30 cites ·22 or ·37, so their change of class alters nothing behind the others. The sources are ∗14·202 (most), ∗14·111 (·16 ·17), ∗14·32 (·13), ∗14·241 (·4 ·41 ·42), ∗14·142 (·41 ·42), ∗20·14 ∗21·13 ∗21·14 through ∗21·43 (·35 ·36 ·41 ·42), and within ∗30 ·41 ·501 ·51.
 
 **Four readings, one result.** The table gives the class and the sources by (1) the printed citations, (2) these and what PM announce they omit, (3) the substituted citations for ∗23 and ∗25, and (4) both. For ∗30 all four agree in class and in sources, because no route of ∗30 goes back to ∗23 or ∗25 and none omits a reference.
-They were computed with `build_graph.py` of PR #220 (commit 1e34e7f) over the audits of ∗14 and ∗20 to ∗25, and its own check finds no difference from these tables. The graph has ∗30 in draft PR #230, from the first edition.
+They were computed with `build_graph.py` of PR #220 (commit 1e34e7f) over the audits of ∗14 and ∗20 to ∗25, and its own check finds no difference from these tables. The graph took ∗30 in with PR #230.
 
 **∗1 to ∗13 have no classes, and count for nothing.** Every one of the 31 routes goes back to some of them. `UNAUDITED-DEPENDENCIES.csv` names them route by route: those that the route itself cites, and those cited only by the classed routes behind it. They run from 1 (∗30·1 ·11 ·2) to 30 (∗30·41 ·42), and are the same by all four readings. What these numbers cite in their turn is not followed, and the definitions stand apart. The eight routes above are therefore not cleared; only nothing worse than EXACT *from ∗14 on* is known behind them.
 
@@ -121,7 +125,7 @@ They were computed with `build_graph.py` of PR #220 (commit 1e34e7f) over the au
 1. **The class of ∗30·501** turns on whether a change of the scope of a description inside a demonstration is substantive. By the standard as it is, it is.
 2. **∗30·22 and ·37**: is there evidence in PM for passing from one elimination of a repeated description to two? It would have to meet the standard, and would restore EXACT.
 3. **A second reader for pp. 245–250.** I read them once, on one copy. Codex has compared the statements with the transcription, and not with the page images.
-4. **May the work go on beyond ∗30?** It is not authorized.
+4. *Closed.* On 29 December this page asked whether the work may go on beyond ∗30. ∗31 was taken up afterwards, in PR #232.
 
 ## 7. Not shown
 
@@ -162,3 +166,5 @@ Codex reviewed commit 1d09ece, kept 25 EXACT and 6 PARTIAL, and found `line3_by_
 | "class_before" was empty at ∗30·22 and ·37 | EXACT, at fc10eb3 |
 
 No class, no inherited class and no Lean file has changed.
+
+Later on 30 December the named references Comm (∗30·341), Imp (∗30·36) and Ass (∗30·37) were added to "citations_as_printed" and "printed_citations", where they were wanting, and the wording about the state of the work was dated. Comments of the two Lean files changed with it, and no theorem.
