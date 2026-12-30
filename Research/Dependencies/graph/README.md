@@ -1,9 +1,9 @@
 # Cross-section dependency graph (CC-143)
 
 Begun 27 December 2026 · Claude (AI-assisted) · provisional.
-**State on 30 December 2026:** Codex has reviewed the graph and the audits section by section through ∗36, and supports them for provisional integration. Its corrections are in; where it found a check too weak in general and no record affected, the limit is stated below. A review is no independent verification, and **nothing here has been independently verified.**
- Covers the formalized material through ∗36, relations with limited fields:
-all propositions of ∗22 (72, PR #198), ∗23 (72, PR #211), ∗24 (70, PR #218), ∗25 (70, PR #224), ∗30 (31, PR #229), ∗31 (25, PR #232), ∗32 (38, PR #234), ∗33 (69, PR #237), ∗34 (53, PR #239), ∗35 (97, PR #241) and ∗36 (23, PR #243) have Lean results. PM have no ∗26 to ∗29.
+**State on 30 December 2026:** Codex has reviewed the graph and the audits section by section through ∗36, and supports them for provisional integration. **It has not reviewed ∗37, or what was changed here for it.** Its corrections are in; where it found a check too weak in general and no record affected, the limit is stated below. A review is no independent verification, and **nothing here has been independently verified.**
+ Covers the formalized material through ∗37, plural descriptive functions:
+all propositions of ∗22 (72, PR #198), ∗23 (72, PR #211), ∗24 (70, PR #218), ∗25 (70, PR #224), ∗30 (31, PR #229), ∗31 (25, PR #232), ∗32 (38, PR #234), ∗33 (69, PR #237), ∗34 (53, PR #239), ∗35 (97, PR #241), ∗36 (23, PR #243) and ∗37 (132, PR #245) have Lean results. PM have no ∗26 to ∗29.
 
 `GRAPH.md` gives the figures. This file says what they mean.
 
@@ -25,17 +25,17 @@ uses, states or cannot do without, by the compiled files. **Experimental** ones 
 
 `citation-status.csv` sets `printed` and `lean` side by side. That is a comparison, not a further layer.
 
-**Classes: `fidelity.csv`.** One row for each of the 770 routes that have been audited one by one under the standard that Jack approved
+**Classes: `fidelity.csv`.** One row for each of the 902 routes that have been audited one by one under the standard that Jack approved
 with amendments (`handover/fidelity-standard/STANDARD.md`, version 2.3; the column `standard` says under which version a class was given, and one given under 2.1 or 2.2 stands under 2.3 unless it turned on a missing counterpart in ∗11). The class is *local*: it is about the route's own demonstration, and `basis` says whether it was
 compared by lines, by references or as an analogue. What the route inherits stands in columns of its own and never replaces it:
 
 - `inherited_class`: the weakest local class that the printed citations go back to, as the audit gives it; "none" if nothing behind the route has a class.
-- `inherited_class_with_omitted`: the same with the references that PM say they leave out. For a route of ∗23 or ∗25 these are the omissions of its printed model. It differs in ∗22 to ∗25, and at ∗35·22 ·23 and ∗36·24 ·241.
+- `inherited_class_with_omitted`: the same with the references that PM say they leave out. For a route of ∗23 or ∗25 these are the omissions of its printed model. It differs in ∗22 to ∗25, and at ∗35·22 ·23, ∗36·24 ·241 and ∗37·33 ·39 ·65.
   **Both figures are to be quoted, each with its scope: `INHERITED-FIGURES.md`** (CC-171).
 - `computed_inherited`, `computed_with_omitted`: both again, from `printed-citations.csv`. `decided_by` names the routes that decide.
 - `behind_it_without_a_class`: numbers of ∗14 and later behind the route that have no class. They count for nothing in the class, so they are named.
-  None is left: every proposition from ∗14 to ∗36 (PM have no ∗15 to ∗19 and no ∗26 to ∗29) has been audited. ∗1 to ∗13 have no classes; `earlier_sections_behind_it` counts them.
-- Eight classes are UNRESOLVED, those of ∗14·3, ∗33·103, ∗35·101 ·102 ·103 and ∗35·472 ·473 ·474: the text does not settle them. They count neither as PARTIAL nor as cleared. Nothing goes back to ∗14·3 or ∗35·472, and only ∗36·26 to ∗35·473 ·474. ∗33·5 and ·51 go back to ∗33·103, and 53 routes of ∗35 and 19 of ∗36 to ∗35·101 ·102 ·103 (`IMPACT.md` lists them).
+  None is left: every proposition from ∗14 to ∗37 (PM have no ∗15 to ∗19 and no ∗26 to ∗29) has been audited. ∗1 to ∗13 have no classes; `earlier_sections_behind_it` counts them.
+- Eight classes are UNRESOLVED, those of ∗14·3, ∗33·103, ∗35·101 ·102 ·103 and ∗35·472 ·473 ·474: the text does not settle them. They count neither as PARTIAL nor as cleared. Nothing goes back to ∗14·3 or ∗35·472, and only ∗36·26 to ∗35·473 ·474. ∗33·5 and ·51 go back to ∗33·103, and 53 routes of ∗35, 19 of ∗36 and ten of ∗37 to ∗35·101 ·102 ·103 (`IMPACT.md` lists them).
 - **"Inherits PARTIAL" and "goes back to a PARTIAL route" are two things.** The inherited class is the weakest one behind the route, and UNRESOLVED is the weakest of all. So ∗33·51, which is EXACT and has both behind it, inherits UNRESOLVED. `INHERITED-FIGURES.md`
   counts both and says which is to be quoted; `IMPACT.md` and `SENSITIVITY.md` are about going back. Until ∗33 the two agreed at every route, and one was given out for the other (Codex, review of ∗33, 2.5).
 
@@ -129,6 +129,14 @@ If neither T2 nor the notice were allowed, the nine would be PARTIAL, and 161 an
 With ∗36 there are 287 EXACT routes; 161 inherit PARTIAL by the printed citations and 187 by the expanded graph, and 23 inherit UNRESOLVED in both. Of the 12 of ∗36 ten inherit UNRESOLVED, from ∗35·101 ·102 ·103. The other two, ·24 and ·241, inherit EXACT-ANALOGUE, and PARTIAL with omissions, since ∗36·11 is itself PARTIAL. 180 and 208 of the 287 go back to a PARTIAL route.
 Pages 291 and 292 were read on their images for this graph: the notice, and every reference of ∗36, stand as the audit has them (Michigan copy; one reader, Claude). No route of ∗36 uses p. 257 or p. 272, and none has an exchange of quantifiers.
 
+**∗37, plural descriptive functions:** 35 EXACT, 28 EXACT-ANALOGUE and 69 PARTIAL. ∗20·57 is wanting at 42 routes and ∗20·59 at 22. ∗37·171 has an exchange of quantifiers that PM do not cite (∗11·2).
+**A citation in running text: p. 308.** Before ∗37·7 PM say that the hypothesis E!! R⃗“β or E!! R⃖“β "is always verified, in virtue of ∗32·12·121. Hence the following applications of ∗37·6 ff." Ten of the propositions that follow need one of the two and print neither (∗37·702 ·703 ·706 to ·713). The graph follows the sentence there as a printed citation (`IN_THE_TEXT`), with a place of its own, "running text, before the entry". The audit's `P308-CITATIONS.csv` must have the same routes, references and classes, or the build stops. **Eight EXACT-ANALOGUE classes rest on this** (`text-citations.csv`); ·71 and ·711 are PARTIAL either way. The reading is the coordinator's and provisional (`fidelity-standard/STANDARD.md` §4.9). Against it: PM print the reference at ∗37·7 ·701 ·704 ·705 ·79 ·791 all the same. A verdict goes into `REVIEWED_TEXT`, and a class that rests on a refused reading stops the build.
+**P. 272 at ∗37·8 and ·81.** Both classes, EXACT and EXACT-ANALOGUE, rest on the notice. To check them the graph writes R“β out by ∗37·01 and by nothing else, so "S̆" stays where it is: that xS̆y is ySx is ∗31·11, a proposition. The first record of ·8 had used it, and the audit has corrected that.
+Until Codex has judged these ten, `INHERITED-FIGURES.md` calls them not settled. P. 257 is used at ∗37·43 and ·431, both PARTIAL on other grounds.
+"Similar proof" stands without a number at eight routes; the model is taken to be the demonstration next before (`KNOWN_DIFFERENCES`). On p. 305 a remark after the proof of ∗37·52 names ∗37·05 and ·7, and is no part of it (`REMARKS`).
+With ∗37 there are 322 EXACT routes; 185 inherit PARTIAL by the printed citations and 214 by the expanded graph, and 25 inherit UNRESOLVED in both. Of the 35 of ∗37 these are 24, 27 and two (∗37·41 ·8). 205 and 237 of the 322 go back to a PARTIAL route.
+For this graph the sentence of p. 308, the last lines of that page and ∗37·74 to ·772 on p. 310 were read on their images (Michigan copy; one reader, Claude). The rest of pp. 293 to 310 was read by the audit and by a second Claude, on the same copy.
+
 **Second proofs.** Where PM add another proof to an entry, its references are "second demonstration" and do not count for what the route inherits. Until PR #214 those of ∗14·131 (p. 187, "may also be proved as follows") were
 counted with the first proof. It had no class then, so no figure was wrong; the first proof goes back to nothing PARTIAL.
 
@@ -153,12 +161,12 @@ names the number all the same, the status says that too.
 
 1. "Not used under its number" does not mean that the step is missing or that the route is wrong. The Lean proof may
    prove the step again in an unnumbered lemma. It marks a place to look at. Whether a route follows PM is a
-   judgement. The classes of CC-126 (`class_cc126`, the local class) cover 770 routes: the 25 of PR #189, the
-   102 that PR #186 called exact, the 72 of ∗22, the 72 of ∗23, the 70 of ∗24, the 70 of ∗25, the 31 of ∗30, the 25 of ∗31, the 38 of ∗32, the 69 of ∗33, the 53 of ∗34, the 97 of ∗35, the 23 of ∗36, ∗14·111 and ∗20·6 (PR #213), and 21 others of ∗14, ∗20 and ∗21 (PR #216). The other words, in `route_older_wording`, are older and looser and are
+   judgement. The classes of CC-126 (`class_cc126`, the local class) cover 902 routes: the 25 of PR #189, the
+   102 that PR #186 called exact, the 72 of ∗22, the 72 of ∗23, the 70 of ∗24, the 70 of ∗25, the 31 of ∗30, the 25 of ∗31, the 38 of ∗32, the 69 of ∗33, the 53 of ∗34, the 97 of ∗35, the 23 of ∗36, the 132 of ∗37, ∗14·111 and ∗20·6 (PR #213), and 21 others of ∗14, ∗20 and ∗21 (PR #216). The other words, in `route_older_wording`, are older and looser and are
    not classes. Where the audit of PR #200 proved a route again as printed, the new proof is the "printed route" and the
    older one is only a "proof".
 2. A number used by Lean need not be *needed*. For necessity see `handover/cc-120/MINIMAL-DEPENDENCIES.csv`.
-3. M2 (∗9 to ∗11) and M3 (∗12 to ∗36) are separate object languages. A theorem of one is not a premiss in the other,
+3. M2 (∗9 to ∗11) and M3 (∗12 to ∗37) are separate object languages. A theorem of one is not a premiss in the other,
    so where ∗14 cites ∗10·35 there can be no Lean edge, and the status says so.
 4. M3 takes detachment and ∗1·2 to ∗1·6 as rules, and tautologies are proved in one step. A cited proposition of ∗2 to ∗5
    then has no trace: "propositional step, not under its number".
@@ -182,11 +190,12 @@ names the number all the same, the status says that too.
 | `sources.json` | the commits put together; no branch is merged or changed |
 | `assemble.py` | lays them over one another in a scratch directory, compiles, extracts |
 | `ExtractDeps.lean` | reads types and proof terms from the compiled modules |
-| `printed_citations.py`, `printed-citations.csv` | index of the printed citations of ∗1 to ∗14, ∗20 to ∗25 and ∗30 to ∗36 |
+| `printed_citations.py`, `printed-citations.csv` | index of the printed citations of ∗1 to ∗14, ∗20 to ∗25 and ∗30 to ∗37 |
 | `build_graph.py` | builds the tables below, and runs the checks of §5 |
 | `nodes.csv`, `edges.csv`, `declarations.csv`, `citation-status.csv` | the graph |
 | `prose-references.csv` | the numbers in running text at audited routes, and what each is taken for |
-| `notice-routes.csv` | the routes that use p. 257 or p. 272, and whether a class rests on it |
+| `notice-routes.csv` | the routes that use p. 257, p. 272 or p. 291, and whether a class rests on it |
+| `text-citations.csv` | the routes at which a citation in PM's running text is followed (p. 308), and whether a class rests on it |
 | `fidelity.csv` | local and inherited class of each audited route |
 | `inherited.py`, `INHERITED-FIGURES.md` | the two figures for inherited PARTIAL, and the scope of each; the five readings; how far each notice of PM reaches |
 | `inheritance-readings.csv` | for each route and each of the five readings: the inherited class, the routes that decide it, the PARTIAL routes behind it |
@@ -220,11 +229,12 @@ names the number all the same, the status says that too.
     **Since that review a description is refused in the hypothesis too,** and not only in the two sides: "ᗡʻP ⊂ α .⊃. P | α↿R = P | R" (∗35·48) had passed, against the standard's own rule. This is the coordinator's provisional decision. Codex thinks that the notice could safely reach an unchanged hypothesis with a description, and then ∗35·48 would be EXACT and ·481 EXACT-ANALOGUE. A letter bound twice at one place, as in "ûû(uRu)", is refused as well.
     Where PM's line has "↿", "↾" or "↑", the audit writes it out by ∗35·01 to ·04. `written_out` does the same from PM's words in `ending_as_printed` and compares; two sides that are wrong in the same way had agreed with each other.
     Until Codex's review of ∗36 (6.1) it took "S | R↾β" for S | (R↾β), though by PM's own rule for brackets, ∗35·25, it is (S | R)↾β; and it could catch a free letter. Now ∗35·24 ·25 ·27 are followed, bound letters are compared by what they bind (`canonical`), and a hypothesis is taken off and compared, where all endings with one had been refused. A grouping for which PM have no rule is refused, and so is "∸S | R↾β" without a bracket at the complement. None of the 16 accepted endings was affected.
+    **For ∗37, not yet reviewed by Codex:** "“" is written out by ∗37·01, R“β = x̂((∃y).y∈β.xRy). It is refused beside "↿", "↾", "↑" or "⥏" unless PM's grouping is plain: "α↑S̆“β" is good, "R“α↑β" needs its bracket. The letter under "(∃y)." is compared by what it binds, where the quantifier begins the bracket and only single dots follow; elsewhere it must be the same letter.
     This check is a narrow one. Where the quoted words have none of the signs it has nothing to do and passes; and whether a line turned by us follows from the line of the model it cannot see.
   - The evidence stands at the end of `note` as JSON. Until Codex's review of ∗32 (8.2 A) the fields were joined by " | ", which is also PM's relative product, so that "R = S | T" came back as "R = S" and was let through. No route used that notice.
   - A route that leaves out a reference under either keeps its local class and still inherits, in the readings with omissions, what stands behind that reference. ∗20·57 is itself PARTIAL.
-- The printed citations of every audit whose routes have demonstrations of their own (∗14, ∗20 to ∗22, ∗24, ∗30 to ∗36) are compared with the index, number by number (`audited_citations`). It stops at any difference but those in `KNOWN_DIFFERENCES`, each with its reason.
-  For ∗24 and ∗30 to ∗36 names such as *Comm* are compared as well. ∗30 has no difference in numbers. ∗31 has five: a definition that the audit names and PM do not (∗31·14 ·16), and the model of a "similar proof" (∗31·15 ·22 ·24). ∗32 has seven, all of the second kind (∗32·15 ·241 ·31 to ·35). ∗33 has 20, all at a "similar proof" or where nothing is printed. ∗34 has five, all at a "similar proof" (∗34·203 ·24 ·26 ·28 ·703). ∗35 has nine, all of that kind (∗35·452 ·453 ·454 ·461 ·462 ·481 ·672 ·86 ·882), and ∗36 none. From ∗33 on the list by lines has a column `printed_here`, which must hold what the page has, numbers and names ("none" where the route follows a model, since the lines there are ours), and nothing is taken from its prose (Codex, review of ∗33, 6.1). The list by lines of ∗24 leaves out a printed *Transp*, *Exp* or *Imp* at five numbers (`NAMES_NOT_LISTED`); these are propositional steps, and no class turns on them.
+- The printed citations of every audit whose routes have demonstrations of their own (∗14, ∗20 to ∗22, ∗24, ∗30 to ∗37) are compared with the index, number by number (`audited_citations`). It stops at any difference but those in `KNOWN_DIFFERENCES`, each with its reason.
+  For ∗24 and ∗30 to ∗37 names such as *Comm* are compared as well. ∗30 has no difference in numbers. ∗31 has five: a definition that the audit names and PM do not (∗31·14 ·16), and the model of a "similar proof" (∗31·15 ·22 ·24). ∗32 has seven, all of the second kind (∗32·15 ·241 ·31 to ·35). ∗33 has 20, all at a "similar proof" or where nothing is printed. ∗34 has five, all at a "similar proof" (∗34·203 ·24 ·26 ·28 ·703). ∗35 has nine, all of that kind (∗35·452 ·453 ·454 ·461 ·462 ·481 ·672 ·86 ·882), ∗36 none, and ∗37 eight, all "Similar proof" (∗37·201 ·211 ·221 ·301 ·311 ·401 ·502 ·52). From ∗33 on the list by lines has a column `printed_here`, which must hold what the page has, numbers and names ("none" where the route follows a model, since the lines there are ours), and nothing is taken from its prose (Codex, review of ∗33, 6.1). The list by lines of ∗24 leaves out a printed *Transp*, *Exp* or *Imp* at five numbers (`NAMES_NOT_LISTED`); these are propositional steps, and no class turns on them.
   From ∗30 on an audit must also have `citations_as_printed`, which must be what the index has, numbers and names, with PM's own later corrections undone. Until ∗31 it was compared with the other two columns of the audit only. The stronger comparison found that the column of ∗30 leaves out a printed *Comm*, *Imp* and *Ass* at ∗30·341 ·36 ·37 ; the audit has added them since, so `NAMES_NOT_IN_FULL` is empty.
   `citation-crosscheck.csv` is the older comparison, with the hand-made tables of ∗10 to ∗22.
 - Every audit must have the inherited fields that its kind of proof calls for (`check_columns`). Until 29 December 2026 a field was compared only if it was there; Codex found it, and that the notice of p. 223 was entered as p. 222. No figure changed.

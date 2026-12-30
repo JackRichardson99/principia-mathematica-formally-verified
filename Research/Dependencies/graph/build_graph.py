@@ -27,7 +27,7 @@ from inherited import EVIDENCE, OTHER_GROUND, REVIEWED_291, REVIEWED_ENDINGS, ev
 from sensitivity import tables as sensitivity
 
 HERE = Path(__file__).resolve().parent
-SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32, 33, 34, 35, 36]
+SECTIONS = [1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 20, 21, 22, 23, 24, 25, 30, 31, 32, 33, 34, 35, 36, 37]
 
 # Derivability predicates. (full name, class, what it is)
 #   base   the propositional calculus of ∗1        recon  a reconstruction of PM's calculus
@@ -698,11 +698,11 @@ def older_readings(root):
 AUDIT = "handover/audit-186/ROUTE-CLASSES.csv"
 REST22 = "handover/cc-142-rest/STAR-22-REST-ROUTES.csv"
 # Under the approved standard (CC-126, version 2): directories with ROUTE-CLASSES.csv, TACIT-STEPS.csv, T4-STEPS.csv.
-AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36"]
+AUDITED = ["handover/fidelity-standard", "handover/cc-142-audit", "handover/cc-167", "handover/star24", "handover/star25", "handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36", "handover/star37"]
 STAR23 = "handover/cc-167"
 STAR24 = "handover/star24"
 STAR25 = "handover/star25"
-OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36"]
+OWN_PROOFS = ["handover/star30", "handover/star31", "handover/star32", "handover/star33", "handover/star34", "handover/star35", "handover/star36", "handover/star37"]
 # Where PM print no reference at all: the page that sends the reader to another number, and its words.
 ANALOGY = {"23": ("226", "precisely analogous", "22"), "25": ("241", "precisely as in", "24")}
 CLASS_TABLES = ["handover/cc-126/ROUTE-CLASSES.csv", AUDIT, "handover/cc-142/STAR-22-ROUTES.csv", REST22] + [d + "/ROUTE-CLASSES.csv" for d in AUDITED]
@@ -791,11 +791,39 @@ def inheritance(rows, local, more=()):
     return out
 
 
+# PM's citation of ∗32·12 and ∗32·121 in running text, for the hypothesis E!! of ∗37·6 ff. at the propositions that follow and print neither: "It will be observed that the hypothesis
+# E!! R⃗“β or E!! R⃖“β is always verified, in virtue of ∗32·12·121. Hence the following applications of ∗37·6 ff.:" (p. 308, before ∗37·7). The coordinator's provisional reading (standard §4.9).
+# The index has the sentence as the end of ∗37·69. Which of the two each needs is the audit's (`P308-CITATIONS.csv`), and is compared with it. ·7 ·701 ·704 ·705 ·79 ·791 print theirs.
+IN_THE_TEXT = ({"32.12": ["37.702", "37.706", "37.708", "37.71", "37.712"], "32.121": ["37.703", "37.707", "37.709", "37.711", "37.713"]}, "308")
+BY_TEXT = "running text, before the entry"
+REVIEWED_TEXT = {}                # number -> ("accepted" or "refused", where), when Codex has reviewed the reading
+
+
+def text_citations(root, judged, d="handover/star37"):
+    """[number, reference, local class, class without the text, whether the class rests on it, verdict] for each citation of `IN_THE_TEXT`; the audit's own table must agree."""
+    said = {num(r["number"]): r for r in table(root, d + "/P308-CITATIONS.csv")}
+    mine = {n: c for c, ns in IN_THE_TEXT[0].items() for n in ns}
+    if said.keys() != mine.keys():
+        sys.exit(f"{d}/P308-CITATIONS.csv and IN_THE_TEXT have different routes: {sorted(said.keys() ^ mine.keys())}")
+    rows = []
+    for n in sorted(mine, key=order):
+        r, local = said[n], judged[n]["local"]
+        rests = local != r["class_without_it"]
+        verdict, where = REVIEWED_TEXT.get(n, ("", ""))
+        if num(cited_numbers(r["what_the_sentence_gives"])[0]) != mine[n] or r["class_with_the_sentence"] != local or (r["class_rests_on_it"] == "yes") != rests:
+            sys.exit(f"{star(n)}: P308-CITATIONS.csv has another reference or class than the graph")
+        if verdict not in ("", "accepted", "refused") or verdict == "refused" and rests:
+            sys.exit(f"{star(n)}: its class rests on the text of p. {IN_THE_TEXT[1]}, and that was {verdict or 'not judged'}")
+        rows.append([star(n), IN_THE_TEXT[1], star(mine[n]), local, r["class_without_it"], "yes" if rests else "no", f"{verdict}: {where}" if verdict else "not reviewed yet"])
+    return rows
+
+
 def as_printed(rows):
     """The citations of the transcription with its known slips put right from the page, and without a number that PM themselves replaced."""
     page = {r["entry"]: r["page"] for r in rows}
     return [r for r in rows if (r["entry"], r["citation"]) not in SLIPS | SUPERSEDED] + \
-        [dict(entry=n, page=page[n], citation=c, family="", place="demonstration") for n, c in ON_THE_PAGE if n in page]
+        [dict(entry=n, page=page[n], citation=c, family="", place="demonstration") for n, c in ON_THE_PAGE if n in page] + \
+        [dict(entry=n, page=IN_THE_TEXT[1], citation=c, family="", place=BY_TEXT) for c, ns in IN_THE_TEXT[0].items() for n in ns if n in page]
 
 
 # The four readings of "inherited" that the audits have, and a fifth that only the graph has. They are kept apart by name.
@@ -990,7 +1018,7 @@ def cited_by(rows):
     """Second demonstrations are left out: in ∗10 they belong to the alternative method. So are names such as *Syll*."""
     g = defaultdict(set)
     for r in rows:
-        if r["place"] in ("demonstration", "definition") and "." in r["citation"]:
+        if r["place"] in ("demonstration", "definition", BY_TEXT) and "." in r["citation"]:
             g[r["entry"]].add(r["citation"])
     return g
 
@@ -1275,7 +1303,7 @@ def build(root, raw):
     for e in edges:
         if e[0] == "reading" and e[2].startswith("∗") and not e[6].startswith(("left out", "in Lean only", "conjectured")):
             read[num(e[1])].add(num(e[2]))
-    figures = inherited_page(judged, follow, omitted, read, order, star, rows, inherits, {num(r[1]) for r in notice_routes(edges, judged) if r[5] == "not reviewed yet"})
+    figures = inherited_page(judged, follow, omitted, read, order, star, rows, inherits, {num(r[1]) for r in notice_routes(edges, judged) if r[5] == "not reviewed yet"} | {num(r[0]) for r in text_citations(root, judged) if r[5:] == ["yes", "not reviewed yet"]})
     owned, uses = defaultdict(list), defaultdict(set)      # the Lean proofs of each number, and what each uses
     for x in decls:
         if x[4] == "theorem":
@@ -1293,7 +1321,7 @@ def build(root, raw):
                  " ".join(star(m) for m in sorted(kin[n][1], key=order)) if kin[n][0] not in ("none", "EXACT") else "",
                  " ".join(star(m) for m in prop(kin[n][2]) if order(m)[0] >= 14), sum(order(m)[0] < 14 for m in prop(kin[n][2]))]
                 for n, c in sorted(judged.items(), key=lambda x: order(x[0]))]
-    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for, text_refs, notice_routes(edges, judged)
+    return L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for, text_refs, notice_routes(edges, judged), text_citations(root, judged)
 
 
 # ---------------------------------------------------------------- checks
@@ -1361,6 +1389,8 @@ KNOWN_DIFFERENCES = {
                                              ("61", "6"), ("62", "6"), ("182", "181"), ("21", "2"), ("251", "25"), ("252", "25"), ("261", "26"), ("264", "263"), ("271", "27"), ("41", "4"))},
     **{f"34.{a}": (f"34.{b}", "") for a, b in (("203", "202"), ("24", "23"), ("26", "25"), ("28", "27"), ("703", "702"))},      # "similar proof" and "proof as in"
     **{f"35.{a}": (f"35.{b}", "") for a, b in (("452", "451"), ("453", "451"), ("454", "451"), ("461", "46"), ("462", "46"), ("481", "48"), ("672", "671"), ("86", "85"), ("882", "881"))},
+    # ∗37: "Similar proof" with no number. That the model is the demonstration next before is the audit's reading of the page
+    **{f"37.{a}": (f"37.{b}", "") for a, b in (("201", "2"), ("211", "21"), ("221", "22"), ("301", "3"), ("311", "31"), ("401", "4"), ("502", "501"), ("52", "51"))},
     **{f"32.3{i}": ("32.3", "") for i in range(1, 6)}}  # the note below them, as PM corrected it: see IN_A_NOTE
 
 # Names that PM print and the list by lines of ∗24 (#218) leaves out. They are propositional and stand there under T1. No class turns on them.
@@ -1378,6 +1408,7 @@ IN_A_NOTE = {f"32.3{i}": {"32.2"} for i in range(1, 6)}
 REMARKS = {
     ("14.112", "14.03"): "p. 184, transcription: \"we assume the convention explained on p. 182, after the statement of ∗14·03\"; the model is ∗14·111, which is cited",
     ("34.26", "34.21"): "p. 271, page image: \"The above two forms of the distributive law, and the associative law (∗34·21), are the only ones\"; the model is ∗34·25",
+    **{("37.52", k): "p. 305, after the proof, on the use of (∗37·05) up to ∗37·7; the model is ∗37·51" for k in ("37.05", "37.7")},
 }
 
 
@@ -1486,7 +1517,7 @@ def audited_citations(root, rows, dirs=None):
                 named = lambda text: {w for w in names if re.search(rf"\b{w}\b", text)}
                 said = {k for x in here[n] for k in {num(k) for k in cited_numbers(x)} | named(x)} - {n}
                 # "Proof as in ∗33·3" is printed at the route and at no line of it: the lines are ours. The model is compared above, in `citations_as_printed`
-                page = set() if r.get("basis") == "as in" else {CORRECTED.get((n, c), c) for c in index[n]} - {n}
+                page = set() if r.get("basis") == "as in" else {CORRECTED.get((n, c), c) for c in index[n]} - {n} - {c for c, ns in IN_THE_TEXT[0].items() if n in ns}
                 if said != page or any(x.strip() == "" for x in here[n]):
                     out.append((n, d + "/CONCORDANCE.csv, printed_here", said - page, page - said))
             elif lines[n].strip():
@@ -1498,7 +1529,7 @@ def audited_citations(root, rows, dirs=None):
     return out
 
 
-def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, fidelity, text_refs, noticed):
+def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, fidelity, text_refs, noticed, in_text):
     """GRAPH.md. Every figure is counted from the tables."""
     secs = [str(x) for x in SECTIONS if any(r[1] == str(x) for r in nodes)]
     sec = lambda n: n[1:].split("·")[0]
@@ -1520,7 +1551,7 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
     none = [r[0] for r in nodes if r[2] == "proposition" and r[0] not in proved]
     out += ["", "Propositions without a Lean proof of their own: " + (", ".join(none) or "none") + ".",
             "", "## What becomes of the printed citations", "",
-            "One count for each citation of an entry through ∗36, by place in the text. \"Demonstration\" takes in second",
+            "One count for each citation of an entry through ∗37, by place in the text. \"Demonstration\" takes in second",
             "demonstrations and definitions cited in a proof; \"comment\" is the running text, which is often no proof.", "",
             row(["Status", "Demonstration", "Comment"]), "|---|---|---|"]
     c = Counter((r[3], r[2] == "prose") for r in status)
@@ -1641,6 +1672,10 @@ def summary(root, nodes, decls, edges, status, checked, cross, strong, reached, 
         use = [r for r in noticed if r[0] == p]
         rest = [r[1] for r in use if r[4] == "yes"]
         out.append(row([p, " ".join(r[1] for r in use) or "none", " ".join(rest) or "none", " ".join(r[1] for r in use if r[5] == "not reviewed yet") or "none" if i in REVIEWED else "–"]))
+    out += ["", "## Citations in PM's running text, before the entry", "",
+            f"P. {IN_THE_TEXT[1]}, before ∗37·7, cites ∗32·12 and ∗32·121 for the propositions that follow. They are followed as printed citations at the routes that need one and print neither. This is the coordinator's provisional reading (standard §4.9); `text-citations.csv`.", "",
+            row(["Route", "Reference", "Class", "Without the text", "Class rests on it", "Codex"]), "|---" * 6 + "|"]
+    out += [row([r[0], *r[2:]]) for r in in_text]
     kinds = Counter(r[4].split(",")[0] for r in text_refs)
     out += ["", "## Numbers in running text at audited routes", "",
             "What each is taken for (`prose-references.csv`). Where the text could name the model of a proof, a number that is not classified stops the build.", ""]
@@ -1667,7 +1702,7 @@ def main():
     p.add_argument("--out", type=Path, default=HERE)
     p.add_argument("--check", action="store_true")
     a = p.parse_args()
-    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for, text_refs, noticed = build(a.root, a.raw)
+    L, E, ax, nodes, decls, edges, status, unknown, strong, reached, fidelity, impact, turns, figures, kept, asked_for, text_refs, noticed, in_text = build(a.root, a.raw)
     checked = check_axioms(a.root, L, ax)
     files = {
         "nodes.csv": text(["number", "section", "kind", "page", "route_older_wording", "class_cc126", "lean_results", "printed_route_results", "calculi", "calculus_classes"], nodes),
@@ -1690,7 +1725,8 @@ def main():
     files["audit-steps.csv"] = text(["number", "rests_on", "rule", "whose_step", "lean_lemma", "times"], asked_for)
     files["prose-references.csv"] = text(["number", "page", "reference", "basis", "taken_for"], text_refs)
     files["notice-routes.csv"] = text(["notice_page", "number", "left_out", "local_class", "class_rests_on_it", "reviewed_by_codex", "another_ground"], noticed)
-    files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached, fidelity, text_refs, noticed)
+    files["text-citations.csv"] = text(["number", "page", "reference", "local_class", "class_without_the_text", "class_rests_on_it", "reviewed_by_codex"], in_text)
+    files["GRAPH.md"] = summary(a.root, nodes, decls, sorted(set(edges)), status, checked, cross_check(a.root), strong, reached, fidelity, text_refs, noticed, in_text)
     print(f"{checked} axiom reports recomputed, all as recorded")
     print("calculi outside the classification (metatheory only):", " ".join(unknown))
     print("nodes", len(nodes), "| declarations", len(decls), "| edges", dict(Counter(e[0] for e in set(edges))))

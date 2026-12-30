@@ -12,6 +12,8 @@ notice_page,number,left_out,local_class,class_rests_on_it,reviewed_by_codex,anot
 257,∗33·47,∗20·57,PARTIAL,no,,
 257,∗33·48,∗20·57,PARTIAL,no,,
 257,∗34·83,∗20·57,PARTIAL,no,,
+257,∗37·43,∗20·57,PARTIAL,no,,
+257,∗37·431,∗20·57,PARTIAL,no,,
 272,∗35·11,∗11·11 ∗21·43,EXACT,yes,"accepted: Codex, review of ∗35, 3; provisional decision of the project's coordinator",
 272,∗35·12,∗11·11 ∗21·43,EXACT,yes,"accepted: Codex, review of ∗35, 3; provisional decision of the project's coordinator",
 272,∗35·13,∗11·11 ∗21·43,EXACT,yes,"accepted: Codex, review of ∗35, 3; provisional decision of the project's coordinator",
@@ -29,6 +31,8 @@ notice_page,number,left_out,local_class,class_rests_on_it,reviewed_by_codex,anot
 272,∗35·822,∗11·11 ∗21·43,EXACT,yes,"accepted: Codex, review of ∗35, 3; provisional decision of the project's coordinator",
 272,∗35·831,∗11·11 ∗21·43,EXACT,yes,"accepted: Codex, review of ∗35, 3; provisional decision of the project's coordinator",
 272,∗35·834,∗11·11 ∗21·43,PARTIAL,no,,
+272,∗37·8,∗11·11 ∗21·43,EXACT,yes,not reviewed yet,
+272,∗37·81,∗11·11 ∗21·43,EXACT-ANALOGUE,yes,not reviewed yet,
 291,∗36·2,∗36·11,EXACT,no,"accepted: Codex, review of ∗36, 3; provisional decision of the project's coordinator","T2: ∗36·01, a definition, puts what ∗35 asserts into the signs of ∗36 (Codex, review of ∗36, 4; standard §5.2)"
 291,∗36·203,∗36·11,EXACT,no,"accepted: Codex, review of ∗36, 3; provisional decision of the project's coordinator","T2: ∗36·01, a definition, puts what ∗35 asserts into the signs of ∗36 (Codex, review of ∗36, 4; standard §5.2)"
 291,∗36·21,∗36·11,PARTIAL,no,"accepted: Codex, review of ∗36, 3; provisional decision of the project's coordinator","T2: ∗36·01, a definition, puts what ∗35 asserts into the signs of ∗36 (Codex, review of ∗36, 4; standard §5.2)"
