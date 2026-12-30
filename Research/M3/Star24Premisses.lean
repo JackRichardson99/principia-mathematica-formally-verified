@@ -1,7 +1,7 @@
 import Research.M3.Star24
 import Research.M3.Star23Premisses
 /-
-Assignment "∗24" · What ∗24 rests on. Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Assignment "∗24" · What ∗24 rests on. Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
   §1  `Cal`, the premisses of `Star24`, from ∗12·1 (`cal_1`, `cal_2`) or from strict comprehension without it (`cal_1_strict`, `cal_2_strict`)
   §2  a structure in which the propositions are read; what holds in every one is derivable (`by_read`)
@@ -282,7 +282,7 @@ instance : PrA (A1 .ind) := prA1 trivial
 def klsAt (G : RCtx) {y n : Nat} (hy : G y = some (one .ind n)) : Kls G (A1 .ind) := ⟨lettN (A1 .ind) y, ⟨_, .ap (.var hy) (.idx rfl)⟩⟩
 /-- **And they fail without it.** w is x̂(y!x), for a function name y of order 2 or more, of individuals. Whatever the comprehension,
     and with no reducibility for functions with arguments, none of the 23 is derivable with w for the letter in question
-    (V, Λ or any class for the others). The order is that of the theorems `need_24_…` above. -/
+    (for the others mostly V, Λ, w or any class; but γ is α ∪ w in ∗24·47 at β, and V − w in ∗24·492). The order is that of the theorems `need_24_…` above. -/
 theorem star24_not_free (hG : WFC G) (rich : Rich G) {c : CompMode} {r : RedMode} {ks : List Nat} (l : ∀ i ∈ ks, i ≤ 0) {y n : Nat} (hy : G y = some (one .ind n)) (hn : 2 ≤ n) :
     let w : Kls G (A1 .ind) := klsAt G hy
     let V : Kls G (A1 .ind) := 𝐕

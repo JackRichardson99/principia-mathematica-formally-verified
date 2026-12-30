@@ -9,12 +9,17 @@ number,step_of_the_model,before,after,rules,pm_rule_two_variables,lean_lemma,whe
 ∗23·392,Prop,"(1), for any x, y","(1) with ≡ₓ,ᵧ",T3-01,∗11·11,under1,"the instance of p22_392 at (a, b)",PM
 ∗23·43,Prop,"xRy . xSy .⊃ₓ,ᵧ. xRy","x(R ∩̇ S)y .⊃ₓ,ᵧ. xRy",T3-07,∗11·11·33,n10_413,"the instance of p22_43 at (a, b)",PM
 ∗23·45,Prop,x(S ∩̇ T)y .≡. xSy . xTy,the same turned round,T3-10,∗11·33 with ∗4·21,sm_symm,"the instance of p22_45 at (a, b)","ours: x, y are free in PM and bound in Lean"
+∗23·45,Prop,"xRy .⊃. xSy . xTy :≡ₓ,ᵧ: xRy .⊃. x(S ∩̇ T)y","the same with (x, y) before each side of ≡",T3-07,∗11·11·33,n10_413,"the instance of p22_45 at (a, b)",PM
+∗23·45,Prop,xRy .≡. xRy [∗4·2],"xRy .≡ₓ,ᵧ. xRy, the first hypothesis of ∗10·413 for (x, y)",T3-01,∗11·11,sm_refl,"the instance of p22_45 at (a, b)",PM
 ∗23·5,(1),x(R ∩̇ R)y .≡. xRy . xRy,x(R ∩̇ R)y .≡. xRy,T3-06,∗11·11·32,under1,"the instance of p22_5a p22_5 at (a, b)","ours: x, y are free in PM and bound in Lean"
 ∗23·51,Prop,"∗23·33 twice, for any x, y",x(R ∩̇ S)y .≡. x(S ∩̇ R)y,T3-06,∗11·11·32,under2,"the instance of p22_51 at (a, b)","ours: x, y are free in PM and bound in Lean"
 ∗23·52,Prop,"∗23·33 four times, for any x, y",x((R ∩̇ S) ∩̇ T)y .≡. x(R ∩̇ (S ∩̇ T))y,T3-06,∗11·11·32,under2,"the instance of p22_52 at (a, b)","ours: x, y are free in PM and bound in Lean"
 ∗23·551,Prop,"xRy .∨. xTy :≡ₓ,ᵧ: xSy .∨. xTy [∗10·411]","x(R ⊍ T)y .≡ₓ,ᵧ. x(S ⊍ T)y",T3-06,∗11·11·32,lines_imp,"the instance of p22_551 at (a, b)",PM
+∗23·551,Prop,xTy .≡. xTy [∗4·2],"xTy .≡ₓ,ᵧ. xTy, the second hypothesis of ∗10·411 for (x, y)",T3-01,∗11·11,sm_refl,"the instance of p22_551 at (a, b)",PM
 ∗23·58,Prop,"xRy .⊃. x(R ⊍ S)y, for any x, y","xRy .⊃ₓ,ᵧ. x(R ⊍ S)y, which is R ⋐ R ⊍ S",T3-01,∗11·11,lines,"the instance of p22_58 at (a, b)",PM
 ∗23·59,Prop,x(R ⊍ S)y .≡: xRy .∨. xSy,the same turned round,T3-10,∗11·33 with ∗4·21,sm_symm,"the instance of p22_59 at (a, b)","ours: x, y are free in PM and bound in Lean"
+∗23·59,Prop,"xRy .∨. xSy : ⊃. xTy :≡ₓ,ᵧ: x(R ⊍ S)y .⊃. xTy","the same with (x, y) before each side of ≡",T3-07,∗11·11·33,n10_413,"the instance of p22_59 at (a, b)",PM
+∗23·59,Prop,xTy .≡. xTy [∗4·2],"xTy .≡ₓ,ᵧ. xTy, the second hypothesis of ∗10·413 for (x, y)",T3-01,∗11·11,sm_refl,"the instance of p22_59 at (a, b)",PM
 ∗23·62,2,"(1), for any x, y: xRy .⊃. xSy :≡: x(R ⊍ S)y .≡. xSy","the same for all x, which is the hypothesis of ∗10·271",T3-01,∗11·11,lines,"the instance of p22_62 at (a, b)",PM
 ∗23·621,2,"(1), for any x, y","the same for all x, as in ∗23·62",T3-01,∗11·11,lines,"the instance of p22_621 at (a, b)",PM
 ∗23·632,Prop,R ∩̇ S = R,R = R ∩̇ S,T3-10,∗11·33 with ∗4·21,eq_turn sm_symm,"the instance of p22_632 at (a, b)",PM

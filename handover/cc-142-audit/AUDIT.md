@@ -1,10 +1,10 @@
 # The routes of ∗22 under the approved standard
 
-26 December 2026 · Claude (AI-assisted) · provisional, pending review.
+26 December 2026 · Claude (AI-assisted) · provisional. Codex has reviewed a part of these records since, on 29 December.
 **Nothing here has been independently verified.** Jack approved the six classes of CC-126 with amendments on
 26 December 2026, after Codex's review. The amended wording is version 2.1,
-`handover/fidelity-standard/STANDARD.md` on branch "claude/route-standard-v2" (draft PR #202, commit `077a3ee`), and has not itself
-been reviewed. This page applies it to all 72 propositions of ∗22, one by one. PRs #195 and #198 are left as they
+`handover/fidelity-standard/STANDARD.md` on branch "claude/route-standard-v2" (draft PR #202, commit `077a3ee`), and had not itself
+been reviewed when this was written. It is version 2.3 now, and Codex has reviewed it. This page applies it to all 72 propositions of ∗22, one by one. PRs #195 and #198 are left as they
 were, and their tables keep their meaning.
 
 ## 1. Result
@@ -37,7 +37,7 @@ without "inherits PARTIAL".
 | File | Contents |
 |---|---|
 | `ROUTE-CLASSES.csv` | all of ∗22 in one table, with the columns of the standard and four more (§5) |
-| `TACIT-STEPS.csv` | the 25 uncited quantifier steps, each with the print before and after, the rule and the Lean lemma |
+| `TACIT-STEPS.csv` | the 30 uncited quantifier steps (25 until 29 December 2026, see §3), each with the print before and after, the rule and the Lean lemma |
 | `T4-STEPS.csv` | every reference that PM say they leave out, in 29 routes: what it does, the Lean lemma, PM's authority, page and scope |
 | `CONCORDANCE.csv` | each printed line beside the Lean statement of it; one row where there is only a bracket |
 | `Star22Audit.lean` | the identities by which a citation is discharged by definition |
@@ -54,6 +54,12 @@ since a real variable x of PM is bound in Lean, and PM's own step is only a deta
 4. *No further premiss.* The lemmas have none. In the six routes that turn an equation round, only `sm_symm` is the T3 step;
    the passage between = and ≡ₓ before and after it is ∗20·43, which is a matter for T4.1.
 5. *Named.* In the table.
+
+**Added on 29 December 2026.** ∗10·413 ends in "φx ⊃ ψx .≡ₓ. χx ⊃ θx" (p. 154), and the last lines of ∗22·45 and ∗22·59 have "≡" between the closed expressions. The step between is ∗10·271, by T3-07. `n10_413` makes it together with ∗10·413, and the table did not say so. It has now two rows more, both PM's.
+The conditions are met as for ∗22·43, and no class changes. The figures 25 and 14 in this section are from before, and are now 27 and 16.
+
+**And after Codex's review of the same day:** `p22_45`, `p22_551` and `p22_59` use `sm_refl` for the side that does not change. That is ∗4·2 and then ∗10·11, so T3-01, and it was not in the table. ∗10·413 and ∗10·411 have "≡ₓ" in both hypotheses, so the step is one that the printed reference asks for.
+Three rows are added; no class changes. The figures are now 30 and 19. The only other route of ∗22 with `sm_refl` is ∗22·43, where it is part of the T3-07 step already in the table, ∗10·11·271.
 
 `lines`, `lines_imp` and `n10_413` are not named in the list. They are made of `necN`, `kN` and `under2`, which are.
 From ∗22·63 on, steps with ∗10 are under PM's own notice (p. 223) and so under T4. They are named in the column
@@ -109,7 +115,7 @@ about identity elsewhere in PM. None of the four is used in the eight routes.
 - **"premisses_on_route"** and **"premisses_enough"** are carried over from #195 and #198.
 
 The classes of ∗14, ∗20 and ∗21 are those of `handover/fidelity-standard/ROUTE-CLASSES.csv` in PR #202. Numbers before ∗14 have no class and
-are not listed as unaudited; nor are definitions. ∗20·6, which ∗22·95 cites, is unaudited. The four routes "as in" another name their model
+are not listed as unaudited; nor are definitions. ∗20·6, which ∗22·95 cites, was unaudited then. It is EXACT since 27 December (PR #213) and rests on no PARTIAL route, so the entry of ∗22·95 no longer names it, and its inherited class stays PARTIAL. The four routes "as in" another name their model
 in "printed_citations", so that the citations of the model are followed too. The inherited classes were computed a second time by the code of
 "scripts/check_fidelity_tables.py" of that PR, over the 199 routes of the four numbers together, with the same result. That check is not
 in the workflow here, since the other table is not in this stack.
@@ -124,5 +130,5 @@ and the check of hashes in the workflow cover this directory too; no check was r
 
 1. Are the derivations of §4 within T4.1?
 2. Which of the two inherited figures should be quoted (§1)?
-3. The 14 steps that are PM's in `TACIT-STEPS.csv`, first ∗22·551 and ∗22·62.
+3. The 19 steps that are PM's in `TACIT-STEPS.csv`, first ∗22·551 and ∗22·62. The other 11 are ours. (14 and 11 until 29 December 2026: §3.)
 4. A second reader for ∗22·84 and ·85 (p. 224).

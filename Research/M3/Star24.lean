@@ -1,7 +1,7 @@
 import Research.M3.Star24Kit
 /-
 Assignment "∗24" · The universal class, the null-class, and the existence of classes (pp. 229–240), in printed order.
-Experimental, AI-drafted, pending review by Codex. No existing file is changed.
+Experimental, AI-drafted, provisional. Codex's reviews of December 2026 read part of this round's records and Lean text, without running Lean; nothing here is independently verified.
 
 Each proposition is one theorem. Where PM print a Dem., its lines stand in the proof as `have`s, in PM's order: the type of `lₙ` is the
 printed line, and the comment after it is what PM cite for it. "≡" and "=" chains are given link by link. What Lean needs between two lines

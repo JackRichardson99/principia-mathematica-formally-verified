@@ -1,6 +1,6 @@
 # ∗24: pages, definitions, types and premisses
 
-27 December 2026 · Claude (AI-assisted) · provisional, pending review by Codex. Results are in `ROUTES.md`.
+27 December 2026 · Claude (AI-assisted) · provisional. Results are in `ROUTES.md`.
 
 ## 1. The pages
 
@@ -43,7 +43,7 @@ A class is given by a function that determines it (`Kls`), as in ∗20 and ∗22
 "Cal" has: the calculus closed under its rules, real variables enough of each type, ∗20·3, ∗13·101 through membership, ∗13·15, and ∗12·1 at α ∩ β, α ∪ β, −α, V, x̂(x ∈ α) and ẑ(∼φz) only.
 Where a route needs ∗12·1 at a letter, the theorem has "RdC" for that letter. ∗24·37 also has ∗13·16, which comes from strict comprehension (`p24_37_strict`) or from ∗12·1 (`p24_37_red`).
 
-`star24_not_free` is for x̂(y!x) with y of order 2 or more and x an individual, with any comprehension of this repository and no reducibility for functions with arguments. The other letters are then V, Λ, the same class, or any class.
+`star24_not_free` is for x̂(y!x) with y of order 2 or more and x an individual, with any comprehension of this repository and no reducibility for functions with arguments. What stands for the other letters is in the 27 parts of its statement: mostly V, Λ, the same class or any class. In two it is a class made from others: at ∗24·47, tested at β, γ is α ∪ w, and at ∗24·492, γ is V − w. (Corrected on 29 December 2026; the two were not mentioned before. That 23 propositions fail is not affected.)
 
 ## 5. Not shown
 

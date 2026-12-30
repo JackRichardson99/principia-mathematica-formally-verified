@@ -549,3 +549,16 @@ All provisional, pending review by Codex; draft only, on `claude/project-thread-
 1 EXACT-ANALOGUE, 23 PARTIAL; of the 46, 41 inherit PARTIAL by the printed citations. 47 propositions follow from strict comprehension without
 reducibility; the other 23 need ∗12·1 at a letter. Two questions about the classes are open (`ROUTES.md` §5), and the table gives the class under each answer.
 `scripts/check_cc012.py` now covers 3053 declarations.
+
+## Decisions of 28 December on ∗23 and ∗24 (CC-172, 173, 178, 179)
+
+Jack relayed Codex's directions. ∗24 keeps all its classes (`handover/star24/ROUTES.md` §8). In ∗23 five routes that use a proposition of ∗10 with no counterpart in ∗11 (·351 ·45 ·551 ·59 ·73) go from EXACT-ANALOGUE to PARTIAL, so locally 56 EXACT-ANALOGUE,
+3 RECONSTRUCTED, 13 PARTIAL (`handover/cc-167/ROUTES.md` §8). Whether p. 161 authorizes them is a question for Jack or Codex. ∗23·84 and ·85 stay RECONSTRUCTED. The standard itself is amended in PR #222.
+Provisional. Written on `claude/star23-24-decisions-cc178` (PR #223), on top of PR #218. No Lean file changed that day.
+
+**29 December 2026.** Jack, relaying Codex: pp. 161 and 226 together authorize the two-variable forms that ∗11 does not state, on five conditions (T5, version 2.3 of the standard). The five routes (∗23·351 ·45 ·551 ·59 ·73) meet them and go back to EXACT-ANALOGUE, so ∗23 has 61, 3 and 8 again (`handover/cc-167/ROUTES.md` §9, `UNNUMBERED-ANALOGUES.csv`, `Research/M3/Analogues23.lean`).
+The check showed a step that we had not recorded, ∗10·271 after ∗10·413 in ∗22·45 ·59 and ∗23·45 ·59. It is allowed by T3-07 and changes no class. The paragraph above is superseded on the five routes.
+Provisional choices of the same day by the project's coordinator, at Jack's request, for Codex to check: ∗23·81 is author-corrected and EXACT-ANALOGUE; ∗23·84 ·85 stay RECONSTRUCTED. We found that ∗23·74 needs the converse of ∗23·45, which is printed with ⊃ only, and made it PARTIAL. **∗23 has now 61 EXACT-ANALOGUE, 2 RECONSTRUCTED, 9 PARTIAL** (`handover/cc-167/ROUTES.md` §10).
+
+**Codex's review, 29 December 2026.** Codex concurs in the five routes under T5, which Jack decided, and in the provisional choices just named, which the coordinator made under the authority that Jack delegated. Jack has not adopted those in his own words (`handover/cc-167/ROUTES.md` §12). Its corrections are made and change no class or count: what each route puts into the unnumbered form is now recorded (`handover/cc-167/ROUTES.md` §11); T3-01 is recorded at ∗22·45 ·551 ·59 and ∗23·45 ·551 ·59; 14 rows of `handover/star24/T4-STEPS.csv` name ∗20·43; ∗22·95 no longer calls ∗20·6 unaudited.
+Codex read records and Lean text, and did not open the printed pages or run Lean.
