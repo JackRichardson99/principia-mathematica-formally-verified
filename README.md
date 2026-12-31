@@ -22,6 +22,8 @@
 > **Volume I  ·  The theory of deduction**  
 > **All 189 Section A theorem entries verified in Lean 4 (100%).** The [ledger](ledger/ledger-m1.csv) maps 206 entries on pages 95–131 and records 561 dependency references (560 as filled from PM-MATS, and one more since the correction of ∗3·3; ten entries were corrected on 23 December 2026, see [the corrections](ledger/corrections/CORRECTIONS.csv)). The other 17 entries are definitions, primitive propositions and rules.
 
+**Volume I outlook.** The [release plan](ROADMAP.md#volume-i-schedule-and-release-criteria) estimates December 2027 to June 2028 from a January restart. The [evidence register](EVIDENCE.md) separates theorem counts, source comparisons and dependency checks. Independent review and ∗38 are the next priorities.
+
 ## Verification status of Section A
 
 The [comparator configuration](comparator.json) lists **191 theorem targets**: the 67 numbered theorems of ∗2, all 26 of ∗3 (including the derived rule ∗3·03), all 58 of ∗4, all 38 of ∗5, a detachment control and a separate proof of the printed variant of ∗2·06. It separately compares six definitions: ∗2·33, ∗3·01, ∗3·02, ∗4·01, ∗4·02 and ∗4·34. The [comparator run on the merge commit](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50578686073) passed at `18a14c9`; [GitHub Actions](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/workflows/comparator.yml) holds the run for each later revision. Historical review remains independent of machine verification.
