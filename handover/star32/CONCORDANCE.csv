@@ -1,0 +1,74 @@
+number,step,line,citation_as_printed_or_what_is_added,lean_theorem
+∗32·1,Prop,αR⃗y .≡. α = x̂(xRy),"∗21·3 . (∗32·01), for a relation of classes to terms (`g21_3`)",p32_1
+∗32·101,Prop,βR⃖x .≡. β = ŷ(xRy),∗21·3 . (∗32·02),p32_101
+∗32·11,l1,αR⃗y .≡_α. α = x̂(xRy),∗32·1,q1_all
+∗32·11,Prop,x̂(xRy) = R⃗ʻy,"∗30·3, for a description of a class (`g30_3`); uncited: the change of scope, by ∗12·1",p32_11
+∗32·111,"l1, Prop",as ∗32·11,∗32·101 . ∗30·3; uncited: the change of scope,p32_111
+∗32·12,Prop,E! R⃗ʻy,"∗32·11 . ∗14·21, for a description of a class (`g14_21`)",p32_12
+∗32·121,Prop,E! R⃖ʻx,∗32·111 . ∗14·21,p32_121
+∗32·13,Prop,R⃗ʻy = x̂(xRy),∗32·11 . ∗20·59 (`g20_59`),p32_13
+∗32·131,Prop,R⃖ʻx = ŷ(xRy),∗32·111 . ∗20·59,p32_131
+∗32·132,first ≡,αR⃗y .≡. α = R⃗ʻy,"∗32·1, and the second ≡",p32_132
+∗32·132,second ≡,α = R⃗ʻy .≡. α = x̂(xRy),"∗32·13 . ∗20·57 (`ref_put`); uncited: the turning of the identity, ∗20·59. The Lean proof takes the identity from ∗32·11",p32_132
+∗32·133,both ≡,as ∗32·132,∗32·101·131 . ∗20·57; uncited: ∗20·59,p32_133
+∗32·14,l1,"R⃗ = S⃗ .≡: αR⃗y .≡_{α,y}. αS⃗y",∗21·43,q14
+∗32·14,l2,"≡: α = x̂(xRy) .≡_{α,y}. α = x̂(xSy)",∗32·1,q14
+∗32·14,l3,≡: (y) : α = x̂(xRy) .≡_α. α = x̂(xSy),∗11·2,q14
+∗32·14,l4,≡: (y) : x̂(xRy) = x̂(xSy),∗20·25,q14
+∗32·14,l5,≡: (y) : (x) : xRy .≡. xSy,∗20·15,q14
+∗32·14,l6,"≡: (x,y) : xRy .≡. xSy",∗11·2,q14
+∗32·14,l7,≡: R = S,∗21·43,p32_14
+∗32·15,l1,"R⃖ = S⃖ .≡: βR⃖x .≡_{β,x}. βS⃖x",∗21·43 (Similar proof),q14
+∗32·15,l2,"≡: β = ŷ(xRy) .≡_{β,x}. β = ŷ(xSy)",∗32·101,q14
+∗32·15,l3,≡: (x) : β = ŷ(xRy) .≡_β. β = ŷ(xSy),∗11·2,q14
+∗32·15,l4,≡: (x) : ŷ(xRy) = ŷ(xSy),∗20·25,q14
+∗32·15,l5,≡: (x) : (y) : xRy .≡. xSy,∗20·15,q14
+∗32·15,l6,"≡: (x,y) : xRy .≡. xSy","nothing on paper; in Lean ∗11·2, twice, since xRy is taken as a function of y and x",q14
+∗32·15,l7,≡: R = S,∗21·43,p32_15
+∗32·16,Prop,R⃗ = S⃗ .≡. R⃖ = S⃖ .≡. R = S,∗32·14·15,p32_16
+∗32·18,l1,R⃗ʻy = x̂(xRy) .≡: x ∈ R⃗ʻy .≡ₓ. xRy,∗20·33; left out by the notice of p. 257: ∗20·57; uncited: ∗20·59 (`q13_all`),put_33
+∗32·18,Prop,x ∈ R⃗ʻy .≡. xRy,∗32·13,p32_18
+∗32·181,"l1, Prop",as ∗32·18,∗32·131 . ∗20·33; left out: ∗20·57; uncited: ∗20·59,p32_181
+∗32·182,Prop,x ∈ R⃗ʻy .≡. y ∈ R⃖ʻx,∗32·18·181,p32_182
+∗32·19,l1,Hp .⊃: x ∈ R⃗ʻy .⊃ₓ. x ∈ S⃗ʻy,∗32·18,q19
+∗32·19,l2,⊃: R⃗ʻy ⊂ S⃗ʻy (1),∗22·1,p32_19
+∗32·19,l3,Hp .⊃: y ∈ R⃖ʻx .⊃ᵧ. y ∈ S⃖ʻx,∗32·181,q19
+∗32·19,l4,⊃: R⃖ʻx ⊂ S⃖ʻx (2),∗22·1,p32_19
+∗32·19,Prop,R ⋐ S .⊃. R⃗ʻy ⊂ S⃗ʻy . R⃖ʻx ⊂ S⃖ʻx,(1) . (2),p32_19
+∗32·2,Prop,A sg R .≡. A = R⃗,"∗21·3 . (∗32·03), for a relation of relations (`g21_3b`); uncited: the scope of R (`sg_scope`), by ∗12·11",p32_2
+∗32·201,Prop,A gs R .≡. A = R⃖,∗21·3 . (∗32·04); uncited: the same,p32_201
+∗32·21,Prop,R⃗ = sgʻR,"∗32·2 . ∗30·3; uncited: a change of scope, by ∗12·11",p32_21
+∗32·211,Prop,R⃖ = gsʻR,∗32·201 . ∗30·3; uncited: the same,p32_211
+∗32·22,Prop,E! sgʻR,∗32·21 . ∗14·21,p32_22
+∗32·221,Prop,E! gsʻR,∗32·211 . ∗14·21,p32_221
+∗32·23,Prop,sgʻR = R⃗,∗32·21 . ∗21·2·57 (`putS_eq`),p32_23
+∗32·231,Prop,gsʻR = R⃖,∗32·211 . ∗21·2·57,p32_231
+∗32·24,l1,sgʻR̆ = α̂ŷ{α = x̂(xR̆y)},∗32·23 . (∗32·01),g23
+∗32·24,l2,α(sgʻR̆)y .≡. α = x̂(xR̆y),"∗21·33; uncited: ∗21·57, after turning l1 round (`g23_all`). In Lean the line is put together from ∗21·57 at ""α(sgʻR̆)y"" (`putK_all`) and ∗21·3 at α̂ŷ{α = x̂(xR̆y)} (`f21_3`), and ∗21·33 itself is not called",g24
+∗32·24,l3,≡. α = x̂(yRx),"∗31·11 . ∗20·15; uncited: ∗20·25. In Lean `sect_ext` carries xR̆y .≡ₓ. yRx into ""α = x̂(…)"" at once, without ∗20·15 or ∗20·25",g24
+∗32·24,l4,≡. αR⃖y,∗32·101 (printed: αR⃖x),g24
+∗32·24,l5,≡. α(gsʻR)y (1),∗32·211 (printed: α(gsʻR)x); uncited: ∗21·57,g24
+∗32·24,Prop,sgʻR̆ = gsʻR,(1) . ∗11·11 . ∗21·43; uncited: ∗21·57 (`putK_43`),p32_24
+∗32·241,l1 to Prop,as ∗32·24,Similar proof,p32_241
+∗32·25,Prop,A sg R .≡. A = sgʻR,"∗30·4, for a description of a relation (`g30_4`) . ∗32·22; uncited: the change of scope at A",p32_25
+∗32·251,Prop,A gs R .≡. A = gsʻR,∗30·4 . ∗32·221; uncited: the same,p32_251
+∗32·3,l1,{sgʻ(R ∩̇ S)}ʻy = x̂{x(R ∩̇ S)y},"∗32·23·13; uncited: ∗21·57 (`putK`), and the turning of ∗32·23",sgY_13
+∗32·3,l2,= x̂(xRy . xSy),∗23·33; uncited: ∗20·15,lines_3
+∗32·3,l3,= x̂(xRy) ∩ x̂(xSy),∗22·39,g3
+∗32·3,l4,= R⃗ʻy ∩ S⃗ʻy,"∗32·13, for R and for S; left out by the notice of p. 257: ∗20·57, once for each; uncited: ∗20·59. In Lean by `q18` twice, `sec_3` and ∗20·15",g3
+∗32·3,Prop,{sgʻ(R ∩̇ S)}ʻy = R⃗ʻy ∩ S⃗ʻy,"the four lines. ∗22·39 is turned round once and the equations are joined twice, by ∗20·43 (p. 221); what is had for x̂{x(R ∩̇ S)y} is said of {sgʻ(R ∩̇ S)}ʻy by ∗20·57 (p. 257), and for that l1 is turned round, by ∗20·59 (uncited)",p32_3
+∗32·31,l1 to Prop,"as ∗32·3, with ∗32·231·131 at l1, ∗32·131 at l4",the note after ∗32·35 (printed: ∗32·2; corrected by PM in 1912),p32_31
+∗32·32,l1 to Prop,"as ∗32·3, with ∗23·34 at l2, ∗22·391 at l3",the note after ∗32·35 (printed: ∗32·2; corrected by PM in 1912),p32_32
+∗32·33,l1 to Prop,"as ∗32·3, with the changes of both ·31 and ·32",the note after ∗32·35 (printed: ∗32·2; corrected by PM in 1912),p32_33
+∗32·34,l1 to Prop,"as ∗32·3, with ∗23·35 at l2, ∗22·392 at l3",the note after ∗32·35 (printed: ∗32·2; corrected by PM in 1912),p32_34
+∗32·35,l1 to Prop,"as ∗32·3, with the changes of both ·31 and ·34",the note after ∗32·35 (printed: ∗32·2; corrected by PM in 1912),p32_35
+∗32·4,Prop,"E! Rʻz .≡: ∃! R⃗ʻz : x, y ∈ R⃗ʻz .⊃ₓ,ᵧ. x = y","∗30·21 . ∗32·18, under the quantifiers (`ex_iff`, `uniq_iff`)",p32_4
+∗32·41,(1),xSy .≡ₓ. x = b :⊃: xRy .≡ₓ. xSy :≡: xRy .≡ₓ. x = b,∗4·86,g41
+∗32·41,(2),xSy .≡ₓ. x = b : xRy .≡ₓ. xSy :≡: xSy .≡ₓ. x = b : xRy .≡ₓ. x = b,(1) . ∗5·32,g41
+∗32·41,l3,(∃b) : xSy .≡ₓ. x = b : R⃗ʻy = S⃗ʻy :≡: (∃b) : xSy .≡ₓ. x = b : xRy .≡ₓ. x = b,(2) . ∗10·11·281 . ∗32·18·181; left out: ∗20·43 (p. 221); uncited: ∗20·57 with its identity (`ref_43`),g41
+∗32·41,l4,≡: (∃b) : xSy .≡ₓ. x = b : Rʻy = b,∗30·3 . ∗14·13,g41
+∗32·41,(3),≡: Rʻy = Sʻy,"∗14·101; uncited: ∗14·113, for the order of the two scopes",g41
+∗32·41,l6,E! Sʻy . R⃗ʻy = S⃗ʻy .≡. Rʻy = Sʻy,(3) . ∗30·2; uncited: ∗10·35,g41
+∗32·41,Prop,E! Sʻy .⊃: R⃗ʻy = S⃗ʻy .≡. Rʻy = Sʻy,l6,p32_41
+∗32·42,l1,R⃗ʻy = S⃗ʻy .≡: xRy .≡ₓ. xSy,∗32·18; left out: ∗20·43 (p. 221); uncited: ∗20·57 with its identity,ref_18
+∗32·42,Prop,R⃗ʻy = S⃗ʻy .⊃: E! Rʻy .≡. E! Sʻy,∗30·34,p32_42

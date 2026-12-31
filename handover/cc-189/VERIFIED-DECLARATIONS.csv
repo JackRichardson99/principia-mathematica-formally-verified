@@ -1,0 +1,47 @@
+declaration,file,axioms,assignment
+M2.SectionB.Hist.ca_flat,Research/M2/PracticeInTrace.lean,none,CC-189
+M2.SectionB.Hist.ca_fl,Research/M2/PracticeInTrace.lean,none,CC-189
+M2.SectionB.Hist.ca_apply,Research/M2/PracticeInTrace.lean,propext,CC-189
+M2.SectionB.Hist.ca_ungo,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.flat_of_dep,Research/M2/PracticeInTrace.lean,"propext, Quot.sound",CC-189
+M2.SectionB.Hist.ca_of,Research/M2/PracticeInTrace.lean,"propext, Quot.sound",CC-189
+M2.SectionB.Hist.at_wthB,Research/M2/PracticeInTrace.lean,none,CC-189
+M2.SectionB.Hist.ev_wth,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.hy_append,Research/M2/PracticeInTrace.lean,none,CC-189
+M2.SectionB.Hist.ch_body,Research/M2/PracticeInTrace.lean,none,CC-189
+M2.SectionB.Hist.wthB_uses,Research/M2/PracticeInTrace.lean,none,CC-189
+M2.SectionB.Hist.ch_eL,Research/M2/PracticeInTrace.lean,none,CC-189
+M2.SectionB.Hist.occ_below,Research/M2/PracticeInTrace.lean,none,CC-189
+M2.SectionB.Hist.occ_wthB,Research/M2/PracticeInTrace.lean,none,CC-189
+M2.SectionB.Hist.occ_eL,Research/M2/PracticeInTrace.lean,none,CC-189
+M2.SectionB.Hist.settle,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.grow2,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.Calm.steps,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.Calm.open,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.Calm.hyp,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.Calm.plain,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.Calm.wth,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.Calm.drink,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.absorb,Research/M2/PracticeInTrace.lean,"propext, Quot.sound",CC-189
+M2.SectionB.Hist.absorbs,Research/M2/PracticeInTrace.lean,"propext, Quot.sound",CC-189
+M2.SectionB.Hist.absorbs_ex,Research/M2/PracticeInTrace.lean,"propext, Quot.sound",CC-189
+M2.SectionB.Hist.hy_eL,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.trace_calm,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.trace_ca,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.prac_ca,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.prac_trace,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.trace_not_prac,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M2.SectionB.Hist.candidate_trace,Research/M2/PracticeInTrace.lean,"propext, Classical.choice, Quot.sound",CC-189
+M3.InM2.PValues.le_trans,Research/M3/FiniteValues.lean,none,CC-189
+M3.InM2.PValues.or_mono,Research/M3/FiniteValues.lean,none,CC-189
+M3.InM2.PValues.neg_anti,Research/M3/FiniteValues.lean,none,CC-189
+M3.InM2.PValues.ex_le,Research/M3/FiniteValues.lean,Quot.sound,CC-189
+M3.InM2.PValues.all_le,Research/M3/FiniteValues.lean,none,CC-189
+M3.InM2.PValues.le_all,Research/M3/FiniteValues.lean,none,CC-189
+M3.InM2.PValues.syl,Research/M3/FiniteValues.lean,none,CC-189
+M3.InM2.PValues.swap,Research/M3/FiniteValues.lean,none,CC-189
+M3.InM2.PValues.round,Research/M3/FiniteValues.lean,Quot.sound,CC-189
+M3.InM2.PValues.rounds,Research/M3/FiniteValues.lean,"propext, Classical.choice, Quot.sound",CC-189
+M3.InM2.PValues.contract_ex,Research/M3/FiniteValues.lean,"propext, Classical.choice, Quot.sound",CC-189
+M3.InM2.PValues.contract_all,Research/M3/FiniteValues.lean,none,CC-189
+M3.InM2.PValues.contract_finite,Research/M3/FiniteValues.lean,"propext, Classical.choice, Quot.sound",CC-189

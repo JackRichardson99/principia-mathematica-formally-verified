@@ -1,0 +1,228 @@
+pull_request,title,head,outcome,earlier_review
+10,M1: reconstruct ∗3·01–03 (logical-product pilot),0c25cf4f,left out: four wording changes on ∗3·03 (E-003) wait for an independent review,none by Codex; AI-assisted comparison only
+14,"M1-R · Restore printed proof steps in ∗3·24, ∗4·32, ∗5·31 and ∗5·75",8f683d4e,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+15,M2 · Test capture and type constraints before choosing an encoding,feb58de9,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+16,Record the Section A merge and correct the ∗2·15 and ∗2·67 proof summaries,53c31a09,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+17,M2 · Validate named contexts before translating to indices,028839d0,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+18,M2 · Test weakening and substitution inside quantified replacements,6f58b392,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+19,M1-R · Restore Fact and both lines of ∗3·47 on p. 119,871eae2b,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+20,M1-R · Restore Exportation and the numbered lines of ∗3·44,cbc96017,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+21,M1-R · Restore the five steps of ∗4·72 on p. 126,5bc9f542,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+22,M1-R · Recover the linked demonstrations of ∗4·78 and ∗4·79,9e2013a6,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+23,M1-R · Restore the middle exchange in ∗4·38 and ∗4·39,26c9c66c,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+24,M2 · Prove named composition after resolution and exhibit failure without freshness,539a5db9,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+25,M1-R · Resolve the Simp citation in ∗4·73 using pp. 103 and 127,e4595ce1,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+26,M1-R · Restore ∗5·18 and reconcile three Comp citations on page 130,f6af135a,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+27,M2 · Check typing throughout both substitution orders under shadowing,793a5b8d,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+28,M1-R · Recover the two numbered lines of ∗5·17 before ∗5·18,79ec3b73,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+29,M2 · Characterize exactly when sequential substitution composes,6c737f70,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+30,M2 · Transfer the exact composition criterion to names and test both exceptions,32c4516e,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+31,M2 · Resolve the coincident-target case for sequential substitution,1c19962e,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+32,M1-R · Restore both numbered lines and distribution in ∗5·15,30a141f7,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+33,M1-R · Restore the three numbered steps of ∗5·16,968591ea,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+34,M1-R · Reconcile Comp and the projections in ∗5·75,5347e7d4,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+35,M1-R · Derive ∗5·36 using Ass and ∗4·38,d14b52e6,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+36,M1-R · Recover ∗4·74 in ∗5·7 and both lines of ∗5·71,e6fbbcd1,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+37,M2 · Verify unequal repeated-predicate paths in one typing context,3504756e,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+38,M1-R · Recover the citation routes for ∗5·44 and ∗5·54,e66af5ed,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+39,M2 · Prove scope bounds and the bound-predicate regression,1a591dd6,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+40,M1-R · Use ∗4·73 and ∗4·87 in three p. 130 demonstrations,34632c10,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+41,M1-R · Reconcile Transp in ∗5·14 and restore ∗4·36 in ∗5·23,b837d5cd,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+42,M2 · Prove lexical typing agrees with resolution in both directions,ca684ac2,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+43,Compare the two readings of ∗2·52 with a 1925 scan and the step at ∗2·521,a53db6b7,"left out: contribution on ∗2·52, waits for a decision; no check has run",none by Codex; AI-assisted comparison only
+44,M2 · Reject duplicate free names before resolving binders,b7ce7837,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+45,∗4·32 · Test the literal ∗4·12 citation against line (1),3241e650,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+46,M2 · Preserve named typing and substitution across free declaration permutations,7b701cb6,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+47,∗4·78–79 · Check grouping and both limits of the class analogy,69535bbd,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+48,Section B · Preserve assertions under free signature extension with fixed hypotheses,492816a0,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+49,M2 · Test ∗9·14 and the converse in the note on ∗10·121,7502b45b,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+50,∗5·53 and ∗5·75 · Check both grouping conventions and isolate the first premise,4e2d1f1d,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+51,M2 · Distinguish one predicate from repeated notation across signatures,c47d064f,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+52,M2 · Test ∗9·15 with and without a required occurrence,30d36800,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+53,∗5·54–55 · Check the individual alternatives before comparing disjunctions,a638efa6,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+54,M2 · Recover a body from opening at a fresh name and test a collision,957fcd75,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+55,M2 · Test why the ∗9·15 experiment supplies an argument,f91b020a,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+56,M2 · Trace derived ∗9·2 separately from primitive ∗10·1,dc6a4c44,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+57,∗5·62–63 · Use the full printed equivalence and retain both double negations,ae3d88b2,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+58,M2 · Test the ∗9·05 boundary with a quantified right disjunct,3fa357a7,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+59,∗9·21 · Separate the two ∗9·08 steps at lines (6) and (7),036573db,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+60,∗9·21 · Distinguish selecting occurrences from closing every z,742b2026,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+61,∗5·71 · Check the scope of Hp and the exact absorption condition,f9c2a853,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+62,∗9·21 · Connect all lines and verify typing through the two ∗9·08 folds,27df6394,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+63,∗9·22 · Trace existential monotonicity and reject the ∗9·21 index order,62a74014,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+64,∗9·23–24 · Specialize both monotonicity traces to one predicate,5475851e,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+65,∗5·74 · Follow the printed chain before reversing the result,91cb0de2,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+66,Audit · Distinguish local let/have names from derived rule dependencies,841ff237,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+67,∗9·25 · Supply the compound ∗9·23 instance before folding ∗9·04,961d45a9,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+68,∗9·3 · Trace selective Taut through line (4),029ab6ec,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+69,∗5·44 · Recover both factors directly from ∗4·76,3aa5f1b7,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+70,∗9·3 · Separate the final universal fold from the ∗9·21 obligation,3de875c9,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+71,∗9·31 · Compare the first two lines under ∗9·06 and ∗9·07,cb56baa2,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+72,∗9·11 · Require both disjuncts to instantiate the same elementary body,7fef2cbb,"left out: adds nothing, newer versions of its files are here",none by Codex; AI-assisted comparison only
+73,∗9·31 · Trace through (3) and check the two final existential folds,c128f464,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+74,∗9·31 · Prove the separated matrix equivalence and isolate the outer fold,e31bdb9a,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+75,∗9·32–33 · Trace elementary Add under distinct quantifiers,b00ca650,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+76,∗9·32 · Supply the ∗9·25 instance for the printed proof,7eb11145,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+77,∗9·34–35 · Trace Add with different antecedent and consequent matrices,3a24126e,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+78,∗9·36–371 · Trace both directions of quantified permutation,009d98d8,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+79,∗9·4–421 · Check all six placements of quantified Assoc,900b5bef,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+80,∗9·5 · Test the Sum citation against ∗2·38 and the 1910 transcriptions,b392d46f,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+81,Section A · Check six definition equations and reject reassociation of ∗2·33,6410d4c1,merged: the reviewed work is built on it,none on its own; joined in #159
+82,Section A · Detect coordinated changes to the shared calculus,2a114b0c,merged: the reviewed work is built on it,none on its own; joined in #159
+83,"Section A · Correct ∗2·15, ∗3·3 and the two directions of ∗4·71",c7625b26,merged: the reviewed work is built on it,none on its own; joined in #159
+84,Section A · Reconcile ledger targets and require four specific Lean failures,2d703b80,merged: the reviewed work is built on it,none on its own; joined in #159
+85,M2 · Distinguish two well-typed captures of R y under nested binders,b72f0b98,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+86,∗2·36–43 · Reconstruct both permutation orders and distinguish the two contractions,b30afc13,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+87,M2 · Prove the two-capture criterion for arbitrary relations,56d2204f,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+88,∗2·45–521 · Distinguish the readings and refute the short inference,46591650,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+89,M2 · Evaluate the actual two-binder substitution and reject argument reversal,0cf8c060,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+90,M2 · Prove substitution commutes with evaluation through arbitrary binder depth,58585459,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+91,∗2·53–65 · Restore the two lines of ∗2·6 and both orders of Perm at ∗2·64,30c552fb,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+92,M2 · Prove recursive evaluator safety and expose masked predicate quantification,044778d7,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+93,∗2·68–74 · Restore line (1) and compare Assoc with lifted Perm,ab494284,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+94,∗2·75–83 · Compare two exchanges and isolate the effect of ∗2·33 grouping,fecc1277,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+95,M2 · Characterize named substitution safety under shadowing and empty domains,902b883f,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+96,∗2·85–86 · Check the missing premise in the application of ∗2·83,efb88a34,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+97,M2 · Classify unsafe replacements by type and lexical visibility,c9f94fc8,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+98,∗3·03 · Distinguish the self-citation from a repeated-argument transcription,9e34766f,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+99,M2 · Reject unsupported quantification before evaluating the body,77b81a66,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+100,∗3·22 and ∗3·26 · Put the printed line numbers after the cited inferences,c1963d66,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+101,M2 · Prove completeness and uniqueness of the first quantifier diagnostic,22af284b,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+102,∗3·22 · Reconcile the ledger’s ∗2·03 with the printed Transp step,5712cb3b,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+103,M2 · Determine when an unsupported replacement preempts the first diagnostic,401e45e1,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+104,∗3·33–34 · Check both orders of Syll and the shared ∗2·05 ledger edge,f4887bd1,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+105,M2 · Predict exact diagnostic paths without constructing the substituted term,03ad8276,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+106,∗3·37–43 · Restore printed lines and check Transp and Syll expansions,51ac1cb5,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+107,M2 · Verify simultaneous replacement and predict the first unsupported quantifier,109d89a0,merged: the reviewed work is built on it,none by Codex; AI-assisted comparison only
+108,Baseline · Reconcile 95 open pull requests with the Section A review and Principia,990b8feb,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+109,Section A · Check the three calculus copies against a proposed specification,35c8fbb2,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+110,∗3·1 and ∗3·11 · Require the unexpanded statement forms in both modules,8bd78c03,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+111,Reconcile · Classify the eight M1-R declarations for #84 and expose the ∗2·33 fixture conflict,4ff6736b,merged: the reviewed work is built on it,none on its own; joined in #159
+113,Section A · Carry over the review branch's substitution controls and metatheory statements,2cab0642,merged: the reviewed work is built on it,none on its own; joined in #159
+114,CL-005 · Require every fail_if_success negative test to fail by type mismatch,9c5ada91,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+115,CL-010 · Formal and PM-MATS dependency graphs of Section A from the elaborated terms,1fae55f4,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+116,CL-014 · Embed the Section A calculus into the M2 formula language and prove conservativity,d52d6f86,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+117,"CL-016 · Renaming identity, composition and lifting for M2 terms",ed8894fb,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+118,CL-017 · Interpret SectionB formulas and prove the assertion rules sound,5c86ce88,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+119,M2: alpha-equivalence on named syntax (CL-016),ef942263,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+120,Section B implementation ledger (CL-018),dd5181bc,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+121,Ramified types: preliminary specification (CL-021),45437860,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+122,M2: truth of the definitional expansions (CL-016/017),2af3917e,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+123,CL-006: move the ∗5·53 grouping example to a test file,b4b362c5,merged: the reviewed work is built on it,none on its own; joined in #159
+124,CL-025: existential import of the M2 expansions,06b085c9,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+125,Follow the printed routes of ∗2·38 and ∗4·2 (CL-027),80d4c728,merged: the reviewed work is built on it,none on its own; joined in #159
+126,Uniform existential import of d05–d08 (CL-034),2de9c64b,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+127,Regression controls for the quantified definitions (CL-033),e8825fd7,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+128,Name ∗9·501 on the existential case of ∗9·5 (CL-036),28697919,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+129,Trace ∗9·3 without its conditional premise (CL-038),ef33c987,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+130,"Trace ∗9·51, ∗9·511, ∗9·52 and ∗9·521 (CL-039)",a5325364,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+131,Soundness of the ∗9 proof trace (CL-040),80419d57,merged: the reviewed work is built on it,"holds results that rest on the soundness defect; found by Claude on 22 Dec, corrected by #143 to #145"
+133,Checked examples of the printed binding conventions (CL-035),2ac9f40f,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+134,Embed Section A in the ∗9 calculus (CL-041),e49b2ab9,merged: the reviewed work is built on it,"holds results that rest on the soundness defect; found by Claude on 22 Dec, corrected by #143 to #145"
+135,Where the ∗9·21 method of #129 breaks down (CL-053),c0c4d5f3,merged: the reviewed work is built on it,"holds results that rest on the soundness defect; found by Claude on 22 Dec, corrected by #143 to #145"
+136,Experimental: ∗9·03–∗9·06 for compound operands and ∗9·21 at the #135 bodies (CL-062 to CL-064),28e1b349,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+137,∗9·21 in the unchanged calculus for one universal and one existential body (CL-065),ce38d622,merged: the reviewed work is built on it,"holds results that rest on the soundness defect; found by Claude on 22 Dec, corrected by #143 to #145"
+138,"General quantifier extraction and general ∗9·21, experimental (CL-070, CL-071)",d883a134,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+139,"Restricted extension, universal before existential, experimental (CL-072)",67a027fa,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+140,"Generalized contraction, experimental (CL-073)",882f7928,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+141,"∗1 primitives at quantified formulas by a schema theorem, experimental (CL-074)",91beff7d,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+142,"Transport of Section A to quantified formulas, experimental (CL-075)",c1bcf2d7,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+143,"The soundness defect, its exact generality and a dependency audit (CL-078, CL-081, CL-082)",2c3447a5,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+144,"Supported sub-calculi: satisfiable soundness, certificates, recovered #135 results (CL-083 to CL-085)",03bf8dfe,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+145,Recover the #137 results in the supported sub-calculus (CL-085),7380a375,merged: the reviewed work is built on it,"Codex decided its fate on 23 Dec: keep #144's calculus, move #147's safeguards to #168, drop #160's bridge"
+146,"∗9·11 and existential contraction; Section A without ∗1·2 (CL-086, CL-087)",6c6f1d0e,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+147,Permanent semantic regression guards (CL-088),942f5dd3,merged: the reviewed work is built on it,"Codex decided its fate on 23 Dec: keep #144's calculus, move #147's safeguards to #168, drop #160's bridge"
+148,"Generalized ∗9·11: calculus, soundness, contraction and transport (CL-090 to CL-093)",8f08a4b3,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+149,"Route A feasibility and the strength of generalized ∗9·11 (CL-095, CL-096)",911aa588,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+150,"Section A and ∗1·2: 85 free, 65 need it, 38 open (CL-094)",58c33356,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+151,"Typed semantics and the ∗9·11 architecture decision (CL-101, CL-102)",d4e46832,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+152,GTrace versus XTrace: the drinker does not separate them (CL-103),8fc77346,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+153,Successive extension of ∗9·11 by level (CL-105),942dfd70,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+154,All 38 remaining Section A schemata settled (CL-104),2ef9fe45,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+155,∗9 completion audit of all 49 entries (CL-106),a9aa8986,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+156,∗10 prerequisites on the experimental calculi (CL-107),544f9061,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+157,Integration plan and tested dry run (CL-109),123d6a7c,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+158,"Integration baseline, register and retired implementations (CL-111, CL-112)",37fcddf4,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+159,"CL-114 · Reconcile the Section A review stacks, #125 and #123 proposition by proposition",dac15c1c,"merged: adopted as the canonical register (Codex and Jack, 23 Dec, Decision 8); its ledger rows give way to #180's",decisions by Codex on the round; no review of the proofs recorded
+160,CL-113 · Port #145 onto #144's supported calculus,76a046dc,merged: the reviewed work is built on it,"Codex decided its fate on 23 Dec: keep #144's calculus, move #147's safeguards to #168, drop #160's bridge"
+161,CL-116 · Self-contained classification of Section A without ∗1·2,fd1df37d,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+162,"CL-118 · Renaming in the ∗9 trace, and 25 entries generalized over names",2d91ef74,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+163,"CL-118 · Corollaries in XTrace, GTrace and the typed semantics (experimental)",7d98266c,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+164,"CL-120 · Typed semantics: model existence everywhere, guard coverage, and the gap review",be0507ab,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+165,"CL-119 · Existential contraction: two failed routes checked, question still open",afd26b84,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+166,"CL-122 · ∗10·24 and ∗10·25, isolated from the baseline",5f98364f,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+167,Handover through CL-125,6db49391,"left out: an older handover, superseded by #170 and the later logs. Its 22 files in `handover/cl-125` are not carried over and stay on the branch of #167",decisions by Codex on the round; no review of the proofs recorded
+168,CL-131: semantic regression safeguards on the quantified chain,4240f611,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+169,Research: generalization-sensitive renaming and coincident ∗9 names (CL-137 to CL-139),ebfc7e17,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+170,Handover through CL-145,46970ec3,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+173,Investigate the nine remaining dependency proposals (CL-147),a2fbc246,"left out: superseded, #179 has the same content",decisions by Codex on the round; no review of the proofs recorded
+174,"CL-147, CL-161 · Apply the eight approved dependency corrections",5deb9cb9,left out: #180 applies the same eight corrections; the ledgers agree. The approval is in the update of 23 December in its description and in its CORRECTIONS.csv,decisions by Codex on the round; no review of the proofs recorded
+175,"Context metatheory and the fresh-name assumption (CL-148, CL-149)",f71171e7,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+176,Context weakening for the six calculi (CL-149),8d2436de,"left out: context weakening for the six calculi, not reviewed",decisions by Codex on the round; no review of the proofs recorded
+177,"Substitution of elementary terms for names, and preservation (CL-150, CL-151)",04ab37fe,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+178,Handover through CL-160,e375b880,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+179,CL-161 · Carry the CL-147 dependency investigation to the generalized branch,e7cf2db0,merged: evidence for #180,decisions by Codex on the round; no review of the proofs recorded
+180,CL-161 · Apply the eight approved dependency corrections (generalized branch),55e32c43,"merged: the eight corrections were approved by Codex and Jack, 23 Dec, Decisions 2 and 3",decisions by Codex on the round; no review of the proofs recorded
+181,CL-172 · ∗10 pilot: ∗10·14 in the experimental calculus,f60ceadd,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+182,"CL-162 to CL-170 · The ∗9 proofs recorded as individual-witness traces, with predicate substitution",0b051750,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+183,CL-175: consolidated handover and register through CL-175,66418fb3,merged: the reviewed work is built on it,decisions by Codex on the round; no review of the proofs recorded
+184,"CC-001 to CC-065: ∗10, ∗11, and a ramified calculus for ∗12 and ∗13",838ead7e,merged: reviewed,"Codex, 29 and 30 Dec"
+185,"Historical calculus, ∗13, ∗14 descriptions, and ∗20 and ∗21 without classes (CC-066 to CC-120)",932faa58,merged: reviewed,"Codex, 29 and 30 Dec"
+187,"Check seven readings of ∗14, ∗20 and ∗21 against the 1910 pages",4218bf56,merged: the reviewed work is built on it,Codex confirmed seven readings; not the Lean proofs
+188,Settle ∗9·31 and ∗9·21 to ∗9·521 in Trace; reduce XTrace against GTrace to proof by cases,dac647e7,merged: the reviewed work is built on it,"included in Codex's initial review of 25 Dec, scope not recorded"
+189,"CC-112, CC-116: the 25 missing printed demonstrations of ∗20 and ∗21",63ee72f0,merged: the reviewed work is built on it,Codex confirmed seven readings; not the Lean proofs
+190,M2c: Real and apparent variables in Volume I (CL-001–CL-133),3295c444,merged: the reviewed work is built on it,none recorded
+191,"CC-125: Reconcile the evidence for the readings of ∗14, ∗20 and ∗21",0a7ae8af,merged: the reviewed work is built on it,none recorded
+192,"Continue XTrace against GTrace, and derive ∗1·4 in Trace for quantified p and q",ad5fc30f,"left out: XTrace against GTrace, further cases, not reviewed",none recorded
+193,"CC-126 to CC-128: fidelity classes, and the sixteen exact routes audited",af09d9c0,merged: the reviewed work is built on it,reviewed by Codex 26 Dec; the standard approved with amendments
+194,"CC-143, CC-145: dependency graph of ∗1 to ∗22, and review handover",cef4f106,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+195,"CC-140 to CC-142: inventory, specification and pilot for ∗22",a74fe868,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+196,CC-129 to CC-135: ∗9 with ∗9·1 for elementary functions only,da0372d9,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+197,"Show Trace complete for the prefixes ∀…∀∃…∃, and narrow XTrace against GTrace",0bbd9a59,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+198,CC-142: the rest of ∗22 (∗22·54 to ·95) by the printed route,7678bde8,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+199,"CC-143, CC-145: graph with all of ∗22 and the audited routes, and handover update",495498ba,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+200,Audit the 102 routes of #186 called exact against the six fidelity classes,86469d50,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+201,CC-142: the 72 routes of ∗22 audited under the approved CC-126 standard,e1eb9dbf,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+202,CC-126 standard 2.1 (approved with amendments) and the audit of 127 routes under it,798a3e95,merged: the reviewed work is built on it,the standard's rules approved on 26 Dec; the classes one by one not
+203,"CC-129 to CC-135, second round: exact strength of HistX, generalized ∗9·11 alone, and ∗9 repeated",1b249399,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+204,"Dependency graph and handover, third round: local and inherited classes under the approved standard",1f8a2b94,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+205,"Ranked impact of the PARTIAL routes, with overlaps and unaudited dependencies kept apart",2fe3d284,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+206,"Fidelity standard 2.2 (T3.1), and ∗20·13 and ∗20·14 reconstructed",99a95347,merged: the reviewed work is built on it,the standard's rules approved on 26 Dec; the classes one by one not
+207,"Dependency sensitivity: direct, transitive, overlapping and jointly necessary (CC-150)",a652dd44,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+208,CC-146: state the all-arity condition for matrix and order predicativity (correction to #184),63a14155,merged: same files as #184,not on its own; its results are in the CC-190 package that Codex reviewed
+209,"CC-155: how Hist, HistX, the practice calculus, Trace, XTrace and GTrace compare",d6012248,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+210,Registers of omitted references to ∗13·16 and ∗11·55 (CC-147 to CC-149),21f1a185,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+211,"∗23, the calculus of relations: all 72 propositions (CC-159 to CC-167)",a9a6f42d,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+212,CC-151 to CC-157: a calculus of PM's printed practice in ∗9,97022f7f,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+213,Audit of ∗14·111 and ∗20·6 under standard 2.2,bdb10a11,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+214,"Dependency graph through ∗23, with historical, mathematical and experimental layers apart (CC-168)",dcacd511,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+215,Review package for CC-146 to CC-170 (CC-170),c45241aa,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+216,"Audit the last 21 numbers of ∗14, ∗20 and ∗21",b9bb758a,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+217,"CC-152, CC-156 (second round): no least calculus for ∗9, and the count of p. 135",5f7c0d7f,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+218,"∗24, the universal class, the null-class and existence of classes",82052fb2,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+219,"Dependency graph through ∗24, and the review package brought up to date (CC-168, CC-170)",02d57f88,merged: the reviewed work is built on it,not on its own; its results are in the CC-190 package that Codex reviewed
+220,"Dependency graph through ∗25, the decisions of 28 December, and both inherited figures with their scope (CC-171, CC-185)",d0ee22c7,"merged: reviewed, through claude/graph-star37; Codex has not seen the change after a07f556c","Codex, 29 and 30 Dec"
+221,"CC-177, CC-189: Prac as provisional working reconstruction of ∗9, and limits of the restricted calculi",712434ce,merged: reviewed,"Codex, 29 and 30 Dec"
+222,"Standard 2.3: the decisions of 28 and 29 December, and PM's notices about omitted references (CC-172 to 176, 179, 188)",bc89047c,merged: reviewed; last corrections not yet seen by Codex,"Codex, 29 and 30 Dec"
+223,"∗23 and ∗24 under the decisions of 28 and 29 December (CC-172, 173, 178, 179)",a7d79f2f,merged: reviewed; last corrections not yet seen by Codex,"Codex, 29 and 30 Dec"
+224,"∗25, the universal relation, the null relation and existence of relations (CC-181 to CC-184)",87b637da,merged: reviewed,"Codex, 29 and 30 Dec"
+225,"CC-186, CC-187: witnesses for ∗23·81 and the outstanding page checks",b52f9008,merged: reviewed,"Codex, 29 and 30 Dec"
+226,CC-189: Prac lies in Trace; ∗1·2 in structures with finitely many values,c28a21d7,merged: reviewed,"Codex, 29 and 30 Dec"
+227,Review package for CC-171 to CC-190 (CC-190),0a24aeb8,merged: reviewed,"Codex, 29 and 30 Dec"
+229,"∗30, descriptive functions",ab3374cd,merged: reviewed,"Codex, 29 and 30 Dec"
+230,"Dependency graph: ∗30, descriptive functions",0de895bd,merged: reviewed,"Codex, 29 and 30 Dec"
+232,"Formalize ∗31, converses of relations (provisional)",c5aeec7a,merged: reviewed,"Codex, 29 and 30 Dec"
+233,"Dependency graph: ∗31, converses of relations",7875963a,merged: reviewed,"Codex, 29 and 30 Dec"
+234,"Formalize ∗32, referents and relata (provisional)",774a5caf,merged: reviewed,"Codex, 29 and 30 Dec"
+235,"Dependency graph: ∗32, referents and relata",2292b9b8,merged: reviewed,"Codex, 29 and 30 Dec"
+236,Docs: add the drafts of ∗31 to ∗36 to the status pages,7e2968bc,merged: status pages and the integration itself,none
+237,"Formalize ∗33, domains and fields (provisional)",fa3c6ed3,merged: reviewed,"Codex, 29 and 30 Dec"
+238,"Dependency graph: ∗33, domains and fields of relations",fe313c65,merged: reviewed,"Codex, 29 and 30 Dec"
+239,"Formalize ∗34, the relative product (provisional)",f9d19cc9,merged: reviewed,"Codex, 29 and 30 Dec"
+240,"Take ∗34, the relative product, into the dependency graph",92a10a13,merged: reviewed,"Codex, 29 and 30 Dec"
+241,"Formalize ∗35, relations with limited domains (provisional)",838675fd,merged: reviewed,"Codex, 29 and 30 Dec"
+242,∗35 in the dependency graph,1d6de3a8,merged: reviewed,"Codex, 29 and 30 Dec"
+243,"Formalize ∗36, relations with limited fields (provisional)",3a49ed6f,merged: reviewed; last corrections not yet seen by Codex,"Codex, 29 and 30 Dec"
+244,∗36 in the dependency graph,37bf453e,merged: reviewed,"Codex, 29 and 30 Dec"
+245,"Formalize ∗37, plural descriptive functions (provisional)",b7be7ddc,merged: reviewed,"Codex, 30 Dec, at 4304d724 and b7be7ddc: statements and selected proofs"
+246,"Dependency graph: ∗37, and one branch that holds the whole graph",1bb2f87b,merged: reviewed; holds #220 and #230 to #244,"Codex, 30 Dec, at 1bb2f87b: changed programs and tables"

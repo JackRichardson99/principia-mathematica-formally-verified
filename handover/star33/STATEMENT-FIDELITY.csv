@@ -1,0 +1,74 @@
+number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emendation,authority_for_emendation,page_note,lean
+∗33·01,260,definition,D = α̂R̂[α = x̂{(∃y) . xRy}],D = α̂R̂[α = x̂{(∃y) . xRy}],AS PRINTED,,,"also p. 262, before the propositions",star33_01
+∗33·02,260,definition,ᗡ = β̂R̂[β = ŷ{(∃x) . xRy}],ᗡ = β̂R̂[β = ŷ{(∃x) . xRy}],AS PRINTED,,,"also p. 262, before the propositions; there the transcription has ""β̂ ="" for ""β =""",star33_02
+∗33·03,260,definition,C = γ̂R̂[γ = x̂{(∃y) : xRy .∨. yRx}],C = γ̂R̂[γ = x̂{(∃y) : xRy .∨. yRx}],AS PRINTED,,,"also p. 262, before the propositions",star33_03
+∗33·04,260,definition,F = x̂R̂{(∃y) : xRy .∨. yRx},F = x̂R̂{(∃y) : xRy .∨. yRx},AS PRINTED,,,"also p. 262, before the propositions",star33_04
+∗33·1,262,proposition,αDR .≡. α = x̂{(∃y) . xRy},αDR .≡. α = x̂{(∃y) . xRy},AS PRINTED,,,,p33_1
+∗33·101,262,proposition,βᗡR .≡. β = ŷ{(∃x) . xRy},βᗡR .≡. β = ŷ{(∃x) . xRy},AS PRINTED,,,,p33_101
+∗33·102,262,proposition,γCR .≡. γ = x̂{(∃y) : xRy .∨. yRx},γCR .≡. γ = x̂{(∃y) : xRy .∨. yRx},AS PRINTED,,,,p33_102
+∗33·103,262,proposition,xFR .≡: (∃y) : xRy .∨. yRx,xFR .≡: (∃y) : xRy .∨. yRx,AS PRINTED,,,,p33_103
+∗33·11,262,proposition,DʻR = x̂{(∃y) . xRy},DʻR = x̂{(∃y) . xRy},AS PRINTED,,,,p33_11
+∗33·111,262,proposition,ᗡʻR = ŷ{(∃x) . xRy},ᗡʻR = ŷ{(∃x) . xRy},AS PRINTED,,,,p33_111
+∗33·112,262,proposition,CʻR = x̂{(∃y) : xRy .∨. yRx},CʻR = x̂{(∃y) : xRy .∨. yRx},AS PRINTED,,,,p33_112
+∗33·12,262,proposition,E! DʻR,E! DʻR,AS PRINTED,,,"also p. 262, in words",p33_12
+∗33·121,262,proposition,E! ᗡʻR,E! ᗡʻR,AS PRINTED,,,"also p. 262, in words",p33_121
+∗33·122,262,proposition,E! CʻR,E! CʻR,AS PRINTED,,,"also p. 262, in words",p33_122
+∗33·123,262,proposition,αDR .≡. α = DʻR,αDR .≡. α = DʻR,AS PRINTED,,,,p33_123
+∗33·124,262,proposition,βᗡR .≡. β = ᗡʻR,βᗡR .≡. β = ᗡʻR,AS PRINTED,,,,p33_124
+∗33·125,263,proposition,γCR .≡. γ = CʻR,γCR .≡. γ = CʻR,AS PRINTED,,,,p33_125
+∗33·13,263,proposition,x ∈ DʻR .≡. (∃y) . xRy,x ∈ DʻR .≡. (∃y) . xRy,AS PRINTED,,,"also p. 262, in the summary",p33_13
+∗33·131,263,proposition,y ∈ ᗡʻR .≡. (∃x) . xRy,y ∈ ᗡʻR .≡. (∃x) . xRy,AS PRINTED,,,"also p. 262, in the summary",p33_131
+∗33·132,263,proposition,x ∈ CʻR .≡: (∃y) : xRy .∨. yRx,x ∈ CʻR .≡: (∃y) : xRy .∨. yRx,AS PRINTED,,,"also p. 262, in the summary",p33_132
+∗33·14,263,proposition,xRy .⊃. x ∈ DʻR . y ∈ ᗡʻR,xRy .⊃. x ∈ DʻR . y ∈ ᗡʻR,AS PRINTED,,,"also p. 262, in the summary",p33_14
+∗33·15,263,proposition,R⃗ʻy ⊂ DʻR,R⃗ʻy ⊂ DʻR,AS PRINTED,,,,p33_15
+∗33·151,263,proposition,R⃖ʻx ⊂ ᗡʻR,R⃖ʻx ⊂ ᗡʻR,AS PRINTED,,,,p33_151
+∗33·152,263,proposition,R⃗ʻx ∪ R⃖ʻx ⊂ CʻR,R⃗ʻx ∪ R⃖ʻx ⊂ CʻR,AS PRINTED,,,,p33_152
+∗33·16,263,proposition,CʻR = DʻR ∪ ᗡʻR,CʻR = DʻR ∪ ᗡʻR,AS PRINTED,,,"also p. 262, in the summary",p33_16
+∗33·161,263,proposition,DʻR ⊂ CʻR . ᗡʻR ⊂ CʻR,DʻR ⊂ CʻR . ᗡʻR ⊂ CʻR,AS PRINTED,,,,p33_161
+∗33·17,263,proposition,"xRy .⊃. x, y ∈ CʻR","xRy .⊃. x, y ∈ CʻR",AS PRINTED,,,,p33_17
+∗33·18,263,proposition,DʻR = ᗡʻR .⊃. DʻR = CʻR,DʻR = ᗡʻR .⊃. DʻR = CʻR,AS PRINTED,,,,p33_18
+∗33·181,263,proposition,ᗡʻR ⊂ DʻR .≡. DʻR = CʻR,ᗡʻR ⊂ DʻR .≡. DʻR = CʻR,AS PRINTED,,,,p33_181
+∗33·182,263,proposition,DʻR ⊂ ᗡʻR .≡. ᗡʻR = CʻR,DʻR ⊂ ᗡʻR .≡. ᗡʻR = CʻR,AS PRINTED,,,,p33_182
+∗33·2,264,proposition,ᗡʻR = DʻR̆,ᗡʻR = DʻR̆,AS PRINTED,,,,p33_2
+∗33·21,264,proposition,DʻR = ᗡʻR̆,DʻR = ᗡʻR̆,AS PRINTED,,,,p33_21
+∗33·22,264,proposition,CʻR = CʻR̆,CʻR = CʻR̆,AS PRINTED,,,,p33_22
+∗33·24,264,proposition,∃! DʻR .≡. ∃! ᗡʻR .≡. ∃! CʻR .≡. ∃̇! R,∃! DʻR .≡. ∃! ᗡʻR .≡. ∃! CʻR .≡. ∃̇! R,AS PRINTED,,,"also p. 262, in the summary",p33_24
+∗33·241,264,proposition,DʻR = Λ .≡. ᗡʻR = Λ .≡. CʻR = Λ .≡. R = Λ̇,DʻR = Λ .≡. ᗡʻR = Λ .≡. CʻR = Λ .≡. R = Λ̇,AS PRINTED,,,,p33_241
+∗33·25,264,proposition,Dʻ(R ∩̇ S) ⊂ DʻR ∩ DʻS,Dʻ(R ∩̇ S) ⊂ DʻR ∩ DʻS,AS PRINTED,,,,p33_25
+∗33·251,265,proposition,ᗡʻ(R ∩̇ S) ⊂ ᗡʻR ∩ ᗡʻS,ᗡʻ(R ∩̇ S) ⊂ ᗡʻR ∩ ᗡʻS,AS PRINTED,,,,p33_251
+∗33·252,265,proposition,Cʻ(R ∩̇ S) ⊂ CʻR ∩ CʻS,Cʻ(R ∩̇ S) ⊂ CʻR ∩ CʻS,AS PRINTED,,,,p33_252
+∗33·26,265,proposition,Dʻ(R ⊍ S) = DʻR ∪ DʻS,Dʻ(R ⊍ S) = DʻR ∪ DʻS,AS PRINTED,,,,p33_26
+∗33·261,265,proposition,ᗡʻ(R ⊍ S) = ᗡʻR ∪ ᗡʻS,ᗡʻ(R ⊍ S) = ᗡʻR ∪ ᗡʻS,AS PRINTED,,,,p33_261
+∗33·262,265,proposition,Cʻ(R ⊍ S) = CʻR ∪ CʻS,Cʻ(R ⊍ S) = CʻR ∪ CʻS,AS PRINTED,,,,p33_262
+∗33·263,265,proposition,R ⋐ S .⊃. DʻR ⊂ DʻS,R ⋐ S .⊃. DʻR ⊂ DʻS,AS PRINTED,,,,p33_263
+∗33·264,265,proposition,R ⋐ S .⊃. ᗡʻR ⊂ ᗡʻS,R ⋐ S .⊃. ᗡʻR ⊂ ᗡʻS,AS PRINTED,,,,p33_264
+∗33·265,265,proposition,R ⋐ S .⊃. CʻR ⊂ CʻS,R ⋐ S .⊃. CʻR ⊂ CʻS,AS PRINTED,,,,p33_265
+∗33·27,265,proposition,CʻR = Dʻ(R ⊍ R̆),CʻR = Dʻ(R ⊍ R̆),AS PRINTED,,,,p33_27
+∗33·271,265,proposition,CʻR = ᗡʻ(R ⊍ R̆),CʻR = ᗡʻ(R ⊍ R̆),AS PRINTED,,,,p33_271
+∗33·272,265,proposition,Dʻ(R ⊍ R̆) = ᗡʻ(R ⊍ R̆) = Cʻ(R ⊍ R̆) = CʻR,Dʻ(R ⊍ R̆) = ᗡʻ(R ⊍ R̆) = Cʻ(R ⊍ R̆) = CʻR,AS PRINTED,,,,p33_272
+∗33·28,265,proposition,DʻV = ᗡʻV̇ = CʻV = V,DʻV̇ = ᗡʻV̇ = CʻV̇ = V,EMENDED (dots),"our own, in the statement: V̇ for the V of DʻV and CʻV","D and C take a relation; the demonstration has V̇ throughout, and the statement has it at ᗡʻV̇",the page prints DʻV = ᗡʻV̇ = CʻV = V,p33_28
+∗33·29,266,proposition,DʻΛ = ᗡʻΛ = CʻΛ̇ = Λ,DʻΛ̇ = ᗡʻΛ̇ = CʻΛ̇ = Λ,EMENDED (dots),"our own, in the statement: Λ̇ for the Λ of DʻΛ and ᗡʻΛ","D and ᗡ take a relation; the statement has Λ̇ at CʻΛ̇, and ∗33·241 has R = Λ̇",the page prints DʻΛ = ᗡʻΛ = CʻΛ̇ = Λ,p33_29
+∗33·3,266,proposition,α ⊂ DʻR .≡: x ∈ α .⊃ₓ. ∃! R⃖ʻx,α ⊂ DʻR .≡: x ∈ α .⊃ₓ. ∃! R⃖ʻx,AS PRINTED,,,,p33_3
+∗33·31,266,proposition,β ⊂ ᗡʻR .≡: y ∈ β .⊃ᵧ. ∃! R⃗ʻy,β ⊂ ᗡʻR .≡: y ∈ β .⊃ᵧ. ∃! R⃗ʻy,AS PRINTED,,,,p33_31
+∗33·32,266,proposition,DʻR ∩ DʻS = Λ .⊃. R ∩̇ S = Λ,DʻR ∩ DʻS = Λ .⊃. R ∩̇ S = Λ̇,EMENDED (dots),"our own, in the statement: R ∩̇ S = Λ̇ for R ∩̇ S = Λ",R ∩̇ S is a relation; ∗33·33 ·34 have Λ̇ at the same place,"the page prints R ∩̇ S = Λ, without the dot",p33_32
+∗33·33,266,proposition,ᗡʻR ∩ ᗡʻS = Λ .⊃. R ∩̇ S = Λ̇,ᗡʻR ∩ ᗡʻS = Λ .⊃. R ∩̇ S = Λ̇,AS PRINTED,,,,p33_33
+∗33·34,266,proposition,CʻR ∩ CʻS = Λ .⊃. R ∩̇ S = Λ̇,CʻR ∩ CʻS = Λ .⊃. R ∩̇ S = Λ̇,AS PRINTED,,,,p33_34
+∗33·35,266,proposition,"DʻR ⊂ α .≡: xRy .⊃ₓ,ᵧ. x ∈ α","DʻR ⊂ α .≡: xRy .⊃ₓ,ᵧ. x ∈ α",AS PRINTED,,,,p33_35
+∗33·351,266,proposition,"ᗡʻR ⊂ α .≡: xRy .⊃ₓ,ᵧ. y ∈ α","ᗡʻR ⊂ α .≡: xRy .⊃ₓ,ᵧ. y ∈ α",AS PRINTED,,,,p33_351
+∗33·352,266,proposition,"CʻR ⊂ α .≡: xRy .⊃ₓ,ᵧ. x, y ∈ α","CʻR ⊂ α .≡: xRy .⊃ₓ,ᵧ. x, y ∈ α",AS PRINTED,,,,p33_352
+∗33·4,267,proposition,DʻR = x̂{∃! R⃖ʻx},DʻR = x̂{∃! R⃖ʻx},AS PRINTED,,,"also p. 262, in the summary",p33_4
+∗33·41,267,proposition,ᗡʻR = ŷ{∃! R⃗ʻy},ᗡʻR = ŷ{∃! R⃗ʻy},AS PRINTED,,,,p33_41
+∗33·42,267,proposition,CʻR = x̂{∃! (R⃗ʻx ∪ R⃖ʻx)},CʻR = x̂{∃! (R⃗ʻx ∪ R⃖ʻx)},AS PRINTED,,,,p33_42
+∗33·43,267,proposition,E! Rʻy .⊃. y ∈ ᗡʻR . Rʻy ∈ DʻR,E! Rʻy .⊃. y ∈ ᗡʻR . Rʻy ∈ DʻR,AS PRINTED,,,"also p. 262, in the summary",p33_43
+∗33·431,267,proposition,(y) . E! Rʻy .⊃. (β) . β ⊂ ᗡʻR,(y) . E! Rʻy .⊃. (β) . β ⊂ ᗡʻR,AS PRINTED,,,"also p. 262, in the summary",p33_431
+∗33·432,267,proposition,(y) . E! Rʻy .⊃. ᗡʻR = V,(y) . E! Rʻy .⊃. ᗡʻR = V,AS PRINTED,,,,p33_432
+∗33·44,267,proposition,E! R̆ʻx .⊃. x ∈ DʻR . R̆ʻx ∈ ᗡʻR,E! R̆ʻx .⊃. x ∈ DʻR . R̆ʻx ∈ ᗡʻR,AS PRINTED,,,,p33_44
+∗33·45,267,proposition,y ∈ ᗡʻR ∪ ᗡʻS .⊃ᵧ. Rʻy = Sʻy :⊃. R = S,y ∈ ᗡʻR ∪ ᗡʻS .⊃ᵧ. Rʻy = Sʻy :⊃. R = S,AS PRINTED,,,"the demonstration is on p. 268, after a note on the scopes; the transcription has ""⊂"" for a ""∪"" of the 6th line",p33_45
+∗33·46,268,proposition,x ∈ DʻR ∪ DʻS .⊃ₓ. R̆ʻx = S̆ʻx :⊃. R = S,x ∈ DʻR ∪ DʻS .⊃ₓ. R̆ʻx = S̆ʻx :⊃. R = S,AS PRINTED,,,,p33_46
+∗33·47,268,proposition,y ∈ ᗡʻR ∪ ᗡʻS .⊃ᵧ. R⃗ʻy = S⃗ʻy :⊃. R = S,y ∈ ᗡʻR ∪ ᗡʻS .⊃ᵧ. R⃗ʻy = S⃗ʻy :⊃. R = S,AS PRINTED,,,,p33_47
+∗33·48,268,proposition,x ∈ DʻR ∪ DʻS .⊃ₓ. R⃖ʻx = S⃖ʻx :⊃. R = S,x ∈ DʻR ∪ DʻS .⊃ₓ. R⃖ʻx = S⃖ʻx :⊃. R = S,AS PRINTED,,,,p33_48
+∗33·5,268,proposition,C = F⃗,C = F⃗,AS PRINTED,,,"also p. 262, in the summary",p33_5
+∗33·51,268,proposition,x ∈ CʻR .≡. xFR,x ∈ CʻR .≡. xFR,AS PRINTED,,,"also p. 262, in the summary",p33_51
+∗33·6,268,proposition,R ∈ D⃖ʻα .≡. α = DʻR,R ∈ D⃖ʻα .≡. α = DʻR,AS PRINTED,,,,p33_6
+∗33·61,268,proposition,R ∈ ᗡ⃖ʻα .≡. α = ᗡʻR,R ∈ ᗡ⃖ʻα .≡. α = ᗡʻR,AS PRINTED,,,"the transcription leaves out ""α =""; the page has it",p33_61
+∗33·62,268,proposition,R ∈ C⃖ʻα .≡. α = CʻR,R ∈ C⃖ʻα .≡. α = CʻR,AS PRINTED,,,"the transcription leaves out ""α =""; the page has it",p33_62

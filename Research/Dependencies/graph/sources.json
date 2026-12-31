@@ -1,0 +1,117 @@
+{
+  "base": {
+    "commit": "803c29707b554fcd26032a94b035c5934353e9f8",
+    "what": "PR #186, claude/historical-classes-cc091"
+  },
+  "overlays": [
+    {
+      "commit": "0a7ae8afaef1cad0b0c681e264337bbbff8962fd",
+      "what": "PR #191 on #187, readings (CC-125)"
+    },
+    {
+      "commit": "ad5fc30f52b0f3c40cc0beac605fefbc499ed37e",
+      "what": "PR #192 on #188, M2 questions (CC-121 to CC-124, CC-136, CC-137)",
+      "external": "refs/pull/192/head"
+    },
+    {
+      "commit": "af09d9c079e39c804a50840a14bc42c939bdb2fd",
+      "what": "PR #193 on #189, routes of ∗20 and ∗21 and their classes (CC-112, CC-116, CC-126 to CC-128)"
+    },
+    {
+      "commit": "86469d50fbc70d8a8f6d922d61746a3a6a29baf8",
+      "what": "PR #200 on #193, the 102 routes that #186 calls exact, audited (CC-126, continued)"
+    },
+    {
+      "commit": "798a3e95b4d92c30f830ce37fe2e4b626686b7eb",
+      "what": "PR #202 on #200, the approved standard of CC-126, version 2.1, and the routes of ∗14, ∗20 and ∗21 under it"
+    },
+    {
+      "commit": "99a9534704ccb6ef4423f97b80d3e35f2b6326e6",
+      "what": "PR #206 on #202, version 2.2 of the standard (T3.1) and the reconstruction of ∗20·13 and ∗20·14"
+    },
+    {
+      "commit": "21f1a1851a777c85102fc8dcb9fda6e3f5067a5a",
+      "what": "PR #210 on #206, registers of omitted references and the decision on ∗13·16 and ∗11·55 (CC-147 to CC-149)"
+    },
+    {
+      "commit": "bc89047cfb3bbabd31f75a9b584c3accac340641",
+      "what": "PR #222 on #216 on #213 on #210: ∗14·111, ∗20·6 and the last 21 numbers of ∗14, ∗20 and ∗21 audited; the decisions of 28 and 29 December 2026 in the standard, now 2.3 (CC-172 to CC-176, CC-188)"
+    },
+    {
+      "commit": "a74fe8680866942cef2ad82b946590a359e08d3b",
+      "what": "PR #195 on #189, ∗22: inventory and pilot (CC-140 to CC-142)"
+    },
+    {
+      "commit": "da0372d9faa7e0805d0a9147eb4dad05983b2f09",
+      "what": "PR #196 on #188, ∗9 with ∗9·1 for elementary functions only (CC-129 to CC-135)"
+    },
+    {
+      "commit": "0bbd9a595cff8cbcc830683e25d4d1621246bbe6",
+      "what": "PR #197 on #196, Trace complete for the prefixes ∀…∀∃…∃ (CC-136, CC-137, continued)"
+    },
+    {
+      "commit": "1b249399c0e97e869f4813cf8c73e15bf3acd91c",
+      "what": "PR #203 on #197, second round on ∗9·1 for elementary functions only (CC-129 to CC-135, continued)"
+    },
+    {
+      "commit": "97022f7fbcbc4082595095a3ac5c29df3bf1574c",
+      "what": "PR #212 on #203, the calculus of the printed practice in ∗9 (CC-151 to CC-154, CC-156, CC-157)"
+    },
+    {
+      "commit": "c28a21d7998eee73a4b74bcdf0be04e2cd97ce92",
+      "what": "PR #226 on #221 on #217 on #212, with #209: no least calculus for the four propositions and the count of p. 135 (CC-152, CC-156, second round), the calculi of ∗9 compared (CC-155), limits of strength (CC-177), and Prac within Trace (CC-189)"
+    },
+    {
+      "commit": "7678bde8c97e9cd4073fac6930cef4fd688227b9",
+      "what": "PR #198 on #195, the rest of ∗22 (CC-142, continued)"
+    },
+    {
+      "commit": "e1eb9dbf213c855eb74cf9f994c8a47ba8ea55a7",
+      "what": "PR #201 on #198, the routes of ∗22 under the approved standard"
+    },
+    {
+      "commit": "a9a6f42d5e5de82d39f75ecd644665fe8976c4bc",
+      "what": "PR #211 on #201, ∗23, the calculus of relations (CC-159 to CC-167)"
+    },
+    {
+      "commit": "a7d79f2f1eb90d60b2a2c6e6023c538df05f8dfb",
+      "what": "PR #223 on #218 on #211: ∗24, the universal class, the null-class and the existence of classes; ∗23 and ∗24 after the decisions of 28 and 29 December 2026 (CC-178, CC-179)"
+    },
+    {
+      "commit": "87b637daa46f5f59d34ab3ab91163b394a35734c",
+      "what": "PR #224 on #223, ∗25, the universal relation, the null relation and the existence of relations (CC-181 to CC-184)"
+    },
+    {
+      "commit": "ab3374cd2b8f9e1a5342d8251b8adc36de68b1cb",
+      "what": "PR #229 on #224, ∗30, descriptive functions"
+    },
+    {
+      "commit": "c5aeec7acd15c907e16d00282f28c16f9541fdcb",
+      "what": "PR #232 on #229, ∗31, converses of relations"
+    },
+    {
+      "commit": "774a5caf2a9fcafc5a9b56a65d27ea34e027e317",
+      "what": "PR #234 on #232, ∗32, referents and relata of a given term"
+    },
+    {
+      "commit": "fa3c6ed352504ec46007dbd8abf75c1fc6f92092",
+      "what": "PR #237 on #234, ∗33, domains, converse domains and fields of relations"
+    },
+    {
+      "commit": "f9d19cc96f3fc77b33a1819d8e8feef7d3e3b609",
+      "what": "PR #239 on #237, ∗34, the relative product of two relations"
+    },
+    {
+      "commit": "838675fd69fc1a7c39956e366009f10b1116ab31",
+      "what": "PR #241 on #239, ∗35, relations with limited domains and converse domains"
+    },
+    {
+      "commit": "3a49ed6f45b5e5ceb1c835ebd1b59b1064ba4139",
+      "what": "PR #243 on #241, ∗36, relations with limited fields"
+    },
+    {
+      "commit": "b7be7ddca1cccb329825be8375cd62fe2f896113",
+      "what": "PR #245 on #243, ∗37, plural descriptive functions"
+    }
+  ]
+}

@@ -30,6 +30,30 @@ class LeanReferenceTests(unittest.TestCase):
         self.assertIn("∗3·03", references("PM_4_1", self.bodies, self.rules))
         self.assertIn("syll", self.rules)
 
+    def test_local_rule_names(self):
+        def refs(proof):
+            return references("sample", {"sample": proof, "chain": "PM_2_83"}, {"chain"})
+
+        for binder in ("have", "let"):
+            with self.subTest(binder=binder):
+                self.assertEqual(refs(f"""by
+  {binder} chain : P :=
+    PM_4_76
+  exact chain"""), {"∗4·76"})
+        self.assertEqual(refs("by\n  have chain := chain h\n  exact chain"), {"∗2·83"})
+        self.assertEqual(refs("by\n  have chain := h\n  exact Principia.Rule.chain chain"),
+                         {"∗2·83"})
+        self.assertEqual(refs("""by
+  have h := by
+    have chain := foo
+    exact chain
+  exact chain h"""), {"∗2·83"})
+        self.assertEqual(refs("by\n  exact h -- chain"), set())
+
+    def test_actual_local_lift(self):
+        self.assertEqual(references("PM_2_73", self.bodies, self.rules),
+                         {"∗2·38", "∗2·05", "∗2·621"})
+
     def test_definitions_are_not_references(self):
         refs = references("PM_5_1", self.bodies, self.rules)
         self.assertFalse(refs & {"∗3·01", "∗4·01"})

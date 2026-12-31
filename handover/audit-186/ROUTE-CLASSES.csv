@@ -1,0 +1,103 @@
+number,page,basis,class,class_before,turns_on_T3,class_without_T3,printed_citations,tacit_steps,emendations,uncited,inherits,lean_route,lean_older_route,reason
+∗14·1,184,references,EXACT,exact,none,EXACT,"∗4·2, (∗14·01)",T2,,,,route_1,route_1,the definition
+∗14·101,184,references,EXACT,exact,none,EXACT,∗14·1,T2,,,,route_1,route_1,∗14·1 with the scope left out
+∗14·11,184,references,EXACT,exact,none,EXACT,"∗4·2, (∗14·02)",T2,,,,route_1,route_1,the definition
+∗14·112,184,as in,RECONSTRUCTED,exact,none,RECONSTRUCTED,proof as in ∗14·111,T1; T2,E1,,"∗14·111 in part in cc-120, not audited",p14_112,p14_112,"""as in ∗14·111"", whose last line is misprinted, so with its correction"
+∗14·113,184,references,EXACT,exact,none,EXACT,∗14·111·112,T1,,,"∗14·111 in part in cc-120, not audited; ∗14·112 RECONSTRUCTED",p14_113,p14_113,the two citations
+∗14·12,184,lines,EXACT,exact,step,PARTIAL,"∗14·11, ∗4·38, ∗10·1, ∗11·11·3, ∗13·172, ∗10·11·23",T1; T3 (∗11·32),,,,route_1 p14_12_a p14_12_2 p14_12_lines route_12,route_12,every line; ∗13·172 is carried under two quantifiers
+∗14·121,185,lines,EXACT,exact,none,EXACT,"∗10·1, ∗13·15, Ass",T1,,,,p14_121_a p14_121_b p14_121_lines route_121,route_121,every line
+∗14·122,185,lines,EXACT,exact,order,PARTIAL,"∗10·22, ∗13·191, ∗4·71, ∗10·11·27, ∗10·281, ∗13·195, ∗5·32",T1; T3 (order of factors),,,,p14_122_1 p14_122_a p14_122_b p14_122_2 p14_122_3 p14_122_lines p14_122,p14_122,every line
+∗14·13,186,lines,EXACT,exact,none,EXACT,"∗14·1, ∗13·16, ∗4·36, ∗10·11·281",T1,,,,route_1 route_13,route_13,every line; ∗13·16 is cited
+∗14·142,187,lines,PARTIAL,exact,step,PARTIAL,"∗14·1, ∗13·195, ∗10·35, ∗14·121, ∗3·27",T1; T3 (∗10·23),,∗13·16,,route_1 p14_142,p14_142,∗13·195 is used with a = b turned round
+∗14·145,187,lines,PARTIAL,exact,step,PARTIAL,"∗14·1, ∗13·195, ∗10·35, ∗14·111",T1; T3 (∗10·24),,∗13·16,"∗14·111 in part in cc-120, not audited",p14_145,p14_145,the same
+∗14·15,188,lines,EXACT,exact,step,PARTIAL,"∗14·1, ∗13·195, ∗13·192",T1; T3 (∗10·271·281),,,,route_1 p14_15_1 p14_15_a p14_15,p14_15,"every line; φx is replaced by x = b under ""(∃c)"""
+∗14·16,188,lines,RECONSTRUCTED,exact,none,RECONSTRUCTED,"∗14·1, ∗13·192, ∗14·13·15, ∗10·1·23",T1,E7,,,route_1 p14_16_2 p14_16_3 p14_16_4 p14_16_lines p14_16,p14_16,"the last citation is emended. ∗10·11·23 is cited once emended, so nothing is tacit"
+∗14·17,188,lines,EXACT,exact,step,PARTIAL,"∗14·15, ∗10·11·21, ∗10·1, ∗4·22, ∗13·15, Exp, ∗10·11·23, ∗12·1",T1; T3 (∗10·281·32),,,,printed_14_17 p14_17_a p14_17_2 lines17 p14_17,p14_17 printed_14_17 lines17,"every line; an equivalence is taken under ""(∃c)"""
+∗14·171,189,lines,EXACT,exact,step,PARTIAL,"∗14·17, ∗10·1, ∗12·1, ∗13·15",T1; T3 (∗10·27·281),,,,p14_171_1 p14_171_a p14_171_2 p14_171 printed_14_171,p14_171 printed_14_171,"every line; the same, and ""≡_ψ"" is weakened to ""⊃_ψ"""
+∗14·18,189,lines,EXACT,exact,none,EXACT,"∗10·1, Fact, ∗10·11·28, ∗10·35, ∗14·1·11",T1,,,,p14_18_a p14_18_b p14_18_lines p14_18,p14_18,every line
+∗14·2,189,lines,EXACT,exact,generalization,PARTIAL,"∗14·101, ∗13·195, Id",T1; T3 (∗10·11; order),,,,p14_2_1 p14_2_lines p14_2,p14_2,"every line; Id is taken under ""(x)"""
+∗14·201,189,lines,EXACT,exact,step,PARTIAL,"∗14·11, ∗10·1, ∗13·15",T1; T3 (∗10·28),,,,route_1 p14_201_a p14_201_lines route_201,route_201,"every line; ∗10·1 and ∗13·15 are taken under ""(∃b)"""
+∗14·202,189,lines,PARTIAL,exact,step,PARTIAL,"∗14·1, ∗13·195",T1; T3 (order),,∗13·16,,route_1 p14_202,p14_202,"the second half does not go ""in the same way"" without ∗13·16"
+∗14·204,190,lines,EXACT,exact,none,EXACT,"∗14·202, ∗10·11, ∗10·281, ∗14·11",T1,,,∗14·202 PARTIAL,p14_204_a p14_204_lines p14_204,p14_204,every line
+∗14·205,190,references,EXACT,exact,step,PARTIAL,∗14·202·1,T1; T3 (∗10·281),,,∗14·202 PARTIAL,p14_202 p14_205,p14_205,"∗14·202 is put under ""(∃b)"""
+∗14·21,190,lines,EXACT,exact,none,EXACT,"∗14·1, ∗10·5, ∗14·11",T1,,,,route_1 p14_21_lines route_21,route_21,every line
+∗14·22,190,lines,EXACT,exact,none,EXACT,"∗14·122, ∗4·71, ∗10·11·281, ∗14·11·101",T1,,,,p14_22_1 p14_22_lines route_22,route_22,"every line, now by ∗14·122"
+∗14·23,191,lines,EXACT,exact,order,PARTIAL,"∗14·22, ∗10·5, ∗3·26, ∗14·21",T1; T3 (order of factors),,,,p14_22_lines p14_23_1 p14_21_lines p14_23_lines p14_23,p14_23,"every line, now by ∗10·5"
+∗14·24,191,lines,EXACT,exact,generalization,PARTIAL,"∗14·1, ∗4·24, ∗10·281, ∗14·11",T1; T3 (∗10·11),,,,route_1 p14_24,p14_24,every line
+∗14·241,191,lines,PARTIAL,exact,none,PARTIAL,"∗14·203, Exp, ∗10·11·21, ∗4·71, ∗13·191, ∗10·22, ∗14·202",T1,,∗13·16,"∗14·203 in part in cc-120, not audited; ∗14·202 PARTIAL",p14_203 p14_241 p14_202,p14_241,∗13·191 is used with y = x for x = y
+∗14·242,192,references,EXACT,exact,none,EXACT,∗14·202·15,T1,,,∗14·202 PARTIAL,p14_242,p14_242,the two citations
+∗14·25,192,lines,EXACT,exact,generalization,PARTIAL,"∗4·84, ∗10·27·271, ∗13·191, ∗14·242, ∗10·11·23, ∗14·11",T1; T3 (∗10·11),,,further back: ∗14·202,p14_25_a p14_25_b p14_25_1 p14_25_lines p14_25,p14_25,every line
+∗14·26,192,lines,EXACT,exact,none,EXACT,"∗14·11, ∗10·311, ∗10·281, ∗13·195, ∗14·242, ∗10·11·23, ∗14·25",T1,,,further back: ∗14·202,route_1 p14_26_a p14_26_b p14_26_c p14_26_2 p14_26_3 p14_26_lines p14_26,p14_26,every line
+∗14·27,192,lines,EXACT,exact,none,EXACT,"∗4·86·21, ∗10·11·27, ∗10·271, ∗14·202, ∗14·242",T1,,,∗14·202 PARTIAL,p14_27_1 p14_27_a p14_27_b p14_27_c p14_27_2 p14_27_lines p14_27,p14_27,"every line, line (1) as on the page"
+∗14·271,192,lines,EXACT,exact,none,EXACT,"∗4·86, ∗10·11·27, ∗10·271, ∗10·11·21, ∗10·281",T1; T2,,,,p14_271_a p14_271_b p14_271_c p14_271_lines p14_271,p14_271,every line
+∗14·272,193,lines,EXACT,exact,step,PARTIAL,"∗4·86, ∗10·11·414, Fact, ∗10·11·21, ∗10·281, ∗14·101",T1; T3 (∗10·271),,,,p14_272_a cite10_414 p14_272_b p14_272_lines p14_272,p14_272,every line; ∗10·271 follows ∗10·414 unsaid
+∗14·28,193,lines,EXACT,exact,none,EXACT,"∗13·15, ∗4·73, ∗10·11·281, ∗14·1·11",T1; T2,,,,route_28,route_28,every line
+∗14·31,194,lines,EXACT,exact,generalization,PARTIAL,"∗14·242, ∗4·37, ∗10·23, ∗14·11",T1; T3 (∗10·11),,,further back: ∗14·202,p14_31_1 p14_31_2 p14_31_3 p14_31,p14_31,every line
+∗14·33,195,as in,EXACT-ANALOGUE,exact,generalization,PARTIAL,"∗14·242, ∗4·85, ∗10·23, ∗14·11",T1; T3 (∗10·11),,,further back: ∗14·202,p14_33_3 p14_33,p14_33,"references, and ""in precisely the same way as ∗14·31"""
+∗14·331,195,as in,EXACT-ANALOGUE,exact,generalization,PARTIAL,"∗4·84, ∗14·242, ∗10·23, ∗14·11",T1; T3 (∗10·11),,,further back: ∗14·202,p14_331_3 p14_331,p14_331,the same
+∗14·332,195,as in,EXACT-ANALOGUE,exact,generalization,PARTIAL,"∗4·86, ∗14·242, ∗10·23, ∗14·11",T1; T3 (∗10·11),,,further back: ∗14·202,p14_332_3 p14_332,p14_332,the same
+∗14·34,195,lines,EXACT,exact,order,PARTIAL,"∗14·1, ∗10·35",T1; T3 (order of factors),,,,route_1 p14_34_a p14_34,p14_34,every line
+∗20·1,200,references,EXACT,exact,none,EXACT,∗4·2 ∗20·01,T2,,,,p20_1,p20_1,the definition
+∗20·11,200,lines,EXACT,exact,step,PARTIAL,∗4·86 ∗4·36 ∗10·281 ∗20·1,T1; T3 (∗10·11·21·27),,,,p20_11_a p20_11_b p20_11_lines p20_11,p20_11,"every line, now with ""≡_φ""; ∗4·86 is used under ""(x)"""
+∗20·111,200,lines,EXACT,exact,step,PARTIAL,∗10·11 ∗10·21 ∗10·281 ∗20·1,T1; T3 (∗10·1),,,,p20_111_a p20_111_1 p20_111_lines p20_111,p20_111,every line; the hypothesis is taken at ψ by ∗10·1
+∗20·112,200,lines,EXACT,exact,step,PARTIAL,∗12·1 ∗20·111,T3 (∗10·11·28),,,,p20_112_a p20_112_lines,p20_112,"now forward from ∗12·1; ∗20·111 is taken under ""(∃g)"""
+∗20·12,201,references,EXACT,exact,step,PARTIAL,∗20·11 ∗12·1,T1; T3 (∗10·28),,,,p20_11 p20_12,p20_12,"∗20·11 is taken under ""(∃φ)"""
+∗20·13,201,lines,PARTIAL,exact,step,PARTIAL,∗20·1 ∗12·1 ∗10·321 ∗13·195,T1; T2; T3,,∗11·55,,p20_1 p20_13_1 p20_13,p20_13,(∃θ) is brought to the front with ∗20·1 alone cited
+∗20·14,201,lines,PARTIAL,exact,step,PARTIAL,∗20·1 ∗13·195 ∗10·322,T1; T2; T3,,∗11·55,,p20_1 p20_13_1 p20_14,p20_14,the same
+∗20·15,201,references,EXACT,exact,none,EXACT,∗20·13 ∗20·14,T1,,,∗20·13 PARTIAL; ∗20·14 PARTIAL,p20_15,p20_15,the two citations
+∗20·151,201,lines,EXACT,exact,none,EXACT,∗20·15 ∗10·11 ∗10·28 ∗12·1,,,,further back: ∗20·13 ∗20·14,p20_151_a p20_151_1 p20_151_lines p20_151,p20_151,"every line, now by ∗20·15"
+∗20·16,202,references,EXACT,exact,step,PARTIAL,∗20·12,T1; T3 (∗10·28),,,,p20_16,p20_16,"the second factor is kept under ""(∃φ)"""
+∗20·17,202,references,EXACT,exact,step,PARTIAL,∗20·16 ∗10·1,T1; T3 (∗10·23),,,,p20_17,p20_17,"""(∃φ)"" is taken away"
+∗20·18,202,references,EXACT,exact,none,EXACT,∗20·11 ∗20·15,T1,,,further back: ∗20·13 ∗20·14,p20_18_lines,p20_18,the two citations
+∗20·2,202,lines,EXACT,exact,none,EXACT,∗20·15 ∗4·2 ∗10·11,T1,,,further back: ∗20·13 ∗20·14,p20_2_1 p20_2,p20_2,every line; ∗10·11 is cited
+∗20·21,202,references,EXACT,exact,none,EXACT,∗20·15 ∗10·32,T1,,,further back: ∗20·13 ∗20·14,p20_21,p20_21,the two citations
+∗20·22,202,references,EXACT,exact,none,EXACT,∗20·15 ∗10·301,T1,,,further back: ∗20·13 ∗20·14,p20_22_lines,p20_22,the two citations
+∗20·23,203,references,EXACT,exact,none,EXACT,∗20·21 ∗20·22,T1,,,further back: ∗20·13 ∗20·14,p20_23,p20_23,the two citations
+∗20·24,203,references,EXACT,exact,none,EXACT,∗20·21 ∗20·22,T1,,,further back: ∗20·13 ∗20·14,p20_24,p20_24,the two citations
+∗20·3,203,lines,EXACT,exact,step,PARTIAL,∗20·1 ∗20·02 ∗10·43 ∗10·35 ∗12·1,T1; T2; T3 (∗10·11·281·32),,,,p20_1 Lines3 lines3 p20_3_c p20_3,p20_3,"every line; ∗10·43 is taken under ""(∃φ)"""
+∗20·31,203,references,EXACT,exact,step,PARTIAL,∗20·15 ∗20·3,T1; T3 (∗10·271),,,further back: ∗20·13 ∗20·14,p20_15 p20_31_lines,p20_31,"now from ∗20·15·3; ∗20·3 is taken under ""≡ₓ"""
+∗20·32,203,references,EXACT,exact,generalization,PARTIAL,∗20·3 ∗20·15,T1; T3 (∗10·11),,,further back: ∗20·13 ∗20·14,p20_3all p20_32_lines,p20_32,the two citations
+∗20·33,203,lines,EXACT,exact,step,PARTIAL,∗20·31 ∗20·3,T1; T3 (∗10·271),,,further back: ∗20·13 ∗20·14,p20_31_lines p20_33_lines,p20_33,"now from ∗20·31; ∗20·3 is taken under ""≡ₓ"""
+∗20·34,203,lines,EXACT,exact,step,PARTIAL,∗4·2 ∗20·07 ∗20·3 ∗13·1,T1; T2; T3 (∗10·271),,,,p20_34,p20_34,"every line; ∗20·3 is taken under ""(φ)"""
+∗20·35,204,references,EXACT,exact,step,PARTIAL,∗20·3 ∗13·11,T1; T2; T3 (∗10·271),,,,p20_35_lines cite13_11,p20_35,"now by ∗13·11; ∗20·3 is taken under ""(φ)"""
+∗20·42,204,lines,EXACT,exact,none,EXACT,∗20·3 ∗10·11 ∗20·15,T1,,,further back: ∗20·13 ∗20·14,p20_3all p20_32_lines,p20_32,every line; ∗10·11 is cited
+∗20·43,204,references,EXACT,exact,none,EXACT,∗20·31,,,,further back: ∗20·13 ∗20·14,p20_31_lines,p20_31,∗20·31 in Greek letters
+∗20·5,204,lines,EXACT,exact,step,PARTIAL,∗14·1 ∗20·3,T1; T3 (∗10·11·281),,,,p20_5,p20_5,"every line; ∗20·3 is taken under ""(∃c)"""
+∗20·61,206,lines,EXACT,exact,none,EXACT,∗10·1 ∗20·07,T2,,,,p20_61,p20_61,every line
+∗20·62,207,lines,RECONSTRUCTED,exact,none,RECONSTRUCTED,∗10·11,T2,E9,,,g_62,g_62,a rule stated and proved in words; the formula is ours
+∗20·63,207,lines,RECONSTRUCTED,exact,none,RECONSTRUCTED,∗4·2 ∗20·07 ∗10·12,T1; T2,E8,,,p20_63 p20_63_b cite10_2,p20_63,the second line does not follow from its citation as printed
+∗20·631,207,lines,PARTIAL,exact,none,PARTIAL,∗20·151,T2,,citations not used: ∗20·151 ∗10·121,further back: ∗20·13 ∗20·14,g_631,g_631,"in words; a statement about typing in Lean, shown directly"
+∗20·632,207,lines,PARTIAL,exact,none,PARTIAL,∗20·01,T2,,citation not used: ∗10·122,,g_632,g_632,the same
+∗20·64,207,lines,EXACT,exact,none,EXACT,∗4·2 ∗20·07 ∗10·14,T2,,,,p20_64_lines cite10_14,p20_64,"every line, now by ∗10·14"
+∗20·7,208,references,EXACT,exact,none,EXACT,∗20·112,T2,,,,p20_112_lines,p20_112,∗20·112 in Greek letters
+∗20·8,209,lines,EXACT,exact,none,EXACT,∗13·3 ∗10·11 ∗10·21 ∗20·15,T1,,,further back: ∗20·13 ∗20·14,p20_8_a p20_8_lines,p20_8,"every line, now by ∗20·15"
+∗21·1,213,references,EXACT,exact,none,EXACT,∗4·2 ∗21·01,T2,,,,p20_1,p20_1,the definition
+∗21·11,213,references,EXACT,exact,step,PARTIAL,∗4·86 ∗4·36 ∗10·281 ∗21·1,T1; T3 (∗10·11·21 ∗11·32),,,,p20_11_a p20_11_b p20_11_lines,p20_11,as ∗20·11
+∗21·111,213,references,RECONSTRUCTED,exact,step,PARTIAL,∗11·11 ∗11·3 ∗10·281 ∗21·1,T1; T3 (∗10·1),E2,,,p20_111_a p20_111_1 p20_111_lines,p20_111,the statement is emended
+∗21·112,214,references,EXACT,exact,step,PARTIAL,∗12·1 ∗21·111,T3 (∗10·11·28),,,∗21·111 RECONSTRUCTED,p20_112_lines,p20_112,as ∗20·112
+∗21·12,214,references,EXACT,exact,step,PARTIAL,∗21·11 ∗12·11,T1; T3 (∗10·28),,,,p20_12,p20_12,as ∗20·12
+∗21·13,214,references,PARTIAL,exact,step,PARTIAL,∗21·1 ∗12·11 ∗13·195,T1; T2; T3,,∗11·55 ∗10·321 (for two variables),,p20_13_1 p20_13,p20_13,"as ∗20·13, and ∗10·321 is not cited"
+∗21·14,214,as in,PARTIAL,exact,step,PARTIAL,∗20·14,T1; T2; T3,,∗11·55,∗20·14 PARTIAL,p20_13_1 p20_14,p20_14,as ∗20·14
+∗21·15,214,references,EXACT,exact,none,EXACT,∗21·13 ∗21·14,T1,,,∗21·13 PARTIAL; ∗21·14 PARTIAL; further back: ∗20·14,p20_15,p20_15,the two citations
+∗21·151,214,references,EXACT,exact,step,PARTIAL,∗21·15 ∗12·11,T3 (∗10·11·28),,,further back: ∗20·14 ∗21·13 ∗21·14,p20_151_a p20_151_1 p20_151_lines,p20_151,"∗10·11·28, cited in ∗20·151, is not cited"
+∗21·16,214,references,EXACT,exact,step,PARTIAL,∗21·12,T1; T3 (∗10·28),,,,p20_16,p20_16,as ∗20·16
+∗21·17,214,references,EXACT,exact,step,PARTIAL,∗21·16 ∗10·1,T1; T3 (∗10·23),,,,p20_17,p20_17,as ∗20·17
+∗21·18,214,references,EXACT,exact,none,EXACT,∗21·11 ∗21·15,T1,,,further back: ∗20·14 ∗21·13 ∗21·14,p20_18_lines,p20_18,the two citations
+∗21·2,214,references,EXACT,exact,generalization,PARTIAL,∗21·15 ∗4·2,T1; T3 (∗11·11),,,further back: ∗20·14 ∗21·13 ∗21·14,p20_2_1 p20_2,p20_2,∗11·11 is not cited
+∗21·21,214,references,EXACT-ANALOGUE,exact,none,EXACT-ANALOGUE,∗21·15 ∗10·32,T1,,,further back: ∗20·14 ∗21·13 ∗21·14,p20_21,p20_21,∗10·32 is cited for two variables
+∗21·22,214,references,EXACT-ANALOGUE,exact,none,EXACT-ANALOGUE,∗21·15 ∗10·301,T1,,,further back: ∗20·14 ∗21·13 ∗21·14,p20_22_lines,p20_22,∗10·301 is cited for two variables
+∗21·23,214,references,EXACT,exact,none,EXACT,∗21·21 ∗21·22,T1,,,further back: ∗20·14 ∗21·13 ∗21·14,p20_23,p20_23,the two citations
+∗21·24,214,references,EXACT,exact,none,EXACT,∗21·21 ∗21·22,T1,,,further back: ∗20·14 ∗21·13 ∗21·14,p20_24,p20_24,the two citations
+∗21·3,214,references,EXACT-ANALOGUE,exact,step,PARTIAL,∗21·1 ∗21·02 ∗10·43 ∗10·35 ∗12·11,T1; T2; T3 (∗10·11·281·32),,,,p21_3,p21_3,"∗10·43 is cited for two variables, and is taken under ""(∃φ)"""
+∗21·31,215,references,EXACT,exact,step,PARTIAL,∗21·15 ∗21·3,T1; T3 (∗11·33),,,further back: ∗20·14 ∗21·13 ∗21·14,p20_31_lines,p20_31,as ∗20·31
+∗21·32,215,references,EXACT,exact,generalization,PARTIAL,∗21·3 ∗21·15,T1; T3 (∗11·11),,,further back: ∗20·14 ∗21·13 ∗21·14,p21_3all p20_32_lines,p20_32,the two citations
+∗21·33,215,references,EXACT,exact,step,PARTIAL,∗21·31 ∗21·3,T1; T3 (∗11·33),,,further back: ∗20·14 ∗21·13 ∗21·14,p20_31_lines p20_33_lines,p20_33,as ∗20·33
+∗21·42,215,references,EXACT,exact,generalization,PARTIAL,∗21·3 ∗21·15,T1; T3 (∗11·11),,,further back: ∗20·14 ∗21·13 ∗21·14,p21_3all p20_32_lines,p20_32,the two citations
+∗21·43,215,references,EXACT,exact,step,PARTIAL,∗21·15 ∗21·3,T1; T3 (∗11·33),,,further back: ∗20·14 ∗21·13 ∗21·14,p20_31_lines,p20_31,as ∗20·31
+∗21·61,215,as in,EXACT-ANALOGUE,exact,none,EXACT-ANALOGUE,∗20·61,T2,,,,p20_61,p20_61,as ∗20·61
+∗21·62,215,as in,RECONSTRUCTED,exact,none,RECONSTRUCTED,∗20·62,T2,E9,,∗20·62 RECONSTRUCTED,g_62,g_62,as ∗20·62
+∗21·63,215,as in,RECONSTRUCTED,exact,none,RECONSTRUCTED,∗20·63,T1; T2,E8,,∗20·63 RECONSTRUCTED,p20_63_b p20_63,p20_63,as ∗20·63
+∗21·631,215,as in,PARTIAL,exact,none,PARTIAL,∗20·631,T2,,as in ∗20·631,∗20·631 PARTIAL; further back: ∗20·13 ∗20·14,g_631,g_631,as ∗20·631
+∗21·632,216,as in,PARTIAL,exact,none,PARTIAL,∗20·632,T2,,as in ∗20·632,∗20·632 PARTIAL,g_632,g_632,as ∗20·632
+∗21·64,216,as in,EXACT-ANALOGUE,exact,none,EXACT-ANALOGUE,∗20·64,T2,,,,p20_64_lines,p20_64,as ∗20·64
+∗21·7,216,as in,EXACT-ANALOGUE,exact,none,EXACT-ANALOGUE,∗20·7,T2,,,,p20_112_lines,p20_112,as ∗20·7

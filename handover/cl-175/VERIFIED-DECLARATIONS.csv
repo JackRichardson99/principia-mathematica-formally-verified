@@ -1,0 +1,159 @@
+declaration,axioms,ci_step,branch,commit,pr
+Principia.SectionAProposals.prem554_by_2_03,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,a2fbc24,#173 (and #179)
+Principia.SectionAProposals.prem554_by_2_16,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,a2fbc24,#173 (and #179)
+Principia.SectionAProposals.line322_derived,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,a2fbc24,#173 (and #179)
+Principia.SectionAProposals.step322_17_args,[propext],Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,a2fbc24,#173 (and #179)
+Principia.SectionAProposals.pm322_printed_route,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,a2fbc24,#173 (and #179)
+Principia.SectionAProposals.A554_eq,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,a2fbc24,#173 (and #179)
+Principia.SectionAProposals.pm554_is_imp,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,a2fbc24,#173 (and #179)
+Principia.SectionAProposals.step554a_by_2_03,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,a2fbc24,#173 (and #179)
+Principia.SectionAProposals.step554a_by_2_16,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,a2fbc24,#173 (and #179)
+Principia.SectionAProposals.step554a_conclusions_differ,"[propext, Quot.sound]",Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,a2fbc24,#173 (and #179)
+Principia.SectionAProposals.step554b_by_2_16,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,a2fbc24,#173 (and #179)
+Principia.SectionAProposals.step554b_not_2_03,[propext],Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,a2fbc24,#173 (and #179)
+Principia.SectionAProposals.route554_by_2_03,none,Check the nine dependency proposals (CL-147),research/cl-147-dependency-investigation,a2fbc24,#173 (and #179)
+M2.SectionB.IndRecord.TraceI.toTrace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.TraceI.toTraceW,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.TraceW.toTraceI,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.traceI_iff,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.wmono,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Trace.lift_finite,"[propext, Quot.sound]","Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.lem_with,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.record_not_determined,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.TraceI.rename,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.TraceI.subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.capture_free_of_images,"[propext, Classical.choice, Quot.sound]","Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.TraceI.freshen_rn,"[propext, Quot.sound]","Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.TraceI.freshen,"[propext, Quot.sound]","Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.TraceI.subst_fresh,"[propext, Classical.choice, Quot.sound]","Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.wfreshen_rn,"[propext, Quot.sound]","Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.wfreshen,"[propext, Quot.sound]","Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.wsubst_fresh,"[propext, Classical.choice, Quot.sound]","Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.pm92_derived,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.pm101_primitive,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Scope921.traced,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Scope922.traced_result,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Identity.pm923,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Identity.pm924,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Scope925.pm925,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Scope932.Printed.printed32,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Scope932.existential,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Scope934.add_routes,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Scope936.reversals,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Scope94.assoc_routes,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Scope95.sum_routes,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Star93.pm93,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Star951.routes51,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Star951.routes52,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.only0,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.subst0,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm921_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm921_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm921_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm922_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm922_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm922_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm923_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm923_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm923_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm924_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm924_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm924_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm925_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm925_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm925_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm932_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm932_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm932_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm933_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm933_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm933_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm934_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm934_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm934_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm935_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm935_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm935_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm936_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm936_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm936_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9361_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9361_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9361_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm937_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm937_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm937_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9371_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9371_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9371_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm94_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm94_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm94_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9401_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9401_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9401_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm941_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm941_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm941_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9411_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9411_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9411_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm942_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm942_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm942_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9421_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9421_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9421_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm95_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm95_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm95_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9501_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9501_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9501_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm951_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm951_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm951_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9511_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9511_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9511_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm952_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm952_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm952_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9521_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9521_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm9521_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm93_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm93_trace,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm93_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm921_coincident_I,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.pm921_coincident_subst,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.fv0,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.fvRc,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.admA,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.hxA,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.admB,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.hxB,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.admE,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.hxE,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.admC,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.hxC,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.admD,none,"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.pilot923,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.pilot924,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.pilot921,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.pilot921_coincident,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.pilot95,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Subst9.Pilot.pilot93,[propext],"Check the individual-witness calculus, its ∗9 copies and substitution (CL-162 to CL-167)",research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Semantics.recording_erases,none,Check the semantic counterparts of the TraceI results (CL-170),research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Semantics.m21_models,none,Check the semantic counterparts of the TraceI results (CL-170),research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Semantics.mGt_models,none,Check the semantic counterparts of the TraceI results (CL-170),research/cl-162-tracew,0b05175,#182
+M2.SectionB.IndRecord.Semantics.pilot921_valid_of,none,Check the semantic counterparts of the TraceI results (CL-170),research/cl-162-tracew,0b05175,#182
+M2.SectionB.Star96.pm96,none,Check the typing statements ∗9·6 to ∗9·63 (CL-169),research/cl-162-tracew,0b05175,#182
+M2.SectionB.Star96.pm961,none,Check the typing statements ∗9·6 to ∗9·63 (CL-169),research/cl-162-tracew,0b05175,#182
+M2.SectionB.Star96.pm962,none,Check the typing statements ∗9·6 to ∗9·63 (CL-169),research/cl-162-tracew,0b05175,#182
+M2.SectionB.Star96.pm963,none,Check the typing statements ∗9·6 to ∗9·63 (CL-169),research/cl-162-tracew,0b05175,#182
+M2.SectionB.Star96.pm96_closed,none,Check the typing statements ∗9·6 to ∗9·63 (CL-169),research/cl-162-tracew,0b05175,#182
+M2.SectionB.Star10P.adm14,none,Check the ∗10·14 pilot (CL-172),research/cl-172-star10-pilot,f60cead,#181
+M2.SectionB.Star10P.pm1014,"[propext, Classical.choice, Quot.sound]",Check the ∗10·14 pilot (CL-172),research/cl-172-star10-pilot,f60cead,#181
+M2.SectionB.Star10P.pm1014_in_G,"[propext, Classical.choice, Quot.sound]",Check the ∗10·14 pilot (CL-172),research/cl-172-star10-pilot,f60cead,#181
+M2.SectionB.Star10P.goal1014_eq,none,Check the ∗10·14 pilot (CL-172),research/cl-172-star10-pilot,f60cead,#181

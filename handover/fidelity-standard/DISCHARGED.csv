@@ -1,0 +1,11 @@
+citation,definition,identity,lean_check,how
+∗14·1,(∗14·01),both sides are (∃b) : φx .≡ₓ. x = b : ψb,def_14_1,rfl
+∗14·101,(∗14·01),the same,def_14_1,rfl
+∗14·11,(∗14·02),both sides are (∃b) : φx .≡ₓ. x = b,def_14_11,rfl
+∗20·1,(∗20·01),both sides are (∃φ) : φ!x .≡ₓ. ψx : f{φ!ẑ},star20_01 p20_1,rfl for one argument; by induction on the list of arguments for any number
+∗21·1,(∗21·01),the same with two arguments,star21_01 p20_1,rfl
+∗20·02,itself,x ∈ φ!ẑ is written φ!x,star20_02,rfl
+∗21·02,itself,"x{φ!(x̂, ŷ)}y is written φ!(x, y)",star21_02,rfl
+∗20·07,itself,(α) . fα is written (φ) . f{ẑ(φ!z)},def_20_07 def_20_07_at,"rfl; at a name, by the substitution lemma"
+∗21·07,itself,"(R) . fR is written (φ) . f{x̂ŷφ!(x, y)}",def_20_07 def_20_07_at,the same
+∗20·071,itself,(∃α) . fα is written (∃φ) . f{ẑ(φ!z)},def_20_071,rfl

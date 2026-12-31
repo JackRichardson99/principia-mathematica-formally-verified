@@ -1,0 +1,27 @@
+proposition,class,A0,A_strict,B_letters,B_expressions,C_expressions,D_expressions,sufficient,necessary,lean_proved,lean_not_derivable_or_reversal,remark
+∗13·1,six,derivable,derivable,derivable,derivable,derivable,derivable,nothing beyond the rules,—,six,,
+∗13·15,six,derivable,derivable,derivable,derivable,derivable,derivable,nothing beyond the rules,—,six,,
+∗13·17,six,derivable,derivable,derivable,derivable,derivable,derivable,nothing beyond the rules,—,six,,
+∗13·18,six,derivable,derivable,derivable,derivable,derivable,derivable,nothing beyond the rules,—,six,,
+∗13·19,six,derivable,derivable,derivable,derivable,derivable,derivable,nothing beyond the rules,—,six,,
+∗13·3,six,derivable,derivable,derivable,derivable,derivable,derivable,nothing beyond the rules,—,six,,
+"∗13·101, ψ predicative",six,derivable,derivable,derivable,derivable,derivable,derivable,nothing beyond the rules,—,six,,
+∗13·16,seven,not derivable,derivable,derivable,derivable,derivable,derivable,"comprehension at ∼φ, or ∗12·1 for expressions",itself,strict_symm,expression_chain; letters_not_symm,
+∗13·11,seven,not derivable,derivable,derivable,derivable,derivable,derivable,∗13·16,gives ∗13·16 back,seven,expression_chain; seven_back,
+∗13·171,seven,not derivable,derivable,derivable,derivable,derivable,derivable,∗13·16,gives ∗13·16 back,seven,expression_chain; seven_back,
+∗13·172,seven,not derivable,derivable,derivable,derivable,derivable,derivable,∗13·16,gives ∗13·16 back,seven,expression_chain; seven_back,
+∗13·181,seven,not derivable,derivable,derivable,derivable,derivable,derivable,∗13·16,gives ∗13·16 back,seven,expression_chain; seven_back,
+∗13·182,seven,not derivable,derivable,derivable,derivable,derivable,derivable,∗13·16,gives ∗13·16 back,seven,expression_chain; seven_back,
+∗13·183,seven,not derivable,derivable,derivable,derivable,derivable,derivable,∗13·16,gives ∗13·16 back,seven,expression_chain; seven_back,
+"∗13·101, ψ of order n ≥ 2",twelve,not derivable,not derivable; derivable where the condition is a matrix of lowest order,"at function letters only; fails at f(x̂,c)",derivable,derivable,derivable,∗12·1 at the condition concerned,itself,expressions_subs,letters_not_subs; twelve_back,
+∗13·12,twelve,not derivable,not derivable; derivable where the condition is a matrix of lowest order,"at function letters only; fails at f(x̂,c)",derivable,derivable,derivable,∗13·16 and ∗13·101 at the condition concerned,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,
+∗13·13,twelve,not derivable,not derivable; derivable where the condition is a matrix of lowest order,"at function letters only; fails at f(x̂,c)",derivable,derivable,derivable,∗13·16 and ∗13·101 at the condition concerned,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,
+∗13·14,twelve,not derivable,not derivable; derivable where the condition is a matrix of lowest order,"at function letters only; fails at f(x̂,c)",derivable,derivable,derivable,∗13·16 and ∗13·101 at the condition concerned,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,
+∗13·191,twelve,not derivable,not derivable; derivable where the condition is a matrix of lowest order,"at function letters only; fails at f(x̂,c)",derivable,derivable,derivable,∗13·16 and ∗13·101 at the condition concerned,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,
+∗13·192,twelve,not derivable,not derivable; derivable where the condition is a matrix of lowest order,"at function letters only; fails at f(x̂,c)",derivable,derivable,derivable,∗13·16 and ∗13·101 at the condition concerned,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,printed_192 uses ∗13·16 uncited; other_192 does not
+∗13·193,twelve,not derivable,not derivable; derivable where the condition is a matrix of lowest order,"at function letters only; fails at f(x̂,c)",derivable,derivable,derivable,∗13·16 and ∗13·101 at the condition concerned,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,
+∗13·194,twelve,not derivable,not derivable; derivable where the condition is a matrix of lowest order,"at function letters only; fails at f(x̂,c)",derivable,derivable,derivable,∗13·16 and ∗13·101 at the condition concerned,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,
+∗13·195,twelve,not derivable,not derivable; derivable where the condition is a matrix of lowest order,"at function letters only; fails at f(x̂,c)",derivable,derivable,derivable,∗13·16 and ∗13·101 at the condition concerned,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,
+∗13·196,twelve,not derivable,not derivable; derivable where the condition is a matrix of lowest order,"at function letters only; fails at f(x̂,c)",derivable,derivable,derivable,∗13·16 and ∗13·101 at the condition concerned,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,
+∗13·21,twelve,not derivable,not derivable; derivable where the condition is a matrix of lowest order,not examined,derivable,derivable,derivable,∗13·16 and ∗13·101 in each place,"gives ∗13·101 back at function letters, with ∗13·16",twelve_two,two_back,printed_21; star13_21_strict without ∗12·1 for a predicative φ
+∗13·22,twelve,not derivable,not derivable; derivable where the condition is a matrix of lowest order,not examined,derivable,derivable,derivable,∗13·16 and ∗13·101 in each place,gives ∗13·101 back at function letters,twelve_two,two_back,printed_22; star13_21_strict without ∗12·1 for a predicative φ

@@ -1,0 +1,76 @@
+number,kind,before,after,derivation,lean_lemma,authority
+∗23·551,omitted reference,x(R⊍S)y,xRy .∨. xSy,"∗23·34, either way",f_cup,the model ∗22·551 has it by T4 (p. 221); carried over by p. 226
+∗23·551,omitted reference,R=S,"xRy ≡ₓ,ᵧ xSy","∗21·43, either way",c20_43,the model ∗22·551 has it by T4 (p. 221); carried over by p. 226
+∗23·56,omitted reference,x(R⊍S)y,xRy .∨. xSy,"∗23·34, either way",f_cup,the model ∗22·56 has it by T4 (p. 221); carried over by p. 226
+∗23·56,omitted reference,R=S,"xRy ≡ₓ,ᵧ xSy","∗21·43, either way",c20_43,the model ∗22·56 has it by T4 (p. 221); carried over by p. 226
+∗23·57,omitted reference,x(R⊍S)y,xRy .∨. xSy,"∗23·34, either way",f_cup,the model ∗22·57 has it by T4 (p. 221); carried over by p. 226
+∗23·57,omitted reference,R=S,"xRy ≡ₓ,ᵧ xSy","∗21·43, either way",c20_43,the model ∗22·57 has it by T4 (p. 221); carried over by p. 226
+∗23·58,omitted reference,x(R⊍S)y,xRy .∨. xSy,"∗23·34, either way",f_cup,the model ∗22·58 has it by T4 (p. 221); carried over by p. 226
+∗23·621,omitted reference,x(R∩̇S)y,xRy . xSy,"∗23·33, either way",f_cap,the model ∗22·621 has it by T4 (p. 221); carried over by p. 226
+∗23·621,omitted reference,R=S,"xRy ≡ₓ,ᵧ xSy","∗21·43, either way",c20_43,the model ∗22·621 has it by T4 (p. 221); carried over by p. 226
+∗23·63,omitted reference,x(R∩̇S)y,xRy . xSy,"∗23·33, either way",f_cap,the model ∗22·63 has it by T4 (p. 221); carried over by p. 226
+∗23·63,omitted reference,x(R⊍S)y,xRy .∨. xSy,"∗23·34, either way",f_cup,the model ∗22·63 has it by T4 (p. 221); carried over by p. 226
+∗23·63,omitted reference,R=S,"xRy ≡ₓ,ᵧ xSy","∗21·43, either way",c20_43,the model ∗22·63 has it by T4 (p. 221); carried over by p. 226
+∗23·63,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11,lines,the model ∗22·63 has it by T4 (p. 222–223); carried over by p. 226
+∗23·632,equation (T4.1),"R=S, R⋐R",R⋐S,"R=S gives xRy ≡ₓ,ᵧ xSy by ∗21·43; then R⋐R gives R⋐S by ∗11·11·32",eq_subR,the model ∗22·632 has it by T4 (p. 221 ; 222–223); carried over by p. 226
+∗23·632,equation (T4.1),R∩̇S=R,R=R∩̇S,"∗21·43, ∗10·32, ∗21·43",eq_turn,the model ∗22·632 has it by T4 (p. 221 ; 222–223); carried over by p. 226
+∗23·633,equation (T4.1),R∩̇S=R,"R=R∩̇S, the hypothesis of ∗23·551","∗21·43, ∗10·32, ∗21·43",eq_turn,the model ∗22·633 has it by T4 (p. 221 ; 222–223); carried over by p. 226
+∗23·64,equation (T4.1),"S∩̇R=R∩̇S, S∩̇R⋐T",R∩̇S⋐T,"the equation gives x(S∩̇R)y ≡ₓ,ᵧ x(R∩̇S)y by ∗21·43; then ∗11·11·32",eq_subL,the model ∗22·64 has it by T4 (p. 221 ; 222–223); carried over by p. 226
+∗23·65,equation (T4.1),"T⊍S=S⊍T, R⋐T⊍S",R⋐S⊍T,"the equation gives x(T⊍S)y ≡ₓ,ᵧ x(S⊍T)y by ∗21·43; then ∗11·11·32",eq_subR,the model ∗22·65 has it by T4 (p. 221 ; 222–223); carried over by p. 226
+∗23·66,omitted reference,x(R⊍S)y,xRy .∨. xSy,"∗23·34, either way",f_cup,the model ∗22·66 has it by T4 (p. 221); carried over by p. 226
+∗23·66,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11 ∗11·32,lines_imp,the model ∗22·66 has it by T4 (p. 222–223); carried over by p. 226
+∗23·69,omitted reference,x(R∩̇S)y,xRy . xSy,"∗23·33, either way",f_cap,the model ∗22·69 has it by T4 (p. 221); carried over by p. 226
+∗23·69,omitted reference,x(R⊍S)y,xRy .∨. xSy,"∗23·34, either way",f_cup,the model ∗22·69 has it by T4 (p. 221); carried over by p. 226
+∗23·69,omitted reference,R=S,"xRy ≡ₓ,ᵧ xSy","∗21·43, either way",c20_43,the model ∗22·69 has it by T4 (p. 221); carried over by p. 226
+∗23·69,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11,lines,the model ∗22·69 has it by T4 (p. 222–223); carried over by p. 226
+∗23·7,omitted reference,x(R⊍S)y,xRy .∨. xSy,"∗23·34, either way",f_cup,the model ∗22·7 has it by T4 (p. 221); carried over by p. 226
+∗23·7,omitted reference,R=S,"xRy ≡ₓ,ᵧ xSy","∗21·43, either way",c20_43,the model ∗22·7 has it by T4 (p. 221); carried over by p. 226
+∗23·7,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11,lines,the model ∗22·7 has it by T4 (p. 222–223); carried over by p. 226
+∗23·72,omitted reference,x(P⊍Q)y,xPy .∨. xQy,"∗23·34, either way",f_cup,the model ∗22·72 has it by T4 (p. 221); carried over by p. 226
+∗23·72,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11 ∗11·32,lines_two,the model ∗22·72 has it by T4 (p. 222–223); carried over by p. 226
+∗23·73,omitted reference,x(P⊍Q)y,xPy .∨. xQy,"∗23·34, either way",f_cup,the model ∗22·73 has it by T4 (p. 221); carried over by p. 226
+∗23·73,omitted reference,P=Q,"xPy ≡ₓ,ᵧ xQy","∗21·43, either way",c20_43,the model ∗22·73 has it by T4 (p. 221); carried over by p. 226
+∗23·73,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11 ∗11·32,lines_imp,the model ∗22·73 has it by T4 (p. 222–223); carried over by p. 226
+∗23·8,omitted reference,x(∸R)y,∼(xRy),"∗23·35, either way",f_neg,the model ∗22·8 has it by T4 (p. 221); carried over by p. 226
+∗23·8,omitted reference,R=S,"xRy ≡ₓ,ᵧ xSy","∗21·43, either way",c20_43,the model ∗22·8 has it by T4 (p. 221); carried over by p. 226
+∗23·8,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11,lines,the model ∗22·8 has it by T4 (p. 222–223); carried over by p. 226
+∗23·81,omitted reference,x(∸R)y,∼(xRy),"∗23·35, either way",f_neg,the model ∗22·81 has it by T4 (p. 221); carried over by p. 226
+∗23·81,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11 ∗11·33,lines_iff,the model ∗22·81 has it by T4 (p. 222–223); carried over by p. 226
+∗23·811,equation (T4.1),∸(∸S)=S,S=∸(∸S),"∗21·43, ∗10·32, ∗21·43",eq_turn,the model ∗22·811 has it by T4 (p. 221 ; 222–223); carried over by p. 226
+∗23·811,equation (T4.1),∸(∸S)⋐∸R,"S⋐∸R, and conversely","each equation gives an equivalence under (x,y) by ∗21·43; then ∗11·11·32",eq_subL,the model ∗22·811 has it by T4 (p. 221 ; 222–223); carried over by p. 226
+∗23·811,omitted reference,x(∸R)y,∼(xRy),"∗23·35, either way",f_neg,the model ∗22·811 has it by T4 (p. 221); carried over by p. 226
+∗23·811,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11 ∗11·33,lines_iff,the model ∗22·811 has it by T4 (p. 222–223); carried over by p. 226
+∗23·82,omitted reference,x(R∩̇S)y,xRy . xSy,"∗23·33, either way",f_cap,the model ∗22·82 has it by T4 (p. 221); carried over by p. 226
+∗23·82,omitted reference,x(∸R)y,∼(xRy),"∗23·35, either way",f_neg,the model ∗22·82 has it by T4 (p. 221); carried over by p. 226
+∗23·82,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11 ∗11·33,lines_iff,the model ∗22·82 has it by T4 (p. 222–223); carried over by p. 226
+∗23·83,omitted reference,x(∸R)y,∼(xRy),"∗23·35, either way",f_neg,the model ∗22·83 has it by T4 (p. 221); carried over by p. 226
+∗23·83,omitted reference,R=S,"xRy ≡ₓ,ᵧ xSy","∗21·43, either way",c20_43,the model ∗22·83 has it by T4 (p. 221); carried over by p. 226
+∗23·83,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11 ∗11·33,lines_iff,the model ∗22·83 has it by T4 (p. 222–223); carried over by p. 226
+∗23·831,omitted reference,x(∸R)y,∼(xRy),"∗23·35, either way",f_neg,the model ∗22·831 has it by T4 (p. 221); carried over by p. 226
+∗23·831,omitted reference,R=S,"xRy ≡ₓ,ᵧ xSy","∗21·43, either way",c20_43,the model ∗22·831 has it by T4 (p. 221); carried over by p. 226
+∗23·831,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11 ∗11·33,lines_iff,the model ∗22·831 has it by T4 (p. 222–223); carried over by p. 226
+∗23·84,omitted reference,x(R∩̇S)y,xRy . xSy,"∗23·33, either way",f_cap,the model ∗22·84 has it by T4 (p. 221); carried over by p. 226
+∗23·84,omitted reference,x(R⊍S)y,xRy .∨. xSy,"∗23·34, either way",f_cup,the model ∗22·84 has it by T4 (p. 221); carried over by p. 226
+∗23·84,omitted reference,x(∸R)y,∼(xRy),"∗23·35, either way",f_neg,the model ∗22·84 has it by T4 (p. 221); carried over by p. 226
+∗23·84,omitted reference,R=S,"xRy ≡ₓ,ᵧ xSy","∗21·43, either way",c20_43,the model ∗22·84 has it by T4 (p. 221); carried over by p. 226
+∗23·84,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11,lines,the model ∗22·84 has it by T4 (p. 222–223); carried over by p. 226
+∗23·85,equation (T4.1),∸(R∩̇S)=∸R⊍∸S,"∸R⊍∸S=∸(R∩̇S), the right side of ∗23·831","∗21·43, ∗10·32, ∗21·43",eq_turn,the model ∗22·85 has it by T4 (p. 221 ; 222–223); carried over by p. 226
+∗23·86,omitted reference,x(R∩̇S)y,xRy . xSy,"∗23·33, either way",f_cap,the model ∗22·86 has it by T4 (p. 221); carried over by p. 226
+∗23·86,omitted reference,x(R⊍S)y,xRy .∨. xSy,"∗23·34, either way",f_cup,the model ∗22·86 has it by T4 (p. 221); carried over by p. 226
+∗23·86,omitted reference,x(∸R)y,∼(xRy),"∗23·35, either way",f_neg,the model ∗22·86 has it by T4 (p. 221); carried over by p. 226
+∗23·86,omitted reference,R=S,"xRy ≡ₓ,ᵧ xSy","∗21·43, either way",c20_43,the model ∗22·86 has it by T4 (p. 221); carried over by p. 226
+∗23·86,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11,lines,the model ∗22·86 has it by T4 (p. 222–223); carried over by p. 226
+∗23·87,equation (T4.1),∸(∸R∩̇∸S)=R⊍S,"R⊍S=∸(∸R∩̇∸S), the right side of ∗23·831","∗21·43, ∗10·32, ∗21·43",eq_turn,the model ∗22·87 has it by T4 (p. 221 ; 222–223); carried over by p. 226
+∗23·88,omitted reference,x(R⊍S)y,xRy .∨. xSy,"∗23·34, either way",f_cup,the model ∗22·88 has it by T4 (p. 221); carried over by p. 226
+∗23·88,omitted reference,x(∸R)y,∼(xRy),"∗23·35, either way",f_neg,the model ∗22·88 has it by T4 (p. 221); carried over by p. 226
+∗23·88,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11,lines,the model ∗22·88 has it by T4 (p. 222–223); carried over by p. 226
+∗23·89,omitted reference,x(R∩̇S)y,xRy . xSy,"∗23·33, either way",f_cap,the model ∗22·89 has it by T4 (p. 221); carried over by p. 226
+∗23·89,omitted reference,x(∸R)y,∼(xRy),"∗23·35, either way",f_neg,the model ∗22·89 has it by T4 (p. 221); carried over by p. 226
+∗23·89,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11,lines,the model ∗22·89 has it by T4 (p. 222–223); carried over by p. 226
+∗23·9,omitted reference,x(R∩̇S)y,xRy . xSy,"∗23·33, either way",f_cap,the model ∗22·9 has it by T4 (p. 221); carried over by p. 226
+∗23·9,omitted reference,x(R⊍S)y,xRy .∨. xSy,"∗23·34, either way",f_cup,the model ∗22·9 has it by T4 (p. 221); carried over by p. 226
+∗23·9,omitted reference,x(∸R)y,∼(xRy),"∗23·35, either way",f_neg,the model ∗22·9 has it by T4 (p. 221); carried over by p. 226
+∗23·9,omitted reference,R=S,"xRy ≡ₓ,ᵧ xSy","∗21·43, either way",c20_43,the model ∗22·9 has it by T4 (p. 221); carried over by p. 226
+∗23·9,process of p. 223,"the line in x, y, from ∗1 to ∗5 and what is above","the same under (x,y), as the proposition or ∗21·43 has it",∗11·11,lines,the model ∗22·9 has it by T4 (p. 222–223); carried over by p. 226
+∗23·92,equation (T4.1),R⊍S=S,S=R⊍S,"∗21·43, ∗10·32, ∗21·43",eq_turn,the model ∗22·92 has it by T4 (p. 221 ; 222–223); carried over by p. 226
+∗23·92,equation (T4.1),"S=R⊍S, R⊍S=R⊍(S∸R)",S=R⊍(S∸R),"∗21·43 at both, ∗10·301, ∗21·43",eq_join,the model ∗22·92 has it by T4 (p. 221 ; 222–223); carried over by p. 226

@@ -1,0 +1,28 @@
+number,page,kind,statement_as_printed,statement_proved,statement_fidelity,emendation,authority_for_emendation,page_note,lean
+∗31·01,252,definition,"Cnv = Q̂P̂{xQy .≡ₓ,ᵧ. yPx}","Cnv = Q̂P̂{xQy .≡ₓ,ᵧ. yPx}, ""Q Cnv P"" being by ∗21·08",AS PRINTED,,,,star31_01
+∗31·02,252,definition,P̆ = x̂ŷ(yPx),P̆ = x̂ŷ(yPx),AS PRINTED,,,,star31_02
+∗31·1,252,proposition,"Q Cnv P .≡: xQy .≡ₓ,ᵧ. yPx","Q Cnv P .≡: xQy .≡ₓ,ᵧ. yPx",AS PRINTED,,,,p31_1
+∗31·101,252,proposition,Q Cnv P . R Cnv P .⊃. Q = R,Q Cnv P . R Cnv P .⊃. Q = R,AS PRINTED,,,,p31_101
+∗31·11,252,proposition,xP̆y .≡. yPx,xP̆y .≡. yPx,AS PRINTED,,,also p. 252 above the definitions,p31_11
+∗31·111,252,proposition,P̆ Cnv P,P̆ Cnv P,AS PRINTED,,,,p31_111
+∗31·12,252,proposition,P̆ = CnvʻP,P̆ = CnvʻP,AS PRINTED,,,,p31_12
+∗31·13,252,proposition,E! CnvʻP,E! CnvʻP,AS PRINTED,,,also p. 251,p31_13
+∗31·131,252,proposition,x(CnvʻP)y .≡. yPx,x(CnvʻP)y .≡. yPx,AS PRINTED,,,also p. 252 above the definitions,p31_131
+∗31·132,252,proposition,Q Cnv P .≡. Q = CnvʻP .≡. Q = P̆,Q Cnv P .≡. Q = CnvʻP .≡. Q = P̆,AS PRINTED,,,"read as ""p ≡ q . q ≡ r"", as at ∗30·33",p31_132
+∗31·14,252,proposition,Cnvʻ(P ∩̇ Q) = CnvʻP ∩̇ CnvʻQ,Cnvʻ(P ∩̇ Q) = CnvʻP ∩̇ CnvʻQ,AS PRINTED,,,,p31_14
+∗31·15,252,proposition,Cnvʻ(P ⊍ Q) = CnvʻP ⊍ CnvʻQ,Cnvʻ(P ⊍ Q) = CnvʻP ⊍ CnvʻQ,AS PRINTED,,,,p31_15
+∗31·16,253,proposition,Cnvʻ∸P = ∸(CnvʻP),Cnvʻ∸P = ∸(CnvʻP),AS PRINTED,,,,p31_16
+∗31·17,253,proposition,y = P̆ʻx .≡: xPz .≡_z. z = y,y = P̆ʻx .≡: xPz .≡_z. z = y,AS PRINTED,,,,p31_17
+∗31·18,253,proposition,E! P̆ʻx .≡: (∃y) : xPz .≡_z. z = y,E! P̆ʻx .≡: (∃y) : xPz .≡_z. z = y,AS PRINTED,,,,p31_18
+∗31·21,253,proposition,CnvʻΛ̇ = Λ̇,CnvʻΛ̇ = Λ̇,AS PRINTED,,,,p31_21
+∗31·22,253,proposition,CnvʻV̇ = V̇,CnvʻV̇ = V̇,AS PRINTED,,,,p31_22
+∗31·23,253,proposition,P̆ = V̇ .≡. P = V̇,P̆ = V̇ .≡. P = V̇,AS PRINTED,,,,p31_23
+∗31·24,253,proposition,P̆ = Λ̇ .≡. P = Λ̇,P̆ = Λ̇ .≡. P = Λ̇,AS PRINTED,,,,p31_24
+∗31·32,253,proposition,P = Q .≡. P̆ = Q̆,P = Q .≡. P̆ = Q̆,AS PRINTED,,,also p. 251,p31_32
+∗31·33,253,proposition,CnvʻCnvʻP = P,CnvʻCnvʻP = P,AS PRINTED,,,also p. 251,p31_33
+∗31·34,254,proposition,P = Q̆ .≡. Q = P̆,P = Q̆ .≡. Q = P̆,AS PRINTED,,,,p31_34
+∗31·4,254,proposition,P ⋐ Q .≡. P̆ ⋐ Q̆,P ⋐ Q .≡. P̆ ⋐ Q̆,AS PRINTED,,,,p31_4
+∗31·41,254,proposition,P ⋐ Q̆ .≡. P̆ ⋐ Q,P ⋐ Q̆ .≡. P̆ ⋐ Q,AS PRINTED,,,,p31_41
+∗31·5,254,proposition,∃̇!P .≡. ∃̇!P̆,∃̇!P .≡. ∃̇!P̆,AS PRINTED,,,,p31_5
+∗31·51,254,proposition,(P) . fP̆ .≡. (P) . fP,(P) . fP̆ .≡. (P) . fP,AS PRINTED,,,,p31_51
+∗31·52,254,proposition,(∃P) . fP̆ .≡. (∃P) . fP,(∃P) . fP̆ .≡. (∃P) . fP,AS PRINTED,,,,p31_52

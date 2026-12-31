@@ -1,0 +1,177 @@
+number,least_premisses_proved,necessity,premiss_shown_necessary,lean_proof,lean_necessary,table
+∗13·1,nothing beyond the rules,nothing to need,,six,,cc-090
+∗13·15,nothing beyond the rules,nothing to need,,six,,cc-090
+∗13·17,nothing beyond the rules,nothing to need,,six,,cc-090
+∗13·18,nothing beyond the rules,nothing to need,,six,,cc-090
+∗13·19,nothing beyond the rules,nothing to need,,six,,cc-090
+∗13·3,nothing beyond the rules,nothing to need,,six,,cc-090
+"∗13·101, ψ predicative",nothing beyond the rules,nothing to need,,six,,cc-090
+∗13·16,"comprehension at ∼φ, or ∗12·1 for expressions",yes,itself,strict_symm,expression_chain; letters_not_symm,cc-090
+∗13·11,∗13·16,yes,gives ∗13·16 back,seven,expression_chain; seven_back,cc-090
+∗13·171,∗13·16,yes,gives ∗13·16 back,seven,expression_chain; seven_back,cc-090
+∗13·172,∗13·16,yes,gives ∗13·16 back,seven,expression_chain; seven_back,cc-090
+∗13·181,∗13·16,yes,gives ∗13·16 back,seven,expression_chain; seven_back,cc-090
+∗13·182,∗13·16,yes,gives ∗13·16 back,seven,expression_chain; seven_back,cc-090
+∗13·183,∗13·16,yes,gives ∗13·16 back,seven,expression_chain; seven_back,cc-090
+"∗13·101, ψ of order n ≥ 2",∗12·1 at the condition concerned,yes,itself,expressions_subs,letters_not_subs; twelve_back,cc-090
+∗13·12,∗13·16 and ∗13·101 at the condition concerned,yes,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,cc-090
+∗13·13,∗13·16 and ∗13·101 at the condition concerned,yes,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,cc-090
+∗13·14,∗13·16 and ∗13·101 at the condition concerned,yes,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,cc-090
+∗13·191,∗13·16 and ∗13·101 at the condition concerned,yes,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,cc-090
+∗13·192,∗13·16 and ∗13·101 at the condition concerned,yes,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,cc-090
+∗13·193,∗13·16 and ∗13·101 at the condition concerned,yes,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,cc-090
+∗13·194,∗13·16 and ∗13·101 at the condition concerned,yes,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,cc-090
+∗13·195,∗13·16 and ∗13·101 at the condition concerned,yes,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,cc-090
+∗13·196,∗13·16 and ∗13·101 at the condition concerned,yes,gives ∗13·101 back,twelve,letters_not_subs; twelve_back,cc-090
+∗13·21,∗13·16 and ∗13·101 in each place,yes,"gives ∗13·101 back at function letters, with ∗13·16",twelve_two,two_back,cc-090
+∗13·22,∗13·16 and ∗13·101 in each place,yes,gives ∗13·101 back at function letters,twelve_two,two_back,cc-090
+∗14·1,nothing beyond the rules,nothing to need,,star14_1,,cc-120
+∗14·101,nothing beyond the rules,nothing to need,,star14_1,,cc-120
+∗14·11,nothing beyond the rules,nothing to need,,star14_11,,cc-120
+∗14·111,nothing beyond the rules,nothing to need,,star14_111,,cc-120
+∗14·112,nothing beyond the rules,nothing to need,,star14_112,,cc-120
+∗14·113,nothing beyond the rules,nothing to need,,star14_113,,cc-120
+∗14·12,∗13·16,yes,yes,star14_12,need_symm,cc-120
+∗14·121,nothing beyond the rules,nothing to need,,star14_121,,cc-120
+∗14·122,"∗13·101 at the condition concerned, with ∗13·16",yes,yes,star14_122,need_122 of_rsub,cc-120
+∗14·123,"∗13·101 at the condition concerned, with ∗13·16",yes,yes,star14_123,need_123 of_rsub,cc-120
+∗14·124,"∗13·101 at the condition concerned, with ∗13·16",yes,yes,star14_124,need_124_symm need_124_subs,cc-120
+∗14·13,∗13·16,yes,yes,star14_13,need_symm,cc-120
+∗14·131,∗13·16,yes,yes,star14_131,need_symm,cc-120
+∗14·14,nothing beyond the rules,nothing to need,,star14_14,,cc-120
+∗14·142,nothing beyond the rules,nothing to need,,star14_142,,cc-120
+∗14·144,nothing beyond the rules,nothing to need,,star14_144,,cc-120
+∗14·145,∗13·16,yes,yes,star14_145,need_symm,cc-120
+∗14·15,"∗13·101 at the condition concerned, with ∗13·16",yes,yes,star14_15,need_subs,cc-120
+∗14·16,∗13·16,yes,yes,star14_16,need_symm,cc-120
+∗14·17,∗13·16 and (∃ψ).ψ!b,yes,yes,star14_17,need_17,cc-120
+∗14·171,∗13·16 and (∃ψ).ψ!b,yes,yes,star14_171,need_17,cc-120
+∗14·18,nothing beyond the rules,nothing to need,,star14_18,,cc-120
+∗14·2,nothing beyond the rules,nothing to need,,star14_2,,cc-120
+∗14·201,nothing beyond the rules,nothing to need,,star14_201,,cc-120
+∗14·202,∗13·16,yes,yes,star14_202,need_symm,cc-120
+∗14·203,"∗13·101 at the condition concerned, with ∗13·16",yes,yes,star14_203,need_subs,cc-120
+∗14·204,nothing beyond the rules,nothing to need,,star14_204,,cc-120
+∗14·205,∗13·16,yes,yes,star14_205,need_symm,cc-120
+∗14·21,nothing beyond the rules,nothing to need,,star14_21,,cc-120
+∗14·22,nothing beyond the rules,nothing to need,,star14_22,,cc-120
+∗14·23,nothing beyond the rules,nothing to need,,star14_23,,cc-120
+∗14·24,nothing beyond the rules,nothing to need,,star14_24,,cc-120
+∗14·241,nothing beyond the rules,nothing to need,,star14_241,,cc-120
+∗14·242,"∗13·101 at the condition concerned, with ∗13·16",yes,yes,star14_242,need_subs,cc-120
+∗14·25,"∗13·101 at the condition concerned, with ∗13·16",yes,yes,star14_25,need_subs,cc-120
+∗14·26,"∗13·101 at the condition concerned, with ∗13·16",yes,yes,star14_26,need_26 of_rsub,cc-120
+∗14·27,∗13·16,yes,yes,star14_27,need_symm,cc-120
+∗14·271,nothing beyond the rules,nothing to need,,star14_271,,cc-120
+∗14·272,nothing beyond the rules,nothing to need,,star14_272,,cc-120
+∗14·28,nothing beyond the rules,nothing to need,,star14_28,,cc-120
+∗14·3,x = y . y = x .⊃. χx ⊃ χy,yes,yes,star14_3 star14_3_mutual star14_3_put star14_3_letter,need_3,cc-120
+∗14·31,nothing beyond the rules,nothing to need,,star14_31,,cc-120
+∗14·32,x = y . y = x .⊃. χx ⊃ χy,yes,yes,star14_32 scope_mutual,need_scope,cc-120
+∗14·33,nothing beyond the rules,nothing to need,,star14_33,,cc-120
+∗14·331,x = y . y = x .⊃. χx ⊃ χy,yes,yes,star14_331 scope_mutual,need_scope,cc-120
+∗14·332,x = y . y = x .⊃. χx ⊃ χy,yes,yes,star14_332 scope_mutual,need_scope,cc-120
+∗14·34,nothing beyond the rules,nothing to need,,star14_34,,cc-120
+∗20·1,none,nothing to need,,g_1,,cc-120
+∗20·11,none,nothing to need,,g_11,,cc-120
+∗20·111,none,nothing to need,,g_111,,cc-120
+∗20·112,∗12·1 at f,not shown,,g_112,,cc-120
+∗20·12,∗12·1 at ψ,yes,yes,g_12,need_red,cc-120
+∗20·13,∗12·1 at ψ,yes,yes,g_13,need_red,cc-120
+∗20·14,Leib,yes,yes (Leib),g_14,need_leib,cc-120
+∗20·15,∗12·1 at ψ; Leib,yes,yes,g_15,need_red,cc-120
+∗20·151,∗12·1 at ψ,yes,yes,g_151,need_red,cc-120
+∗20·16,∗12·1 at ψ,not shown,,g_16,,cc-120
+∗20·17,∗12·1 at ψ,not shown,,g_17,,cc-120
+∗20·18,Leib,yes,yes (Leib),g_18,need_leib_18,cc-120
+∗20·19,∗12·1 at ψ; Mem,not shown,,g_19,,cc-120
+∗20·191,∗12·1 at ψ; Mem,not shown,,g_191,,cc-120
+∗20·2,∗12·1 at ψ,yes,yes,g_2,g_2,cc-120
+∗20·21,Leib,not shown,,g_21,,cc-120
+∗20·22,Leib,not shown,,g_22,,cc-120
+∗20·23,Leib,not shown,,g_22,,cc-120
+∗20·24,Leib,not shown,,g_22,,cc-120
+∗20·25,∗12·1 at ψ; Leib,not shown,,g_25,,cc-120
+∗20·3,"∗12·1 at ψ, if anything satisfies ψ",yes,yes,m_3,m_3_iff,cc-120
+∗20·31,∗12·1 at ψ; Leib; ∗12·1 at χ,not shown,,m_31,,cc-120
+∗20·32,∗12·1 at ψ,not shown,,m_32,,cc-120
+∗20·33,∗12·1 at ψ; Leib,not shown,,m_33,,cc-120
+∗20·34,none,nothing to need,,star20_34,,cc-120
+∗20·35,∗13·16,yes,yes,star20_35,star20_35_needs,cc-120
+∗20·4,"∗12·1 at ""(∃φ).α = ẑ(φ!z)""",not shown,,g_4,,cc-120
+∗20·41,"∗12·1 at ψ; ∗12·1 at ""(∃φ).α = ẑ(φ!z)""",not shown,,m_41,,cc-120
+∗20·42,∗12·1 at ψ,not shown,,m_32,,cc-120
+∗20·43,∗12·1 at ψ; Leib; ∗12·1 at χ,not shown,,m_31,,cc-120
+∗20·5,∗12·1 at ψ,not shown,,star20_5,,cc-120
+∗20·51,∗13·16; existence of a predicative function true of b,not shown,,star20_51,,cc-120
+∗20·52,∗13·16; the same for every b,not shown,,star20_52,,cc-120
+∗20·53,∗12·1 at ψ; Leib,not shown,,g_53,,cc-120
+∗20·54,∗12·1 at ψ; Leib,not shown,,g_54,,cc-120
+∗20·55,∗12·1 at ψ; Leib,not shown,,m_55,,cc-120
+∗20·56,∗12·1 at ψ; Leib,not shown,,m_56,,cc-120
+∗20·57,Leib,not shown,,g_57,,cc-120
+∗20·58,∗12·1 at ψ,not shown,,g_58,,cc-120
+∗20·59,Leib,not shown,,g_59,,cc-120
+∗20·6,none,nothing to need,,g_6,,cc-120
+∗20·61,none,nothing to need,,g_61,,cc-120
+∗20·62,none,nothing to need,,g_62,,cc-120
+∗20·63,none,nothing to need,,g_63,,cc-120
+∗20·631,none,nothing to need,,g_631,,cc-120
+∗20·632,none,nothing to need,,g_632,,cc-120
+∗20·633,none,nothing to need,,g_633,,cc-120
+∗20·64,none,nothing to need,,g_64,,cc-120
+∗20·7,∗12·1 at f,not shown,,g_112,,cc-120
+∗20·701,∗12·11 at f,not shown,,g_701,,cc-120
+∗20·702,∗12·11 at f,not shown,,g_702,,cc-120
+∗20·703,∗12·11 at f,not shown,,g_703,,cc-120
+∗20·71,∗12·1 at ψ; Mem,not shown,,g_19,,cc-120
+∗20·8,∗12·1 at φ ∨ ∼φ,not shown,,star20_8,,cc-120
+∗20·81,∗12·1 at φ ∨ ∼φ,not shown,,star20_81,,cc-120
+∗21·1,none,nothing to need,,g_1,,cc-120
+∗21·11,none,nothing to need,,g_11,,cc-120
+∗21·111,none,nothing to need,,g_111,,cc-120
+∗21·112,∗12·1 at f,not shown,,g_112,,cc-120
+∗21·12,∗12·11 at ψ,yes,yes,g_12,need_red,cc-120
+∗21·13,∗12·11 at ψ,yes,yes,g_13,need_red,cc-120
+∗21·14,Leib,yes,yes (Leib),g_14,need_leib,cc-120
+∗21·15,∗12·11 at ψ; Leib,yes,yes,g_15,need_red,cc-120
+∗21·151,∗12·11 at ψ,yes,yes,g_151,need_red,cc-120
+∗21·16,∗12·11 at ψ,not shown,,g_16,,cc-120
+∗21·17,∗12·11 at ψ,not shown,,g_17,,cc-120
+∗21·18,Leib,yes,yes (Leib),g_18,need_leib_18,cc-120
+∗21·19,∗12·11 at ψ; Mem,not shown,,g_19,,cc-120
+∗21·191,∗12·11 at ψ; Mem,not shown,,g_191,,cc-120
+∗21·2,∗12·11 at ψ,yes,yes,g_2,g_2,cc-120
+∗21·21,Leib,not shown,,g_21,,cc-120
+∗21·22,Leib,not shown,,g_22,,cc-120
+∗21·23,Leib,not shown,,g_22,,cc-120
+∗21·24,Leib,not shown,,g_22,,cc-120
+∗21·3,"∗12·11 at ψ, if anything satisfies ψ",yes,yes,m_3,m_3_iff,cc-120
+∗21·31,∗12·11 at ψ; Leib; ∗12·11 at χ,not shown,,m_31,,cc-120
+∗21·32,∗12·11 at ψ,not shown,,m_32,,cc-120
+∗21·33,∗12·11 at ψ; Leib,not shown,,m_33,,cc-120
+∗21·4,"∗12·1 at ""(∃φ).α = ẑ(φ!z)""",not shown,,g_4,,cc-120
+∗21·41,"∗12·11 at ψ; ∗12·1 at ""(∃φ).α = ẑ(φ!z)""",not shown,,m_41,,cc-120
+∗21·42,∗12·11 at ψ,not shown,,m_32,,cc-120
+∗21·43,∗12·11 at ψ; Leib; ∗12·11 at χ,not shown,,m_31,,cc-120
+∗21·53,∗12·11 at ψ; Leib,not shown,,g_53,,cc-120
+∗21·54,∗12·11 at ψ; Leib,not shown,,g_54,,cc-120
+∗21·55,∗12·11 at ψ; Leib,not shown,,m_55,,cc-120
+∗21·56,∗12·11 at ψ; Leib,not shown,,m_56,,cc-120
+∗21·57,Leib,not shown,,g_57,,cc-120
+∗21·58,∗12·11 at ψ,not shown,,g_58,,cc-120
+∗21·6,none,nothing to need,,g_6,,cc-120
+∗21·61,none,nothing to need,,g_61,,cc-120
+∗21·62,none,nothing to need,,g_62,,cc-120
+∗21·63,none,nothing to need,,g_63,,cc-120
+∗21·631,none,nothing to need,,g_631,,cc-120
+∗21·632,none,nothing to need,,g_632,,cc-120
+∗21·633,none,nothing to need,,g_633,,cc-120
+∗21·64,none,nothing to need,,g_64,,cc-120
+∗21·7,∗12·1 at f,not shown,,g_112,,cc-120
+∗21·701,∗12·11 at f,not shown,,g_701,,cc-120
+∗21·702,∗12·11 at f,not shown,,g_702,,cc-120
+∗21·703,∗12·11 at f,not shown,,g_703,,cc-120
+∗21·704,∗12·11 at f,not shown,,g_703,,cc-120
+∗21·705,∗12·11 at f,not shown,,g_703,,cc-120
+∗21·71,∗12·11 at ψ; Mem,not shown,,g_19,,cc-120

@@ -1,0 +1,7 @@
+number,page,direction_in_pm,order_before,order_after,which,why_forced,lean
+∗20·701,208,"The proof proceeds as in ∗20·112, using ∗12·11 instead of ∗12·1",(φ) : (x),(x) : (φ),1,"∗12·11 gives f(φ!ẑ, x) .≡_{φ,x}. g!(φ!ẑ, x), which by ∗11·01 is (φ) : (x). The proof of ∗20·112 then cites ∗20·111, whose hypothesis is ≡_φ alone. So it applies to f(φ!ẑ, x) only with x fixed, that is, with (x) outside (φ)",forced_701 cite11_2 p20_111_under
+∗20·701,208,the same,(x) : (φ),(φ) : (x),2,"∗20·111 with x fixed gives (x) : (φ), and the proposition is printed with ≡_{φ,x}",forced_701 p20_701_std
+∗20·702,208,Proof as in ∗20·701,(x) : (φ),(φ) : (x),"1, and no other","∗12·11 at f(x, φ!ẑ) gives (x) : (φ), so ∗20·111 applies at once. The proposition is printed with ≡_{φ,x}, not ≡_{x,φ}",forced_702 p20_702_std
+∗21·701,216,Proof as in ∗20·701,(R) : (x),(x) : (R),1,"as ∗20·701, ∗21·111 standing for ∗20·111",forced_701 cite11_2 p20_111_under
+∗21·701,216,the same,(x) : (R),(R) : (x),2,as ∗20·701,forced_701 p20_701_std
+∗21·702,216,Proof as in ∗20·702,(x) : (R),(R) : (x),"1, and no other","as ∗20·702: the proposition is printed with ≡_{R,x}",forced_702 p20_702_std

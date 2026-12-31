@@ -1,0 +1,71 @@
+number,step,printed_before,printed_after,rules,pm_rule,lean_lemma,asked_by
+∗34·11,first line,xRy .≡. y ∈ R⃖ʻx : ySz .≡. y ∈ S⃗ʻz,(∃y) . xRy . ySz .≡. (∃y) . y ∈ R⃖ʻx . y ∈ S⃗ʻz,T3-09,∗10·11·281,n10_281,PM
+∗34·11,second line,y ∈ R⃖ʻx . y ∈ S⃗ʻz .≡. y ∈ R⃖ʻx ∩ S⃗ʻz,the same under (∃y) on both sides,T3-09,∗10·11·281,n10_281,PM
+∗34·12,between ∗34·11 and ∗21·33,x(R | S)z .≡. ∃! (R⃖ʻx ∩ S⃗ʻz),"the same with (x,z), as ∗21·33 has it",T3-01,∗11·11,gen2,PM
+∗34·2,third line,zRy .≡. yR̆z : ySx .≡. xS̆y,(∃y) . zRy . ySx .≡. (∃y) . yR̆z . xS̆y,T3-09,∗10·11·281,ex_iff,PM
+∗34·21,"first line, before ∗10·281",x(P | Q)z .≡. (∃y) . xPy . yQz,"the same, with zRw on both sides, with (z)",T3-01,∗10·11,ex_iff,PM
+∗34·21,"third line, before ∗10·281",y(Q | R)w .≡. (∃z) . yQz . zRw,"the same, with xPy on both sides, with (y)",T3-01,∗10·11,ex_iff,PM
+∗34·23,second line,z(Q ∩̇ R)y .≡. zQy . zRy,(∃z) . xPz . z(Q ∩̇ R)y .≡: (∃z) . xPz . zQy . zRy,T3-09,∗10·11·281,ex_iff,PM
+∗34·24,"second line, as at ∗34·23",x(P ∩̇ Q)z .≡. xPz . xQz,(∃z) . x(P ∩̇ Q)z . zRy .≡: (∃z) . xPz . xQz . zRy,T3-09,∗10·11·281,ex_iff,"PM, in the model"
+∗34·25,"first line, before ∗10·281",z(Q ⊍ R)y .≡: zQy .∨. zRy,"the same, with xPz on both sides, with (z)",T3-01,∗10·11,ex_iff,PM
+∗34·25,"second line, before ∗10·281",xPz : zQy .∨. zRy .≡: xPz . zQy .∨. xPz . zRy,the same with (z),T3-01,∗10·11,ex_iff,PM
+∗34·26,"first and second line, before ∗10·281, as at ∗34·25",x(P ⊍ Q)z .≡: xPz .∨. xQz,"the same, with zRy on both sides, with (z)",T3-01,∗10·11,ex_iff,"PM, in the model"
+∗34·27,second line,"xRy . yPz .≡. xR′y . yPz, in the hypothesis",the same with (z),T3-02,∗10·11·21,genC2,PM
+∗34·27,third line,(y) : xRy . yPz .≡. xR′y . yPz :⊃: (∃y) . xRy . yPz .≡. (∃y) . xR′y . yPz,the same with (x) and (z) on both sides of ⊃,T3-06,∗11·11·32,genC2,PM
+∗34·28,"second line, as at ∗34·27","xPy . yRz .≡. xPy . yR′z, in the hypothesis",the same with (x),T3-02,∗10·11·21,genC2,"PM, in the model"
+∗34·28,"third line, as at ∗34·27",(y) : xPy . yRz .≡. xPy . yR′z :⊃: (∃y) . xPy . yRz .≡. (∃y) . xPy . yR′z,the same with (x) and (z) on both sides of ⊃,T3-06,∗11·11·32,genC2,"PM, in the model"
+∗34·3,second line,x(P | Q)y .≡. (∃z) . xPz . zQy,"(∃x,y) . x(P | Q)y .≡: (∃x,y) : (∃z) . xPz . zQy",T3-09,∗11·11·341,n10_281,PM
+∗34·3,sixth line,"(∃x,y) . xPz . zQy .≡: (∃x) . xPz : (∃y) . zQy",the same under (∃z) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗34·3,seventh line,(∃x) . xPz .≡. z ∈ ᗡʻP : (∃y) . zQy .≡. z ∈ DʻQ,(∃z) : (∃x) . xPz : (∃y) . zQy .≡: (∃z) . z ∈ ᗡʻP . z ∈ DʻQ,T3-09,∗10·11·281,ex_iff,PM
+∗34·3,eighth line,z ∈ ᗡʻP . z ∈ DʻQ .≡. z ∈ ᗡʻP ∩ DʻQ,the same under (∃z) on both sides,T3-09,∗10·11·281,ex_iff,PM
+∗34·302,"in Lean, first line",what ∗33·16 and ∗22·34 give of x ∈ CʻP and x ∈ CʻQ,"x ∈ ᗡʻP ∩ DʻQ .⊃ₓ. x ∈ CʻP ∩ CʻQ, and the like for Q and P",T3-06,∗10·11·27,mkF,"ours: one step in the propositional calculus under (x), where PM would have ∗22·58·49"
+∗34·33,second line,xRy .≡. xRy . xRy,(∃y) . xRy .≡. (∃y) . xRy . xRy,T3-09,∗10·11·281,ex_iff,PM
+∗34·33,third line,xRy .≡. yR̆x,(∃y) . xRy . xRy .≡. (∃y) . xRy . yR̆x,T3-09,∗10·11·281,ex_iff,PM
+∗34·35,third line,x ∈ ᗡʻR .≡ₓ. x ∈ ᗡʻR ∩ DʻP,x ∈ ᗡʻR .⊃ₓ. x ∈ ᗡʻR ∩ DʻP,T3-06,∗10·11·27,lnI,PM
+∗34·35,third line,x ∈ ᗡʻR .⊃ₓ. x ∈ ᗡʻR ∩ DʻP,∃! ᗡʻR .⊃. ∃! (ᗡʻR ∩ DʻP),T3-08,∗10·11·28,n10_28,PM
+∗34·351,"third line, as at ∗34·35",x ∈ DʻR .≡ₓ. x ∈ DʻR ∩ ᗡʻP,x ∈ DʻR .⊃ₓ. x ∈ DʻR ∩ ᗡʻP,T3-06,∗10·11·27,lnI,"PM, in the model"
+∗34·351,"third line, as at ∗34·35",x ∈ DʻR .⊃ₓ. x ∈ DʻR ∩ ᗡʻP,∃! DʻR .⊃. ∃! (DʻR ∩ ᗡʻP),T3-08,∗10·11·28,n10_28,"PM, in the model"
+∗34·36,second line,x(P | Q)z .≡. (∃y) . xPy . yQz,(∃z) . x(P | Q)z .≡: (∃z) : (∃y) . xPy . yQz,T3-09,∗10·11·281,ex_iff,PM
+∗34·36,"line (2), as the second line",x(P | Q)z .≡. (∃y) . xPy . yQz,(∃x) . x(P | Q)z .≡: (∃x) : (∃y) . xPy . yQz,T3-09,∗10·11·281,ex_iff,PM
+∗34·36,"line (2), before ∗11·55",xPy . yQz .≡. yQz . xPy,"the same under (∃y,x) on both sides",T3-09,∗11·11·341,ex_iff,PM
+∗34·361,"in Lean, for ∗22·44",x ∈ Dʻ(R | Q) .⊃ₓ. x ∈ DʻR,DʻR ⊂ ᗡʻP .⊃. Dʻ(R | Q) ⊂ ᗡʻP,T3-06,∗10·11·27,lnI,"ours: Syll under the quantifier, where PM would have ∗22·44"
+∗34·37,in Lean,"the inclusions of ∗34·36, and what ∗22·72 gives of the classes","the same of the classes, and of the descriptions",T3-06,∗10·11·27,lnI,"ours: the class of ∗33·11 and the like is put for the description, and the inclusion is carried over"
+∗34·38,in Lean,"the inclusions of ∗33·161 and ∗34·37, and what ∗22·72 gives of the classes",Cʻ(P | Q) ⊂ CʻP ∪ CʻQ,T3-06,∗10·11·27,lnI,"ours: the classes are put for the descriptions, and Syll is taken under the quantifier where PM would have ∗22·44"
+∗34·4,"second line, before ∗34·1",bPc . cQz,(∃y) . bPy . yQz,T3-05,∗10·24,Th_I,PM
+∗34·4,fourth line,yQz .⊃ᵧ. y = c,"xPy . yQz .⊃ₓ,ᵧ. xPy . y = c",T3-03; T3-02,∗10·1; ∗11·11·3,s4_2; genC,PM
+∗34·4,fifth line,xPy . y = c .⊃. xPc,"xPy . yQz .⊃ₓ,ᵧ. xPc, in the hypothesis",T3-06,∗11·11·32,s4_2,PM
+∗34·4,seventh line,"xPy . yQz .⊃ₓ,ᵧ. xPc : xPc .⊃ₓ. x = b","xPy . yQz .⊃ₓ,ᵧ. x = b",T3-03; T3-02,"∗11·1, ∗10·1; ∗11·11·3",s4_2; genC,PM
+∗34·4,eighth line,xPy . yQz .⊃ᵧ. x = b :⊃: (∃y) . xPy . yQz .⊃. x = b,the same with (x) on both sides of ⊃,T3-06,∗10·11·27,genC,PM
+∗34·4,ninth line,(∃y) . xPy . yQz .⊃. x = b :⊃: x(P | Q)z .⊃. x = b,the same with (x) on both sides of ⊃,T3-06,∗10·11·27,genC,PM
+∗34·41,"second line, ∗34·4",b = Pʻc . c = Qʻz .⊃. b = (P | Q)ʻz,(∃c) . b = Pʻc . c = Qʻz .⊃. b = (P | Q)ʻz,T3-04,∗10·11·23,exE,PM
+∗34·41,second line,(∃c) . b = Pʻc . c = Qʻz .⊃. b = PʻQʻz . b = (P | Q)ʻz,the same with (∃b) on both sides of ⊃,T3-08,∗10·11·28,exE,PM
+∗34·41,last line,b = PʻQʻz . b = (P | Q)ʻz .⊃. PʻQʻz = (P | Q)ʻz,(∃b) . b = PʻQʻz . b = (P | Q)ʻz .⊃. PʻQʻz = (P | Q)ʻz,T3-04,∗10·11·23,exE,PM
+∗34·42,first line,Rʻz = PʻQʻz .⊃. E! Rʻz . E! PʻQʻz,(z) . Rʻz = PʻQʻz .⊃: (z) . E! Rʻz : (z) . E! PʻQʻz,T3-06,∗10·11·27,genC,PM
+∗34·42,second line,E! PʻQʻz .⊃. PʻQʻz = (P | Q)ʻz,(z) . E! PʻQʻz .⊃. (z) . PʻQʻz = (P | Q)ʻz,T3-06,∗10·11·27,genC,PM
+∗34·51,second line,xR²w .≡. (∃z) . xRz . zRw,(∃w) . xR²w . wRy .≡: (∃w) : (∃z) . xRz . zRw : wRy,T3-09,∗10·11·281,ex_iff,PM
+∗34·51,"third line, about ∗11·55",(∃z) . xRz . zRw : wRy .≡: wRy : (∃z) . xRz . zRw,"the same under (∃w), as ∗11·55 has the factor without z first; and back again under (∃w,z)",T3-09,∗10·11·281; ∗11·11·341,ex_iff; n10_281,PM
+∗34·51,"last line, about ∗11·2","∼∼(z) . ∼φ .≡. (z) . ∼φ, φ being xRz . zRw . wRy","the same with (w), so that (∃w,z) . φ is ∼(w,z) . ∼φ; and the like for (∃z,w), afterwards",T3-07,∗10·11·271,ex11_2,PM
+∗34·53,after ∗34·3,x ∈ ᗡʻR ∩ DʻR .≡ₓ. x ∈ DʻR ∩ ᗡʻR,∃! (ᗡʻR ∩ DʻR) .≡. ∃! (DʻR ∩ ᗡʻR),T3-09,∗10·11·281,n10_281,PM
+∗34·55,before ∗10·23,xR²z .≡. (∃y) . xRy . yRz,"xR²z .⊃ₓ,₂. xSz :≡: (∃y) . xRy . yRz .⊃ₓ,₂. xSz",T3-07,∗11·11·33,lnE,PM
+∗34·55,after ∗10·23,(∃y) . xRy . yRz .⊃. xSz :≡: xRy . yRz .⊃ᵧ. xSz,the same with (x) and (z) on both sides of ≡,T3-07,∗11·11·33,all_iff,PM
+∗34·56,in Lean,CʻR² ⊂ CʻR ∪ CʻR,CʻR² ⊂ CʻR,T3-06,∗10·11·27,lnI,ours: the class of ∗33·112 is put for CʻR
+∗34·6,"second line, before ∗10·281",x(R ∩̇ S)z .≡. xRz . xSz : z(R ∩̇ S)y .≡. zRy . zSy,"the two joined, with (z)",T3-01,∗10·11,ex_iff,PM
+∗34·6,"third line, before ∗10·281",xRz . xSz . zRy . zSy .≡. xRz . zRy . xSz . zSy,the same with (z),T3-01,∗10·11,ex_iff,PM
+∗34·63,"third line, before ∗10·281",yRz .≡. zR̆y : zRx .≡. xR̆z,"the two joined and changed about, with (z)",T3-01,∗10·11,ex_iff,PM
+∗34·63,"fourth line, before ∗34·5",xR̆z .≡. x(CnvʻR)z : zR̆y .≡. z(CnvʻR)y,(∃z) . xR̆z . zR̆y .≡. (∃z) . x(CnvʻR)z . z(CnvʻR)y,T3-09,∗10·11·281,Th_iff,PM
+∗34·63,at the end,x{Cnvʻ(R²)}y .≡. x(CnvʻR)²y,"the same with (x,y)",T3-01,∗11·11,gen2,PM
+∗34·7,in Lean,"the equations of ∗34·2 and ∗34·202 as ""≡"" with (x,y)","x{Cnvʻ(S | S̆)}y .≡ₓ,ᵧ. x(S | S̆)y",T3-07,∗11·11·33,mkF,"ours: the equations are joined under the quantifier, where PM would have ∗21·22"
+∗34·701,in Lean,"the equations of ∗34·2 and ∗34·203 as ""≡"" with (x,y)","x{Cnvʻ(S̆ | S)}y .≡ₓ,ᵧ. x(S̆ | S)y",T3-07,∗11·11·33,mkF,"ours: the equations are joined under the quantifier, where PM would have ∗21·22"
+∗34·702,fourth line,xSy .⊃. xSy . yS̆x,(∃y) . xSy .⊃. (∃y) . xSy . yS̆x,T3-08,∗10·11·28,ex_iff,PM
+∗34·702,"at the end, before ∗10·11","line (1), with (x)",x ∈ Cʻ(S | S̆) .⊃. x ∈ DʻS,T3-03,∗10·1,mkF,PM
+∗34·703,"fourth line, as at ∗34·702",xSy .⊃. yS̆x . xSy,(∃x) . xSy .⊃. (∃x) . yS̆x . xSy,T3-08,∗10·11·28,ex_iff,"PM, in the model"
+∗34·703,"at the end, as at ∗34·702","line (1), with (y)",y ∈ Cʻ(S̆ | S) .⊃. y ∈ ᗡʻS,T3-03,∗10·1,mkF,"PM, in the model"
+∗34·8,fourth line,"xR²y .⊃ₓ,ᵧ. xRy",xR²x .⊃. xRx,T3-03,∗11·1,atLe,PM
+∗34·8,"third line, after ∗21·43","xR²y .≡ₓ,ᵧ. x(R | R̆)y",xR²x .≡. x(R | R̆)x,T3-03,∗11·1,atEq,PM
+∗34·82,"second line, after ∗21·43","xRy .≡ₓ,ᵧ. xR²y : xR²y .≡ₓ,ᵧ. x(R | R̆)y",xRx .≡. xR²x : xR²x .≡. x(R | R̆)x,T3-03,∗11·1,atEq,PM
+∗34·83,third line,"xRy . yRz .⊃. xSz with (x,y,z), and R for S",yRx . xRz .⊃. yRz,T3-03,∗11·1 with ∗10·1,l55,PM
+∗34·83,fifth line,the same,xRy . yRz .⊃. xRz,T3-03,∗11·1 with ∗10·1,l55,PM
+∗34·83,"first line, after ∗21·43","xRy .≡ₓ,ᵧ. xR̆y",the same at the letters of the line,T3-03,∗11·1,atEq,PM
+∗34·83,"in Lean, last line","z ∈ ẑ(xRz) .≡. z ∈ R⃖ʻx, and the like for y",ẑ(xRz) and ẑ(yRz) hold of the same z .≡. R⃖ʻx and R⃖ʻy do,T3-07,∗10·11·271,lnE,"ours: Lean puts both descriptions in at once, by what is a member of each (`Is.mem`), and then uses `Is.eq43` once for the two"
+∗34·841,"first line, after ∗20·43",z ∈ R⃖ʻx .≡₂. z ∈ R⃖ʻy (the mark ₂ stands for z),z ∈ R⃖ʻy .≡₂. z ∈ R⃖ʻx,T3-07,∗10·11·271,lnE,PM
+∗34·841,"last line, after ∗21·43","xRy .≡ₓ,ᵧ. xR̆y",the same at the letters of the line,T3-03,∗11·1,atEq,PM

@@ -1,0 +1,156 @@
+entry,statement_elementary_letters,prefix,needs_generalized_9_1,scope_definitions_alone_suffice,halves,needs_generalized_9_11_at_elementary_letters,in_XTrace_at_quantified_letters,printed_citations,printed_route_reaches,lean_verdicts,lean_source,remark
+∗9·1,at' y u ⇒ ex u,∃,no,—,—,no,yes,—,none,t9_1,S9Q.pm91,—
+∗9·11,—,—,—,—,—,—,—,—,—,—,—,primitive proposition; at elementary φ a rule of Hist (HTrace.pm911); no instance at a quantified φ is derivable (not_911)
+∗9·12,—,—,—,—,—,—,—,—,—,—,—,"primitive: detachment, a rule of Hist"
+∗9·13,—,—,—,—,—,—,—,—,—,—,—,"primitive: generalization, a rule of Hist"
+∗9·14,—,—,—,—,—,—,—,—,—,—,—,typing
+∗9·15,—,—,—,—,—,—,—,—,—,—,—,typing
+∗9·2,every u ⇒ at' y u,∃,no,—,—,no,yes,∗2·1; ∗9·1; ∗1·11; (∗9·05); (∗9·01); (∗1·01),none,t9_2,S9Q.pm92,—
+∗9·21,every (u ⇒ v) ⇒ every u ⇒ every v,∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗2·08; ∗9·1; ∗9·13; (∗9·06); (∗1·01); (∗9·08),∗9·21,t9_21; x9_21,S9Q.pm921,—
+∗9·22,every (u ⇒ v) ⇒ ex u ⇒ ex v,∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗2·08; ∗9·1; ∗9·13; (∗9·06); (∗1·01); (∗9·08); (∗9·07); (∗9·01·02),∗9·22,t9_22; x9_22,S9Q.pm922,—
+∗9·23,every u ⇒ every u,∀∃,no,—,—,no,yes,Id; ∗9·13·21,∗9·21,t9_23,S9Q.pm923,—
+∗9·24,ex u ⇒ ex u,∀∃,no,—,—,no,yes,Id; ∗9·13·22,∗9·22,t9_24,S9Q.pm924,—
+∗9·25,every (shift P ∨' u) ⇒ P ∨' every u,∀∃,no,—,—,no,yes,∗9·23; (∗9·04),∗9·21,t9_25,S9Q.pm925,—
+∗9·3,every u ∨' every u ⇒ every u,∀∃∃,yes; at (∃y).elementary suffices,no,—,no,open; GTrace,∗1·2; ∗9·1; ∗9·13; (∗9·05·01·04); ∗9·21; (∗9·03),"∗9·21, ∗9·3",t9_3; x9_3,S9Q.pm93,—
+∗9·31,ex u ∨' ex u ⇒ ex u,∀∃∀,yes; at (∃y).elementary does not suffice,yes,—,no,open; GTrace,∗9·11·13; (∗9·03·02); (∗9·05·06),∗9·31,t9_31; not_931; histX_931,S9Q.pm931,—
+∗9·32,P ⇒ every u ∨' P,∀,no,—,—,no,yes,∗1·3; ∗9·13; ∗9·25; (∗9·03),∗9·21,t9_32,S9Q.pm932,—
+∗9·33,P ⇒ ex u ∨' P,∃,no,—,—,no,yes,as ∗9·32,∗9·21,t9_33,S9Q.pm933,—
+∗9·34,every u ⇒ P ∨' every u,∀∃,no,—,—,no,yes,∗1·3; ∗9·13; ∗9·21; (∗9·04),∗9·21,t9_34,S9Q.pm934,—
+∗9·35,ex u ⇒ P ∨' ex u,∀∃,no,—,—,no,yes,as ∗9·34,∗9·21,t9_35,S9Q.pm935,—
+∗9·36,P ∨' every u ⇒ every u ∨' P,∀∃,no,—,—,no,yes,∗1·4; ∗9·13·21; (∗9·03·04),∗9·21,t9_36,S9Q.pm936,—
+∗9·361,every u ∨' P ⇒ P ∨' every u,∀∃,no,—,—,no,yes,as ∗9·36,∗9·21,t9_361,S9Q.pm9361,—
+∗9·37,P ∨' ex u ⇒ ex u ∨' P,∀∃,no,—,—,no,yes,as ∗9·36,∗9·21,t9_37,S9Q.pm937,—
+∗9·371,ex u ∨' P ⇒ P ∨' ex u,∀∃,no,—,—,no,yes,as ∗9·36,∗9·21,t9_371,S9Q.pm9371,—
+∗9·4,P ∨' (R ∨' every u) ⇒ R ∨' (P ∨' every u),∀∃,no,—,—,no,yes,∗1·5; ∗9·21; (∗9·04),∗9·21,t9_4,S9Q.pm94,—
+∗9·401,P ∨' (R ∨' ex u) ⇒ R ∨' (P ∨' ex u),∀∃,no,—,—,no,yes,as ∗9·4,∗9·21,t9_401,S9Q.pm9401,—
+∗9·41,P ∨' (every u ∨' R) ⇒ every u ∨' (P ∨' R),∀∃,no,—,—,no,yes,as ∗9·4,∗9·21,t9_41,S9Q.pm941,—
+∗9·411,P ∨' (ex u ∨' R) ⇒ ex u ∨' (P ∨' R),∀∃,no,—,—,no,yes,as ∗9·4,∗9·21,t9_411,S9Q.pm9411,—
+∗9·42,every u ∨' (P ∨' R) ⇒ P ∨' (every u ∨' R),∀∃,no,—,—,no,yes,as ∗9·4,∗9·21,t9_42,S9Q.pm942,—
+∗9·421,ex u ∨' (P ∨' R) ⇒ P ∨' (ex u ∨' R),∀∃,no,—,—,no,yes,as ∗9·4,∗9·21,t9_421,S9Q.pm9421,—
+∗9·5,(P ⇒ R) ⇒ P ∨' every u ⇒ R ∨' every u,∀∃,no,—,—,no,yes,∗1·6; ∗9·1; (∗9·06); ∗9·13; (∗9·04); (∗9·08); (∗9·01),none,t9_5,S9Q.pm95,—
+∗9·501,(P ⇒ R) ⇒ P ∨' ex u ⇒ R ∨' ex u,∀∃,no,—,—,no,yes,as ∗9·5,none,t9_501,S9Q.pm9501,—
+∗9·51,(P ⇒ every u) ⇒ P ∨' R ⇒ every u ∨' R,∀∃,no,—,—,no,yes,∗1·6; ∗9·13·21; (∗9·03·04),∗9·21,t9_51,S9Q.pm951,—
+∗9·511,(P ⇒ ex u) ⇒ P ∨' R ⇒ ex u ∨' R,∀∃,no,—,—,no,yes,as ∗9·51,∗9·21,t9_511,S9Q.pm9511,—
+∗9·52,(every u ⇒ P) ⇒ every u ∨' R ⇒ P ∨' R,∀∃,no,—,—,no,yes,∗1·6; ∗9·13·22; (∗9·05·01); (∗9·03),∗9·22,t9_52,S9Q.pm952,—
+∗9·521,(ex u ⇒ P) ⇒ ex u ∨' R ⇒ P ∨' R,∀∃,no,—,—,no,yes,as ∗9·52,∗9·22,t9_521,S9Q.pm9521,—
+∗9·6,—,—,—,—,—,—,—,—,—,—,—,typing
+∗9·61,—,—,—,—,—,—,—,—,—,—,—,typing
+∗9·62,—,—,—,—,—,—,—,—,—,—,—,typing
+∗9·63,—,—,—,—,—,—,—,—,—,—,—,typing
+∗10·01,ex u ⇔ .neg (every (.neg u)),∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,—,none,t10_01; x10_01; t10_01_f; t10_01_b,S10.pm1001,—
+∗10·02,—,—,—,—,—,—,—,—,—,—,—,definition
+∗10·03,—,—,—,—,—,—,—,—,—,—,—,definition
+∗10·1,every u ⇒ at' y u,∃,no,—,—,no,yes,∗9·2,none,t10_1,S10.pm101,—
+∗10·11,—,—,—,—,—,—,—,—,—,—,—,"rule: it is ∗9·13, a rule of Hist"
+∗10·12,every (shift p ∨' u) ⇒ p ∨' every u,∀∃,no,—,—,no,yes,∗9·25,∗9·21,t10_12,S10.pm1012,—
+∗10·121,—,—,—,—,—,—,—,—,—,—,—,typing
+∗10·122,—,—,—,—,—,—,—,—,—,—,—,typing
+∗10·13,—,—,—,—,—,—,—,∗9·61·62·63·131; ∗2·11; ∗3·01; ∗2·32; (∗1·01); ∗9·12,—,—,—,"rule from ⊢φx and ⊢ψx: for elementary φ, ψ only propositional steps at elementary formulas"
+∗10·14,every u & every v ⇒ at' y u & at' y v,∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·1; ∗10·13; ∗3·47,none,t10_14; x10_14,S10.pm1014,—
+∗10·2,every (shift p ∨' u) ⇔ p ∨' every u,∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,∗10·1; ∗1·6; ∗10·11; ∗10·12,∗9·21,t10_2; x10_2; t10_2_f; t10_2_b,S10.pm102,—
+∗10·21,every (shift p ⇒ u) ⇔ p ⇒ every u,∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,∗10·2,∗9·21,t10_21; x10_21; t10_21_f; t10_21_b,S10.pm1021,—
+∗10·22,every (u & v) ⇔ every u & every v,∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀, yes; ⊂: ∀∃∃, yes",no,GTrace only,∗10·1; ∗3·26; ∗10·11; ∗10·21; ∗3·27; Comp; ∗10·14·11,∗9·21,t10_22; x10_22; t10_22_f; t10_22_b; x10_22_b,S10.pm1022,—
+∗10·221,—,—,—,—,—,—,—,—,—,—,—,typing
+∗10·23,every (u ⇒ shift p) ⇔ ex u ⇒ p,∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,∗4·2; (∗9·03); (∗9·02); (∗1·01),none,t10_23; x10_23; t10_23_f; t10_23_b,S10.pm1023,—
+∗10·24,at' y u ⇒ ex u,∃,no,—,—,no,yes,"∗9·1 (alternative method: ∗10·1, Transp, ∗10·01)",none,t10_24,S10.pm1024,—
+∗10·25,every u ⇒ ex u,∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·1·24,none,t10_25; x10_25,S10.pm1025,—
+∗10·251,every (.neg u) ⇒ .neg (every u),∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·25; Transp,none,t10_251; x10_251,S10.pm10251,—
+∗10·252,.neg (ex u) ⇔ every (.neg u),∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,∗4·2; (∗9·02),none,t10_252; x10_252; t10_252_f; t10_252_b,S10.pm10252,—
+∗10·253,.neg (every u) ⇔ ex (.neg u),∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,∗4·2; (∗9·01),none,t10_253; x10_253; t10_253_f; t10_253_b,S10.pm10253,—
+∗10·26,every (u ⇒ v) & at' y u ⇒ at' y v,∃,no,—,—,no,yes,∗10·1; Imp,none,t10_26,S10.pm1026,—
+∗10·27,every (u ⇒ v) ⇒ every u ⇒ every v,∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·14; Ass; ∗10·1; ∗10·21,∗9·21,t10_27; x10_27,S10.pm1027,—
+∗10·271,every (u ⇔ v) ⇒ (every u ⇔ every v),∀∃∃∀∃,yes; at (∃y).elementary does not suffice,no,—,no,GTrace only,∗10·22; ∗10·27; Comp,∗9·21,t10_271; x10_271,S10.pm10271,—
+∗10·28,every (u ⇒ v) ⇒ ex u ⇒ ex v,∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·1; Transp; ∗10·11·21; ∗10·27,∗9·21,t10_28; x10_28,S10.pm1028,—
+∗10·281,every (u ⇔ v) ⇒ (ex u ⇔ ex v),∀∃∃∀∃,yes; at (∃y).elementary does not suffice,no,—,no,GTrace only,∗10·22·28; Comp,∗9·21,t10_281; x10_281,S10.pm10281,—
+∗10·29,every (u ⇒ v) & every (u ⇒ w) ⇔ every (u ⇒ v & w),∀∃∀∃∃∀,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∃, yes; ⊂: ∀∃∀, yes",no,GTrace only,∗10·22; ∗4·76; ∗10·11; ∗10·271,∗9·21,t10_29; x10_29; t10_29_f; x10_29_f; t10_29_b,S10.pm1029,—
+∗10·3,every (u ⇒ v) & every (v ⇒ w) ⇒ every (u ⇒ w),∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·22·221; Syll; ∗10·27,∗9·21,t10_3; x10_3,S10.pm103,—
+∗10·301,every (u ⇔ v) & every (v ⇔ w) ⇒ every (u ⇔ w),∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·22·221; ∗4·22; ∗10·27,∗9·21,t10_301; x10_301,S10.pm10301,—
+∗10·31,every (u ⇒ v) ⇒ every (u & w ⇒ v & w),∀∃,no,—,—,no,yes,Fact; ∗10·11; ∗10·27,∗9·21,t10_31,S10.pm1031,—
+∗10·311,every (u ⇔ v) ⇒ every (u & w ⇔ v & w),∀∃,no,—,—,no,yes,∗4·36; ∗10·11; ∗10·27,∗9·21,t10_311,S10.pm10311,—
+∗10·32,every (u ⇔ v) ⇔ every (v ⇔ u),∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,∗10·22; ∗4·3,∗9·21,t10_32; x10_32; t10_32_f; t10_32_b,S10.pm1032,—
+∗10·321,every (u ⇔ v) & every (u ⇔ w) ⇒ every (v ⇔ w),∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·32; Fact; ∗10·301,∗9·21,t10_321; x10_321,S10.pm10321,—
+∗10·322,every (v ⇔ u) & every (w ⇔ u) ⇒ every (v ⇔ w),∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·32; ∗10·301,∗9·21,t10_322; x10_322,S10.pm10322,—
+∗10·33,every (u & shift p) ⇔ every u & p,∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,GTrace only,∗10·1; ∗3·27; ∗3·26; ∗10·11·21; Fact,∗9·21,t10_33; x10_33; t10_33_f; t10_33_b,S10.pm1033,—
+∗10·34,ex (u ⇒ shift p) ⇔ every u ⇒ p,∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,directly from ∗9·05·01 and ∗1·01 (alternative method also printed),none,t10_34; x10_34; t10_34_f; t10_34_b,S10.pm1034,—
+∗10·35,ex (shift p & u) ⇔ p & ex u,∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,∗3·26; ∗10·11; ∗10·23; ∗3·27; ∗10·28; ∗3·2; ∗10·11·21; Imp,∗9·21,t10_35; x10_35; t10_35_f; t10_35_b,S10.pm1035,—
+∗10·36,ex (u ∨' shift p) ⇔ ex u ∨' p,∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,directly from ∗9·05 (alternative method also printed),none,t10_36; x10_36; t10_36_f; t10_36_b,S10.pm1036,—
+∗10·37,ex (shift p ⇒ u) ⇔ p ⇒ ex u,∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,∗10·36,none,t10_37; x10_37; t10_37_f; t10_37_b,S10.pm1037,—
+∗10·39,every (u ⇒ w) & every (v ⇒ t) ⇒ every (u & v ⇒ w & t),∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·22; ∗3·47; ∗10·27,∗9·21,t10_39; x10_39,S10.pm1039,—
+∗10·4,every (u ⇔ w) & every (v ⇔ t) ⇒ every (u & v ⇔ w & t),∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·22; ∗10·39; Comp,∗9·21,t10_4; x10_4,S10.pm104,—
+∗10·41,every u ∨' every v ⇒ every (u ∨' v),∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·1; ∗2·2; ∗1·3; ∗10·13; ∗3·44; ∗10·11·21,∗9·21,t10_41; x10_41,S10.pm1041,—
+∗10·411,every (u ⇔ w) & every (v ⇔ t) ⇒ every (u ∨' v ⇔ w ∨' t),∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·14; ∗4·39; ∗10·11·21,∗9·21,t10_411; x10_411,S10.pm10411,—
+∗10·412,every (u ⇔ v) ⇔ every (.neg u ⇔ .neg v),∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,∗4·11; ∗10·11·271,∗9·21,t10_412; x10_412; t10_412_f; t10_412_b,S10.pm10412,—
+∗10·413,every (u ⇔ w) & every (v ⇔ t) ⇒ every ((u ⇒ v) ⇔ (w ⇒ t)),∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·411·412; (∗1·01),∗9·21,t10_413; x10_413,S10.pm10413,—
+∗10·414,every (u ⇔ w) & every (v ⇔ t) ⇒ every ((u ⇔ v) ⇔ (w ⇔ t)),∀∃∃,yes; at (∃y).elementary suffices,no,—,no,GTrace only,∗10·413; ∗10·32; ∗10·4,∗9·21,t10_414; x10_414,S10.pm10414,—
+∗10·42,ex u ∨' ex v ⇔ ex (u ∨' v),∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀, yes; ⊂: ∀∃∃, yes",no,GTrace only,∗10·22; ∗4·11; ∗4·51·56; ∗10·271; ∗10·253,∗9·21,t10_42; x10_42; t10_42_f; t10_42_b; x10_42_b,S10.pm1042,—
+∗10·43,every (u ⇔ v) & at' y u ⇔ every (u ⇔ v) & at' y v,∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,GTrace only,∗10·1; ∗5·32,none,t10_43; x10_43; t10_43_f; t10_43_b,S10.pm1043,—
+∗10·5,ex (u & v) ⇒ ex u & ex v,∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗3·26; ∗10·11; ∗10·28; ∗3·27; Comp,∗9·21,t10_5; x10_5,S10.pm105,—
+∗10·51,.neg (ex (u & v)) ⇔ every (u ⇒ .neg v),∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,∗10·252; ∗4·51·62; ∗10·271,∗9·21,t10_51; x10_51; t10_51_f; t10_51_b,S10.pm1051,—
+∗10·52,ex u ⇒ (every (u ⇒ shift p) ⇔ p),∀∃∀,yes; at (∃y).elementary does not suffice,yes,—,no,yes,∗5·5; ∗10·23,none,t10_52; histX_1052,S10.pm1052,—
+∗10·53,.neg (ex u) ⇒ every (u ⇒ v),∀∃,no,—,—,no,yes,∗2·21; ∗10·11; ∗10·27; ∗10·252,∗9·21,t10_53,S10.pm1053,—
+∗10·541,every (u ⇒ shift p ∨' v) ⇔ p ∨' every (u ⇒ v),∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,∗4·2; (∗1·01); Assoc; ∗10·271; ∗10·2,∗9·21,t10_541; x10_541; t10_541_f; t10_541_b,S10.pm10541,—
+∗10·542,every (u ⇒ shift p ⇒ v) ⇔ p ⇒ every (u ⇒ v),∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃, no; ⊂: ∀∃, no",no,yes,∗10·541,∗9·21,t10_542; x10_542; t10_542_f; t10_542_b,S10.pm10542,—
+∗10·55,ex (u & v) & every (u ⇒ v) ⇔ ex u & every (u ⇒ v),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,GTrace only,∗4·71; ∗10·11·27; ∗10·281; ∗5·32,∗9·21,t10_55; x10_55; t10_55_f; x10_55_f; t10_55_b; x10_55_b,S10.pm1055,—
+∗10·56,every (u ⇒ v) & ex (u & w) ⇒ ex (v & w),∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·31; ∗10·28; Imp,∗9·21,t10_56; x10_56,S10.pm1056,—
+∗10·57,every (u ⇒ v ∨' w) ⇒ every (u ⇒ v) ∨' ex (u & w),∀∃∃,yes; at (∃y).elementary suffices,no,—,no,GTrace only,∗10·51; Fact; ∗10·29; ∗5·61; ∗5·6,∗9·21,t10_57; x10_57,S10.pm1057,—
+∗11·01,—,—,—,—,—,—,—,—,—,—,—,definition
+∗11·02,—,—,—,—,—,—,—,—,—,—,—,definition
+∗11·03,—,—,—,—,—,—,—,—,—,—,—,definition
+∗11·04,—,—,—,—,—,—,—,—,—,—,—,definition
+∗11·05,—,—,—,—,—,—,—,—,—,—,—,definition
+∗11·06,—,—,—,—,—,—,—,—,—,—,—,definition
+∗11·07,—,—,—,—,—,—,—,—,—,—,—,remark on order of variables
+∗11·1,A2 u ⇒ at2 z y u,∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·1,none,t11_1; x11_1,S11.pm111,—
+∗11·11,—,—,—,—,—,—,—,∗10·11,—,—,—,rule: ∗9·13 twice
+∗11·12,A2 (s2 p ∨' u) ⇒ p ∨' A2 u,∀∃∀∃,yes; at (∃y).elementary does not suffice,no,—,no,yes,∗10·12; ∗10·11·27,∗9·21,t11_12; x11_12,S11.pm1112,—
+∗11·13,—,—,—,—,—,—,—,∗10·13,—,—,—,"rule from ⊢φ(x,y) and ⊢ψ(x,y): as ∗10·13"
+∗11·14,A2 u & A2 v ⇒ at2 z y u & at2 z y v,∃∃∃∃,yes; at (∃y).elementary does not suffice,no,—,no,yes,∗10·14,none,t11_14; x11_14,S11.pm1114,—
+∗11·2,A2 u ⇔ A2 (swap u),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗11·07·11; ∗11·12,∗9·21,t11_2; x11_2; t11_2_f; x11_2_f; t11_2_b; x11_2_b,S11.pm112,—
+∗11·21,every (every (every u)) ⇔ every (every (every (applyF (renA rot) u))),∀∃∀∃∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃∀∃, yes; ⊂: ∀∃∀∃∀∃, yes",no,yes,∗11·01·02; ∗11·2; ∗10·271,∗9·21,t11_21; x11_21; t11_21_f; x11_21_f; t11_21_b; x11_21_b,S11.pm1121,—
+∗11·22,E2 u ⇔ .neg (A2 (.neg u)),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·252; Transp; ∗11·03; ∗10·252·271; ∗11·01,∗9·21,t11_22; x11_22; t11_22_f; x11_22_f; t11_22_b; x11_22_b,S11.pm1122,—
+∗11·23,E2 u ⇔ E2 (swap u),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗11·22; ∗11·2; Transp,∗9·21,t11_23; x11_23; t11_23_f; x11_23_f; t11_23_b; x11_23_b,S11.pm1123,—
+∗11·24,ex (ex (ex u)) ⇔ ex (ex (ex (applyF (renA rot) u))),∀∃∀∃∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃∀∃, yes; ⊂: ∀∃∀∃∀∃, yes",no,yes,∗11·03·04; ∗11·23; ∗10·281,∗9·21,t11_24; x11_24; t11_24_f; x11_24_f; t11_24_b; x11_24_b,S11.pm1124,—
+∗11·25,.neg (E2 u) ⇔ A2 (.neg u),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗11·22; Transp,∗9·21,t11_25; x11_25; t11_25_f; x11_25_f; t11_25_b; x11_25_b,S11.pm1125,—
+∗11·26,ex (every u) ⇒ every (ex (swap u)),∀∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗10·1·28; ∗10·11·21,∗9·21,t11_26; x11_26,S11.pm1126,—
+∗11·27,E2 (ex u) ⇔ ex (E2 u),∀∃∀∃∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃∀∃, yes; ⊂: ∀∃∀∃∀∃, yes",no,yes,∗4·2; ∗11·03; ∗10·11·281; ∗11·04,∗9·21,t11_27; x11_27; t11_27_f; x11_27_f; t11_27_b; x11_27_b,S11.pm1127,—
+∗11·3,p ⇒ A2 u ⇔ A2 (s2 p ⇒ u),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·21; ∗10·21·271,∗9·21,t11_3; x11_3; t11_3_f; x11_3_f; t11_3_b; x11_3_b,S11.pm113,—
+∗11·31,A2 u & A2 v ⇔ A2 (u & v),∀∃∀∃∀∃∀∃∃∃∀∀,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃∃∃, yes; ⊂: ∀∃∀∃∀∀, yes",no,GTrace,∗10·22; ∗10·22·271,∗9·21,t11_31; x11_31; t11_31_f; x11_31_f; t11_31_b; x11_31_b,S11.pm1131_printed,—
+∗11·32,A2 (u ⇒ v) ⇒ A2 u ⇒ A2 v,∀∃∃∃∀∃,yes; at (∃y).elementary does not suffice,no,—,no,yes,∗10·27,∗9·21,t11_32; x11_32,S11.pm1132,—
+∗11·33,A2 (u ⇔ v) ⇒ (A2 u ⇔ A2 v),∀∃∃∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,—,no,GTrace,∗10·271,∗9·21,t11_33; x11_33,S11.pm1133G,—
+∗11·34,A2 (u ⇒ v) ⇒ E2 u ⇒ E2 v,∀∃∃∃∀∃,yes; at (∃y).elementary does not suffice,no,—,no,yes,∗10·27·28,∗9·21,t11_34; x11_34,S11.pm1134,—
+∗11·341,A2 (u ⇔ v) ⇒ (E2 u ⇔ E2 v),∀∃∃∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,—,no,GTrace,∗10·271·281,∗9·21,t11_341; x11_341,S11.pm11341G,—
+∗11·35,A2 (u ⇒ s2 p) ⇔ E2 u ⇒ p,∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·23·271,∗9·21,t11_35; x11_35; t11_35_f; x11_35_f; t11_35_b; x11_35_b,S11.pm1135,—
+∗11·36,at2 z y u ⇒ E2 u,∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗11·1; Transp,none,t11_36; x11_36,S11.pm1136,—
+∗11·37,A2 (u ⇒ v) & A2 (v ⇒ w) ⇒ A2 (u ⇒ w),∀∃∀∃∃∃,yes; at (∃y).elementary does not suffice,no,—,no,yes,∗11·31; Syll; ∗11·11; ∗11·32,∗9·21,t11_37; x11_37,S11.pm1137,—
+∗11·371,A2 (u ⇔ v) & A2 (v ⇔ w) ⇒ A2 (u ⇔ w),∀∃∀∃∃∃,yes; at (∃y).elementary does not suffice,no,—,no,yes,∗11·31·11·33,∗9·21,t11_371; x11_371,S11.pm11371,—
+∗11·38,A2 (u ⇒ v) ⇒ A2 (u & w ⇒ v & w),∀∃∀∃,yes; at (∃y).elementary does not suffice,no,—,no,yes,Fact; ∗11·11·32,∗9·21,t11_38; x11_38,S11.pm1138,—
+∗11·39,A2 (u ⇒ v) & A2 (w ⇒ t) ⇒ A2 (u & w ⇒ v & t),∀∃∀∃∃∃,yes; at (∃y).elementary does not suffice,no,—,no,yes,∗3·47; ∗11·11·32,∗9·21,t11_39; x11_39,S11.pm1139,—
+∗11·391,A2 (u ⇒ v) & A2 (u ⇒ w) ⇔ A2 (u ⇒ v & w),∀∃∀∃∀∃∀∃∃∃∀∀,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃∃∃, yes; ⊂: ∀∃∀∃∀∀, yes",no,GTrace,∗4·76; ∗11·11·33; ∗11·31,∗9·21,t11_391; x11_391; t11_391_f; x11_391_f; t11_391_b; x11_391_b,S11.pm11391G,—
+∗11·4,A2 (u ⇔ v) & A2 (w ⇔ t) ⇒ A2 (u & w ⇔ v & t),∀∃∀∃∃∃,yes; at (∃y).elementary does not suffice,no,—,no,yes,∗11·31; ∗4·38; ∗11·11·32,∗9·21,t11_4; x11_4,S11.pm114,—
+∗11·401,A2 (u ⇔ v) ⇒ A2 (u & w ⇔ v & w),∀∃∀∃,yes; at (∃y).elementary does not suffice,no,—,no,yes,∗11·4; Id,∗9·21,t11_401; x11_401,S11.pm11401,—
+∗11·41,E2 u ∨' E2 v ⇔ E2 (u ∨' v),∀∃∀∃∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃∀∀, yes; ⊂: ∀∃∀∃∃∃, yes",no,GTrace,∗10·42·281,∗9·21,t11_41; x11_41; t11_41_f; x11_41_f; t11_41_b; x11_41_b,S11.pm1141G,—
+∗11·42,E2 (u & v) ⇒ E2 u & E2 v,∀∃∀∃∃∃,yes; at (∃y).elementary does not suffice,no,—,no,yes,∗10·5,∗9·21,t11_42; x11_42,S11.pm1142,—
+∗11·421,A2 u ∨' A2 v ⇒ A2 (u ∨' v),∀∃∀∃∃∃,yes; at (∃y).elementary does not suffice,no,—,no,yes,∗11·42; Transp; ∗4·56,∗9·21,t11_421; x11_421,S11.pm11421,—
+∗11·43,E2 (u ⇒ s2 p) ⇔ A2 u ⇒ p,∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·34·281,∗9·21,t11_43; x11_43; t11_43_f; x11_43_f; t11_43_b; x11_43_b,S11.pm1143,—
+∗11·44,A2 (u ∨' s2 p) ⇔ A2 u ∨' p,∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·2·271,∗9·21,t11_44; x11_44; t11_44_f; x11_44_f; t11_44_b; x11_44_b,S11.pm1144,—
+∗11·45,E2 (s2 p & u) ⇔ p & E2 u,∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·35·281,∗9·21,t11_45; x11_45; t11_45_f; x11_45_f; t11_45_b; x11_45_b,S11.pm1145,—
+∗11·46,E2 (s2 p ⇒ u) ⇔ p ⇒ E2 u,∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·37·281,∗9·21,t11_46; x11_46; t11_46_f; x11_46_f; t11_46_b; x11_46_b,S11.pm1146,—
+∗11·47,A2 (s2 p & u) ⇔ p & A2 u,∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,GTrace,∗10·33·271,∗9·21,t11_47; x11_47; t11_47_f; x11_47_f; t11_47_b; x11_47_b,S11.pm1147G,—
+∗11·51,ex (every u) ⇔ .neg (every (ex (.neg u))),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·252; Transp; ∗10·253; ∗10·11·271,∗9·21,t11_51; x11_51; t11_51_f; x11_51_f; t11_51_b; x11_51_b,S11.pm1151,—
+∗11·52,E2 (u & v) ⇔ .neg (A2 (u ⇒ .neg v)),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗4·51·62; ∗11·11·33; Transp; ∗11·22,∗9·21,t11_52; x11_52; t11_52_f; x11_52_f; t11_52_b; x11_52_b,S11.pm1152,—
+∗11·521,.neg (E2 (u & .neg v)) ⇔ A2 (u ⇒ v),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗11·52; Transp,∗9·21,t11_521; x11_521; t11_521_f; x11_521_f; t11_521_b; x11_521_b,S11.pm11521,—
+∗11·53,A2 (shift a ⇒ ins b) ⇔ ex a ⇒ every b,∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·21·271; ∗10·23,∗9·21,t11_53; x11_53; t11_53_f; x11_53_f; t11_53_b; x11_53_b,S11.pm1153,—
+∗11·54,E2 (shift a & ins b) ⇔ ex a & ex b,∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·35; ∗10·11·281,∗9·21,t11_54; x11_54; t11_54_f; x11_54_f; t11_54_b; x11_54_b,S11.pm1154,—
+∗11·55,E2 (shift a & v) ⇔ ex (a & ex v),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·35; ∗10·11; ∗10·281,∗9·21,t11_55; x11_55; t11_55_f; x11_55_f; t11_55_b; x11_55_b,S11.pm1155,—
+∗11·56,every a & every b ⇔ A2 (shift a & ins b),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,GTrace,∗10·33; ∗10·11; ∗10·271; ∗11·01,∗9·21,t11_56; x11_56; t11_56_f; x11_56_f; t11_56_b; x11_56_b,S11.pm1156G,—
+∗11·57,every a ⇔ A2 (shift a & ins a),∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀, yes; ⊂: ∀∃∃, yes",no,GTrace,∗11·56; ∗4·24,∗9·21,t11_57; x11_57; t11_57_f; t11_57_b; x11_57_b,S11.pm1157G,—
+∗11·58,ex a ⇔ E2 (shift a & ins a),∀∃∀∃∃∀,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∃, yes; ⊂: ∀∃∀, yes",no,GTrace,∗11·54; ∗4·24,∗9·21,t11_58; x11_58; t11_58_f; x11_58_f; t11_58_b,S11.pm1158G,—
+∗11·59,every (a ⇒ b) ⇔ A2 (shift a & ins a ⇒ shift b & ins b),∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀, yes; ⊂: ∀∃∃, yes",no,GTrace,∗11·57; ∗3·47; ∗11·32; ∗11·1; ∗4·24; ∗10·11·21,∗9·21,t11_59; x11_59; t11_59_f; t11_59_b; x11_59_b,S11.pm1159G,—
+∗11·5a,ex (.neg (every u)) ⇔ .neg (A2 u),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·253; ∗11·01; ∗10·11·281; ∗11·03,∗9·21,t11_5a; x11_5a; t11_5a_f; x11_5a_f; t11_5a_b; x11_5a_b,S11.pm115a,—
+∗11·5b,.neg (A2 u) ⇔ E2 (.neg u),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·253; ∗11·01; ∗10·11·281; ∗11·03,∗9·21,t11_5b; x11_5b; t11_5b_f; x11_5b_f; t11_5b_b; x11_5b_b,S11.pm115b,—
+∗11·6,ex (ex (u & ins b) & c) ⇔ ex (ex (swap u & ins c) & b),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗10·35; ∗10·11·281; ∗11·23; ∗11·341; Perm; ∗10·35·281,∗9·21,t11_6; x11_6; t11_6_f; x11_6_f; t11_6_b; x11_6_b,S11.pm116,—
+∗11·61,ex (every (ins a ⇒ swap v)) ⇒ every (a ⇒ ex v),∀∀∃∃,yes; at (∃y).elementary suffices,no,—,no,yes,∗11·26; ∗10·37; ∗10·11·27,∗9·21,t11_61; x11_61,S11.pm1161,—
+∗11·62,A2 (shift a & v ⇒ w) ⇔ every (a ⇒ every (v ⇒ w)),∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,yes,∗4·87; ∗11·11·33; ∗10·21·11·271,∗9·21,t11_62; x11_62; t11_62_f; x11_62_f; t11_62_b; x11_62_b,S11.pm1162,—
+∗11·63,.neg (E2 u) ⇒ A2 (u ⇒ v),∀∃∀∃,yes; at (∃y).elementary does not suffice,no,—,no,yes,∗2·21; ∗11·11; ∗11·32; ∗11·25,∗9·21,t11_63; x11_63,S11.pm1163,—
+∗11·7,E2 (u ∨' swap u) ⇔ E2 u,∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,"⊃: ∀∃∀∃, yes; ⊂: ∀∃∀∃, yes",no,GTrace,∗11·41; ∗11·23; ∗4·25,∗9·21,t11_7; x11_7; t11_7_f; x11_7_f; t11_7_b; x11_7_b,S11.pm117G,—
+∗11·71,ex a & ex c ⇒ (every (a ⇒ b) & every (c ⇒ d) ⇔ A2 (shift a & ins c ⇒ shift b & ins d)),∀∀∀∃∀∃∀∃∀∃,yes; at (∃y).elementary does not suffice,no,—,no,GTrace,∗10·1; ∗3·47; ∗11·11·3; ∗10·28; ∗10·35; Comm; ∗3·26; ∗10·11·21; Comp,∗9·21,t11_71; x11_71,S11.pm1171G,—

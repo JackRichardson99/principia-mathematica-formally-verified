@@ -1,0 +1,1189 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [2/5] Built Challenge (810ms)
+ℹ [4/5] Built Solution (1.3s)
+info: Solution.lean:47:0: 'Principia.detach' does not depend on any axioms
+info: Solution.lean:139:0: 'Principia.instantiate' does not depend on any axioms
+info: Solution.lean:140:0: 'Principia.PM_2_05' does not depend on any axioms
+info: Solution.lean:141:0: 'Principia.PM_2_07' does not depend on any axioms
+info: Solution.lean:142:0: 'Principia.PM_2_08' does not depend on any axioms
+info: Solution.lean:143:0: 'Principia.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:144:0: 'Principia.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:145:0: 'Principia.identityInterpretation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:171:0: 'Principia.PM_2_04' does not depend on any axioms
+info: Solution.lean:172:0: 'Principia.PM_2_06' does not depend on any axioms
+info: Solution.lean:173:0: 'Principia.E001_printed' does not depend on any axioms
+info: Solution.lean:183:0: 'Principia.PM_2_03' does not depend on any axioms
+info: Solution.lean:189:0: 'Principia.PM_2_01' does not depend on any axioms
+info: Solution.lean:195:0: 'Principia.PM_2_02' does not depend on any axioms
+info: Solution.lean:201:0: 'Principia.PM_2_1' does not depend on any axioms
+info: Solution.lean:207:0: 'Principia.PM_2_11' does not depend on any axioms
+info: Solution.lean:213:0: 'Principia.PM_2_12' does not depend on any axioms
+info: Solution.lean:219:0: 'Principia.PM_2_13' does not depend on any axioms
+info: Solution.lean:225:0: 'Principia.PM_2_14' does not depend on any axioms
+info: Solution.lean:233:0: 'Principia.PM_2_16' does not depend on any axioms
+info: Solution.lean:241:0: 'Principia.PM_2_17' does not depend on any axioms
+info: Solution.lean:264:0: 'Principia.PM_2_15' does not depend on any axioms
+info: Solution.lean:308:0: 'Principia.PM_2_18' does not depend on any axioms
+info: Solution.lean:309:0: 'Principia.PM_2_2' does not depend on any axioms
+info: Solution.lean:310:0: 'Principia.PM_2_21' does not depend on any axioms
+info: Solution.lean:311:0: 'Principia.PM_2_24' does not depend on any axioms
+info: Solution.lean:312:0: 'Principia.PM_2_25' does not depend on any axioms
+info: Solution.lean:313:0: 'Principia.PM_2_26' does not depend on any axioms
+info: Solution.lean:314:0: 'Principia.PM_2_27' does not depend on any axioms
+info: Solution.lean:315:0: 'Principia.PM_2_3' does not depend on any axioms
+info: Solution.lean:316:0: 'Principia.PM_2_31' does not depend on any axioms
+info: Solution.lean:317:0: 'Principia.PM_2_32' does not depend on any axioms
+info: Solution.lean:445:0: 'Principia.PM_2_36' does not depend on any axioms
+info: Solution.lean:446:0: 'Principia.PM_2_37' does not depend on any axioms
+info: Solution.lean:447:0: 'Principia.PM_2_38' does not depend on any axioms
+info: Solution.lean:448:0: 'Principia.PM_2_4' does not depend on any axioms
+info: Solution.lean:449:0: 'Principia.PM_2_41' does not depend on any axioms
+info: Solution.lean:450:0: 'Principia.PM_2_42' does not depend on any axioms
+info: Solution.lean:451:0: 'Principia.PM_2_43' does not depend on any axioms
+info: Solution.lean:452:0: 'Principia.PM_2_45' does not depend on any axioms
+info: Solution.lean:453:0: 'Principia.PM_2_46' does not depend on any axioms
+info: Solution.lean:454:0: 'Principia.PM_2_47' does not depend on any axioms
+info: Solution.lean:455:0: 'Principia.PM_2_48' does not depend on any axioms
+info: Solution.lean:456:0: 'Principia.PM_2_49' does not depend on any axioms
+info: Solution.lean:457:0: 'Principia.PM_2_5' does not depend on any axioms
+info: Solution.lean:458:0: 'Principia.PM_2_51' does not depend on any axioms
+info: Solution.lean:459:0: 'Principia.PM_2_52' does not depend on any axioms
+info: Solution.lean:460:0: 'Principia.PM_2_521' does not depend on any axioms
+info: Solution.lean:461:0: 'Principia.PM_2_53' does not depend on any axioms
+info: Solution.lean:462:0: 'Principia.PM_2_54' does not depend on any axioms
+info: Solution.lean:463:0: 'Principia.PM_2_55' does not depend on any axioms
+info: Solution.lean:464:0: 'Principia.PM_2_56' does not depend on any axioms
+info: Solution.lean:465:0: 'Principia.PM_2_6' does not depend on any axioms
+info: Solution.lean:466:0: 'Principia.PM_2_61' does not depend on any axioms
+info: Solution.lean:467:0: 'Principia.PM_2_62' does not depend on any axioms
+info: Solution.lean:468:0: 'Principia.PM_2_621' does not depend on any axioms
+info: Solution.lean:469:0: 'Principia.PM_2_63' does not depend on any axioms
+info: Solution.lean:470:0: 'Principia.PM_2_64' does not depend on any axioms
+info: Solution.lean:471:0: 'Principia.PM_2_65' does not depend on any axioms
+info: Solution.lean:472:0: 'Principia.PM_2_67' does not depend on any axioms
+info: Solution.lean:473:0: 'Principia.PM_2_68' does not depend on any axioms
+info: Solution.lean:474:0: 'Principia.PM_2_69' does not depend on any axioms
+info: Solution.lean:483:0: 'Principia.PM_2_73' does not depend on any axioms
+info: Solution.lean:494:0: 'Principia.PM_2_74' does not depend on any axioms
+info: Solution.lean:515:0: 'Principia.PM_2_75' does not depend on any axioms
+info: Solution.lean:516:0: 'Principia.PM_2_76' does not depend on any axioms
+info: Solution.lean:517:0: 'Principia.PM_2_77' does not depend on any axioms
+info: Solution.lean:545:0: 'Principia.PM_2_8' does not depend on any axioms
+info: Solution.lean:546:0: 'Principia.PM_2_81' does not depend on any axioms
+info: Solution.lean:547:0: 'Principia.PM_2_82' does not depend on any axioms
+info: Solution.lean:581:0: 'Principia.PM_2_83' does not depend on any axioms
+info: Solution.lean:582:0: 'Principia.PM_2_85' does not depend on any axioms
+info: Solution.lean:583:0: 'Principia.PM_2_86' does not depend on any axioms
+info: Solution.lean:612:0: 'Principia.PM_3_01' does not depend on any axioms
+info: Solution.lean:613:0: 'Principia.PM_3_02' does not depend on any axioms
+info: Solution.lean:614:0: 'Principia.PM_3_03' does not depend on any axioms
+info: Solution.lean:823:0: 'Principia.PM_3_1' does not depend on any axioms
+info: Solution.lean:824:0: 'Principia.PM_3_11' does not depend on any axioms
+info: Solution.lean:825:0: 'Principia.PM_3_12' does not depend on any axioms
+info: Solution.lean:826:0: 'Principia.PM_3_13' does not depend on any axioms
+info: Solution.lean:827:0: 'Principia.PM_3_14' does not depend on any axioms
+info: Solution.lean:828:0: 'Principia.PM_3_2' does not depend on any axioms
+info: Solution.lean:829:0: 'Principia.PM_3_21' does not depend on any axioms
+info: Solution.lean:830:0: 'Principia.PM_3_22' does not depend on any axioms
+info: Solution.lean:831:0: 'Principia.PM_3_24' does not depend on any axioms
+info: Solution.lean:832:0: 'Principia.PM_3_26' does not depend on any axioms
+info: Solution.lean:833:0: 'Principia.PM_3_27' does not depend on any axioms
+info: Solution.lean:834:0: 'Principia.PM_3_3' does not depend on any axioms
+info: Solution.lean:835:0: 'Principia.PM_3_31' does not depend on any axioms
+info: Solution.lean:836:0: 'Principia.PM_3_33' does not depend on any axioms
+info: Solution.lean:837:0: 'Principia.PM_3_34' does not depend on any axioms
+info: Solution.lean:838:0: 'Principia.PM_3_35' does not depend on any axioms
+info: Solution.lean:839:0: 'Principia.PM_3_37' does not depend on any axioms
+info: Solution.lean:840:0: 'Principia.PM_3_4' does not depend on any axioms
+info: Solution.lean:841:0: 'Principia.PM_3_41' does not depend on any axioms
+info: Solution.lean:842:0: 'Principia.PM_3_42' does not depend on any axioms
+info: Solution.lean:843:0: 'Principia.PM_3_43' does not depend on any axioms
+info: Solution.lean:844:0: 'Principia.PM_3_44' does not depend on any axioms
+info: Solution.lean:845:0: 'Principia.PM_3_45' does not depend on any axioms
+info: Solution.lean:846:0: 'Principia.PM_3_47' does not depend on any axioms
+info: Solution.lean:847:0: 'Principia.PM_3_48' does not depend on any axioms
+info: Solution.lean:1337:0: 'Principia.PM_4_01' does not depend on any axioms
+info: Solution.lean:1338:0: 'Principia.PM_4_02' does not depend on any axioms
+info: Solution.lean:1339:0: 'Principia.PM_4_1' does not depend on any axioms
+info: Solution.lean:1340:0: 'Principia.PM_4_11' does not depend on any axioms
+info: Solution.lean:1341:0: 'Principia.PM_4_12' does not depend on any axioms
+info: Solution.lean:1342:0: 'Principia.PM_4_13' does not depend on any axioms
+info: Solution.lean:1343:0: 'Principia.PM_4_14' does not depend on any axioms
+info: Solution.lean:1344:0: 'Principia.PM_4_15' does not depend on any axioms
+info: Solution.lean:1345:0: 'Principia.PM_4_2' does not depend on any axioms
+info: Solution.lean:1346:0: 'Principia.PM_4_21' does not depend on any axioms
+info: Solution.lean:1347:0: 'Principia.PM_4_22' does not depend on any axioms
+info: Solution.lean:1348:0: 'Principia.PM_4_24' does not depend on any axioms
+info: Solution.lean:1349:0: 'Principia.PM_4_25' does not depend on any axioms
+info: Solution.lean:1350:0: 'Principia.PM_4_3' does not depend on any axioms
+info: Solution.lean:1351:0: 'Principia.PM_4_31' does not depend on any axioms
+info: Solution.lean:1352:0: 'Principia.PM_4_32' does not depend on any axioms
+info: Solution.lean:1353:0: 'Principia.PM_4_33' does not depend on any axioms
+info: Solution.lean:1354:0: 'Principia.PM_4_34' does not depend on any axioms
+info: Solution.lean:1355:0: 'Principia.PM_4_36' does not depend on any axioms
+info: Solution.lean:1356:0: 'Principia.PM_4_37' does not depend on any axioms
+info: Solution.lean:1357:0: 'Principia.PM_4_38' does not depend on any axioms
+info: Solution.lean:1358:0: 'Principia.PM_4_39' does not depend on any axioms
+info: Solution.lean:1359:0: 'Principia.PM_4_4' does not depend on any axioms
+info: Solution.lean:1360:0: 'Principia.PM_4_41' does not depend on any axioms
+info: Solution.lean:1361:0: 'Principia.PM_4_42' does not depend on any axioms
+info: Solution.lean:1362:0: 'Principia.PM_4_43' does not depend on any axioms
+info: Solution.lean:1363:0: 'Principia.PM_4_44' does not depend on any axioms
+info: Solution.lean:1364:0: 'Principia.PM_4_45' does not depend on any axioms
+info: Solution.lean:1365:0: 'Principia.PM_4_5' does not depend on any axioms
+info: Solution.lean:1366:0: 'Principia.PM_4_51' does not depend on any axioms
+info: Solution.lean:1367:0: 'Principia.PM_4_52' does not depend on any axioms
+info: Solution.lean:1368:0: 'Principia.PM_4_53' does not depend on any axioms
+info: Solution.lean:1369:0: 'Principia.PM_4_54' does not depend on any axioms
+info: Solution.lean:1370:0: 'Principia.PM_4_55' does not depend on any axioms
+info: Solution.lean:1371:0: 'Principia.PM_4_56' does not depend on any axioms
+info: Solution.lean:1372:0: 'Principia.PM_4_57' does not depend on any axioms
+info: Solution.lean:1373:0: 'Principia.PM_4_6' does not depend on any axioms
+info: Solution.lean:1374:0: 'Principia.PM_4_61' does not depend on any axioms
+info: Solution.lean:1375:0: 'Principia.PM_4_62' does not depend on any axioms
+info: Solution.lean:1376:0: 'Principia.PM_4_63' does not depend on any axioms
+info: Solution.lean:1377:0: 'Principia.PM_4_64' does not depend on any axioms
+info: Solution.lean:1378:0: 'Principia.PM_4_65' does not depend on any axioms
+info: Solution.lean:1379:0: 'Principia.PM_4_66' does not depend on any axioms
+info: Solution.lean:1380:0: 'Principia.PM_4_67' does not depend on any axioms
+info: Solution.lean:1381:0: 'Principia.PM_4_7' does not depend on any axioms
+info: Solution.lean:1382:0: 'Principia.PM_4_71' does not depend on any axioms
+info: Solution.lean:1383:0: 'Principia.PM_4_72' does not depend on any axioms
+info: Solution.lean:1384:0: 'Principia.PM_4_73' does not depend on any axioms
+info: Solution.lean:1385:0: 'Principia.PM_4_74' does not depend on any axioms
+info: Solution.lean:1386:0: 'Principia.PM_4_76' does not depend on any axioms
+info: Solution.lean:1387:0: 'Principia.PM_4_77' does not depend on any axioms
+info: Solution.lean:1388:0: 'Principia.PM_4_78' does not depend on any axioms
+info: Solution.lean:1389:0: 'Principia.PM_4_79' does not depend on any axioms
+info: Solution.lean:1390:0: 'Principia.PM_4_8' does not depend on any axioms
+info: Solution.lean:1391:0: 'Principia.PM_4_81' does not depend on any axioms
+info: Solution.lean:1392:0: 'Principia.PM_4_82' does not depend on any axioms
+info: Solution.lean:1393:0: 'Principia.PM_4_83' does not depend on any axioms
+info: Solution.lean:1394:0: 'Principia.PM_4_84' does not depend on any axioms
+info: Solution.lean:1395:0: 'Principia.PM_4_85' does not depend on any axioms
+info: Solution.lean:1396:0: 'Principia.PM_4_86' does not depend on any axioms
+info: Solution.lean:1397:0: 'Principia.PM_4_87' does not depend on any axioms
+info: Solution.lean:1783:0: 'Principia.PM_5_1' does not depend on any axioms
+info: Solution.lean:1784:0: 'Principia.PM_5_11' does not depend on any axioms
+info: Solution.lean:1785:0: 'Principia.PM_5_12' does not depend on any axioms
+info: Solution.lean:1786:0: 'Principia.PM_5_13' does not depend on any axioms
+info: Solution.lean:1787:0: 'Principia.PM_5_14' does not depend on any axioms
+info: Solution.lean:1788:0: 'Principia.PM_5_15' does not depend on any axioms
+info: Solution.lean:1789:0: 'Principia.PM_5_16' does not depend on any axioms
+info: Solution.lean:1790:0: 'Principia.PM_5_17' does not depend on any axioms
+info: Solution.lean:1791:0: 'Principia.PM_5_18' does not depend on any axioms
+info: Solution.lean:1792:0: 'Principia.PM_5_19' does not depend on any axioms
+info: Solution.lean:1793:0: 'Principia.PM_5_21' does not depend on any axioms
+info: Solution.lean:1794:0: 'Principia.PM_5_22' does not depend on any axioms
+info: Solution.lean:1795:0: 'Principia.PM_5_23' does not depend on any axioms
+info: Solution.lean:1796:0: 'Principia.PM_5_24' does not depend on any axioms
+info: Solution.lean:1797:0: 'Principia.PM_5_25' does not depend on any axioms
+info: Solution.lean:1798:0: 'Principia.PM_5_3' does not depend on any axioms
+info: Solution.lean:1799:0: 'Principia.PM_5_31' does not depend on any axioms
+info: Solution.lean:1800:0: 'Principia.PM_5_32' does not depend on any axioms
+info: Solution.lean:1801:0: 'Principia.PM_5_33' does not depend on any axioms
+info: Solution.lean:1802:0: 'Principia.PM_5_35' does not depend on any axioms
+info: Solution.lean:1803:0: 'Principia.PM_5_36' does not depend on any axioms
+info: Solution.lean:1804:0: 'Principia.PM_5_4' does not depend on any axioms
+info: Solution.lean:1805:0: 'Principia.PM_5_41' does not depend on any axioms
+info: Solution.lean:1806:0: 'Principia.PM_5_42' does not depend on any axioms
+info: Solution.lean:1807:0: 'Principia.PM_5_44' does not depend on any axioms
+info: Solution.lean:1808:0: 'Principia.PM_5_5' does not depend on any axioms
+info: Solution.lean:1809:0: 'Principia.PM_5_501' does not depend on any axioms
+info: Solution.lean:1810:0: 'Principia.PM_5_53' does not depend on any axioms
+info: Solution.lean:1811:0: 'Principia.PM_5_54' does not depend on any axioms
+info: Solution.lean:1812:0: 'Principia.PM_5_55' does not depend on any axioms
+info: Solution.lean:1813:0: 'Principia.PM_5_6' does not depend on any axioms
+info: Solution.lean:1814:0: 'Principia.PM_5_61' does not depend on any axioms
+info: Solution.lean:1815:0: 'Principia.PM_5_62' does not depend on any axioms
+info: Solution.lean:1816:0: 'Principia.PM_5_63' does not depend on any axioms
+info: Solution.lean:1817:0: 'Principia.PM_5_7' does not depend on any axioms
+info: Solution.lean:1818:0: 'Principia.PM_5_71' does not depend on any axioms
+info: Solution.lean:1819:0: 'Principia.PM_5_74' does not depend on any axioms
+info: Solution.lean:1820:0: 'Principia.PM_5_75' does not depend on any axioms
+info: Solution.lean:1838:0: 'Principia.consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1839:0: 'Principia.not_derives_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1851:0: 'Principia.transp_shapes_ne' does not depend on any axioms
+info: Solution.lean:1892:0: 'Principia.class_limits' does not depend on any axioms
+info: Solution.lean:1908:0: 'Principia.scope_575' does not depend on any axioms
+info: Solution.lean:1928:0: 'Principia.cross_554' does not depend on any axioms
+info: Solution.lean:1929:0: 'Principia.cross_555' does not depend on any axioms
+info: Solution.lean:1946:0: 'Principia.condition_571' does not depend on any axioms
+Build completed successfully (5 jobs).
+'Principia.detach' does not depend on any axioms
+'Principia.instantiate' does not depend on any axioms
+'Principia.PM_2_05' does not depend on any axioms
+'Principia.PM_2_07' does not depend on any axioms
+'Principia.PM_2_08' does not depend on any axioms
+'Principia.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Principia.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Principia.identityInterpretation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Principia.PM_2_04' does not depend on any axioms
+'Principia.PM_2_06' does not depend on any axioms
+'Principia.E001_printed' does not depend on any axioms
+'Principia.PM_2_03' does not depend on any axioms
+'Principia.PM_2_01' does not depend on any axioms
+'Principia.PM_2_02' does not depend on any axioms
+'Principia.PM_2_1' does not depend on any axioms
+'Principia.PM_2_11' does not depend on any axioms
+'Principia.PM_2_12' does not depend on any axioms
+'Principia.PM_2_13' does not depend on any axioms
+'Principia.PM_2_14' does not depend on any axioms
+'Principia.PM_2_16' does not depend on any axioms
+'Principia.PM_2_17' does not depend on any axioms
+'Principia.PM_2_15' does not depend on any axioms
+'Principia.PM_2_18' does not depend on any axioms
+'Principia.PM_2_2' does not depend on any axioms
+'Principia.PM_2_21' does not depend on any axioms
+'Principia.PM_2_24' does not depend on any axioms
+'Principia.PM_2_25' does not depend on any axioms
+'Principia.PM_2_26' does not depend on any axioms
+'Principia.PM_2_27' does not depend on any axioms
+'Principia.PM_2_3' does not depend on any axioms
+'Principia.PM_2_31' does not depend on any axioms
+'Principia.PM_2_32' does not depend on any axioms
+'Principia.PM_2_36' does not depend on any axioms
+'Principia.PM_2_37' does not depend on any axioms
+'Principia.PM_2_38' does not depend on any axioms
+'Principia.PM_2_4' does not depend on any axioms
+'Principia.PM_2_41' does not depend on any axioms
+'Principia.PM_2_42' does not depend on any axioms
+'Principia.PM_2_43' does not depend on any axioms
+'Principia.PM_2_45' does not depend on any axioms
+'Principia.PM_2_46' does not depend on any axioms
+'Principia.PM_2_47' does not depend on any axioms
+'Principia.PM_2_48' does not depend on any axioms
+'Principia.PM_2_49' does not depend on any axioms
+'Principia.PM_2_5' does not depend on any axioms
+'Principia.PM_2_51' does not depend on any axioms
+'Principia.PM_2_52' does not depend on any axioms
+'Principia.PM_2_521' does not depend on any axioms
+'Principia.PM_2_53' does not depend on any axioms
+'Principia.PM_2_54' does not depend on any axioms
+'Principia.PM_2_55' does not depend on any axioms
+'Principia.PM_2_56' does not depend on any axioms
+'Principia.PM_2_6' does not depend on any axioms
+'Principia.PM_2_61' does not depend on any axioms
+'Principia.PM_2_62' does not depend on any axioms
+'Principia.PM_2_621' does not depend on any axioms
+'Principia.PM_2_63' does not depend on any axioms
+'Principia.PM_2_64' does not depend on any axioms
+'Principia.PM_2_65' does not depend on any axioms
+'Principia.PM_2_67' does not depend on any axioms
+'Principia.PM_2_68' does not depend on any axioms
+'Principia.PM_2_69' does not depend on any axioms
+'Principia.PM_2_73' does not depend on any axioms
+'Principia.PM_2_74' does not depend on any axioms
+'Principia.PM_2_75' does not depend on any axioms
+'Principia.PM_2_76' does not depend on any axioms
+'Principia.PM_2_77' does not depend on any axioms
+'Principia.PM_2_8' does not depend on any axioms
+'Principia.PM_2_81' does not depend on any axioms
+'Principia.PM_2_82' does not depend on any axioms
+'Principia.PM_2_83' does not depend on any axioms
+'Principia.PM_2_85' does not depend on any axioms
+'Principia.PM_2_86' does not depend on any axioms
+'Principia.PM_3_01' does not depend on any axioms
+'Principia.PM_3_02' does not depend on any axioms
+'Principia.PM_3_03' does not depend on any axioms
+'Principia.PM_3_1' does not depend on any axioms
+'Principia.PM_3_11' does not depend on any axioms
+'Principia.PM_3_12' does not depend on any axioms
+'Principia.PM_3_13' does not depend on any axioms
+'Principia.PM_3_14' does not depend on any axioms
+'Principia.PM_3_2' does not depend on any axioms
+'Principia.PM_3_21' does not depend on any axioms
+'Principia.PM_3_22' does not depend on any axioms
+'Principia.PM_3_24' does not depend on any axioms
+'Principia.PM_3_26' does not depend on any axioms
+'Principia.PM_3_27' does not depend on any axioms
+'Principia.PM_3_3' does not depend on any axioms
+'Principia.PM_3_31' does not depend on any axioms
+'Principia.PM_3_33' does not depend on any axioms
+'Principia.PM_3_34' does not depend on any axioms
+'Principia.PM_3_35' does not depend on any axioms
+'Principia.PM_3_37' does not depend on any axioms
+'Principia.PM_3_4' does not depend on any axioms
+'Principia.PM_3_41' does not depend on any axioms
+'Principia.PM_3_42' does not depend on any axioms
+'Principia.PM_3_43' does not depend on any axioms
+'Principia.PM_3_44' does not depend on any axioms
+'Principia.PM_3_45' does not depend on any axioms
+'Principia.PM_3_47' does not depend on any axioms
+'Principia.PM_3_48' does not depend on any axioms
+'Principia.PM_4_01' does not depend on any axioms
+'Principia.PM_4_02' does not depend on any axioms
+'Principia.PM_4_1' does not depend on any axioms
+'Principia.PM_4_11' does not depend on any axioms
+'Principia.PM_4_12' does not depend on any axioms
+'Principia.PM_4_13' does not depend on any axioms
+'Principia.PM_4_14' does not depend on any axioms
+'Principia.PM_4_15' does not depend on any axioms
+'Principia.PM_4_2' does not depend on any axioms
+'Principia.PM_4_21' does not depend on any axioms
+'Principia.PM_4_22' does not depend on any axioms
+'Principia.PM_4_24' does not depend on any axioms
+'Principia.PM_4_25' does not depend on any axioms
+'Principia.PM_4_3' does not depend on any axioms
+'Principia.PM_4_31' does not depend on any axioms
+'Principia.PM_4_32' does not depend on any axioms
+'Principia.PM_4_33' does not depend on any axioms
+'Principia.PM_4_34' does not depend on any axioms
+'Principia.PM_4_36' does not depend on any axioms
+'Principia.PM_4_37' does not depend on any axioms
+'Principia.PM_4_38' does not depend on any axioms
+'Principia.PM_4_39' does not depend on any axioms
+'Principia.PM_4_4' does not depend on any axioms
+'Principia.PM_4_41' does not depend on any axioms
+'Principia.PM_4_42' does not depend on any axioms
+'Principia.PM_4_43' does not depend on any axioms
+'Principia.PM_4_44' does not depend on any axioms
+'Principia.PM_4_45' does not depend on any axioms
+'Principia.PM_4_5' does not depend on any axioms
+'Principia.PM_4_51' does not depend on any axioms
+'Principia.PM_4_52' does not depend on any axioms
+'Principia.PM_4_53' does not depend on any axioms
+'Principia.PM_4_54' does not depend on any axioms
+'Principia.PM_4_55' does not depend on any axioms
+'Principia.PM_4_56' does not depend on any axioms
+'Principia.PM_4_57' does not depend on any axioms
+'Principia.PM_4_6' does not depend on any axioms
+'Principia.PM_4_61' does not depend on any axioms
+'Principia.PM_4_62' does not depend on any axioms
+'Principia.PM_4_63' does not depend on any axioms
+'Principia.PM_4_64' does not depend on any axioms
+'Principia.PM_4_65' does not depend on any axioms
+'Principia.PM_4_66' does not depend on any axioms
+'Principia.PM_4_67' does not depend on any axioms
+'Principia.PM_4_7' does not depend on any axioms
+'Principia.PM_4_71' does not depend on any axioms
+'Principia.PM_4_72' does not depend on any axioms
+'Principia.PM_4_73' does not depend on any axioms
+'Principia.PM_4_74' does not depend on any axioms
+'Principia.PM_4_76' does not depend on any axioms
+'Principia.PM_4_77' does not depend on any axioms
+'Principia.PM_4_78' does not depend on any axioms
+'Principia.PM_4_79' does not depend on any axioms
+'Principia.PM_4_8' does not depend on any axioms
+'Principia.PM_4_81' does not depend on any axioms
+'Principia.PM_4_82' does not depend on any axioms
+'Principia.PM_4_83' does not depend on any axioms
+'Principia.PM_4_84' does not depend on any axioms
+'Principia.PM_4_85' does not depend on any axioms
+'Principia.PM_4_86' does not depend on any axioms
+'Principia.PM_4_87' does not depend on any axioms
+'Principia.PM_5_1' does not depend on any axioms
+'Principia.PM_5_11' does not depend on any axioms
+'Principia.PM_5_12' does not depend on any axioms
+'Principia.PM_5_13' does not depend on any axioms
+'Principia.PM_5_14' does not depend on any axioms
+'Principia.PM_5_15' does not depend on any axioms
+'Principia.PM_5_16' does not depend on any axioms
+'Principia.PM_5_17' does not depend on any axioms
+'Principia.PM_5_18' does not depend on any axioms
+'Principia.PM_5_19' does not depend on any axioms
+'Principia.PM_5_21' does not depend on any axioms
+'Principia.PM_5_22' does not depend on any axioms
+'Principia.PM_5_23' does not depend on any axioms
+'Principia.PM_5_24' does not depend on any axioms
+'Principia.PM_5_25' does not depend on any axioms
+'Principia.PM_5_3' does not depend on any axioms
+'Principia.PM_5_31' does not depend on any axioms
+'Principia.PM_5_32' does not depend on any axioms
+'Principia.PM_5_33' does not depend on any axioms
+'Principia.PM_5_35' does not depend on any axioms
+'Principia.PM_5_36' does not depend on any axioms
+'Principia.PM_5_4' does not depend on any axioms
+'Principia.PM_5_41' does not depend on any axioms
+'Principia.PM_5_42' does not depend on any axioms
+'Principia.PM_5_44' does not depend on any axioms
+'Principia.PM_5_5' does not depend on any axioms
+'Principia.PM_5_501' does not depend on any axioms
+'Principia.PM_5_53' does not depend on any axioms
+'Principia.PM_5_54' does not depend on any axioms
+'Principia.PM_5_55' does not depend on any axioms
+'Principia.PM_5_6' does not depend on any axioms
+'Principia.PM_5_61' does not depend on any axioms
+'Principia.PM_5_62' does not depend on any axioms
+'Principia.PM_5_63' does not depend on any axioms
+'Principia.PM_5_7' does not depend on any axioms
+'Principia.PM_5_71' does not depend on any axioms
+'Principia.PM_5_74' does not depend on any axioms
+'Principia.PM_5_75' does not depend on any axioms
+'Principia.consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Principia.not_derives_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Principia.transp_shapes_ne' does not depend on any axioms
+'Principia.class_limits' does not depend on any axioms
+'Principia.scope_575' does not depend on any axioms
+'Principia.cross_554' does not depend on any axioms
+'Principia.cross_555' does not depend on any axioms
+'Principia.condition_571' does not depend on any axioms
+'Principia.detach' does not depend on any axioms
+'Principia.PM_2_05' does not depend on any axioms
+'Principia.PM_2_07' does not depend on any axioms
+'Principia.PM_2_08' does not depend on any axioms
+'Principia.PM_2_04' does not depend on any axioms
+'Principia.PM_2_06' does not depend on any axioms
+'Principia.E001_printed' does not depend on any axioms
+'Principia.PM_2_03' does not depend on any axioms
+'Principia.PM_2_01' does not depend on any axioms
+'Principia.PM_2_02' does not depend on any axioms
+'Principia.PM_2_1' does not depend on any axioms
+'Principia.PM_2_11' does not depend on any axioms
+'Principia.PM_2_12' does not depend on any axioms
+'Principia.PM_2_13' does not depend on any axioms
+'Principia.PM_2_14' does not depend on any axioms
+'Principia.PM_2_16' does not depend on any axioms
+'Principia.PM_2_17' does not depend on any axioms
+'Principia.PM_2_15' does not depend on any axioms
+'Principia.PM_2_18' does not depend on any axioms
+'Principia.PM_2_2' does not depend on any axioms
+'Principia.PM_2_21' does not depend on any axioms
+'Principia.PM_2_24' does not depend on any axioms
+'Principia.PM_2_25' does not depend on any axioms
+'Principia.PM_2_26' does not depend on any axioms
+'Principia.PM_2_27' does not depend on any axioms
+'Principia.PM_2_3' does not depend on any axioms
+'Principia.PM_2_31' does not depend on any axioms
+'Principia.PM_2_32' does not depend on any axioms
+'Principia.PM_2_36' does not depend on any axioms
+'Principia.PM_2_37' does not depend on any axioms
+'Principia.PM_2_38' does not depend on any axioms
+'Principia.PM_2_4' does not depend on any axioms
+'Principia.PM_2_41' does not depend on any axioms
+'Principia.PM_2_42' does not depend on any axioms
+'Principia.PM_2_43' does not depend on any axioms
+'Principia.PM_2_45' does not depend on any axioms
+'Principia.PM_2_46' does not depend on any axioms
+'Principia.PM_2_47' does not depend on any axioms
+'Principia.PM_2_48' does not depend on any axioms
+'Principia.PM_2_49' does not depend on any axioms
+'Principia.PM_2_5' does not depend on any axioms
+'Principia.PM_2_51' does not depend on any axioms
+'Principia.PM_2_52' does not depend on any axioms
+'Principia.PM_2_521' does not depend on any axioms
+'Principia.PM_2_53' does not depend on any axioms
+'Principia.PM_2_54' does not depend on any axioms
+'Principia.PM_2_55' does not depend on any axioms
+'Principia.PM_2_56' does not depend on any axioms
+'Principia.PM_2_6' does not depend on any axioms
+'Principia.PM_2_61' does not depend on any axioms
+'Principia.PM_2_62' does not depend on any axioms
+'Principia.PM_2_621' does not depend on any axioms
+'Principia.PM_2_63' does not depend on any axioms
+'Principia.PM_2_64' does not depend on any axioms
+'Principia.PM_2_65' does not depend on any axioms
+'Principia.PM_2_67' does not depend on any axioms
+'Principia.PM_2_68' does not depend on any axioms
+'Principia.PM_2_69' does not depend on any axioms
+'Principia.PM_2_73' does not depend on any axioms
+'Principia.PM_2_74' does not depend on any axioms
+'Principia.PM_2_75' does not depend on any axioms
+'Principia.PM_2_76' does not depend on any axioms
+'Principia.PM_2_77' does not depend on any axioms
+'Principia.PM_2_8' does not depend on any axioms
+'Principia.PM_2_81' does not depend on any axioms
+'Principia.PM_2_82' does not depend on any axioms
+'Principia.PM_2_83' does not depend on any axioms
+'Principia.PM_2_85' does not depend on any axioms
+'Principia.PM_2_86' does not depend on any axioms
+'Principia.PM_3_03' does not depend on any axioms
+'Principia.PM_3_1' does not depend on any axioms
+'Principia.PM_3_11' does not depend on any axioms
+'Principia.PM_3_12' does not depend on any axioms
+'Principia.PM_3_13' does not depend on any axioms
+'Principia.PM_3_14' does not depend on any axioms
+'Principia.PM_3_2' does not depend on any axioms
+'Principia.PM_3_21' does not depend on any axioms
+'Principia.PM_3_22' does not depend on any axioms
+'Principia.PM_3_24' does not depend on any axioms
+'Principia.PM_3_26' does not depend on any axioms
+'Principia.PM_3_27' does not depend on any axioms
+'Principia.PM_3_3' does not depend on any axioms
+'Principia.PM_3_31' does not depend on any axioms
+'Principia.PM_3_33' does not depend on any axioms
+'Principia.PM_3_34' does not depend on any axioms
+'Principia.PM_3_35' does not depend on any axioms
+'Principia.PM_3_37' does not depend on any axioms
+'Principia.PM_3_4' does not depend on any axioms
+'Principia.PM_3_41' does not depend on any axioms
+'Principia.PM_3_42' does not depend on any axioms
+'Principia.PM_3_43' does not depend on any axioms
+'Principia.PM_3_44' does not depend on any axioms
+'Principia.PM_3_45' does not depend on any axioms
+'Principia.PM_3_47' does not depend on any axioms
+'Principia.PM_3_48' does not depend on any axioms
+'Principia.PM_4_1' does not depend on any axioms
+'Principia.PM_4_11' does not depend on any axioms
+'Principia.PM_4_12' does not depend on any axioms
+'Principia.PM_4_13' does not depend on any axioms
+'Principia.PM_4_14' does not depend on any axioms
+'Principia.PM_4_15' does not depend on any axioms
+'Principia.PM_4_2' does not depend on any axioms
+'Principia.PM_4_21' does not depend on any axioms
+'Principia.PM_4_22' does not depend on any axioms
+'Principia.PM_4_24' does not depend on any axioms
+'Principia.PM_4_25' does not depend on any axioms
+'Principia.PM_4_3' does not depend on any axioms
+'Principia.PM_4_31' does not depend on any axioms
+'Principia.PM_4_32' does not depend on any axioms
+'Principia.PM_4_33' does not depend on any axioms
+'Principia.PM_4_36' does not depend on any axioms
+'Principia.PM_4_37' does not depend on any axioms
+'Principia.PM_4_38' does not depend on any axioms
+'Principia.PM_4_39' does not depend on any axioms
+'Principia.PM_4_4' does not depend on any axioms
+'Principia.PM_4_41' does not depend on any axioms
+'Principia.PM_4_42' does not depend on any axioms
+'Principia.PM_4_43' does not depend on any axioms
+'Principia.PM_4_44' does not depend on any axioms
+'Principia.PM_4_45' does not depend on any axioms
+'Principia.PM_4_5' does not depend on any axioms
+'Principia.PM_4_51' does not depend on any axioms
+'Principia.PM_4_52' does not depend on any axioms
+'Principia.PM_4_53' does not depend on any axioms
+'Principia.PM_4_54' does not depend on any axioms
+'Principia.PM_4_55' does not depend on any axioms
+'Principia.PM_4_56' does not depend on any axioms
+'Principia.PM_4_57' does not depend on any axioms
+'Principia.PM_4_6' does not depend on any axioms
+'Principia.PM_4_61' does not depend on any axioms
+'Principia.PM_4_62' does not depend on any axioms
+'Principia.PM_4_63' does not depend on any axioms
+'Principia.PM_4_64' does not depend on any axioms
+'Principia.PM_4_65' does not depend on any axioms
+'Principia.PM_4_66' does not depend on any axioms
+'Principia.PM_4_67' does not depend on any axioms
+'Principia.PM_4_7' does not depend on any axioms
+'Principia.PM_4_71' does not depend on any axioms
+'Principia.PM_4_72' does not depend on any axioms
+'Principia.PM_4_73' does not depend on any axioms
+'Principia.PM_4_74' does not depend on any axioms
+'Principia.PM_4_76' does not depend on any axioms
+'Principia.PM_4_77' does not depend on any axioms
+'Principia.PM_4_78' does not depend on any axioms
+'Principia.PM_4_79' does not depend on any axioms
+'Principia.PM_4_8' does not depend on any axioms
+'Principia.PM_4_81' does not depend on any axioms
+'Principia.PM_4_82' does not depend on any axioms
+'Principia.PM_4_83' does not depend on any axioms
+'Principia.PM_4_84' does not depend on any axioms
+'Principia.PM_4_85' does not depend on any axioms
+'Principia.PM_4_86' does not depend on any axioms
+'Principia.PM_4_87' does not depend on any axioms
+'Principia.PM_5_1' does not depend on any axioms
+'Principia.PM_5_11' does not depend on any axioms
+'Principia.PM_5_12' does not depend on any axioms
+'Principia.PM_5_13' does not depend on any axioms
+'Principia.PM_5_14' does not depend on any axioms
+'Principia.PM_5_15' does not depend on any axioms
+'Principia.PM_5_16' does not depend on any axioms
+'Principia.PM_5_17' does not depend on any axioms
+'Principia.PM_5_18' does not depend on any axioms
+'Principia.PM_5_19' does not depend on any axioms
+'Principia.PM_5_21' does not depend on any axioms
+'Principia.PM_5_22' does not depend on any axioms
+'Principia.PM_5_23' does not depend on any axioms
+'Principia.PM_5_24' does not depend on any axioms
+'Principia.PM_5_25' does not depend on any axioms
+'Principia.PM_5_3' does not depend on any axioms
+'Principia.PM_5_31' does not depend on any axioms
+'Principia.PM_5_32' does not depend on any axioms
+'Principia.PM_5_33' does not depend on any axioms
+'Principia.PM_5_35' does not depend on any axioms
+'Principia.PM_5_36' does not depend on any axioms
+'Principia.PM_5_4' does not depend on any axioms
+'Principia.PM_5_41' does not depend on any axioms
+'Principia.PM_5_42' does not depend on any axioms
+'Principia.PM_5_44' does not depend on any axioms
+'Principia.PM_5_5' does not depend on any axioms
+'Principia.PM_5_501' does not depend on any axioms
+'Principia.PM_5_53' does not depend on any axioms
+'Principia.PM_5_54' does not depend on any axioms
+'Principia.PM_5_55' does not depend on any axioms
+'Principia.PM_5_6' does not depend on any axioms
+'Principia.PM_5_61' does not depend on any axioms
+'Principia.PM_5_62' does not depend on any axioms
+'Principia.PM_5_63' does not depend on any axioms
+'Principia.PM_5_7' does not depend on any axioms
+'Principia.PM_5_71' does not depend on any axioms
+'Principia.PM_5_74' does not depend on any axioms
+'Principia.PM_5_75' does not depend on any axioms
+'Principia.instantiate' does not depend on any axioms
+Section A coverage: 189 ledger entries, 2 controls, 25 support declarations, 6 comparisons.
+Resolving dependencies
+Building Challenge
+Build completed successfully (3 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Principia.detach, Principia.PM_2_05, Principia.PM_2_07, Principia.PM_2_08, Principia.PM_2_04, Principia.PM_2_06, Principia.E001_printed, Principia.PM_2_03, Principia.PM_2_01, Principia.PM_2_02, Principia.PM_2_1, Principia.PM_2_11, Principia.PM_2_12, Principia.PM_2_13, Principia.PM_2_14, Principia.PM_2_16, Principia.PM_2_17, Principia.PM_2_15, Principia.PM_2_18, Principia.PM_2_2, Principia.PM_2_21, Principia.PM_2_24, Principia.PM_2_25, Principia.PM_2_26, Principia.PM_2_27, Principia.PM_2_3, Principia.PM_2_31, Principia.PM_2_32, Principia.PM_2_36, Principia.PM_2_37, Principia.PM_2_38, Principia.PM_2_4, Principia.PM_2_41, Principia.PM_2_42, Principia.PM_2_43, Principia.PM_2_45, Principia.PM_2_46, Principia.PM_2_47, Principia.PM_2_48, Principia.PM_2_49, Principia.PM_2_5, Principia.PM_2_51, Principia.PM_2_52, Principia.PM_2_521, Principia.PM_2_53, Principia.PM_2_54, Principia.PM_2_55, Principia.PM_2_56, Principia.PM_2_6, Principia.PM_2_61, Principia.PM_2_62, Principia.PM_2_621, Principia.PM_2_63, Principia.PM_2_64, Principia.PM_2_65, Principia.PM_2_67, Principia.PM_2_68, Principia.PM_2_69, Principia.PM_2_73, Principia.PM_2_74, Principia.PM_2_75, Principia.PM_2_76, Principia.PM_2_77, Principia.PM_2_8, Principia.PM_2_81, Principia.PM_2_82, Principia.PM_2_83, Principia.PM_2_85, Principia.PM_2_86, Principia.PM_3_03, Principia.PM_3_1, Principia.PM_3_11, Principia.PM_3_12, Principia.PM_3_13, Principia.PM_3_14, Principia.PM_3_2, Principia.PM_3_21, Principia.PM_3_22, Principia.PM_3_24, Principia.PM_3_26, Principia.PM_3_27, Principia.PM_3_3, Principia.PM_3_31, Principia.PM_3_33, Principia.PM_3_34, Principia.PM_3_35, Principia.PM_3_37, Principia.PM_3_4, Principia.PM_3_41, Principia.PM_3_42, Principia.PM_3_43, Principia.PM_3_44, Principia.PM_3_45, Principia.PM_3_47, Principia.PM_3_48, Principia.PM_4_1, Principia.PM_4_11, Principia.PM_4_12, Principia.PM_4_13, Principia.PM_4_14, Principia.PM_4_15, Principia.PM_4_2, Principia.PM_4_21, Principia.PM_4_22, Principia.PM_4_24, Principia.PM_4_25, Principia.PM_4_3, Principia.PM_4_31, Principia.PM_4_32, Principia.PM_4_33, Principia.PM_4_36, Principia.PM_4_37, Principia.PM_4_38, Principia.PM_4_39, Principia.PM_4_4, Principia.PM_4_41, Principia.PM_4_42, Principia.PM_4_43, Principia.PM_4_44, Principia.PM_4_45, Principia.PM_4_5, Principia.PM_4_51, Principia.PM_4_52, Principia.PM_4_53, Principia.PM_4_54, Principia.PM_4_55, Principia.PM_4_56, Principia.PM_4_57, Principia.PM_4_6, Principia.PM_4_61, Principia.PM_4_62, Principia.PM_4_63, Principia.PM_4_64, Principia.PM_4_65, Principia.PM_4_66, Principia.PM_4_67, Principia.PM_4_7, Principia.PM_4_71, Principia.PM_4_72, Principia.PM_4_73, Principia.PM_4_74, Principia.PM_4_76, Principia.PM_4_77, Principia.PM_4_78, Principia.PM_4_79, Principia.PM_4_8, Principia.PM_4_81, Principia.PM_4_82, Principia.PM_4_83, Principia.PM_4_84, Principia.PM_4_85, Principia.PM_4_86, Principia.PM_4_87, Principia.PM_5_1, Principia.PM_5_11, Principia.PM_5_12, Principia.PM_5_13, Principia.PM_5_14, Principia.PM_5_15, Principia.PM_5_16, Principia.PM_5_17, Principia.PM_5_18, Principia.PM_5_19, Principia.PM_5_21, Principia.PM_5_22, Principia.PM_5_23, Principia.PM_5_24, Principia.PM_5_25, Principia.PM_5_3, Principia.PM_5_31, Principia.PM_5_32, Principia.PM_5_33, Principia.PM_5_35, Principia.PM_5_36, Principia.PM_5_4, Principia.PM_5_41, Principia.PM_5_42, Principia.PM_5_44, Principia.PM_5_5, Principia.PM_5_501, Principia.PM_5_53, Principia.PM_5_54, Principia.PM_5_55, Principia.PM_5_6, Principia.PM_5_61, Principia.PM_5_62, Principia.PM_5_63, Principia.PM_5_7, Principia.PM_5_71, Principia.PM_5_74, Principia.PM_5_75, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Principia.PM_2_33, Principia.PM_3_01, Principia.PM_3_02, Principia.PM_4_01, Principia.PM_4_02, Principia.PM_4_34] from Challenge
+Building Solution
+ℹ [2/3] Replayed Solution
+info: Solution.lean:47:0: 'Principia.detach' does not depend on any axioms
+info: Solution.lean:139:0: 'Principia.instantiate' does not depend on any axioms
+info: Solution.lean:140:0: 'Principia.PM_2_05' does not depend on any axioms
+info: Solution.lean:141:0: 'Principia.PM_2_07' does not depend on any axioms
+info: Solution.lean:142:0: 'Principia.PM_2_08' does not depend on any axioms
+info: Solution.lean:143:0: 'Principia.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:144:0: 'Principia.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:145:0: 'Principia.identityInterpretation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:171:0: 'Principia.PM_2_04' does not depend on any axioms
+info: Solution.lean:172:0: 'Principia.PM_2_06' does not depend on any axioms
+info: Solution.lean:173:0: 'Principia.E001_printed' does not depend on any axioms
+info: Solution.lean:183:0: 'Principia.PM_2_03' does not depend on any axioms
+info: Solution.lean:189:0: 'Principia.PM_2_01' does not depend on any axioms
+info: Solution.lean:195:0: 'Principia.PM_2_02' does not depend on any axioms
+info: Solution.lean:201:0: 'Principia.PM_2_1' does not depend on any axioms
+info: Solution.lean:207:0: 'Principia.PM_2_11' does not depend on any axioms
+info: Solution.lean:213:0: 'Principia.PM_2_12' does not depend on any axioms
+info: Solution.lean:219:0: 'Principia.PM_2_13' does not depend on any axioms
+info: Solution.lean:225:0: 'Principia.PM_2_14' does not depend on any axioms
+info: Solution.lean:233:0: 'Principia.PM_2_16' does not depend on any axioms
+info: Solution.lean:241:0: 'Principia.PM_2_17' does not depend on any axioms
+info: Solution.lean:264:0: 'Principia.PM_2_15' does not depend on any axioms
+info: Solution.lean:308:0: 'Principia.PM_2_18' does not depend on any axioms
+info: Solution.lean:309:0: 'Principia.PM_2_2' does not depend on any axioms
+info: Solution.lean:310:0: 'Principia.PM_2_21' does not depend on any axioms
+info: Solution.lean:311:0: 'Principia.PM_2_24' does not depend on any axioms
+info: Solution.lean:312:0: 'Principia.PM_2_25' does not depend on any axioms
+info: Solution.lean:313:0: 'Principia.PM_2_26' does not depend on any axioms
+info: Solution.lean:314:0: 'Principia.PM_2_27' does not depend on any axioms
+info: Solution.lean:315:0: 'Principia.PM_2_3' does not depend on any axioms
+info: Solution.lean:316:0: 'Principia.PM_2_31' does not depend on any axioms
+info: Solution.lean:317:0: 'Principia.PM_2_32' does not depend on any axioms
+info: Solution.lean:445:0: 'Principia.PM_2_36' does not depend on any axioms
+info: Solution.lean:446:0: 'Principia.PM_2_37' does not depend on any axioms
+info: Solution.lean:447:0: 'Principia.PM_2_38' does not depend on any axioms
+info: Solution.lean:448:0: 'Principia.PM_2_4' does not depend on any axioms
+info: Solution.lean:449:0: 'Principia.PM_2_41' does not depend on any axioms
+info: Solution.lean:450:0: 'Principia.PM_2_42' does not depend on any axioms
+info: Solution.lean:451:0: 'Principia.PM_2_43' does not depend on any axioms
+info: Solution.lean:452:0: 'Principia.PM_2_45' does not depend on any axioms
+info: Solution.lean:453:0: 'Principia.PM_2_46' does not depend on any axioms
+info: Solution.lean:454:0: 'Principia.PM_2_47' does not depend on any axioms
+info: Solution.lean:455:0: 'Principia.PM_2_48' does not depend on any axioms
+info: Solution.lean:456:0: 'Principia.PM_2_49' does not depend on any axioms
+info: Solution.lean:457:0: 'Principia.PM_2_5' does not depend on any axioms
+info: Solution.lean:458:0: 'Principia.PM_2_51' does not depend on any axioms
+info: Solution.lean:459:0: 'Principia.PM_2_52' does not depend on any axioms
+info: Solution.lean:460:0: 'Principia.PM_2_521' does not depend on any axioms
+info: Solution.lean:461:0: 'Principia.PM_2_53' does not depend on any axioms
+info: Solution.lean:462:0: 'Principia.PM_2_54' does not depend on any axioms
+info: Solution.lean:463:0: 'Principia.PM_2_55' does not depend on any axioms
+info: Solution.lean:464:0: 'Principia.PM_2_56' does not depend on any axioms
+info: Solution.lean:465:0: 'Principia.PM_2_6' does not depend on any axioms
+info: Solution.lean:466:0: 'Principia.PM_2_61' does not depend on any axioms
+info: Solution.lean:467:0: 'Principia.PM_2_62' does not depend on any axioms
+info: Solution.lean:468:0: 'Principia.PM_2_621' does not depend on any axioms
+info: Solution.lean:469:0: 'Principia.PM_2_63' does not depend on any axioms
+info: Solution.lean:470:0: 'Principia.PM_2_64' does not depend on any axioms
+info: Solution.lean:471:0: 'Principia.PM_2_65' does not depend on any axioms
+info: Solution.lean:472:0: 'Principia.PM_2_67' does not depend on any axioms
+info: Solution.lean:473:0: 'Principia.PM_2_68' does not depend on any axioms
+info: Solution.lean:474:0: 'Principia.PM_2_69' does not depend on any axioms
+info: Solution.lean:483:0: 'Principia.PM_2_73' does not depend on any axioms
+info: Solution.lean:494:0: 'Principia.PM_2_74' does not depend on any axioms
+info: Solution.lean:515:0: 'Principia.PM_2_75' does not depend on any axioms
+info: Solution.lean:516:0: 'Principia.PM_2_76' does not depend on any axioms
+info: Solution.lean:517:0: 'Principia.PM_2_77' does not depend on any axioms
+info: Solution.lean:545:0: 'Principia.PM_2_8' does not depend on any axioms
+info: Solution.lean:546:0: 'Principia.PM_2_81' does not depend on any axioms
+info: Solution.lean:547:0: 'Principia.PM_2_82' does not depend on any axioms
+info: Solution.lean:581:0: 'Principia.PM_2_83' does not depend on any axioms
+info: Solution.lean:582:0: 'Principia.PM_2_85' does not depend on any axioms
+info: Solution.lean:583:0: 'Principia.PM_2_86' does not depend on any axioms
+info: Solution.lean:612:0: 'Principia.PM_3_01' does not depend on any axioms
+info: Solution.lean:613:0: 'Principia.PM_3_02' does not depend on any axioms
+info: Solution.lean:614:0: 'Principia.PM_3_03' does not depend on any axioms
+info: Solution.lean:823:0: 'Principia.PM_3_1' does not depend on any axioms
+info: Solution.lean:824:0: 'Principia.PM_3_11' does not depend on any axioms
+info: Solution.lean:825:0: 'Principia.PM_3_12' does not depend on any axioms
+info: Solution.lean:826:0: 'Principia.PM_3_13' does not depend on any axioms
+info: Solution.lean:827:0: 'Principia.PM_3_14' does not depend on any axioms
+info: Solution.lean:828:0: 'Principia.PM_3_2' does not depend on any axioms
+info: Solution.lean:829:0: 'Principia.PM_3_21' does not depend on any axioms
+info: Solution.lean:830:0: 'Principia.PM_3_22' does not depend on any axioms
+info: Solution.lean:831:0: 'Principia.PM_3_24' does not depend on any axioms
+info: Solution.lean:832:0: 'Principia.PM_3_26' does not depend on any axioms
+info: Solution.lean:833:0: 'Principia.PM_3_27' does not depend on any axioms
+info: Solution.lean:834:0: 'Principia.PM_3_3' does not depend on any axioms
+info: Solution.lean:835:0: 'Principia.PM_3_31' does not depend on any axioms
+info: Solution.lean:836:0: 'Principia.PM_3_33' does not depend on any axioms
+info: Solution.lean:837:0: 'Principia.PM_3_34' does not depend on any axioms
+info: Solution.lean:838:0: 'Principia.PM_3_35' does not depend on any axioms
+info: Solution.lean:839:0: 'Principia.PM_3_37' does not depend on any axioms
+info: Solution.lean:840:0: 'Principia.PM_3_4' does not depend on any axioms
+info: Solution.lean:841:0: 'Principia.PM_3_41' does not depend on any axioms
+info: Solution.lean:842:0: 'Principia.PM_3_42' does not depend on any axioms
+info: Solution.lean:843:0: 'Principia.PM_3_43' does not depend on any axioms
+info: Solution.lean:844:0: 'Principia.PM_3_44' does not depend on any axioms
+info: Solution.lean:845:0: 'Principia.PM_3_45' does not depend on any axioms
+info: Solution.lean:846:0: 'Principia.PM_3_47' does not depend on any axioms
+info: Solution.lean:847:0: 'Principia.PM_3_48' does not depend on any axioms
+info: Solution.lean:1337:0: 'Principia.PM_4_01' does not depend on any axioms
+info: Solution.lean:1338:0: 'Principia.PM_4_02' does not depend on any axioms
+info: Solution.lean:1339:0: 'Principia.PM_4_1' does not depend on any axioms
+info: Solution.lean:1340:0: 'Principia.PM_4_11' does not depend on any axioms
+info: Solution.lean:1341:0: 'Principia.PM_4_12' does not depend on any axioms
+info: Solution.lean:1342:0: 'Principia.PM_4_13' does not depend on any axioms
+info: Solution.lean:1343:0: 'Principia.PM_4_14' does not depend on any axioms
+info: Solution.lean:1344:0: 'Principia.PM_4_15' does not depend on any axioms
+info: Solution.lean:1345:0: 'Principia.PM_4_2' does not depend on any axioms
+info: Solution.lean:1346:0: 'Principia.PM_4_21' does not depend on any axioms
+info: Solution.lean:1347:0: 'Principia.PM_4_22' does not depend on any axioms
+info: Solution.lean:1348:0: 'Principia.PM_4_24' does not depend on any axioms
+info: Solution.lean:1349:0: 'Principia.PM_4_25' does not depend on any axioms
+info: Solution.lean:1350:0: 'Principia.PM_4_3' does not depend on any axioms
+info: Solution.lean:1351:0: 'Principia.PM_4_31' does not depend on any axioms
+info: Solution.lean:1352:0: 'Principia.PM_4_32' does not depend on any axioms
+info: Solution.lean:1353:0: 'Principia.PM_4_33' does not depend on any axioms
+info: Solution.lean:1354:0: 'Principia.PM_4_34' does not depend on any axioms
+info: Solution.lean:1355:0: 'Principia.PM_4_36' does not depend on any axioms
+info: Solution.lean:1356:0: 'Principia.PM_4_37' does not depend on any axioms
+info: Solution.lean:1357:0: 'Principia.PM_4_38' does not depend on any axioms
+info: Solution.lean:1358:0: 'Principia.PM_4_39' does not depend on any axioms
+info: Solution.lean:1359:0: 'Principia.PM_4_4' does not depend on any axioms
+info: Solution.lean:1360:0: 'Principia.PM_4_41' does not depend on any axioms
+info: Solution.lean:1361:0: 'Principia.PM_4_42' does not depend on any axioms
+info: Solution.lean:1362:0: 'Principia.PM_4_43' does not depend on any axioms
+info: Solution.lean:1363:0: 'Principia.PM_4_44' does not depend on any axioms
+info: Solution.lean:1364:0: 'Principia.PM_4_45' does not depend on any axioms
+info: Solution.lean:1365:0: 'Principia.PM_4_5' does not depend on any axioms
+info: Solution.lean:1366:0: 'Principia.PM_4_51' does not depend on any axioms
+info: Solution.lean:1367:0: 'Principia.PM_4_52' does not depend on any axioms
+info: Solution.lean:1368:0: 'Principia.PM_4_53' does not depend on any axioms
+info: Solution.lean:1369:0: 'Principia.PM_4_54' does not depend on any axioms
+info: Solution.lean:1370:0: 'Principia.PM_4_55' does not depend on any axioms
+info: Solution.lean:1371:0: 'Principia.PM_4_56' does not depend on any axioms
+info: Solution.lean:1372:0: 'Principia.PM_4_57' does not depend on any axioms
+info: Solution.lean:1373:0: 'Principia.PM_4_6' does not depend on any axioms
+info: Solution.lean:1374:0: 'Principia.PM_4_61' does not depend on any axioms
+info: Solution.lean:1375:0: 'Principia.PM_4_62' does not depend on any axioms
+info: Solution.lean:1376:0: 'Principia.PM_4_63' does not depend on any axioms
+info: Solution.lean:1377:0: 'Principia.PM_4_64' does not depend on any axioms
+info: Solution.lean:1378:0: 'Principia.PM_4_65' does not depend on any axioms
+info: Solution.lean:1379:0: 'Principia.PM_4_66' does not depend on any axioms
+info: Solution.lean:1380:0: 'Principia.PM_4_67' does not depend on any axioms
+info: Solution.lean:1381:0: 'Principia.PM_4_7' does not depend on any axioms
+info: Solution.lean:1382:0: 'Principia.PM_4_71' does not depend on any axioms
+info: Solution.lean:1383:0: 'Principia.PM_4_72' does not depend on any axioms
+info: Solution.lean:1384:0: 'Principia.PM_4_73' does not depend on any axioms
+info: Solution.lean:1385:0: 'Principia.PM_4_74' does not depend on any axioms
+info: Solution.lean:1386:0: 'Principia.PM_4_76' does not depend on any axioms
+info: Solution.lean:1387:0: 'Principia.PM_4_77' does not depend on any axioms
+info: Solution.lean:1388:0: 'Principia.PM_4_78' does not depend on any axioms
+info: Solution.lean:1389:0: 'Principia.PM_4_79' does not depend on any axioms
+info: Solution.lean:1390:0: 'Principia.PM_4_8' does not depend on any axioms
+info: Solution.lean:1391:0: 'Principia.PM_4_81' does not depend on any axioms
+info: Solution.lean:1392:0: 'Principia.PM_4_82' does not depend on any axioms
+info: Solution.lean:1393:0: 'Principia.PM_4_83' does not depend on any axioms
+info: Solution.lean:1394:0: 'Principia.PM_4_84' does not depend on any axioms
+info: Solution.lean:1395:0: 'Principia.PM_4_85' does not depend on any axioms
+info: Solution.lean:1396:0: 'Principia.PM_4_86' does not depend on any axioms
+info: Solution.lean:1397:0: 'Principia.PM_4_87' does not depend on any axioms
+info: Solution.lean:1783:0: 'Principia.PM_5_1' does not depend on any axioms
+info: Solution.lean:1784:0: 'Principia.PM_5_11' does not depend on any axioms
+info: Solution.lean:1785:0: 'Principia.PM_5_12' does not depend on any axioms
+info: Solution.lean:1786:0: 'Principia.PM_5_13' does not depend on any axioms
+info: Solution.lean:1787:0: 'Principia.PM_5_14' does not depend on any axioms
+info: Solution.lean:1788:0: 'Principia.PM_5_15' does not depend on any axioms
+info: Solution.lean:1789:0: 'Principia.PM_5_16' does not depend on any axioms
+info: Solution.lean:1790:0: 'Principia.PM_5_17' does not depend on any axioms
+info: Solution.lean:1791:0: 'Principia.PM_5_18' does not depend on any axioms
+info: Solution.lean:1792:0: 'Principia.PM_5_19' does not depend on any axioms
+info: Solution.lean:1793:0: 'Principia.PM_5_21' does not depend on any axioms
+info: Solution.lean:1794:0: 'Principia.PM_5_22' does not depend on any axioms
+info: Solution.lean:1795:0: 'Principia.PM_5_23' does not depend on any axioms
+info: Solution.lean:1796:0: 'Principia.PM_5_24' does not depend on any axioms
+info: Solution.lean:1797:0: 'Principia.PM_5_25' does not depend on any axioms
+info: Solution.lean:1798:0: 'Principia.PM_5_3' does not depend on any axioms
+info: Solution.lean:1799:0: 'Principia.PM_5_31' does not depend on any axioms
+info: Solution.lean:1800:0: 'Principia.PM_5_32' does not depend on any axioms
+info: Solution.lean:1801:0: 'Principia.PM_5_33' does not depend on any axioms
+info: Solution.lean:1802:0: 'Principia.PM_5_35' does not depend on any axioms
+info: Solution.lean:1803:0: 'Principia.PM_5_36' does not depend on any axioms
+info: Solution.lean:1804:0: 'Principia.PM_5_4' does not depend on any axioms
+info: Solution.lean:1805:0: 'Principia.PM_5_41' does not depend on any axioms
+info: Solution.lean:1806:0: 'Principia.PM_5_42' does not depend on any axioms
+info: Solution.lean:1807:0: 'Principia.PM_5_44' does not depend on any axioms
+info: Solution.lean:1808:0: 'Principia.PM_5_5' does not depend on any axioms
+info: Solution.lean:1809:0: 'Principia.PM_5_501' does not depend on any axioms
+info: Solution.lean:1810:0: 'Principia.PM_5_53' does not depend on any axioms
+info: Solution.lean:1811:0: 'Principia.PM_5_54' does not depend on any axioms
+info: Solution.lean:1812:0: 'Principia.PM_5_55' does not depend on any axioms
+info: Solution.lean:1813:0: 'Principia.PM_5_6' does not depend on any axioms
+info: Solution.lean:1814:0: 'Principia.PM_5_61' does not depend on any axioms
+info: Solution.lean:1815:0: 'Principia.PM_5_62' does not depend on any axioms
+info: Solution.lean:1816:0: 'Principia.PM_5_63' does not depend on any axioms
+info: Solution.lean:1817:0: 'Principia.PM_5_7' does not depend on any axioms
+info: Solution.lean:1818:0: 'Principia.PM_5_71' does not depend on any axioms
+info: Solution.lean:1819:0: 'Principia.PM_5_74' does not depend on any axioms
+info: Solution.lean:1820:0: 'Principia.PM_5_75' does not depend on any axioms
+info: Solution.lean:1838:0: 'Principia.consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1839:0: 'Principia.not_derives_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1851:0: 'Principia.transp_shapes_ne' does not depend on any axioms
+info: Solution.lean:1892:0: 'Principia.class_limits' does not depend on any axioms
+info: Solution.lean:1908:0: 'Principia.scope_575' does not depend on any axioms
+info: Solution.lean:1928:0: 'Principia.cross_554' does not depend on any axioms
+info: Solution.lean:1929:0: 'Principia.cross_555' does not depend on any axioms
+info: Solution.lean:1946:0: 'Principia.condition_571' does not depend on any axioms
+Build completed successfully (3 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Principia.detach, Principia.PM_2_05, Principia.PM_2_07, Principia.PM_2_08, Principia.PM_2_04, Principia.PM_2_06, Principia.E001_printed, Principia.PM_2_03, Principia.PM_2_01, Principia.PM_2_02, Principia.PM_2_1, Principia.PM_2_11, Principia.PM_2_12, Principia.PM_2_13, Principia.PM_2_14, Principia.PM_2_16, Principia.PM_2_17, Principia.PM_2_15, Principia.PM_2_18, Principia.PM_2_2, Principia.PM_2_21, Principia.PM_2_24, Principia.PM_2_25, Principia.PM_2_26, Principia.PM_2_27, Principia.PM_2_3, Principia.PM_2_31, Principia.PM_2_32, Principia.PM_2_36, Principia.PM_2_37, Principia.PM_2_38, Principia.PM_2_4, Principia.PM_2_41, Principia.PM_2_42, Principia.PM_2_43, Principia.PM_2_45, Principia.PM_2_46, Principia.PM_2_47, Principia.PM_2_48, Principia.PM_2_49, Principia.PM_2_5, Principia.PM_2_51, Principia.PM_2_52, Principia.PM_2_521, Principia.PM_2_53, Principia.PM_2_54, Principia.PM_2_55, Principia.PM_2_56, Principia.PM_2_6, Principia.PM_2_61, Principia.PM_2_62, Principia.PM_2_621, Principia.PM_2_63, Principia.PM_2_64, Principia.PM_2_65, Principia.PM_2_67, Principia.PM_2_68, Principia.PM_2_69, Principia.PM_2_73, Principia.PM_2_74, Principia.PM_2_75, Principia.PM_2_76, Principia.PM_2_77, Principia.PM_2_8, Principia.PM_2_81, Principia.PM_2_82, Principia.PM_2_83, Principia.PM_2_85, Principia.PM_2_86, Principia.PM_3_03, Principia.PM_3_1, Principia.PM_3_11, Principia.PM_3_12, Principia.PM_3_13, Principia.PM_3_14, Principia.PM_3_2, Principia.PM_3_21, Principia.PM_3_22, Principia.PM_3_24, Principia.PM_3_26, Principia.PM_3_27, Principia.PM_3_3, Principia.PM_3_31, Principia.PM_3_33, Principia.PM_3_34, Principia.PM_3_35, Principia.PM_3_37, Principia.PM_3_4, Principia.PM_3_41, Principia.PM_3_42, Principia.PM_3_43, Principia.PM_3_44, Principia.PM_3_45, Principia.PM_3_47, Principia.PM_3_48, Principia.PM_4_1, Principia.PM_4_11, Principia.PM_4_12, Principia.PM_4_13, Principia.PM_4_14, Principia.PM_4_15, Principia.PM_4_2, Principia.PM_4_21, Principia.PM_4_22, Principia.PM_4_24, Principia.PM_4_25, Principia.PM_4_3, Principia.PM_4_31, Principia.PM_4_32, Principia.PM_4_33, Principia.PM_4_36, Principia.PM_4_37, Principia.PM_4_38, Principia.PM_4_39, Principia.PM_4_4, Principia.PM_4_41, Principia.PM_4_42, Principia.PM_4_43, Principia.PM_4_44, Principia.PM_4_45, Principia.PM_4_5, Principia.PM_4_51, Principia.PM_4_52, Principia.PM_4_53, Principia.PM_4_54, Principia.PM_4_55, Principia.PM_4_56, Principia.PM_4_57, Principia.PM_4_6, Principia.PM_4_61, Principia.PM_4_62, Principia.PM_4_63, Principia.PM_4_64, Principia.PM_4_65, Principia.PM_4_66, Principia.PM_4_67, Principia.PM_4_7, Principia.PM_4_71, Principia.PM_4_72, Principia.PM_4_73, Principia.PM_4_74, Principia.PM_4_76, Principia.PM_4_77, Principia.PM_4_78, Principia.PM_4_79, Principia.PM_4_8, Principia.PM_4_81, Principia.PM_4_82, Principia.PM_4_83, Principia.PM_4_84, Principia.PM_4_85, Principia.PM_4_86, Principia.PM_4_87, Principia.PM_5_1, Principia.PM_5_11, Principia.PM_5_12, Principia.PM_5_13, Principia.PM_5_14, Principia.PM_5_15, Principia.PM_5_16, Principia.PM_5_17, Principia.PM_5_18, Principia.PM_5_19, Principia.PM_5_21, Principia.PM_5_22, Principia.PM_5_23, Principia.PM_5_24, Principia.PM_5_25, Principia.PM_5_3, Principia.PM_5_31, Principia.PM_5_32, Principia.PM_5_33, Principia.PM_5_35, Principia.PM_5_36, Principia.PM_5_4, Principia.PM_5_41, Principia.PM_5_42, Principia.PM_5_44, Principia.PM_5_5, Principia.PM_5_501, Principia.PM_5_53, Principia.PM_5_54, Principia.PM_5_55, Principia.PM_5_6, Principia.PM_5_61, Principia.PM_5_62, Principia.PM_5_63, Principia.PM_5_7, Principia.PM_5_71, Principia.PM_5_74, Principia.PM_5_75, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Principia.PM_2_33, Principia.PM_3_01, Principia.PM_3_02, Principia.PM_4_01, Principia.PM_4_02, Principia.PM_4_34] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 694 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+✔ [2/5] Built Challenge (1.1s)
+⚠ [4/5] Built Solution (1.0s)
+warning: Solution.lean:44:39: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (5 jobs).
+Resolving dependencies
+Building Challenge
+Build completed successfully (3 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Principia.detach, Principia.PM_2_05, Principia.PM_2_07, Principia.PM_2_08, Principia.PM_2_04, Principia.PM_2_06, Principia.E001_printed, Principia.PM_2_03, Principia.PM_2_01, Principia.PM_2_02, Principia.PM_2_1, Principia.PM_2_11, Principia.PM_2_12, Principia.PM_2_13, Principia.PM_2_14, Principia.PM_2_16, Principia.PM_2_17, Principia.PM_2_15, Principia.PM_2_18, Principia.PM_2_2, Principia.PM_2_21, Principia.PM_2_24, Principia.PM_2_25, Principia.PM_2_26, Principia.PM_2_27, Principia.PM_2_3, Principia.PM_2_31, Principia.PM_2_32, Principia.PM_2_36, Principia.PM_2_37, Principia.PM_2_38, Principia.PM_2_4, Principia.PM_2_41, Principia.PM_2_42, Principia.PM_2_43, Principia.PM_2_45, Principia.PM_2_46, Principia.PM_2_47, Principia.PM_2_48, Principia.PM_2_49, Principia.PM_2_5, Principia.PM_2_51, Principia.PM_2_52, Principia.PM_2_521, Principia.PM_2_53, Principia.PM_2_54, Principia.PM_2_55, Principia.PM_2_56, Principia.PM_2_6, Principia.PM_2_61, Principia.PM_2_62, Principia.PM_2_621, Principia.PM_2_63, Principia.PM_2_64, Principia.PM_2_65, Principia.PM_2_67, Principia.PM_2_68, Principia.PM_2_69, Principia.PM_2_73, Principia.PM_2_74, Principia.PM_2_75, Principia.PM_2_76, Principia.PM_2_77, Principia.PM_2_8, Principia.PM_2_81, Principia.PM_2_82, Principia.PM_2_83, Principia.PM_2_85, Principia.PM_2_86, Principia.PM_3_03, Principia.PM_3_1, Principia.PM_3_11, Principia.PM_3_12, Principia.PM_3_13, Principia.PM_3_14, Principia.PM_3_2, Principia.PM_3_21, Principia.PM_3_22, Principia.PM_3_24, Principia.PM_3_26, Principia.PM_3_27, Principia.PM_3_3, Principia.PM_3_31, Principia.PM_3_33, Principia.PM_3_34, Principia.PM_3_35, Principia.PM_3_37, Principia.PM_3_4, Principia.PM_3_41, Principia.PM_3_42, Principia.PM_3_43, Principia.PM_3_44, Principia.PM_3_45, Principia.PM_3_47, Principia.PM_3_48, Principia.PM_4_1, Principia.PM_4_11, Principia.PM_4_12, Principia.PM_4_13, Principia.PM_4_14, Principia.PM_4_15, Principia.PM_4_2, Principia.PM_4_21, Principia.PM_4_22, Principia.PM_4_24, Principia.PM_4_25, Principia.PM_4_3, Principia.PM_4_31, Principia.PM_4_32, Principia.PM_4_33, Principia.PM_4_36, Principia.PM_4_37, Principia.PM_4_38, Principia.PM_4_39, Principia.PM_4_4, Principia.PM_4_41, Principia.PM_4_42, Principia.PM_4_43, Principia.PM_4_44, Principia.PM_4_45, Principia.PM_4_5, Principia.PM_4_51, Principia.PM_4_52, Principia.PM_4_53, Principia.PM_4_54, Principia.PM_4_55, Principia.PM_4_56, Principia.PM_4_57, Principia.PM_4_6, Principia.PM_4_61, Principia.PM_4_62, Principia.PM_4_63, Principia.PM_4_64, Principia.PM_4_65, Principia.PM_4_66, Principia.PM_4_67, Principia.PM_4_7, Principia.PM_4_71, Principia.PM_4_72, Principia.PM_4_73, Principia.PM_4_74, Principia.PM_4_76, Principia.PM_4_77, Principia.PM_4_78, Principia.PM_4_79, Principia.PM_4_8, Principia.PM_4_81, Principia.PM_4_82, Principia.PM_4_83, Principia.PM_4_84, Principia.PM_4_85, Principia.PM_4_86, Principia.PM_4_87, Principia.PM_5_1, Principia.PM_5_11, Principia.PM_5_12, Principia.PM_5_13, Principia.PM_5_14, Principia.PM_5_15, Principia.PM_5_16, Principia.PM_5_17, Principia.PM_5_18, Principia.PM_5_19, Principia.PM_5_21, Principia.PM_5_22, Principia.PM_5_23, Principia.PM_5_24, Principia.PM_5_25, Principia.PM_5_3, Principia.PM_5_31, Principia.PM_5_32, Principia.PM_5_33, Principia.PM_5_35, Principia.PM_5_36, Principia.PM_5_4, Principia.PM_5_41, Principia.PM_5_42, Principia.PM_5_44, Principia.PM_5_5, Principia.PM_5_501, Principia.PM_5_53, Principia.PM_5_54, Principia.PM_5_55, Principia.PM_5_6, Principia.PM_5_61, Principia.PM_5_62, Principia.PM_5_63, Principia.PM_5_7, Principia.PM_5_71, Principia.PM_5_74, Principia.PM_5_75, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Principia.PM_2_33, Principia.PM_3_01, Principia.PM_3_02, Principia.PM_4_01, Principia.PM_4_02, Principia.PM_4_34] from Challenge
+Building Solution
+⚠ [2/3] Replayed Solution
+warning: Solution.lean:44:39: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (3 jobs).
+error: Challenge and solution theorem statement do not match: 'Principia.detach'
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Principia.detach, Principia.PM_2_05, Principia.PM_2_07, Principia.PM_2_08, Principia.PM_2_04, Principia.PM_2_06, Principia.E001_printed, Principia.PM_2_03, Principia.PM_2_01, Principia.PM_2_02, Principia.PM_2_1, Principia.PM_2_11, Principia.PM_2_12, Principia.PM_2_13, Principia.PM_2_14, Principia.PM_2_16, Principia.PM_2_17, Principia.PM_2_15, Principia.PM_2_18, Principia.PM_2_2, Principia.PM_2_21, Principia.PM_2_24, Principia.PM_2_25, Principia.PM_2_26, Principia.PM_2_27, Principia.PM_2_3, Principia.PM_2_31, Principia.PM_2_32, Principia.PM_2_36, Principia.PM_2_37, Principia.PM_2_38, Principia.PM_2_4, Principia.PM_2_41, Principia.PM_2_42, Principia.PM_2_43, Principia.PM_2_45, Principia.PM_2_46, Principia.PM_2_47, Principia.PM_2_48, Principia.PM_2_49, Principia.PM_2_5, Principia.PM_2_51, Principia.PM_2_52, Principia.PM_2_521, Principia.PM_2_53, Principia.PM_2_54, Principia.PM_2_55, Principia.PM_2_56, Principia.PM_2_6, Principia.PM_2_61, Principia.PM_2_62, Principia.PM_2_621, Principia.PM_2_63, Principia.PM_2_64, Principia.PM_2_65, Principia.PM_2_67, Principia.PM_2_68, Principia.PM_2_69, Principia.PM_2_73, Principia.PM_2_74, Principia.PM_2_75, Principia.PM_2_76, Principia.PM_2_77, Principia.PM_2_8, Principia.PM_2_81, Principia.PM_2_82, Principia.PM_2_83, Principia.PM_2_85, Principia.PM_2_86, Principia.PM_3_03, Principia.PM_3_1, Principia.PM_3_11, Principia.PM_3_12, Principia.PM_3_13, Principia.PM_3_14, Principia.PM_3_2, Principia.PM_3_21, Principia.PM_3_22, Principia.PM_3_24, Principia.PM_3_26, Principia.PM_3_27, Principia.PM_3_3, Principia.PM_3_31, Principia.PM_3_33, Principia.PM_3_34, Principia.PM_3_35, Principia.PM_3_37, Principia.PM_3_4, Principia.PM_3_41, Principia.PM_3_42, Principia.PM_3_43, Principia.PM_3_44, Principia.PM_3_45, Principia.PM_3_47, Principia.PM_3_48, Principia.PM_4_1, Principia.PM_4_11, Principia.PM_4_12, Principia.PM_4_13, Principia.PM_4_14, Principia.PM_4_15, Principia.PM_4_2, Principia.PM_4_21, Principia.PM_4_22, Principia.PM_4_24, Principia.PM_4_25, Principia.PM_4_3, Principia.PM_4_31, Principia.PM_4_32, Principia.PM_4_33, Principia.PM_4_36, Principia.PM_4_37, Principia.PM_4_38, Principia.PM_4_39, Principia.PM_4_4, Principia.PM_4_41, Principia.PM_4_42, Principia.PM_4_43, Principia.PM_4_44, Principia.PM_4_45, Principia.PM_4_5, Principia.PM_4_51, Principia.PM_4_52, Principia.PM_4_53, Principia.PM_4_54, Principia.PM_4_55, Principia.PM_4_56, Principia.PM_4_57, Principia.PM_4_6, Principia.PM_4_61, Principia.PM_4_62, Principia.PM_4_63, Principia.PM_4_64, Principia.PM_4_65, Principia.PM_4_66, Principia.PM_4_67, Principia.PM_4_7, Principia.PM_4_71, Principia.PM_4_72, Principia.PM_4_73, Principia.PM_4_74, Principia.PM_4_76, Principia.PM_4_77, Principia.PM_4_78, Principia.PM_4_79, Principia.PM_4_8, Principia.PM_4_81, Principia.PM_4_82, Principia.PM_4_83, Principia.PM_4_84, Principia.PM_4_85, Principia.PM_4_86, Principia.PM_4_87, Principia.PM_5_1, Principia.PM_5_11, Principia.PM_5_12, Principia.PM_5_13, Principia.PM_5_14, Principia.PM_5_15, Principia.PM_5_16, Principia.PM_5_17, Principia.PM_5_18, Principia.PM_5_19, Principia.PM_5_21, Principia.PM_5_22, Principia.PM_5_23, Principia.PM_5_24, Principia.PM_5_25, Principia.PM_5_3, Principia.PM_5_31, Principia.PM_5_32, Principia.PM_5_33, Principia.PM_5_35, Principia.PM_5_36, Principia.PM_5_4, Principia.PM_5_41, Principia.PM_5_42, Principia.PM_5_44, Principia.PM_5_5, Principia.PM_5_501, Principia.PM_5_53, Principia.PM_5_54, Principia.PM_5_55, Principia.PM_5_6, Principia.PM_5_61, Principia.PM_5_62, Principia.PM_5_63, Principia.PM_5_7, Principia.PM_5_71, Principia.PM_5_74, Principia.PM_5_75, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Principia.PM_2_33, Principia.PM_3_01, Principia.PM_3_02, Principia.PM_4_01, Principia.PM_4_02, Principia.PM_4_34] from Solution
+error: Challenge and solution theorem statement do not match: 'Principia.detach'
+Changed conclusion of Principia.detach rejected.
+✔ [2/5] Built Challenge (1.0s)
+⚠ [4/5] Built Solution (1.0s)
+warning: Solution.lean:1361:29: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Solution.lean:1361:31: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (5 jobs).
+Resolving dependencies
+Building Challenge
+Build completed successfully (3 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Principia.detach, Principia.PM_2_05, Principia.PM_2_07, Principia.PM_2_08, Principia.PM_2_04, Principia.PM_2_06, Principia.E001_printed, Principia.PM_2_03, Principia.PM_2_01, Principia.PM_2_02, Principia.PM_2_1, Principia.PM_2_11, Principia.PM_2_12, Principia.PM_2_13, Principia.PM_2_14, Principia.PM_2_16, Principia.PM_2_17, Principia.PM_2_15, Principia.PM_2_18, Principia.PM_2_2, Principia.PM_2_21, Principia.PM_2_24, Principia.PM_2_25, Principia.PM_2_26, Principia.PM_2_27, Principia.PM_2_3, Principia.PM_2_31, Principia.PM_2_32, Principia.PM_2_36, Principia.PM_2_37, Principia.PM_2_38, Principia.PM_2_4, Principia.PM_2_41, Principia.PM_2_42, Principia.PM_2_43, Principia.PM_2_45, Principia.PM_2_46, Principia.PM_2_47, Principia.PM_2_48, Principia.PM_2_49, Principia.PM_2_5, Principia.PM_2_51, Principia.PM_2_52, Principia.PM_2_521, Principia.PM_2_53, Principia.PM_2_54, Principia.PM_2_55, Principia.PM_2_56, Principia.PM_2_6, Principia.PM_2_61, Principia.PM_2_62, Principia.PM_2_621, Principia.PM_2_63, Principia.PM_2_64, Principia.PM_2_65, Principia.PM_2_67, Principia.PM_2_68, Principia.PM_2_69, Principia.PM_2_73, Principia.PM_2_74, Principia.PM_2_75, Principia.PM_2_76, Principia.PM_2_77, Principia.PM_2_8, Principia.PM_2_81, Principia.PM_2_82, Principia.PM_2_83, Principia.PM_2_85, Principia.PM_2_86, Principia.PM_3_03, Principia.PM_3_1, Principia.PM_3_11, Principia.PM_3_12, Principia.PM_3_13, Principia.PM_3_14, Principia.PM_3_2, Principia.PM_3_21, Principia.PM_3_22, Principia.PM_3_24, Principia.PM_3_26, Principia.PM_3_27, Principia.PM_3_3, Principia.PM_3_31, Principia.PM_3_33, Principia.PM_3_34, Principia.PM_3_35, Principia.PM_3_37, Principia.PM_3_4, Principia.PM_3_41, Principia.PM_3_42, Principia.PM_3_43, Principia.PM_3_44, Principia.PM_3_45, Principia.PM_3_47, Principia.PM_3_48, Principia.PM_4_1, Principia.PM_4_11, Principia.PM_4_12, Principia.PM_4_13, Principia.PM_4_14, Principia.PM_4_15, Principia.PM_4_2, Principia.PM_4_21, Principia.PM_4_22, Principia.PM_4_24, Principia.PM_4_25, Principia.PM_4_3, Principia.PM_4_31, Principia.PM_4_32, Principia.PM_4_33, Principia.PM_4_36, Principia.PM_4_37, Principia.PM_4_38, Principia.PM_4_39, Principia.PM_4_4, Principia.PM_4_41, Principia.PM_4_42, Principia.PM_4_43, Principia.PM_4_44, Principia.PM_4_45, Principia.PM_4_5, Principia.PM_4_51, Principia.PM_4_52, Principia.PM_4_53, Principia.PM_4_54, Principia.PM_4_55, Principia.PM_4_56, Principia.PM_4_57, Principia.PM_4_6, Principia.PM_4_61, Principia.PM_4_62, Principia.PM_4_63, Principia.PM_4_64, Principia.PM_4_65, Principia.PM_4_66, Principia.PM_4_67, Principia.PM_4_7, Principia.PM_4_71, Principia.PM_4_72, Principia.PM_4_73, Principia.PM_4_74, Principia.PM_4_76, Principia.PM_4_77, Principia.PM_4_78, Principia.PM_4_79, Principia.PM_4_8, Principia.PM_4_81, Principia.PM_4_82, Principia.PM_4_83, Principia.PM_4_84, Principia.PM_4_85, Principia.PM_4_86, Principia.PM_4_87, Principia.PM_5_1, Principia.PM_5_11, Principia.PM_5_12, Principia.PM_5_13, Principia.PM_5_14, Principia.PM_5_15, Principia.PM_5_16, Principia.PM_5_17, Principia.PM_5_18, Principia.PM_5_19, Principia.PM_5_21, Principia.PM_5_22, Principia.PM_5_23, Principia.PM_5_24, Principia.PM_5_25, Principia.PM_5_3, Principia.PM_5_31, Principia.PM_5_32, Principia.PM_5_33, Principia.PM_5_35, Principia.PM_5_36, Principia.PM_5_4, Principia.PM_5_41, Principia.PM_5_42, Principia.PM_5_44, Principia.PM_5_5, Principia.PM_5_501, Principia.PM_5_53, Principia.PM_5_54, Principia.PM_5_55, Principia.PM_5_6, Principia.PM_5_61, Principia.PM_5_62, Principia.PM_5_63, Principia.PM_5_7, Principia.PM_5_71, Principia.PM_5_74, Principia.PM_5_75, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Principia.PM_2_33, Principia.PM_3_01, Principia.PM_3_02, Principia.PM_4_01, Principia.PM_4_02, Principia.PM_4_34] from Challenge
+Building Solution
+⚠ [2/3] Replayed Solution
+warning: Solution.lean:1361:29: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Solution.lean:1361:31: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (3 jobs).
+error: Challenge and solution theorem statement do not match: 'Principia.PM_5_75'
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Principia.detach, Principia.PM_2_05, Principia.PM_2_07, Principia.PM_2_08, Principia.PM_2_04, Principia.PM_2_06, Principia.E001_printed, Principia.PM_2_03, Principia.PM_2_01, Principia.PM_2_02, Principia.PM_2_1, Principia.PM_2_11, Principia.PM_2_12, Principia.PM_2_13, Principia.PM_2_14, Principia.PM_2_16, Principia.PM_2_17, Principia.PM_2_15, Principia.PM_2_18, Principia.PM_2_2, Principia.PM_2_21, Principia.PM_2_24, Principia.PM_2_25, Principia.PM_2_26, Principia.PM_2_27, Principia.PM_2_3, Principia.PM_2_31, Principia.PM_2_32, Principia.PM_2_36, Principia.PM_2_37, Principia.PM_2_38, Principia.PM_2_4, Principia.PM_2_41, Principia.PM_2_42, Principia.PM_2_43, Principia.PM_2_45, Principia.PM_2_46, Principia.PM_2_47, Principia.PM_2_48, Principia.PM_2_49, Principia.PM_2_5, Principia.PM_2_51, Principia.PM_2_52, Principia.PM_2_521, Principia.PM_2_53, Principia.PM_2_54, Principia.PM_2_55, Principia.PM_2_56, Principia.PM_2_6, Principia.PM_2_61, Principia.PM_2_62, Principia.PM_2_621, Principia.PM_2_63, Principia.PM_2_64, Principia.PM_2_65, Principia.PM_2_67, Principia.PM_2_68, Principia.PM_2_69, Principia.PM_2_73, Principia.PM_2_74, Principia.PM_2_75, Principia.PM_2_76, Principia.PM_2_77, Principia.PM_2_8, Principia.PM_2_81, Principia.PM_2_82, Principia.PM_2_83, Principia.PM_2_85, Principia.PM_2_86, Principia.PM_3_03, Principia.PM_3_1, Principia.PM_3_11, Principia.PM_3_12, Principia.PM_3_13, Principia.PM_3_14, Principia.PM_3_2, Principia.PM_3_21, Principia.PM_3_22, Principia.PM_3_24, Principia.PM_3_26, Principia.PM_3_27, Principia.PM_3_3, Principia.PM_3_31, Principia.PM_3_33, Principia.PM_3_34, Principia.PM_3_35, Principia.PM_3_37, Principia.PM_3_4, Principia.PM_3_41, Principia.PM_3_42, Principia.PM_3_43, Principia.PM_3_44, Principia.PM_3_45, Principia.PM_3_47, Principia.PM_3_48, Principia.PM_4_1, Principia.PM_4_11, Principia.PM_4_12, Principia.PM_4_13, Principia.PM_4_14, Principia.PM_4_15, Principia.PM_4_2, Principia.PM_4_21, Principia.PM_4_22, Principia.PM_4_24, Principia.PM_4_25, Principia.PM_4_3, Principia.PM_4_31, Principia.PM_4_32, Principia.PM_4_33, Principia.PM_4_36, Principia.PM_4_37, Principia.PM_4_38, Principia.PM_4_39, Principia.PM_4_4, Principia.PM_4_41, Principia.PM_4_42, Principia.PM_4_43, Principia.PM_4_44, Principia.PM_4_45, Principia.PM_4_5, Principia.PM_4_51, Principia.PM_4_52, Principia.PM_4_53, Principia.PM_4_54, Principia.PM_4_55, Principia.PM_4_56, Principia.PM_4_57, Principia.PM_4_6, Principia.PM_4_61, Principia.PM_4_62, Principia.PM_4_63, Principia.PM_4_64, Principia.PM_4_65, Principia.PM_4_66, Principia.PM_4_67, Principia.PM_4_7, Principia.PM_4_71, Principia.PM_4_72, Principia.PM_4_73, Principia.PM_4_74, Principia.PM_4_76, Principia.PM_4_77, Principia.PM_4_78, Principia.PM_4_79, Principia.PM_4_8, Principia.PM_4_81, Principia.PM_4_82, Principia.PM_4_83, Principia.PM_4_84, Principia.PM_4_85, Principia.PM_4_86, Principia.PM_4_87, Principia.PM_5_1, Principia.PM_5_11, Principia.PM_5_12, Principia.PM_5_13, Principia.PM_5_14, Principia.PM_5_15, Principia.PM_5_16, Principia.PM_5_17, Principia.PM_5_18, Principia.PM_5_19, Principia.PM_5_21, Principia.PM_5_22, Principia.PM_5_23, Principia.PM_5_24, Principia.PM_5_25, Principia.PM_5_3, Principia.PM_5_31, Principia.PM_5_32, Principia.PM_5_33, Principia.PM_5_35, Principia.PM_5_36, Principia.PM_5_4, Principia.PM_5_41, Principia.PM_5_42, Principia.PM_5_44, Principia.PM_5_5, Principia.PM_5_501, Principia.PM_5_53, Principia.PM_5_54, Principia.PM_5_55, Principia.PM_5_6, Principia.PM_5_61, Principia.PM_5_62, Principia.PM_5_63, Principia.PM_5_7, Principia.PM_5_71, Principia.PM_5_74, Principia.PM_5_75, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, Principia.PM_2_33, Principia.PM_3_01, Principia.PM_3_02, Principia.PM_4_01, Principia.PM_4_02, Principia.PM_4_34] from Solution
+error: Challenge and solution theorem statement do not match: 'Principia.PM_5_75'
+Changed conclusion of Principia.PM_5_75 rejected.
+Six definition equations checked in each module.
+The ∗5·53 grouping readings hold against Solution.
+✔ [2/5] Built Challenge (1.0s)
+ℹ [4/5] Built Solution (1.4s)
+info: Solution.lean:47:0: 'Principia.detach' does not depend on any axioms
+info: Solution.lean:139:0: 'Principia.instantiate' does not depend on any axioms
+info: Solution.lean:140:0: 'Principia.PM_2_05' does not depend on any axioms
+info: Solution.lean:141:0: 'Principia.PM_2_07' does not depend on any axioms
+info: Solution.lean:142:0: 'Principia.PM_2_08' does not depend on any axioms
+info: Solution.lean:143:0: 'Principia.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:144:0: 'Principia.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:145:0: 'Principia.identityInterpretation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:171:0: 'Principia.PM_2_04' does not depend on any axioms
+info: Solution.lean:172:0: 'Principia.PM_2_06' does not depend on any axioms
+info: Solution.lean:173:0: 'Principia.E001_printed' does not depend on any axioms
+info: Solution.lean:183:0: 'Principia.PM_2_03' does not depend on any axioms
+info: Solution.lean:189:0: 'Principia.PM_2_01' does not depend on any axioms
+info: Solution.lean:195:0: 'Principia.PM_2_02' does not depend on any axioms
+info: Solution.lean:201:0: 'Principia.PM_2_1' does not depend on any axioms
+info: Solution.lean:207:0: 'Principia.PM_2_11' does not depend on any axioms
+info: Solution.lean:213:0: 'Principia.PM_2_12' does not depend on any axioms
+info: Solution.lean:219:0: 'Principia.PM_2_13' does not depend on any axioms
+info: Solution.lean:225:0: 'Principia.PM_2_14' does not depend on any axioms
+info: Solution.lean:233:0: 'Principia.PM_2_16' does not depend on any axioms
+info: Solution.lean:241:0: 'Principia.PM_2_17' does not depend on any axioms
+info: Solution.lean:264:0: 'Principia.PM_2_15' does not depend on any axioms
+info: Solution.lean:308:0: 'Principia.PM_2_18' does not depend on any axioms
+info: Solution.lean:309:0: 'Principia.PM_2_2' does not depend on any axioms
+info: Solution.lean:310:0: 'Principia.PM_2_21' does not depend on any axioms
+info: Solution.lean:311:0: 'Principia.PM_2_24' does not depend on any axioms
+info: Solution.lean:312:0: 'Principia.PM_2_25' does not depend on any axioms
+info: Solution.lean:313:0: 'Principia.PM_2_26' does not depend on any axioms
+info: Solution.lean:314:0: 'Principia.PM_2_27' does not depend on any axioms
+info: Solution.lean:315:0: 'Principia.PM_2_3' does not depend on any axioms
+info: Solution.lean:316:0: 'Principia.PM_2_31' does not depend on any axioms
+info: Solution.lean:317:0: 'Principia.PM_2_32' does not depend on any axioms
+info: Solution.lean:445:0: 'Principia.PM_2_36' does not depend on any axioms
+info: Solution.lean:446:0: 'Principia.PM_2_37' does not depend on any axioms
+info: Solution.lean:447:0: 'Principia.PM_2_38' does not depend on any axioms
+info: Solution.lean:448:0: 'Principia.PM_2_4' does not depend on any axioms
+info: Solution.lean:449:0: 'Principia.PM_2_41' does not depend on any axioms
+info: Solution.lean:450:0: 'Principia.PM_2_42' does not depend on any axioms
+info: Solution.lean:451:0: 'Principia.PM_2_43' does not depend on any axioms
+info: Solution.lean:452:0: 'Principia.PM_2_45' does not depend on any axioms
+info: Solution.lean:453:0: 'Principia.PM_2_46' does not depend on any axioms
+info: Solution.lean:454:0: 'Principia.PM_2_47' does not depend on any axioms
+info: Solution.lean:455:0: 'Principia.PM_2_48' does not depend on any axioms
+info: Solution.lean:456:0: 'Principia.PM_2_49' does not depend on any axioms
+info: Solution.lean:457:0: 'Principia.PM_2_5' does not depend on any axioms
+info: Solution.lean:458:0: 'Principia.PM_2_51' does not depend on any axioms
+info: Solution.lean:459:0: 'Principia.PM_2_52' does not depend on any axioms
+info: Solution.lean:460:0: 'Principia.PM_2_521' does not depend on any axioms
+info: Solution.lean:461:0: 'Principia.PM_2_53' does not depend on any axioms
+info: Solution.lean:462:0: 'Principia.PM_2_54' does not depend on any axioms
+info: Solution.lean:463:0: 'Principia.PM_2_55' does not depend on any axioms
+info: Solution.lean:464:0: 'Principia.PM_2_56' does not depend on any axioms
+info: Solution.lean:465:0: 'Principia.PM_2_6' does not depend on any axioms
+info: Solution.lean:466:0: 'Principia.PM_2_61' does not depend on any axioms
+info: Solution.lean:467:0: 'Principia.PM_2_62' does not depend on any axioms
+info: Solution.lean:468:0: 'Principia.PM_2_621' does not depend on any axioms
+info: Solution.lean:469:0: 'Principia.PM_2_63' does not depend on any axioms
+info: Solution.lean:470:0: 'Principia.PM_2_64' does not depend on any axioms
+info: Solution.lean:471:0: 'Principia.PM_2_65' does not depend on any axioms
+info: Solution.lean:472:0: 'Principia.PM_2_67' does not depend on any axioms
+info: Solution.lean:473:0: 'Principia.PM_2_68' does not depend on any axioms
+info: Solution.lean:474:0: 'Principia.PM_2_69' does not depend on any axioms
+info: Solution.lean:483:0: 'Principia.PM_2_73' does not depend on any axioms
+info: Solution.lean:494:0: 'Principia.PM_2_74' does not depend on any axioms
+info: Solution.lean:515:0: 'Principia.PM_2_75' does not depend on any axioms
+info: Solution.lean:516:0: 'Principia.PM_2_76' does not depend on any axioms
+info: Solution.lean:517:0: 'Principia.PM_2_77' does not depend on any axioms
+info: Solution.lean:545:0: 'Principia.PM_2_8' does not depend on any axioms
+info: Solution.lean:546:0: 'Principia.PM_2_81' does not depend on any axioms
+info: Solution.lean:547:0: 'Principia.PM_2_82' does not depend on any axioms
+info: Solution.lean:581:0: 'Principia.PM_2_83' does not depend on any axioms
+info: Solution.lean:582:0: 'Principia.PM_2_85' does not depend on any axioms
+info: Solution.lean:583:0: 'Principia.PM_2_86' does not depend on any axioms
+info: Solution.lean:612:0: 'Principia.PM_3_01' does not depend on any axioms
+info: Solution.lean:613:0: 'Principia.PM_3_02' does not depend on any axioms
+info: Solution.lean:614:0: 'Principia.PM_3_03' does not depend on any axioms
+info: Solution.lean:823:0: 'Principia.PM_3_1' does not depend on any axioms
+info: Solution.lean:824:0: 'Principia.PM_3_11' does not depend on any axioms
+info: Solution.lean:825:0: 'Principia.PM_3_12' does not depend on any axioms
+info: Solution.lean:826:0: 'Principia.PM_3_13' does not depend on any axioms
+info: Solution.lean:827:0: 'Principia.PM_3_14' does not depend on any axioms
+info: Solution.lean:828:0: 'Principia.PM_3_2' does not depend on any axioms
+info: Solution.lean:829:0: 'Principia.PM_3_21' does not depend on any axioms
+info: Solution.lean:830:0: 'Principia.PM_3_22' does not depend on any axioms
+info: Solution.lean:831:0: 'Principia.PM_3_24' does not depend on any axioms
+info: Solution.lean:832:0: 'Principia.PM_3_26' does not depend on any axioms
+info: Solution.lean:833:0: 'Principia.PM_3_27' does not depend on any axioms
+info: Solution.lean:834:0: 'Principia.PM_3_3' does not depend on any axioms
+info: Solution.lean:835:0: 'Principia.PM_3_31' does not depend on any axioms
+info: Solution.lean:836:0: 'Principia.PM_3_33' does not depend on any axioms
+info: Solution.lean:837:0: 'Principia.PM_3_34' does not depend on any axioms
+info: Solution.lean:838:0: 'Principia.PM_3_35' does not depend on any axioms
+info: Solution.lean:839:0: 'Principia.PM_3_37' does not depend on any axioms
+info: Solution.lean:840:0: 'Principia.PM_3_4' does not depend on any axioms
+info: Solution.lean:841:0: 'Principia.PM_3_41' does not depend on any axioms
+info: Solution.lean:842:0: 'Principia.PM_3_42' does not depend on any axioms
+info: Solution.lean:843:0: 'Principia.PM_3_43' does not depend on any axioms
+info: Solution.lean:844:0: 'Principia.PM_3_44' does not depend on any axioms
+info: Solution.lean:845:0: 'Principia.PM_3_45' does not depend on any axioms
+info: Solution.lean:846:0: 'Principia.PM_3_47' does not depend on any axioms
+info: Solution.lean:847:0: 'Principia.PM_3_48' does not depend on any axioms
+info: Solution.lean:1337:0: 'Principia.PM_4_01' does not depend on any axioms
+info: Solution.lean:1338:0: 'Principia.PM_4_02' does not depend on any axioms
+info: Solution.lean:1339:0: 'Principia.PM_4_1' does not depend on any axioms
+info: Solution.lean:1340:0: 'Principia.PM_4_11' does not depend on any axioms
+info: Solution.lean:1341:0: 'Principia.PM_4_12' does not depend on any axioms
+info: Solution.lean:1342:0: 'Principia.PM_4_13' does not depend on any axioms
+info: Solution.lean:1343:0: 'Principia.PM_4_14' does not depend on any axioms
+info: Solution.lean:1344:0: 'Principia.PM_4_15' does not depend on any axioms
+info: Solution.lean:1345:0: 'Principia.PM_4_2' does not depend on any axioms
+info: Solution.lean:1346:0: 'Principia.PM_4_21' does not depend on any axioms
+info: Solution.lean:1347:0: 'Principia.PM_4_22' does not depend on any axioms
+info: Solution.lean:1348:0: 'Principia.PM_4_24' does not depend on any axioms
+info: Solution.lean:1349:0: 'Principia.PM_4_25' does not depend on any axioms
+info: Solution.lean:1350:0: 'Principia.PM_4_3' does not depend on any axioms
+info: Solution.lean:1351:0: 'Principia.PM_4_31' does not depend on any axioms
+info: Solution.lean:1352:0: 'Principia.PM_4_32' does not depend on any axioms
+info: Solution.lean:1353:0: 'Principia.PM_4_33' does not depend on any axioms
+info: Solution.lean:1354:0: 'Principia.PM_4_34' does not depend on any axioms
+info: Solution.lean:1355:0: 'Principia.PM_4_36' does not depend on any axioms
+info: Solution.lean:1356:0: 'Principia.PM_4_37' does not depend on any axioms
+info: Solution.lean:1357:0: 'Principia.PM_4_38' does not depend on any axioms
+info: Solution.lean:1358:0: 'Principia.PM_4_39' does not depend on any axioms
+info: Solution.lean:1359:0: 'Principia.PM_4_4' does not depend on any axioms
+info: Solution.lean:1360:0: 'Principia.PM_4_41' does not depend on any axioms
+info: Solution.lean:1361:0: 'Principia.PM_4_42' does not depend on any axioms
+info: Solution.lean:1362:0: 'Principia.PM_4_43' does not depend on any axioms
+info: Solution.lean:1363:0: 'Principia.PM_4_44' does not depend on any axioms
+info: Solution.lean:1364:0: 'Principia.PM_4_45' does not depend on any axioms
+info: Solution.lean:1365:0: 'Principia.PM_4_5' does not depend on any axioms
+info: Solution.lean:1366:0: 'Principia.PM_4_51' does not depend on any axioms
+info: Solution.lean:1367:0: 'Principia.PM_4_52' does not depend on any axioms
+info: Solution.lean:1368:0: 'Principia.PM_4_53' does not depend on any axioms
+info: Solution.lean:1369:0: 'Principia.PM_4_54' does not depend on any axioms
+info: Solution.lean:1370:0: 'Principia.PM_4_55' does not depend on any axioms
+info: Solution.lean:1371:0: 'Principia.PM_4_56' does not depend on any axioms
+info: Solution.lean:1372:0: 'Principia.PM_4_57' does not depend on any axioms
+info: Solution.lean:1373:0: 'Principia.PM_4_6' does not depend on any axioms
+info: Solution.lean:1374:0: 'Principia.PM_4_61' does not depend on any axioms
+info: Solution.lean:1375:0: 'Principia.PM_4_62' does not depend on any axioms
+info: Solution.lean:1376:0: 'Principia.PM_4_63' does not depend on any axioms
+info: Solution.lean:1377:0: 'Principia.PM_4_64' does not depend on any axioms
+info: Solution.lean:1378:0: 'Principia.PM_4_65' does not depend on any axioms
+info: Solution.lean:1379:0: 'Principia.PM_4_66' does not depend on any axioms
+info: Solution.lean:1380:0: 'Principia.PM_4_67' does not depend on any axioms
+info: Solution.lean:1381:0: 'Principia.PM_4_7' does not depend on any axioms
+info: Solution.lean:1382:0: 'Principia.PM_4_71' does not depend on any axioms
+info: Solution.lean:1383:0: 'Principia.PM_4_72' does not depend on any axioms
+info: Solution.lean:1384:0: 'Principia.PM_4_73' does not depend on any axioms
+info: Solution.lean:1385:0: 'Principia.PM_4_74' does not depend on any axioms
+info: Solution.lean:1386:0: 'Principia.PM_4_76' does not depend on any axioms
+info: Solution.lean:1387:0: 'Principia.PM_4_77' does not depend on any axioms
+info: Solution.lean:1388:0: 'Principia.PM_4_78' does not depend on any axioms
+info: Solution.lean:1389:0: 'Principia.PM_4_79' does not depend on any axioms
+info: Solution.lean:1390:0: 'Principia.PM_4_8' does not depend on any axioms
+info: Solution.lean:1391:0: 'Principia.PM_4_81' does not depend on any axioms
+info: Solution.lean:1392:0: 'Principia.PM_4_82' does not depend on any axioms
+info: Solution.lean:1393:0: 'Principia.PM_4_83' does not depend on any axioms
+info: Solution.lean:1394:0: 'Principia.PM_4_84' does not depend on any axioms
+info: Solution.lean:1395:0: 'Principia.PM_4_85' does not depend on any axioms
+info: Solution.lean:1396:0: 'Principia.PM_4_86' does not depend on any axioms
+info: Solution.lean:1397:0: 'Principia.PM_4_87' does not depend on any axioms
+info: Solution.lean:1783:0: 'Principia.PM_5_1' does not depend on any axioms
+info: Solution.lean:1784:0: 'Principia.PM_5_11' does not depend on any axioms
+info: Solution.lean:1785:0: 'Principia.PM_5_12' does not depend on any axioms
+info: Solution.lean:1786:0: 'Principia.PM_5_13' does not depend on any axioms
+info: Solution.lean:1787:0: 'Principia.PM_5_14' does not depend on any axioms
+info: Solution.lean:1788:0: 'Principia.PM_5_15' does not depend on any axioms
+info: Solution.lean:1789:0: 'Principia.PM_5_16' does not depend on any axioms
+info: Solution.lean:1790:0: 'Principia.PM_5_17' does not depend on any axioms
+info: Solution.lean:1791:0: 'Principia.PM_5_18' does not depend on any axioms
+info: Solution.lean:1792:0: 'Principia.PM_5_19' does not depend on any axioms
+info: Solution.lean:1793:0: 'Principia.PM_5_21' does not depend on any axioms
+info: Solution.lean:1794:0: 'Principia.PM_5_22' does not depend on any axioms
+info: Solution.lean:1795:0: 'Principia.PM_5_23' does not depend on any axioms
+info: Solution.lean:1796:0: 'Principia.PM_5_24' does not depend on any axioms
+info: Solution.lean:1797:0: 'Principia.PM_5_25' does not depend on any axioms
+info: Solution.lean:1798:0: 'Principia.PM_5_3' does not depend on any axioms
+info: Solution.lean:1799:0: 'Principia.PM_5_31' does not depend on any axioms
+info: Solution.lean:1800:0: 'Principia.PM_5_32' does not depend on any axioms
+info: Solution.lean:1801:0: 'Principia.PM_5_33' does not depend on any axioms
+info: Solution.lean:1802:0: 'Principia.PM_5_35' does not depend on any axioms
+info: Solution.lean:1803:0: 'Principia.PM_5_36' does not depend on any axioms
+info: Solution.lean:1804:0: 'Principia.PM_5_4' does not depend on any axioms
+info: Solution.lean:1805:0: 'Principia.PM_5_41' does not depend on any axioms
+info: Solution.lean:1806:0: 'Principia.PM_5_42' does not depend on any axioms
+info: Solution.lean:1807:0: 'Principia.PM_5_44' does not depend on any axioms
+info: Solution.lean:1808:0: 'Principia.PM_5_5' does not depend on any axioms
+info: Solution.lean:1809:0: 'Principia.PM_5_501' does not depend on any axioms
+info: Solution.lean:1810:0: 'Principia.PM_5_53' does not depend on any axioms
+info: Solution.lean:1811:0: 'Principia.PM_5_54' does not depend on any axioms
+info: Solution.lean:1812:0: 'Principia.PM_5_55' does not depend on any axioms
+info: Solution.lean:1813:0: 'Principia.PM_5_6' does not depend on any axioms
+info: Solution.lean:1814:0: 'Principia.PM_5_61' does not depend on any axioms
+info: Solution.lean:1815:0: 'Principia.PM_5_62' does not depend on any axioms
+info: Solution.lean:1816:0: 'Principia.PM_5_63' does not depend on any axioms
+info: Solution.lean:1817:0: 'Principia.PM_5_7' does not depend on any axioms
+info: Solution.lean:1818:0: 'Principia.PM_5_71' does not depend on any axioms
+info: Solution.lean:1819:0: 'Principia.PM_5_74' does not depend on any axioms
+info: Solution.lean:1820:0: 'Principia.PM_5_75' does not depend on any axioms
+info: Solution.lean:1838:0: 'Principia.consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1839:0: 'Principia.not_derives_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1851:0: 'Principia.transp_shapes_ne' does not depend on any axioms
+info: Solution.lean:1892:0: 'Principia.class_limits' does not depend on any axioms
+info: Solution.lean:1908:0: 'Principia.scope_575' does not depend on any axioms
+info: Solution.lean:1928:0: 'Principia.cross_554' does not depend on any axioms
+info: Solution.lean:1929:0: 'Principia.cross_555' does not depend on any axioms
+info: Solution.lean:1946:0: 'Principia.condition_571' does not depend on any axioms
+Build completed successfully (5 jobs).
+Right-grouped ∗2·33 built successfully.
+/tmp/tmp.ILHkAdK9NX/DefinitionCheck.lean:4:50: error: Tactic `rfl` failed: The left-hand side
+  PM_2_33 p q r
+is not definitionally equal to the right-hand side
+  (p.disj q).disj r
+
+p q r : Formula
+⊢ PM_2_33 p q r = (p.disj q).disj r
+  PM_2_33 p q r
+⊢ PM_2_33 p q r = (p.disj q).disj r
+/tmp/tmp.ILHkAdK9NX/DefinitionCheck.lean:4:50: error: Tactic `rfl` failed: The left-hand side
+Definition check rejected the changed body of Principia.PM_2_33.
+Tests/Lean/GroupingReadings.lean:26:2: error: Type mismatch
+  printed
+has type
+  Derives (PM_4_01 (imp ((p.disj q).disj r) s) (PM_4_34 (imp p s) (imp q s) (imp r s)))
+but is expected to have type
+  Derives (PM_4_01 (imp (PM_2_33 p q r) s) (PM_3_01 (PM_3_01 (imp p s) (imp q s)) (imp r s)))
+Tests/Lean/GroupingReadings.lean:26:2: error: Type mismatch
+The ∗5·53 example rejected right-grouped ∗2·33 by a type mismatch.
+/tmp/tmp.ILHkAdK9NX/Pair.lean:4:84: error: Type mismatch
+  instantiate (fun x => p) (PM_2_05 (var 0) (var 1) (var 2))
+has type
+  Derives (substF (fun x => p) (imp (imp (var 1) (var 2)) (imp (imp (var 0) (var 1)) (imp (var 0) (var 2)))))
+but is expected to have type
+  Derives (imp (imp (p.disj p) p) (imp (imp p (p.disj p)) (imp p p)))
+/tmp/tmp.ILHkAdK9NX/Pair.lean:4:84: error: Type mismatch
+Positive and negative cases passed for substitution
+/tmp/tmp.ILHkAdK9NX/Pair.lean:4:93: error: Application type mismatch: The argument
+  h
+has type
+  Derives (imp (p.disj p) p)
+but is expected to have type
+  Derives (p.disj p)
+in the application
+  Derives.mp (Derives.taut p) h
+/tmp/tmp.ILHkAdK9NX/Pair.lean:4:93: error: Application type mismatch: The argument
+Positive and negative cases passed for detachment
+/tmp/tmp.ILHkAdK9NX/Pair.lean:4:83: error: Application type mismatch: The argument
+  PM_2_04 (imp q r) (imp p q) (imp p r)
+has type
+  Derives (imp (imp (imp q r) (imp (imp p q) (imp p r))) (imp (imp p q) (imp (imp q r) (imp p r))))
+but is expected to have type
+  Derives (imp (imp (imp q r) (imp (imp p q) (imp p r))) (imp (imp p q) (imp (imp q r) (imp p q))))
+in the application
+  Derives.mp (PM_2_04 (imp q r) (imp p q) (imp p r))
+/tmp/tmp.ILHkAdK9NX/Pair.lean:4:83: error: Application type mismatch: The argument
+Positive and negative cases passed for E001
+/tmp/tmp.ILHkAdK9NX/Pair.lean:4:76: error: Type mismatch
+  Derives.perm p q
+has type
+  Derives (imp (p.disj q) (q.disj p))
+but is expected to have type
+  Derives (imp (p.neg.disj q.neg) (q.neg.disj p.neg))
+/tmp/tmp.ILHkAdK9NX/Pair.lean:4:76: error: Type mismatch
+Positive and negative cases passed for permutation
+/tmp/tmp.ILHkAdK9NX/PM_2_33.lean:59:50: error: Tactic `rfl` failed: The left-hand side
+⊢ PM_2_33 p q r = (p.disj q).disj r
+Rejected isolated change to PM_2_33
+/tmp/tmp.ILHkAdK9NX/PM_3_01.lean:58:57: error: Tactic `rfl` failed: The left-hand side
+⊢ PM_3_01 p q = (p.neg.disj q.neg).neg
+Rejected isolated change to PM_3_01
+/tmp/tmp.ILHkAdK9NX/PM_3_02.lean:58:60: error: Tactic `rfl` failed: The left-hand side
+⊢ PM_3_02 p q r = PM_3_01 (imp p q) (imp q r)
+Rejected isolated change to PM_3_02
+/tmp/tmp.ILHkAdK9NX/PM_4_01.lean:58:58: error: Tactic `rfl` failed: The left-hand side
+⊢ PM_4_01 p q = PM_3_01 (imp p q) (imp q p)
+Rejected isolated change to PM_4_01
+/tmp/tmp.ILHkAdK9NX/PM_4_02.lean:58:68: error: Tactic `rfl` failed: The left-hand side
+⊢ PM_4_02 p q r = PM_3_01 (PM_4_01 p q) (PM_4_01 q r)
+Rejected isolated change to PM_4_02
+/tmp/tmp.ILHkAdK9NX/PM_4_34.lean:58:56: error: Tactic `rfl` failed: The left-hand side
+⊢ PM_4_34 p q r = PM_3_01 (PM_3_01 p q) r
+Rejected isolated change to PM_4_34
+exit 0
