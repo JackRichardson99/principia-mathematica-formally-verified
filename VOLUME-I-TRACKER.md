@@ -198,21 +198,9 @@ The [chapter register](https://github.com/JackRichardson99/principia-mathematica
 
 ## Volume I roadmap and remaining effort
 
-The estimates below predate [#13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13) and the drafts of ∗9–∗25, and use an earlier division into phases. The milestones in force are those of the [roadmap](ROADMAP.md).
+The [current roadmap](ROADMAP.md#volume-i-schedule-and-release-criteria) replaces the earlier eight-phase estimate. M1–M6 cover Volume I. The 50-week base case reaches December 2027 from a January start. A further 10–25 weeks for review or revisions moves release to March–June 2028. M7–M9 cover later volumes and the second edition.
 
-The earlier proposal allowed about 50 working weeks. These **new planning estimates** assume 10–20 focused hours per week, including transcription, proof work and review. They exclude completed work. Re-estimate after ∗3 using actual hours and counts by entry type.
-
-| Phase | Source range and completion test | Weeks | Hours |
-|---|---|---:|---:|
-| M1 · Finish Section A | ∗1–∗5. Audit primitives, close ∗3–∗5 and reconcile the 189-theorem ledger. | 6 | 60–120 |
-| M2 · Quantification | ∗9–∗14. Check substitution, scope, types and reducibility against M1. | 10 | 100–200 |
-| M3 · Classes | ∗20–∗25. Derive class operations using the M2 account of functions. | 6 | 60–120 |
-| M4 · Relations | ∗30–∗43. Verify relation operations and descriptions with explicit class dependencies. | 7 | 70–140 |
-| M5 · Further class and relation theory | ∗50–∗56. Check higher-order constructions against M3–M4. | 5 | 50–100 |
-| M6 · Relational constructions | ∗60–∗74. Audit domain restrictions and composition against prior results. | 6 | 60–120 |
-| M7 · Extended constructions | ∗80–∗88. Isolate assumptions behind the multiplicative axiom. | 5 | 50–100 |
-| M8 · Final sections and audit | ∗90–∗97. Rebuild the volume, reconcile dependencies and publish an exceptions list for review. | 5 | 50–100 |
-| Total planned | Later ranges follow the earlier eight-phase outline. Confirm their boundaries against the contents before scheduling individual proofs. | 50 | 500–1,000 |
+Use the [evidence register](EVIDENCE.md) to match previous work by revision and scope. The 902 classified routes omit ∗9–∗13 and later chapters. They cannot supply a percentage complete for Volume I.
 
 ## Session record
 
