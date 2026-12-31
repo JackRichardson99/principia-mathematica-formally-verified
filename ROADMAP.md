@@ -2,9 +2,25 @@
 
 [Project overview](README.md) · [Method](METHOD.md) · [Research index](Research/README.md) · [Live issues](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues)
 
-This roadmap is a planning document, not a verification certificate. It preserves the definitions of M1–M9 in the existing overview. Effort ranges are provisional person-hours of remaining research (not booked work or measured agent time); review and hard proof problems may exceed them. Actual hours are not known for past sessions.
+## Volume I schedule and release criteria
 
-## Baseline — 20 December 2026
+**Estimated release window from a January 2027 restart: December 2027 to June 2028.** The original target of 17 December 2027 requires 50 uninterrupted working weeks from 4 January. Allowing 10–25 extra weeks for foundational revisions and independent review gives March–June 2028. These planning scenarios assume 10–20 focused hours per week and access to independent readers. No measured throughput supports a narrower forecast.
+
+| Stage | Weeks | Earliest finish | Evidence required |
+| --- | ---: | --- | --- |
+| M1 · ∗1–∗5 | 4 | Jan 2027 | Review the 67 revised proofs first and record exceptions across all 189 theorem entries. |
+| M2 · ∗9–∗14, ∗20–∗25 | 12 | Apr | Resolve or bound the partial ∗9·6–∗9·63 results. Document types, orders and reducibility across the 434 later propositions. |
+| M3 · ∗30–∗38, ∗40–∗43 | 8 | Jun | Audit the 468 existing propositions. Inventory and reconstruct ∗38 and ∗40–∗43. |
+| M4 · ∗50–∗56, ∗60–∗65, ∗70–∗74 | 9 | Aug | Check couples, relative types and similarity against the reviewed relation theory. |
+| M5 · ∗80–∗85, ∗88 | 6 | Oct | Distinguish use of the multiplicative axiom from necessity. |
+| M6 · ∗90–∗97 | 7 | Nov | Complete inductive relations and reconcile the Volume I inventory. |
+| Release review | 4 | Dec | Independently replay a pinned revision and publish source comparisons, dependencies and all exceptions. |
+
+Recalculate after four working weeks using hours per reviewed entry, disputed cases reopened, reviewer availability and the remaining source census. Delays to the restart shift these dates. Volumes II–III and the second-edition material remain unscheduled.
+
+See the [evidence register](EVIDENCE.md) before repeating work. Earlier task estimates below are historical records and are excluded from the current forecast.
+
+## Historical baseline — 20 December 2026
 
 At [`18a14c9`](https://github.com/JackRichardson99/principia-mathematica-formally-verified/commit/18a14c93ed0c2667229beca59f119d443aba0fb3), the merge of [#13](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/13), the [Comparator run](https://github.com/JackRichardson99/principia-mathematica-formally-verified/actions/runs/50578686073) is successful. The Section A CSV contains 206 entries and 560 historical dependency references. Its 189 `proved` theorem rows are the 189 numbered theorem targets in `comparator.json`; the two other theorem targets are controls or editorial readings. Six definitions are compared separately.
 
