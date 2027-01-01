@@ -29,7 +29,7 @@ Contributor, reviewer and AI assistance
 ## First open cases
 
 1. **∗2·08, p. 105.** Review the substitutions in the [five-line reconstruction](README.md#one-page-five-lines) against the printed demonstration.
-2. **∗2·52, p. 112.** Preserve both readings described by E-002 and distinguish the handwritten correction from the printed symbols.
+2. **∗2·52, p. 112.** Compare both readings with the [1912 errata](Research/SectionA/Errata1912/README.md) and the citation at ∗5·12. Describe the mark in the copy you examined and record the copy’s provenance. Its origin is open.
 3. **∗1·4, p. 100.** Compare E-008 with the Gutenberg transcription and original scan. Identify the affected representation precisely.
 
 ## Research workflow
