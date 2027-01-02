@@ -1,6 +1,6 @@
 # Volume I Formalization Tracker
 
-**Updated 31 December 2026.** `main` holds Section A, and since 31 December 2026 the work on ∗9–∗14, ∗20–∗25 and ∗30–∗37. That work is provisional, AI-drafted and not independently verified. Merging it was no review.
+**Updated 2 January 2027.** `main` holds Section A, and since 31 December 2026 the work on ∗9–∗14, ∗20–∗25 and ∗30–∗37. That work is provisional, AI-drafted and not independently verified. Merging it was no review.
 
 ## Where each part stands
 
@@ -198,14 +198,36 @@ The [chapter register](https://github.com/JackRichardson99/principia-mathematica
 
 ## Volume I roadmap and remaining effort
 
-The [current roadmap](ROADMAP.md#volume-i-schedule-and-release-criteria) replaces the earlier eight-phase estimate. M1–M6 cover Volume I. The 50-week base case reaches December 2027 from a January start. A further 10–25 weeks for review or revisions moves release to March–June 2028. M7–M9 cover later volumes and the second edition.
+The [roadmap](ROADMAP.md#volume-i-schedule-and-release-criteria) has the schedule and the exit criteria in force. M1–M6 cover every starred chapter of Volume I; the preface, Introduction, summaries and the Note to Section D are [outside them](ROADMAP.md#outside-the-milestones). M7–M9 cover the later volumes and the second edition. December 2027 to June 2028 is a planning scenario for a provisional release, with December as the earliest case. It is not a forecast.
 
-Use the [evidence register](EVIDENCE.md) to match previous work by revision and scope. The 902 classified routes omit ∗9–∗13 and later chapters. They cannot supply a percentage complete for Volume I.
+Use the [evidence register](EVIDENCE.md) to match previous work by revision and scope. The 902 classified routes omit ∗1–∗13 and the chapters after ∗37. They cannot supply a percentage complete for Volume I.
+
+<details>
+<summary><strong>Superseded estimate of 18 December 2026, kept as a record</strong></summary>
+
+**Do not plan from this table.** It was written before the proofs of ∗3–∗5 and the drafts of ∗9–∗37, and it divides the volume into eight phases. Its M2–M8 are not the milestones M2–M8 of the roadmap. The words below are those of the time.
+
+The earlier proposal allowed about 50 working weeks. These **new planning estimates** assume 10–20 focused hours per week, including transcription, proof work and review. They exclude completed work. Re-estimate after ∗3 using actual hours and counts by entry type.
+
+| Phase | Source range and completion test | Weeks | Hours |
+|---|---|---:|---:|
+| M1 · Finish Section A | ∗1–∗5. Audit primitives, close ∗3–∗5 and reconcile the 189-theorem ledger. | 6 | 60–120 |
+| M2 · Quantification | ∗9–∗14. Check substitution, scope, types and reducibility against M1. | 10 | 100–200 |
+| M3 · Classes | ∗20–∗25. Derive class operations using the M2 account of functions. | 6 | 60–120 |
+| M4 · Relations | ∗30–∗43. Verify relation operations and descriptions with explicit class dependencies. | 7 | 70–140 |
+| M5 · Further class and relation theory | ∗50–∗56. Check higher-order constructions against M3–M4. | 5 | 50–100 |
+| M6 · Relational constructions | ∗60–∗74. Audit domain restrictions and composition against prior results. | 6 | 60–120 |
+| M7 · Extended constructions | ∗80–∗88. Isolate assumptions behind the multiplicative axiom. | 5 | 50–100 |
+| M8 · Final sections and audit | ∗90–∗97. Rebuild the volume, reconcile dependencies and publish an exceptions list for review. | 5 | 50–100 |
+| Total planned | Later ranges follow the earlier eight-phase outline. Confirm their boundaries against the contents before scheduling individual proofs. | 50 | 500–1,000 |
+
+</details>
 
 ## Session record
 
 | Date | Evidence reviewed | Coverage change | Open handoff |
 |---|---|---|---|
+| 2 Jan 2027 | The counts, links, CI runs and schedule on `main` at `6e09e76` and in [#248](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/248), by Claude | None. All reported counts were recomputed and agree. Documents only. | Rulings on the readings of pp. 272 and 308; confirmation of the exit criteria; independent review. |
 | 31 Dec 2026 | The joined work on Section A and ∗9–∗37, with Codex's reviews | Merged as provisional work. Section A stays at 189/189; 67 of its proofs were rewritten, 30 of them with other references; no statement changed. | Independent review of all of it. |
 | 17 Dec 2026 | Initial ledger of 206 ∗1–∗5 entries | Inventory only | Establish a reproducible historical proof. |
 | 29 Dec 2026 | `main`, the open pull requests and the [review package](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/ab583db658ca50720f18fe7208682e6884619683/handover/cc-190/CC-190-REVIEW-PACKAGE.md) | This tracker brought up to date. Section A 189/189 on `main` since 20 December; nothing merged there since. | Independent review of Section A; review of the ∗9–∗25 drafts. |
