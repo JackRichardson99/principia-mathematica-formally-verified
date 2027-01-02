@@ -125,3 +125,25 @@ inside = references("reverse44Inside", *c)
 assert inside == references("reverse44Outside", *c) and len(inside) == 8
 print("Same eight references in the two constructed controls:", sorted(inside))
 print("PASS. Both expected failures were rejected at the specified applications.")
+
+# Separate the displayed citations from the reconstruction of tacit steps.
+editorial = controls + "\n" + (HERE / "EditorialChecks.inc").read_text(encoding="utf-8")
+reports = run("Editorial", editorial)
+expected = {"conditional314", "conclusion324", "witnesses44", "transcribed511",
+            "corrected511", "outputs511", "reverse44AllInside"}
+assert {k.split(".")[-1] for k in reports if k.startswith("EditorialAudit.")} == expected
+print("Seven editorial checks without extra Lean axioms:", sorted(expected))
+
+data = load(out / "Editorial.lean")
+printed = references("reverse44Printed", *data)
+alternative = references("reverse44AllInside", *data)
+displayed = {"∗3·26", "∗3·27", "∗3·44", "∗3·48", "∗3·43"}  # Comp = ∗3·43
+assert printed == displayed | {"∗3·03"}  # pair the premises
+assert alternative == printed | {"∗1·3", "∗2·05", "∗2·2"}
+assert "∗3·48" not in inside and alternative == inside | {"∗3·48"}
+assert alternative < references("PM_4_4", *data)
+assert references("transcribed511", *data) == {"∗2·51", "∗2·54"}
+assert references("corrected511", *data) == {"∗2·5", "∗2·54"}
+for name in ("reverse44Printed", "reverse44AllInside", "PM_4_4"):
+    print(name, sorted(references(name, *data)))
+print("PASS. Citation coverage and equal-set controls checked separately.")

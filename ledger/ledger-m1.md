@@ -125,7 +125,10 @@ the evidence for each reading must be recorded separately. The Wikisource scan c
   also in [Gutenberg](https://www.gutenberg.org/files/78050/78050-src/78050-src.htm#Page_112).
   Both formulas are derivable. Only the restored reading fits the substitution
   in ∗2·49 and the specified use at ∗2·521. Only the shorter one works directly
-  at ∗5·12 with the old citation. See the [paired tests](../Research/SectionA/Errata1912/README.md).
+  at ∗5·12 with the old citation. The [summary on p. 128](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/150)
+  distinguishes the two conclusions and explains the abbreviated proofs.
+  With ∗2·54, the old premise ∗2·51 at ∗5·11 yields ∗5·12. Its replacement
+  ∗2·5 yields ∗5·11. See the [paired tests](../Research/SectionA/Errata1912/README.md).
   See [the edition comparison](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/43)
   and [the Lean checks](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/88).
 - E-003 *3.03 Dem. cites `(*3·03)` for `(*3·01)`: **genuine 1910 print
@@ -210,3 +213,12 @@ additionally checked on djvu page images.
 2. ~~Fill `deps_pm`~~ — done 2026-12-16 from PM-MATS (see schema notes).
 3. Land *1 (definitions + primitives as Lean theorems/rules) as the first
    file; then *2 in ledger order — every proof is short and deps are local.
+
+### Section A proof comparisons · 2 January 2027
+
+At ∗3·24 the expanded detachment is the same under ∗2·12 and ∗3·14. The
+page directs the reader to ∗3·14. At ∗4·4 the display on p. 124 puts
+composition after (3) and (4). The integrated reverse proof conjoins inside
+each case. A further comparison uses every cited resource in that direction
+and still moves composition. See the [seven Lean checks and their dependencies](../Research/SectionA/Errata1912/README.md#editorial-checks-in-lean).
+These controls receive no historical numbers or comparator targets.
