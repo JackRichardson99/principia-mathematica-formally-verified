@@ -2,7 +2,7 @@
 
 [Project overview](README.md) · [Method](METHOD.md) · [Research index](Research/README.md) · [Live issues](https://github.com/JackRichardson99/principia-mathematica-formally-verified/issues)
 
-This roadmap is a planning document, not a verification certificate. It keeps the definitions of M1–M9 in the [overview](README.md#from-deduction-to-arithmetic). Effort ranges are provisional person-hours of remaining research, not booked work or measured agent time. Actual hours are not known for past sessions.
+This roadmap is a planning document, not a verification certificate. It keeps the definitions of M1–M9 in the [overview](README.md#from-deduction-to-arithmetic). Effort ranges are provisional person-hours of remaining research, not booked work or measured agent time; review and hard proof problems may exceed them. Actual hours are not known for past sessions.
 
 ## Volume I schedule and release criteria
 
