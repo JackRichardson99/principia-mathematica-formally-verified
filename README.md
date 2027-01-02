@@ -20,7 +20,9 @@
 **Can we reconstruct the arguments of *Principia Mathematica* using the rules Whitehead and Russell gave their readers?** This project follows the first edition page by page. For every numbered item, the aim is to connect the printed text to a precise statement, a record of its dependencies and a proof that another reader can check.
 
 > **Volume I  ·  The theory of deduction**  
-> **All 189 Section A theorem entries verified in Lean 4 (100%).** The [ledger](ledger/ledger-m1.csv) maps 206 entries on pages 95–131 and records 561 dependency references (560 as filled from PM-MATS, and one more since the correction of ∗3·3; ten entries were corrected on 23 December 2026, see [the corrections](ledger/corrections/CORRECTIONS.csv)). The other 17 entries are definitions, primitive propositions and rules.
+> **All 189 Section A theorem entries have machine-checked proofs in Lean 4.** This says nothing yet about the rest of Volume I, and independent historical review of Section A is open. The [ledger](ledger/ledger-m1.csv) maps the 206 numbered entries of Section A (pages 94–131) and records 561 dependency references (560 as filled from PM-MATS, and one more since the correction of ∗3·3; ten entries were corrected on 23 December 2026, see [the corrections](ledger/corrections/CORRECTIONS.csv)). The other 17 entries are definitions, primitive propositions and rules.
+
+**Volume I outlook.** Chapters ∗38 to ∗97 have not been started. The [roadmap](ROADMAP.md#volume-i-schedule-and-release-criteria) sets out a planning scenario, not a forecast, in which a provisional release of Volume I falls between December 2027 and June 2028. An independently reviewed edition has no date. The [evidence register](EVIDENCE.md) says what has been done, on what assumptions, and what still needs checking. Independent review comes next, and then ∗38.
 
 ## Verification status of Section A
 
@@ -126,7 +128,8 @@ We follow the original numbering, including its gaps. Each section closes with a
 
 ## Research infrastructure
 
-- [Milestone roadmap](ROADMAP.md) — baseline census, current issues, dependencies and provisional effort estimates.
+- [Milestone roadmap](ROADMAP.md) — planning scenario, exit criteria, baseline census and dependencies.
+- [Evidence register](EVIDENCE.md) — work done so far, its assumptions and checks, failed approaches and what needs independent replication.
 - [Research governance](Research/README.md) — independent machine-verification and historical-review tracks, discrepancy and attempt registers, and release conventions.
 - [Formalization architecture](Principia/README.md) — one repository for all three volumes; root comparator modules remain unchanged for compatibility.
 - [Citation metadata](CITATION.cff) — cite a specific commit or release, not progress claims without evidence.
