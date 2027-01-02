@@ -115,16 +115,20 @@ the evidence for each reading must be recorded separately. The Wikisource scan c
   q read r" (same page, line 7: "assumption" → "assertion", also
   hand-corrected in the scan). Gutenberg applies the Errata and prints
   `p⊃r`. Formal statement p.104 is correct.
-- E-002 ∗2·52. **Mathematical reading settled. Origin of the mark open.**
+- E-002 ∗2·52 and ∗5·12. **Published corrections identified. Origin of the mark open.**
   The [Wikisource text of p. 112](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/134)
-  repeats the consequent of ∗2·51. The scan has a mark before the second
-  `p`, previously classified here as a handwritten correction. Establishing
-  what the unmarked setting contained requires another 1910 witness.
-  [Gutenberg](https://www.gutenberg.org/files/78050/78050-src/78050-src.htm#Page_112)
-  gives `∼(p⊃q) .⊃. ∼p⊃∼q`, the reading adopted on 2026-12-16.
-  Substitution of ∼p for p in ∗2·49 yields that formula and ∗2·17 then
-  gives the link needed in ∗2·521. With p false and q true the shorter
-  consequent alone cannot imply q⊃p. Both full formulas are derivable.
+  repeats ∗2·51. A mark before the second `p` in the scan cannot yet be
+  attributed. The [1912 errata, vol. II, p. viii](https://www.gutenberg.org/files/78255/78255-src/78255-src.htm#Page_viii)
+  restore `∼p⊃∼q` in the consequent and redirect the reference on
+  [p. 129](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/151)
+  at ∗5·12 to ∗2·51. These support the adopted reading of 2026-12-16,
+  also in [Gutenberg](https://www.gutenberg.org/files/78050/78050-src/78050-src.htm#Page_112).
+  Both formulas are derivable. Only the restored reading fits the substitution
+  in ∗2·49 and the specified use at ∗2·521. Only the shorter one works directly
+  at ∗5·12 with the old citation. The [summary on p. 128](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/150)
+  distinguishes the two conclusions and explains the abbreviated proofs.
+  With ∗2·54, the old premise ∗2·51 at ∗5·11 yields ∗5·12. Its replacement
+  ∗2·5 yields ∗5·11. See the [paired tests](../Research/SectionA/Errata1912/README.md).
   See [the edition comparison](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/43)
   and [the Lean checks](https://github.com/JackRichardson99/principia-mathematica-formally-verified/pull/88).
 - E-003 *3.03 Dem. cites `(*3·03)` for `(*3·01)`: **genuine 1910 print
@@ -209,3 +213,12 @@ additionally checked on djvu page images.
 2. ~~Fill `deps_pm`~~ — done 2026-12-16 from PM-MATS (see schema notes).
 3. Land *1 (definitions + primitives as Lean theorems/rules) as the first
    file; then *2 in ledger order — every proof is short and deps are local.
+
+### Section A proof comparisons · 2 January 2027
+
+At ∗3·24 the expanded detachment is the same under ∗2·12 and ∗3·14. The
+page directs the reader to ∗3·14. At ∗4·4 the display on p. 124 puts
+composition after (3) and (4). The integrated reverse proof conjoins inside
+each case. A further comparison uses every cited resource in that direction
+and still moves composition. See the [seven Lean checks and their dependencies](../Research/SectionA/Errata1912/README.md#editorial-checks-in-lean).
+These controls receive no historical numbers or comparator targets.

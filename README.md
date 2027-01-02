@@ -134,7 +134,7 @@ We follow the original numbering, including its gaps. Each section closes with a
 
 ## How to participate
 
-- **Read a page.** Compare a scan with its [ledger entry](ledger/ledger-m1.csv). Start with ∗2·52 on p. 112, where the ledger records a correction.
+- **Read a page.** Compare a scan with its [ledger entry](ledger/ledger-m1.csv). Start with [the paired corrections at ∗2·52 and ∗5·12](Research/SectionA/Errata1912/README.md) and repeat the Lean comparison.
 - **Check an argument.** Trace a substitution or explain an omitted step in the authors’ notation.
 - **Build the formalization.** Begin with the [verification standard](METHOD.md) and review the [current setup](https://principia-math.com/projects/a890ed7cabf3eb5973539b192e7845ed/forge).
 

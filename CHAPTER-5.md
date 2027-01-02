@@ -10,6 +10,10 @@ All 38 theorem entries of ∗5 (pp. 128–131) now have Lean derivations in the 
 - **Statements.** Each statement is the ledger's `statement_pm` with scope dots replaced by grouping, as in ∗3 and ∗4. In ∗5·53 the triple disjunction is grouped to the left, following ∗2·33, and the triple product follows ∗4·34. The ledger's `lean_statement` column records each statement.
 - **Proofs.** The initial reconstruction used the ledger and PM-MATS index. The [subsequent facsimile review](https://github.com/JackRichardson99/principia-mathematica-formally-verified/blob/d9d47e5f597d5d269e31acf090415df140668f0c/VOLUME-I-TRACKER.md#chapters-4-and-5-facsimile-review) compared eighteen priority routes on pp. 129–131. The revised ∗5·31 and ∗5·75 read Comp as composition (∗3·43, p. 115). Comm denotes ∗2·04 on p. 103. The table retains the original index categories for comparison. Numerical disagreement with the index alone does not establish a departure from the printed proof.
 
+## Citation corrections on page 129 · 1 January 2027
+
+The [1910 transcription](https://en.wikisource.org/wiki/Page:Russell,_Whitehead_-_Principia_Mathematica,_vol._I,_1910.djvu/151) cites ∗2·51 at ∗5·11 and ∗2·52 at ∗5·12. The [1912 errata, vol. II, p. viii](https://www.gutenberg.org/files/78255/78255-src/78255-src.htm#Page_viii) redirect these to ∗2·5 and ∗2·51 respectively. The table below already uses the corrected references. At ∗5·12 the old citation works only with the shorter reading of ∗2·52 if we hold the indicated application of ∗2·54 fixed. See [E-002 and the controlled comparison](Research/SectionA/Errata1912/README.md).
+
 ## Change to the negative control
 
 `verify.sh` used to restate ∗2·86 as p ⊃ p and check that the comparator rejects it. ∗5·41 depends on ∗2·86, so that mutated solution no longer compiled. The control now restates whichever theorem is last in `Challenge.lean`, found when the script runs. Nothing can depend on the last theorem, so the control keeps working as chapters are added. For this revision it is ∗5·75.
